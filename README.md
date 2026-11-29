@@ -166,6 +166,17 @@ ICASSP 2026 按 148 个口头场次和 385 个海报场次核对了 880 条 Oral
 
 ICASSP 2026 本地收录 4,731 条，其中 4,717 条提供站内摘要，另有 11 条标注为作者预印本摘要，1 条可在出版方阅读。其余 2 条目前仅能核实日程中的题名和作者。[出版方摘要](https://www.sciencedirect.com/science/article/abs/pii/S0165168425004517)
 
+### 公开审稿备份
+
+Git 保存数据处理代码和覆盖报告，已下载的公开审稿正文保存在本地缓存。可用下列命令打包 SQLite 和早期逐篇 JSON，再恢复到一个新目录核对。恢复会校验各文件 SHA-256、SQLite 完整性及记录数。
+
+```sh
+python scripts/backup_reviews.py create .runtime/review-backups/public-reviews.tar.gz
+python scripts/backup_reviews.py restore .runtime/review-backups/public-reviews.tar.gz /path/to/new-restore-directory
+```
+
+备份包含相对于仓库根目录的原路径。迁移时可将已验证的审稿缓存放到新仓库的对应路径。源论文和评分快照由各届数据同步命令另行生成。
+
 ## 当前数据
 
 已更新至 Paper Copilot **2026-11-29（UTC）**公开镜像的 **42,789** 篇主会记录，保存标题、完整英文摘要、OpenReview 页面、PDF 链接以及 **126,418** 条逐审稿人评分。与 11 月 27 日快照相比，论文名单相同，83 篇的均分有更新，19 篇由审稿中变为撤稿，2 篇变为直接拒稿。
