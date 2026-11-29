@@ -3,7 +3,7 @@ const AWARDS = [
   "Best Student Paper", "Best Student Paper Honorable Mention", "Best Industry Paper", "Best Poster", "Best Presentation",
   "Best Work in Progress Paper",
   "Best Open Source Software", "Best Interactive Art", "Honorable Mention – Interactive Art",
-  "Best Demo", "Most Popular Demo", "Best Interactive Experience Demo",
+  "Best Demo", "Best Demo Finalist", "Most Popular Demo", "Best Interactive Experience Demo",
   "Distinguished Paper", "Editors' Choice", "Honorable Mention", "Student Honorable Mention", "Runner-Up", "Award Candidate", "Top 3%",
 ];
 const PRESENTATIONS = ["Oral", "Oral (SIGGRAPH Asia)", "Spotlight", "Highlight", "Poster", "Journal Presentation"];

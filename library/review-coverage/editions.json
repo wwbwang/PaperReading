@@ -1,13 +1,14 @@
 {
   "checked_at": "2026-11-29",
-  "measure": "按届次及论文 ID 计数。会议审稿覆盖数使用可追溯的公开评审段落。受邀期刊展示与 MLRC 复现展示另计。",
+  "measure": "按届次及论文 ID 计数。会议审稿覆盖数使用可追溯的公开评审段落。受邀期刊展示、MLRC 复现展示与仅日程收录的演示另计。",
   "totals": {
-    "papers": 154511,
+    "papers": 154513,
     "with_text": 96232,
     "checked_empty": 2481,
     "without_verified_result": 55374,
     "review_notes": 338290,
     "journal_presentations": 408,
+    "demo_presentations": 2,
     "reproduction_presentations": 16
   },
   "by_policy": {
@@ -26,12 +27,13 @@
       "review_notes": 0
     },
     "release_unconfirmed": {
-      "papers": 25092,
+      "papers": 25094,
       "with_text": 0,
       "checked_empty": 0,
       "without_verified_result": 24888,
       "review_notes": 0,
-      "journal_presentations": 204
+      "journal_presentations": 204,
+      "demo_presentations": 2
     },
     "not_released": {
       "papers": 15063,
@@ -536,12 +538,13 @@
         "label": "公开资料介绍了论文或评审流程，尚未核实面向公众的逐篇审稿正文来源。",
         "url": "https://2026.ieeeicip.org/editorial-policies/"
       },
-      "papers": 741,
+      "papers": 743,
       "with_text": 0,
       "checked_empty": 0,
       "without_verified_result": 711,
       "review_notes": 0,
       "journal_presentations": 30,
+      "demo_presentations": 2,
       "publisher_metadata": {
         "examined_local_dois": 635,
         "article_review_links": {}

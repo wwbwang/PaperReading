@@ -3,6 +3,7 @@ export const STATUS_LABELS = {
   Active: "Active · 审稿中",
   "Poster (program only)": "Poster · 仅日程收录",
   "Oral (program only)": "Oral · 仅日程收录",
+  "Demo (program only)": "演示 · 仅日程收录",
   "Mirror only": "镜像收录 · 录取未核实",
   "Journal Presentation": "期刊论文展示",
   "Work-in-Progress": "一页摘要 · 研究进行中",

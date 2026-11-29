@@ -37,7 +37,7 @@ ARXIV_ABSTRACT_URL = re.compile(r"https://arxiv\.org/abs/\d{4}\.\d{4,5}(?:v[1-9]
 FIELDS = ["rating", "confidence", "quality", "clarity", "soundness", "presentation", "contribution", "informativeness", "significance", "originality"]
 ACCEPTED_STATUSES = {"accepted", "accept", "published", "poster", "oral", "spotlight", "highlight", "award candidate"}
 NON_ACCEPTED_STATUSES = {"reject", "rejected", "desk reject", "withdraw", "withdrawn", "retracted acceptance"}
-NO_DECISION_STATUSES = {"journal presentation", "work-in-progress", "poster (program only)", "oral (program only)", "mirror only",
+NO_DECISION_STATUSES = {"journal presentation", "work-in-progress", "poster (program only)", "oral (program only)", "demo (program only)", "mirror only",
                         *map(str.casefold, PUBLICATION_NOTICE_STATUSES)}
 
 
@@ -400,8 +400,9 @@ def build_one(venue, year, project=None, builder=None):
                                    journal_presentations=record.get("journal_presentations", 0))
             if record.get("latest_text_cache_date"):
                 review_coverage["latest_text_cache_date"] = record["latest_text_cache_date"]
-            if record.get("reproduction_presentations"):
-                review_coverage["reproduction_presentations"] = record["reproduction_presentations"]
+            for key in ("reproduction_presentations", "demo_presentations"):
+                if record.get(key):
+                    review_coverage[key] = record[key]
             if record.get("tracks"):
                 review_coverage["tracks"] = record["tracks"]
     digest.update(json.dumps(review_coverage, sort_keys=True).encode())

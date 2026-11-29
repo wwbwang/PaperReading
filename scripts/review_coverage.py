@@ -160,6 +160,9 @@ def review_scope(papers, venue, year, root):
         if key in ids:
             raise ValueError(f"Duplicate local paper {venue}/{year}/{key}")
         ids.add(key)
+        if paper.get("status") == "Demo (program only)":
+            presentations["demo_presentations"] += 1
+            continue
         if paper.get("status") == "Journal Presentation":
             field = ("reproduction_presentations" if (paper.get("program_type") or "").startswith("MLRC 复现赛道")
                      else "journal_presentations")
@@ -285,7 +288,7 @@ def build_report(root=ROOT):
         rows.append(row)
         totals.update(counts)
         by_policy.setdefault(row["policy"]["code"], Counter()).update(counts)
-    return {"checked_at": datetime.now(timezone.utc).date().isoformat(), "measure": "按届次及论文 ID 计数。会议审稿覆盖数使用可追溯的公开评审段落。受邀期刊展示与 MLRC 复现展示另计。",
+    return {"checked_at": datetime.now(timezone.utc).date().isoformat(), "measure": "按届次及论文 ID 计数。会议审稿覆盖数使用可追溯的公开评审段落。受邀期刊展示、MLRC 复现展示与仅日程收录的演示另计。",
             "totals": totals, "by_policy": by_policy, "editions": rows}
 
 

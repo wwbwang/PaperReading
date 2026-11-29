@@ -322,11 +322,12 @@ export function DashboardContent() {
         </React.Fragment>)}
       </p>}
       {coverage && <p data-reviewed-rows>
-        公开审稿正文 · {number(coverage.with_text)} / {number(coverage.papers - coverage.journal_presentations - (coverage.reproduction_presentations ?? 0))} 篇已收录，共 {number(coverage.review_notes)} 条
+        公开审稿正文 · {number(coverage.with_text)} / {number(coverage.papers - coverage.journal_presentations - (coverage.reproduction_presentations ?? 0) - (coverage.demo_presentations ?? 0))} 篇已收录，共 {number(coverage.review_notes)} 条
         {coverage.checked_empty > 0 && ` · ${number(coverage.checked_empty)} 篇查询时未见公开正文`}
         {coverage.without_verified_result > 0 && ` · ${number(coverage.without_verified_result)} 篇尚无核验结果`}
         {coverage.journal_presentations > 0 && ` · 另有 ${number(coverage.journal_presentations)} 篇受邀期刊展示`}
         {coverage.reproduction_presentations > 0 && ` · ${number(coverage.reproduction_presentations)} 篇 MLRC 复现展示`}
+        {coverage.demo_presentations > 0 && ` · 另有 ${number(coverage.demo_presentations)} 项现场演示`}
       </p>}
       {coverage && <p className="iclr-muted" data-reviewed-rows>本地统计 {coverage.checked_at}
         {coverage.latest_text_cache_date && ` · 最新正文缓存 ${coverage.latest_text_cache_date}`}（UTC）</p>}

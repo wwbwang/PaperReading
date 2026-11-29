@@ -178,7 +178,7 @@ class LibraryBuildTests(unittest.TestCase):
         self.assertEqual(counts["pendingDecisionCount"], 0)
 
     def test_program_only_presentations_are_excluded_from_paper_decisions(self):
-        statuses = ["Published", "Oral (program only)", "Poster (program only)"]
+        statuses = ["Published", "Oral (program only)", "Poster (program only)", "Demo (program only)"]
         counts = build.decision_counts([{"status": value} for value in statuses])
         self.assertEqual(counts["acceptedPaperCount"], 1)
         self.assertEqual(counts["pendingDecisionCount"], 0)

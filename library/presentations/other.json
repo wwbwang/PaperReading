@@ -10964,12 +10964,21 @@
       "Oral": "https://2026.ieeeicip.org/ieee-icip-2026-daily-program/",
       "Spotlight": "https://2026.ieeeicip.org/ieee-icip-2026-daily-program/",
       "Best Paper": "https://www.minds.iitb.ac.in/news-details/best-paper-award-at-ieee-icip-2026",
+      "Best Demo": "https://th.linkedin.com/company/merl",
+      "Best Demo Finalist": "https://th.linkedin.com/company/merl",
       "Best Work in Progress Paper": "https://visy.fi/news/visy-at-icip-2026-a-week-for-the-global-imaging-community-in-tampere/",
       "Top 3%": "https://2026.ieeeicip.org/ieee-icip-2026-daily-program/",
       "Poster": "https://2026.ieeeicip.org/ieee-icip-2026-daily-program/"
     },
-    "note": "常规及特别场次有 15 篇未在日程中核实到 Oral 或 Poster，18 篇 Top 3% 同时标有 Spotlight。Poster 另含 58 条一页摘要，Spotlight 另含 28 篇期刊论文展示。兼有 Show & Tell 的海报按论文去重。期刊论文展示共 30 篇，含 2 篇场次未核实的录取名单记录。",
+    "note": "常规及特别场次有 15 篇未在日程中核实到 Oral 或 Poster，18 篇 Top 3% 同时标有 Spotlight。Poster 另含 58 条一页摘要，Spotlight 另含 28 篇期刊论文展示。Show & Tell 最佳演示及两项入围以颁奖方公告和官方日程为准。兼有 Show & Tell 的海报沿用已有条目。期刊论文展示共 30 篇，含 2 篇场次未核实的录取名单记录。",
     "groupIds": {
+      "Best Demo": [
+        "icip-2026-program-4518"
+      ],
+      "Best Demo Finalist": [
+        "icip-2026-program-4513",
+        "icip-2026-program-4380"
+      ],
       "Journal Presentation": [
         "icip-2026-program-1211",
         "icip-2026-program-1661",

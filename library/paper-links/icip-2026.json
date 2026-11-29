@@ -720,5 +720,14 @@
     "arxiv_url": "https://arxiv.org/abs/2608.17662v1",
     "arxiv_title": "Is Haar Enough? Exploring Symlets and Coiflets for Wavelet Convolution Layers",
     "arxiv_author_roster_hash": "c1d11a5badddf1feb8e013f9eef7b742d7df1fceae00aaba741c0a93b972c653"
+  },
+  "icip-2026-program-4380": {
+    "related_source": {
+      "title": "MPEG V-DMC FOR REAL-TIME FACE AVATAR COMMUNICATION",
+      "original_url": "https://2026.ieeeicip.org/ieee-icip-2026-daily-program/#paper-4380",
+      "url": "https://2026.ieeeicip.org/ieee-icip-2026-daily-program/#paper-4526",
+      "label": "Show & Tell 官方演示日程",
+      "verified_at": "2026-11-29"
+    }
   }
 }

@@ -40,7 +40,7 @@ class ReviewCoverageTests(unittest.TestCase):
             after = read_review_copies(directory, ids)
             self.assertEqual(after, {"a": (3, "available", 2), "c": (2, "available", 1), "legacy": before["legacy"]})
 
-    def test_journal_and_reproduction_presentations_are_outside_conference_review_coverage(self):
+    def test_presentations_are_outside_conference_review_coverage(self):
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)
             folder = root / "library/neurips/2026"
@@ -48,7 +48,8 @@ class ReviewCoverageTests(unittest.TestCase):
             papers = [{"id": "a"}, {"id": "b", "status": "Journal Presentation"},
                       {"id": "c", "program_type": "Evaluations and Datasets Track"},
                       {"id": "d", "program_type": "Position Paper Track"},
-                      {"id": "e", "status": "Journal Presentation", "program_type": "MLRC 复现赛道 · TMLR"}]
+                      {"id": "e", "status": "Journal Presentation", "program_type": "MLRC 复现赛道 · TMLR"},
+                      {"id": "f", "status": "Demo (program only)"}]
             (folder / "papers.jsonl").write_text("\n".join(map(json.dumps, papers)))
             edition = {"venue": "neurips", "year": 2026, "status": "available", "homepage": "https://neurips.cc"}
             (root / "library/catalog.json").write_text(json.dumps({"datasets": [edition]}))
@@ -66,7 +67,8 @@ class ReviewCoverageTests(unittest.TestCase):
                 report = build_report(root)
             for row in (report["editions"][0], report["totals"], report["by_policy"]["accepted_and_opt_in"]):
                 self.assertEqual((row["papers"], row["journal_presentations"],
-                                  row["reproduction_presentations"], row["without_verified_result"]), (5, 1, 1, 1))
+                                  row["reproduction_presentations"], row["demo_presentations"],
+                                  row["without_verified_result"]), (6, 1, 1, 1, 1))
             self.assertEqual(report["editions"][0]["latest_text_cache_date"], "2026-11-26")
             self.assertNotIn("latest_text_cache_date", report["totals"])
             keys = ("label", "papers", "with_text", "checked_empty", "without_verified_result", "review_notes")
