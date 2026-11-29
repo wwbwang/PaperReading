@@ -84,5 +84,11 @@
     "label": "01/28 论文截稿",
     "description": "Technical Papers 全文截止日为 2027 年 1 月 28 日。官方计划于 4 月 5 日通知作者，7 月 23 日出版。",
     "url": "https://s2027.siggraph.org/program/technical-papers/"
+  },
+  "wacv/2027": {
+    "label": "CVF 论文集发布安排",
+    "description": "作者指南注明 CVF 将在会前两周公开录取论文。本届会期为 2027 年 1 月 4–8 日。当前公开录取名单和虚拟会场已可查阅。",
+    "url": "https://wacv.thecvf.com/Conferences/2027/AuthorGuides",
+    "show_when_available": true
   }
 }

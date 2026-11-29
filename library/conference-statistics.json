@@ -424,7 +424,7 @@
     "accepted": null,
     "submitted": null,
     "acceptance_list_count": 1069,
-    "scope": "11 月 29 日的官方主会录取名单和虚拟会场均列出 1,069 篇。本地另保留曾列于名单的 6 条记录，其当前录取状态与展示场次待核实。",
+    "scope": "11 月 29 日的官方主会录取名单和虚拟会场均列出 1,069 篇。本地另保留曾列于名单的 6 条记录，其当前录取状态与展示场次待核实。第一轮部分论文可修订后进入第二轮，总投稿数待组委会给出统一口径。",
     "verified_at": "2026-11-29",
     "sources": [
       {
@@ -434,6 +434,10 @@
       {
         "label": "官方虚拟会场论文目录",
         "url": "https://wacv.thecvf.com/static/virtual/data/wacv-2027-orals-posters.json"
+      },
+      {
+        "label": "官方双轮投稿与修订规则",
+        "url": "https://wacv.thecvf.com/Conferences/2027/AuthorGuides"
       }
     ]
   },
@@ -572,8 +576,8 @@
       "submitted": 11200
     },
     "submitted_label": "常规投稿",
-    "scope": "大会当地会务承办方报告委员会录取 4,750 篇。IEEE SPS 采访组委会时给出的数值为录取约 4,800 篇、常规投稿近 11,200 篇。公开录取名单另列 4,589 个唯一编号，含已发表期刊论文的会议展示。",
-    "verified_at": "2026-11-28",
+    "scope": "大会当地会务承办方报告委员会录取 4,750 篇。IEEE SPS 采访组委会时给出的数值为录取约 4,800 篇、常规投稿近 11,200 篇。哈尔滨工业大学（深圳）人类语言技术研究团队另报告 11,120 篇有效投稿，CityU CALAS 团队也报告了 11,120 篇投稿。两项参会团队的统计仅供参照，精确官方分母待核实。公开录取名单另列 4,589 个唯一编号，含已发表期刊论文的会议展示。",
+    "verified_at": "2026-11-29",
     "sources": [
       {
         "label": "当地会务承办方 Grupo RiC 的会后报告",
@@ -594,6 +598,14 @@
       {
         "label": "IEEE SPS 组委会访谈公布录取与常规投稿约数",
         "url": "https://signalprocessingsociety.org/index.php/our-story/news-updates/2026/06/meet-icassp-2026-organizers-ana-isabel-perez-neira-and-xavier-mestre"
+      },
+      {
+        "label": "哈尔滨工业大学（深圳）参会团队报告的有效投稿数",
+        "url": "https://hlt.hitsz.edu.cn/info/1001/1629.htm"
+      },
+      {
+        "label": "CityU CALAS 参会团队报告的投稿数",
+        "url": "https://cityuhk-calas.github.io/news/26-01-18-camilla-paper/"
       }
     ]
   },
