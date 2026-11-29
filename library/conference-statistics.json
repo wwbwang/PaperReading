@@ -517,7 +517,7 @@
     "accepted": null,
     "submitted": null,
     "acceptance_list_count": 649,
-    "scope": "公开名单涵盖已提交终稿并移交版权的常规及特别场次论文。IEEE 在 Crossref 登记的论文已逐 DOI 核对，均有站内摘要。整体录取数待核实",
+    "scope": "公开名单涵盖已提交终稿并移交版权的 649 篇常规及特别场次论文。参会机构 KDDI 总合研究所报告当届约有 650 篇录取。精确录取总数及总投稿数待核实",
     "verified_at": "2026-11-29",
     "sources": [
       {
@@ -535,6 +535,10 @@
       {
         "label": "IEEE 在 Crossref 登记的 ICIP 2026 论文集",
         "url": "https://api.crossref.org/works?filter=prefix%3A10.1109%2Ccontainer-title%3A2026+IEEE+International+Conference+on+Image+Processing+%28ICIP%29%2Ctype%3Aproceedings-article&rows=1000&select=DOI%2Ctitle%2Ccontainer-title"
+      },
+      {
+        "label": "KDDI 总合研究所参会报告（录取约数）",
+        "url": "https://www.kddi-research.jp/topics/2026/091801.html"
       }
     ]
   },

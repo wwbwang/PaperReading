@@ -352,6 +352,8 @@ ICIP 2025 的 28 场官方海报日程共 338 条展示记录，均可在「奖�
 
 ICIP 2026 的公开录取名单涵盖已完成终稿提交并移交 IEEE 版权的 649 篇常规及特别场次论文。整体录取数和总投稿数待核实。常规及特别场次标注 119 篇 Oral、515 篇 Poster、49 篇 Spotlight 和 18 篇 Top 3%。18 篇 Top 3% 同时标有 Spotlight，另有 15 篇的展示场次待核实。录取名单补入的 14 篇中，有 1 篇提供经同题及作者核对的预印本摘要。[名单发布公告](https://2026.ieeeicip.org/2026/06/08/accepted-regular-and-special-session-papers-announced-ieee-icip-2026/) · [官方逐日日程](https://2026.ieeeicip.org/ieee-icip-2026-daily-program/)
 
+ICIP 2026 的最佳学生论文和最佳产业论文各核实 1 篇，另有 2 篇最佳产业论文奖入围。按大会公告及作者或机构资料对应 IEEE 正式出版记录，标签可打开逐篇来源。参会机构 KDDI 报告约 650 篇获录取，首页沿用 649 篇公开录取名单口径，详情列出两者。总投稿数待核实。[大会获奖公告的公开转发](https://fr.linkedin.com/in/prashant-ghimire-8579b6188) · [产业奖获奖作者](https://sf219.github.io/) · [KDDI 参会报告](https://www.kddi-research.jp/topics/2026/091801.html) · [三菱电机作者公告](https://vincentcorlay1.wordpress.com/)
+
 ICIP 2026 的 Show & Tell 最佳演示（4518）和两项入围（4513、4526）已按奖项赞助方公告与官方日程核对。4518 和 4513 补入演示记录，署名取官方日程中相互关联的同题报告。4526 沿用关联海报 4380 的书签。演示标签区分获奖和入围，两条新增演示单独统计。[官方日程](https://2026.ieeeicip.org/ieee-icip-2026-daily-program/) · [奖项赞助方公告](https://th.linkedin.com/company/merl)
 
 ICIP 2026 另收录 30 篇期刊论文展示和 62 条一页摘要。其中 28 篇期刊论文在日程中标为 Spotlight，58 条一页摘要排入 Poster，重复的 Show & Tell 展示合并到原记录。这两类单独标注，常规及特别场次录取名单仍按 649 篇展示。[官方名单](https://2026.ieeeicip.org/list-of-accepted-one-page-abstracts-and-journal-papers/) · [官方逐日日程](https://2026.ieeeicip.org/ieee-icip-2026-daily-program/)
