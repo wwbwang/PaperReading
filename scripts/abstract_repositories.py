@@ -5,6 +5,19 @@ import re
 from urllib.parse import urlencode
 
 
+def openalex_arxiv_ids(work):
+    ids = set()
+    for location in work.get('locations') or []:
+        for field in ('landing_page_url', 'pdf_url'):
+            url = location.get(field) or ''
+            found = re.fullmatch(
+                r'https?://(?:www\.)?(?:arxiv\.org/(?:pdf|abs)/|doi\.org/10\.48550/arxiv\.)(\d{4}\.\d{4,5})(?:v\d+)?(?:\.pdf|/)?',
+                url, re.I)
+            if found:
+                ids.add(found[1])
+    return ids
+
+
 def deposit_links(targets, fetch, title_key):
     by_doi = defaultdict(list)
     for rows in targets.values():
@@ -19,12 +32,7 @@ def deposit_links(targets, fetch, title_key):
         works = json.loads(fetch('https://api.openalex.org/works?' + urlencode(query)))['results']
         for work in works:
             doi = (work.get('doi') or '').removeprefix('https://doi.org/').lower()
-            for location in work.get('locations') or []:
-                for field in ('landing_page_url', 'pdf_url'):
-                    url = location.get(field) or ''
-                    found = re.match(r'https?://(?:www\.)?(?:arxiv.org/(?:pdf|abs)/|doi.org/10\.48550/arxiv\.)(\d{4}\.\d{4,5})(?:v\d+)?(?:\.pdf|/)?$', url, re.I)
-                    if found:
-                        links[doi].add(found[1])
+            links[doi].update(openalex_arxiv_ids(work))
         params = {'filter': 'ids.doi:' + '|'.join(batch), 'select': 'pids,mainTitle', 'page_size': 100}
         records = json.loads(fetch('https://api.openaire.eu/graph/v4/research-products?' + urlencode(params)))['results']
         for work in records:

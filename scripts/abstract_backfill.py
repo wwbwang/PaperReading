@@ -138,7 +138,7 @@ def ieee_journal_article_numbers(targets, library=LIBRARY):
     return {doi: next(iter(ids)) for doi, ids in numbers.items() if len(ids) == 1}
 
 
-def acquire(url, cache, max_bytes=None, *, refresh=False):
+def acquire(url, cache, max_bytes=None, *, refresh=False, opener=None):
     path = cache / hashlib.sha256(url.encode()).hexdigest()
     if path.is_file() and not refresh:
         if max_bytes is not None and path.stat().st_size > max_bytes:
@@ -146,7 +146,7 @@ def acquire(url, cache, max_bytes=None, *, refresh=False):
         return path.read_bytes()
     request = Request(url, headers={'User-Agent': 'PaperReading/1.0 (public academic metadata)'})
     try:
-        with build_opener(ProxyHandler({})).open(request, timeout=30) as resp:
+        with (opener or build_opener(ProxyHandler({}))).open(request, timeout=30) as resp:
             content = resp.read() if max_bytes is None else resp.read(max_bytes + 1)
             if max_bytes is not None and len(content) > max_bytes:
                 raise ValueError("Repository landing page exceeds size limit")

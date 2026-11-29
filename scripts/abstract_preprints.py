@@ -23,45 +23,52 @@ def collect_preprints(targets, directory, put, title_key, author_keys, links=Non
                 put(paper, entry['abstract'], entry['abstract_source'], entry['abstract_url'])
 
 
-def collect_linked_api(targets, links, fetch, put, title_key, author_keys):
-    """Resolve the latest version from the official Atom API when deposits postdate the snapshot."""
+def arxiv_versions(ids, fetch, batch_size=30):
+    """Yield versioned metadata from the official Atom API."""
     from time import sleep
     from urllib.parse import urlencode
     from xml.etree import ElementTree
     import re
+    ids = sorted(set(ids))
+    ns = {'a':'http://www.w3.org/2005/Atom', 'x':'http://arxiv.org/schemas/atom'}
+    for offset in range(0, len(ids), batch_size):
+        if offset:
+            sleep(3)
+        batch = ids[offset:offset + batch_size]
+        params = {'id_list': ','.join(batch), 'max_results': batch_size}
+        feed = ElementTree.fromstring(fetch('https://export.arxiv.org/api/query?' + urlencode(params)))
+        for entry in feed.findall('a:entry', ns):
+            url = entry.findtext('a:id', '', ns).replace('http://', 'https://', 1)
+            match = re.fullmatch(r'https://arxiv\.org/abs/(\d{4}\.\d{4,5})v\d+', url)
+            if not match or match[1] not in batch:
+                continue
+            doi = entry.findtext('x:doi', '', ns).strip().lower()
+            title = ' '.join(entry.findtext('a:title', '', ns).split())
+            names = [a.text for a in entry.findall('a:author/a:name', ns) if a.text]
+            text = ' '.join(entry.findtext('a:summary', '', ns).split())
+            yield match[1], url, doi, title, names, text, entry.findtext('x:journal_ref', '', ns), entry.findtext('x:comment', '', ns)
+
+
+def collect_linked_api(targets, links, fetch, put, title_key, author_keys):
+    """Resolve the latest version from the official Atom API when deposits postdate the snapshot."""
     by_id = defaultdict(list)
     for rows in targets.values():
         for paper in rows:
             ident = links.get((paper.get('doi') or '').lower())
             if ident:
                 by_id[ident].append(paper)
-    ids = sorted(by_id)
-    ns = {'a':'http://www.w3.org/2005/Atom', 'x':'http://arxiv.org/schemas/atom'}
-    for offset in range(0, len(ids), 30):
-        if offset:
-            sleep(3)
-        params = {'id_list':','.join(ids[offset:offset+30]), 'max_results':30}
-        feed = ElementTree.fromstring(fetch('https://export.arxiv.org/api/query?' + urlencode(params)))
-        for entry in feed.findall('a:entry', ns):
-            url = entry.findtext('a:id', '', ns).replace('http://', 'https://', 1)
-            match = re.fullmatch(r'https://arxiv\.org/abs/(\d{4}\.\d{4,5})v\d+', url)
-            if not match:
+    for ident, url, doi, title, names, text, _, _ in arxiv_versions(by_id, fetch):
+        for paper in by_id[ident]:
+            if doi and doi != (paper.get('doi') or '').lower():
                 continue
-            doi = entry.findtext('x:doi', '', ns).strip().lower()
-            version_title = title_key(entry.findtext('a:title', '', ns))
-            names = [a.text for a in entry.findall('a:author/a:name', ns) if a.text]
-            text = ' '.join(entry.findtext('a:summary', '', ns).split())
-            for paper in by_id.get(match[1], []):
-                if doi and doi != (paper.get('doi') or '').lower():
-                    continue
-                if version_title == title_key(paper['title']):
-                    identity = '题名'
-                elif names and len(names) == len(paper['authors']) == len(author_keys(names)) and author_keys(names) == author_keys(paper['authors']):
-                    identity = '全部作者'
-                else:
-                    continue
-                if len(text.split()) >= 20:
-                    put(paper, text, f'arXiv 作者预印本（出版 DOI 关联至该 arXiv ID，{identity}已核对）', url)
+            if title_key(title) == title_key(paper['title']):
+                identity = '题名'
+            elif names and len(names) == len(paper['authors']) == len(author_keys(names)) and author_keys(names) == author_keys(paper['authors']):
+                identity = '全部作者'
+            else:
+                continue
+            if len(text.split()) >= 20:
+                put(paper, text, f'arXiv 作者预印本（出版 DOI 关联至该 arXiv ID，{identity}已核对）', url)
 
 
 def public_roster(names):
