@@ -5,7 +5,7 @@ import importlib.util
 import json
 import tempfile
 import unittest
-from unittest.mock import patch
+from unittest.mock import Mock, patch
 from urllib.parse import parse_qs, urlsplit
 from pathlib import Path
 
@@ -164,6 +164,38 @@ class ScoresTest(unittest.TestCase):
         with tempfile.TemporaryDirectory() as directory, patch.object(sync.time, "sleep"):
             records, provenance = sync.official_records(Fetcher(), Path(directory), False, 100)
         self.assertEqual(len(records), provenance["api_reported_count"])
+
+    def test_interrupted_official_refresh_resumes_without_older_decisions_or_dates(self):
+        def page(paper_id, status):
+            return {"count": 2, "notes": [{"id": paper_id, "status": status}]}
+
+        old_time = "2026-11-29T00:00:00+00:00"
+        refreshed_time = "2026-12-16T00:00:00+00:00"
+        finish_time = "2026-12-16T00:01:00+00:00"
+        with tempfile.TemporaryDirectory() as directory, patch.object(sync.time, "sleep"):
+            raw = Path(directory)
+            before = Mock()
+            before.json.side_effect = [page("a", "Active"), page("b", "Active")]
+            with patch.object(sync, "now", return_value=old_time):
+                sync.official_records(before, raw, False, 1)
+            interrupted = Mock()
+            interrupted.json.side_effect = [page("a", "Poster"), TimeoutError("offline")]
+            with patch.object(sync, "now", return_value=refreshed_time), self.assertRaises(TimeoutError):
+                sync.official_records(interrupted, raw, True, 1)
+            resumed = Mock()
+            resumed.json.return_value = page("b", "Reject")
+            with patch.object(sync, "now", return_value=finish_time):
+                records, source = sync.official_records(resumed, raw, False, 1)
+            resumed.json.assert_called_once()
+            requested = parse_qs(urlsplit(resumed.json.call_args.args[0]).query)
+            self.assertEqual(requested["offset"], ["1"])
+            self.assertEqual([row["status"] for row in records], ["Poster", "Reject"])
+            self.assertEqual(source["oldest_cached_page_at"], refreshed_time)
+            self.assertEqual(source["retrieved_at"], finish_time)
+            different_size = Mock()
+            different_size.json.return_value = {"count": 2, "notes": records}
+            sync.official_records(different_size, raw, False, 2)
+            different_size.json.assert_called_once()
 
     def test_duplicate_ids_are_rejected(self):
         with tempfile.TemporaryDirectory() as directory:

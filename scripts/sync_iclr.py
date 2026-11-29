@@ -3,6 +3,7 @@
 
 import argparse
 import csv
+import fcntl
 import hashlib
 import json
 import re
@@ -14,6 +15,7 @@ from pathlib import Path
 from urllib.error import HTTPError, URLError
 from urllib.parse import urlencode
 from urllib.request import ProxyHandler, Request, build_opener
+from uuid import uuid4
 
 REPO = "papercopilot/paperlists"
 DOCS = "https://docs.openreview.net/how-to-guides/data-retrieval-and-modification/how-to-get-all-notes-for-submissions-reviews-rebuttals-etc"
@@ -103,35 +105,59 @@ def mirror_records(fetcher, raw, refresh, year=2027):
 
 def official_records(fetcher, raw, refresh, page_size, year=2027):
     venue = f"ICLR.cc/{year}/Conference"
-    directory = raw / "openreview"
-    directory.mkdir(exist_ok=True)
+    directory = raw / "openreview" / f"{year}-{page_size}"
+    directory.mkdir(parents=True, exist_ok=True)
+    with (directory / ".lock").open("ab") as lock:
+        fcntl.flock(lock, fcntl.LOCK_EX)
+        run = directory / "run.json"
+        if refresh or not run.is_file():
+            save_json(run, {"id": uuid4().hex})
+        return collect_official_pages(fetcher, directory, venue, year, page_size, json.loads(run.read_text())["id"],
+                                      resume=not refresh)
+
+
+def collect_official_pages(fetcher, directory, venue, year, page_size, run_id, *, resume):
     records, offset, expected = [], 0, None
+    ids, times = set(), []
     while True:
         path = directory / f"{offset:08d}.json"
-        if path.exists() and not refresh:
-            page = json.loads(path.read_text())
+        cached = {}
+        if resume:
+            try:
+                cached = json.loads(path.read_text())
+            except (FileNotFoundError, json.JSONDecodeError):
+                pass
+        reused = isinstance(cached, dict) and cached.get("_run_id") == run_id
+        if reused:
+            page = cached
         else:
             params = {"invitation": f"{venue}/-/Submission", "details": "directReplies",
                       "limit": page_size, "offset": offset, "sort": "number:asc", "count": "true"}
             url = "https://api2.openreview.net/notes?" + urlencode(params)
             page = fetcher.json(url)
             page["_retrieved_at"] = now()
-            save_json(path, page)
-            time.sleep(1)
+            page["_run_id"] = run_id
         notes = page["notes"]
         expected = page["count"] if expected is None else expected
         if page["count"] != expected:
             raise ValueError("Official count changed during pagination; rerun with --refresh")
+        if len(notes) > page_size or offset + len(notes) > expected:
+            raise ValueError("Official page exceeds the requested size or total")
+        if not notes and offset < expected:
+            raise ValueError("Official pagination ended before the reported count")
+        page_ids = {row["id"] for row in notes}
+        if len(page_ids) != len(notes) or ids.intersection(page_ids):
+            raise ValueError("Official pagination contains duplicate records; rerun with --refresh")
+        ids.update(page_ids)
+        times.append(page["_retrieved_at"])
+        if not reused:
+            save_json(path, page)
+            time.sleep(1)
         records.extend(notes)
         offset += len(notes)
         print(f"OpenReview: {offset}/{expected}", flush=True)
-        if offset >= expected:
+        if offset == expected:
             break
-        if not notes:
-            raise ValueError("Official pagination ended before the reported count")
-    if len({row["id"] for row in records}) != expected:
-        raise ValueError("Official pagination contains duplicates or missing records")
-    times = [json.loads(p.read_text())["_retrieved_at"] for p in directory.glob("*.json")]
     return records, {"source": "openreview", "url": "https://api2.openreview.net/notes",
                      "conference": f"ICLR {year}", "invitation": f"{venue}/-/Submission", "api_reported_count": expected,
                      "retrieved_at": max(times), "oldest_cached_page_at": min(times),

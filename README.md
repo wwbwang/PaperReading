@@ -243,7 +243,7 @@ python scripts/backup_papers.py restore .runtime/review-backups/paper-snapshots.
 python scripts/sync_iclr.py --year 2027 --source openreview --no-env-proxy
 ```
 
-官方抓取按 `ICLR.cc/2027/Conference/-/Submission` 分页获取全部状态，提取 `directReplies` 中的 `Official_Review`；不会把作者回复、公众评论或 meta-review 当作审稿评分。缓存位于该年份的 `raw/openreview/`，可重跑续取；`--refresh` 忽略旧缓存。只有唯一论文数与 API 报告总数一致时才标记官方公开范围核对成功。
+官方抓取按 `ICLR.cc/2027/Conference/-/Submission` 分页获取全部状态，从 `directReplies` 中提取公开的 `Official_Review` 评分。分页缓存按年份和页大小保存于 `raw/openreview/`。`--refresh` 开启一轮新采集，遇到中断时去掉 `--refresh` 即可续跑，仅复用这轮已通过校验的页。只有唯一论文数与 API 报告总数一致时才标记官方公开范围核对成功。
 
 官方受限时，显式获取镜像并全量核对：
 
