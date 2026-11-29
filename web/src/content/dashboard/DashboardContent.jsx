@@ -117,8 +117,15 @@ export function DashboardContent() {
     };
   }, [linkedPaperId, reading]);
 
-  function toggleRead(key) {
+  function toggleRead(key, button) {
     const read = !reading.isRead(key);
+    if (read && hideRead && document.activeElement === button) {
+      const item = button.closest(".iclr-paper-item");
+      const neighbor = item.nextElementSibling ?? item.previousElementSibling;
+      const target = neighbor?.querySelector(".iclr-paper-title")
+        ?? item.closest(".iclr-dashboard").querySelector(".iclr-hide-read input");
+      target?.focus({ preventScroll: true });
+    }
     reading.mark(key, read);
     setReadKeys(keys => {
       if (!keys) return keys;
@@ -517,7 +524,7 @@ export function DashboardContent() {
                     }}>{isPending ? "✓ 待阅读" : "待阅读"}</button>
                   <button className="iclr-button iclr-read-button" type="button" aria-pressed={isRead}
                     aria-label={`已阅读 · ${paper.title}`} title={isRead ? "标为未读" : "标为已读"}
-                    onClick={() => toggleRead(readingKey)}>
+                    onClick={event => toggleRead(readingKey, event.currentTarget)}>
                     {isRead ? "✓ 已阅读" : "标为已读"}
                   </button>
                 </div>
