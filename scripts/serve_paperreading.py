@@ -10,6 +10,7 @@ import os
 import re
 import sqlite3
 import sys
+from threading import Event, Thread
 from contextlib import closing
 from functools import partial
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
@@ -19,6 +20,7 @@ from urllib.parse import parse_qs, urlsplit
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
+from scripts.daily_papers import refresh_daily_feed_periodically
 from scripts.openreview_tracks import paper_review_track
 from scripts.paper_links import publication_exclusions, valid_forum, verified_links
 from scripts.review_text import REVIEW_VENUES, retrieve
@@ -508,12 +510,16 @@ def main():
     if not (directory / "index.html").is_file():
         parser.error("Build the website first: python scripts/build_iclr_web.py")
     server = ThreadingHTTPServer((args.host, args.port), partial(DashboardHandler, directory=str(directory)))
+    stop_refresh = Event()
+    Thread(target=refresh_daily_feed_periodically, args=(ROOT / "library", directory, stop_refresh),
+           name="daily-papers-refresh", daemon=True).start()
     print(f"PaperReading listening at http://{args.host}:{args.port}", flush=True)
     try:
         server.serve_forever()
     except KeyboardInterrupt:
         pass
     finally:
+        stop_refresh.set()
         server.server_close()
 
 

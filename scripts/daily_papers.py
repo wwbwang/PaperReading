@@ -1,10 +1,18 @@
-"""Build a recent reading feed from publication dates and first Crossref deposits."""
+"""Build and refresh the recent reading feed from local snapshots."""
+import argparse
 from collections import defaultdict
-from datetime import date, timedelta
+from datetime import date, datetime, timedelta, timezone
+import fcntl
+import gzip
 import hashlib
 import json
+import logging
+import os
+from pathlib import Path
+import tempfile
 
 from scripts.abstract_backfill import read_entries
+from scripts.paper_venues import valid_dataset
 
 
 DATE_TYPES = ("published-online", "published", "issued", "created")
@@ -85,3 +93,82 @@ def daily_papers(library, datasets, today):
         "days": [{"date": day, "papers": sorted(days[day], key=lambda row: (row["label"], row["title"].casefold(), row["key"]))}
                  for day in sorted(days, reverse=True)],
     }
+
+
+def file_version(path):
+    try:
+        info = path.stat()
+    except FileNotFoundError:
+        return None
+    return info.st_ino, info.st_size, info.st_mtime_ns
+
+
+def deployed_sources(library, dist):
+    sources = {}
+    for paper_file in sorted(library.glob("*/*/papers.jsonl")):
+        venue, year, _ = paper_file.relative_to(library).parts
+        if not valid_dataset(venue, year):
+            continue
+        build = dist / venue / year / "data-app-build.json"
+        if version := file_version(build):
+            sources[build] = version, file_version(paper_file), file_version(paper_file.with_name("manifest.json"))
+    return sources
+
+
+def deployed_datasets(sources):
+    for build in sources:
+        snapshot = json.loads(build.read_bytes())["snapshot"]["path"]
+        data = json.loads(build.with_name(snapshot).read_bytes())
+        venue, year = build.parent.parent.name, int(build.parent.name)
+        yield {**data["iclr"], "venue": venue, "year": year}, data["queries"]["papers"]["rows"]
+
+
+def refresh_daily_feed(library, dist, today, previous=None):
+    folder = dist / "daily-papers"
+    folder.mkdir(parents=True, exist_ok=True)
+    path = folder / "feed.json"
+    compressed = path.with_suffix(".json.gz")
+    # The server and manual builds can both request a refresh.
+    with (folder / "_refresh.lock").open("ab") as lock:
+        fcntl.flock(lock, fcntl.LOCK_EX)
+        sources = deployed_sources(library, dist)
+        signature = today, sources
+        raw_version, compressed_version = file_version(path), file_version(compressed)
+        current_pair = raw_version and compressed_version and compressed_version[2] >= raw_version[2]
+        if signature == previous and current_pair:
+            return signature
+        if not sources:
+            raise ValueError("No deployed paper snapshots found for Daily Papers")
+        feed = daily_papers(library, deployed_datasets(sources), today)
+        if sources != deployed_sources(library, dist):
+            raise ValueError("Daily Papers snapshots changed during refresh")
+        body = (json.dumps(feed, ensure_ascii=False, separators=(",", ":")) + "\n").encode()
+        if current_pair and path.read_bytes() == body:
+            return signature
+        with tempfile.TemporaryDirectory(dir=folder, prefix="_refresh-") as directory:
+            staged = Path(directory) / "feed.json"
+            zipped = staged.with_suffix(".json.gz")
+            staged.write_bytes(body)
+            zipped.write_bytes(gzip.compress(body, compresslevel=6, mtime=0))
+            info = staged.stat()
+            os.utime(zipped, ns=(info.st_atime_ns, info.st_mtime_ns))
+            staged.replace(path)
+            zipped.replace(compressed)
+    return signature
+
+
+def refresh_daily_feed_periodically(library, dist, stop):
+    previous = None
+    while not stop.is_set():
+        try:
+            previous = refresh_daily_feed(library, dist, datetime.now(timezone.utc).date(), previous)
+        except (OSError, ValueError, KeyError, TypeError):
+            logging.exception("Daily Papers refresh failed")
+        stop.wait(15 * 60)
+
+
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.parse_args()
+    root = Path(__file__).resolve().parents[1]
+    refresh_daily_feed(root / "library", root / "web/dist", datetime.now(timezone.utc).date())

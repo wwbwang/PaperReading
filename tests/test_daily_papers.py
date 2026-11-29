@@ -1,3 +1,4 @@
+import gzip
 import hashlib
 import json
 import tempfile
@@ -5,10 +6,47 @@ import unittest
 from datetime import date
 from pathlib import Path
 
-from scripts.daily_papers import daily_papers
+from scripts.daily_papers import daily_papers, refresh_daily_feed
 
 
 class DailyPapersTests(unittest.TestCase):
+    def test_refresh_updates_standalone_feed_and_preserves_previous_on_bad_input(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            library, dist = root / "library", root / "dist"
+            source = library / "pr/2027"
+            deployed = dist / "pr/2027"
+            source.mkdir(parents=True)
+            deployed.mkdir(parents=True)
+            paper_file = source / "papers.jsonl"
+            paper_file.write_text('{"id":"one","publication_date":[2026,11,30]}\n')
+            build = deployed / "data-app-build.json"
+            build.write_text('{"snapshot":{"path":"snapshot.json"}}')
+            snapshot = deployed / "snapshot.json"
+            snapshot.write_text(json.dumps({"iclr": {"label": "Pattern Recognition"}, "queries": {
+                "papers": {"rows": [{"id": "one", "title": "First", "status": "Published"},
+                                    {"id": "also", "title": "Second", "status": "Published"}]}}}))
+            target = dist / "daily-papers/feed.json"
+            day = date(2026, 11, 29)
+            signature = refresh_daily_feed(library, dist, day)
+            self.assertEqual(json.loads(target.read_bytes())["days"], [])
+            before = target.stat().st_ino
+            self.assertEqual(refresh_daily_feed(library, dist, day, signature), signature)
+            self.assertEqual(target.stat().st_ino, before)
+
+            day = date(2026, 11, 30)
+            signature = refresh_daily_feed(library, dist, day, signature)
+            self.assertEqual(json.loads(target.read_bytes())["days"][0]["papers"][0]["key"], "pr/2027/one")
+            paper_file.write_text(paper_file.read_text() + '{"id":"also","publication_date":[2026,11,29]}\n')
+            signature = refresh_daily_feed(library, dist, day, signature)
+            saved = target.read_bytes()
+            self.assertEqual(len(json.loads(saved)["days"]), 2)
+            self.assertEqual(gzip.decompress(target.with_suffix(".json.gz").read_bytes()), saved)
+            build.write_text("broken")
+            with self.assertRaises(ValueError):
+                refresh_daily_feed(library, dist, day, signature)
+            self.assertEqual(target.read_bytes(), saved)
+
     def test_exact_dates_use_deployed_papers_and_label_crossref_deposits(self):
         today = date(2026, 11, 29)
         papers = [

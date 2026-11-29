@@ -24,7 +24,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 from scripts.paper_venues import VENUES, YEARS
 from scripts.abstract_backfill import OPENALEX_JOURNAL_ABSTRACT, is_author_preprint, openalex_doi_url
-from scripts.daily_papers import daily_papers
+from scripts.daily_papers import refresh_daily_feed
 from scripts.external_abstracts import PUBLICATION_NOTICE_STATUSES
 from scripts.paper_keywords import keyword_search_text
 from scripts.paper_links import valid_forum, verified_links
@@ -654,8 +654,7 @@ def portal():
     publish_asset(WEB / "src/content/shared/copy-text.mjs", author_assets / "copy-text.mjs")
     publish_asset(WEB / "src/content/shared/paper-reading-state.mjs", author_assets / "paper-reading-state.mjs")
     write_json(WEB / "dist/catalog.json", {"title": "PaperReading", "datasets": entries})
-    write_json(WEB / "dist/daily-papers/feed.json",
-               daily_papers(ROOT / "library", datasets, datetime.now(timezone.utc).date()))
+    refresh_daily_feed(ROOT / "library", WEB / "dist", datetime.now(timezone.utc).date())
     build_tracking(WEB / "dist", datasets)
     # Each edition compresses its own build and data. The portal owns only these entries.
     for path in (WEB / "dist").iterdir():

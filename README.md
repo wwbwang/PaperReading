@@ -202,7 +202,7 @@ python scripts/backup_reviews.py restore .runtime/review-backups/public-reviews.
 
 ## Daily Papers
 
-首页的 Daily Papers 按日期浏览最近 90 天的本地论文，并可按来源筛选。在线出版日优先，随后采用明确到日的出版日期或标明为首次登记的 Crossref 记录日期。没有可核实日期的会议稿、出版通知及未来日期不列入。论文操作与待阅读及已读状态共用浏览器存储。每次构建首页时重算，单独更新可运行 `python scripts/build_library.py --portal-only`。[Crossref 日期口径](https://www.crossref.org/documentation/retrieve-metadata/rest-api/rest-api-filters/)
+首页的 Daily Papers 按日期浏览最近 90 天的本地论文，并可按来源筛选。在线出版日优先，随后采用明确到日的出版日期或标明为首次登记的 Crossref 记录日期。没有可核实日期的会议稿、出版通知及未来日期不列入。论文操作与待阅读及已读状态共用浏览器存储。服务启动后每 15 分钟检查一次，UTC 日期或本地快照变化时更新列表。可用 `python -m scripts.daily_papers` 立即刷新。上游论文仍由各届同步命令获取。[Crossref 日期口径](https://www.crossref.org/documentation/retrieve-metadata/rest-api/rest-api-filters/)
 
 ## 数据文件
 
