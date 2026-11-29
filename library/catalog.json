@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T11:14:58.212006+00:00",
+  "generated_at": "2026-11-29T11:48:27.510675+00:00",
   "venues": 24,
   "datasets": [
     {
@@ -253,9 +253,9 @@
       "source_label": "CVF 官方公开论文集",
       "status": "available",
       "message": "已缓存公开记录；字段覆盖见下方统计。",
-      "sha256": "53614c12e238e91e6de312ee884bb82043a65f408ceeeb30e6a008a2a0f3a327",
+      "sha256": "0f9081967237771a71df2cb9786d1e605c3ee86af9020ae81bb34b35ed2ce031",
       "paper_count": 27,
-      "abstract_count": 23,
+      "abstract_count": 25,
       "author_count": 27,
       "keyword_count": 0,
       "scored_count": 0,
@@ -289,7 +289,7 @@
       "external_abstract_count": 0,
       "program_supplement": "library/presentations/aim-2025-papers.jsonl",
       "manifest_path": "library/aim/2025/manifest.json",
-      "manifest_sha256": "c9666d59646fda39a8053cc89f3aafb5d125453be788d8be753e956db23a9092",
+      "manifest_sha256": "af7a12ce7fbf1eb7fcb3e0a209b4a9cf135cb2ddbba3bbd1518af8cbc1e88607",
       "raw_response_count": 24
     },
     {
@@ -4694,7 +4694,7 @@
       "source_label": "CVF 官方公开论文集",
       "status": "available",
       "message": "已缓存公开记录；字段覆盖见下方统计。",
-      "sha256": "112ff9710e15fa5dc5fff74cc4bc745a8648b6017a2d64b725d80a18cd084bad",
+      "sha256": "ed60014311db8a455d62e7cbe5f2134bb575f1ca429d8ff4c9da5d9949dce642",
       "paper_count": 71,
       "abstract_count": 68,
       "author_count": 71,
@@ -4704,7 +4704,7 @@
       "preprint_abstract_count": 1,
       "external_abstract_count": 0,
       "manifest_path": "library/ntire/2025/manifest.json",
-      "manifest_sha256": "b4198e085dba453d95878469159819a62eee007930ce731d9359a1725a1fcecb",
+      "manifest_sha256": "04a9a1b7c52515107b1257582a336e2542b4baec3cc9a78a5229ae75e1b54dc6",
       "raw_response_count": 69
     },
     {
@@ -4720,10 +4720,10 @@
       "source_label": "CVF 官方公开论文集",
       "status": "available",
       "message": "已缓存公开记录；字段覆盖见下方统计。",
-      "sha256": "16666b7f8b2268145af3a6e5f73c505ec1341a40e7ffec03f17f9117756938b5",
+      "sha256": "11ff5c60f0f4b19afd487b9946cc3a37ac6de1349ba3ff14f6a7d970a9b79a6d",
       "paper_count": 113,
       "abstract_count": 108,
-      "author_count": 107,
+      "author_count": 109,
       "keyword_count": 0,
       "scored_count": 0,
       "program_supplement": "library/presentations/ntire-2026-papers.jsonl",
@@ -4731,7 +4731,7 @@
       "preprint_abstract_count": 0,
       "external_abstract_count": 0,
       "manifest_path": "library/ntire/2026/manifest.json",
-      "manifest_sha256": "aa9cee269026736907d3f1614610b17286cce2e2b6d61c6477942f90cce18250",
+      "manifest_sha256": "2ea808ffb172b93d33570d272dfa24b6f655c1b67509fc1126db5e5347bd5ce8",
       "raw_response_count": 107
     },
     {

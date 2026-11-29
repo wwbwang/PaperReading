@@ -125,5 +125,34 @@
     "authors": ["Wei Zhou", "Hongyu Huang"],
     "verification_urls": ["https://arxiv.org/html/2605.05510v1"],
     "verification_note": "挑战组委会报告的参考文献 [85] 与海报题名相同，附录 A 的 YuFans 队伍名单列出两位作者全名。"
+  },
+  "ntire-2026-poster-268-2": {
+    "schedule_url": "https://cvlai.net/ntire/2026/#schedule:~:text=%23%20268-2%3A",
+    "publisher_url": "https://cvlai.net/ntire/2026/#schedule:~:text=%23%20268-2%3A",
+    "pdf_url": "",
+    "authors": [
+      "Wei Zhou",
+      "Linfeng Li",
+      "Hongyu Huang"
+    ],
+    "verification_urls": [
+      "https://arxiv.org/html/2604.10532#S4.SS4",
+      "https://arxiv.org/html/2604.10532#A1.SSx4"
+    ],
+    "verification_note": "官方日程题名对应赛报的 YuFans 方案。赛报第 4.4 节同时写明一步扩散和测试时 IQA 优化，附录 A 列出完整队员名单。"
+  },
+  "ntire-2026-poster-203-2": {
+    "schedule_url": "https://cvlai.net/ntire/2026/#schedule:~:text=%23%20203-2%3A",
+    "publisher_url": "https://cvlai.net/ntire/2026/#schedule:~:text=%23%20203-2%3A",
+    "pdf_url": "",
+    "authors": [
+      "Yan Wang",
+      "Jingtao Du"
+    ],
+    "verification_urls": [
+      "https://openaccess.thecvf.com/content/CVPR2026W/NTIRE/papers/Zhong_NTIRE_2026_Challenge_Report_on_Anomaly_Detection_of_Face_Enhancement_CVPRW_2026_paper.pdf#page=6",
+      "https://openaccess.thecvf.com/content/CVPR2026W/NTIRE/papers/Zhong_NTIRE_2026_Challenge_Report_on_Anomaly_Detection_of_Face_Enhancement_CVPRW_2026_paper.pdf#page=8"
+    ],
+    "verification_note": "组委会赛报第 3.4 节把 PairRPN-Judge 对应至 jinfengxiyulou 队，附录 A 列明两位队员。"
   }
 }

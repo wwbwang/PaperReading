@@ -1,0 +1,25 @@
+{
+  "ntire-2025-oral-1445": {
+    "schedule_url": "https://cvlai.net/ntire/2025/#:~:text=SPAN-F%3A%20An%20Enhanced%20Swift%20Parameter-free%20Attention%20Network%20for%20Efficient%20Super-Resolution",
+    "publisher_url": "https://cvlai.net/ntire/2025/#:~:text=SPAN-F%3A%20An%20Enhanced%20Swift%20Parameter-free%20Attention%20Network%20for%20Efficient%20Super-Resolution",
+    "pdf_url": "",
+    "authors": [
+      "Hongyuan Yu",
+      "Pufan Xu",
+      "Cheng Wan",
+      "Zhijuan Huang",
+      "Peng Guo",
+      "Shuyuan Cui",
+      "Chenjun Li",
+      "Xuehai Hu",
+      "Pan Pan",
+      "Xin Zhang",
+      "Heng Zhang"
+    ],
+    "verification_urls": [
+      "https://cvlai.net/ntire/2025/#schedule",
+      "https://arxiv.org/html/2504.10686#A1.SSx3"
+    ],
+    "verification_note": "NTIRE 正式日程与组委会赛报附录的 XiaomiMM 名单均列 Pan Pan。"
+  }
+}
