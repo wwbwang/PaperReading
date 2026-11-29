@@ -15,6 +15,8 @@ ARTICLE_PATHS = {
     "openresearch.surrey.ac.uk": re.compile(r"/esploro/outputs/journalArticle/[A-Za-z0-9-]+/[0-9]+/?"),
     "orca.cardiff.ac.uk": re.compile(r"/id/eprint/[0-9]+/?"),
     "researchconnect.suny.edu": re.compile(r"/en/publications/[a-z0-9-]+/?"),
+    "researchconnect.stonybrook.edu": re.compile(r"/en/publications/[a-z0-9-]+/?"),
+    "www.cs.uic.edu": re.compile(r"/~[a-zA-Z0-9_-]+/files/[a-zA-Z0-9_.-]+\.pdf"),
     "pure.seoultech.ac.kr": re.compile(r"/en/publications/[a-z0-9-]+/?"),
     "www.scilit.com": re.compile(r"/publications/[a-f0-9]{32}/?"),
 }

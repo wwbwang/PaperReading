@@ -75,6 +75,8 @@ class ExternalAbstractTests(unittest.TestCase):
             "https://openresearch.surrey.ac.uk/esploro/outputs/journalArticle/Source-Free-Low-Light/991165767502346",
             "https://orca.cardiff.ac.uk/id/eprint/186087/",
             "https://researchconnect.suny.edu/en/publications/mogenvd-a-motion-centered-quality-assessment-benchmark-for-text-t/",
+            "https://researchconnect.stonybrook.edu/en/publications/a-novel-6dof-pose-estimation-method-using-transformer-fusion/",
+            "https://www.cs.uic.edu/~tangw/files/2025_PR_ZhimingZou.pdf",
             "https://pure.seoultech.ac.kr/en/publications/proactive-communication-computing-and-caching-p3c-a-novel-method-/",
             "https://www.scilit.com/publications/7d91bb84c5b6a32dc7574ec2fde3ece9",
         ):
@@ -89,6 +91,8 @@ class ExternalAbstractTests(unittest.TestCase):
             "https://openresearch.surrey.ac.uk/esploro/outputs/dataset/Example/991165767502346",
             "https://orca.cardiff.ac.uk/id/eprint/186087/1/FaceEditor_PR2026.pdf",
             "https://researchconnect.suny.edu/en/persons/example/",
+            "https://researchconnect.stonybrook.edu/en/persons/example/",
+            "https://www.cs.uic.edu/~tangw/files/../2025_PR_ZhimingZou.pdf",
             "https://pure.seoultech.ac.kr/en/persons/example/",
             "https://www.scilit.com/publications/example/",
             "https://www.scilit.com/scholars/019f26b69857723ba2c36cb46cf68a18",
