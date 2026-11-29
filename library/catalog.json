@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T09:11:09.417791+00:00",
+  "generated_at": "2026-11-29T09:35:06.813297+00:00",
   "venues": 24,
   "datasets": [
     {
@@ -4774,11 +4774,11 @@
       "status": "available",
       "message": "已缓存公开记录；字段覆盖见下方统计。",
       "abstract_supplement": "library/abstracts/pr-2025.jsonl",
-      "sha256": "4aabf07c7ccf70aa9b22424ff1d7daa0d0b30f4b5be285970ab450647544a3eb",
+      "sha256": "ee45174949d892a5e7ecd689fdbe3b74d8edad0ae6eacdb0c558d1b7c3a83625",
       "paper_count": 888,
-      "preprint_abstract_count": 0,
+      "preprint_abstract_count": 1,
       "abstract_count": 297,
-      "external_abstract_count": 590,
+      "external_abstract_count": 589,
       "author_count": 888,
       "keyword_count": 0,
       "scored_count": 0,
@@ -4794,7 +4794,7 @@
         "https://api.openalex.org/works?filter=primary_location.source.issn%3A0031-3203%2Cpublication_year%3A2025&per-page=200&page=8&select=doi%2Cabstract_inverted_index%2Cprimary_location"
       ],
       "manifest_path": "library/pr/2025/manifest.json",
-      "manifest_sha256": "b0a2a6b9b7323e9b55b4a4f2bfe0d5781e15625ffaf1131194e928e920ac5cb6",
+      "manifest_sha256": "28910f39333444cb98e80c11e975cc8bb7240c73ae26f799001a520a572c2793",
       "raw_response_count": 9
     },
     {
@@ -4861,11 +4861,11 @@
       "message": "已缓存公开记录；字段覆盖见下方统计。",
       "publication_supplement": "library/publications/pr-2027.jsonl",
       "abstract_supplement": "library/abstracts/pr-2027.jsonl",
-      "sha256": "b8e61600d568c96ddd46087ff641830de01085e7f0bf2fcf43202dd660f3a28b",
+      "sha256": "1fad30c297fa1c6ead05be2c7caa905fd654a55e50e2c1cf55bee978116b3e76",
       "paper_count": 672,
-      "preprint_abstract_count": 2,
+      "preprint_abstract_count": 4,
       "abstract_count": 172,
-      "external_abstract_count": 494,
+      "external_abstract_count": 492,
       "author_count": 672,
       "keyword_count": 0,
       "scored_count": 0,
@@ -4874,7 +4874,7 @@
         "https://api.openalex.org/works?filter=primary_location.source.issn%3A0031-3203%2Cpublication_year%3A2027&per-page=200&page=1&select=doi%2Cabstract_inverted_index%2Cprimary_location"
       ],
       "manifest_path": "library/pr/2027/manifest.json",
-      "manifest_sha256": "2632cd5401a707191e2984d6eb6e86f5d0d440fb5cb16f4459b4bfa81d210496",
+      "manifest_sha256": "f808ca9cd34c97dd09c48b33b7ef59831e83492039240e766b59f2f6b599cf09",
       "raw_response_count": 2
     },
     {

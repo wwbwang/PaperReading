@@ -306,6 +306,8 @@ Pattern Recognition 2026 另从英国开放大学的开放元数据补入 1 条�
 
 Pattern Recognition 2026 从智利安第斯大学机构库补入 1 篇摘要，已核对出版 DOI 和题名。2026、2027 年分别补入 15 篇和 1 篇作者预印本摘要。遇到版本题名或署名变化时，逐篇核对出版记录、共同作者和两版共同的方法或项目。网页单独标注预印本来源，作者仍取正式出版记录。核对依据见 `library/raw/pr-linked-version-audit.jsonl`。[安第斯大学机构库](https://investigadores.uandes.cl/en/publications/sparse-feature-selection-via-lsubpsub-quasi-norm-second-order-con/) · [arXiv API](https://info.arxiv.org/help/api/index.html)
 
+11 月 29 日复查 Pattern Recognition 三年的缺摘要 DOI。OpenAlex 和 OpenAIRE 未补入新文本。另核对 3 篇 arXiv 作者稿并单独展示摘要，正式署名继续采用出版记录。2025 年两篇论文补充作者公开 PDF 或大学机构摘要入口。逐篇核验见本地 `library/raw/pr-linked-version-audit.jsonl`。[DMIO 作者稿](https://arxiv.org/abs/2404.09051v1) · [标签分布学习作者版本说明](https://chuyi.org/) · [UIC 作者公开 PDF](https://www.cs.uic.edu/~tangw/files/2025_PR_ZhimingZou.pdf) · [石溪大学机构存档](https://researchconnect.stonybrook.edu/en/publications/a-novel-6dof-pose-estimation-method-using-transformer-fusion/)
+
 Pattern Recognition 的已核实记录在论文详情和单篇阅读页提供独立的 arXiv 入口。候选先由 OpenAlex 的出版 DOI 和题名关联，再用固定的 arXiv 元数据核对版本。arXiv 未登记出版 DOI 时要求题名与完整作者名单均匹配。出版方的开放 PDF 另按 Crossref 登记的文章编号核对。逐篇链接记录在 `library/paper-links/pr-*.json`，原始 OpenAlex 响应位于 `library/raw/pr-openalex/`。[arXiv 元数据版本 313](https://www.kaggle.com/datasets/Cornell-University/arxiv/versions/313)
 
 IJCV 的更正通知、客座社论和编者按，以及 TPAMI 的社论，依据出版方记录显示各自的类型。详情页会注明出版页面未列摘要的记录。用 `python scripts/verify_ijcv_notices.py` 可离线复核 IJCV 的原始页面、DOI 和条目类型。
