@@ -12,6 +12,7 @@
 
 ## 验证与交付
 
+- 网页视觉验收默认只检查桌面端；用户明确要求时再检查手机端。
 - 修改浏览器服务后运行 `python -m unittest discover -s tests -p 'test_browser_viewer.py' -v`，覆盖私有入口、路径隔离、同源检查和 HTTP/WebSocket 双向转发。
 - 修改 `scripts/serve_paperreading.py` 后重启现有 PaperReading 服务并验证首页、两个年份和浏览器入口。保留网站当前端口。
 - 最终回复说明实际验证范围，按用户要求以 `本次修改` 文件增删报告结束。

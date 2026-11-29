@@ -4,116 +4,182 @@
 
 Git 保存应用源码、测试、数据来源记录和校验报告。原始下载、论文 CSV/JSONL、审稿 CSV、构建产物及运行缓存保留在本地，不纳入提交。新检出目录需先按下文同步两个年份的数据，再构建网站；历史快照的来源 URL 和 SHA-256 记录在各年份的 `raw/papercopilot_source.json` 中。
 
-论文库监听 `0.0.0.0:8000`，按会议和年份进入，当前提供 **ICLR 2026、2027**。
+论文库监听 `0.0.0.0:8000`，按会议和年份进入，收录范围为 2025–2027 年的会议、Workshop 与期刊。下表为 ICLR 两个年份的快捷入口。
 
 | 页面 | 地址 | 论文数 | 原始评分尺度 |
 | --- | --- | ---: | --- |
 | 入口首页 | [PaperReading](http://localhost:8000/) | — | — |
 | ICLR 2026 | [进入 2026](http://localhost:8000/iclr/2026/) | 19,814 | 0–10 |
-| ICLR 2027 | [进入 2027](http://localhost:8000/iclr/2027/) | 42,790 | 1–4 |
+| ICLR 2027 | [进入 2027](http://localhost:8000/iclr/2027/) | 42,789 | 1–4 |
 
-远程环境转发 8000 端口。两个年份都有标题/摘要搜索、关键词展示与模糊查询、状态筛选、评分分布、分页、摘要和审稿评分；页面顶部可切换年份或返回首页。NeurIPS、CVPR、ICML 在首页标为待收录。
+远程环境转发 8000 端口。年份页提供标题、关键词、摘要和作者搜索，以及录取状态和官方展示类别筛选。有公开评分的年份也提供平均分分布。首页可按简称查找来源，例如输入 NIPS 可进入 NeurIPS。
 
 ## 加载优化
 
-旧版必须先下载约 97 MB 的完整 2027 数据（gzip 后 28.07 MB），包括所有摘要与详细评分，才能显示页面。现在分成三个部分：
+旧版必须先下载约 97 MB 的完整 2027 数据（gzip 后 28.07 MB），包括所有摘要与详细评分，才能显示页面。当前按页面和所需字段加载数据。
 
-- 首页是独立静态 HTML/CSS，合计约 3 KB 压缩内容，不请求论文数据。
-- 年份页面先加载所有论文的标题、状态、评分与均分，保留完整分布和列表；2027 数据压缩后约 2.14 MB，2026 约 0.98 MB。
-- 关键词标签按当前页批量读取（最多 25 篇），不把全部关键词塞进首屏，也不为展示标签下载摘要。
-- 展开论文时才加载对应详情分片，每个年份按 ID 哈希分成 256 片，同一页面共享请求，并仅缓存最近 16 片。全文摘要及详细评分保留完整。
+- 首页使用独立静态 HTML/CSS，打开时只加载来源目录。
+- 年份页加载全年标题和评分以计算分布。待阅读、作者页和旧书签里的单篇链接（例如 `/iclr/2027/?paper=Jn7WiQ9LtS`）直接从阅读索引取一篇论文。返回年份页时再加载全年数据。
+- 摘要和关键词按当前页批量读取，每次最多 25 篇。论文条目直接显示完整摘要。同一版快照下返回完整结果的请求可在浏览器缓存一小时。
+- 展开论文时，网站通过 `/api/paper-detail` 从该届本地阅读索引按篇读取完整详情，包括全文摘要及详细评分。
+- 页面实际出现公式时才加载 KaTeX，浏览器只请求公式用到的字体。年份仪表盘和单篇阅读页共用同源资源。
 
 标题与摘要搜索使用本地 SQLite，只返回匹配 ID，不向 OpenReview 发请求，不下载全部摘要；查询参数绑定，保持字面子串匹配。搜索、详情均显示加载或失败状态并支持重试；中止过期搜索，避免快速输入混入旧结果。全文搜索需要本项目的 Python 服务，不能用普通静态服务替代。
 
-HTML/CSS 使用 ETag 重新验证，带内容哈希的评分快照和详情分片使用一年 immutable 缓存；详情版本同时包含论文快照、原始镜像和网页数据格式版本，避免新增作者字段后继续命中旧缓存；所有公开 JSON/HTML/CSS 提供 gzip。SQLite 搜索文件禁止直接通过 HTTP 下载。
+至少收录 5,000 篇论文的快照会生成三字符搜索索引，先缩小候选范围，再逐条验证原有匹配条件。短词或缺少索引的快照继续使用原有查询。
+
+构建时生成整届主题排名和逐篇主题索引。首次筛选词云、翻看排名或搜索多选主题时，服务直接使用对应快照的主题索引。旧快照缺少索引时仍可现场计算。
+
+HTML 和 CSS 使用 ETag 重新验证。带内容哈希的评分快照和详情分片使用一年 immutable 缓存。详情版本包含论文快照、原始镜像和网页数据格式版本，字段变更后浏览器会获取新版本。公开的 JSON、HTML 和 CSS 提供 gzip。构建时也为较大的年份页面和论文索引生成 Brotli，服务按浏览器支持的编码选择预压缩文件。SQLite 搜索文件禁止直接通过 HTTP 下载。
 
 ## 标题、Keywords 与摘要模糊查询
 
 “对应论文”上方新增 **搜索当前筛选结果**：在当前年份、顶部标题/摘要查询、Keywords、作者、状态和均分共同选中的全部论文中，进一步搜索标题或摘要，覆盖所有分页。结果内搜索仅更新列表、匹配数量及分页，保留当前分布与统计以便比较；修改筛选设置后，搜索词继续作用于新的范围。“清除结果内搜索”仅清空该搜索，“重置筛选”清空所有条件。输入后立即标记为查询中并隐藏旧结果，等待 200 ms 再发起本地索引查询，过期请求会被取消；支持失败重试，不批量下载摘要。搜索失败显示范围不可用，响应结构异常显示错误，不作为零篇结果。
 
-列表标题下和展开详情中展示作者原始关键词，点击任意标签即可筛选。**论文模糊查询** 默认“全部（标题 + Keywords + 摘要）”，也可选择“标题 + Keywords”或任一单字段。支持部分词匹配，例如 `diff` 匹配 `diffusion`；忽略大小写、全角/半角差异，连字符和下划线视作分隔符。多个词按 AND 匹配，词序不限，可出现在所选范围的不同字段中，不提供拼写纠错或语义扩展。左侧“搜索论文”仍按标题/摘要中的连续文字匹配，页面会说明两者差别。
+列表标题下和展开详情中展示作者原始关键词，点击任意标签即可筛选。**论文模糊查询** 默认“全部（标题 + Keywords + 摘要）”，也可选择“标题 + Keywords”或任一单字段。支持部分词匹配，例如 `diff` 匹配 `diffusion`；忽略大小写、全角/半角差异，连字符和下划线视作分隔符。多个词按 AND 匹配，词序不限，可出现在所选范围的不同字段中，支持针对图像、视频复原的可选子方向扩展。例如输入 `video restoration` 后勾选「包含子方向」，可同时检索视频超分辨率、去噪、去模糊等论文。开启扩展后，Video Restoration、视频修复和视频复原使用相同的匹配规则。通过子方向命中的论文会标明具体方向；查询仍遵循当前字段范围与其他筛选。左侧“搜索论文”仍按标题/摘要中的连续文字匹配，页面会说明两者差别。
 
-该模糊查询可与标题/摘要搜索、投稿状态、均分选择及结果内搜索组合；切换查询范围自动重新查询并回到第一页，重置筛选恢复“全部”。点击关键词标签会把词填入模糊查询框，沿用当前查询范围。关键词取自两个年份已固定版本的 Paper Copilot 原始镜像，按 forum ID 关联，构建前核验 SHA-256；保留作者拼写，不从摘要推断关键词。目前 62,604 篇主会记录均有关键词。原始论文导出不改写，关键词在网站构建时加入本地索引。
+该模糊查询可与标题/摘要搜索、投稿状态、均分选择及结果内搜索组合；切换查询范围自动重新查询并回到第一页，重置筛选恢复“全部”。点击关键词标签会把词填入模糊查询框，沿用当前查询范围。关键词取自两个年份已固定版本的 Paper Copilot 原始镜像，按 forum ID 关联，构建前核验 SHA-256；保留作者拼写，不从摘要推断关键词。62,603 篇主会记录的镜像 Keywords 字段均非空，其中 ICLR 2027 有 3 篇经词云规则清理后改用标题和摘要提取主题。原始关键词在网站构建时加入本地索引。
 
 `/api/keywords` 每次最多读取 25 篇；`/api/search` 的 `keyword_scope` 支持 `all`、`both`、`keywords`、`title`、`abstract`。网页显式发送 `all` 作为默认值；接口省略范围时保留旧版 `both` 行为。三个文本字段均预先归一化，不请求外部服务、不增加首屏载荷。当前 2027 快照中 `Video Restoration` 在 `both` 下为 17 篇，在 `all` 下为 42 篇；这些是文字匹配数量，不代表主题相关性判断。
 
 ## 主题词云
 
-两个年份均提供词云，基于当前论文结果的全部分页统计作者 Keywords，跟随搜索、作者、状态、均分和结果内搜索更新。每个完整主题在每篇论文中只计一次，字号随包含该主题的论文数增大；颜色仅用于区分，不表示额外权重。鼠标悬停或键盘聚焦可查看篇数与占当前结果的比例。桌面最多展示 60 个高频主题，窄屏最多展示 30 个，实际展示数量及缺失关键词的论文数会明确标注。
+词云统计当前筛选的全部论文。优先使用作者 Keywords，缺失时从标题提出英文候选短语，再在标题和摘要中匹配。每个主题在每篇论文中只计一次，字号随篇数增大。鼠标悬停或键盘聚焦可查看篇数与占比。
 
-点击词语会增加一个独立主题条件，多个主题取交集，并保留原有搜索与评分设置；可点击主题标签移除、清除所有主题或重置全部筛选，最多同时选择 12 个主题。按完整 Keywords 匹配，合并大小写、空格和连字符差异，保留 `C++`、`C#` 等有意义的符号；不自动合并同义词，也不从摘要推断主题。统计为当前快照中的关键词篇频，不代表论文质量或未收录论文的整体趋势。
+「按占比排名」可分页浏览全部主题，按包含该主题的论文占当前筛选结果的比例从高到低排序。词云上方显示当前计算占比的论文数，使用提取主题时也会显示作者关键词及标题和摘要分别覆盖的篇数。
 
-词云由 `/api/wordcloud` 对当前快照中明确选中的论文 ID 聚合，限制年份、快照和论文范围；服务缓存只读主题索引，不下载新数据。词云独立异步加载，排序和翻页不会重新统计；请求失败可重试，移动端重新排布并防止文字重叠。
+点击词语会增加一个主题条件，最多同时选择 12 个。「主题同时包含」要求命中全部所选主题，「主题可以包含」要求命中至少一个，切换偏好在浏览器中跨年份保存。可点击标签移除主题，或重置全部筛选。词云和主题筛选使用同一份索引，自动提取的主题用于这两项功能。论文详情和 Keywords 搜索使用作者提供的关键词。
+
+词云通过 `/api/wordcloud` 异步加载。整届查询直接读取构建时生成的快照排名。筛选后，浏览器发送较短的一组论文 ID，可以是命中的论文，也可以是排除的论文。本地主题索引按实际命中的论文计算词云和占比排名。请求失败可重试。
 
 ## 作者搜索
 
 顶部 **作者搜索** 支持姓名部分匹配，忽略大小写、全角/半角及分隔符；多个词按 AND 匹配、顺序不限，并且必须命中同一位作者，避免把不同合作者的姓与名拼成误匹配。作者条件与标题/摘要、Keywords、投稿状态、均分和结果内搜索取交集，同时更新相应统计、分布和列表；修改作者后回到第一页，“重置筛选”清除作者条件。展开论文可查看原始作者姓名。
 
-作者仅使用会议公开名单；镜像名单按 forum ID 关联并核验 SHA-256，不从预印本或论文题目推断身份。ICLR 2026 有 19,813 / 19,814 篇提供作者。ICLR 2027 的 42,790 篇记录均缺失会议作者，页面明确显示“作者尚未公开（双盲审稿中）”并链接[官方政策](https://blog.iclr.cc/2026/09/02/submission-policies-for-iclr-2027/)；作者身份在审稿结束后公开，更新后的数据包含名单时输入框会自动启用。
+作者仅使用会议公开名单；镜像名单按 forum ID 关联并核验 SHA-256，不从预印本或论文题目推断身份。ICLR 2026 有 19,813 / 19,814 篇提供作者。ICLR 2027 的 42,789 篇记录均缺失会议作者，页面明确显示“作者尚未公开（双盲审稿中）”并链接[官方政策](https://blog.iclr.cc/2026/09/02/submission-policies-for-iclr-2027/)；作者身份在审稿结束后公开，更新后的数据包含名单时输入框会自动启用。
 
 `/api/search` 可附加 `authors` 参数，所有词在同一作者的归一化姓名中匹配。当前年份完全缺少作者数据时返回 HTTP 422 和明确提示，不伪装成零条搜索结果。作者索引保存在本地 SQLite 独立表中，姓名只随展开详情加载，不增加首屏论文数据体积。
 
 采集器保留官方公开的 `authors` 字段，以及镜像中的会议作者字段；官方字段或论文本身限制读者时不导出姓名，`Anonymous`、`Anonymous Authors` 等占位值不进入搜索索引。作者列表随 JSONL 和 CSV 导出，未来更新后构建即可启用搜索。网站数据结构变更会更新独立缓存版本，旧页面和新数据不会混用；构建仅重新压缩新增或更新的静态文件。
 
-## 审稿评价正文
+作者解析会保留姓名里的撇号、引号和重音，分号可以区分作者，HTML 转义中的分号随对应字符解析。NeurIPS 2025 和 2026 的历史转义问题已按原始名单修复。
 
-评分表在匿名审稿人名字前提供折叠箭头：点击箭头或名字才请求该论文的公开评审，按匿名审稿人代号匹配，在该评分行下方跨列显示概述、优点、不足、问题等原文，再次点击同一名字收起。不设置单独的“具体评价”列或“收起评价”按钮。只提取公开 `Official_Review`，作者回复、公众评论和 meta-review 不会混入；网页按纯文本展示原文，不执行其中的 HTML。正文采集时间单独标注，不覆盖原有评分快照。
+NeurIPS 2026 官方日程使用个人资料中的姓名。94 篇论文的姓名或署名顺序已用作者公开的同题会议版本或日程所列项目的会议引用复核。网站采用经核对的姓名和顺序，逐篇依据保存在 `library/paper-links/neurips-2026.json`。[NeurIPS 官方说明](https://neurips.cc/Conferences/2026/PosterInstructions)
 
-获取正文后，若官方比评分快照新增了审稿人，表格会追加对应的评价折叠行，并提示该行不在原评分快照中；评分显示“—”，不将新正文的实时分数混入原快照统计。
+## 公开审稿正文
 
-**已于 2026-11-15 通过当前持久浏览器取得真实公开评价正文。** 用户登录后，已通过网页核对两个年份的 5 篇论文、16 条评价：ICLR 2027 的 `U1ObEVC4A7`、`001PJNwZiT`、`002z9w7Cev`、`004w3yx1Yp`（各 3 条），以及 ICLR 2026 的 `00HNN8O7Ni`（4 条）。匿名代号与网站评分快照对应，展开正文逐段与官方原始 notes 一致；其中 `004w3yx1Yp` 从网页首次点击触发获取，验证了未缓存论文的完整路径。正文按需获取，不代表已下载所有论文的评审。镜像仍只提供评分等元数据；浏览器验证失效时会明确提示重新验证，不生成评价、不把字数当正文。
+在论文详情中点击评分即可展开对应审稿。对于有 OpenReview 记录、原快照缺少评分的论文，点击「查看公开审稿」可以按篇阅读。ICML 2025 和 2026 的原快照缺少评分。站点按公开审稿记录 ID 补入总体推荐分，用于列表、均分和分布图，两届的原始量表分别为 1–5 和 1–6。详情标出归档来源，可按原始审稿链接核对。NeurIPS 2025 主赛道与 Datasets and Benchmarks 采用 1–6 分，Position Paper Track 采用 1–10 分。年份页分别画图和筛选，单篇阅读页标明满分。已有评分沿用原快照，无法对应到具体评分的意见单独列出。
 
-抓取器先请求官方公开接口；HTTP 失败时通过当前 node02 的持久浏览器调用同一接口，不导出或复制登录凭据。浏览器需要验证时，由用户在 `/browser/` 私有入口完成，再点击“重新获取”。HTTP 验证失败的十五分钟冷却不阻止浏览器重试；任何路径遇到 429 均暂停一分钟，不切换路径继续请求。
+2026-11-29（UTC）的本地公开审稿正文统计如下。「已核对」含已有正文和查询时未见公开正文的论文。待核验数量另见[覆盖报告](library/review-coverage/editions.json)。
 
-成功正文写入 `iclr<year>/review_text/<forum-id>.json` 并缓存六小时，公开原始 notes 保存在 `raw/review_text/`。公开可见性在浏览器内和写入缓存前分别检查，私有 notes 及限制读者的字段不导出；分页按接口全部 notes 的数量推进，不按筛选后的评审数推进。更新失败仍可阅读上次成功获取的正文，页面标注旧缓存及原采集时间。也可导入从 OpenReview 获取的公开 notes JSON。
+| 年份 | 本地论文 | 与来源核对的论文 | 有公开正文的论文 | 公开审稿条数 |
+| --- | ---: | ---: | ---: | ---: |
+| ICLR 2025 | 11,672 | 11,672 | 11,520 | 46,748 |
+| ICLR 2026 | 19,814 | 19,814 | 19,474 | 75,859 |
+| ICLR 2027 | 42,789 | 42,789 | 40,800 | 126,389 |
+| ICML 2025 | 3,526 | 3,518 | 3,518 | 13,471 |
+| ICML 2026 | 6,870 | 6,796 | 6,796 | 26,125 |
+| NeurIPS 2025 | 6,326 | 6,228 | 6,228 | 24,992 |
+| NeurIPS 2026 | 9,134 | 7,896 | 7,896 | 24,706 |
 
-批量补齐两个年份的公开正文，使用同一个已登录的持久浏览器：
+ICLR 2026 的 340 条无正文记录为 223 篇初筛拒稿、117 篇撤稿。ICLR 2027 的 1,989 条无正文记录为 1,682 篇初筛拒稿、307 篇撤稿。这些记录在本地快照也无公开评分。
+
+有公开审稿政策的年份页在「数据来源与收录范围」显示已收录正文的论文数、待核验数量、本地统计日期和最新正文缓存日期，受邀期刊展示单列。展开后按已部署的论文快照读取本地审稿库，库有新写入时重新统计。NeurIPS 2025 和 2026 也按赛道展示，每个赛道以该赛道的本地论文数为分母。运行 `python scripts/review_coverage.py --write` 可更新库中的覆盖报告，下一次构建会把它写入离线快照。
+
+`python scripts/review_coverage.py --prepare-index` 为本地审稿库准备每篇论文的状态和正文条数。审稿写入与索引在同一事务内更新。逐篇 JSON 的统计索引保存在本地原始数据目录，服务重启后可复用，旧文件被替换或增删时会自动更新。尚未建立索引的旧库可直接统计正文。
+
+NeurIPS 2025 的收录数含 34 篇受邀期刊展示（JMLR 14 篇、《Annals of Statistics》20 篇），这部分单列，不计入主赛道录取数或会议审稿缺口。[官方海报日程](https://neurips.cc/static/virtual/data/neurips-2025-orals-posters.json)
+
+ICLR 2025 使用 2026-05-08 发布的公开 OpenReview Notes 归档，按 forum ID、投稿邀请、审稿邀请及内容可见性核对。ICML、NeurIPS 2025 采用 PRISM 的公开会议审稿文件，保留原始 note ID。稳定的 OpenReview forum ID 可关联修改过题名的同一篇投稿，详情会显示归档题名。覆盖报告记录来源、归档 SHA-256、未覆盖数量。[ICLR 归档](https://github.com/qhjqhj00/iclr-openreview-reviews/releases/tag/v1.0) · [PRISM 固定版本](https://huggingface.co/datasets/thanhkt/prism-data/tree/24418063b8d614a47e0713fffd4edafc2238adad) · [本地覆盖报告](library/review-coverage/)
+
+ICML 2025 的 73 篇立场论文已按论坛 ID 与正式论文集核对。ICML 2026 使用 11 月 10 日发布的主赛道论坛归档，另从公开原始记录补入 213 篇录取立场论文以及 242 篇选择公开的拒稿。ICML 2026 的 6,870 条记录包括正式论文集中的 6,552 篇、仅见于官方海报日程的 2 篇、公开拒稿 242 篇和受邀期刊展示 74 篇。已出版论文的 PDF 链接已按 PMLR 第 306 卷核对。ICML 2025 剩余 8 条为受邀期刊展示。[ICML 2025 论文集](https://proceedings.mlr.press/v267/) · [ICML 2026 正式论文集](https://proceedings.mlr.press/v306/) · [ICML 2026 主赛道归档](https://huggingface.co/datasets/IlyaGusev/twicetold/blob/ea182f9e6518266b665ee16f9a9da2ba1d8ab41d/raw/icml2026_raw.jsonl) · [公开论坛固定版本](https://huggingface.co/datasets/latkes/ai-research-index-iclr-openreview/tree/4c9e09931a7814d7500630ffd064b74f1c01bcf3/raw)
+
+NeurIPS 2025 新核实了 Datasets and Benchmarks 的 2,328 条审稿、Position 的 286 条审稿，以及另外 4 篇公开主赛道拒稿的 16 条审稿。目前仍缺少 64 篇 Creative AI 论文的审稿正文。Creative AI 的官方征稿说明采用单盲审稿，逐篇意见是否公开仍待核实。该赛道已有 25 篇关联 OpenReview 讨论入口，其中 6 个新入口按参会作者团队的论文列表、作者项目页或 OpenReview 稿件核对。这 6 个论坛和 Creative AI 赛道名称在 ResearchArcade 中均未命中。另补入 6 个作者预印本入口，署名以正式论文集为准。逐篇证据保存在 `library/paper-links/neurips-2025.json`。[NeurIPS 2025 正式论文集](https://proceedings.neurips.cc/paper_files/paper/2025) · [Creative AI 征稿说明](https://neurips.cc/Conferences/2025/CallForCreativeAI) · [Google Research 参会论文](https://research.google/conferences-and-events/google-at-neurips-2025/#creative-ai-track) · [Sony 参会论文](https://www.sony.com/en/SonyInfo/technology/Conference/NeurIPS2025/) · [ResearchArcade](https://huggingface.co/datasets/ulab-ai/ResearchArcade-openreview-reviews/tree/179a53618432789fc26d235fa85cd69a889f5934)
+
+2026-11-28 在 ResearchArcade 公开归档找到了主赛道剩余的 9 条正式审稿。海报 `uih8cWS3JF` 有 4 条，公开拒稿 `FSf9h6t152` 有 5 条。逐条核对会议组、论坛 ID、审稿 note ID、匿名别名、推荐分和置信度。归档中的决定记录不计入审稿。Twice-Told Critiques 的 NeurIPS 文件也命中相同的 9 个审稿 ID，另外抽查了当时已知论坛编号的 19 篇 Creative AI 论文，均未命中。海报论文的同题 workshop 记录仍以独立论坛收录。[ResearchArcade 固定版本](https://huggingface.co/datasets/ulab-ai/ResearchArcade-openreview-reviews/tree/179a53618432789fc26d235fa85cd69a889f5934) · [导入来源和校验值](library/review-coverage/neurips-2025-researcharcade.json) · [Twice-Told 固定版本](https://huggingface.co/datasets/IlyaGusev/twicetold/blob/ea182f9e6518266b665ee16f9a9da2ba1d8ab41d/final/reviews/NeurIPS.parquet)
+
+NeurIPS 2026 本地共收录 9,134 条，其中 24 条属于 Creative AI 独立赛道，另有 2 条评估与数据集赛道的历史记录。11 月 29 日核对的结构化日程按 OpenReview 论坛编号去重后，主赛道有 7,894 篇、Evaluations and Datasets 有 970 篇、Position 有 137 篇，均已收录。另有两篇主赛道论文已在官方单篇海报页核对场次及展位。本地另保留 1 条仅见于镜像的主赛道记录，并单列 88 篇受邀期刊展示和 16 篇 MLRC 复现展示。其中 1 条期刊邀请的场次待核实。[官方结构化日程](https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json)
+
+评估与数据集赛道在 11 月 27 日的官方日程中有 970 篇。另保留两条历史记录：OTel 的 arXiv v2 由作者标注获 Spotlight，曾见于早期日程镜像，新版预印本删去了录取说明且署名有变化；*When the Most Disruptive Messages Are Safe to Prune in Aggregate* 见于 11 月 16 日的 Paper Copilot 镜像，标注为 Poster。两条均未出现在 11 月 27 日的日程，当前录取状态与展示场次待核实。参会机构报告的 971 篇录取与日程快照的差异原因也仍待核实。[OTel 作者版本](https://arxiv.org/abs/2610.07766v2) · [早期日程索引](https://github.com/mohammadi-hadi/neurips/blob/main/data/labels/gone_from_program.json) · [Paper Copilot 固定版本](https://raw.githubusercontent.com/papercopilot/paperlists/54e24b262a44214af4698e569eccab99f4f7ec87/nips/nips2026.json)
+
+Creative AI 2026 收录 Lacuna 公开索引的 23 条记录，另补入官方日程中的 Windchime。已逐篇核对 Passing 和 Windchime 的官方署名、摘要和 Poster 场次，详情提供 arXiv 入口。Windchime 的作者稿注明其为艺术作品，并同时链接官方日程和 OpenReview 论坛。其余记录的官方署名、展示场次和公开审稿仍待核实。[悉尼官方日程](https://neurips.cc/virtual/2026/loc/sydney/events/creative-ai-2026) · [Passing 官方详情](https://neurips.cc/virtual/2026/loc/sydney/160631) · [Windchime 官方详情](https://neurips.cc/virtual/2026/loc/sydney/160685) · [Windchime 作者稿](https://arxiv.org/abs/2611.26759v1) · [OpenReview 官方赛道](https://openreview.net/group?id=NeurIPS.cc%2F2026%2FCreative_AI_Track)
+
+逐篇核对论坛 ID 后，11 月 29 日从结构化日程和单篇海报页合计核实的 7,896 篇主赛道论文均已有审稿正文，共 24,706 条。另有 1 条仅见于镜像的记录 *Policy Regret Minimization in Partially Observable Markov Games*（`1VKGfiEOgk`），仍待核验公开审稿。评估与数据集赛道规定录取论文的审稿公开，本地尚未取得该赛道 970 篇日程论文、2 条历史记录或立场论文赛道 137 篇的正文。11 月 27 日复核 potentialpaper 公开归档，两个赛道各抽查 2 篇，加上该镜像记录，均未找到对应投稿记录。11 月 28 日检查了 Paper Copilot 当前镜像中评估与数据集赛道的 697 条及立场论文赛道的 59 条，评分列均为空。potentialpaper 会议级评分接口当日仅收录主赛道。[Paper Copilot 评估与数据集列表](https://papercopilot.com/paper-list/neurips-paper-list/neurips-2026-paper-list-evaluations-datasets-track/) · [Paper Copilot 立场论文列表](https://papercopilot.com/paper-list/neurips-paper-list/neurips-2026-paper-list-position-track/) · [OpenReview 论坛](https://openreview.net/forum?id=1VKGfiEOgk) · [归档抽查样例](https://potentialpaper.com/api/v1/pages/openreview%3A08X5C49LWf/submissions) · [评估与数据集赛道审稿指南](https://neurips.cc/Conferences/2026/EvaluationsDatasetsReviewerGuidelines) · [各届本地覆盖数](library/review-coverage/editions.json)
+
+NeurIPS 2025 的 Poster 筛选覆盖 5,703 篇，包括官方日程的 5,639 篇和 Creative AI 正式论文集的 64 篇。Creative AI 研究论文按赛道说明采用海报形式，逐篇展位尚未核实。NeurIPS 2026 的 Poster 筛选共覆盖 9,001 篇，其中 8,997 篇来自 11 月 29 日的结构化日程，2 篇来自主赛道单篇海报页，另有 2 条 Creative AI 海报。主赛道单篇页面核对了 [Fed-AGA（S1108）](https://neurips.cc/virtual/2026/poster/155141) 和 [RAM-Net（S4225）](https://neurips.cc/virtual/2026/poster/152777) 的场次与展位。官方日程按论坛 ID 去重，同一篇论文可以同时有 Poster 与 Oral 或 Spotlight 标签。期刊邀请和复现展示单独统计。[2025 官方日程](https://neurips.cc/static/virtual/data/neurips-2025-orals-posters.json) · [2025 Creative AI 赛道说明](https://neurips.cc/Conferences/2025/CallForCreativeAI) · [2025 Creative AI 正式论文集](https://proceedings.neurips.cc/paper_files/paper/2025) · [2026 官方日程](https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json)
+
+下载上述版本中的对应文件后，可重新导入本地。命令会校验发布文件摘要，保留时间较新的缓存结果。
 
 ```sh
+python scripts/import_public_review_archive.py /path/to/iclr.tar.bz2
+python scripts/import_public_review_archive.py --venue icml /path/to/ICML_2025.zip
+python scripts/import_public_review_archive.py --venue neurips /path/to/NeurIPS_2025.zip
+python scripts/import_public_review_archive.py --venue icml --year 2026 /path/to/icml2026_raw.jsonl
+python scripts/sync_icml_2025_program.py
+python scripts/sync_library.py --apply-local --venues icml --years 2025
+python scripts/archive_ratings.py --year 2025
+python scripts/archive_ratings.py --year 2026
+python scripts/archive_ratings.py --venue neurips --year 2025
+for track in icmlpos2025 icml2026 icmlpos2026 neurips2025 neuripsdb2025 neuripspos2025; do
+  python scripts/import_track_reviews.py "$track" "/path/to/raw/$track.jsonl"
+done
+python scripts/sync_library.py --apply-local --venues icml neurips --years 2025 2026
+python scripts/review_coverage.py --write
+```
+
+ICLR 2026、2027 的全量批次于 2026-11-15 从 OpenReview 公开接口采集，每批将公开 notes 和展示记录以事务写入 `iclr<year>/review_text.sqlite3`，逐篇 JSON 缓存继续可读。其他届别新增的缓存位于 `library/<venue>/<year>/raw/public_reviews/`。浏览论文时只加载评分；展开审稿后优先读取本地正文。已有正文立即可读。记录超过 7 天时，网站在后台通过官方公开接口检查更新，每次只更新一篇，同篇一小时内最多自动检查一次。空结果有效期为 24 小时，过期后再次展开会重新查询。点击「重新获取公开审稿」可立即检查更新。刷新失败时旧正文、原时间及来源仍可见。
+
+逐篇接口支持 ICLR、ICML、NeurIPS 中具有可核对 OpenReview 论坛的论文。遇到官方限流会暂停请求。浏览器返回验证要求后，所有届别的自动请求暂停 15 分钟，本地已存评审继续可读。用户完成验证后可点击「重新获取公开审稿」主动重试。ACCV 2026 的官方指南要求审稿流程保密，尚未核实会后由会议统一公开审稿正文。[ACCV 2026 作者指南](https://accv2026.org/submissions/author-guidelines/)
+
+```sh
+python scripts/review_text.py --venue icml --year 2025 --paper-id wQvR1LHboD --refresh
+python scripts/review_text.py --year 2027 --paper-id U1ObEVC4A7 --input /path/to/public-notes.json
 python scripts/sync_review_text.py --year 2027 2026 --page-size 250
 python scripts/sync_review_text.py --year 2027 2026 --status
+python scripts/sync_review_text.py --venue neurips --year 2026 --page-size 100 --delay 2
+python scripts/sync_review_text.py --venue icml --year 2026 --track Position_Paper_Track
 ```
 
-同步按官方投稿邀请分页，并通过 `details=directReplies` 获取公开 `Official_Review`；每批事务写入 `iclr<year>/review_text.sqlite3`，其中 `reviews` 表保留可展示结果和公开原始 notes。网页直接读取这份缓存，继续支持逐篇获取。数据库和逐篇 JSON 都保留在本地，不纳入 Git；缓存命中不等待其他论文的网络请求，缓存新旧和六小时有效期均按实际采集时间判断，避免共享磁盘时钟偏差的影响。
+批量同步按会议和 track 使用官方投稿分页，只处理公开论文的公开审稿。ICLR 的既有进度保存在 `.runtime/review-sync/<year>.json`，其他进度按会议、年份和 track 单独保存。`--max-pages N` 可分批暂停，重复执行会从上次完成的分页继续。`--refresh` 开始新一轮同步。官方限流、验证和登录失效都会记录为采集失败，供恢复后续传。
 
-进度保存在 `.runtime/review-sync/<year>.json`，公开分页记录和最终覆盖核对保存在 `iclr<year>/raw/review_sync/`。重复运行同一命令会从已提交的进度继续；`--max-pages N` 可分批暂停，`--refresh` 开始新一轮同步。遇到限流、验证或登录失效时停止并记录原因，不将失败当成“没有审稿意见”；恢复后重新运行即可续传。完成状态要求投稿 ID 无重复、官方总数稳定，并与本地论文名单完整核对；已抓取但没有公开正文的论文和未覆盖的论文分别计数。此覆盖核对针对正文采集，不会改写原有评分快照。
+NeurIPS 2026 主会已补入 7,896 篇论文的 24,706 条评分。`--scores-only` 从会议级接口批量补入评分，按 OpenReview 论文和审稿 ID 核对。已导入的评分与归档逐项一致时，补齐该条的原始审稿链接及 CC BY 4.0 授权。正文逐篇加载。网站上展开的审稿保存在本地，可供后续批量同步复用。安装 `requests` 时批量正文采集复用 HTTPS 连接。逐篇查询和批量脚本共用请求间隔，并遵循归档返回的限流时间。单篇网络重试用尽后继续处理后续论文，连续三篇遇到网络故障时暂停。正文批量同步每 25 篇保存一次。评分分布使用重新构建后的本地评分快照。[NeurIPS 2026 公开评审归档](https://potentialpaper.com/v/neurips/2026)
 
-2026-11-15 已完成两个年份的全量正文采集，官方投稿 ID 集合与各自本地论文名单完全一致，无缺失、无重复。当前公开正文覆盖如下；没有公开正文的论文保留为空。
-
-| 年份 | 核对投稿数 | 有公开正文的论文 | 无公开正文的论文 | 评价正文条数 |
-| --- | ---: | ---: | ---: | ---: |
-| ICLR 2026 | 19,814 | 19,474 | 340 | 75,859 |
-| ICLR 2027 | 42,790 | 40,801 | 1,989 | 126,392 |
-
-```bash
-python scripts/review_text.py --year 2027 --paper-id U1ObEVC4A7
-python scripts/review_text.py --year 2027 --paper-id U1ObEVC4A7 --input /path/to/public-notes.json
+```sh
+python scripts/import_neurips_2026_reviews.py --scores-only
+python scripts/import_neurips_2026_reviews.py --limit 100
+python scripts/sync_library.py --apply-local --venues neurips --years 2026
+python scripts/review_coverage.py --write
+python scripts/build_library.py --venues neurips --years 2026
 ```
 
-导入数据仍要求 forum、年份及公开可见标记匹配。服务的 `/api/reviews` 只接受当前年份和快照中存在的论文，不接受任意外部网址。正文与首页数据独立，保持现有首屏加载速度。
+ICASSP 2026 首页展示会务承办方报告的 4,750 篇录取，以及组委会访谈公布的约 11,200 篇常规投稿。详情页另列公开录取名单的 4,589 个编号，其中含期刊展示。[会务承办方会后报告](https://www.youtube.com/watch?v=K2qfb_JVn7w) · [IEEE SPS 组委会访谈](https://signalprocessingsociety.org/our-story/news-updates/2026/06/meet-icassp-2026-organizers-ana-isabel-perez-neira-and-xavier-mestre) · [官方录取名单](https://cmsworkshops.com/ICASSP2026/papers/accepted_papers.php)
+
+ICASSP 2026 按 148 个口头场次和 385 个海报场次核对了 880 条 Oral 与 3,788 个海报展位。两个展位对应同一篇论文的重复出版记录，按论文去重后有 3,787 篇 Poster。其中 4,517 篇关联 IEEE 会议论文集，147 篇确认为期刊论文展示，3 条暂按官方日程收录。逐条核对记录保存在本地 `library/icassp/2026/raw/official-program.jsonl`，展示筛选的论文 ID 保存在 `library/presentations/other.json`。[官方日程](https://cmsworkshops.com/ICASSP2026/technical_program.php) · [期刊论文展示规则](https://2026.ieeeicassp.org/publishing-and-paper-presentation-options/)
+
+ICASSP 2026 本地收录 4,731 条，其中 4,717 条提供站内摘要，另有 11 条标注为作者预印本摘要，1 条可在出版方阅读。其余 2 条目前仅能核实日程中的题名和作者。[出版方摘要](https://www.sciencedirect.com/science/article/abs/pii/S0165168425004517)
 
 ## 当前数据
 
-截至北京时间 **2026-11-15**，已获取 Paper Copilot 公开镜像中的全部 **42,790** 篇主会记录，保存标题、完整英文摘要、OpenReview 页面、PDF 链接以及 **126,389** 条逐审稿人评分。
+已更新至 Paper Copilot **2026-11-29（UTC）**公开镜像的 **42,789** 篇主会记录，保存标题、完整英文摘要、OpenReview 页面、PDF 链接以及 **126,418** 条逐审稿人评分。与 11 月 27 日快照相比，论文名单相同，83 篇的均分有更新，19 篇由审稿中变为撤稿，2 篇变为直接拒稿。
 
 | 项目 | 数量 |
 | --- | ---: |
-| 主会投稿 | 42,790 |
-| 有评分论文 | 40,801 |
+| 主会镜像收录 | 42,789 |
+| 有评分论文 | 40,800 |
 | 无评分论文 | 1,989 |
-| 审稿评分记录 | 126,389 |
+| 审稿评分记录 | 126,418 |
 | 标题或摘要缺失 | 0 |
-| Active · 审稿中 | 37,452 |
-| Withdraw · 撤稿 | 3,627 |
-| Desk Reject · 直接拒稿 | 1,711 |
+| Active · 审稿中 | 33,471 |
+| Withdraw · 撤稿 | 7,112 |
+| Desk Reject · 直接拒稿 | 2,206 |
 
-**ICLR 2027 使用原始 1–4 分尺度，本项目不将其换算成十分制。** 2027 网站按实际出现的 **33 个精确均分**分别画柱，不再按 0.5 分分档。以评分总和/有效评分人数约分作为类别键，所有均分用两位小数标注（如 `2.33`、`2.00`），按数值从小到大等距展示；相同均分跨评分人数合并，显示舍入不会影响计数或筛选。搜索、状态筛选后保留完整均分轴，当前没有论文的均分显示零计数。缺失评分保持 `null`，不作为零分参与平均；无评分论文有独立入口。2026 保留半分区间展示。
+**ICLR 2027 使用原始 1–4 分尺度。** 2027 网站按实际出现的 **34 个精确均分**分别画柱。以评分总和/有效评分人数约分作为类别键，所有均分用两位小数标注（如 `2.33`、`2.00`），按数值从小到大等距展示。相同均分跨评分人数合并，显示舍入不影响计数或筛选。搜索、状态筛选和隐藏已读均保留完整均分轴，当前没有论文的均分显示零计数。缺失评分保持 `null`，不作为零分参与平均，无评分论文有独立入口。2026 也按该届原始评分尺度展示精确均分。
 
 目前仍在审稿讨论阶段，`Active` 不是录用决定，评分可能更新。评分表保留 Rating、Confidence、Soundness、Presentation 和 **Informativeness**；2027 快照没有提供 Contribution，不显示虚构的数值。
 
-**覆盖范围：论文元数据和评分仍使用固定版本的第三方公开镜像。** 2026-11-15 已通过 OpenReview 官方主会投稿邀请分页核对 42,790 个公开投稿 ID，集合与本地名单完全一致；结果保存在 `iclr2027/raw/review_sync/coverage.json`。审稿正文另从官方公开记录补齐，不能将这次 ID 核对解释为标题、摘要、作者及实时分数都已逐字段重新采集。`iclr2027/raw/last_error.json` 保留此前 HTTP 403/429 失败的历史记录。
+2026-11-15 曾按 OpenReview 官方主会投稿邀请分页核对 42,790 个公开投稿 ID，与当天的镜像名单一致。结果保存在 `iclr2027/raw/review_sync/coverage.json`。11 月 29 日镜像的名单与 11 月 27 日一致，42,789 个论坛 ID 均在此前名单内，恰少 1 条。该条记录当前无法通过官方接口核验，差异原因和官方总投稿数仍待确认。网站在「数据来源与收录范围」并列标注两次计数，审稿覆盖数按当前论文名单计算。审稿详情请求同时核对页面版本和当前论文名单。`iclr2027/raw/last_error.json` 保留此前 HTTP 403/429 失败的历史记录。
 
-来源固定到 [Paper Copilot 提交 2a56c85](https://github.com/papercopilot/paperlists/commit/2a56c85a36140b68be4510bc504d169d29a16b05)，提交时间 `2026-11-15T00:15:56Z`。已校验此固定提交的 Git LFS SHA-256 与文件大小；镜像实际采集时间未知。评分可能是该镜像采集时的快照值，不是逐轮评分历史。参见 [ICLR 2027 官方审稿指南](https://iclr.cc/Conferences/2027/ReviewerGuidelines)。
+来源固定到 [Paper Copilot 提交 f63a91c](https://github.com/papercopilot/paperlists/commit/f63a91cb91382d19c7bdf6dd5779ea93c9d10349)，提交时间 `2026-11-29T00:18:59Z`。已核对 Git LFS SHA-256、文件大小及逐篇导出的评分。镜像实际采集时间未知。参见 [ICLR 2027 官方审稿指南](https://iclr.cc/Conferences/2027/ReviewerGuidelines)。
 
 ## 数据文件
 
@@ -124,7 +190,7 @@ python scripts/review_text.py --year 2027 --paper-id U1ObEVC4A7 --input /path/to
 | `iclr2027/reviews.csv` | 每行一位匿名审稿人的分值，通过 `paper_id` 关联论文 |
 | `iclr2027/manifest.json` | 年份、尺度、来源、数量、缺失情况及文件校验和 |
 | `iclr2027/validation.json` | 原始镜像到导出的全量核对结果 |
-| `iclr2027/raw/papercopilot.json` | 原始公开镜像，210,916,864 字节 |
+| `iclr2027/raw/papercopilot.json` | 原始公开镜像，210,876,936 字节 |
 | `iclr2027/raw/papercopilot_source.json` | 固定版本、下载时间及 SHA-256 |
 
 `id` 是 OpenReview forum ID；`paper_url` 是讨论页，`pdf_url` 是按 forum ID 构造的官方 PDF 地址，尚未逐篇验证可下载性。`ratings` 与 `reviews` 按位置对应，`rating_mean` 为非空总评分的算术平均。镜像没有提供 review note ID，因此 `review_id`、`review_url` 保持为空；匿名审稿人代号不代表真实身份。`retrieved_at` 是本地获取时间，不是评分修改时间。
@@ -133,7 +199,7 @@ python scripts/review_text.py --year 2027 --paper-id U1ObEVC4A7 --input /path/to
 
 ## 抓取、更新与运行
 
-抓取和服务脚本使用 Python 3.10+ 标准库；网站构建使用环境已安装的 Data 仪表盘组件和 Node.js，不需要安装 npm 依赖或提供 API 密钥。以下命令在项目根目录执行。抓取器默认年份为 **2027**；网站构建默认同时生成 **2026 和 2027**。
+抓取和服务脚本使用 Python 3.10+ 标准库；网站构建使用已安装的 Data 仪表盘组件及 Node.js 24。首次构建单篇阅读器时会按 `tools/reader/package-lock.json` 安装依赖，也可先运行 `npm ci --prefix tools/reader`。以下命令在项目根目录执行。抓取器默认年份为 **2027**；网站构建默认同时生成 **2026 和 2027**。
 
 优先尝试官方公开接口：
 
@@ -169,26 +235,32 @@ python scripts/serve_paperreading.py --host 0.0.0.0 --port 8000
 kill "$(cat .runtime/paperreading.pid)"
 ```
 
-服务仅提供 `web/dist/` 的公开文件及 `/api/search`、`/api/keywords`、`/api/wordcloud`、`/api/reviews`，不暴露工作目录、原始镜像和 SQLite 文件。搜索严格按会议、年份和数据版本隔离；访问网站不会自动向 OpenReview 请求数据。更新网站数据后重建并刷新即可，修改服务脚本后须重启服务。
+服务仅提供 `web/dist/` 的公开文件及 `/api/search`、`/api/keywords`、`/api/wordcloud`、`/api/reviews`、`/api/review-coverage`，不暴露工作目录、原始镜像和 SQLite 文件。搜索严格按会议、年份和数据版本隔离；展开审稿时才会按需查询 OpenReview。更新网站数据后重建并刷新即可，修改服务脚本后须重启服务。
 
-展开评价时，已有本地审稿正文（包括已确认无正文的记录）直接读取，不因缓存超过 6 小时而自动联网。未缓存的论文才按需获取；更新已缓存正文使用 `python scripts/sync_review_text.py --year 2026 2027 --refresh`，或 `scripts/review_text.py --year YEAR --paper-id ID --refresh`。页面显示正文的实际采集时间，评分仍属于独立论文快照。
+展开评价时，本地正文直接显示；七天后后台检查更新，空结果次日重新查询。批量更新使用 `python scripts/sync_review_text.py --year 2026 2027 --refresh`，或 `scripts/review_text.py --year YEAR --paper-id ID --refresh`。页面显示正文的实际采集时间，评分仍属于独立论文快照。
 
 ## 网站使用与验证
 
-点击分布柱筛选对应论文，再次点击同一柱或“全部均分”（2026 为“全部区间”）取消选择。搜索标题和摘要、Keywords 模糊查询、投稿状态筛选会同时更新统计和列表；均分或区间选择只限制列表，保留完整分布以供比较。列表支持均分升降序，每页 25 篇；展开标题可查看完整摘要、逐审稿人评分及论文链接。手机端宽表和分布图在各自容器内滚动。
+点击分布柱筛选对应论文，再次点击同一柱或“全部均分”取消选择。搜索标题和摘要、Keywords 模糊查询、投稿状态筛选会同时更新统计和列表。选择均分只限制列表，保留完整分布以供比较。列表支持均分升降序，每页 25 篇。点击标题可查看完整摘要、逐审稿人评分及论文链接。窄屏下，评分与状态排在论文内容下方，详情内的评分表和分布图可在各自容器内横向滚动。
 
 ```bash
 python -m unittest discover -s tests -v
 node --test tests/iclr_web.test.mjs tests/paper-loader.test.mjs
 ```
 
-测试覆盖两个年份的全部 62,604 篇论文及逐条评分对照、精简首屏与详情的完整性、首屏体积限制、评分边界、0 分与缺失值、筛选分页、全部原始关键词与搜索索引的逐条对照、关键词部分词/多词匹配、组合搜索、按页读取和年份隔离及 HTTP 缓存。浏览器和 HTTP 核验记录保存在忽略目录 `.runtime/`，与论文数据分开。
+测试覆盖两个年份的全部 62,603 篇论文及逐条评分对照、精简首屏与详情的完整性、首屏体积限制、评分边界、0 分与缺失值、筛选分页、全部原始关键词与搜索索引的逐条对照、关键词部分词/多词匹配、组合搜索、按页读取和年份隔离及 HTTP 缓存。浏览器和 HTTP 核验记录保存在忽略目录 `.runtime/`，与论文数据分开。
 
 ## 多会议、期刊与 Workshop（2025–2027）
 
 `scripts/paper_venues.py` 维护 24 个来源：ICLR、CVPR、ICCV、ECCV、NeurIPS、ICML、AAAI、IJCAI、WACV、BMVC、ACCV、ACM MM、ICIP、ICASSP、SIGGRAPH；TPAMI、IJCV、TIP、TCSVT、TMM、TCI、Pattern Recognition；NTIRE、AIM。首页提供每个来源的三个年份入口，区分已采集记录、单双年不举办和公开数据暂未取得。
 
-SIGGRAPH 位于 TPAMI 后、ICCV 前，提供 2025–2027 年入口。仅收录 Technical Papers，排除独立 Posters、受邀 TOG 论文展示及 SIGGRAPH Asia。优先使用标注来源的公开镜像，缺失年份读取官方每日节目表及论文展示页；官方日程 Description 可能是短简介，不等同于出版全文摘要。未核实 Journal / Conference 两轨全量覆盖，未取得的审稿评分保持缺失。下载记录及原始响应保存在本地 `library/siggraph/<year>/`，可用 `python scripts/sync_library.py --venues siggraph` 更新，再运行 `python scripts/build_library.py --venues siggraph` 构建并更新首页。
+SIGGRAPH 位于 TPAMI 后、ICCV 前，提供 2025–2027 年入口。收录范围为 SIGGRAPH 正式出版的 Technical Papers。遇到仅有日程简介的条目会标明来源。下载记录及原始响应保存在本地 `library/siggraph/<year>/`，可用 `python scripts/sync_library.py --venues siggraph` 更新，再运行 `python scripts/build_library.py --venues siggraph` 构建并更新首页。
+
+SIGGRAPH 2026 已逐 DOI 核对 Conference Papers 195 篇和 TOG 45(4) 132 篇。309 篇安排在洛杉矶口头报告，另 18 篇安排在 12 月 1–4 日 SIGGRAPH Asia 2026 吉隆坡口头报告。按主办方延期政策，论文保留原出版届次，页面提供两个报告场次的筛选。[延期政策](https://www.siggraph.org/siggraph-events/conferences/deferred-paper-presentation/) · [吉隆坡官方日程](https://sa2026.conference-schedule.org/?filter1=sstype101)
+
+SIGGRAPH 2026 新增 96 篇论文的 arXiv 作者稿入口，包括 68 篇 Conference Papers 和 28 篇 TOG。先按出版 DOI 找候选，再用 arXiv 原页核对题名、署名及版本。作者稿与正式 DOI 同时展示。[arXiv 关联示例](https://arxiv.org/abs/2602.22960v2)
+
+SIGGRAPH 2025 的 306 篇记录已与 ACM 正式出版记录逐篇关联，包含 Conference Papers 174 篇和 TOG 44(4) 132 篇。逐篇链接与公开署名记录在 `library/paper-links/siggraph-*.json`，PDF 链接使用 ACM 在 Crossref 登记的正式出版版本，arXiv 链接经过出版 DOI 或题名与署名核对。两届 Best Paper 和 Honorable Mention 按官方获奖名单标注，来源响应保存在本地 `library/raw/siggraph-publications/`。[SIGGRAPH 2025 获奖名单](https://blog.siggraph.org/2025/06/siggraph-2025-technical-papers-awards-best-papers-honorable-mentions-and-test-of-time.html/) · [SIGGRAPH 2026 获奖名单](https://blog.siggraph.org/2026/05/siggraph-2026-technical-papers-awards-best-papers-honorable-mentions-and-test-of-time.html/)
 
 ```bash
 # 首次采集或继续未完成的来源；已有原始响应会经校验后复用。
@@ -199,17 +271,102 @@ python scripts/build_library.py
 python scripts/sync_library.py --venues cvpr tip --years 2026 2027 --refresh-sources
 python scripts/build_library.py --venues cvpr tip --years 2026 2027
 
+# 只用本地已核实的日程、摘要、出版链接和非论文条目清单更新已有快照。
+python scripts/sync_library.py --apply-local
+
 # 只用本地响应重新解析（例如修复解析器或补充摘要关联）。
 python scripts/sync_library.py --venues tip --years 2025 2026 --refresh
+
+# 仅补现有论文的公开关键词，保留论文记录与评分。
+python scripts/sync_library.py --venues ijcai ijcv eccv --years 2025 2026 --keywords-only
+python scripts/build_library.py --venues ijcai ijcv eccv --years 2025 2026
 ```
 
 原始响应、URL、采集时间和 SHA256 位于 `library/<venue>/<year>/raw/`；规范化论文为 `papers.jsonl`，字段覆盖、错误和来源清单位于同目录 `manifest.json`。`library/catalog.json` 保存全部年份的覆盖汇总及清单校验值。大体积原始数据和可重建的逐篇文件留在本地仓库目录，由 `.gitignore` 排除；不会因构建清理。ICLR 2026/2027 继续使用原有 `iclr2026/`、`iclr2027/` 及审稿正文缓存。
 
 来源依次使用公开镜像、官方论文集／录用名单及出版机构登记的 Crossref 元数据，逐来源标注覆盖情况。会议记录按会议届次归档，期刊按 Crossref 的 `published/issued` 年归档，可能与 Early Access 或印刷卷期年份不同。期刊缺失摘要可经已发表 DOI 与 OpenAlex 精确关联；作者保留出版机构正式公开名单，不从预印本推断。镜像中的逐人评分可视化为精确均分，不把录用状态、综合评分或缺失值伪造成审稿人评分。新来源尚未提供的审稿正文明确显示缺失；不声称会议或期刊没有审稿。
 
+缺失摘要按出版 DOI 和题名核对，每条保留来源链接。运行 `python scripts/abstract_pr.py --editions pr/2026` 可核对大学论文库和公开存档。`python scripts/abstract_semantic_scholar.py --venues pr --years 2025 2026 2027 --exact-doi` 只批查本地缺摘要的 DOI，并缓存每批响应。随后运行 `python scripts/sync_library.py --apply-local` 将补录内容合入论文库。
+
+从作者 PDF 提取摘要需要 Poppler 的 `pdftotext`。缺少该工具时，多来源批处理会继续核对其他来源，并报告 PDF 步骤未执行。
+
+期刊详情中的 OpenAlex 摘要附该论文的索引记录。早期快照已记录 OpenAlex 来源但缺少逐篇链接时，由本地出版 DOI 生成入口。摘要文本仍取自本地快照。[OpenAlex DOI 查询说明](https://help.openalex.org/data/works/dois/)
+
+Pattern Recognition 2025 和 2026 分别补入 2 条和 5 条 Figshare 公开存档摘要。按出版记录核对题名与完整署名，使用存档记录的 DOI 或 PDF 首页核对稿件。原始元数据和核对记录保存在 `library/raw/pr-figshare-abstracts.jsonl`。
+
+格里菲斯大学与蒙斯大学的公开存档累计补入 7 条摘要，其中 3 条通过格里菲斯大学 118 条期刊记录的逐篇 DOI 和题名核对补入 2026 年快照。来源记录见 `library/raw/pr-university-abstracts.jsonl`。同步时将期刊标题中遗留的 MathML 转为可读的上下标，并保留普通字符写法供搜索。
+
+Pattern Recognition 2026 另从英国开放大学的开放元数据补入 1 条摘要。出版 DOI 由该校作者稿核实，存档元数据的题名和完整署名与本地出版记录一致。[开放大学存档](https://oro.open.ac.uk/109854/9/MADSC_accepted_ORO.pdf)
+
+Pattern Recognition 2026 从智利安第斯大学机构库补入 1 篇摘要，已核对出版 DOI 和题名。2026、2027 年分别补入 15 篇和 1 篇作者预印本摘要。遇到版本题名或署名变化时，逐篇核对出版记录、共同作者和两版共同的方法或项目。网页单独标注预印本来源，作者仍取正式出版记录。核对依据见 `library/raw/pr-linked-version-audit.jsonl`。[安第斯大学机构库](https://investigadores.uandes.cl/en/publications/sparse-feature-selection-via-lsubpsub-quasi-norm-second-order-con/) · [arXiv API](https://info.arxiv.org/help/api/index.html)
+
+Pattern Recognition 的已核实记录在论文详情和单篇阅读页提供独立的 arXiv 入口。候选先由 OpenAlex 的出版 DOI 和题名关联，再用固定的 arXiv 元数据核对版本。arXiv 未登记出版 DOI 时要求题名与完整作者名单均匹配。出版方的开放 PDF 另按 Crossref 登记的文章编号核对。逐篇链接记录在 `library/paper-links/pr-*.json`，原始 OpenAlex 响应位于 `library/raw/pr-openalex/`。[arXiv 元数据版本 313](https://www.kaggle.com/datasets/Cornell-University/arxiv/versions/313)
+
+IJCV 的更正通知、客座社论和编者按，以及 TPAMI 的社论，依据出版方记录显示各自的类型。详情页会注明出版页面未列摘要的记录。用 `python scripts/verify_ijcv_notices.py` 可离线复核 IJCV 的原始页面、DOI 和条目类型。
+
+BMVC 2025 的 276 篇论文使用正式论文集逐篇公开的作者名单。按主会逐日日程核对了 245 篇海报和 31 篇口头报告，并按官网标注 Best Paper、Best Poster 和 Best Presentation。[正式论文集](https://bmvc2025.bmva.org/proceedings/conference-proceedings/) · [官方日程](https://bmvc2025.bmva.org/programme/programme/) · [官网获奖名单](https://bmvc2025.bmva.org/)
+
+BMVC 2026 官方统计为 406 篇录取、1,448 篇投稿。公开录取名单与论文集逐条列出相同的 405 个编号，论文库按该编号保留记录，并从正式论文页收录 PDF 链接和 DOI。按主会逐日日程核对了 379 篇海报和 25 篇口头报告，另有 1 篇仅见于论文集。[官方录取名单](https://bmvc2026.bmva.org/programme/accepted_papers/) · [正式论文集](https://bmvc2026.bmva.org/proceedings/) · [官方日程](https://bmvc2026.bmva.org/programme/programme/)
+
+ACCV 2026 的官方录取名单有 378 篇，已全部收录。暂定日程列出其中 373 篇，另外 5 篇已有官方题名和作者，展示场次、摘要及 PDF 待核实。15 篇的录取题名与日程题名有出入，已按官方完整署名核对，两种题名均可搜索。已有 121 篇收录可核对来源的摘要，其中 87 篇来自 arXiv 作者稿，另有 31 篇收录单独标注的作者预印本摘要，余 226 篇暂缺摘要。CVF 论文集开放后，运行 `python scripts/abstract_backfill.py --editions accv/2026 --sources programs`，按题名（含已核实的题名变体）和全体作者补齐正式摘要及 PDF，再运行 `python scripts/sync_library.py --apply-local --venues accv --years 2026` 合入本地。[官方录取名单](https://accv2026.org/accepted-papers/) · [官方日程](https://accv2026.org/conference-program/) · [论文集发布说明](https://accv2026.org/submissions/author-guidelines/)
+
+ACCV 全量同步时同时读取录取名单和日程。日程变动会更新展示类型，已有论文 ID 继续有效。遇到名单缺失或与日程无法逐篇对应时，保留上次可用的快照。
+
+CVPR 2025 和 WACV 2025 的本地记录按正式论文页 URL 与 CVF 主会论文集逐篇核对，分别覆盖 2,871 和 929 篇。同步时以 CVF 索引修正 PDF 链接并保留原论文 ID。详情页同时标注组委会手册的录取决定数。[CVPR 2025 论文集](https://openaccess.thecvf.com/CVPR2025?day=all) · [WACV 2025 论文集](https://openaccess.thecvf.com/WACV2025?day=all)
+
+CVPR 2025 和 2026 的主会六场海报分别核对 2,871 篇和 4,068 篇，均可按 Poster 筛选。2026 年有 42 个日程题名与出版题名不同，按完整署名或官方海报页面的 CVF 论文链接核对。列表显示出版题名，搜索也匹配这 42 个日程题名。逐篇对应关系保存在 `library/cvpr/2026/program-titles.jsonl`。Findings 单独举办，海报计数采用主会日程口径。[CVPR 2025 官方日程](https://cvpr.thecvf.com/Conferences/2025/AcceptedPapers) · [CVPR 2026 官方日程](https://cvpr.thecvf.com/Conferences/2026/Schedule?type=Poster)
+
+WACV 2025 的五场海报与 929 篇 CVF 正式论文逐篇核对，包含现场和线上展示。海报标签按论文 ID 去重，口头报告可以同时标为 Oral 和 Poster。程序册第五场第 152 号的 CRAFT 副标题与署名冲突，以完整署名对应的 CVF 正式论文为准。[官方程序册](https://wacv2025.thecvf.com/wp-content/uploads/2025/02/WACV-2025-Program.pdf) · [第 152 号对应论文](https://openaccess.thecvf.com/content/WACV2025/html/Karunanayake_CRAFT_Class_Ranking_Aware_Fine-Tuning_for_Enhanced_Out-of-Distribution_Detection_WACV_2025_paper.html)
+
+CVPR 2025、CVPR 2026、ICCV 2025 和 ECCV 2026 分别补入 2,114、2,753、1,951 和 1,473 个 arXiv 链接。由公开 arXiv 快照按题名和完整作者名单匹配，排除出版 DOI 或会议信息冲突、以及无法确认唯一匹配的候选。逐篇链接及匹配字段保存在 `library/paper-links/`。11 月 29 日复查，CVPR 2026 的 26 条官方日程记录所链接的 CVF 论文页均返回 404。其中 19 篇已有 arXiv 入口，新增的 3 篇按日程编号、署名和摘要核实。[arXiv 元数据版本 313](https://www.kaggle.com/datasets/Cornell-University/arxiv/versions/313) · [CVPR 2026 论文集](https://openaccess.thecvf.com/CVPR2026?day=all)
+
+WACV 2027 本地保留 1,075 篇记录，其中 378 篇可直接打开 arXiv。11 月 29 日，官方录取名单与虚拟会场目录均列出 1,069 篇。其余 6 篇的旧论文页返回 404，保留此前收录的题名、署名和摘要，录取及展示状态待核实。15 篇已按官方页面更新题名，旧题名仍可搜索。VideoSketcher 的 arXiv 链接按摘要和全体署名核对，署名 Alex Schwing 和 Alexander Schwing 对应同一人。 另一条历史记录的作者稿按同题、共有作者和摘要内容核对。该版本另列两位作者，站内保留旧官方日程署名。ACCV 2026 新增 108 个 arXiv 入口，ICASSP 2025、2026 分别新增 1,010 和 1,382 个，ICIP 2025、2026 分别新增 128 和 148 个。按出版 DOI，或按题名与完整公开署名核对。新链接保存在 `library/paper-links/`。[WACV 2027 官方录用名单](https://wacv.thecvf.com/Conferences/2027/AcceptedPapers) · [虚拟会场论文目录](https://wacv.thecvf.com/static/virtual/data/wacv-2027-orals-posters.json) · [VideoSketcher 作者稿](https://arxiv.org/abs/2602.15819v2) · [同题作者稿的 v1](https://arxiv.org/abs/2608.29705v1) · [arXiv 元数据版本 313](https://www.kaggle.com/datasets/Cornell-University/arxiv/versions/313)
+
+NeurIPS 2026 的 137 篇立场论文中，46 篇已关联 arXiv 版本。按题名及完整署名逐篇匹配，姓名缩写和版本差异结合作者页面或作者稿首页核对。逐篇关联保存在 `library/paper-links/neurips-2026.json`。[arXiv API](https://info.arxiv.org/help/api/index.html)
+
+NeurIPS 2026 的 5 篇受邀 Annals of Statistics 论文增设 arXiv 入口。按正式记录的题名和完整署名核对 arXiv 版本，详情页同时保留期刊 DOI 入口。主赛道有 1 篇论文的镜像展示标签由 Spotlight 更正为 Oral。[官方期刊展示名单](https://blog.neurips.cc/2026/10/15/announcing-the-neurips-2026-journal-track/) · [官方口头报告页](https://neurips.cc/virtual/2026/poster/155443) · [逐篇核对记录](library/paper-links/neurips-2026.json)
+
+ICCV 2025 的 2,701 篇主会正式论文已与 CVF 论文集逐篇核对。另有 1 条镜像记录单独标注。NeurIPS 2025、2026 的研究赛道按官方日程链接、题名及 OpenReview 论坛 ID 核对 PDF 入口。[ICCV 2025 论文集](https://openaccess.thecvf.com/ICCV2025?day=all) · [NeurIPS 2025 日程数据](https://neurips.cc/static/virtual/data/neurips-2025-orals-posters.json) · [NeurIPS 2026 日程数据](https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json)
+
+ECCV 2026 的 2,834 条官方录取记录已与 Springer 78 卷正式论文集逐篇关联，另补收 1 篇只见于出版目录的论文。详情并列提供正式章节与现有会议 PDF 链接，正式出版时修订的题名可用于搜索。一篇论文的章节页只提供摘要首句，详情采用会议日程的完整摘要。逐篇关联保存在 `library/paper-links/eccv-2026.json`，新增论文保存在 `library/publications/eccv-2026.jsonl`。首页按官方录取名单显示 2,834 / 10,473。[ECCV 官方录取名单](https://eccv.ecva.net/Conferences/2026/AcceptedPapers) · [ECCV 官方论文集目录](https://eccv.ecva.net/Conferences/2026)
+
+ECCV 2026 的 2,834 篇海报按官方展示编号与录取名单逐篇对应。ACCV 2026 的暂定日程列出三场海报，共 373 篇，含 36 篇口头报告。两届可在「奖项与展示」中筛选 Poster。[ECCV 官方日程数据](https://eccv.ecva.net/static/virtual/data/eccv-2026-orals-posters.json) · [ACCV 官方日程](https://accv2026.org/conference-program/)
+
+IJCAI 的关键词取自官方论文详情的 Keywords 字段，保留完整的分级名称，供关键词搜索和词云共用。
+
+NeurIPS 2026 的官方日程未列出作者关键词。已核对 7,896 条记录的公开镜像使用 Computer Vision、Deep Learning 等研究领域标签。该届词云对缺少逐篇关键词的论文使用标题和摘要提取的主题。[官方日程](https://neurips.cc/Downloads/2026) · [公开镜像版本](https://huggingface.co/datasets/ai-conferences/NeurIPS2026/tree/a8c99e29cf57820539485e02b6e2f91127d616ed)
+
+ICIP 2025 的 28 场官方海报日程共 338 条展示记录，均可在「奖项与展示」中筛选 Poster。其中新补入的 18 条为 IEEE 期刊论文的会议展示，已核对日程题名、作者与出版 DOI，并补入逐篇摘要和官方日程链接。期刊展示独立于主会常规论文录取统计。[ICIP 2025 技术日程](https://cmsworkshops.com/ICIP2025/technical_program.php)
+
+ICIP 2026 的公开录取名单涵盖已完成终稿提交并移交 IEEE 版权的 649 篇常规及特别场次论文。整体录取数和总投稿数待核实。常规及特别场次标注 119 篇 Oral、515 篇 Poster、49 篇 Spotlight 和 18 篇 Top 3%。18 篇 Top 3% 同时标有 Spotlight，另有 15 篇的展示场次待核实。录取名单补入的 14 篇中，有 1 篇提供经同题及作者核对的预印本摘要。[名单发布公告](https://2026.ieeeicip.org/2026/06/08/accepted-regular-and-special-session-papers-announced-ieee-icip-2026/) · [官方逐日日程](https://2026.ieeeicip.org/ieee-icip-2026-daily-program/)
+
+ICIP 2026 另收录 30 篇期刊论文展示和 62 条一页摘要。其中 28 篇期刊论文在日程中标为 Spotlight，58 条一页摘要排入 Poster，重复的 Show & Tell 展示合并到原记录。这两类单独标注，常规及特别场次录取名单仍按 649 篇展示。[官方名单](https://2026.ieeeicip.org/list-of-accepted-one-page-abstracts-and-journal-papers/) · [官方逐日日程](https://2026.ieeeicip.org/ieee-icip-2026-daily-program/)
+
+截至 2026-11-28，635 篇已关联出版 DOI 的常规及特别场次论文均有站内摘要。另 14 篇按录取名单收录，其中 1 篇有单独标注的作者预印本摘要。62 条一页摘要中有 58 条提供站内正文，30 篇期刊展示均有摘要。剩余 17 条的标题和署名可在官方名单核对，完整会议资料由 IEEE 通过 Guidebook 向已注册参会者提供。[作者预印本](https://arxiv.org/abs/2608.17662v1) · [完整会议资料公告](https://2026.ieeeicip.org/2026/09/23/full-icip-2026-program-with-pdfs-available-via-guidebook-ieee-icip-2026/)
+
+ACM Multimedia 2025、2026 的获奖论文可在「奖项与展示」中筛选。Best Paper、Outstanding Paper 等标签依据各届官网公布的奖项，按论文题名及作者核对。[2025 获奖名单](https://acmmm2025.org/awards/) · [2026 获奖名单](https://2026.acmmm.org/site/awards.html)
+
+NTIRE 2026 可在「奖项与展示」筛选 13 篇现场口头挑战报告和 76 项海报。海报中 69 篇有 CVF 正式论文，另 7 项已核实海报场次，出版信息待确认。[官方日程](https://cvlai.net/ntire/2026/#schedule) · [CVF 论文集](https://openaccess.thecvf.com/CVPR2026_workshops/NTIRE)
+海报 195-2 的详情已链接 CVF 官方挑战报告第 7.3 节。报告的参考文献 [85] 列出海报原题和两位作者，站内仍保留官方海报日程作为原始记录。[官方挑战报告](https://openaccess.thecvf.com/content/CVPR2026W/NTIRE/papers/Seizinger_The_First_Controllable_Bokeh_Rendering_Challenge_at_NTIRE_2026_CVPRW_2026_paper.pdf#page=6)
+
+AIM 2025 的 CVF 论文集收录 23 篇，均列入官方海报日程，其中 19 篇有展板号、11 篇同时有口头报告。另收录 AIM 50、51、54、56 四项与 Mobile AI 联合的挑战报告。四项均有官方口头报告和海报场次，站内展示日程所列姓名，正式出版及摘要待核实。海报 AIM 15 的旧题名 *Self-Controlled Diffusion for Denoising in Scientific Imaging* 可搜索到正式发表的 DIFFRACT，论文详情也提供 arXiv 入口。[官方日程](https://cvlai.net/aim/2025/#schedule) · [CVF 论文集](https://openaccess.thecvf.com/ICCV2025_workshops/AIM) · [arXiv 版本记录](https://arxiv.org/abs/2504.16951)
+
+ACM Multimedia 的 PDF 入口使用出版方在 Crossref 登记的正式版本链接，按 DOI 逐篇关联。`--apply-local` 也会从此前缓存的 Crossref 响应补入已核实的 PDF 链接。[ACM Digital Library 开放获取说明](https://libraries.acm.org/binaries/content/assets/libraries/acmo/tbi-an-acm-digital-library-flyer-a4-mar25.pdf)
+
+ACM Multimedia 2026 有 77 篇缺少直达出版 PDF 的论文提供 arXiv 入口。先按出版 DOI 查找候选，再逐篇核对 arXiv 的题名及完整署名。论文详情保留 ACM 出版 DOI，作者稿版本及匹配依据存于 `library/paper-links/acmmm-2026.json`。[arXiv 关联示例](https://arxiv.org/abs/2608.05967v1)
+
+IJCV 和 ECCV 2026 优先使用 Springer 论文页展示的 Keywords 列表。IJCV 按发表 DOI 关联。ECCV 按官方出版目录、论文标题和第一作者核对章节。首位作者的姓名或排序有差异时，还需核对摘要和两份名单中的同一位作者。ECCV 章节缺少关键词时，可运行 `python scripts/collect_eccv_keywords.py`，从会议官网关联的公开 PDF 检查题名、第一作者和明确标注的 Keywords，再用 `python scripts/sync_library.py --apply-local --venues eccv --years 2026` 合入快照。逐篇来源保存在 `keywords_source` 或 `keywords_url`。词云仍可从标题和摘要为其余论文提取主题。
+
+2026-11-27 核对了 ECCV 2026 收录的 2,835 篇记录。其中 2,374 篇有来源可查的关键词，另外 461 篇的 Springer 章节快照均未列出关键词栏。按会议 PDF 可检索的文本复核了其中 237 篇，232 篇未命中 “Keywords”，另外 5 篇只在正文中提到该词。剩余 224 篇中，223 篇未能检索 PDF，1 篇只有出版页入口。这些记录继续使用题名和摘要生成词云主题。[出版页示例](https://link.springer.com/chapter/10.1007/978-3-032-37211-6_10) · [正文提及关键词的 PDF 示例](https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/9008.pdf)
+
+PDF 开头不足以解析前两页时，可加 `--complete` 抓取并验证大小不超过 32 MiB 的完整官方 PDF。完整模式也会读取正文，用同一篇论文中的拼写还原换行拆开的关键词。
+临时连接中断会重试一次。日志记录未核实的论文编号，使用 `--id` 可逐篇复核。
+
 已可用的数据刷新失败或意外返回空列表时，保留上一份论文和清单；失败详情保存在该年份的 `refresh-error.json`，下次成功刷新后清除。未逐篇核实 track 的会议论文集不宣称全部属于主会。
 
-构建器在独立临时项目中使用规范 Data 编译器，原子替换单个年份，保留服务端口和其他来源。不可用年份只展示原因及官方链接，不用“0 篇”冒充全量统计。摘要和审稿正文共用本地 KaTeX，支持行内／独立公式，并兼容公开评价中多转义一层的格式命令；无法解析的公式保留原文，禁用不受信任的 TeX HTML／链接功能。
+期刊刷新时，如同一 DOI 和题名的记录暂时缺少摘要，保留已有正文和来源。Pattern Recognition 卷期重新核对后，论文 `10.1016/j.patcog.2026.115395` 归入 2027 年，原入口跳转到新年份，已读和待读状态随记录转移。[Crossref 出版登记](https://api.crossref.org/works/10.1016/j.patcog.2026.115395)
+
+构建器在独立临时项目中使用规范 Data 编译器，原子替换单个年份，保留服务端口和其他来源。不可用年份展示原因及官方链接。标题、摘要和审稿正文使用本地 KaTeX 渲染行内及独立公式。正文中的粗体、斜体、下划线、上下标和 HTTP(S) 链接按行内样式呈现，支持嵌套。无法解析的公式显示原文。
 
 ## 首页与作者跟踪
 
@@ -220,6 +377,8 @@ python scripts/sync_library.py --venues tip --years 2025 2026 --refresh
 `library/authors/watchlist.json` 保存作者档案、姓名别名及论文目录来源。每位作者的 JSON 保存公开论文证据、获取时间和响应校验值，`index.json` 保存关联记录及首次收录时间。原始响应缓存于 `library/authors/raw/`。
 
 “已核实”要求本地公开作者姓名与作者或团队公开论文目录的完整标题同时匹配。仅姓名匹配的记录显示为“同名待核实”，默认不展示。年份、作者名单及投稿状态均使用本地来源记录。跟踪只覆盖当前已收录且提供公开作者的记录，同一作品的多个年份或来源保留为独立记录。
+
+王鑫涛的论文按个人主页公布的项目名，与正式会议记录的完整题名和公开署名人工核对。每条记录的主页、项目或论文集证据保存在 `library/authors/xintao-wang.json`，该档案由人工维护。[王鑫涛个人主页](https://xinntao.github.io/) · [ICML 2026 论文集示例](https://proceedings.mlr.press/v306/ding26u.html)
 
 ```bash
 # 论文库重建会同步更新作者索引；仅刷新首页及本地作者关联：
@@ -233,6 +392,6 @@ python scripts/author_tracking.py --refresh-profiles
 
 ### 首页录取与投稿统计口径
 
-`library/conference-statistics.json` 保存每届会议的核实数字、统计口径、来源和核实日期。首页标注“核实”时，未公开或无法核对的项用“—”表示，只有同口径的录取和投稿数都已核实时才计算录取率。标注“本地”时，录取数来自本地论文记录，总投稿数保持未知。
+`library/conference-statistics.json` 保存每届会议的核实数字、统计口径、来源和核实日期。缺少官方总投稿数时，首页显示带“收录”标记的本地论文数，详情页的数据来源栏注明收录范围。录取优先使用已核实数字，其次使用标为“本地”的录取记录数。评审结果待定时显示“待定”。只有同口径的录取和投稿数都已核实时才计算录取率。更新官方投稿数后，重新构建对应的会议与年份以同步首页和详情页。
 
-ICML 2025 的官方 Fact Sheet 公布主会录取 3,260 篇、录取率约 27%；RIKEN AIP 公告明确分母为 12,107 篇，计算为 26.93%。本地镜像仅 3,431 条，其中录取状态 3,269 条、拒稿 162 条，因此原先 `3,269 / 3,431` 的展示不能解释为会议录取率。来源链接及范围均保存在该统计文件和首页的数据说明中。论文页继续显示本地实际收录数量，不补造缺失的拒稿记录。
+ICML 2025 的官方 Fact Sheet 公布主会录取 3,260 篇、录取率约 27%；RIKEN AIP 公告明确分母为 12,107 篇，计算为 26.93%。本地论文目录还收录立场论文、同意公开的拒稿及受邀期刊论文。首页主赛道录取率使用会议统计，论文页显示本地收录范围。
