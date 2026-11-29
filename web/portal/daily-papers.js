@@ -29,14 +29,17 @@ function showStorageStatus() {
 
 function paperCard(paper) {
   const card = element("li", undefined, "paper-item");
+  card.dataset.paperKey = paper.key;
   const body = element("div");
   const title = element("h2");
   const link = element("a");
   renderPaperTitle(link, paper.title);
+  link.dataset.readingAction = "open";
   const [, , id] = paper.key.split("/");
   link.href = `/${paper.venue}/${paper.year}/?paper=${encodeURIComponent(id)}`;
   const copy = element("button", "复制题目", "copy-title");
   copy.type = "button";
+  copy.dataset.readingAction = "copy";
   copy.setAttribute("aria-label", `复制题目 · ${paper.title}`);
   copy.setAttribute("aria-live", "polite");
   copy.addEventListener("click", async () => {
@@ -49,6 +52,8 @@ function paperCard(paper) {
   const actions = element("div", undefined, "reading-actions");
   const pending = element("button", undefined, "read-button");
   const read = element("button", undefined, "read-button");
+  pending.dataset.readingAction = "pending";
+  read.dataset.readingAction = "read";
   function updateButtons() {
     const isPending = reading.isPending(paper.key), isRead = reading.isRead(paper.key);
     pending.textContent = isPending ? "✓ 待阅读" : "待阅读";
@@ -67,12 +72,8 @@ function paperCard(paper) {
   });
   read.addEventListener("click", () => {
     reading.mark(paper.key, !reading.isRead(paper.key));
-    if (hideRead.checked) {
-      const index = Array.from(list.children).indexOf(card);
-      render();
-      const next = list.children[index] ?? list.lastElementChild;
-      (next?.querySelector("a") ?? hideRead).focus();
-    } else updateButtons();
+    if (hideRead.checked) render(read);
+    else updateButtons();
   });
   updateButtons();
   actions.append(pending, read);
@@ -80,7 +81,9 @@ function paperCard(paper) {
   return card;
 }
 
-function render() {
+function render(focused = document.activeElement) {
+  const card = focused?.closest("li[data-paper-key]");
+  const focusedIndex = card ? Array.from(list.children).indexOf(card) : -1;
   const index = date.selectedIndex;
   const selected = days[index];
   if (!selected) return;
@@ -95,6 +98,12 @@ function render() {
   empty.hidden = papers.length > 0;
   empty.textContent = "这一天没有符合筛选条件的论文。";
   showStorageStatus();
+  if (focusedIndex >= 0) {
+    const current = Array.from(list.children).find(item => item.dataset.paperKey === card.dataset.paperKey);
+    const sameControl = current?.querySelector(`[data-reading-action="${focused.dataset.readingAction}"]`);
+    const neighbor = list.children[focusedIndex] ?? list.lastElementChild;
+    (sameControl ?? neighbor?.querySelector("a") ?? hideRead).focus({ preventScroll: Boolean(sameControl) });
+  }
 }
 
 function selectDay(value, push = false) {
