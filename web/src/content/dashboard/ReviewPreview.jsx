@@ -28,6 +28,8 @@ export function ReviewTable({ paper, reviews, fields, metadata }) {
   const columns = fields?.length ? fields : ["rating"];
   const { byScore, unmatched } = matchReviewNotes(reviews, notes);
   const attempted = result || error || busy;
+  const needsVerification = ["verification_required", "login_required"].includes(result?.browser_status);
+  const sourceUrl = needsVerification ? paper.paper_url : result?.source_url || paper.paper_url;
 
   async function load(refresh = false) {
     if (request.current || (result && !refresh)) return;
@@ -46,12 +48,11 @@ export function ReviewTable({ paper, reviews, fields, metadata }) {
 
   return <>
     {(!reviews.length || attempted) && <button type="button" className="iclr-button" disabled={busy}
-      onClick={() => load(Boolean(result))}>{attempted ? "重新获取公开审稿" : "查看公开审稿"}</button>}
+      onClick={() => load(Boolean(result || error))}>{attempted ? "重新获取公开审稿" : "查看公开审稿"}</button>}
     {busy && <p className="iclr-muted" role="status">正在获取公开审稿评价…</p>}
     {error && <p role="alert">{error}</p>}
     {result?.stale && <p className="iclr-muted" role="status">{result.message}</p>}
     {result?.status === "empty" && <p className="iclr-muted">{result.message || "上次查询未见公开审稿正文。"}</p>}
-    {["verification_required", "login_required"].includes(result?.browser_status) && <p><a href="/browser/" target="_blank" rel="noopener noreferrer">打开本机浏览器完成验证或登录 ↗</a></p>}
     {result?.retrieved_at && <p className="iclr-review-text-source">{result.archive_url
       ? <><a href={result.archive_url} target="_blank" rel="noopener noreferrer">公开审稿归档 ↗</a> · 归档版本 {result.retrieved_at.slice(0, 10)}</>
       : <>OpenReview 公开评价 · {new Date(result.retrieved_at).toLocaleString("zh-CN", { timeZone: "Asia/Shanghai", hour12: false })}（北京时间）</>}</p>}
@@ -67,8 +68,8 @@ export function ReviewTable({ paper, reviews, fields, metadata }) {
       {reviews.length > 0 && <h4>其他公开审稿意见</h4>}
       <ReviewList notes={unmatched} />
     </div>}
-    {(error || result?.status === "empty") && <p><a href={result?.source_url || paper.paper_url}
-      target="_blank" rel="noopener noreferrer">查看论文来源 ↗</a></p>}
+    {sourceUrl && (error || result?.status === "empty" || needsVerification) && <p><a href={sourceUrl}
+      target="_blank" rel="noopener noreferrer">{needsVerification ? "在 OpenReview 打开论文与公开审稿 ↗" : "查看论文来源 ↗"}</a></p>}
   </>;
 }
 
