@@ -580,10 +580,10 @@
     "arxiv_author_roster_hash": "f024c96d5cdc8cfb5d1a6a0fda7214ae92132dd026f7177d3e2455d661f6c6a8"
   },
   "4984f48594ff7cf2b0e4e5e1": {
-    "related_workshop": {
+    "related_source": {
       "title": "Sparse Groundings: A Benchmark for Auditing Visual Representation Claims",
       "original_url": "https://wacv.thecvf.com/virtual/2027/poster/2297",
-      "url": "https://mechinterpworkshop.com/posters/virtual/",
+      "url": "https://mechinterpworkshop.com/posters/virtual/#:~:text=Sparse%20Groundings",
       "label": "ICML 2026 Mechanistic Interpretability 工作坊海报",
       "authors": ["Felipe Parodi", "Melanie Segado"],
       "verified_at": "2026-11-29"

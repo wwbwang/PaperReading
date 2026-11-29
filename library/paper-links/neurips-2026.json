@@ -3103,6 +3103,34 @@
       "https://arxiv.org/html/2603.00643v5"
     ]
   },
+  "9QPGiyCW7j": {
+    "related_source": {
+      "title": "WHISPERS: An Interactive AI Thriller Series",
+      "original_url": "https://openreview.net/forum?id=9QPGiyCW7j",
+      "url": "https://research.pickford.ai/whispers/",
+      "label": "作者项目页",
+      "verified_at": "2026-11-29"
+    }
+  },
+  "iAb96aSsAn": {
+    "related_source": {
+      "title": "How to Get an Audience to Laugh at a Live Generative Story: Crowd-Sourced Humor and Shared Agency",
+      "original_url": "https://openreview.net/forum?id=iAb96aSsAn",
+      "url": "https://research.pickford.ai/laughloop/",
+      "label": "作者项目页",
+      "verified_at": "2026-11-29"
+    }
+  },
+  "UHbGK6aRSk": {
+    "related_source": {
+      "title": "PaintCopilot: Modeling Painting as Autonomous Artistic Continuation",
+      "original_url": "https://openreview.net/forum?id=UHbGK6aRSk",
+      "url": "https://arxiv.org/abs/2605.20941v2",
+      "label": "作者预印本（arXiv）",
+      "verified_at": "2026-11-29",
+      "verification_url": "https://kruegert.github.io/about.html"
+    }
+  },
   "KKLTKVVHkM": {
     "arxiv_url": "https://arxiv.org/abs/2611.26759v1",
     "arxiv_title": "Windchime: an Audiovisual Installation with Audio-Language Model implementations",

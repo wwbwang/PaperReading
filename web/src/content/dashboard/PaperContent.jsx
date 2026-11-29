@@ -52,6 +52,7 @@ export function DetailBody({ paper, metadata, detail }) {
   const reviewPolicy = editionPolicy?.tracks?.[detail.program_type] ?? editionPolicy;
   const abstractNoticeUrl = !detail.abstract && !detail.preprint_abstract && !detail.external_abstract
     && metadata.publisherAbstractNotices?.[paper.id];
+  const relatedSource = detail.related_source ?? detail.related_workshop;
   const journalPresentation = paper.status === "Journal Presentation";
   const forumUrl = journalPresentation ? "" : reviewForumUrl(metadata, detail, paper.id);
   const canShowReviews = reviews.length > 0 || (reviewPolicy?.code !== "not_released" && forumUrl);
@@ -65,7 +66,7 @@ export function DetailBody({ paper, metadata, detail }) {
       {detail.program_url && <a href={detail.program_url} target="_blank" rel="noopener noreferrer">官方日程 ↗</a>}
       {detail.challenge_report_url && <a href={detail.challenge_report_url} target="_blank" rel="noopener noreferrer">官方挑战报告 ↗</a>}
       {detail.arxiv_url && <a href={detail.arxiv_url} target="_blank" rel="noopener noreferrer">arXiv ↗</a>}
-      {detail.related_workshop && <a href={detail.related_workshop.url} target="_blank" rel="noopener noreferrer">{detail.related_workshop.label} ↗</a>}
+      {relatedSource && <a href={relatedSource.url} target="_blank" rel="noopener noreferrer">{relatedSource.label} ↗</a>}
       <span className="iclr-muted">{paper.id}</span>
     </div>
     {detail.program_type && <p className="iclr-paper-authors"><strong>收录类别</strong> <span>{detail.program_type}</span></p>}
