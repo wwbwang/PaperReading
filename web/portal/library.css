@@ -127,6 +127,10 @@ footer p {text-align:right;margin:0;line-height:1.8}
 .reading-list .copy-title {margin-inline-start:10px;font-size:12px}
 .reading-list h2 {font-size:16px;line-height:1.5;margin:0;font-weight:600;overflow-wrap:anywhere}
 .reading-actions {align-self:start;display:flex;flex-wrap:wrap;gap:8px;font-size:12px}
+.daily-date,.daily-filters {display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.daily-date select {font-variant-numeric:tabular-nums}
+.daily-filters .check-label {display:inline-flex;align-items:center;gap:4px;padding:0 6px}
+.daily-context {font-variant-numeric:tabular-nums}
 #reading-empty a {color:var(--accent)}
 .load-more {display:block;margin:20px auto}
 .state-message {font-size:12px;color:var(--warning)}

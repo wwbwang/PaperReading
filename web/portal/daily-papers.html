@@ -6,12 +6,30 @@
   <meta name="color-scheme" content="light dark">
   <title>Daily Papers · PaperReading</title>
   <link rel="stylesheet" href="/library.css">
+  <script type="module" src="/daily-papers.js"></script>
 </head>
 <body>
-  <header class="topbar"><a class="brand" href="/"><span class="brand-icon" aria-hidden="true">P<span>r</span></span>PaperReading</a><nav aria-label="主导航"><a href="/">论文库</a><a href="/reading-list/">待阅读</a><a href="/authors/">作者跟踪</a></nav></header>
+  <header class="topbar"><a class="brand" href="/"><span class="brand-icon" aria-hidden="true">P<span>r</span></span>PaperReading</a><nav aria-label="主导航"><a href="/">论文库</a><a href="/daily-papers/" aria-current="page">Daily Papers</a><a href="/reading-list/">待阅读</a><a href="/authors/">作者跟踪</a></nav></header>
   <main>
-    <header class="library-intro"><h1>Daily Papers</h1></header>
-    <div class="empty-state">施工中</div>
+    <header class="library-intro"><div><h1>Daily Papers</h1><p>最近 90 天有明确日期的本地论文</p></div></header>
+    <div class="library-toolbar daily-toolbar" id="daily-controls" hidden>
+      <div class="daily-date">
+        <button id="daily-older" type="button">← 更早</button>
+        <label><span class="sr-only">日期</span><select id="daily-date"></select></label>
+        <button id="daily-newer" type="button">较新 →</button>
+      </div>
+      <div class="daily-filters">
+        <label><span class="sr-only">会议或期刊</span><select id="daily-venue"><option value="">全部来源</option></select></label>
+        <label class="check-label"><input id="daily-hide-read" type="checkbox"> 隐藏已读</label>
+      </div>
+    </div>
+    <div class="library-context daily-context"><p id="daily-count" role="status"></p><p id="daily-through"></p></div>
+    <p id="daily-storage-status" class="state-message" role="status"></p>
+    <ul id="daily-list" class="reading-list" aria-label="当日论文"></ul>
+    <button id="daily-more" class="load-more" type="button" hidden>加载更多</button>
+    <p id="daily-empty" class="empty-state" role="status">正在加载论文…</p>
+    <details class="data-guide"><summary>日期和来源说明</summary><p>日期取自本地出版元数据。有明确的在线出版日时优先采用，否则使用出版日期或 Crossref 首次登记日。仅有年份或月份的记录不会显示，日期按 UTC 归档。</p></details>
   </main>
+  <script type="application/json" id="paper-aliases">__PAPER_ALIASES__</script>
 </body>
 </html>

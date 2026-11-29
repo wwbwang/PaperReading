@@ -187,6 +187,10 @@ ICASSP 2026 本地收录 4,731 条，其中 4,717 条提供站内摘要，另有
 
 来源固定到 [Paper Copilot 提交 f63a91c](https://github.com/papercopilot/paperlists/commit/f63a91cb91382d19c7bdf6dd5779ea93c9d10349)，提交时间 `2026-11-29T00:18:59Z`。已核对 Git LFS SHA-256、文件大小及逐篇导出的评分。镜像实际采集时间未知。参见 [ICLR 2027 官方审稿指南](https://iclr.cc/Conferences/2027/ReviewerGuidelines)。
 
+## Daily Papers
+
+首页的 Daily Papers 按日期浏览最近 90 天的本地论文，并可按来源筛选。在线出版日优先，随后采用明确到日的出版日期或标明为首次登记的 Crossref 记录日期。没有可核实日期的会议稿、出版通知及未来日期不列入。论文操作与待阅读及已读状态共用浏览器存储。每次构建首页时重算，单独更新可运行 `python scripts/build_library.py --portal-only`。[Crossref 日期口径](https://www.crossref.org/documentation/retrieve-metadata/rest-api/rest-api-filters/)
+
 ## 数据文件
 
 | 文件 | 内容 |

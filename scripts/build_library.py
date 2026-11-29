@@ -16,6 +16,7 @@ import sys
 import tempfile
 import unicodedata
 from contextlib import contextmanager
+from datetime import datetime, timezone
 from fractions import Fraction
 from pathlib import Path
 
@@ -23,6 +24,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 from scripts.paper_venues import VENUES, YEARS
 from scripts.abstract_backfill import OPENALEX_JOURNAL_ABSTRACT, is_author_preprint, openalex_doi_url
+from scripts.daily_papers import daily_papers
 from scripts.external_abstracts import PUBLICATION_NOTICE_STATUSES
 from scripts.paper_keywords import keyword_search_text
 from scripts.paper_links import valid_forum, verified_links
@@ -637,7 +639,7 @@ def portal():
         output = WEB / "dist" / destination
         output.parent.mkdir(exist_ok=True)
         publish_html(output, page.replace("__PAPER_ALIASES__", inline_aliases))
-    for asset in ["reading-state.mjs", "portal.js", "authors.js", "reading-list.js", "paper-title.mjs"]:
+    for asset in ["reading-state.mjs", "portal.js", "authors.js", "reading-list.js", "paper-title.mjs", "daily-papers.js"]:
         publish_asset(WEB / "portal" / asset, WEB / "dist" / asset)
     author_assets = WEB / "dist/author-assets"
     author_assets.mkdir(exist_ok=True)
@@ -650,6 +652,8 @@ def portal():
     publish_asset(WEB / "src/content/shared/copy-text.mjs", author_assets / "copy-text.mjs")
     publish_asset(WEB / "src/content/shared/paper-reading-state.mjs", author_assets / "paper-reading-state.mjs")
     write_json(WEB / "dist/catalog.json", {"title": "PaperReading", "datasets": entries})
+    write_json(WEB / "dist/daily-papers/feed.json",
+               daily_papers(ROOT / "library", datasets, datetime.now(timezone.utc).date()))
     build_tracking(WEB / "dist", datasets)
     # Each edition compresses its own build and data. The portal owns only these entries.
     for path in (WEB / "dist").iterdir():
