@@ -954,6 +954,16 @@
     "arxiv_title": "IGen: Scalable Data Generation for Robot Learning from Open-World Images",
     "arxiv_author_roster_hash": "623c74f3cacc2c3dcd57aa18cc4266700b50fd7a98290c50946ba51b142b2e75"
   },
+  "10410b50c852e93d78672013": {
+    "related_source": {
+      "title": "FVBench: Benchmarking Deepfake Video Detection Capability of Large Multimodal Models",
+      "original_url": "https://cvpr.thecvf.com/virtual/2026/poster/39030",
+      "url": "https://github.com/IntMeGroup/FVBench",
+      "label": "作者发布的代码与数据",
+      "verified_at": "2026-11-29",
+      "evidence_url": "https://minxiongkuo.github.io/publication.html"
+    }
+  },
   "107a9b46e8439219d8fbbbc3": {
     "arxiv_url": "https://arxiv.org/abs/2512.10949v1",
     "arxiv_title": "Are We Ready for RL in Text-to-3D Generation? A Progressive Investigation",
@@ -4830,6 +4840,15 @@
     "arxiv_title": "Unlocking the Power of Critical Factors for 3D Visual Geometry Estimation",
     "arxiv_author_roster_hash": "10c6840bf161b7d75de52538121f418e45b636e3fccdb82a4b505f7a2b92c097"
   },
+  "58a76c5296c8f6e6366ec42b": {
+    "related_source": {
+      "title": "Boundary-Responsive Differentiable Gating for Superpixel-Based Segmentation",
+      "original_url": "https://cvpr.thecvf.com/virtual/2026/poster/36246",
+      "url": "https://fatma936-sudo.github.io/BRDG/",
+      "label": "作者项目页（含海报与报告）",
+      "verified_at": "2026-11-29"
+    }
+  },
   "58db05fc6eb4b557f776937b": {
     "arxiv_url": "https://arxiv.org/abs/2603.05769v1",
     "arxiv_title": "Layer-wise Instance Binding for Regional and Occlusion Control in Text-to-Image Diffusion Transformers",
@@ -5925,6 +5944,15 @@
     "arxiv_title": "Lynx: Towards High-Fidelity Personalized Video Generation",
     "arxiv_author_roster_hash": "6d69eb2705fec5b4bd3c517ad13972a0042bffe00c54198a60f5f49f68053a40"
   },
+  "6da63811217ac4fc899fe742": {
+    "related_source": {
+      "title": "Composite-Attribute Person Re-Identification via Pose-Guided Disentanglement",
+      "original_url": "https://cvpr.thecvf.com/virtual/2026/poster/39690",
+      "url": "https://kartikp7.github.io/ca_reid_project/",
+      "label": "作者项目页（含摘要和实验）",
+      "verified_at": "2026-11-29"
+    }
+  },
   "6dd8075ade4e12d9dbd6ec83": {
     "arxiv_url": "https://arxiv.org/abs/2605.25813v1",
     "arxiv_title": "Extending Embodied Question Answering from Perception to Decision",
@@ -6534,6 +6562,17 @@
     "arxiv_url": "https://arxiv.org/abs/2512.13684v2",
     "arxiv_title": "Recurrent Video Masked Autoencoders",
     "arxiv_author_roster_hash": "a923191f094fdf490f68c08b6052256e55259f46d54ecfb1ed2713dd3147119c"
+  },
+  "7839e625daffe6ffe186dfa3": {
+    "related_source": {
+      "title": "AutoDebias: An Automated Framework for Detecting and Mitigating Backdoor Biases in Text-to-Image Models",
+      "original_url": "https://cvpr.thecvf.com/virtual/2026/poster/36528",
+      "url": "https://arxiv.org/abs/2508.00445v2",
+      "label": "arXiv 作者稿",
+      "verified_at": "2026-11-29",
+      "evidence_url": "https://cvpr.thecvf.com/virtual/2026/poster/36528",
+      "source_title": "AutoDebias: Automated Framework for Debiasing Text-to-Image Models"
+    }
   },
   "784d74008629858074675e86": {
     "arxiv_url": "https://arxiv.org/abs/2603.29941v1",
@@ -9302,6 +9341,15 @@
     "arxiv_title": "FUN REC * Reconstructing Functional 3D Scenes from Egocentric Interaction Videos",
     "arxiv_author_roster_hash": "9697ccf6b53b127eb1bb3ba314f9dbab512a93c5257e4862335faa4994f76154"
   },
+  "adefc1c70e4dad53c3f7d227": {
+    "related_source": {
+      "title": "RECS4R: Bridging Semantics and Geometry for Referring Remote Sensing Interpretation",
+      "original_url": "https://cvpr.thecvf.com/virtual/2026/poster/36204",
+      "url": "https://ipiu.xidian.edu.cn/info/1097/3277.htm#:~:text=RECS4R",
+      "label": "作者机构项目介绍",
+      "verified_at": "2026-11-29"
+    }
+  },
   "adf12cca684f4518ba20ca30": {
     "arxiv_url": "https://arxiv.org/abs/2512.02650v2",
     "arxiv_title": "Hear What Matters! Text-conditioned Selective Video-to-Audio Generation",
@@ -9636,6 +9684,15 @@
     "arxiv_url": "https://arxiv.org/abs/2604.14622v1",
     "arxiv_title": "Multigrain-aware Semantic Prototype Scanning and Tri-Token Prompt Learning Embraced High-Order RWKV for Pan-Sharpening",
     "arxiv_author_roster_hash": "af26a74f5e2ba6ff5758c1bca7cbcbf24779a21944e0a3638f456b5f3748a2ce"
+  },
+  "b307ff1d00a1e83b2098f3c3": {
+    "related_source": {
+      "title": "SAM2Text: Towards Prompt-Free and Multi-Resolution Video Scene Text Segmentation",
+      "original_url": "https://cvpr.thecvf.com/virtual/2026/poster/38558",
+      "url": "https://ia.cas.cn/xwzx/ttxw/202603/t20260317_8160775.html#:~:text=SAM2Text",
+      "label": "作者机构项目介绍",
+      "verified_at": "2026-11-29"
+    }
   },
   "b30c9044329f7f590fc44fe9": {
     "arxiv_url": "https://arxiv.org/abs/2512.22120v2",

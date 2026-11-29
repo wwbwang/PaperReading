@@ -964,6 +964,18 @@
     "arxiv_title": "RigidDriveGS: Object-Centric Vehicle Reconstruction from Fixed Multi-Camera Drive-Through Captures",
     "arxiv_author_roster_hash": "44c4302e8caf7661d28f6ba9a4d2bf9282d621f1bd0fd43b1f9fdd016100dec4"
   },
+  "7f01340276e85ba2cc81cebf": {
+    "related_source": {
+      "title": "Mitigating Shape-based Information Leakage in Point Cloud via Differentiable Center Learning",
+      "original_url": "https://wacv.thecvf.com/virtual/2027/poster/2639",
+      "url": "https://arxiv.org/abs/2402.02088v4",
+      "label": "arXiv 作者稿（题名和署名有变化）",
+      "source_title": "Mitigating Prior Shape Bias in Point Clouds via Differentiable Center Learning",
+      "authors": ["Zhe Li", "Xiying Wang", "Jinglin Zhao", "Zheng Wang", "Debin Liu", "Laurence T. Yang"],
+      "evidence_url": "https://gentlefress.github.io/publications/",
+      "verified_at": "2026-11-29"
+    }
+  },
   "7f924e9d8d5704c8128a95b9": {
     "arxiv_url": "https://arxiv.org/abs/2610.22921v1",
     "arxiv_title": "MaskMerge: Structure-aware Token Merging for Efficient Instance Segmentation",
