@@ -209,7 +209,7 @@ class LibraryBuildTests(unittest.TestCase):
             self.assertEqual(json.loads((web / "src/data.json").read_text())["exportPreferences"], preferences)
 
     def exercise_build(self, fail=False, corrupt=False, stale_coverage=False, participant_stats=False,
-                       compression_failure=False, open_reader=False, reviewed_stats=False):
+                       compression_failure=False, open_reader=False, reviewed_stats=False, repair=False):
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)
             web = root / "web"
@@ -247,6 +247,14 @@ class LibraryBuildTests(unittest.TestCase):
                 file.parent.mkdir(parents=True, exist_ok=True)
                 file.write_text("old site")
             revision = "a" * 64
+            old_bootstrap = f"snapshot.{'b' * 64}.json"
+            bootstrap = f"snapshot.{'c' * 64}.json"
+            if repair:
+                old.write_text(f'<meta name="data-app-local-snapshot" content="{old_bootstrap}">old site')
+                old.with_name(old_bootstrap).write_text('{"previous":true}')
+            original_html = old.read_text()
+            new_html = f'<meta name="data-app-local-snapshot" content="{bootstrap}">current site'
+            expected_html = original_html
 
             def snapshot(year, assets):
                 self.assertEqual(year, 2027)
@@ -264,7 +272,7 @@ class LibraryBuildTests(unittest.TestCase):
             def compile_site(command, **kwargs):
                 # The old site must stay served throughout compilation.
                 self.assertEqual(other.read_text(), "old site")
-                self.assertEqual(old.read_text(), "old site")
+                self.assertEqual(old.read_text(), expected_html)
                 self.assertEqual((web / "src/data.json").read_text(), '{"original":true}')
                 if "--project-dir" not in command:
                     self.assertEqual(Path(command[2]).name, "index.mjs")
@@ -297,7 +305,8 @@ class LibraryBuildTests(unittest.TestCase):
                 if fail:
                     raise subprocess.CalledProcessError(1, command)
                 (project / "dist").mkdir()
-                (project / "dist/index.html").write_text("current site")
+                (project / "dist/index.html").write_text(new_html)
+                (project / "dist" / bootstrap).write_text('{"current":true}')
 
             compress = build.compress
             rmtree = build.shutil.rmtree
@@ -309,7 +318,7 @@ class LibraryBuildTests(unittest.TestCase):
                 return rmtree(path, *args, **kwargs)
 
             def compress_before_publication(path):
-                self.assertEqual(old.read_text(), "old site")
+                self.assertEqual(old.read_text(), expected_html)
                 if compression_failure:
                     raise OSError("Compression failed")
                 compress(path)
@@ -330,7 +339,20 @@ class LibraryBuildTests(unittest.TestCase):
                     build.build_one("iclr", 2027)
                 self.assertEqual(read_snapshot.call_count, 0 if corrupt else 1)
                 self.assertEqual(compiler.call_count, 0 if corrupt else 1 if fail else 2)
-            self.assertEqual(old.read_text(), "old site" if fail or corrupt or compression_failure else "current site")
+                if repair:
+                    previous = old.with_name(old_bootstrap)
+                    self.assertEqual(previous.read_text(), '{"previous":true}')
+                    expected_html = new_html
+                    build.build_one("iclr", 2027)
+                    self.assertEqual(compiler.call_count, 2)
+                    assets = web / "dist/data/iclr/2027" / revision
+                    (assets / "00.json").unlink()
+                    (assets / "_search.sqlite3").unlink()
+                    build.build_one("iclr", 2027)
+                    self.assertEqual(compiler.call_count, 4)
+                    self.assertEqual((assets / "00.json").read_text(), '{"current":"details"}')
+                    self.assertEqual(previous.read_text(), '{"previous":true}')
+            self.assertEqual(old.read_text(), original_html if fail or corrupt or compression_failure else new_html)
             self.assertEqual(old.with_suffix(".html.gz").is_file(), not (fail or corrupt or compression_failure))
             if not fail and not corrupt and not compression_failure:
                 database = web / "dist/data/iclr/2027" / revision / "_search.sqlite3"
@@ -349,6 +371,9 @@ class LibraryBuildTests(unittest.TestCase):
 
     def test_build_reads_fresh_source_without_reusing_deployed_snapshot(self):
         self.exercise_build()
+
+    def test_keeps_previous_bootstrap_and_recovers_missing_snapshot_assets(self):
+        self.exercise_build(repair=True)
 
     def test_publish_completes_while_an_old_reader_holds_the_retired_index(self):
         self.exercise_build(open_reader=True)

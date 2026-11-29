@@ -374,6 +374,26 @@ def clear_retired_edition(path):
             shutil.rmtree(path)
 
 
+def dashboard_bootstrap(directory):
+    try:
+        with (directory / "index.html").open("rb") as page:
+            match = re.search(rb'<meta name="data-app-local-snapshot" content="(snapshot\.[a-f0-9]{64}\.json)">',
+                              page.read(8192))
+    except FileNotFoundError:
+        return None
+    return match[1].decode("ascii") if match else None
+
+
+def intact_build(dist, target, fingerprint):
+    try:
+        stamp = json.loads((target / "authored-build.json").read_text())
+        paths = [dist / path for path in stamp["requiredFiles"]]
+        return (stamp["inputSha256"] == fingerprint
+                and bool(paths) and all(path.is_file() and path.stat().st_size > 0 for path in paths))
+    except (FileNotFoundError, KeyError, ValueError, TypeError):
+        return False
+
+
 def build_one(venue, year, project=None, builder=None):
     dist = WEB / "dist"
     target = dist / venue / str(year)
@@ -438,8 +458,7 @@ def build_one(venue, year, project=None, builder=None):
     if expected and hashlib.sha256((source / "papers.jsonl").read_bytes()).hexdigest() != expected:
         raise ValueError("Normalized paper snapshot checksum mismatch")
     fingerprint = digest.hexdigest()
-    stamp = target / "authored-build.json"
-    if stamp.exists() and json.loads(stamp.read_text()).get("inputSha256") == fingerprint and (target / "index.html").exists() and (target / "_reader.sqlite3").exists():
+    if intact_build(dist, target, fingerprint):
         print(f"Unchanged {venue} {year}", flush=True)
         return
     with tempfile.TemporaryDirectory(prefix="library-build-", dir=ROOT / ".runtime") as temp:
@@ -500,21 +519,41 @@ def build_one(venue, year, project=None, builder=None):
         subprocess.run(["node", "--disable-warning=ExperimentalWarning", str(ROOT / "tools/reader/index.mjs"),
                         str(project / "src/data.json"), str(assets), str(project / "dist/_reader.sqlite3")], check=True)
         ready = project / "dist"
-        write_json(ready / "authored-build.json", {"inputSha256": fingerprint})
-        compress(ready)
-        if assets:
+        bootstrap = dashboard_bootstrap(ready)
+        if not bootstrap or not (ready / bootstrap).is_file():
+            raise ValueError("Compiled dashboard is missing its data snapshot")
+        previous_bootstrap = dashboard_bootstrap(target)
+        if previous_bootstrap == bootstrap:
+            previous_bootstrap = next((path.name for path in target.glob("snapshot.*.json")
+                                       if path.name != bootstrap and re.fullmatch(r"snapshot\.[a-f0-9]{64}\.json", path.name)), None)
+        if previous_bootstrap:
+            for suffix in ("", ".gz", ".br"):
+                previous_file = target / (previous_bootstrap + suffix)
+                if previous_file.is_file():
+                    os.link(previous_file, ready / previous_file.name)
+        required = [target / name for name in ("index.html", "_reader.sqlite3", bootstrap)]
+        if assets.is_dir():
             destination = dist / "data" / venue / str(year) / data["iclr"]["revision"]
             destination.parent.mkdir(parents=True, exist_ok=True)
+            required.extend(destination / asset.name for asset in assets.iterdir() if asset.is_file())
+            search = destination / "_search.sqlite3"
+            if (not search.is_file() or search.stat().st_size == 0) and len(data["queries"]["papers"]["rows"]) >= MIN_INDEXED_PAPERS:
+                prepare_search_index(assets / search.name)
             if not destination.exists():
-                if len(data["queries"]["papers"]["rows"]) >= MIN_INDEXED_PAPERS:
-                    prepare_search_index(assets / "_search.sqlite3")
                 compress(assets)
                 reuse_latest_chunks(assets, destination.parent)
                 assets.rename(destination)
             else:
+                for asset in assets.iterdir():
+                    published = destination / asset.name
+                    if not published.is_file() or published.stat().st_size == 0:
+                        asset.replace(published)
                 compress(destination)
             if data["queries"]["papers"]["rows"]:
-                prepare_snapshot_ranking((destination / "_search.sqlite3").resolve())
+                prepare_snapshot_ranking(search.resolve())
+        write_json(ready / "authored-build.json", {"inputSha256": fingerprint,
+                   "requiredFiles": [str(path.relative_to(dist)) for path in required]})
+        compress(ready)
         target.parent.mkdir(parents=True, exist_ok=True)
         old = temporary / "old"
         retired = temporary.parent / "retired-editions"
