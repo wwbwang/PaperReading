@@ -352,7 +352,7 @@ export function DashboardContent() {
       <button type="button" className={`iclr-button${!recognized ? " is-active" : ""}`} aria-pressed={!recognized} onClick={() => recordFilters({ recognitionLabel: null })}>全部</button>
       {recognition.map((view, index) => <button key={view.label} type="button" className={`iclr-button${view === recognized ? " is-active" : ""}`}
         aria-pressed={view === recognized} onClick={() => recordFilters({ recognitionLabel: view.label })}>{view.label} · {searching || searchError ? "—" : number(recognitionCounts[index])}</button>)}
-      {recognized?.source && <a href={recognized.source} target="_blank" rel="noopener noreferrer">名单来源 ↗</a>}
+      {recognized?.source && <a href={recognized.source} target="_blank" rel="noopener noreferrer">{recognized.evidence ? "评奖规则 ↗" : "名单来源 ↗"}</a>}
     </div>}
     <div className="iclr-filters">
       {scales && <label><span>评分量表</span><select name="score-scale" value={scoreScale}
@@ -496,7 +496,9 @@ export function DashboardContent() {
                   <span className="iclr-status" data-status={paper.status}>{STATUS_LABELS[paper.status] || paper.status}</span>
                   {recognition.filter(group => group.ids.has(paper.id) && group.label !== paper.program_type
                     && group.label.toLowerCase() !== paper.status?.toLowerCase())
-                    .map(group => <span className="iclr-status" key={group.label} data-presentation>{group.label}</span>)}
+                    .map(group => group.evidence?.[paper.id]
+                      ? <a className="iclr-status" key={group.label} data-presentation href={group.evidence[paper.id]} target="_blank" rel="noopener noreferrer">{group.label} ↗</a>
+                      : <span className="iclr-status" key={group.label} data-presentation>{group.label}</span>)}
                   {paper.rating_count ? <>
                     <div className="iclr-paper-average">
                       <span className="iclr-muted">均分</span>

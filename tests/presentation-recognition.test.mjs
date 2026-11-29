@@ -71,7 +71,8 @@ for (const [edition, announcement] of Object.entries(announcements)) {
 for (const file of fs.readdirSync(new URL("presentations/", library)).filter(name => name.endsWith(".json"))) {
   const audits = JSON.parse(fs.readFileSync(new URL("presentations/" + file, library)));
   for (const [edition, audit] of Object.entries(audits)) {
-    const labels = new Set([...Object.keys(audit.groups ?? {}), ...Object.keys(audit.groupIds ?? {})]);
+    const labels = new Set([...Object.keys(audit.groups ?? {}), ...Object.keys(audit.groupIds ?? {}),
+      ...Object.keys(audit.groupEvidence ?? {})]);
     if (!labels.size) continue;
     const papers = papersPath(edition);
     test(edition + " official titles match distinct local papers", { skip: !fs.existsSync(papers) }, () => {
@@ -84,7 +85,13 @@ for (const file of fs.readdirSync(new URL("presentations/", library)).filter(nam
         assert.equal(titleIds.size, titles.length, label);
         const forumIds = audit.groupIds?.[label] ?? [];
         assert.equal(new Set(forumIds).size, forumIds.length, label);
-        assert.deepEqual(matched.find(g => g.label === label)?.ids, new Set([...titleIds, ...forumIds]), label);
+        const evidence = audit.groupEvidence?.[label] ?? {};
+        const group = matched.find(g => g.label === label);
+        assert.deepEqual(group?.ids, new Set([...titleIds, ...forumIds, ...Object.keys(evidence)]), label);
+        for (const [id, url] of Object.entries(evidence)) {
+          assert.equal(group?.evidence?.[id], url);
+          assert.match(url, /^https:\/\//);
+        }
         assert.match(audit.groupSources[label], /^https?:\/\//);
       }
     });

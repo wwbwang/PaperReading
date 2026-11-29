@@ -8,7 +8,7 @@ import { portalPaperAliases } from "./reading-state.mjs";
 import "../src/content/dashboard/iclr.css";
 import "./paper-reader.css";
 
-function PaperReader({ metadata, paper, detail, keywords, labels, reading }) {
+function PaperReader({ metadata, paper, detail, keywords, labels, labelSources, reading }) {
   const [, setVersion] = useState(0);
   const update = () => setVersion(n => n + 1);
   useEffect(() => {
@@ -25,7 +25,9 @@ function PaperReader({ metadata, paper, detail, keywords, labels, reading }) {
     <div className="reader-heading"><h1><AbstractText as="span" className="iclr-title-text" text={paper.title} /></h1><CopyTitle title={paper.title} /></div>
     <div className="iclr-paper-meta">
       <span className="iclr-status">{STATUS_LABELS[paper.status] || paper.status}</span>
-      {labels.filter(label => label.toLowerCase() !== paper.status.toLowerCase()).map(label => <span className="iclr-status" data-presentation key={label}>{label}</span>)}
+      {labels.filter(label => label.toLowerCase() !== paper.status.toLowerCase()).map(label => labelSources?.[label]
+        ? <a className="iclr-status" data-presentation key={label} href={labelSources[label]} target="_blank" rel="noopener noreferrer">{label} ↗</a>
+        : <span className="iclr-status" data-presentation key={label}>{label}</span>)}
       {paper.rating_count > 0 && <><strong>均分 {paper.rating_mean.toFixed(2)}{scale && ` / ${scale.max}`}</strong><Scores paper={paper} positiveThreshold={threshold} /><span>{paper.rating_count} 位评分</span></>}
       {scale && <span>{scale.label} · {scale.min}–{scale.max} 分</span>}
       <button className="iclr-button" type="button" aria-pressed={pending} onClick={() => {

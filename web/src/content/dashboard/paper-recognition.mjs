@@ -5,6 +5,7 @@ const AWARDS = [
   "Best Open Source Software", "Best Interactive Art", "Honorable Mention – Interactive Art",
   "Best Demo", "Best Demo Finalist", "Most Popular Demo", "Best Interactive Experience Demo",
   "Distinguished Paper", "Editors' Choice", "Honorable Mention", "Student Honorable Mention", "Runner-Up", "Award Candidate", "Top 3%",
+  "CVPR Compute Gold Star", "CVPR Compute Transparency Champion", "Efficient CVPR Badge",
 ];
 const PRESENTATIONS = ["Oral", "Oral (SIGGRAPH Asia)", "Spotlight", "Highlight", "Poster", "Journal Presentation"];
 const TRACKS = ["Creative AI Track"];
@@ -31,10 +32,13 @@ export function paperRecognition(rows, announcement, audit) {
       byTitle.set(key, byTitle.has(key) ? null : row.id);
     }
   }
-  if (audit?.groupIds) {
+  if (audit?.groupIds || audit?.groupEvidence) {
     const localIds = new Set(rows.map(row => row.id));
-    for (const [label, ids] of Object.entries(audit.groupIds)) {
+    for (const [label, ids] of Object.entries(audit.groupIds ?? {})) {
       for (const id of ids) if (localIds.has(id)) add(label, id);
+    }
+    for (const [label, evidence] of Object.entries(audit.groupEvidence ?? {})) {
+      for (const id of Object.keys(evidence)) if (localIds.has(id)) add(label, id);
     }
   }
   for (const [label, titles] of Object.entries(groups)) {
@@ -46,5 +50,6 @@ export function paperRecognition(rows, announcement, audit) {
   return GROUPS.filter(label => matches.has(label)).map(label => ({
     label, ids: matches.get(label),
     source: audit?.groupSources?.[label] ?? (announcement?.groups?.[label] ? (announcement.groupSources?.[label] ?? announcement.source) : null),
+    evidence: audit?.groupEvidence?.[label],
   }));
 }

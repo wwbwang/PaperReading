@@ -24,8 +24,12 @@ if (rows.length) {
       for (const paper of papers) {
         const detail = details[paper.id];
         if (!detail || !keywords.has(paper.id)) throw new Error("Missing detail for " + paper.id);
-        const labels = groups.filter(g => g.ids.has(paper.id)).map(g => g.label);
-        insert.run(paper.id, JSON.stringify({paper, detail, keywords: keywords.get(paper.id), labels}));
+        const paperGroups = groups.filter(g => g.ids.has(paper.id));
+        const labels = paperGroups.map(g => g.label);
+        const labelSources = Object.fromEntries(paperGroups.filter(g => g.evidence?.[paper.id])
+          .map(g => [g.label, g.evidence[paper.id]]));
+        insert.run(paper.id, JSON.stringify({paper, detail, keywords: keywords.get(paper.id), labels,
+          ...(Object.keys(labelSources).length ? {labelSources} : {})}));
       }
     }
   } finally { search.close(); }
