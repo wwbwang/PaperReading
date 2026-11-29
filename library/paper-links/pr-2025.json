@@ -747,5 +747,35 @@
       "evidence_url": "https://doi.org/10.1016/j.patcog.2024.111180",
       "verified_at": "2026-11-29"
     }
+  },
+  "0504d86e25d1a7eb607b953f": {
+    "related_source": {
+      "title": "UPT-Flow: Multi-scale transformer-guided normalizing flow for low-light image enhancement",
+      "original_url": "https://doi.org/10.1016/j.patcog.2024.111076",
+      "url": "https://github.com/NJUPT-IPR-XuLintao/UPT-Flow",
+      "label": "作者代码",
+      "evidence_url": "https://github.com/NJUPT-IPR-XuLintao/UPT-Flow/blob/7432b6b84344d6a69d6914d21d50bdb8b42c2ca1/README.md",
+      "verified_at": "2026-11-29"
+    }
+  },
+  "0efdf2a37be47eba75b8359e": {
+    "related_source": {
+      "title": "UniRTL: A universal RGBT and low-light benchmark for object tracking",
+      "original_url": "https://doi.org/10.1016/j.patcog.2024.110984",
+      "url": "https://github.com/Liamzh0331/Unismot",
+      "label": "作者代码",
+      "evidence_url": "https://github.com/Liamzh0331/Unismot/blob/733869dafb471c09987a892d3bedd3f59d25a949/README.md",
+      "verified_at": "2026-11-29"
+    }
+  },
+  "b2f4bbc05b914ebeb773c5f1": {
+    "related_source": {
+      "title": "Dilated feature distillation attention network for efficient image super-resolution",
+      "original_url": "https://doi.org/10.1016/j.patcog.2025.111856",
+      "url": "https://github.com/Supereeeee/DFDAN",
+      "label": "作者代码",
+      "evidence_url": "https://github.com/Supereeeee/DFDAN/blob/cb0b40d3e95b25c0b98103a23bc24ff0e9ab665e/README.md",
+      "verified_at": "2026-11-29"
+    }
   }
 }

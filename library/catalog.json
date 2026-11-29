@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T12:19:22.731859+00:00",
+  "generated_at": "2026-11-29T12:26:34.849485+00:00",
   "venues": 24,
   "datasets": [
     {
@@ -4776,11 +4776,11 @@
       "status": "available",
       "message": "已缓存公开记录；字段覆盖见下方统计。",
       "abstract_supplement": "library/abstracts/pr-2025.jsonl",
-      "sha256": "fe03e7fd74c97a26fcb8a9996f05e907c8ad128a080aa6ef8c3a44376b86ffed",
+      "sha256": "7190751fbd91cc67c9ae38b6bb06d2f747bb92669e66894aaa3bd52824e64df2",
       "paper_count": 888,
       "preprint_abstract_count": 1,
-      "abstract_count": 297,
-      "external_abstract_count": 589,
+      "abstract_count": 299,
+      "external_abstract_count": 587,
       "author_count": 888,
       "keyword_count": 4,
       "scored_count": 0,
@@ -4797,7 +4797,7 @@
       ],
       "keyword_supplement": "library/keywords/pr-2025.jsonl",
       "manifest_path": "library/pr/2025/manifest.json",
-      "manifest_sha256": "83adc984d82148de1b97e8db99597e2b0e70ade9f7b97c60e14cd01d9db5dc50",
+      "manifest_sha256": "ed3b0a2bc684b00205c9b74684391dc504ba88ea710879703958a166aaca1efd",
       "raw_response_count": 9
     },
     {
@@ -4818,11 +4818,11 @@
       "message": "已缓存公开记录；字段覆盖见下方统计。",
       "publication_supplement": "library/publications/pr-2026.jsonl",
       "abstract_supplement": "library/abstracts/pr-2026.jsonl",
-      "sha256": "0a2dde29fbb860e207b08b7d4e4730dd958a2405c7cc9c3421f6b83e410e16db",
+      "sha256": "9aa5a70cafef31f95c2da887769164bcb89ae6790ac9c92f95332a8133fd843b",
       "paper_count": 2580,
       "preprint_abstract_count": 15,
-      "abstract_count": 717,
-      "external_abstract_count": 1835,
+      "abstract_count": 718,
+      "external_abstract_count": 1834,
       "author_count": 2580,
       "keyword_count": 1,
       "scored_count": 0,
@@ -4844,7 +4844,7 @@
       ],
       "keyword_supplement": "library/keywords/pr-2026.jsonl",
       "manifest_path": "library/pr/2026/manifest.json",
-      "manifest_sha256": "6bf8ba8aeed86a2b2e223bab6b62ccafee3c563d63c09ea4856b759039b0f0d9",
+      "manifest_sha256": "d130c5b8e13de3d35182958d2f7177faa67ef7a4056468971d5f9f36e57117e3",
       "raw_response_count": 14
     },
     {
