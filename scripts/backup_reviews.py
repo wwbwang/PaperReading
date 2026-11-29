@@ -37,7 +37,7 @@ def copy_and_hash(source, output):
     return digest.hexdigest()
 
 
-def add_json(archive, name, content):
+def add_bytes(archive, name, content):
     info = tarfile.TarInfo(name)
     info.size = len(content)
     archive.addfile(info, BytesIO(content))
@@ -74,10 +74,10 @@ def backup(root, output):
                 for path in sorted((folder / "review_text").glob("*.json")):
                     name = path.relative_to(root).as_posix()
                     if LEGACY.fullmatch(path.relative_to(folder).as_posix()):
-                        manifest["files"][name] = add_json(archive, name, path.read_bytes())
+                        manifest["files"][name] = add_bytes(archive, name, path.read_bytes())
             if not manifest["files"]:
                 raise ValueError("No local review caches found")
-            add_json(archive, MANIFEST, json.dumps(manifest, ensure_ascii=False, indent=2).encode())
+            add_bytes(archive, MANIFEST, json.dumps(manifest, ensure_ascii=False, indent=2).encode())
         (stage / "backup.tar.gz").replace(output)
     return manifest
 

@@ -220,6 +220,17 @@ python scripts/backup_reviews.py restore .runtime/review-backups/public-reviews.
 
 **2026 数据独立保存在 `iclr2026/`，并在 `/iclr/2026/` 提供浏览。** 历史快照说明见 [iclr2026/README.md](iclr2026/README.md)。两个年份独立构建评分尺度、来源、详情与搜索库，并校验来源年份和评分范围。
 
+### 论文快照备份
+
+可将当前目录中的各届论文快照、ICLR 镜像及已发布快照引用的 Crossref 响应打包，保留重建站点和 Daily Papers 所需的数据。恢复时会检查文件清单及原始快照校验值，目标为新目录。
+
+```sh
+python scripts/backup_papers.py create .runtime/review-backups/paper-snapshots.tar.gz
+python scripts/backup_papers.py restore .runtime/review-backups/paper-snapshots.tar.gz /path/to/new-restore-directory
+```
+
+恢复后的文件按原路径放进对应版本的仓库，即可用现有构建命令重建。公开审稿正文使用上面的独立备份。
+
 ## 抓取、更新与运行
 
 抓取和服务脚本使用 Python 3.10+ 标准库；网站构建使用已安装的 Data 仪表盘组件及 Node.js 24。首次构建单篇阅读器时会按 `tools/reader/package-lock.json` 安装依赖，也可先运行 `npm ci --prefix tools/reader`。以下命令在项目根目录执行。抓取器默认年份为 **2027**；网站构建默认同时生成 **2026 和 2027**。
