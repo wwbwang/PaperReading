@@ -46,9 +46,14 @@ class PaperReadingTests(unittest.TestCase):
                 ("noise", "", "", "", "video denoising"),
                 ("uhd", "", "", "raw to raw denoising for extreme low light ultra hd video", ""),
                 ("joint", "", "", "low light video enhancement frame interpolation and deblurring", ""),
+                ("upscalers", "", "", "turbovsr fantastic video upscalers and where to find them", ""),
+                ("low-light", "", "", "a memory controller dominated network for low light video enhancement", ""),
+                ("low-light-reverse", "", "", "", "enhancement of low illumination videos"),
                 ("cn-image", "", "", "", "图像超分辨率"),
                 ("cn-literal", "", "图像修复", "", ""),
                 ("generation", "", "", "denoising for real world video generation", ""),
+                ("enhancement-unrelated", "", "", "video enhancement for 4d avatarization", ""),
+                ("interpolation-unrelated", "", "", "video frame interpolation", ""),
                 ("unrelated", "", "single image super resolution", "video tracking", "")])
             db.commit()
         cls.server = ThreadingHTTPServer(("127.0.0.1", 0), partial(DashboardHandler, directory=str(root)))
@@ -69,16 +74,20 @@ class PaperReadingTests(unittest.TestCase):
     def test_expansion_extends_literal_results_and_preserves_scope_and_exclusions(self):
         self.assertEqual(self.search()["ids"], ["literal"])
         expanded = self.search(subtopics="1")
-        self.assertEqual(set(expanded["ids"]), {"literal", "vsr", "degraded", "noise", "uhd", "joint"})
+        self.assertEqual(set(expanded["ids"]), {"literal", "vsr", "degraded", "noise", "uhd", "joint",
+                                                "upscalers", "low-light", "low-light-reverse"})
         self.assertEqual(expanded["matches"], {"vsr": "视频超分辨率", "degraded": "视频超分辨率",
-                                              "noise": "视频去噪", "uhd": "视频去噪", "joint": "视频去模糊"})
+                                              "noise": "视频去噪", "uhd": "视频去噪", "joint": "视频低光增强",
+                                              "upscalers": "视频超分辨率", "low-light": "视频低光增强",
+                                              "low-light-reverse": "视频低光增强"})
         for query in ("视频修复", "视频复原"):
             with self.subTest(query=query):
                 self.assertEqual(self.search(query)["ids"], [])
                 self.assertEqual(self.search(query, subtopics="1"), expanded)
         self.assertEqual(self.search("diffusion restoration video", subtopics="1")["ids"], ["literal", "vsr"])
         self.assertEqual(self.search(subtopics="1", keyword_scope="keywords")["ids"], ["literal"])
-        self.assertEqual(set(self.search(subtopics="1", exclude="diffusion")["ids"]), {"degraded", "noise", "uhd", "joint"})
+        self.assertEqual(set(self.search(subtopics="1", exclude="diffusion")["ids"]),
+                         {"degraded", "noise", "uhd", "joint", "upscalers", "low-light", "low-light-reverse"})
 
     def test_indexed_expansion_preserves_language_scope_and_exclusions(self):
         if not prepare_search_index(self.search_database):

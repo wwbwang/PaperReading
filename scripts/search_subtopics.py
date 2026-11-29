@@ -8,12 +8,13 @@ from scripts.paper_keywords import keyword_search_text
 PARENTS = json.loads((Path(__file__).resolve().parents[1] /
                       "web/src/content/dashboard/restoration-topics.json").read_text())
 CHILDREN = (
-    ("超分辨率", ("super resolution", "superresolution", "upscaling"), ("超分辨率", "超分")),
+    ("超分辨率", ("super resolution", "superresolution", "upscaling", "upscale", "upscaler", "upscalers"), ("超分辨率", "超分")),
     ("去噪", ("denoising", "noise removal"), ("去噪", "降噪")),
     ("去模糊", ("deblurring", "debluring", "blur removal"), ("去模糊",)),
     ("去压缩伪影", ("deblocking", "compression artifact removal", "decompression artifact reduction"), ("去压缩伪影", "去块效应")),
     ("去雨", ("deraining", "rain removal"), ("去雨",)),
     ("去雾", ("dehazing", "haze removal"), ("去雾",)),
+    ("低光增强", ("low light enhancement", "low light restoration"), ("低光增强", "低照度增强")),
     ("补全", ("inpainting", "hole filling"), ("补全",)),
 )
 ENGLISH_TASKS = tuple(task for _, english, _ in CHILDREN for task in english)
@@ -28,12 +29,15 @@ def direction_pattern(parent):
     other_task = r"(?! (?:generation|synthesis|diffusion|tracking|recognition|anomaly detection)\b)"
     joint_task = r"(?:enhancement(?: (?:and )?frame interpolation)?|frame interpolation) and "
     expressions = []
-    for i, (_, english, chinese) in enumerate(CHILDREN):
+    for i, (label, english, chinese) in enumerate(CHILDREN):
         task = "|".join(map(re.escape, english))
         translation = "|".join(map(re.escape, chinese))
         phrases = (rf"\b{medium}s? (?:{task_modifier}|{joint_task})(?:{task})\b",
                    rf"\b(?:{task}) (?:of |for |on )?(?:an? |the )?{media_modifier}{medium}s?\b{other_task}",
                    rf"{cn}(?:{translation})")
+        if label == "低光增强":
+            phrases += (rf"\blow (?:light|illumination) {medium}s? (?:enhancement|restoration)\b",
+                        rf"\benhancement of (?:an? |the )?low (?:light|illumination) {medium}s?\b{other_task}")
         expressions.append(f"(?P<c{i}>" + "|".join(phrases) + ")")
     return re.compile("|".join(expressions))
 
@@ -68,7 +72,8 @@ def matched_direction(parent, fields):
     medium, chinese = parent["medium"], parent["chinese"]
     pattern = PATTERNS[medium]
     for field in fields:
-        if not ((medium in field and any(task in field for task in ENGLISH_TASKS))
+        if not ((medium in field and (any(task in field for task in ENGLISH_TASKS)
+                                     or "low light" in field or "low illumination" in field))
                 or (chinese in field and any(task in field for task in CHINESE_TASKS))):
             continue
         match = pattern.search(field)
