@@ -3131,6 +3131,71 @@
       "verification_url": "https://kruegert.github.io/about.html"
     }
   },
+  "B8Ce4MQwNb": {
+    "related_source": {
+      "title": "In a Grove, Again: Optimizing over Feasible Event Histories for Incentive-Driven Testimony",
+      "original_url": "https://openreview.net/forum?id=B8Ce4MQwNb",
+      "url": "https://tsuzzy.github.io/In_a_Grove/",
+      "label": "作者项目页",
+      "verified_at": "2026-11-29",
+      "verification_url": "https://github.com/tsuzzy/In_a_Grove"
+    }
+  },
+  "GYefyKhsBx": {
+    "related_source": {
+      "title": "Effort",
+      "original_url": "https://openreview.net/forum?id=GYefyKhsBx",
+      "url": "https://ahugh19.github.io/art/effort/",
+      "label": "作者项目页",
+      "verified_at": "2026-11-29"
+    }
+  },
+  "RghQTBZmdb": {
+    "related_source": {
+      "title": "Symbiotic Traces: An Ecological Record of Language Model Training",
+      "original_url": "https://openreview.net/forum?id=RghQTBZmdb",
+      "url": "https://ahugh19.github.io/art/symbiotic-traces/",
+      "label": "作者项目页",
+      "verified_at": "2026-11-29"
+    }
+  },
+  "ILzA5aLDOT": {
+    "related_source": {
+      "title": "COrigami: An AI Pipeline for Co-Designing Flat-Foldable Visually Recognisable Origami",
+      "original_url": "https://openreview.net/forum?id=ILzA5aLDOT",
+      "url": "https://arxiv.org/abs/2606.26299v1",
+      "label": "作者预印本（arXiv）",
+      "verified_at": "2026-11-29"
+    }
+  },
+  "jbSGA8gYAf": {
+    "related_source": {
+      "title": "Smell with Genji: Rediscovering Sensory Experience with an AI Co-Smelling Partner",
+      "original_url": "https://openreview.net/forum?id=jbSGA8gYAf",
+      "url": "https://arxiv.org/abs/2602.02785v2",
+      "label": "作者预印本（arXiv）",
+      "verified_at": "2026-11-29"
+    }
+  },
+  "M4wANp80Xm": {
+    "related_source": {
+      "title": "Incentives Shape How Humans Co-Create with Generative AI",
+      "original_url": "https://openreview.net/forum?id=M4wANp80Xm",
+      "url": "https://arxiv.org/abs/2604.03529v1",
+      "label": "作者预印本（arXiv）",
+      "verified_at": "2026-11-29"
+    }
+  },
+  "aQ9QCMx2Na": {
+    "related_source": {
+      "title": "Getting Motif-ated: Controllable AI Compositions from Injected Motif Prompts",
+      "original_url": "https://openreview.net/forum?id=aQ9QCMx2Na",
+      "url": "https://arxiv.org/abs/2609.32788v1",
+      "label": "作者预印本（arXiv）",
+      "verified_at": "2026-11-29",
+      "verification_url": "https://site-cpyang.github.io/publication/motifated/"
+    }
+  },
   "KKLTKVVHkM": {
     "arxiv_url": "https://arxiv.org/abs/2611.26759v1",
     "arxiv_title": "Windchime: an Audiovisual Installation with Audio-Language Model implementations",
