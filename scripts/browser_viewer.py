@@ -34,8 +34,20 @@ def asset_path(root, path):
     return resolved if resolved.is_relative_to(root.resolve()) and resolved.is_file() else None
 
 
+def read_asset(root, request_path):
+    path = asset_path(root, request_path)
+    if path is None:
+        return None
+    try:
+        return path.read_bytes(), mimetypes.guess_type(path.name)[0] or "application/octet-stream"
+    except FileNotFoundError:
+        return None
+
+
 async def serve_viewer(token, port, vnc_port, asset_root):
     from websockets.asyncio.server import serve
+
+    viewer_page = await asyncio.to_thread((ROOT / "scripts/browser_viewer.html").read_bytes)
 
     async def request(connection, request):
         parts = urlsplit(request.path)
@@ -53,16 +65,16 @@ async def serve_viewer(token, port, vnc_port, asset_root):
             response = connection.respond(HTTPStatus.FORBIDDEN, "Invalid browser origin")
         elif parts.path == "/":
             response = connection.respond(HTTPStatus.OK, "")
-            response.body = (ROOT / "scripts/browser_viewer.html").read_bytes()
+            response.body = viewer_page
             del response.headers["Content-Type"]
             response.headers["Content-Type"] = "text/html; charset=utf-8"
         else:
-            path = asset_path(asset_root, request.path)
-            response = connection.respond(HTTPStatus.OK if path else HTTPStatus.NOT_FOUND, "")
-            if path:
-                response.body = path.read_bytes()
+            asset = await asyncio.to_thread(read_asset, asset_root, request.path)
+            response = connection.respond(HTTPStatus.OK if asset else HTTPStatus.NOT_FOUND, "")
+            if asset:
+                response.body, content_type = asset
                 del response.headers["Content-Type"]
-                response.headers["Content-Type"] = mimetypes.guess_type(path.name)[0] or "application/octet-stream"
+                response.headers["Content-Type"] = content_type
         del response.headers["Content-Length"]
         response.headers["Content-Length"] = str(len(response.body))
         response.headers["Cache-Control"] = "no-store"

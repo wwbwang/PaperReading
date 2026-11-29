@@ -28,7 +28,7 @@ class BrowserReviewTests(unittest.IsolatedAsyncioTestCase):
                 ])) as fetch:
             pages = await browser.collect(2027, "paper")
             self.assertEqual(len(pages), 2)
-            self.assertEqual(fetch.await_args_list[1].args, ("forum", 2027, "paper", 1000))
+            self.assertEqual(fetch.await_args_list[1].args, ("forum", 2027, "paper", 1000, "iclr"))
             command.assert_awaited_once_with("Target.getTargets")
 
     async def test_challenge_and_rate_limit_stop_without_retrying(self):
@@ -47,6 +47,16 @@ class BrowserReviewTests(unittest.IsolatedAsyncioTestCase):
                 })):
             with self.assertRaises(browser.BrowserReviewError):
                 await browser.collect(2027, "paper")
+
+    async def test_absent_forum_is_distinct_from_public_forum_without_replies(self):
+        with patch.object(browser.browser_session, "command", AsyncMock(return_value=self.targets)), \
+                patch.object(browser, "fetch_page", AsyncMock()) as fetch:
+            fetch.return_value = {"status": "ok", "notes": [], "received": 0, "count": 0, "visible": False}
+            with self.assertRaises(browser.BrowserReviewError) as caught:
+                await browser.collect(2026, "paper", "neurips")
+            self.assertEqual(caught.exception.status, "unavailable")
+            fetch.return_value = {"status": "ok", "notes": [], "received": 1, "count": 1, "visible": True}
+            self.assertEqual(await browser.collect(2026, "paper", "neurips"), [fetch.return_value])
 
     async def test_api_errors_distinguish_verification_login_and_access_denial(self):
         captured = {}
@@ -78,15 +88,17 @@ class BrowserReviewTests(unittest.IsolatedAsyncioTestCase):
         note = {"id": "public", "forum": "paper", "readers": ["everyone"],
                 "invitations": ["ICLR.cc/2027/Conference/Submission1/-/Official_Review"],
                 "content": {"summary": {"value": "public text"},
-                            "secret": {"value": "DO NOT EXPORT", "readers": ["chairs"]}}}
+                            "secret": {"value": "DO NOT EXPORT", "readers": ["chairs"]},
+                            "restricted": {"value": "DO NOT EXPORT", "readers": ["everyone"], "nonreaders": ["group"]}}}
         notes = [note, {**note, "id": "private", "readers": ["chairs"]},
+                 {**note, "id": "restricted", "nonreaders": ["group"]},
                  {**note, "id": "wrong-forum", "forum": "other"}]
         # The old challenge tab may remain after login in a different tab. The API,
         # not the old page's URL, determines whether the shared session is ready.
         script = "globalThis.location={pathname:'/challenge'};globalThis.fetch=async(url,opts)=>{if(new URL(url).searchParams.get('count')!=='true' || opts.credentials!=='include') throw Error('Invalid request');return {ok:true,status:200,headers:new Headers({'content-type':'application/json'}),json:async()=>(DATA)}};EXPR.then(r=>console.log(JSON.stringify(r)));"
-        script = script.replace("DATA", json.dumps({"notes": notes, "count": 3})).replace("EXPR", captured["expression"])
+        script = script.replace("DATA", json.dumps({"notes": notes, "count": len(notes)})).replace("EXPR", captured["expression"])
         result = json.loads(subprocess.check_output(["node", "--input-type=module", "-e", script], text=True))
-        self.assertEqual(result["received"], 3)
+        self.assertEqual(result["received"], len(notes))
         self.assertEqual([n["id"] for n in result["notes"]], ["public"])
         self.assertNotIn("DO NOT EXPORT", json.dumps(result))
         self.assertIn("public text", json.dumps(result))
@@ -99,23 +111,26 @@ class BrowserReviewTests(unittest.IsolatedAsyncioTestCase):
             return {"result": {"value": {}}}
 
         with patch.object(browser.browser_session, "command", command):
-            await browser.fetch_submission_page("forum", 2027, 100, 100)
+            await browser.fetch_submission_page("forum", 2026, 100, 100, venue="neurips")
         review = {"id": "review", "forum": "paper", "readers": ["everyone"],
-                  "invitations": ["ICLR.cc/2027/Conference/Submission1/-/Official_Review"],
+                  "invitations": ["NeurIPS.cc/2026/Conference/Submission1/-/Official_Review"],
                   "content": {"summary": {"value": "public text"},
                               "secret": {"value": "PRIVATE FIELD", "readers": ["chairs"]}}}
         submission = {"id": "paper", "readers": ["everyone"],
-                      "invitations": ["ICLR.cc/2027/Conference/-/Submission"],
-                      "content": {"authors": {"value": "DO NOT EXPORT"}},
-                      "details": {"directReplies": [review, {**review, "id": "PRIVATE REVIEW", "readers": ["chairs"]}]}}
+                      "invitations": ["NeurIPS.cc/2026/Conference/-/Submission"],
+                      "content": {"authors": {"value": "DO NOT EXPORT"}, "title": {"value": "Public title"},
+                                  "abstract": {"value": "PRIVATE ABSTRACT", "readers": ["authors"]}},
+                      "details": {"directReplies": [review, {**review, "id": "PRIVATE REVIEW", "readers": ["chairs"]},
+                          {**review, "id": "OTHER VENUE", "invitations": ["ICML.cc/2026/Conference/Submission1/-/Review"]}]}}
         script = "globalThis.location={pathname:'/forum'};globalThis.fetch=async(url,opts)=>{const q=new URL(url).searchParams;if(q.get('details')!=='directReplies'||q.get('offset')!=='100'||opts.credentials!=='include')throw Error('Invalid request');return {ok:true,status:200,headers:new Headers({'content-type':'application/json'}),json:async()=>(DATA)}};EXPR.then(r=>console.log(JSON.stringify(r)));"
         payload = {"count": 1000, "notes": [submission, {**submission, "id": "PRIVATE PAPER", "readers": ["chairs"]}]}
         expression = script.replace("DATA", json.dumps(payload)).replace("EXPR", captured["expression"])
         result = json.loads(subprocess.check_output(["node", "--input-type=module", "-e", expression], text=True))
         self.assertEqual((result["status"], result["received"]), ("ok", 2))
         self.assertEqual([paper["id"] for paper in result["papers"]], ["paper"])
+        self.assertEqual(result["papers"][0]["title"], "Public title")
         self.assertEqual([note["id"] for note in result["papers"][0]["notes"]], ["review"])
-        for secret in ("PRIVATE FIELD", "PRIVATE REVIEW", "PRIVATE PAPER", "DO NOT EXPORT"):
+        for secret in ("PRIVATE FIELD", "PRIVATE REVIEW", "PRIVATE PAPER", "PRIVATE ABSTRACT", "OTHER VENUE", "DO NOT EXPORT"):
             self.assertNotIn(secret, json.dumps(result))
         del submission["details"]
         expression = script.replace("DATA", json.dumps({"count": 1, "notes": [submission]})).replace("EXPR", captured["expression"])

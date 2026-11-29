@@ -19,6 +19,14 @@ from urllib.request import ProxyHandler, Request, build_opener
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 from scripts.browser_reviews import BrowserReviewError, retrieve_pages
+from scripts.openreview_tracks import REVIEW_VENUES, review_tracks
+
+
+def review_directory(root, venue, year):
+    if venue == "iclr" and year in (2026, 2027):
+        return root / f"iclr{year}"
+    return root / "library" / venue / str(year) / "raw" / "public_reviews"
+
 
 TEXT_FIELDS = {
     "summary": "论文概述", "strengths": "优点", "weaknesses": "不足", "questions": "问题与建议",
@@ -32,6 +40,10 @@ TEXT_FIELDS = {
 _guard = threading.Lock()
 _blocked_until = 0
 _rate_limited_until = 0
+_browser_verification_until = 0
+REVIEW_MAX_AGE = 7 * 86400
+_refresh_slot = threading.BoundedSemaphore(1)
+_refresh_after = {}
 
 
 class BrowserVerificationRequired(Exception):
@@ -59,18 +71,20 @@ def unwrap(value):
     return value.get("value") if isinstance(value, dict) else value
 
 
-def public_notes(notes, year, paper_id):
+def public_notes(notes, year, paper_id, venue="iclr"):
     """Strip private notes and private fields before writing any cache."""
+    domain = re.escape(REVIEW_VENUES[venue])
+    track = "(?:" + "|".join(map(re.escape, review_tracks(venue, year))) + ")"
+    invitation = re.compile(rf"{domain}/{year}/{track}/(?:Paper|Submission)\d+/-/(?:Official_Review|Review)")
     result = []
     for note in notes:
         if (note.get("forum") != paper_id or note.get("ddate")
-                or "everyone" not in note.get("readers", [])
-                or not any(i.startswith(f"ICLR.cc/{year}/Conference/") and i.endswith("/-/Official_Review")
-                           for i in note.get("invitations", []))):
+                or note.get("nonreaders") or "everyone" not in note.get("readers", [])
+                or not any(invitation.fullmatch(i) for i in note.get("invitations", []))):
             continue
         clean = {k: note[k] for k in ("id", "forum", "readers", "invitations", "signatures", "mdate") if k in note}
         clean["content"] = {k: v for k, v in note.get("content", {}).items()
-                            if not isinstance(v, dict) or "readers" not in v or "everyone" in v["readers"]}
+                            if not isinstance(v, dict) or (not v.get("nonreaders") and ("readers" not in v or "everyone" in v["readers"]))}
         result.append(clean)
     return result
 
@@ -86,11 +100,11 @@ def reviewer_alias(signatures):
     return next(iter(aliases)) if len(aliases) == 1 else None
 
 
-def normalize(notes, year, paper_id):
+def normalize(notes, year, paper_id, venue="iclr"):
     """Keep only public official reviews for this forum and venue, keyed by alias."""
     reviews = []
     seen = set()
-    for note in public_notes(notes, year, paper_id):
+    for note in public_notes(notes, year, paper_id, venue):
         note_id = note.get("id")
         if not note_id or note_id in seen:
             continue
@@ -98,7 +112,10 @@ def normalize(notes, year, paper_id):
         content = note.get("content", {})
         sections = []
         for field, raw_value in content.items():
-            if field in {"title", "rating", "confidence", "soundness", "presentation", "informativeness", "contribution"}:
+            if field in {"title", "rating", "confidence", "soundness", "presentation", "informativeness", "contribution",
+                         "code_of_conduct", "flag_for_ethics_review", "recommendation", "overall_recommendation",
+                         "compliance_with_LLM_reviewing_policy", "code_of_conduct_acknowledgement",
+                         "quality", "clarity", "significance", "originality"}:
                 continue
             label = TEXT_FIELDS.get(field, field.replace("_", " ").capitalize())
             text = unwrap(raw_value)
@@ -106,78 +123,184 @@ def normalize(notes, year, paper_id):
                 sections.append({"field": field, "label": label, "text": text})
         reviews.append({"id": note_id, "reviewer": reviewer_alias(note.get("signatures", [])),
                         "url": f"https://openreview.net/forum?id={paper_id}&noteId={note_id}",
-                        "rating": unwrap(content.get("rating")), "modified_at": note.get("mdate"),
+                        "rating": next((unwrap(content[k]) for k in ("rating", "overall_recommendation", "recommendation")
+                                        if unwrap(content.get(k)) is not None), None), "modified_at": note.get("mdate"),
                         "sections": sections})
     return reviews
 
 
-def review_result(year, paper_id, pages, *, transport, retrieved_at=None):
-    reviews = normalize([note for page in pages for note in page["notes"]], year, paper_id)
+def review_result(year, paper_id, pages, *, transport, retrieved_at=None, venue="iclr", archive_url=None):
+    reviews = normalize([note for page in pages for note in page["notes"]], year, paper_id, venue)
     return {"status": "available" if any(r["sections"] for r in reviews) else "empty",
               "paper_id": paper_id, "year": year, "retrieved_at": retrieved_at or timestamp(),
               "source": "OpenReview 官方公开评审", "source_url": f"https://openreview.net/forum?id={paper_id}",
-              "transport": transport, "reviews": reviews}
+              "transport": transport, "reviews": reviews, **({"archive_url": archive_url} if archive_url else {})}
 
 
-def store_reviews(year, paper_id, pages, root=ROOT, *, transport, retrieved_at=None):
+def store_reviews(year, paper_id, pages, root=ROOT, *, transport, retrieved_at=None, venue="iclr"):
     """Use the same public-only cache format for on-demand and batch retrieval."""
-    pages = [{"notes": public_notes(page["notes"], year, paper_id)} for page in pages]
-    result = review_result(year, paper_id, pages, transport=transport, retrieved_at=retrieved_at)
-    save(root / f"iclr{year}/raw/review_text/{paper_id}.json", {
+    pages = [{"notes": public_notes(page["notes"], year, paper_id, venue)} for page in pages]
+    result = review_result(year, paper_id, pages, transport=transport, retrieved_at=retrieved_at, venue=venue)
+    directory = review_directory(root, venue, year)
+    save(directory / "raw/review_text" / f"{paper_id}.json", {
         "retrieved_at": result["retrieved_at"], "transport": transport, "pages": pages,
     })
-    save(root / f"iclr{year}/review_text/{paper_id}.json", result)
+    save(directory / "review_text" / f"{paper_id}.json", result)
     return result
 
 
-def store_review_batch(year, papers, root=ROOT, *, retrieved_at):
+def store_review_batch(year, papers, root=ROOT, *, retrieved_at, venue="iclr", transport="browser", archive_url=None):
     """Commit a whole public batch together, avoiding thousands of small files."""
     rows, results = [], []
     for paper in papers:
-        notes = public_notes(paper["notes"], year, paper["id"])
-        result = review_result(year, paper["id"], [{"notes": notes}], transport="browser", retrieved_at=retrieved_at)
+        notes = public_notes(paper["notes"], year, paper["id"], venue)
+        result = review_result(year, paper["id"], [{"notes": notes}], transport=transport, retrieved_at=retrieved_at, venue=venue, archive_url=archive_url)
         results.append(result)
         rows.append((paper["id"], datetime.fromisoformat(retrieved_at).timestamp(), json.dumps(result, ensure_ascii=False),
-                     json.dumps({"retrieved_at": retrieved_at, "transport": "browser", "pages": [{"notes": notes}]}, ensure_ascii=False)))
-    path = root / f"iclr{year}/review_text.sqlite3"
-    with closing(sqlite3.connect(path, timeout=30)) as database, database:
-        database.execute("CREATE TABLE IF NOT EXISTS reviews (paper_id TEXT PRIMARY KEY, cached_at REAL NOT NULL, result TEXT NOT NULL, raw TEXT NOT NULL)")
-        database.executemany("INSERT OR REPLACE INTO reviews VALUES (?, ?, ?, ?)", rows)
+                     json.dumps({"retrieved_at": retrieved_at, "transport": transport, "pages": [{"notes": notes}]}, ensure_ascii=False)))
+    write_review_rows(root, venue, year, rows)
     return results
 
 
-def cached_review(year, paper_id, root=ROOT):
-    path = root / f"iclr{year}/review_text/{paper_id}.json"
-    cached = json.loads(path.read_text()) if path.exists() else None
-    cached_at = datetime.fromisoformat(cached["retrieved_at"]).timestamp() if cached else 0
-    database_path = root / f"iclr{year}/review_text.sqlite3"
-    if database_path.exists():
-        with closing(sqlite3.connect(database_path.as_uri() + "?mode=ro", uri=True, timeout=5)) as database:
-            row = database.execute("SELECT cached_at, result FROM reviews WHERE paper_id = ?", (paper_id,)).fetchone()
-        if row and row[0] > cached_at:
-            cached_at, cached = row[0], json.loads(row[1])
+def write_review_rows(root, venue, year, rows):
+    path = review_directory(root, venue, year) / "review_text.sqlite3"
+    path.parent.mkdir(parents=True, exist_ok=True)
+    with closing(sqlite3.connect(path, timeout=30)) as database, database:
+        database.execute("CREATE TABLE IF NOT EXISTS reviews (paper_id TEXT PRIMARY KEY, cached_at REAL NOT NULL, result TEXT NOT NULL, raw TEXT NOT NULL)")
+        database.executemany("INSERT INTO reviews VALUES (?, ?, ?, ?) ON CONFLICT(paper_id) DO UPDATE SET "
+                             "cached_at=excluded.cached_at, result=excluded.result, raw=excluded.raw "
+                             "WHERE (json_extract(excluded.result, '$.status') = 'available', excluded.cached_at) >= "
+                             "(json_extract(reviews.result, '$.status') = 'available', reviews.cached_at)", rows)
+
+
+def cache_priority(status, cached_at):
+    """An empty observation cannot displace public text. Within each class use the latest copy."""
+    return status == "available", cached_at
+
+
+def decode_cached_review(raw):
+    record = json.loads(raw)
+    if not isinstance(record, dict) or record.get("status") not in ("available", "empty"):
+        raise ValueError("Invalid cached review status")
+    reviews = record.get("reviews")
+    if not isinstance(reviews, list) or any(
+        not isinstance(review, dict) or not isinstance(review.get("sections"), list) for review in reviews
+    ):
+        raise ValueError("Invalid cached reviews")
+    return record
+
+
+def read_review_file(path):
+    record = decode_cached_review(path.read_text(encoding="utf-8"))
+    retrieved_at = record.get("retrieved_at")
+    if not isinstance(retrieved_at, str):
+        raise ValueError("Missing cached review timestamp")
+    return record, datetime.fromisoformat(retrieved_at).timestamp()
+
+
+def cached_review(year, paper_id, root=ROOT, venue="iclr"):
+    directory = review_directory(root, venue, year)
+    path = directory / "review_text" / f"{paper_id}.json"
+    cached, cached_at, error = None, 0, None
+    try:
+        cached, cached_at = read_review_file(path)
+    except FileNotFoundError:
+        pass
+    except (OSError, ValueError) as exc:
+        error = exc
+
+    database_path = directory / "review_text.sqlite3"
+    try:
+        if database_path.is_file():
+            with closing(sqlite3.connect(database_path.as_uri() + "?mode=ro", uri=True, timeout=5)) as database:
+                row = database.execute("SELECT cached_at, result FROM reviews WHERE paper_id = ?", (paper_id,)).fetchone()
+            if row:
+                candidate = decode_cached_review(row[1])
+                if cached is None or cache_priority(candidate["status"], row[0]) > cache_priority(cached["status"], cached_at):
+                    return candidate, row[0]
+    except (OSError, sqlite3.Error, ValueError) as exc:
+        error = exc
+    if cached is None and error is not None:
+        raise OSError("Cannot read local review cache") from error
     return cached, cached_at
 
 
-def retrieve(year, paper_id, root=ROOT, *, refresh=False, input_path=None):
+def schedule_refresh(year, paper_id, root, venue):
+    """Serve stale text immediately; at most one public recheck runs in this process."""
+    now = time.time()
+    if now < max(_blocked_until, _rate_limited_until, _browser_verification_until) or not _refresh_slot.acquire(blocking=False):
+        return
+    key = (root, venue, year, paper_id)
+    if now < _refresh_after.get(key, 0):
+        _refresh_slot.release()
+        return
+    for expired in [k for k, end in _refresh_after.items() if end <= now]:
+        del _refresh_after[expired]
+    _refresh_after[key] = now + 3600
+
+    def check():
+        try:
+            retrieve(year, paper_id, root, venue=venue, refresh=True, public_http_only=True)
+        except (OSError, sqlite3.Error, ValueError, KeyError, TypeError) as exc:
+            print(f"Public review refresh failed for {venue}/{year}/{paper_id}: {exc}", file=sys.stderr)
+        finally:
+            _refresh_slot.release()
+    try:
+        threading.Thread(target=check, name="public-review-refresh", daemon=True).start()
+    except RuntimeError:
+        _refresh_slot.release()
+
+
+def neurips_archive_review(paper_id, root):
+    from scripts.neurips_review_archive import download, normalize
+
+    try:
+        row, _ = normalize(paper_id, download(paper_id, root))
+    except (OSError, ValueError, KeyError, TypeError):
+        return None
+    if row is None:
+        return None
+    write_review_rows(root, "neurips", 2026, [row])
+    return cached_review(2026, paper_id, root, "neurips")[0]
+
+
+def retrieve(year, paper_id, root=ROOT, *, refresh=False, input_path=None, venue="iclr", revalidate=False,
+             public_http_only=False, allow_neurips_archive=True):
     """One public forum request at a time; do not retry browser challenges in a loop."""
-    global _blocked_until, _rate_limited_until
-    if year not in (2026, 2027) or not re.fullmatch(r"[A-Za-z0-9_-]{1,100}", paper_id):
+    global _blocked_until, _rate_limited_until, _browser_verification_until
+    if year not in (2025, 2026, 2027) or venue not in REVIEW_VENUES or not re.fullmatch(r"[A-Za-z0-9_-]{1,100}", paper_id):
         raise ValueError("Invalid year or forum ID")
-    raw_dir = root / f"iclr{year}/raw/review_text"
+    raw_dir = review_directory(root, venue, year) / "raw/review_text"
     # Local cached reviews must not queue behind unrelated network requests.
-    cached, cached_at = cached_review(year, paper_id, root)
-    if not refresh and input_path is None and cached:
+    cached, cached_at = cached_review(year, paper_id, root, venue)
+    def reusable(cached, cached_at):
+        return cached and not refresh and input_path is None and (
+            cached.get("status") == "available" or time.time() - cached_at < 24 * 3600)
+
+    if reusable(cached, cached_at):
+        if revalidate and cached.get("status") == "available" and time.time() - cached_at >= REVIEW_MAX_AGE:
+            schedule_refresh(year, paper_id, root, venue)
         return cached, 200
     with _guard:
-        cached, cached_at = cached_review(year, paper_id, root)
-        if not refresh and input_path is None and cached:
+        cached, cached_at = cached_review(year, paper_id, root, venue)
+        if reusable(cached, cached_at):
             return cached, 200
+        # Use the archive for missing text. Refreshing a local copy checks OpenReview.
+        if (allow_neurips_archive and (venue, year) == ("neurips", 2026)
+                and input_path is None and not public_http_only and (not cached or cached["status"] != "available")):
+            archived = neurips_archive_review(paper_id, root)
+            if archived:
+                return archived, 200
         if input_path is None and time.time() < _rate_limited_until:
             if cached and cached.get("status") == "available":
                 return {**cached, "stale": True, "message": "OpenReview 正在限流，显示上次成功获取的公开评价。"}, 200
             return {"status": "blocked", "paper_id": paper_id, "reviews": [],
                     "browser_status": "rate_limited", "message": "OpenReview 正在限流，请一分钟后重试。"}, 503
+        if input_path is None and time.time() < _browser_verification_until and (not refresh or public_http_only):
+            if cached and cached.get("status") == "available":
+                return cached, 200
+            return {"status": "blocked", "paper_id": paper_id, "reviews": [], "browser_status": "verification_required",
+                    "message": "OpenReview 仍要求验证，已暂停自动请求。若点完 Verify 后又回到验证页，可以关闭它，稍后再试。"}, 503
         pages, notes, offset = [], [], 0
         transport = "http"
         try:
@@ -189,6 +312,7 @@ def retrieve(year, paper_id, root=ROOT, *, refresh=False, input_path=None):
                 if time.time() < _blocked_until:
                     raise BrowserVerificationRequired()
                 opener = build_opener(ProxyHandler({}))
+                track_prefixes = tuple(f"{REVIEW_VENUES[venue]}/{year}/{track}/" for track in review_tracks(venue, year))
                 while True:
                     url = "https://api2.openreview.net/notes?" + urlencode({"forum": paper_id, "limit": 1000, "offset": offset, "count": "true"})
                     request = Request(url, headers={"User-Agent": "PaperReading-public-reviews/1.0", "Accept": "application/json"})
@@ -201,6 +325,14 @@ def retrieve(year, paper_id, root=ROOT, *, refresh=False, input_path=None):
                     notes.extend(page["notes"])
                     offset += len(page["notes"])
                     if offset >= page["count"]:
+                        public_submission = any(
+                            n.get("id") == n.get("forum") == paper_id and not n.get("ddate")
+                            and not n.get("nonreaders") and "everyone" in n.get("readers", [])
+                            and any(invitation.startswith(track_prefixes) for invitation in n.get("invitations", []))
+                            for n in notes
+                        )
+                        if not public_submission and not public_notes(notes, year, paper_id, venue):
+                            raise ValueError("Public forum not present in response")
                         break
                     if not page["notes"]:
                         raise ValueError("Review pagination ended early")
@@ -218,30 +350,41 @@ def retrieve(year, paper_id, root=ROOT, *, refresh=False, input_path=None):
             try:
                 if code == 429:
                     raise BrowserReviewError("rate_limited", "OpenReview 正在限流，请一分钟后重试。")
-                pages = retrieve_pages(year, paper_id)
+                if public_http_only:
+                    raise BrowserReviewError("unavailable", "OpenReview 暂未返回此会议的公开审稿，请稍后重试。")
+                pages = retrieve_pages(year, paper_id) if venue == "iclr" else retrieve_pages(year, paper_id, venue)
                 notes = [note for page in pages for note in page["notes"]]
                 transport = "browser"
             except BrowserReviewError as browser_error:
                 save(raw_dir / "last_error.json", {**failure, "browser_status": browser_error.status})
                 if browser_error.status == "rate_limited":
                     _rate_limited_until = time.time() + 60
+                elif browser_error.status == "verification_required":
+                    _browser_verification_until = time.time() + 900
                 message = str(browser_error)
                 if cached and cached.get("status") == "available":
-                    return {**cached, "stale": True, "message": "本次更新失败，显示上次成功获取的公开评价。"}, 200
+                    return {**cached, "stale": True, "browser_status": browser_error.status,
+                            "message": f"{message} 正在显示上次成功获取的公开评价。"}, 200
                 return {"status": "blocked" if blocked else "unavailable", "paper_id": paper_id,
                         "reviews": [], "browser_status": browser_error.status, "message": message}, 503
+        if input_path is None:
+            _browser_verification_until = 0
         pages = [{"notes": page["notes"] if isinstance(page, dict) else page} for page in pages]
-        return store_reviews(year, paper_id, pages, root, transport=transport), 200
+        if cached and cached.get("status") == "available" and not any(
+                r["sections"] for r in normalize(notes, year, paper_id, venue)):
+            return {**cached, "stale": True, "message": "此次查询未返回审稿正文，当前展示已有的公开归档。"}, 200
+        return store_reviews(year, paper_id, pages, root, transport=transport, venue=venue), 200
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--year", type=int, choices=[2026, 2027], default=2027)
+    parser.add_argument("--year", type=int, choices=[2025, 2026, 2027], default=2027)
+    parser.add_argument("--venue", choices=REVIEW_VENUES, default="iclr")
     parser.add_argument("--paper-id", required=True)
     parser.add_argument("--refresh", action="store_true")
     parser.add_argument("--input", type=Path, help="Import an exported public OpenReview notes JSON")
     args = parser.parse_args()
-    result, status = retrieve(args.year, args.paper_id, refresh=args.refresh, input_path=args.input)
+    result, status = retrieve(args.year, args.paper_id, refresh=args.refresh, input_path=args.input, venue=args.venue)
     print(json.dumps({k: v for k, v in result.items() if k != "reviews"}, ensure_ascii=False, indent=2))
     raise SystemExit(0 if status == 200 else 1)
 

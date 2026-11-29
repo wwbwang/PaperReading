@@ -1,5 +1,6 @@
 """Test year separation and reviewer-score normalization."""
 
+import hashlib
 import importlib.util
 import json
 import tempfile
@@ -73,6 +74,35 @@ class ScoresTest(unittest.TestCase):
         row["readers"] = ["Conference/Authors"]
         self.assertEqual(sync.normalize_official(row, PROVENANCE)[0]["authors"], [])
         self.assertEqual(sync.normalize_mirror(record(author="Alice Li;Anonymous; Bob Zhang"), PROVENANCE)[0]["authors"], ["Alice Li", "Bob Zhang"])
+
+    def test_iclr_2027_author_search_uses_official_public_authors(self):
+        from scripts import build_iclr_web
+
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            output = root / "iclr2027"
+            (output / "raw").mkdir(parents=True)
+            row = record(author="Alice Li", rating="2;3;4")
+            raw = json.dumps([row]).encode()
+            (output / "raw/papercopilot.json").write_bytes(raw)
+            manifest = sync.export([row], {**PROVENANCE, "commit": "test",
+                "sha256": hashlib.sha256(raw).hexdigest(), "official_coverage_verified": False}, output, "main")
+            papers_file = output / "papers.jsonl"
+            paper = json.loads(papers_file.read_text())
+            self.assertEqual(paper["authors"], [])
+            # An older export can still contain a name from that same mirror.
+            content = json.dumps({**paper, "authors": ["Alice Li"]}).encode()
+            papers_file.write_bytes(content)
+            manifest["output_sha256"]["papers.jsonl"] = hashlib.sha256(content).hexdigest()
+            (output / "manifest.json").write_text(json.dumps(manifest))
+
+            with patch.object(build_iclr_web, "ROOT", root):
+                self.assertEqual(build_iclr_web.snapshot(2027)["iclr"]["authorPaperCount"], 0)
+                official = {"id": paper["id"], "readers": ["everyone"], "content": {
+                    "title": {"value": paper["title"]}, "authors": {"value": ["Alice Li"], "readers": ["everyone"]}}}
+                sync.export([official], {**PROVENANCE, "source": "openreview", "official_coverage_verified": True},
+                            output, "main")
+                self.assertEqual(build_iclr_web.snapshot(2027)["iclr"]["authorPaperCount"], 1)
 
     def test_zero_and_missing_remain_distinct_and_aligned(self):
         paper, reviews = sync.normalize_mirror(record(), PROVENANCE)

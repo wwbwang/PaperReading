@@ -1,0 +1,94 @@
+import React, { useState } from "react";
+import { copyText } from "../shared/copy-text.mjs";
+import { PaperAbstract } from "./AbstractText.jsx";
+import { reviewForumUrl } from "./paper-loader.mjs";
+import { ReviewTable } from "./ReviewPreview.jsx";
+
+function isICIPAcceptanceRecord(metadata, paper) {
+  return metadata.venue === "icip" && metadata.year === 2026
+    && (paper.id.startsWith("icip-2026-accept-")
+      || (paper.status === "Work-in-Progress" && paper.id.startsWith("icip-2026-roster-")));
+}
+
+export function missingAbstractNotice(metadata, paper) {
+  if (metadata.publisherAbstractNotices?.[paper.id]) return "出版社公开页面未列出摘要。";
+  if (paper.status === "Publication Removed") return "出版方已撤下此文。";
+  if (paper.status === "Correction Notice" || paper.status === "Removal Notice") return "通知内容见出版方原始页面。";
+  if (isICIPAcceptanceRecord(metadata, paper)) return "官方录取名单提供题名和作者，尚未取得公开摘要。";
+  if (paper.status === "Poster (program only)" || paper.status === "Oral (program only)") {
+    return "这项工作收录自官方日程，尚未取得公开摘要。";
+  }
+}
+
+export function ExternalAbstractLink({ link }) {
+  return <a className="iclr-abstract-source" href={link.url} target="_blank" rel="noopener noreferrer">在{link.source}阅读摘要 ↗</a>;
+}
+
+export function CopyTitle({ title }) {
+  const [label, setLabel] = useState("复制题目");
+  return <button className="iclr-button iclr-copy-title" type="button" aria-label={`${label} · ${title}`} aria-live="polite"
+    onClick={() => copyText(title).then(() => setLabel("已复制"), () => setLabel("复制失败，重试"))}>{label}</button>;
+}
+
+export function Keywords({ text = "", onSelect }) {
+  const values = text.split(";").map(value => value.trim()).filter(Boolean);
+  if (!values.length) return null;
+  return <div className="iclr-keywords" aria-label="论文关键词">{values.map((value, index) => onSelect
+    ? <button key={index} type="button" className="iclr-keyword" onClick={() => onSelect(value)} title={`按关键词筛选：${value}`}>{value}</button>
+    : <span key={index} className="iclr-keyword">{value}</span>)}</div>;
+}
+
+export function Scores({ paper, positiveThreshold }) {
+  const values = JSON.parse(paper.ratings_json);
+  return <div className="iclr-scores" aria-label={`审稿人评分：${values.map(v => v ?? "缺失").join("、") || "未收录"}`}>
+    {values.map((value, index) => <span key={index}
+      className={`iclr-score-chip ${value === null ? "is-missing" : positiveThreshold != null && value >= positiveThreshold ? "is-positive" : ""}`}>{value ?? "—"}</span>)}
+  </div>;
+}
+
+export function DetailBody({ paper, metadata, detail }) {
+  const reviews = JSON.parse(detail.reviews_json);
+  const { reviewFields, reviewPolicy: editionPolicy } = metadata;
+  const reviewPolicy = editionPolicy?.tracks?.[detail.program_type] ?? editionPolicy;
+  const abstractNoticeUrl = !detail.abstract && !detail.preprint_abstract && !detail.external_abstract
+    && metadata.publisherAbstractNotices?.[paper.id];
+  const journalPresentation = paper.status === "Journal Presentation";
+  const forumUrl = journalPresentation ? "" : reviewForumUrl(metadata, detail, paper.id);
+  const canShowReviews = reviews.length > 0 || (reviewPolicy?.code !== "not_released" && forumUrl);
+  const sourceLabel = detail.paper_url.includes("openreview.net") ? "OpenReview" : paper.status === "Mirror only" ? "镜像记录"
+    : isICIPAcceptanceRecord(metadata, paper) ? "官方录取名单"
+    : paper.status.endsWith(" (program only)") ? "官方日程" : "论文原始页面";
+  return <div className="iclr-details" data-reviewed-rows="papers">
+    <div className="iclr-detail-links">
+      {detail.paper_url && <a href={detail.paper_url} target="_blank" rel="noopener noreferrer">{sourceLabel} ↗</a>}
+      {detail.pdf_url && <a href={detail.pdf_url} target="_blank" rel="noopener noreferrer">论文 PDF ↗</a>}
+      {detail.program_url && <a href={detail.program_url} target="_blank" rel="noopener noreferrer">官方日程 ↗</a>}
+      {detail.challenge_report_url && <a href={detail.challenge_report_url} target="_blank" rel="noopener noreferrer">官方挑战报告 ↗</a>}
+      {detail.arxiv_url && <a href={detail.arxiv_url} target="_blank" rel="noopener noreferrer">arXiv ↗</a>}
+      <span className="iclr-muted">{paper.id}</span>
+    </div>
+    {detail.program_type && <p className="iclr-paper-authors"><strong>收录类别</strong> <span>{detail.program_type}</span></p>}
+    <p className="iclr-paper-authors"><strong>作者</strong> <span>{detail.authors?.length ? detail.authors.join("；") : (!metadata.venue || metadata.venue === "iclr") && metadata.year === 2027 ? "双盲审稿中，作者名单尚未公开。" : "来源未提供作者信息。"}</span></p>
+    <h3>{paper.preprint_preview || (detail.preprint_abstract && !detail.abstract) ? "作者预印本摘要" : "摘要"}</h3>
+    {!detail.abstract && !detail.preprint_abstract && detail.external_abstract
+      ? <ExternalAbstractLink link={detail.external_abstract} />
+      : <PaperAbstract text={detail.abstract || detail.preprint_abstract} fallback={missingAbstractNotice(metadata, paper)} />}
+    {!detail.abstract && detail.preprint_url && <a className="iclr-abstract-source" href={detail.preprint_url} target="_blank" rel="noopener noreferrer">{detail.preprint_source} ↗</a>}
+    {abstractNoticeUrl && <a className="iclr-abstract-source" href={abstractNoticeUrl} target="_blank" rel="noopener noreferrer">出版页面 ↗</a>}
+    {detail.abstract_url
+      ? <a className="iclr-abstract-source" href={detail.abstract_url} target="_blank" rel="noopener noreferrer">{detail.abstract_source || "摘要来源"} ↗</a>
+      : detail.abstract_source && <span className="iclr-muted">摘要来源 · {detail.abstract_source}</span>}
+    <h3>审稿评分与意见</h3>
+    {detail.rating_archive && <p className="iclr-muted">评分取自公开审稿中的总体推荐分。 <a href={detail.rating_archive} target="_blank" rel="noopener noreferrer">查看归档 ↗</a></p>}
+    {journalPresentation ? <p className="iclr-muted">这篇论文以期刊成果在会议展示。审稿信息以原发表期刊为准。</p> : reviewPolicy?.label && <p className="iclr-muted">{reviewPolicy.label}
+      {reviewPolicy.url && <> · <a href={reviewPolicy.url} target="_blank" rel="noopener noreferrer">来源 ↗</a></>}
+    </p>}
+    {canShowReviews && !paper.rating_count && <p className="iclr-muted">本地尚未收录评分。</p>}
+    {canShowReviews && forumUrl && forumUrl !== detail.paper_url && <p>
+      <a href={forumUrl} target="_blank" rel="noopener noreferrer">在 OpenReview 查看审稿 ↗</a>
+    </p>}
+    {canShowReviews ? <ReviewTable key={paper.id} paper={{ ...paper, paper_url: forumUrl || detail.paper_url }}
+      reviews={reviews} fields={reviewFields} metadata={metadata} />
+      : !journalPresentation && !reviewPolicy?.label && <p className="iclr-muted">本地尚未收录公开评分或审稿意见。</p>}
+  </div>;
+}

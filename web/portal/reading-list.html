@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>待阅读 · PaperReading</title>
+  <link rel="stylesheet" href="/library.css">
+  <script type="module" src="/reading-list.js"></script>
+</head>
+<body>
+  <header class="topbar"><a class="brand" href="/"><span class="brand-icon" aria-hidden="true">P<span>r</span></span>PaperReading</a><nav aria-label="主导航"><a href="/">论文库</a><a href="/reading-list/" aria-current="page">待阅读</a><a href="/authors/">作者跟踪</a></nav></header>
+  <main>
+    <header class="library-intro">
+      <div><h1>待阅读</h1><p id="reading-count" role="status"></p></div>
+    </header>
+    <p id="storage-status" class="state-message" role="status"></p>
+    <div id="reading-feedback" class="reading-feedback" hidden>
+      <span id="reading-feedback-text" role="status"></span>
+      <button id="undo-reading" type="button">撤销</button>
+    </div>
+    <ul id="reading-list" class="reading-list" aria-label="待阅读论文"></ul>
+    <div id="reading-empty" class="empty-state" hidden>
+      <strong>还没有待阅读的论文</strong>
+      <p>在论文卡片上点击「待阅读」，即可加入此列表。</p>
+      <a href="/">浏览论文库 →</a>
+    </div>
+  </main>
+  <script type="application/json" id="paper-aliases">__PAPER_ALIASES__</script>
+</body>
+</html>

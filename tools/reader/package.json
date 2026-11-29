@@ -1,0 +1,6 @@
+{
+  "name": "paperreading-reader-build",
+  "private": true,
+  "type": "module",
+  "dependencies": { "esbuild": "0.25.12", "react": "19.2.8", "react-dom": "19.2.8" }
+}

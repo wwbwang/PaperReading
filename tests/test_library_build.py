@@ -1,17 +1,200 @@
 """Build from current sources without taking other delivered years offline."""
+import errno
+import gzip
 import hashlib
 import json
+import os
+import sqlite3
 import subprocess
 import tempfile
 import unittest
+from contextlib import closing
 from pathlib import Path
 from unittest.mock import patch
 
 from scripts import build_library as build
 from scripts import build_iclr_web as iclr
+from scripts.paper_topics import read_snapshot_ranking
 
 
 class LibraryBuildTests(unittest.TestCase):
+    def test_portal_html_refresh_preserves_an_open_response(self):
+        with tempfile.TemporaryDirectory() as directory:
+            page = Path(directory) / "index.html"
+            old = "旧版首页".encode()
+            new = "更新后的首页和统计"
+            page.write_bytes(old)
+            with page.open("rb") as response:
+                build.publish_html(page, new)
+                self.assertEqual(response.read(), old)
+                self.assertEqual(page.read_text(encoding="utf-8"), new)
+            self.assertEqual(list(page.parent.iterdir()), [page])
+
+    def test_portal_asset_refresh_preserves_open_response_and_invalidates_old_gzip(self):
+        with tempfile.TemporaryDirectory() as directory:
+            source = Path(directory) / "source.js"
+            asset = Path(directory) / "portal.js"
+            compressed = asset.with_suffix(".js.gz")
+            source.write_bytes(b"// restored source")
+            asset.write_bytes(b"// previous version")
+            compressed.write_bytes(gzip.compress(asset.read_bytes()))
+            os.utime(source, (10, 10))
+            os.utime(compressed, (20, 20))
+            with asset.open("rb") as response:
+                build.publish_asset(source, asset)
+                self.assertEqual(response.read(), b"// previous version")
+                self.assertGreater(asset.stat().st_mtime_ns, compressed.stat().st_mtime_ns)
+            iclr.compress(asset)
+            self.assertEqual(gzip.decompress(compressed.read_bytes()), source.read_bytes())
+
+    def test_late_compression_keeps_the_timestamp_of_its_original_input(self):
+        with tempfile.TemporaryDirectory() as directory:
+            source = Path(directory) / "index.html"
+            replacement = source.with_suffix(".next")
+            compressed = source.with_suffix(".html.gz")
+            source.write_bytes(b"old page")
+            replacement.write_bytes(b"new page")
+            os.utime(source, ns=(0, 1_000_000_000))
+            os.utime(replacement, ns=(0, 2_000_000_000))
+            replace = Path.replace
+
+            def publish_during_compression(path, target):
+                replace(replacement, source)
+                return replace(path, target)
+
+            with patch.object(Path, "replace", publish_during_compression):
+                iclr.compress(source)
+            self.assertLess(compressed.stat().st_mtime_ns, source.stat().st_mtime_ns)
+            self.assertEqual(gzip.decompress(compressed.read_bytes()), b"old page")
+            iclr.compress(source)
+            self.assertEqual(gzip.decompress(compressed.read_bytes()), b"new page")
+
+    def test_legacy_openalex_abstract_has_an_exact_doi_source_in_the_detail(self):
+        from scripts.abstract_backfill import OPENALEX_JOURNAL_ABSTRACT
+        from scripts.sync_library import base
+
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            folder = root / 'library/pr/2026'
+            folder.mkdir(parents=True)
+            paper = base('pr', 2026, 'sample', 'Example title', 'https://doi.org/10.1000/example')
+            paper.update(doi='10.1000/example', abstract='Existing abstract.',
+                         abstract_source=OPENALEX_JOURNAL_ABSTRACT, status='Published')
+            raw = (json.dumps(paper) + '\n').encode()
+            (folder / 'papers.jsonl').write_bytes(raw)
+            (folder / 'manifest.json').write_text(json.dumps({
+                'status': 'available', 'sha256': hashlib.sha256(raw).hexdigest(),
+                'abstract_count': 1, 'author_count': 0, 'keyword_count': 0, 'retrieved_at': '2026-11-27T00:00:00Z',
+            }))
+            assets = root / 'assets'
+            with patch.object(build, 'ROOT', root):
+                snapshot = build.snapshot('pr', 2026, assets)
+            chunk = snapshot['queries']['papers']['rows'][0]['detail_chunk']
+            detail = json.loads((assets / f'{chunk}.json').read_text())['sample']
+            self.assertEqual(detail['abstract_url'], 'https://api.openalex.org/works/doi:10.1000/example')
+            self.assertEqual(detail['abstract_source'], OPENALEX_JOURNAL_ABSTRACT)
+            self.assertEqual(detail['abstract'], paper['abstract'])
+
+    def test_publication_notices_are_excluded_from_paper_decisions(self):
+        statuses = ["Published", "Correction Notice", "Removal Notice", "Publication Removed"]
+        counts = build.decision_counts([{"status": value} for value in statuses])
+        self.assertEqual(counts["acceptedPaperCount"], 1)
+        self.assertEqual(counts["pendingDecisionCount"], 0)
+
+    def test_unavailable_paper_url_leaves_cached_abstract_and_alternate_link(self):
+        from scripts.sync_library import base
+
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            folder = root / "library/wacv/2027"
+            folder.mkdir(parents=True)
+            url = "https://wacv.thecvf.com/virtual/2027/poster/123"
+            paper = base("wacv", 2027, "archived", "Earlier poster", url)
+            paper.update(abstract="Cached text.", abstract_source="Official snapshot", abstract_url=url,
+                         unavailable_paper_url=url, program_url=url, arxiv_url="https://arxiv.org/abs/2602.15819v2")
+            raw = (json.dumps(paper) + "\n").encode()
+            (folder / "papers.jsonl").write_bytes(raw)
+            (folder / "manifest.json").write_text(json.dumps({
+                "status": "available", "sha256": hashlib.sha256(raw).hexdigest(), "abstract_count": 1,
+                "author_count": 0, "keyword_count": 0, "retrieved_at": "2026-11-28T00:00:00Z",
+            }))
+            assets = root / "assets"
+            with patch.object(build, "ROOT", root):
+                snapshot = build.snapshot("wacv", 2027, assets)
+            chunk = snapshot["queries"]["papers"]["rows"][0]["detail_chunk"]
+            detail = json.loads((assets / f"{chunk}.json").read_text())["archived"]
+            self.assertEqual(detail["paper_url"], "")
+            self.assertNotIn("program_url", detail)
+            self.assertNotIn("abstract_url", detail)
+            for field in ("abstract", "abstract_source", "arxiv_url"):
+                self.assertEqual(detail[field], paper[field])
+
+    def test_author_abstracts_keep_full_text_and_are_labelled_as_preprints(self):
+        from scripts.sync_library import base
+
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            folder = root / "library/accv/2026"
+            folder.mkdir(parents=True)
+            author = base("accv", 2026, "author", "Example", "https://example.org/paper")
+            author.update(abstract="Public abstract.", abstract_source="arXiv 作者稿（已核对署名）",
+                          abstract_url="https://arxiv.org/abs/2601.00001")
+            official = dict(author, id="official", abstract_source="CVF 官方论文集",
+                            abstract_url="https://openaccess.thecvf.com/content/ACCV2026/html/Example.html")
+            raw = "".join(json.dumps(paper) + "\n" for paper in (author, official)).encode()
+            (folder / "papers.jsonl").write_bytes(raw)
+            (folder / "manifest.json").write_text(json.dumps({
+                "status": "available", "sha256": hashlib.sha256(raw).hexdigest(), "abstract_count": 2,
+                "author_count": 0, "keyword_count": 0, "retrieved_at": "2026-11-28T00:00:00Z",
+            }))
+            assets = root / "assets"
+            with patch.object(build, "ROOT", root):
+                snapshot = build.snapshot("accv", 2026, assets)
+            preview, formal = snapshot["queries"]["papers"]["rows"]
+            self.assertTrue(preview["preprint_preview"])
+            self.assertNotIn("preprint_preview", formal)
+            self.assertIn("上述摘要中有 1 篇源自作者预印本", snapshot["iclr"]["coverageMessage"])
+            detail = json.loads((assets / f"{preview['detail_chunk']}.json").read_text())["author"]
+            self.assertEqual((detail["abstract"], detail["abstract_url"]), (author["abstract"], author["abstract_url"]))
+            self.assertEqual(detail["arxiv_url"], author["abstract_url"])
+            self.assertEqual(detail["paper_url"], author["paper_url"])
+
+    def test_arxiv_shortcut_uses_only_valid_landing_pages_of_existing_abstracts(self):
+        url = "https://arxiv.org/abs/2601.00001v2"
+        rows = [
+            {"id": "preprint", "preprint_abstract": "Author text.", "preprint_url": url},
+            {"id": "existing", "abstract": "Existing text.", "abstract_url": url,
+             "arxiv_url": "https://arxiv.org/abs/2601.00001v3"},
+            {"id": "different-host", "abstract": "Public text.", "abstract_url": url.replace(".org/", ".org.example.com/")},
+            {"id": "missing-text", "abstract_url": url},
+            {"id": "missing-page", "abstract": "Cached text.", "abstract_url": url, "unavailable_paper_url": url},
+        ]
+        self.assertEqual(build.arxiv_source_links(rows), {"preprint": url})
+
+    def test_icip_journal_and_one_page_appearances_are_excluded_from_paper_decisions(self):
+        statuses = ["Oral", "Journal Presentation", "Work-in-Progress"]
+        counts = build.decision_counts([{"status": value} for value in statuses])
+        self.assertEqual(counts["acceptedPaperCount"], 1)
+        self.assertEqual(counts["pendingDecisionCount"], 0)
+
+    def test_program_only_presentations_are_excluded_from_paper_decisions(self):
+        statuses = ["Published", "Oral (program only)", "Poster (program only)"]
+        counts = build.decision_counts([{"status": value} for value in statuses])
+        self.assertEqual(counts["acceptedPaperCount"], 1)
+        self.assertEqual(counts["pendingDecisionCount"], 0)
+
+    def test_acceptance_list_with_journal_presentations_has_separate_scope(self):
+        statistics = {"accepted": 4589, "submitted": None, "includes_journal_presentations": True,
+                      "scope": "公开名单含期刊展示", "sources": [{"url": "https://example.com/list"}]}
+        for submitted in (None, 11200):
+            entry = {"paperCount": 4581, **build.decision_counts([], dict(statistics, submitted=submitted))}
+            self.assertIsNone(entry["acceptedPaperCount"])
+            self.assertEqual(entry["acceptanceListCount"], 4589)
+            overview, details = build.conference_count_display(entry, "出版记录")
+            self.assertIn("<span>录取名单</span> 4,589", overview)
+            self.assertIn("公开名单含期刊展示", details)
+            self.assertNotIn("录取率", details)
+
     def test_prepare_only_preserves_existing_export_preferences(self):
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)
@@ -25,11 +208,30 @@ class LibraryBuildTests(unittest.TestCase):
                 iclr.main()
             self.assertEqual(json.loads((web / "src/data.json").read_text())["exportPreferences"], preferences)
 
-    def exercise_build(self, fail=False, corrupt=False):
+    def exercise_build(self, fail=False, corrupt=False, stale_coverage=False, participant_stats=False,
+                       compression_failure=False, open_reader=False, reviewed_stats=False):
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)
             web = root / "web"
             (root / ".runtime").mkdir()
+            (root / "library").mkdir()
+            stats = {"accepted": 7, "submitted": 21, "participant_reported_submissions": True,
+                     "scope": "参会机构公告", "sources": [{"url": "https://example.com/stats"}]}
+            if reviewed_stats:
+                stats.update(submitted_label="送审", participant_reported_submissions=False)
+            (root / "library/conference-statistics.json").write_text(json.dumps(
+                {"iclr/2027": stats} if participant_stats or reviewed_stats else {}))
+            notice = {"label": "Post count", "description": "Historical public snapshot had 3 records.",
+                      "url": "https://example.com/public-snapshot", "show_when_available": True}
+            (root / "library/edition-notices.json").write_text(json.dumps({"iclr/2027": notice}))
+            report = root / "library/review-coverage/editions.json"
+            report.parent.mkdir()
+            counts = {"papers": 3 if stale_coverage else 2, "journal_presentations": 1, "with_text": 0,
+                      "checked_empty": 0, "without_verified_result": 2 if stale_coverage else 1, "review_notes": 0}
+            report.write_text(json.dumps({"checked_at": "2026-11-26", "editions": [
+                {"venue": "iclr", "year": 2026, **counts, "review_notes": 7},
+                {"venue": "iclr", "year": 2027, **counts},
+            ]}))
             (web / "src/content").mkdir(parents=True)
             (web / "src/data.json").write_text('{"original":true}')
             source = root / "iclr2027"
@@ -50,40 +252,121 @@ class LibraryBuildTests(unittest.TestCase):
                 self.assertEqual(year, 2027)
                 assets.mkdir()
                 (assets / "00.json").write_text('{"current":"details"}')
-                return {"iclr": {"revision": revision}, "fresh": True}
+                with closing(sqlite3.connect(assets / "_search.sqlite3")) as database, database:
+                    database.execute("CREATE TABLE papers (id TEXT PRIMARY KEY, search TEXT, keywords TEXT)")
+                    database.executemany("INSERT INTO papers VALUES (?, ?, ?)", [
+                        ("p1", "First paper\n", "Image restoration"),
+                        ("p2", "Second paper\n", "Image restoration;Denoising"),
+                    ])
+                return {"iclr": {"revision": revision}, "fresh": True,
+                        "queries": {"papers": {"rows": [{}, {}]}}}
 
             def compile_site(command, **kwargs):
                 # The old site must stay served throughout compilation.
                 self.assertEqual(other.read_text(), "old site")
                 self.assertEqual(old.read_text(), "old site")
                 self.assertEqual((web / "src/data.json").read_text(), '{"original":true}')
+                if "--project-dir" not in command:
+                    self.assertEqual(Path(command[2]).name, "index.mjs")
+                    Path(command[-1]).write_bytes(b"test reader index")
+                    return
                 project = Path(command[command.index("--project-dir") + 1])
-                self.assertTrue(json.loads((project / "src/data.json").read_text())["fresh"])
+                fresh = json.loads((project / "src/data.json").read_text())
+                self.assertTrue(fresh["fresh"])
+                self.assertIsNone(fresh["iclr"]["officialSubmissionCount"])
+                if participant_stats:
+                    self.assertEqual(fresh["iclr"]["reportedSubmissionCount"], 21)
+                    self.assertEqual(fresh["iclr"]["statisticsSources"], stats["sources"])
+                    entry = {"paperCount": 2, **build.decision_counts([], stats)}
+                    label, scope = build.conference_count_display(entry, "")
+                    self.assertIn("<span>录取</span> 7 / <span>总投稿</span> 21", label)
+                    self.assertIn("投稿据参会机构", scope)
+                    self.assertEqual(fresh["iclr"]["coverageMessage"], f"{scope}。 {notice['description']}")
+                elif reviewed_stats:
+                    self.assertNotIn("reportedSubmissionCount", fresh["iclr"])
+                    self.assertIn("录取 7 / 送审 21", fresh["iclr"]["coverageMessage"])
+                else:
+                    self.assertNotIn("reportedSubmissionCount", fresh["iclr"])
+                    self.assertNotIn("statisticsSources", fresh["iclr"])
+                    self.assertEqual(fresh["iclr"]["coverageMessage"], notice["description"])
+                self.assertEqual(fresh["iclr"]["coverageNoticeSource"],
+                                 {"label": notice["label"], "url": notice["url"]})
+                self.assertNotIn("availabilityNotice", fresh["iclr"])
+                expected = None if stale_coverage else {"checked_at": "2026-11-26", **counts}
+                self.assertEqual(fresh["iclr"].get("reviewCoverage"), expected)
                 if fail:
                     raise subprocess.CalledProcessError(1, command)
                 (project / "dist").mkdir()
                 (project / "dist/index.html").write_text("current site")
 
+            compress = build.compress
+            rmtree = build.shutil.rmtree
+
+            def cleanup(path, *args, **kwargs):
+                if open_reader and Path(path).parent.name == "retired-editions":
+                    (Path(path) / ".nfs-reader").touch()
+                    raise OSError(errno.ENOTEMPTY, "Old index still open")
+                return rmtree(path, *args, **kwargs)
+
+            def compress_before_publication(path):
+                self.assertEqual(old.read_text(), "old site")
+                if compression_failure:
+                    raise OSError("Compression failed")
+                compress(path)
+
             with patch.object(build, "ROOT", root), patch.object(build, "WEB", web), \
                     patch.object(build, "__file__", str(root / "scripts/build_library.py")), \
                     patch.object(build, "iclr_snapshot", side_effect=snapshot) as read_snapshot, \
+                    patch.object(build, "compress", side_effect=compress_before_publication), \
+                    patch.object(build.shutil, "rmtree", side_effect=cleanup), \
                     patch.object(build.subprocess, "run", side_effect=compile_site) as compiler:
-                if fail or corrupt:
+                if compression_failure:
+                    with self.assertRaisesRegex(OSError, "Compression failed"):
+                        build.build_one("iclr", 2027)
+                elif fail or corrupt:
                     with self.assertRaises(ValueError if corrupt else subprocess.CalledProcessError):
                         build.build_one("iclr", 2027)
                 else:
                     build.build_one("iclr", 2027)
                 self.assertEqual(read_snapshot.call_count, 0 if corrupt else 1)
-                self.assertEqual(compiler.call_count, 0 if corrupt else 1)
-            self.assertEqual(old.read_text(), "old site" if fail or corrupt else "current site")
+                self.assertEqual(compiler.call_count, 0 if corrupt else 1 if fail else 2)
+            self.assertEqual(old.read_text(), "old site" if fail or corrupt or compression_failure else "current site")
+            self.assertEqual(old.with_suffix(".html.gz").is_file(), not (fail or corrupt or compression_failure))
+            if not fail and not corrupt and not compression_failure:
+                database = web / "dist/data/iclr/2027" / revision / "_search.sqlite3"
+                stats, ranking = read_snapshot_ranking(database)
+                self.assertEqual(stats["paper_count"], 2)
+                self.assertEqual(ranking[0], ["image restoration", "Image restoration", 2])
             self.assertEqual(other.read_text(), "old site")
             self.assertEqual((web / "src/data.json").read_text(), '{"original":true}')
+            if open_reader:
+                runtime = root / ".runtime"
+                self.assertEqual(list(runtime.glob("library-build-*")), [])
+                retired, = (runtime / "retired-editions").iterdir()
+                (retired / ".nfs-reader").unlink()
+                build.clear_retired_edition(retired)
+                self.assertFalse(retired.exists())
 
     def test_build_reads_fresh_source_without_reusing_deployed_snapshot(self):
         self.exercise_build()
 
+    def test_publish_completes_while_an_old_reader_holds_the_retired_index(self):
+        self.exercise_build(open_reader=True)
+
+    def test_participant_submission_counts_keep_their_source_on_both_pages(self):
+        self.exercise_build(participant_stats=True)
+
+    def test_reviewed_counts_are_not_reported_as_total_submissions(self):
+        self.exercise_build(reviewed_stats=True)
+
     def test_compiler_failure_preserves_all_delivered_pages_and_source(self):
         self.exercise_build(fail=True)
+
+    def test_compression_failure_preserves_all_delivered_pages_and_source(self):
+        self.exercise_build(compression_failure=True)
+
+    def test_outdated_review_coverage_does_not_disagree_with_snapshot(self):
+        self.exercise_build(stale_coverage=True)
 
     def test_modified_source_is_rejected_before_compilation(self):
         self.exercise_build(corrupt=True)

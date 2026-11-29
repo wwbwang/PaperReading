@@ -44,6 +44,18 @@ def parse_publications(content, url, aliases):
     return publications
 
 
+def numbered_publication_rows(content):
+    paragraphs = [" ".join(clean(row).split()) for row in re.findall(r"<p\b[^>]*>(.*?)</p>", content, re.S | re.I)]
+    starts = [i for i, row in enumerate(paragraphs) if re.match(r"^\d+\.\s*\S", row)]
+    for start, end in zip(starts, [*starts[1:], len(paragraphs)]):
+        for i in range(start + 2, end):
+            venue = paragraphs[i]
+            if re.search(r"\b20\d{2}\b", venue) and re.search(r"[A-Za-z]", venue):
+                yield {"title": re.sub(r"^\d+\.\s*", "", paragraphs[start]).rstrip(","),
+                       "authors": " ".join(paragraphs[start + 1:i]), "venue": venue}
+                break
+
+
 def parse_profile_publications(content, url, aliases, page_format):
     """Read titles, author lists and venue labels from the configured public page."""
     patterns = {
@@ -56,17 +68,24 @@ def parse_profile_publications(content, url, aliases, page_format):
             r'(?P<authors>(?:(?!</td>).)*?)<br>\s*<p[^>]*>\s*'
             r'(?P<venue><em>(?:(?!</em>).)*?</em>\s*20\d{2})\.'
         ),
+        "tian-ye": (
+            r"<h2><a href=[\"']?(?P<link>[^\"'\s>]+)[\"']?[^>]*>(?P<title>.*?)</a></h2></header>"
+            r"<div class=entry-content><div class=pub-authors>(?P<authors>.*?)</div>"
+            r"<div class=pub-meta-row><span class=pub-venue>(?P<venue>.*?)</span>"
+        ),
     }
     content = re.sub(r"<!--.*?-->", "", content, flags=re.S)
     names = {author_key(name) for name in aliases}
     publications = []
-    for match in re.finditer(patterns[page_format], content, re.S):
+    rows = numbered_publication_rows(content) if page_format == "numbered" else (
+        match.groupdict() for match in re.finditer(patterns[page_format], content, re.S))
+    for match in rows:
         venue = " ".join(clean(match["venue"]).split())
-        if not re.search(r"\b20\d{2}\b", venue) or re.search(r"arxiv|preprint|submitted|under review|tech(?:nical)? report", venue, re.I):
+        if not re.search(r"\b20\d{2}\b", venue) or re.search(r"arxiv|preprint|submitted|under review|tech(?:nical)? report|open-source research", venue, re.I):
             continue
         listed_names = re.split(r",|\s+and\s+", clean(match["authors"]))
         if names.intersection(author_key(name.strip(" *†✉\n")) for name in listed_names):
-            link = match.groupdict().get("link")
+            link = match.get("link")
             publications.append({"title": " ".join(clean(match["title"]).split()), "venue": venue,
                                  "url": urljoin(url, link) if link else url})
     return publications
@@ -78,7 +97,11 @@ def refresh_profiles(directory, *, author_ids=None, refresh=True):
     for profile in registry["authors"]:
         if author_ids is not None and profile["id"] not in author_ids:
             continue
-        formats = profile.get("publication_sources") or {profile["publications_url"]: "xpixel"}
+        formats = profile.get("publication_sources")
+        # An empty source map keeps a bibliography verified from proceedings by hand.
+        if formats == {}:
+            continue
+        formats = formats or {profile["publications_url"]: "xpixel"}
         sources, publications = [], {}
         for url, page_format in formats.items():
             if url not in responses:
@@ -103,7 +126,8 @@ def classify(paper, profile, evidence):
     names = {author_key(name) for name in public_author_names(paper.get("authors"))}
     if not names.intersection(author_key(name) for name in profile["aliases"]):
         return None, None
-    match = evidence.get(title_key(paper["title"]))
+    match = next((evidence[key] for title in (paper["title"], *paper.get("title_aliases", ()))
+                  if (key := title_key(title)) in evidence), None)
     return ("verified", match["url"]) if match else ("candidate", None)
 
 
@@ -118,50 +142,62 @@ def build_tracking(dist, datasets, directory=None):
     previous = json.loads(output.read_text()) if output.exists() else {"authors": []}
     old = {a["id"]: a for a in previous["authors"]}
     updated = datetime.now(timezone.utc).isoformat()
-    result = []
+    result, evidence, first_seen, owners = {}, {}, {}, {}
+    coverage = []
     for profile in profiles:
-        bibliography = json.loads((directory / f'{profile["id"]}.json').read_text())
-        evidence = {title_key(p["title"]): p for p in bibliography["publications"]}
-        seen = {p["key"]: p["first_seen"] for p in old.get(profile["id"], {}).get("papers", [])}
-        papers, coverage = [], []
-        aliases = {keyword_search_text(name) for name in profile["aliases"]}
-        aliases |= {" ".join(name.split()[::-1]) for name in aliases}
-        for meta, rows in datasets:
-            venue, year = meta["venue"], meta["year"]
-            coverage.append({"venue": venue, "year": year, "status": meta.get("datasetStatus", "available"),
-                             "papers": len(rows), "publicAuthorPapers": meta.get("authorPaperCount", 0)})
-            folder = dist / meta["detailBase"].lstrip("/")
-            path = folder / "_search.sqlite3"
-            if not rows or not path.exists():
+        profile_id = profile["id"]
+        try:
+            bibliography = json.loads((directory / f"{profile_id}.json").read_text())
+        except FileNotFoundError:
+            bibliography = {"retrieved_at": None, "publications": []}
+        evidence[profile_id] = {title_key(p["title"]): p for p in bibliography["publications"]}
+        first_seen[profile_id] = {p["key"]: p["first_seen"] for p in old.get(profile_id, {}).get("papers", [])}
+        result[profile_id] = {**profile, "evidence_retrieved_at": bibliography["retrieved_at"],
+                              "verifiedCount": 0, "candidateCount": 0, "papers": [], "coverage": coverage}
+        for name in map(keyword_search_text, profile["aliases"]):
+            for alias in (name, " ".join(name.split()[::-1])):
+                owners.setdefault(alias, set()).add(profile_id)
+    for meta, rows in datasets:
+        venue, year = meta["venue"], meta["year"]
+        coverage.append({"venue": venue, "year": year, "status": meta.get("datasetStatus", "available"),
+                         "papers": len(rows), "publicAuthorPapers": meta.get("authorPaperCount", 0)})
+        folder = dist / meta["detailBase"].lstrip("/")
+        path = folder / "_search.sqlite3"
+        if not rows or not path.exists() or not owners:
+            continue
+        candidates = {}
+        with closing(sqlite3.connect(f"file:{path}?mode=ro", uri=True)) as database:
+            marks = ",".join("?" for _ in owners)
+            for paper_id, name in database.execute(f"SELECT paper_id, search FROM authors WHERE search IN ({marks})", tuple(owners)):
+                candidates.setdefault(paper_id, set()).update(owners[name])
+        chunks = {}
+        for row in rows:
+            if row["id"] not in candidates:
                 continue
-            with closing(sqlite3.connect(f"file:{path}?mode=ro", uri=True)) as database:
-                # The index's normalized names are a candidate shortlist only.
-                placeholders = ",".join("?" for _ in aliases)
-                candidates = {record[0] for record in database.execute(
-                    f"SELECT paper_id FROM authors WHERE search IN ({placeholders})", tuple(aliases))}
-            selected = [p for p in rows if p["id"] in candidates]
-            chunks = {}
-            for row in selected:
-                chunk = row["detail_chunk"]
-                if chunk not in chunks:
-                    chunks[chunk] = json.loads((folder / f"{chunk}.json").read_text())
-                detail = chunks[chunk][row["id"]]
-                state, evidence_url = classify({**row, **detail}, profile, evidence)
+            chunk = row["detail_chunk"]
+            if chunk not in chunks:
+                chunks[chunk] = json.loads((folder / f"{chunk}.json").read_text())
+            detail = chunks[chunk][row["id"]]
+            arxiv_url = safe_url(detail.get("arxiv_url"))
+            for profile_id in candidates[row["id"]]:
+                profile = result[profile_id]
+                state, evidence_url = classify({**row, **detail}, profile, evidence[profile_id])
                 if state is None:
                     continue
                 key = f'{venue}/{year}/{row["id"]}'
-                papers.append({"key": key, "id": row["id"], "title": row["title"], "venue": venue,
+                profile["papers"].append({"key": key, "id": row["id"], "title": row["title"], "venue": venue,
                     "venueLabel": VENUES[venue][0], "year": year, "status": row["status"],
                     "authors": public_author_names(detail.get("authors")), "identity": state,
                     "evidence_url": safe_url(evidence_url), "paper_url": safe_url(detail.get("paper_url")),
+                    **({"arxiv_url": arxiv_url} if arxiv_url else {}),
                     "pdf_url": safe_url(detail.get("pdf_url")), "rating_mean": row["rating_mean"],
-                    "rating_count": row["rating_count"], "first_seen": seen.get(key, updated)})
+                    "rating_count": row["rating_count"], "first_seen": first_seen[profile_id].get(key, updated)})
+    for profile in result.values():
+        papers = profile["papers"]
         papers.sort(key=lambda p: (-p["year"], p["venue"], p["title"].casefold()))
-        result.append({**profile, "evidence_retrieved_at": bibliography["retrieved_at"],
-                       "verifiedCount": sum(p["identity"] == "verified" for p in papers),
-                       "candidateCount": sum(p["identity"] == "candidate" for p in papers),
-                       "papers": papers, "coverage": coverage})
-    payload = {"updated_at": updated, "years": [2025, 2026, 2027], "authors": result}
+        profile["verifiedCount"] = sum(p["identity"] == "verified" for p in papers)
+        profile["candidateCount"] = len(papers) - profile["verifiedCount"]
+    payload = {"updated_at": updated, "years": [2025, 2026, 2027], "authors": list(result.values())}
     write_json(output, payload)
     write_json(dist / "authors.json", payload)
     return payload

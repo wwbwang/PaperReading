@@ -1,0 +1,252 @@
+import json
+import tempfile
+import unittest
+from pathlib import Path
+from unittest.mock import Mock, patch
+
+from scripts.build_library import apply_presentations
+from scripts.sync_neurips_program import (
+    creative_publications, journal_paper_links, presenting_journal, reconcile_titles,
+    record_research_pdf_links, supplement, sync_presentation_ids,
+)
+from scripts.sync_library import apply_program_titles, merge_program_papers, repair_mirror_links
+
+
+class NeurIPSProgramTests(unittest.TestCase):
+    def test_program_links_identify_specific_journal_articles(self):
+        jmlr = "https://jmlr.org/papers/v27/25-0639.html"
+        self.assertEqual(journal_paper_links("JMLR", jmlr), {"paper_url": jmlr})
+        doi = "10.1214/26-aos2624"
+        article = "https://projecteuclid.org/journals/annals-of-statistics/volume-54/issue-4/paper/10.1214/26-AOS2624.short"
+        self.assertEqual(journal_paper_links("AoS", article), {"paper_url": "https://doi.org/" + doi, "doi": doi})
+        self.assertEqual(journal_paper_links("AoS", article.rsplit("/", 1)[0]), {})
+        self.assertEqual(journal_paper_links("TMLR", "https://github.com/author/project"), {})
+
+    def test_publisher_feeds_identify_journal_posters_only_for_the_expected_edition(self):
+        for url, expected in [
+            ("https://api.github.com/repos/JmlrOrg/v25", "JMLR"),
+            ("https://projecteuclid.org/journals/annals-of-statistics/volume-52/issue-6", "AoS"),
+            ("https://imstat.org/journals-and-publications/annals-of-statistics/annals-of-statistics-future-papers/", "AoS"),
+            ("https://api.github.com/repos/OtherOrg/v25", None),
+        ]:
+            with self.subTest(url=url):
+                self.assertEqual(presenting_journal(2025, url), expected)
+                self.assertIsNone(presenting_journal(2026, url))
+
+    def test_recognition_joins_all_official_tracks_by_forum(self):
+        event = {"eventtype": "Poster", "sourceurl": "main", "decision": "Accept (oral)", "name": "Renamed",
+                 "paper_url": "https://openreview.net/forum?id=abcdefghij", "visible": True,
+                 "session": "Poster Session 1", "poster_position": "#1"}
+        spotlight = dict(event, decision="Accept (Spotlight)", name="Spotlight paper",
+                         paper_url="https://openreview.net/forum?id=01234abcde")
+        poster = dict(event, decision="Accept (Poster)", name="Poster paper",
+                      paper_url="https://openreview.net/forum?id=a09876bcde")
+        extra = dict(event, sourceurl="position", name="Position paper", poster_position=None,
+                     paper_url="https://openreview.net/forum?id=klmnopqrst")
+        with tempfile.TemporaryDirectory() as folder:
+            path = Path(folder) / "ml.json"
+            note = "期刊邀请展示按邀请公告核对。"
+            path.write_text(json.dumps({"neurips/2026": {"groups": {"Oral": ["Old title"]},
+                                                        "groupIds": {}, "note": note}}))
+            sync_presentation_ids([event, event, spotlight, poster, extra, dict(extra, sourceurl="workshop")],
+                                  {"main": "Main Conference Track", "position": "Position Paper Track"}, path)
+            data = json.loads(path.read_text())["neurips/2026"]
+            self.assertEqual(data["groups"], {"Oral": ["Renamed"], "Spotlight": ["Spotlight paper"]})
+            self.assertEqual(data["groupIds"], {
+                "Oral": ["abcdefghij", "klmnopqrst"], "Spotlight": ["01234abcde"],
+                "Poster": ["01234abcde", "a09876bcde", "abcdefghij"],
+            })
+            self.assertEqual(data["officialCounts"], {"Poster": 3})
+            self.assertIn("主赛道日程共 3 篇，含 1 篇 Oral、1 篇 Spotlight", data["scheduleNote"])
+            self.assertIn("Position 有 1 篇 Oral、0 篇 Spotlight", data["scheduleNote"])
+            self.assertEqual(data["note"], note)
+            built = {"iclr": {}}
+            apply_presentations(built, data)
+            self.assertEqual(built["iclr"]["presentations"]["note"], data["scheduleNote"] + note)
+            sync_presentation_ids([event, spotlight], {"main": "Main Conference Track"}, path,
+                                  creative_posters={"creative01"})
+            refreshed = json.loads(path.read_text())["neurips/2026"]
+            self.assertEqual(refreshed["note"], note)
+            self.assertIn("主赛道日程共 2 篇", refreshed["scheduleNote"])
+            self.assertEqual(refreshed["groupIds"]["Poster"], ["01234abcde", "abcdefghij", "creative01"])
+            self.assertEqual(refreshed["officialCounts"]["Poster"], 3)
+            refreshed["mainPosterPages"] = {
+                "a09876bcde": "https://neurips.cc/virtual/2026/poster/100",
+                "01234abcde": "https://neurips.cc/virtual/2026/poster/101",
+            }
+            path.write_text(json.dumps({"neurips/2026": refreshed}))
+            sync_presentation_ids([event, dict(spotlight, poster_position=None)],
+                                  {"main": "Main Conference Track"}, path, creative_posters={"creative01"})
+            refreshed = json.loads(path.read_text())["neurips/2026"]
+            self.assertEqual(refreshed["groupIds"]["Poster"], ["a09876bcde", "abcdefghij", "creative01"])
+            self.assertIn("另有 1 篇主赛道海报已通过官方单篇页面核对", refreshed["scheduleNote"])
+
+    def test_renamed_paper_requires_matching_forum_and_program(self):
+        track = "https://openreview.net/group?id=NeurIPS.cc/2026/Conference"
+        event = {"eventtype": "Poster", "name": "Official title", "sourceurl": track,
+                 "paper_url": "https://openreview.net/forum?id=abcDef1234", "virtualsite_url": "/virtual/2026/poster/10"}
+        paper = {"id": "abcDef1234", "title": "Submission title", "paper_url": "https://neurips.cc" + event["virtualsite_url"]}
+        with tempfile.TemporaryDirectory() as folder:
+            directory = Path(folder)
+            reconcile_titles(directory, [paper], [dict(event, virtualsite_url="/virtual/2026/poster/11")], {track})
+            self.assertFalse((directory / "program-titles.jsonl").exists())
+            reconcile_titles(directory, [paper], [event], {track})
+            self.assertEqual(apply_program_titles(directory, [paper]), 1)
+            self.assertEqual(paper["title"], "Official title")
+            self.assertEqual(paper["title_aliases"], ["Submission title"])
+            reconcile_titles(directory, [paper], [event], {track})
+            self.assertEqual(apply_program_titles(directory, [paper]), 0)
+            reconcile_titles(directory, [paper], [dict(event, name="Camera-ready title")], {track})
+            apply_program_titles(directory, [paper])
+            self.assertEqual(paper["title_aliases"], ["Submission title", "Official title"])
+
+    def test_schedule_only_paper_pdf_requires_matching_public_forum_title_and_event(self):
+        forum = "abcDef1234"
+        track = "https://openreview.net/group?id=NeurIPS.cc/2026/Conference"
+        path = "/virtual/2026/poster/10"
+        page = "https://neurips.cc" + path
+        source = "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json"
+        paper = {"id": forum, "title": "Public paper", "paper_url": page, "status": "Oral", "pdf_url": ""}
+        event = {"id": 10, "eventtype": "Poster", "name": paper["title"], "sourceurl": track,
+                 "virtualsite_url": path, "paper_url": f"https://openreview.net/forum?id={forum}"}
+        with tempfile.TemporaryDirectory() as folder:
+            directory = Path(folder)
+            invalid = [dict(event, virtualsite_url=path + "1"), dict(event, sourceurl="workshop"),
+                       dict(event, name="Different title"), dict(event, paper_url="https://example.org/forum?id=" + forum)]
+            self.assertEqual(record_research_pdf_links(2026, [paper], invalid, {track}, source, directory), 0)
+            self.assertEqual(record_research_pdf_links(2026, [paper], [event], {track}, source, directory), 1)
+            self.assertEqual(record_research_pdf_links(2026, [paper], [event], {track}, source, directory), 0)
+            links = json.loads((directory / "neurips-2026.json").read_text())
+            self.assertEqual(links[forum]["verification_urls"], [source, event["paper_url"]])
+            with patch("scripts.sync_library.verified_links", return_value=links):
+                self.assertEqual(repair_mirror_links("neurips", 2026, [paper]), 1)
+            self.assertEqual(paper["paper_url"], page)
+            self.assertEqual(paper["pdf_url"], f"https://openreview.net/pdf?id={forum}")
+
+    def test_creative_volume_uses_only_published_entries(self):
+        article = "/paper_files/paper/2025/hash/abc-Abstract-Creative_AI_Track.html"
+        listing = f'<a href="{article}">Published</a><a href="/artwork/17">Exhibition</a>'
+        page = ('<meta name="citation_title" content="Drawing &amp; Context">'
+                '<meta name="citation_author" content="Writer, A. B.">'
+                '<meta name="citation_pdf_url" content="https://example.org/paper.pdf">'
+                '<section><p class="paper-abstract"><p>Full text.</p></p></section>')
+        cache = Mock()
+        cache.get.side_effect = [listing.encode(), page.encode(), listing.encode()]
+        paper, = creative_publications(cache, set())
+        self.assertEqual((paper["title"], paper["authors"], paper["abstract"], paper["status"]),
+                         ("Drawing & Context", ["A. B. Writer"], "Full text.", "Published"))
+        self.assertEqual(paper["program_type"], "Creative AI Track")
+        self.assertEqual(list(creative_publications(cache, {paper["id"]})), [])
+
+    def test_2026_schedule_joins_abstracts_and_omits_invited_talks(self):
+        venue = "https://openreview.net/group?id=NeurIPS.cc/2026/"
+        event = {"eventtype": "Poster", "sourceurl": venue + "Evaluations_and_Datasets_Track",
+                 "paper_url": "https://openreview.net/forum?id=0123456789", "id": 1234,
+                 "name": "Formal paper", "authors": [{"fullname": "Public Author"}],
+                 "keywords": ["Vision"], "decision": "Accept (Oral)", "virtualsite_url": "/virtual/2026/poster/1234"}
+        rows = [event, dict(event, eventtype="Oral"), dict(event, sourceurl=venue + "Journal_Track", name="Invited")]
+        rows.append(dict(event, id=9876, name="Journal paper", sourceurl="journal-track/NeurIPS_2026-Posters_TMLR.xlsx",
+                         virtualsite_url="/virtual/2026/poster/9876", abstract="Journal abstract",
+                         url="https://openreview.net/pdf?id=JrnlEF1234"))
+        rows.append(dict(event, id=4567, name="Reproducibility paper", sourceurl="mlrc-2026",
+                         virtualsite_url="/virtual/2026/poster/4567", abstract="Study abstract"))
+        rows.append(dict(event, id=8888, name="Education grant", sourceurl="bridging-the-future"))
+        cache = Mock()
+        cache.get.return_value = (b'<li><strong>Reproducibility paper</strong></li>'
+                                  b'<p><a href="https://openreview.net/forum?id=AbcdEF1234">TMLR</a></p>')
+        cache.json.side_effect = lambda url: ({"count": len(rows), "results": rows} if "orals-posters" in url
+                                               else {"1234": "Official separate abstract"})
+        with tempfile.TemporaryDirectory() as directory, patch("scripts.sync_neurips_program.DATA", Path(directory)):
+            target = Path(directory) / "neurips" / "2026" / "papers.jsonl"
+            target.parent.mkdir(parents=True)
+            target.write_text("")
+            supplement(2026, cache)
+            supplement(2026, cache)
+            output = Path(directory) / "presentations" / "neurips-2026-papers.jsonl"
+            paper, mlrc, journal = [json.loads(line) for line in output.read_text().splitlines()]
+            self.assertEqual((journal["id"], journal["status"], journal["abstract"]),
+                             ("journal-9876", "Journal Presentation", "Journal abstract"))
+            self.assertEqual(journal["paper_url"], "https://openreview.net/forum?id=JrnlEF1234")
+            self.assertEqual((mlrc["id"], mlrc["status"], mlrc["program_type"]),
+                             ("journal-4567", "Journal Presentation", "MLRC 复现赛道 · TMLR"))
+            self.assertEqual(mlrc["pdf_url"], "https://openreview.net/pdf?id=AbcdEF1234")
+            self.assertEqual(mlrc["program_url"], "https://neurips.cc/virtual/2026/poster/4567")
+            cache.get.assert_called_once()
+        self.assertEqual((paper["status"], paper["program_type"], paper["abstract"]),
+                         ("Oral", "Evaluations and Datasets Track", "Official separate abstract"))
+
+    def test_historical_forum_is_restored_only_by_matching_official_acceptance(self):
+        forum = "https://openreview.net/forum?id=cbbBD5fxYU"
+        group = "https://openreview.net/group?id=NeurIPS.cc/2026/"
+        archived = dict(id="cbbBD5fxYU", venue="neurips", year=2026, title="Historical paper",
+                        paper_url=forum, status="Mirror only", program_type="Evaluations and Datasets Track",
+                        abstract="Mirror abstract", source="Mirror", authors=[], ratings=[3])
+        event = dict(id=23, name=archived["title"], sourceurl=group + "Evaluations_and_Datasets_Track",
+                     eventtype="Poster", virtualsite_url="/virtual/2026/poster/23", paper_url=forum,
+                     authors=[{"fullname": "Official Author"}], keywords=[], decision="Accept (Spotlight)",
+                     abstract="Official abstract")
+        cache = Mock()
+        with tempfile.TemporaryDirectory() as folder, patch("scripts.sync_neurips_program.DATA", Path(folder)):
+            snapshot = Path(folder) / "neurips/2026/papers.jsonl"
+            output = Path(folder) / "presentations/neurips-2026-papers.jsonl"
+            for path in (snapshot, output):
+                path.parent.mkdir(parents=True)
+                path.write_text(json.dumps(archived) + "\n")
+            for candidate in (dict(event, name="Different paper"), dict(event, sourceurl=group + "Conference"),
+                              dict(event, decision="Reject"), dict(event, virtualsite_url="/virtual/2026/poster/24"),
+                              event, event):
+                cache.json.side_effect = [{"count": 1, "results": [candidate]}, {}]
+                supplement(2026, cache)
+                if candidate is not event:
+                    self.assertEqual(json.loads(output.read_text()), archived)
+            rows = [archived.copy()]
+            self.assertEqual(merge_program_papers("neurips", 2026, rows, output), 1)
+            self.assertEqual(merge_program_papers("neurips", 2026, rows, output), 0)
+            restored, = rows
+            self.assertEqual((restored["id"], restored["ratings"], restored["status"], restored["authors"]),
+                             (archived["id"], [3], "Spotlight", ["Official Author"]))
+            self.assertEqual(restored["abstract"], "Official abstract")
+            self.assertEqual(restored["abstract_url"], "https://neurips.cc" + event["virtualsite_url"])
+            self.assertEqual(restored["pdf_url"], "https://openreview.net/pdf?id=cbbBD5fxYU")
+
+    def test_scheduled_journal_invite_keeps_its_original_reading_id(self):
+        forum = "https://openreview.net/forum?id=JrnlEF1234"
+        announced = dict(id="journal-JrnlEF1234", title="Invited article", paper_url=forum,
+                         status="Journal Presentation", program_type="TMLR · 受邀期刊展示（场次待核实）",
+                         source="NeurIPS 官方期刊邀请名单", program_url="https://blog.neurips.cc/announcement/")
+        event = dict(id=55, name=announced["title"], sourceurl="journal-track/NeurIPS_2026-Posters_TMLR.xlsx",
+                     eventtype="Poster", virtualsite_url="/virtual/2026/poster/55", url=forum)
+        cache = Mock()
+        cache.json.side_effect = lambda url: {"count": 1, "results": [event]} if "orals-posters" in url else {}
+        with tempfile.TemporaryDirectory() as folder, patch("scripts.sync_neurips_program.DATA", Path(folder)):
+            snapshot = Path(folder) / "neurips/2026/papers.jsonl"
+            program = Path(folder) / "presentations/neurips-2026-papers.jsonl"
+            for path in (snapshot, program):
+                path.parent.mkdir(parents=True)
+                path.write_text(json.dumps(announced) + "\n")
+            supplement(2026, cache)
+            first = program.read_text()
+            supplement(2026, cache)
+            self.assertEqual(program.read_text(), first)
+            saved, = map(json.loads, first.splitlines())
+            self.assertEqual(saved["id"], announced["id"])
+            self.assertEqual(saved["program_type"], "TMLR · 受邀期刊展示")
+            self.assertEqual(saved["program_url"], "https://neurips.cc/virtual/2026/poster/55")
+
+    def test_verified_published_title_preserves_forum_and_review_state(self):
+        original = {"id": "a-forum", "title": "Submitted title", "abstract": "Draft.",
+                    "authors": ["A"], "reviews": [{"id": "existing"}]}
+        published = {**original, "previous_title": original["title"], "title": "Published title", "venue": "neurips",
+                     "year": 2025, "abstract": "Final.", "authors": ["B", "A"], "doi": "10.1/example",
+                     "abstract_url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/example",
+                     "abstract_source": "NeurIPS 正式论文集", "program_type": "Main Conference Track"}
+        rows = [original.copy()]
+        with tempfile.TemporaryDirectory() as folder, patch("scripts.sync_library.DATA", Path(folder)):
+            path = Path(folder) / "presentations/neurips-2025-papers.jsonl"
+            path.parent.mkdir()
+            path.write_text(json.dumps(published))
+            self.assertEqual(merge_program_papers("neurips", 2025, rows), 1)
+            self.assertEqual(merge_program_papers("neurips", 2025, rows), 0)
+        paper, = rows
+        self.assertEqual((paper["id"], paper["reviews"]), ("a-forum", [{"id": "existing"}]))
+        self.assertEqual((paper["title"], paper["abstract"], paper["authors"]), ("Published title", "Final.", ["B", "A"]))

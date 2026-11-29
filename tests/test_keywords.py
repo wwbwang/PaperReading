@@ -1,15 +1,117 @@
 """Verify source keywords and authors survive the build without inflating bootstrap rows."""
+from contextlib import nullcontext
 import json
 import sqlite3
+import tempfile
 import unittest
 from pathlib import Path
+from ssl import SSLEOFError
+from unittest.mock import Mock, patch
+from urllib.error import HTTPError, URLError
 
-from scripts.paper_keywords import keyword_search_text, public_author_names
+from scripts.collect_eccv_keywords import PDFSizeLimit, fetch_manuscript, fetch_prefix, manuscript_keywords
+from scripts.paper_keywords import apply_manuscript_keywords, keyword_search_text, public_author_names
+
+from scripts.sync_library import fill_ijcai_keywords, ijcai_details
 
 ROOT = Path(__file__).resolve().parents[1]
 
 
 class KeywordTests(unittest.TestCase):
+    def test_eccv_manuscript_keywords_require_matching_front_matter(self):
+        paper = {"title": "Learning and Inference for Trajectory Forecasting", "authors": ["Qiyuan Wu"]}
+        header = ("Learning & Inference for\n"
+                  "Trajectory Forecasting\n\n"
+                  "  Qiyuan Wu1, Katie Luo2\n\n"
+                  "  Abstract. We study trajectory forecasting.\n\n")
+        terms = "  Keywords: Motion Forecasting · Winner-\n  Take-All Training\n\n"
+        body = "1  Introduction\n  Keywords: These belong to the main text.\n"
+        text = header + terms + body
+        self.assertEqual(manuscript_keywords(text, paper), ["Motion Forecasting", "Winner-Take-All Training"])
+        self.assertEqual(manuscript_keywords(header + body, paper), [])
+        self.assertIsNone(manuscript_keywords(header + "  Keywords: Winner-", paper))
+        self.assertIsNone(manuscript_keywords(text, {**paper, "title": "Unrelated architecture"}))
+        self.assertIsNone(manuscript_keywords(text, {**paper, "authors": ["Other Author"]}))
+        comma_list = "  Keywords: Geolocalization, remote sens-\n  ing, Cross-view\n\n"
+        self.assertEqual(manuscript_keywords(header + comma_list + body, {**paper, "abstract": "Remote sensing"}),
+                         ["Geolocalization", "remote sensing", "Cross-view"])
+        signed = "  Keywords: Motion Forecasting · View Synthesis\n  ∗ † Equal contribution. Corresponding author.\n"
+        self.assertEqual(manuscript_keywords(header + signed + body, paper), ["Motion Forecasting", "View Synthesis"])
+        wrapped = "  Keywords: Gaussian Splat-\n  ting · Winner-\n  Take-All Training\n"
+        later_pages = "\f\fWe use Gaussian Splatting.\nKeywords: Unrelated later-page label.\n"
+        self.assertEqual(manuscript_keywords(header + wrapped + later_pages, paper),
+                         ["Gaussian Splatting", "Winner-Take-All Training"])
+
+    def test_eccv_complete_pdf_rejects_truncated_and_oversized_ranges(self):
+        url = "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/123.pdf"
+        pdf = b"%PDF-1.7\n%%EOF\n"
+        response = Mock(url=url, status=206, headers={"Content-Range": f"bytes 0-{len(pdf) - 1}/{len(pdf)}"})
+        response.read.return_value = pdf
+        with patch("scripts.collect_eccv_keywords.build_opener") as opener:
+            opener.return_value.open.return_value = nullcontext(response)
+            self.assertEqual(fetch_prefix(url, 30, complete=True), pdf)
+            response.read.assert_called_once_with(31)
+            response.headers["Content-Range"] = f"bytes 0-{len(pdf) - 1}/31"
+            response.read.reset_mock()
+            with self.assertRaises(PDFSizeLimit):
+                fetch_prefix(url, 30, complete=True)
+            response.read.assert_not_called()
+            response.headers["Content-Range"] = f"bytes 0-{len(pdf) - 1}/{len(pdf) + 1}"
+            with self.assertRaisesRegex(ValueError, "Incomplete manuscript"):
+                fetch_prefix(url, 30, complete=True)
+            self.assertEqual(fetch_prefix(url, len(pdf)), pdf)
+
+    def test_eccv_retries_disconnect_once_without_retrying_http_limits(self):
+        url = "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/123.pdf"
+        disconnect = URLError(SSLEOFError("Connection closed during TLS"))
+        with patch("scripts.collect_eccv_keywords.fetch_prefix", side_effect=[disconnect, b"pdf"]) as fetch, \
+                patch("scripts.collect_eccv_keywords.sleep") as sleep:
+            self.assertEqual(fetch_manuscript(url, 30, complete=True), b"pdf")
+            self.assertEqual(fetch.call_count, 2)
+            sleep.assert_called_once_with(2)
+        limit = HTTPError(url, 429, "Rate limited", {}, None)
+        with patch("scripts.collect_eccv_keywords.fetch_prefix", side_effect=limit) as fetch:
+            with self.assertRaises(HTTPError):
+                fetch_manuscript(url, 30, complete=True)
+            fetch.assert_called_once_with(url, 30, complete=True)
+
+    def test_ijcai_keywords_follow_the_proceedings_record(self):
+        paper = dict(year=2025, title="Image Denoising", paper_url="https://www.ijcai.org/proceedings/2025/100",
+                     abstract="Existing abstract", keywords="")
+        raw = dict(doi="10.24963/ijcai.2025/100", title="Image Denoising",
+                   url="https://ijcai.org/proceedings/2025/100", keywords=["Computer Vision: CV: 3D computer vision"])
+        cache = Mock()
+        cache.json.return_value = raw
+        self.assertEqual(fill_ijcai_keywords(cache, [paper]), 1)
+        self.assertEqual(paper["keywords"], raw["keywords"][0])
+        self.assertEqual(paper["abstract"], "Existing abstract")
+        self.assertEqual(paper["doi"], raw["doi"])
+        self.assertEqual(fill_ijcai_keywords(cache, [paper]), 0)
+        cache.json.assert_called_once_with(paper["paper_url"] + ".json")
+        cache.json.return_value = {**raw, "doi": None}
+        self.assertNotIn("doi", ijcai_details(cache, paper))
+        for field in ("url", "title", "doi"):
+            with self.subTest(field=field), self.assertRaises(ValueError):
+                cache.json.return_value = {**raw, field: "other work"}
+                ijcai_details(cache, paper)
+
+    def test_manuscript_keywords_require_matching_paper_and_preserve_native_terms(self):
+        row = {"id": "p1", "title": "Paper One", "keywords": ""}
+        entry = dict(row, keywords=["Object detection", "Low-light vision"], source_url="https://example.org/paper.pdf")
+        native = dict(row, keywords="native terms")
+        with tempfile.TemporaryDirectory() as folder:
+            source = Path(folder) / "keywords.jsonl"
+            source.write_text(json.dumps(entry) + "\n")
+            self.assertEqual(apply_manuscript_keywords([row, native], source), 1)
+            self.assertEqual(row["keywords"], "Object detection;Low-light vision")
+            self.assertEqual(row["keywords_url"], entry["source_url"])
+            self.assertEqual(apply_manuscript_keywords([row, native], source), 0)
+            row["title"] = "Another paper"
+            self.assertEqual(apply_manuscript_keywords([row, native], source), 1)
+            self.assertEqual(row["keywords"], "")
+            self.assertNotIn("keywords_url", row)
+            self.assertEqual(native["keywords"], "native terms")
+
     def test_normalization_preserves_partial_search_terms(self):
         self.assertEqual(keyword_search_text(" ＤＩＦＦＵＳＩＯＮ; Multi-Agent_learning "), "diffusion multi agent learning")
         self.assertEqual(keyword_search_text("Straße; 图像恢复"), "strasse 图像恢复")
@@ -17,6 +119,12 @@ class KeywordTests(unittest.TestCase):
         self.assertEqual(keyword_search_text(None), "")
         self.assertEqual(public_author_names("Anonymous;Alice Li;unknown; Alice Li ;Bob Zhang"), ["Alice Li", "Alice Li", "Bob Zhang"])
         self.assertEqual(public_author_names(["ANONYMOUS AUTHORS", "李明", None]), ["李明"])
+
+    def test_escaped_public_author_names_keep_complete_names(self):
+        field = "Loris D&#x27;Antoni;Zhangyang &amp;quot;Atlas&amp;quot; Wang;Jos&eacute; Li;&amp;Candidate;Unknown"
+        self.assertEqual(public_author_names(field), ["Loris D'Antoni", 'Zhangyang "Atlas" Wang', "José Li", "&Candidate"])
+        self.assertEqual(public_author_names(["Ryan D&amp;amp;#39;Orazio", "A&#59; B", "&#65;nonymous"]),
+                         ["Ryan D'Orazio", "A; B"])
 
     def test_every_paper_retains_source_keywords_and_normalized_search(self):
         for year in [2026, 2027]:
@@ -42,14 +150,19 @@ class KeywordTests(unittest.TestCase):
                     database.close()
                 self.assertEqual(len(indexed), len(rows))
                 self.assertEqual(snapshot["iclr"]["authorPaperCount"], len(indexed_authors))
+                self.assertEqual(snapshot["iclr"]["keywordPaperCount"], sum(bool(keywords[row["id"]]) for row in rows))
                 self.assertLessEqual(indexed_authors.keys(), indexed.keys())
-                abstracts = {paper["id"]: paper["abstract"] for paper in map(json.loads, (ROOT / f"iclr{year}/papers.jsonl").open())}
+                with (ROOT / f"iclr{year}/papers.jsonl").open() as source:
+                    abstracts = {paper["id"]: paper["abstract"] for paper in map(json.loads, source)}
+                programs = ROOT / f"library/iclr/{year}/program-titles.jsonl"
+                aliases = {row["id"]: row["aliases"] for row in map(json.loads, programs.read_text().splitlines())} if programs.is_file() else {}
                 for row in rows:
                     self.assertNotIn("keywords", row, "Keywords must stay out of the initial payload")
                     self.assertNotIn("authors", row, "Authors must stay out of the initial payload")
                     original = keywords[row["id"]]
                     self.assertTrue(original, row["id"])
-                    self.assertEqual(indexed[row["id"]], (original, keyword_search_text(original), keyword_search_text(row["title"]), keyword_search_text(abstracts[row["id"]])), row["id"])
+                    titles = "\n".join([row["title"], *aliases.get(row["id"], ())])
+                    self.assertEqual(indexed[row["id"]], (original, keyword_search_text(original), keyword_search_text(titles), keyword_search_text(abstracts[row["id"]])), row["id"])
                     self.assertEqual(indexed_authors.get(row["id"], []), [(name, keyword_search_text(name)) for name in authors[row["id"]]], row["id"])
 
 

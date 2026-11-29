@@ -1,6 +1,12 @@
-"""Preserve author keyword text and normalize it for case-insensitive partial search."""
+"""Preserve public authors and keywords for case-insensitive partial search."""
+from html import unescape
+from html.entities import html5
+import json
 import re
 import unicodedata
+
+AUTHOR_ENTITY = re.compile(r"&(?:amp;)*(#(?:[0-9]+|[xX][0-9a-fA-F]+);|[A-Za-z][A-Za-z0-9]*;)")
+AUTHOR_FIELD_SEPARATOR = re.compile(AUTHOR_ENTITY.pattern + r"|;")
 
 
 def keyword_search_text(value):
@@ -8,8 +14,61 @@ def keyword_search_text(value):
     return re.sub(r"[\W_]+", " ", text).strip()
 
 
+def apply_manuscript_keywords(papers, path):
+    """Replay author-supplied terms from the cited manuscript, preserving native keywords."""
+    entries = {}
+    if path.exists():
+        with path.open() as source:
+            entries = {row["id"]: row for row in map(json.loads, source)}
+    changed = 0
+    for paper in papers:
+        managed = "keywords_url" in paper
+        if paper.get("keywords") and not managed:
+            continue
+        entry = entries.get(paper["id"])
+        if entry and keyword_search_text(entry["title"]) == keyword_search_text(paper["title"]):
+            terms = ";".join(entry["keywords"])
+            if paper.get("keywords") != terms or paper.get("keywords_url") != entry["source_url"]:
+                paper.update(keywords=terms, keywords_url=entry["source_url"])
+                changed += 1
+        elif managed:
+            paper.pop("keywords_url")
+            paper["keywords"] = ""
+            changed += 1
+    return changed
+
+
+def _author_entity(text):
+    return unescape("&" + text) if text and (text.startswith("#") or text in html5) else None
+
+
+def _split_public_author_field(value):
+    """Split a mirror author field without using HTML entity terminators as delimiters."""
+    pieces = []
+    start = 0
+    for token in AUTHOR_FIELD_SEPARATOR.finditer(value):
+        pieces.append(value[start:token.start()])
+        start = token.end()
+        entity = token.group(1)
+        decoded = _author_entity(entity)
+        if decoded is not None:
+            pieces.append(decoded)
+            continue
+        if entity:
+            pieces.append("&" + entity[:-1])
+        yield "".join(pieces)
+        pieces.clear()
+    pieces.append(value[start:])
+    yield "".join(pieces)
+
+
 def public_author_names(value):
-    values = value.split(";") if isinstance(value, str) else value if isinstance(value, list) else []
+    if isinstance(value, str):
+        values = _split_public_author_field(value)
+    elif isinstance(value, list):
+        values = (AUTHOR_ENTITY.sub(lambda token: _author_entity(token.group(1)) or token.group(), name)
+                  for name in value if isinstance(name, str))
+    else:
+        return []
     placeholders = {"anonymous", "anonymous author", "anonymous authors", "unknown"}
-    return [name.strip() for name in values if isinstance(name, str) and name.strip()
-            and keyword_search_text(name) not in placeholders]
+    return [name for text in values if (name := text.strip()) and keyword_search_text(name) not in placeholders]

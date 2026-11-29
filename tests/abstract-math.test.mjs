@@ -1,7 +1,41 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { abstractParts, normalizeTex } from "../web/src/content/dashboard/abstract-math.mjs";
+import { abstractParts, normalizeTex, reflowAbstractText, unwrapLatexAbstract } from "../web/src/content/dashboard/abstract-math.mjs";
 import katex from "../web/src/content/assets/katex/katex.mjs";
+
+test("LaTeX abstract wrappers preserve all paragraphs and formulas", () => {
+  const body = "A full paragraph with $x_1$.\n\nThe last paragraph.";
+  for (const prefix of ["", "%% Abstract\r\n"]) {
+    const wrapped = prefix + "\\begin{abstract}\n" + body + "\n\\end{abstract}";
+    assert.equal(unwrapLatexAbstract(wrapped), body);
+  }
+  assert.equal(unwrapLatexAbstract("\\begin{abstract}\n" + body), body);
+  assert.equal(abstractParts(unwrapLatexAbstract("\\begin{abstract}\n" + body))[1].tex, "x_1");
+});
+
+test("a full LaTeX manuscript displays its abstract without exposing the template", () => {
+  const source = String.raw`\documentclass{article}
+\usepackage{times}
+\begin{document}
+\title{Another title}
+\begin{abstract}
+A full abstract with $x\to y$.
+\end{abstract}
+\section{Introduction}
+This is outside the abstract.
+\end{document}`;
+  assert.equal(unwrapLatexAbstract(source), String.raw`A full abstract with $x\to y$.`);
+  for (const text of ["A literal \\begin{abstract} example.", "\\begin{abstract} body \\end{abstract} footer",
+    source.replace("\\end{abstract}", "")]) {
+    assert.equal(unwrapLatexAbstract(text), text);
+  }
+});
+
+test("hard-wrapped abstracts flow across the card while paragraphs and lists keep their breaks", () => {
+  const source = "Online reinforcement learning has established\r\nitself for flow-\nbased models.\n \nThe method:\n- First step\n- Second step";
+  assert.equal(reflowAbstractText(source),
+    "Online reinforcement learning has established itself for flow-based models.\n \nThe method:\n- First step\n- Second step");
+});
 
 test("real LFP abstract renders bold initials without changing the source", () => {
   const text = String.raw`We present $\textbf{L}$ight $\textbf{F}$ield $\textbf{P}$rimitives ($\textbf{LFP}$).`;
@@ -48,6 +82,70 @@ $$\frac{a}{b}$$ \[\sum_i x_i\] $\text{cost $5}$ and \$10.`);
 test("ordinary prices, unpaired delimiters and code remain literal", () => {
   for (const text of ["Costs $10 and $20.", "unmatched $x", "$$x$", "`$x$`", "```\n$$x$$\n```", "$ spaced $", "\\$x\\$"]) {
     assert.deepEqual(abstractParts(text), [{ text }]);
+  }
+});
+
+test("standalone display environments render while incomplete or quoted examples stay literal", () => {
+  const align = String.raw`\begin{align*} P(W) &= W^{1/2-1/p}A \\ y &= Ax \end{align*}`;
+  const equation = String.raw`\begin{equation*}\begin{aligned}A_M(\Delta)&=M\Delta\end{aligned}\end{equation*}`;
+  const source = `The projection\n${align}\nwhere ${equation}.`;
+  const parts = abstractParts(source);
+  assert.deepEqual(parts.filter(p => p.tex).map(p => [p.tex, p.display]), [[align, true], [equation, true]]);
+  assert.equal(parts.map(p => p.source ?? p.text).join(""), source);
+  for (const tex of [align, equation]) assert.match(katex.renderToString(tex, { displayMode: true }), /katex-display/);
+  for (const text of [String.raw`\begin{align*} x=1`, "`" + align + "`"]) {
+    assert.deepEqual(abstractParts(text), [{ text }]);
+  }
+});
+
+test("LaTeX dashes work in prose and inside math", () => {
+  const source = String.raw`Reasoning$\textemdash{}$a prerequisite. The range \textendash two values.`;
+  const parts = abstractParts(source);
+  assert.equal(parts.map(p => p.source ?? p.text).join(""), source);
+  assert.ok(parts.some(p => p.text === "–"));
+  assert.match(katex.renderToString(normalizeTex(parts.find(p => p.tex).tex)), /—/);
+});
+
+test("text-mode commands handle nested emphasis from ACCV and preserve adjacent words", () => {
+  const source = String.raw`A training-free \textbf{\textit{s}}table approach with \textbf{Weave Mamba Fusion (WMF)}, \texttt{foo\_bar}, and 6.0\%.`;
+  const parts = abstractParts(source);
+  assert.equal(parts.map(part => part.source ?? part.text).join(""), source);
+  const [initial, name, code] = parts.filter(part => part.tag);
+  assert.equal(initial.tag, "strong");
+  assert.equal(initial.children[0].tag, "em");
+  assert.deepEqual(initial.children[0].children, [{ text: "s" }]);
+  assert.deepEqual(parts[2], { text: "table approach with " });
+  assert.deepEqual(name.children, [{ text: "Weave Mamba Fusion (WMF)" }]);
+  assert.equal(code.tag, "code");
+  assert.equal(code.children.map(part => part.text).join(""), "foo_bar");
+  assert.equal(parts.at(-2).text, "%");
+});
+
+test("text-mode notes can contain math, scripts and double-escaped formatting", () => {
+  const source = String.raw`\\emph{Scores $x_1$} LaSOT\textsubscript{ext}\textsuperscript{2} in \LaTeX{}.`;
+  const parts = abstractParts(source);
+  const [emphasis, subscript, superscript] = parts.filter(part => part.tag);
+  assert.equal(emphasis.tag, "em");
+  assert.equal(emphasis.children.find(part => part.tex).tex, "x_1");
+  assert.deepEqual([subscript.tag, superscript.tag], ["sub", "sup"]);
+  assert.ok(parts.some(part => part.text === "LaTeX"));
+  assert.equal(parts.map(part => part.source ?? part.text).join(""), source);
+  for (const text of ["`\\textbf{literal}`", "\\textbf{unclosed", "\\unknown{value}", String.raw`\\\textit{line break}`]) {
+    assert.deepEqual(abstractParts(text), [{ text }]);
+  }
+});
+
+test("text-mode URLs and link labels allow only absolute HTTP or HTTPS destinations", () => {
+  const source = String.raw`\href{https://example.org/code?a=1&b=2}{\textcolor{blue}{\textit{Project page}}} \url{http://example.org/}`;
+  const [project, , address] = abstractParts(source);
+  assert.equal(project.href, "https://example.org/code?a=1&b=2");
+  assert.equal(project.children[0].children[0].tag, "em");
+  assert.equal(address.href, "http://example.org/");
+  for (const url of ["javascript:alert(1)", "data:text/html,<img>", "//example.org/", "https://user:pass@example.org/", "https:///path with spaces"]) {
+    const [part] = abstractParts(`\\href{${url}}{<img>}`);
+    assert.equal(part.tag, "span");
+    assert.equal(part.href, undefined);
+    assert.deepEqual(part.children, [{ text: "<img>" }]);
   }
 });
 

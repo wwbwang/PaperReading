@@ -4,7 +4,7 @@ import tempfile
 import unittest
 from pathlib import Path
 
-from scripts.author_tracking import build_tracking, classify, parse_profile_publications, parse_publications, title_key
+from scripts.author_tracking import build_tracking, classify, parse_profile_publications, parse_publications, refresh_profiles, title_key
 
 
 class AuthorTrackingTests(unittest.TestCase):
@@ -31,12 +31,41 @@ class AuthorTrackingTests(unittest.TestCase):
         self.assertNotEqual(title_key("A Paper"), title_key("A Paper With More Words"))
         self.assertEqual(title_key(r"Attention with $\mathcal{O}(T)$ Complexity"), title_key("Attention with O(T) Complexity"))
 
+    def test_refresh_preserves_a_manually_verified_bibliography(self):
+        with tempfile.TemporaryDirectory() as root:
+            directory = Path(root)
+            profile = {**self.profile, "publication_sources": {}, "publications_url": "https://example.org/publications"}
+            (directory / "watchlist.json").write_text(json.dumps({"authors": [profile]}))
+            bibliography = directory / "dong.json"
+            records = json.dumps({"publications": [self.publication]})
+            bibliography.write_text(records)
+            refresh_profiles(directory)
+            self.assertEqual(bibliography.read_text(), records)
+
     def test_insait_catalog_requires_a_named_author_and_published_venue(self):
         def row(venue, authors):
             return f'<div><span class="pub-row-compact__meta">{venue}</span></div><h3>\n  <a href="/publications/p/">A Verified Paper</a>\n</h3><p>{authors}</p>'
         page = row("2026 · ICML", "Alice Li, Chao Dong") + row("2026 · arXiv", "Chao Dong") + row("2026 · CVPR", "Chaochao Dong")
         papers = parse_profile_publications(page, "https://vision.insait.ai/publications/", self.profile["aliases"], "insait")
         self.assertEqual(papers, [{"title": "A Verified Paper", "venue": "2026 · ICML", "url": "https://vision.insait.ai/publications/p/"}])
+
+    def test_numbered_catalog_reads_split_author_lists_and_ignores_preprints(self):
+        page = ("<p>3. <span>A Verified Paper,</span></p><p>Alice Li,</p>"
+                "<p>and <b>Lei Zhu*</b>,</p><p>To appear in CVPR, 2026.</p>"
+                "<p>2. Other work,</p><p>Alice Li</p><p>In ICCV, 2025.</p>"
+                "<p>1. Unpublished work,</p><p>Lei Zhu</p><p>arXiv, 2026.</p>")
+        url = "https://example.org/publications"
+        self.assertEqual(parse_profile_publications(page, url, ["Lei Zhu"], "numbered"),
+                         [{"title": "A Verified Paper", "venue": "To appear in CVPR, 2026.", "url": url}])
+
+    def test_tian_ye_catalog_links_to_entries_and_skips_open_source_research(self):
+        def row(venue):
+            return ("<h2><a href=/paper/>A Verified Paper</a></h2></header>"
+                    "<div class=entry-content><div class=pub-authors><strong>Tian Ye*</strong>, Lei Zhu</div>"
+                    f"<div class=pub-meta-row><span class=pub-venue>{venue}</span>")
+        papers = parse_profile_publications(row("ICLR 2026") + row("Open-source research · 2026"),
+                                            "https://example.org/pubs/", ["Tian Ye"], "tian-ye")
+        self.assertEqual(papers, [{"title": "A Verified Paper", "venue": "ICLR 2026", "url": "https://example.org/paper/"}])
 
     def test_local_index_preserves_first_seen_and_never_backfills_anonymous_authors(self):
         with tempfile.TemporaryDirectory() as root:
@@ -48,7 +77,8 @@ class AuthorTrackingTests(unittest.TestCase):
                 db.execute("CREATE TABLE authors (paper_id TEXT, name TEXT, search TEXT)")
                 db.executemany("INSERT INTO authors VALUES (?, ?, ?)", [("public", "Chao Dong", "chao dong"), ("namesake", "Chao Dong", "chao dong"), ("partial", "Chaochao Dong", "chaochao dong")])
             details = {"public": {"authors": ["Chao Dong"], "paper_url": "https://publisher.org/p", "pdf_url": "javascript:alert(1)"},
-                       "namesake": {"authors": ["Chao Dong"]}, "anonymous": {"authors": []}, "partial": {"authors": ["Chaochao Dong"]}}
+                       "namesake": {"authors": ["Chao Dong"], "arxiv_url": "javascript:void(0)"}, "anonymous": {"authors": []}, "partial": {"authors": ["Chaochao Dong"]}}
+            details["public"]["arxiv_url"] = "https://arxiv.org/abs/2510.12345"
             (folder / "a.json").write_text(json.dumps(details))
             rows = [{"id": key, "title": "Other Title" if key == "namesake" else "A Verified Paper", "detail_chunk": "a", "status": "Published", "rating_mean": None, "rating_count": 0} for key in details]
             meta = {"venue": "cvpr", "year": 2025, "detailBase": "/data/cvpr/2025/revision/", "authorPaperCount": 3}
@@ -57,10 +87,17 @@ class AuthorTrackingTests(unittest.TestCase):
             self.assertEqual((author["verifiedCount"], author["candidateCount"]), (1, 1))
             self.assertEqual({p["id"] for p in author["papers"]}, {"public", "namesake"})
             self.assertEqual(next(p for p in author["papers"] if p["id"] == "public")["pdf_url"], "")
+            self.assertEqual(next(p for p in author["papers"] if p["id"] == "public")["arxiv_url"], details["public"]["arxiv_url"])
+            self.assertNotIn("arxiv_url", next(p for p in author["papers"] if p["id"] == "namesake"))
             first_seen = {p["key"]: p["first_seen"] for p in author["papers"]}
             again = build_tracking(dist, [(meta, rows)], directory)
             self.assertEqual({p["key"]: p["first_seen"] for p in again["authors"][0]["papers"]}, first_seen)
             self.assertEqual(json.loads((dist / "authors.json").read_text()), again)
+            (directory / "dong.json").unlink()
+            unverified = build_tracking(dist, [(meta, rows)], directory)["authors"][0]
+            self.assertIsNone(unverified["evidence_retrieved_at"])
+            self.assertEqual((unverified["verifiedCount"], unverified["candidateCount"]), (0, 2))
+            self.assertEqual({p["key"]: p["first_seen"] for p in unverified["papers"]}, first_seen)
 
 
 if __name__ == "__main__":

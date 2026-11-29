@@ -1,0 +1,172 @@
+import gzip
+import json
+import os
+import sqlite3
+import tempfile
+import threading
+import unittest
+from unittest.mock import patch
+from contextlib import closing
+from functools import partial
+from http.server import ThreadingHTTPServer
+from pathlib import Path
+from urllib.error import HTTPError
+from urllib.parse import urlencode
+from urllib.request import ProxyHandler, Request, build_opener
+
+from scripts.serve_paperreading import DashboardHandler
+from scripts.search_index import prepare_search_index
+
+
+class PaperReadingTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.temp = tempfile.TemporaryDirectory()
+        root = Path(cls.temp.name)
+        cls.revision = "1" * 64
+        folder = root / "iclr/2027"
+        folder.mkdir(parents=True)
+        (root / "_paper-reader.html").write_text("<title>__TITLE__</title><script type='application/json'>__PAPER__</script>")
+        (folder / "index.html").write_text("annual dashboard")
+        with closing(sqlite3.connect(folder / "_reader.sqlite3")) as db:
+            db.execute("CREATE TABLE papers(id TEXT PRIMARY KEY, payload TEXT)")
+            db.execute("CREATE TABLE edition(metadata TEXT)")
+            data = {"paper": {"title": "A < B __PAPER__"}, "detail": {"id": "xyz", "abstract": "Full abstract."}}
+            db.execute("INSERT INTO edition VALUES (?)", (json.dumps({"year": 2027, "revision": cls.revision}),))
+            db.execute("INSERT INTO papers VALUES (?,?)", ("xyz", json.dumps(data))); db.commit()
+        assets = root / "data/iclr/2027" / cls.revision
+        assets.mkdir(parents=True)
+        cls.search_database = assets / "_search.sqlite3"
+        with closing(sqlite3.connect(cls.search_database)) as db:
+            db.execute("CREATE TABLE papers(id TEXT, search TEXT, keyword_search TEXT, title_search TEXT, abstract_search TEXT)")
+            db.executemany("INSERT INTO papers VALUES (?,?,?,?,?)", [
+                ("literal", "", "video restoration", "diffusion", ""),
+                ("vsr", "", "", "video super resolution with diffusion", ""),
+                ("degraded", "", "", "super resolution for low quality videos", ""),
+                ("noise", "", "", "", "video denoising"),
+                ("uhd", "", "", "raw to raw denoising for extreme low light ultra hd video", ""),
+                ("joint", "", "", "low light video enhancement frame interpolation and deblurring", ""),
+                ("cn-image", "", "", "", "图像超分辨率"),
+                ("cn-literal", "", "图像修复", "", ""),
+                ("generation", "", "", "denoising for real world video generation", ""),
+                ("unrelated", "", "single image super resolution", "video tracking", "")])
+            db.commit()
+        cls.server = ThreadingHTTPServer(("127.0.0.1", 0), partial(DashboardHandler, directory=str(root)))
+        cls.thread = threading.Thread(target=cls.server.serve_forever, daemon=True)
+        cls.thread.start()
+        cls.url = "http://127.0.0.1:" + str(cls.server.server_port)
+        cls.client = build_opener(ProxyHandler({}))
+
+    @classmethod
+    def tearDownClass(cls):
+        cls.server.shutdown(); cls.thread.join(); cls.server.server_close(); cls.temp.cleanup()
+
+    def search(self, keywords="video restoration", **filters):
+        query = dict(conference="iclr", year="2027", revision=self.revision, q="", keywords=keywords, keyword_scope="all")
+        with self.client.open(self.url + "/api/search?" + urlencode({**query, **filters})) as response:
+            return json.load(response)
+
+    def test_expansion_extends_literal_results_and_preserves_scope_and_exclusions(self):
+        self.assertEqual(self.search()["ids"], ["literal"])
+        expanded = self.search(subtopics="1")
+        self.assertEqual(set(expanded["ids"]), {"literal", "vsr", "degraded", "noise", "uhd", "joint"})
+        self.assertEqual(expanded["matches"], {"vsr": "视频超分辨率", "degraded": "视频超分辨率",
+                                              "noise": "视频去噪", "uhd": "视频去噪", "joint": "视频去模糊"})
+        for query in ("视频修复", "视频复原"):
+            with self.subTest(query=query):
+                self.assertEqual(self.search(query)["ids"], [])
+                self.assertEqual(self.search(query, subtopics="1"), expanded)
+        self.assertEqual(self.search("diffusion restoration video", subtopics="1")["ids"], ["literal", "vsr"])
+        self.assertEqual(self.search(subtopics="1", keyword_scope="keywords")["ids"], ["literal"])
+        self.assertEqual(set(self.search(subtopics="1", exclude="diffusion")["ids"]), {"degraded", "noise", "uhd", "joint"})
+
+    def test_indexed_expansion_preserves_language_scope_and_exclusions(self):
+        if not prepare_search_index(self.search_database):
+            self.skipTest("SQLite trigram index unavailable")
+        for query in ("图像修复", "图像复原", "image restoration"):
+            with self.subTest(query=query):
+                for scope, expected in (("abstract", ["cn-image"]), ("keywords", ["cn-literal", "unrelated"])):
+                    result = self.search(query, subtopics="1", keyword_scope=scope)
+                    self.assertEqual(result["ids"], expected)
+                    with patch("scripts.search_index.has_search_index", return_value=False):
+                        self.assertEqual(result, self.search(query, subtopics="1", keyword_scope=scope))
+        self.assertEqual(self.search("diffusion restoration video", subtopics="1", exclude="super resolution")["ids"], ["literal"])
+
+    def test_reader_serves_only_the_requested_record_and_preserves_the_old_link(self):
+        url = self.url + "/iclr/2027/?paper=xyz"
+        with self.client.open(Request(url, headers={"Accept-Encoding":"gzip"})) as response:
+            html = gzip.decompress(response.read()).decode()
+            self.assertIn("<title>A &lt; B __PAPER__</title>", html)
+            data = json.loads(html.split("<script type='application/json'>")[1].split("</script>")[0])
+            self.assertEqual(data["paper"]["title"], "A < B __PAPER__")
+            self.assertNotIn("annual dashboard", html)
+        with self.client.open(Request(url, method="HEAD")) as response:
+            self.assertEqual(response.read(), b"")
+        for path, code in [("/iclr/2027/?paper=missing", 404), ("/iclr/2027/?paper=x&paper=y", 400), ("/iclr/2027/_reader.sqlite3", 404)]:
+            with self.assertRaises(HTTPError) as error:
+                self.client.open(self.url + path)
+            self.assertEqual(error.exception.code, code)
+        with self.client.open(self.url + "/iclr/2027/") as response:
+            self.assertEqual(response.read(), b"annual dashboard")
+
+    def test_old_duplicate_bookmark_opens_the_canonical_publication(self):
+        with patch("scripts.serve_paperreading.publication_exclusions", return_value={"older": {"canonical_id": "xyz"}}):
+            with self.client.open(self.url + "/iclr/2027/?paper=older") as response:
+                self.assertEqual(response.url, self.url + "/iclr/2027/?paper=xyz")
+
+    def test_paper_detail_is_small_and_scoped_to_edition_and_revision(self):
+        path = self.url + "/api/paper-detail?"
+        params = dict(conference="iclr", year=2027, revision=self.revision, paper_id="xyz")
+        with self.client.open(path + urlencode(params)) as response:
+            self.assertEqual(json.load(response), {
+                "revision": self.revision, "detail": {"id": "xyz", "abstract": "Full abstract."}})
+        for overrides, status in [
+            ({"revision": "2" * 64}, 409), ({"paper_id": "unknown"}, 404),
+            ({"paper_id": "../xyz"}, 400), ({"conference": "cvpr"}, 503),
+        ]:
+            with self.assertRaises(HTTPError) as error:
+                self.client.open(path + urlencode({**params, **overrides}))
+            self.assertEqual(error.exception.code, status)
+
+    def test_journal_bookmark_redirects_after_a_paper_is_assigned_to_the_next_year(self):
+        root = Path(self.temp.name)
+        earliest = root / "pr/2025"
+        old = root / "pr/2026"
+        current = root / "pr/2027"
+        earliest.mkdir(parents=True)
+        old.mkdir(parents=True)
+        current.mkdir(parents=True)
+        for directory in (earliest, old):
+            with closing(sqlite3.connect(directory / "_reader.sqlite3")) as db:
+                db.execute("CREATE TABLE papers(id TEXT, payload TEXT)")
+        (current / "_reader.sqlite3").write_bytes((root / "iclr/2027/_reader.sqlite3").read_bytes())
+        exclusions = {
+            2025: {"xyz": {"canonical_id": "xyz", "canonical_year": 2026},
+                   "loop": {"canonical_id": "loop", "canonical_year": 2026}},
+            2026: {"xyz": {"canonical_id": "xyz", "canonical_year": 2027},
+                   "missing": {"canonical_id": "missing", "canonical_year": 2027},
+                   "loop": {"canonical_id": "loop", "canonical_year": 2025}},
+        }
+        with patch("scripts.serve_paperreading.publication_exclusions",
+                   side_effect=lambda venue, year: exclusions.get(int(year), {})):
+            with self.client.open(self.url + "/pr/2026/?paper=xyz") as response:
+                self.assertEqual(response.url, self.url + "/pr/2027/?paper=xyz")
+            with self.client.open(self.url + "/pr/2025/?paper=xyz") as response:
+                self.assertEqual(response.url, self.url + "/pr/2027/?paper=xyz")
+            with self.assertRaises(HTTPError) as error:
+                self.client.open(self.url + "/pr/2026/?paper=missing")
+            self.assertEqual(error.exception.code, 404)
+            with self.assertRaises(HTTPError) as error:
+                self.client.open(self.url + "/pr/2025/?paper=loop", timeout=2)
+            self.assertEqual(error.exception.code, 404)
+
+    def test_updating_catalog_serves_current_contents_while_gzip_is_rebuilding(self):
+        root = Path(self.temp.name)
+        source = root / "catalog.json"
+        archive = root / "catalog.json.gz"
+        archive.write_bytes(gzip.compress(b"old"))
+        source.write_bytes(b"current")
+        os.utime(archive, (1, 1))
+        with self.client.open(Request(self.url + "/catalog.json", headers={"Accept-Encoding": "gzip"})) as response:
+            self.assertIsNone(response.headers.get("Content-Encoding"))
+            self.assertEqual(response.read(), b"current")

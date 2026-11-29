@@ -1,7 +1,21 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { readFileSync } from "node:fs";
-import { createPaperIndex, countAxis, exactMeanKey, meanLabel, exactHistogram, scoreBin, binLabel, histogram, filterPapers, selectPapers, pageOf } from "../web/src/content/dashboard/paper-data.mjs";
+import { existsSync, readFileSync } from "node:fs";
+import { createPaperIndex, countAxis, exactMeanKey, meanLabel, exactHistogram, scoreBin, binLabel, histogram, filterPapers, scoreDistributions, selectPapers, pageOf } from "../web/src/content/dashboard/paper-data.mjs";
+
+test("different review scales have independent distributions, percentages, bin selection and score order", () => {
+  const scales = {six: {min: 1, max: 6}, ten: {min: 1, max: 10}};
+  const paper = (id, score_scale_key, rating_mean) => ({id, score_scale_key, rating_mean, bin: rating_mean && rating_mean + "/1"});
+  const rows = [paper("A", "six", 4), paper("B", "ten", 4), paper("C", "ten", 10), paper("D", null, null)];
+  const [six, ten] = scoreDistributions(rows, rows, true, null, scales);
+  assert.deepEqual(six.bins.map(bin => [bin.range, bin.count, bin.share]), [["4.00", 1, 1]]);
+  assert.deepEqual(ten.bins.map(bin => [bin.range, bin.count, bin.share]), [["4.00", 1, 0.5], ["10.00", 1, 0.5]]);
+  assert.deepEqual(selectPapers(rows, "4/1", "desc", scales, "ten").map(r => r.id), ["B"]);
+  assert.deepEqual(selectPapers(rows, "4/1", "desc", scales).map(r => r.id), ["A"]);
+  assert.deepEqual(selectPapers(rows, "all", "desc", scales).map(r => r.id), ["A", "C", "B", "D"]);
+  assert.deepEqual(selectPapers(rows, "missing", "desc", scales).map(r => r.id), ["D"]);
+  assert.deepEqual(scoreDistributions(rows.slice(1, 2), rows, true, null, scales, "ten")[0].bins.map(bin => bin.count), [1, 0]);
+});
 
 test("count axis labels match their geometric positions even for small results", () => {
   for (const maximum of [0, 1, 2, 3, 4, 5, 17, 128, 42790]) {
@@ -92,32 +106,44 @@ for (const year of [2026, 2027]) test(`ICLR ${year}: lean bootstrap and lazy det
   const source = readFileSync(new URL(`../iclr${year}/papers.jsonl`, import.meta.url), "utf8").trim().split("\n").map(JSON.parse);
   const website = snapshot.queries.papers.rows;
   const original = new Map(source.map(row => [row.id, row]));
+  const titlesPath = new URL(`../library/iclr/${year}/program-titles.jsonl`, import.meta.url);
+  const publicationTitles = new Map(existsSync(titlesPath)
+    ? readFileSync(titlesPath, "utf8").trim().split("\n").filter(Boolean).map(line => {
+      const entry = JSON.parse(line);
+      assert.equal(original.get(entry.id)?.paper_url, entry.program_url);
+      return [entry.id, entry];
+    }) : []);
   const scale = snapshot.iclr.ratingScale;
   const chunks = new Map();
   assert.equal(snapshot.title, "PaperReading");
   assert.equal(snapshot.iclr.year, year);
   assert.equal(snapshot.iclr.conference, `ICLR ${year}`);
+  assert.equal(snapshot.iclr.exactScores, true);
   assert.deepEqual(scale.values, year === 2027 ? [1, 2, 3, 4] : [0, 2, 4, 6, 8, 10]);
   assert.equal(website.length, manifest.paper_count);
   assert.equal(new Set(website.map(r => r.id)).size, manifest.paper_count);
   assert.equal(website.filter(r => r.bin === null).length, manifest.papers_without_ratings);
-  assert.equal((year === 2027 ? exactHistogram(website) : histogram(website, scale)).reduce((total, bin) => total + bin.count, 0), manifest.paper_count - manifest.papers_without_ratings);
+  assert.equal(exactHistogram(website).reduce((total, bin) => total + bin.count, 0), manifest.paper_count - manifest.papers_without_ratings);
   let zeros = 0;
   for (const row of website) {
     const raw = original.get(row.id);
+    const publication = publicationTitles.get(row.id);
     assert.ok(raw);
     assert.ok(!("keywords" in row), "keywords load only for the visible page");
     assert.ok(!("abstract" in row));
     assert.ok(!("reviews_json" in row));
-    for (const key of ["title", "rating_mean", "status"]) assert.equal(row[key], raw[key]);
+    assert.equal(row.title, publication?.title ?? raw.title);
+    for (const key of ["rating_mean", "status"]) assert.equal(row[key], raw[key]);
     const ratings = JSON.parse(row.ratings_json);
     assert.deepEqual(ratings, raw.ratings);
-    assert.equal(row.bin, year === 2027 ? exactMeanKey(raw.ratings) : scoreBin(raw.ratings, scale));
+    assert.equal(row.bin, exactMeanKey(raw.ratings));
     if (!chunks.has(row.detail_chunk)) chunks.set(row.detail_chunk, JSON.parse(readFileSync(
       new URL(`../web/dist${snapshot.iclr.detailBase}${row.detail_chunk}.json`, import.meta.url))));
     const detail = chunks.get(row.detail_chunk)[row.id];
     assert.equal(detail.id, row.id);
-    for (const key of ["abstract", "paper_url", "pdf_url"]) assert.equal(detail[key], raw[key]);
+    for (const key of ["abstract", "paper_url"]) assert.equal(detail[key], raw[key]);
+    assert.equal(detail.pdf_url, publication?.pdf_url ?? raw.pdf_url);
+    if (publication) for (const alias of publication.aliases) assert.ok(detail.title_aliases.includes(alias));
     const reviews = JSON.parse(detail.reviews_json);
     assert.equal(reviews.length, raw.reviews.length);
     for (let i = 0; i < reviews.length; i++) {
@@ -180,18 +206,23 @@ test("exact columns sort numerically, reconcile counts, and retain the global do
   assert.ok(exactHistogram([], exact).every(b => b.count === 0 && b.share === 0));
 });
 
-test("2027 renders all 33 actual exact means and selects only equal fractions", () => {
+test("2027 renders every exact mean in the current snapshot and selects equal fractions", () => {
   const root = new URL("../web/dist/iclr/2027/", import.meta.url);
   const build = JSON.parse(readFileSync(new URL("data-app-build.json", root)));
   const snapshot = JSON.parse(readFileSync(new URL(build.snapshot.path, root)));
   const rows = snapshot.queries.papers.rows;
   const bins = exactHistogram(rows);
-  assert.equal(bins.length, 33);
-  assert.equal(bins.reduce((sum, b) => sum + b.count, 0), 40801);
-  assert.equal(bins.find(b => b.bin === "2/1").count, 11816);
-  assert.equal(bins.find(b => b.bin === "7/3").count, 8582);
-  assert.equal(bins.find(b => b.bin === "4/1").count, 4);
-  assert.equal(bins.find(b => b.bin === "12/7").count, 1);
+  const expected = new Map();
+  for (const row of rows) {
+    const scores = JSON.parse(row.ratings_json).filter(score => score !== null);
+    if (!scores.length) continue;
+    const sum = scores.reduce((total, score) => total + score, 0);
+    let divisor = scores.length;
+    while (sum % divisor !== 0 || scores.length % divisor !== 0) divisor--;
+    const key = `${sum / divisor}/${scores.length / divisor}`;
+    expected.set(key, (expected.get(key) ?? 0) + 1);
+  }
+  assert.deepEqual(new Map(bins.map(bin => [bin.bin, bin.count])), expected);
   for (const bin of bins) {
     const selected = selectPapers(rows, bin.bin);
     assert.equal(selected.length, bin.count);

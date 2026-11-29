@@ -1,0 +1,128 @@
+"""Attach verified links to abstracts that readers can consult at the source."""
+import re
+from urllib.parse import urlsplit
+
+from scripts.abstract_backfill import read_entries, title_key
+
+
+READING_HOSTS = {
+    "hdl.handle.net", "ir.pku.edu.cn", "scholars.cityu.edu.hk", "scixplorer.org",
+}
+ARTICLE_PATHS = {
+    "ieeexplore.ieee.org": re.compile(r"/(?:abstract/)?document/[0-9]+/?"),
+    "ink.library.smu.edu.sg": re.compile(r"/sis_research/[0-9]+/?"),
+    "www.sciencedirect.com": re.compile(r"/science/article/(?:abs/)?pii/S(?:00313203|01651684)[0-9]{7}[0-9X]/?"),
+    "openresearch.surrey.ac.uk": re.compile(r"/esploro/outputs/journalArticle/[A-Za-z0-9-]+/[0-9]+/?"),
+    "orca.cardiff.ac.uk": re.compile(r"/id/eprint/[0-9]+/?"),
+    "researchconnect.suny.edu": re.compile(r"/en/publications/[a-z0-9-]+/?"),
+    "pure.seoultech.ac.kr": re.compile(r"/en/publications/[a-z0-9-]+/?"),
+    "www.scilit.com": re.compile(r"/publications/[a-f0-9]{32}/?"),
+}
+PR_PUBLICATION = re.compile(r"10\.1016/j\.patcog\.\d{4}\.\d+")
+PR_PRIMARY_URL = re.compile(r"https://linkinghub\.elsevier\.com/retrieve/pii/(S00313203[0-9]{7}[0-9X])")
+PR_ABSTRACT_PREFIX = "https://www.sciencedirect.com/science/article/abs/pii/S00313203"
+PR_NOTICE = re.compile(r"^\s*(?:corrigendum|erratum|retraction|expression of concern|editorial)\b", re.I)
+
+PR_NOTICE_STATUSES = {
+    "corrigendum to ": "Correction Notice",
+    "erratum to ": "Correction Notice",
+    "removal notice to ": "Removal Notice",
+    "removed:": "Publication Removed",
+}
+PUBLISHER_NOTICE_TYPES = {
+    "Correction": "Correction Notice",
+    "Guest Editorial": "Guest Editorial",
+    "Editor's Note": "Editor's Note",
+    "Editorial": "Editorial",
+}
+PUBLICATION_NOTICE_STATUSES = {*PR_NOTICE_STATUSES.values(), *PUBLISHER_NOTICE_TYPES.values()}
+
+
+def publication_notice_status(venue, title):
+    """Recognize the notice titles used by each publisher."""
+    title = title.strip().casefold()
+    if venue == "tcsvt":
+        return "Correction Notice" if title.startswith("corrections to ") else ""
+    if venue != "pr":
+        return ""
+    return next((status for prefix, status in PR_NOTICE_STATUSES.items() if title.startswith(prefix)), "")
+
+
+def apply_publication_notices(venue, papers, *, year=None, directory=None):
+    verified = {}
+    if directory is not None:
+        for entry in read_entries(directory / f"{venue}-publisher-notices.jsonl"):
+            status = PUBLISHER_NOTICE_TYPES.get(entry["publication_type"])
+            if entry["venue"] == venue and entry["year"] == year and status:
+                verified[entry["id"], entry["doi"].casefold(), entry["title"]] = status
+    changed = 0
+    for paper in papers:
+        identity = (paper["id"], (paper.get("doi") or "").casefold(), paper["title"])
+        status = verified.get(identity) or publication_notice_status(venue, paper["title"])
+        if paper["status"] == "Published" and status:
+            paper["status"] = status
+            changed += 1
+    return changed
+
+
+def sciencedirect_abstract_url(record):
+    """Resolve a Pattern Recognition PII from Elsevier's Crossref deposit."""
+    if (not PR_PUBLICATION.fullmatch((record.get("DOI") or "").lower())
+            or record.get("update-to")):
+        return ""
+    title = (record.get("title") or [""])[0]
+    if PR_NOTICE.match(title) or publication_notice_status("pr", title):
+        return ""
+    primary = (record.get("resource") or {}).get("primary") or {}
+    match = PR_PRIMARY_URL.fullmatch(primary.get("URL") or "")
+    if not match or match[1] not in (record.get("alternative-id") or []):
+        return ""
+    return f"https://www.sciencedirect.com/science/article/abs/pii/{match[1]}"
+
+
+def valid_reading_url(url):
+    if not isinstance(url, str) or "\\" in url or any(ord(c) <= 32 or ord(c) == 127 for c in url):
+        return False
+    try:
+        parts = urlsplit(url)
+    except ValueError:
+        return False
+    if parts.scheme != "https":
+        return False
+    if parts.netloc in READING_HOSTS:
+        return bool(parts.path.strip("/"))
+    article_path = ARTICLE_PATHS.get(parts.netloc)
+    return bool(article_path and not parts.query and not parts.fragment and article_path.fullmatch(parts.path))
+
+
+def apply_external_abstracts(venue, year, papers, directory):
+    by_id = {}
+    for row in read_entries(directory / f"{venue}-external-abstracts.jsonl"):
+        if row.get("venue") == venue and row.get("year") == year:
+            if row["id"] in by_id:
+                raise ValueError(f"Duplicate external abstract for {venue}/{year}/{row['id']}")
+            by_id[row["id"]] = row
+
+    changed = 0
+    for paper in papers:
+        row = by_id.get(paper["id"])
+        doi = (paper.get("doi") or "").casefold()
+        publisher_url = paper.get("publisher_abstract_url")
+        link = None
+        if (not (paper.get("abstract") or "").strip() and not (paper.get("preprint_abstract") or "").strip()
+                and paper["status"] not in PUBLICATION_NOTICE_STATUSES
+                and not publication_notice_status(venue, paper["title"])):
+            if (row and row.get("doi") and doi == row["doi"].casefold()
+                    and title_key(paper["title"]) == title_key(row["title"])
+                    and row.get("abstract_source") and valid_reading_url(row.get("abstract_url"))):
+                link = {"url": row["abstract_url"], "source": row["abstract_source"]}
+            elif (venue == "pr" and PR_PUBLICATION.fullmatch(doi) and valid_reading_url(publisher_url)
+                    and publisher_url.startswith(PR_ABSTRACT_PREFIX)):
+                link = {"url": publisher_url, "source": "ScienceDirect"}
+        if link != paper.get("external_abstract"):
+            if link:
+                paper["external_abstract"] = link
+            else:
+                del paper["external_abstract"]
+            changed += 1
+    return changed

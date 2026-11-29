@@ -2,34 +2,51 @@
 """Build the same Data dashboard for every registered venue/year, preserving ICLR."""
 
 import argparse
+import base64
+import errno
 import hashlib
 import html
 import json
 import os
+import re
 import shutil
 import sqlite3
 import subprocess
 import sys
 import tempfile
+import unicodedata
+from contextlib import contextmanager
 from fractions import Fraction
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 from scripts.paper_venues import VENUES, YEARS
+from scripts.abstract_backfill import OPENALEX_JOURNAL_ABSTRACT, is_author_preprint, openalex_doi_url
+from scripts.external_abstracts import PUBLICATION_NOTICE_STATUSES
 from scripts.paper_keywords import keyword_search_text
-from scripts.build_iclr_web import compress, snapshot as iclr_snapshot, ARTIFACT_IDS
+from scripts.paper_links import valid_forum, verified_links
+from scripts.paper_topics import prepare_snapshot_ranking
+from scripts.search_index import MIN_INDEXED_PAPERS, prepare_search_index
+from scripts.build_iclr_web import compress, installed_builder, snapshot as iclr_snapshot, ARTIFACT_IDS
 from scripts.author_tracking import build_tracking
+from scripts.review_coverage import review_policy
 
 WEB = ROOT / "web"
-BUILDER = Path("/root/.codex/plugins/cache/openai-curated-remote/data-analytics/1.2.0/output_formats/html/scripts/data-app.mjs")
-FIELDS = ["rating", "confidence", "soundness", "presentation", "contribution", "informativeness"]
+ARXIV_ABSTRACT_URL = re.compile(r"https://arxiv\.org/abs/\d{4}\.\d{4,5}(?:v[1-9]\d*)?")
+FIELDS = ["rating", "confidence", "quality", "clarity", "soundness", "presentation", "contribution", "informativeness", "significance", "originality"]
 ACCEPTED_STATUSES = {"accepted", "accept", "published", "poster", "oral", "spotlight", "highlight", "award candidate"}
-NON_ACCEPTED_STATUSES = {"reject", "rejected", "desk reject", "withdraw", "withdrawn"}
+NON_ACCEPTED_STATUSES = {"reject", "rejected", "desk reject", "withdraw", "withdrawn", "retracted acceptance"}
+NO_DECISION_STATUSES = {"journal presentation", "work-in-progress", "poster (program only)", "oral (program only)", "mirror only",
+                        *map(str.casefold, PUBLICATION_NOTICE_STATUSES)}
 
 
 def decision_counts(rows, statistics=None):
-    statuses = [str(row.get("status") or "").strip().casefold() for row in rows]
+    excluded_tracks = set((statistics or {}).get("excluded_program_types", []))
+    statuses = [str(row.get("status") or "").strip().casefold() for row in rows
+                if row.get("program_type") not in excluded_tracks]
+    # Program-only appearances and publication notices do not establish a paper decision.
+    statuses = [status for status in statuses if status not in NO_DECISION_STATUSES]
     accepted = sum(status in ACCEPTED_STATUSES for status in statuses)
     counts = {"acceptedPaperCount": accepted,
               "pendingDecisionCount": sum(status not in ACCEPTED_STATUSES | NON_ACCEPTED_STATUSES for status in statuses),
@@ -37,15 +54,80 @@ def decision_counts(rows, statistics=None):
               "totalPaperCount": None}
     if statistics is not None:
         admitted, submitted = statistics["accepted"], statistics["submitted"]
-        if ((admitted is None and submitted is None)
+        listed = statistics.get("acceptance_list_count")
+        if statistics.get("includes_journal_presentations"):
+            # Older statistics stored the mixed list count as the accepted count.
+            listed, admitted = admitted, None
+        rate = statistics.get("reported_acceptance_rate")
+        approximate = statistics.get("approximate_counts")
+        published = statistics.get("proceedings_count")
+        if approximate is not None and (not isinstance(approximate, dict) or any(
+                type(approximate.get(key)) is not int or approximate[key] <= 0 for key in ("accepted", "submitted"))):
+            raise ValueError("Approximate statistics require positive reported counts")
+        if ((admitted is None and submitted is None and rate is None and approximate is None and listed is None and published is None)
+                or (rate is not None and (type(rate) not in (int, float) or not 0 <= rate <= 100))
                 or (admitted is not None and (type(admitted) is not int or admitted < 0))
+                or (listed is not None and (type(listed) is not int or listed < 0))
+                or (published is not None and (type(published) is not int or published < 0))
                 or (submitted is not None and (type(submitted) is not int or submitted <= 0))
                 or (admitted is not None and submitted is not None and admitted > submitted)
                 or not statistics.get("sources")):
             raise ValueError("Submission statistics require valid counts and sources")
         counts.update(acceptedPaperCount=admitted, totalPaperCount=submitted,
                       localAcceptedPaperCount=accepted, statistics=statistics)
+        if listed is not None:
+            counts["acceptanceListCount"] = listed
     return counts
+
+
+def conference_count_display(entry, source, *, public_submissions=None, include_scope=True):
+    verified = entry.get("statistics")
+    scope_detail = f"；{verified['scope'].rstrip('。')}" if verified and include_scope else ""
+    listed = entry.get("acceptanceListCount")
+    admitted = entry["acceptedPaperCount"]
+    submitted = entry["totalPaperCount"]
+    collected = entry["paperCount"]
+    if verified and submitted is None and (approximate := verified.get("approximate_counts")):
+        accepted = f"{admitted:,}" if admitted is not None else f'约 {approximate["accepted"]:,}'
+        total = f'{approximate["submitted"]:,}'
+        submitted_label = verified.get("submitted_label", "投稿")
+        return (f"<span>录取</span> {accepted} · <span>{html.escape(submitted_label)}</span>约 {total}",
+                f"录取 {accepted}，{submitted_label}约 {total}{scope_detail}；本地收录 {collected:,}")
+    if verified and admitted is None and submitted is None and listed is None:
+        if (published := verified.get("proceedings_count")) is not None:
+            return (f"<span>已刊</span> {published:,} · <span>总投稿待核实</span>",
+                    f"本地收录 {collected:,}；官方总投稿仍待核实{scope_detail}")
+        rate = f'{verified["reported_acceptance_rate"]:g}%'
+        return (f"<span>录取率</span> {rate} · <span>收录</span> {collected:,}",
+                f"本地收录 {collected:,}{scope_detail}")
+    accepted = f"{admitted:,}" if admitted is not None else "—"
+    if (admitted is None or (not verified and admitted == 0)) and entry["pendingDecisionCount"]:
+        accepted = "待定"
+    if (submitted is None and collected) or listed is not None:
+        accepted_label = "录取名单" if listed is not None else "录取"
+        if listed is not None:
+            accepted = f"{listed:,}"
+        label = "本地录取" if not verified and accepted != "待定" else accepted_label
+        scope = "镜像收录" if "镜像" in source else "本地收录"
+        accepted_scope = f"（{'已核实' if verified else '本地记录'}）" if accepted != "待定" else ""
+        submission = f"官方总投稿 {submitted:,}" if submitted is not None else "官方总投稿仍待核实"
+        info = f"{accepted_label} {accepted}{accepted_scope} / {scope} {collected:,}；{submission}"
+        info += scope_detail
+        if submitted is None and public_submissions:
+            count = public_submissions["count"]
+            snapshot_label = public_submissions.get("label", "公开投稿")
+            info += f"；{public_submissions['checked_at']} 核对的{snapshot_label} {count:,}"
+            return f"<span>{label}</span> {accepted} · <span>{html.escape(snapshot_label)}</span> {count:,}", info
+        if verified and listed is None and submitted is None and admitted == collected:
+            return f"<span>{label}</span> {accepted} · <span>总投稿待核实</span>", info
+        return f"<span>{label}</span> {accepted} · <span>收录</span> {collected:,}", info
+
+    total = f"{submitted:,}" if submitted is not None else "—"
+    rate = f"；录取率 {100 * admitted / submitted:.2f}%" if admitted is not None and submitted is not None else ""
+    submitted_label = verified.get("submitted_label", "总投稿")
+    participant_source = "；投稿据参会机构" if verified.get("participant_reported_submissions") else ""
+    return (f"<span>录取</span> {accepted} / <span>{html.escape(submitted_label)}</span> {total}",
+            f"录取 {accepted} / {submitted_label} {total}{participant_source}{scope_detail}{rate}")
 
 
 def write_json(path, value):
@@ -56,6 +138,38 @@ def write_json(path, value):
     temporary.replace(path)
 
 
+@contextmanager
+def publish_portal_file(path):
+    with tempfile.TemporaryDirectory(dir=path.parent) as staging:
+        staged = Path(staging) / path.name
+        yield staged
+        staged.replace(path)
+
+
+def publish_html(path, content):
+    with publish_portal_file(path) as page:
+        page.write_text(content, encoding="utf-8")
+
+
+def publish_asset(source, path):
+    with publish_portal_file(path) as staged:
+        # Give the published asset a fresh mtime so the server rejects old compression variants.
+        shutil.copyfile(source, staged)
+
+
+def arxiv_source_links(papers):
+    links = {}
+    for paper in papers:
+        if paper.get("arxiv_url"):
+            continue
+        for text_field, url_field in (("abstract", "abstract_url"), ("preprint_abstract", "preprint_url")):
+            url = paper.get(url_field) or ""
+            if paper.get(text_field) and ARXIV_ABSTRACT_URL.fullmatch(url) and url != paper.get("unavailable_paper_url"):
+                links[paper["id"]] = url
+                break
+    return links
+
+
 def snapshot(venue, year, assets):
     folder = ROOT / "library" / venue / str(year)
     manifest = json.loads((folder / "manifest.json").read_text())
@@ -63,18 +177,36 @@ def snapshot(venue, year, assets):
     if manifest["status"] == "available":
         if hashlib.sha256(path.read_bytes()).hexdigest() != manifest["sha256"]:
             raise ValueError("Normalized paper snapshot checksum mismatch")
-        papers = [json.loads(line) for line in path.open()]
+        with path.open() as stream:
+            papers = [json.loads(line) for line in stream]
     else:
         papers = []
-    revision = hashlib.sha256(json.dumps({"manifest": manifest, "schema": "library-v2"}, sort_keys=True).encode()).hexdigest()
+    schema = "library-v6" if VENUES[venue][1] == "journal" else "library-v5"
+    links = verified_links(venue, year, ROOT / "library/paper-links")
+    review_forums = {paper["id"]: forum for paper in papers if (link := links.get(paper["id"], {}))
+                     and (forum := link.get("forum_id")) and valid_forum(forum)
+                     and paper.get("paper_url") == link.get("publisher_url")}
+    revision_inputs = {"manifest": manifest, "schema": schema}
+    if review_forums:
+        revision_inputs["review_forums"] = review_forums
+    arxiv_sources = arxiv_source_links(papers)
+    if arxiv_sources:
+        revision_inputs["arxiv_sources"] = arxiv_sources
+    revision = hashlib.sha256(json.dumps(revision_inputs, sort_keys=True).encode()).hexdigest()
     assets.mkdir(parents=True)
     db = sqlite3.connect(assets / "_search.sqlite3")
     db.execute("CREATE TABLE papers (id TEXT PRIMARY KEY, search TEXT NOT NULL, keywords TEXT NOT NULL, keyword_search TEXT NOT NULL, title_search TEXT NOT NULL, abstract_search TEXT NOT NULL)")
+    db.execute("CREATE TABLE abstracts (id TEXT PRIMARY KEY, text TEXT NOT NULL) WITHOUT ROWID")
     db.execute("CREATE TABLE authors (paper_id TEXT NOT NULL, name TEXT NOT NULL, search TEXT NOT NULL)")
     db.execute("CREATE INDEX authors_paper_id ON authors (paper_id)")
     db.execute("CREATE TABLE metadata (revision TEXT NOT NULL)")
     db.execute("INSERT INTO metadata VALUES (?)", (revision,))
+    score_scales = {}
+    if (venue, year) == ("neurips", 2025):
+        score_scales = {"six": {"min": 1, "max": 6, "label": "主赛道及 Datasets and Benchmarks"},
+                        "ten": {"min": 1, "max": 10, "label": "Position Paper Track"}}
     rows, chunks, values = [], {}, []
+    author_preprints = 0
     for paper in papers:
         ratings = [n for n in paper["ratings"] if n is not None]
         if any(not isinstance(n, (int, float)) for n in ratings):
@@ -86,21 +218,82 @@ def snapshot(venue, year, assets):
                      "rating_mean": float(mean) if mean is not None else None, "rating_count": len(ratings),
                      "bin": f"{mean.numerator}/{mean.denominator}" if mean is not None else None,
                      "ratings_json": json.dumps(paper["ratings"]), "detail_chunk": chunk})
+        if score_scales:
+            track = paper.get("program_type")
+            scale_key = {"Position Paper Track": "ten", "Creative AI Track": None}.get(track, "six")
+            if paper["status"] == "Journal Presentation":
+                scale_key = None
+            rows[-1]["score_scale_key"] = scale_key
+            if ratings and (not scale_key or any(n < 1 or n > score_scales[scale_key]["max"] for n in ratings)):
+                raise ValueError(f"Score outside the scale for {paper['id']}")
         detail = {key: paper[key] for key in ["id", "abstract", "paper_url", "pdf_url", "authors"]}
+        unavailable_url = paper.get("unavailable_paper_url")
+        if unavailable_url and detail["paper_url"] == unavailable_url:
+            detail["paper_url"] = ""
+        if paper["id"] in review_forums:
+            detail["review_forum_id"] = review_forums[paper["id"]]
+        if arxiv_url := paper.get("arxiv_url") or arxiv_sources.get(paper["id"]):
+            detail["arxiv_url"] = arxiv_url
+        if paper.get("title_aliases"):
+            detail["title_aliases"] = paper["title_aliases"]
+        reading_abstract = paper["abstract"] or paper.get("preprint_abstract", "")
+        if paper["abstract"] and is_author_preprint(paper.get("abstract_source", "")):
+            rows[-1]["preprint_preview"] = True
+            author_preprints += 1
+        if not paper["abstract"] and reading_abstract:
+            rows[-1]["preprint_preview"] = True
+            detail.update({key: paper[key] for key in ("preprint_abstract", "preprint_source", "preprint_url")})
+        if not reading_abstract and paper.get("external_abstract"):
+            rows[-1]["external_abstract"] = detail["external_abstract"] = paper["external_abstract"]
+        if paper.get("program_type"):
+            rows[-1]["program_type"] = detail["program_type"] = paper["program_type"]
+        if ((program_url := paper.get("program_url")) and program_url.startswith("https://")
+                and program_url not in (paper["paper_url"], unavailable_url)):
+            detail["program_url"] = program_url
+        if (report_url := paper.get("challenge_report_url", "")).startswith("https://openaccess.thecvf.com/content/"):
+            detail["challenge_report_url"] = report_url
+        abstract_url = paper.get("abstract_url")
+        if not abstract_url and paper["abstract"] and paper.get("abstract_source") == OPENALEX_JOURNAL_ABSTRACT:
+            abstract_url = openalex_doi_url(paper.get("doi"))
+        if abstract_url:
+            detail["abstract_source"] = paper.get("abstract_source", "摘要来源")
+            if abstract_url != unavailable_url:
+                detail["abstract_url"] = abstract_url
+        if paper.get("rating_archive"):
+            detail["rating_archive"] = paper["rating_archive"]
         detail["reviews_json"] = json.dumps(paper["reviews"], ensure_ascii=False)
         chunks.setdefault(chunk, {})[paper["id"]] = detail
-        db.execute("INSERT INTO papers VALUES (?, ?, ?, ?, ?, ?)", (paper["id"], (paper["title"] + "\n" + paper["abstract"]).lower(),
-                   paper["keywords"], keyword_search_text(paper["keywords"]), keyword_search_text(paper["title"]), keyword_search_text(paper["abstract"])))
+        titles = "\n".join([paper["title"], *paper.get("title_aliases", ())])
+        db.execute("INSERT INTO papers VALUES (?, ?, ?, ?, ?, ?)", (paper["id"], (titles + "\n" + reading_abstract).lower(),
+                   paper["keywords"], keyword_search_text(paper["keywords"]), keyword_search_text(titles), keyword_search_text(reading_abstract)))
+        db.execute("INSERT INTO abstracts VALUES (?, ?)", (paper["id"], reading_abstract))
         db.executemany("INSERT INTO authors VALUES (?, ?, ?)", [(paper["id"], name, keyword_search_text(name)) for name in paper["authors"]])
     db.commit();db.close()
     for chunk, data in chunks.items():
         write_json(assets / f"{chunk}.json", data)
     # Observed values are not asserted to be the complete official scale.
     scale = {"min": min(values) if values else 0, "max": max(values) if values else 10}
+    if (venue, year) == ("neurips", 2026) and values and all(1 <= value <= 6 for value in values):
+        scale = {"min": 1, "max": 6}
     label, kind, name, homepage = VENUES[venue]
     source_label = manifest.get("source_label", "Crossref 出版机构登记元数据" if kind == "journal" or papers else "公开来源检查")
-    coverage = (f"已收录 {len(papers):,} 篇；摘要 {manifest['abstract_count']:,} 篇、公开作者 {manifest['author_count']:,} 篇、Keywords {manifest['keyword_count']:,} 篇。"
+    if manifest.get("program_supplement"):
+        source_label += "、会议官方日程"
+    coverage = (f"已收录 {len(papers):,} 篇；站内摘要 {manifest['abstract_count']:,} 篇、公开作者 {manifest['author_count']:,} 篇、Keywords {manifest['keyword_count']:,} 篇。"
                 if papers else manifest["message"])
+    if author_preprints:
+        coverage += f" 上述摘要中有 {author_preprints:,} 篇源自作者预印本。"
+    if manifest.get("preprint_abstract_count"):
+        coverage += f" 另有 {manifest['preprint_abstract_count']:,} 篇提供作者预印本摘要。"
+    if manifest.get("external_abstract_count"):
+        coverage += f" 另有 {manifest['external_abstract_count']:,} 篇仅提供外部摘要入口。"
+    missing_abstracts = sum(not (paper["abstract"] or paper.get("preprint_abstract") or paper.get("external_abstract"))
+                            for paper in papers if paper["status"] not in PUBLICATION_NOTICE_STATUSES)
+    if missing_abstracts:
+        coverage += f" {missing_abstracts:,} 篇尚未收录摘要或外部摘要入口。"
+    notices = sum(paper["status"] in PUBLICATION_NOTICE_STATUSES for paper in papers)
+    if notices:
+        coverage += f" 收录记录中含 {notices:,} 条出版通知或编辑文章。"
     coverage += " 审稿评分及正文只在来源提供时展示；不以录用结果推测评分。"
     if manifest.get("coverage_note"):
         coverage += " " + manifest["coverage_note"]
@@ -113,7 +306,8 @@ def snapshot(venue, year, assets):
             "status": "reviewed", "buildStatus": "complete", "generatedAt": manifest["retrieved_at"], "filters": [],
             "iclr": {"venue": venue, "year": year, "label": label, "kind": kind, "conference": f"{label} {year}",
                      "homepage": homepage, "datasetStatus": manifest["status"], "coverageMessage": coverage,
-                     "ratingScale": scale, "exactScores": True, "authorPaperCount": manifest["author_count"],
+                     "ratingScale": scale, **({"scoreScales": score_scales} if score_scales else {}), "exactScores": True, "authorPaperCount": manifest["author_count"],
+                     "keywordPaperCount": manifest.get("keyword_count"),
                      "reviewFields": [key for key in FIELDS if any(r.get(key) is not None for p in papers for r in p["reviews"])],
                      "retrievedAt": manifest["retrieved_at"], "source": source_label,
                      "officialCoverageVerified": manifest.get("official_coverage_verified", False),
@@ -122,19 +316,102 @@ def snapshot(venue, year, assets):
                 "source": {"label": f"{label} {year} · {source_label}",
                            "files": [str(path.relative_to(ROOT)), str((folder / 'manifest.json').relative_to(ROOT))],
                            "executedAt": manifest["retrieved_at"], "links": [{"label": "原始来源", "url": homepage}],
-                           "caveats": [coverage, "镜像和索引覆盖未与官方全量逐条核对；无记录不等于没有论文。"],
+                           "caveats": [coverage] if manifest.get("official_coverage_verified") else
+                               [coverage, "镜像和索引覆盖未与官方全量逐条核对；无记录不等于没有论文。"],
                            "metricDefinitions": [{"label": "论文数", "definition": "按来源记录 ID 或 DOI 去重的本地公开记录数量。"},
                                                  {"label": "平均分", "definition": "来源逐审稿人有效评分的算术平均；不补零，不从状态推断。"}]},
                 "methods": [{"language": "python", "code": f"python scripts/sync_library.py --venues {venue} --years {year}\npython scripts/build_library.py --venues {venue} --years {year}"}]}}}
 
 
-def build_one(venue, year, project=None, builder=BUILDER):
+def apply_presentations(data, audit):
+    presentation = dict(audit)
+    if schedule_note := presentation.pop("scheduleNote", ""):
+        presentation["note"] = schedule_note + (presentation.get("note") or "")
+    data["iclr"]["presentations"] = presentation
+    if not audit.get("authoritative"):
+        return
+
+    def key(title):
+        return "".join(c for c in unicodedata.normalize("NFKC", title).lower() if c.isalnum())
+
+    titles = {label: {key(title) for title in entries} for label, entries in audit.get("groups", {}).items()}
+    ids = {label: set(entries) for label, entries in audit.get("groupIds", {}).items()}
+    for row in data["queries"]["papers"]["rows"]:
+        label = row["status"]
+        if label not in audit["authoritative"]:
+            continue
+        title = key(row["title"])
+        if title not in titles.get(label, ()) and row["id"] not in ids.get(label, ()):
+            row["status"] = next((group for group in ("Oral", "Spotlight", "Highlight")
+                                  if title in titles.get(group, ()) or row["id"] in ids.get(group, ())), "Accepted")
+
+
+def clear_retired_edition(path):
+    try:
+        shutil.rmtree(path)
+    except FileNotFoundError:
+        pass
+    except OSError as error:
+        if error.errno not in (errno.EBUSY, errno.ENOTEMPTY):
+            raise
+        # NFS retains unlinked files while an existing reader still has them open.
+        if not any(path.rglob(".nfs*")):
+            shutil.rmtree(path)
+
+
+def build_one(venue, year, project=None, builder=None):
     dist = WEB / "dist"
     target = dist / venue / str(year)
     digest = hashlib.sha256()
-    inputs = [*sorted((WEB / "src/content").rglob("*")), Path(__file__),
+    statistics = json.loads((ROOT / "library/conference-statistics.json").read_text())
+    edition_statistics = statistics.get(f"{venue}/{year}")
+    digest.update(json.dumps(edition_statistics, sort_keys=True).encode())
+    notice_path = ROOT / "library/abstracts" / f"{venue}-publisher-notices.jsonl"
+    notices = {}
+    if notice_path.is_file():
+        for line in notice_path.read_text().splitlines():
+            note = json.loads(line)
+            if note["venue"] == venue and note["year"] == year and note["abstract_status"] == "publisher_page_without_abstract":
+                notices[note["id"]] = note["source_url"]
+    digest.update(json.dumps(notices, sort_keys=True).encode())
+    policy = review_policy(venue, year)
+    digest.update(json.dumps(policy, sort_keys=True).encode())
+    review_coverage = None
+    coverage_path = ROOT / "library/review-coverage/editions.json"
+    if policy["code"] in {"open_discussion", "accepted_and_opt_in"} and coverage_path.is_file():
+        coverage_report = json.loads(coverage_path.read_text())
+        record = next((row for row in coverage_report["editions"] if (row["venue"], row["year"]) == (venue, year)), None)
+        if record and record["papers"]:
+            review_coverage = {key: record[key] for key in
+                               ("papers", "with_text", "checked_empty", "without_verified_result", "review_notes")}
+            review_coverage.update(checked_at=coverage_report["checked_at"],
+                                   journal_presentations=record.get("journal_presentations", 0))
+            if record.get("latest_text_cache_date"):
+                review_coverage["latest_text_cache_date"] = record["latest_text_cache_date"]
+            if record.get("reproduction_presentations"):
+                review_coverage["reproduction_presentations"] = record["reproduction_presentations"]
+            if record.get("tracks"):
+                review_coverage["tracks"] = record["tracks"]
+    digest.update(json.dumps(review_coverage, sort_keys=True).encode())
+    edition = f"{venue}/{year}"
+    calendar_path = ROOT / "library/edition-notices.json"
+    availability = json.loads(calendar_path.read_text()).get(edition) if calendar_path.exists() else None
+    digest.update(json.dumps(availability, sort_keys=True).encode())
+    recognition = {}
+    for source in sorted((ROOT / "library/presentations").glob("*.json")):
+        record = json.loads(source.read_text()).get(edition)
+        if record is not None:
+            if recognition:
+                raise ValueError(f"Duplicate presentation audit for {edition}")
+            recognition = record
+    digest.update(json.dumps(recognition, sort_keys=True).encode())
+    inputs = [*sorted((WEB / "src/content").rglob("*")), Path(__file__), ROOT / "tools/reader/index.mjs",
               ROOT / "scripts/build_iclr_web.py", ROOT / "scripts/paper_keywords.py", ROOT / "scripts/paper_venues.py"]
+    inputs.extend(ROOT / "scripts" / name for name in ("paper_topics.py", "search_index.py", "snapshot_abstracts.py"))
+    inputs.append(ROOT / f"library/paper-links/{venue}-{year}.json")
     inputs.append(ROOT / f"iclr{year}/manifest.json" if venue == "iclr" and year in (2026, 2027) else ROOT / "library" / venue / str(year) / "manifest.json")
+    if venue == "iclr" and year in (2026, 2027):
+        inputs.append(ROOT / f"library/iclr/{year}/program-titles.jsonl")
     for path in inputs:
         if path.is_file():
             digest.update(str(path.relative_to(ROOT)).encode());digest.update(path.read_bytes())
@@ -146,7 +423,7 @@ def build_one(venue, year, project=None, builder=BUILDER):
         raise ValueError("Normalized paper snapshot checksum mismatch")
     fingerprint = digest.hexdigest()
     stamp = target / "authored-build.json"
-    if stamp.exists() and json.loads(stamp.read_text()).get("inputSha256") == fingerprint and (target / "index.html").exists():
+    if stamp.exists() and json.loads(stamp.read_text()).get("inputSha256") == fingerprint and (target / "index.html").exists() and (target / "_reader.sqlite3").exists():
         print(f"Unchanged {venue} {year}", flush=True)
         return
     with tempfile.TemporaryDirectory(prefix="library-build-", dir=ROOT / ".runtime") as temp:
@@ -158,6 +435,44 @@ def build_one(venue, year, project=None, builder=BUILDER):
             data["iclr"].update(venue="iclr", label="ICLR", kind="conference")
         else:
             data = snapshot(venue, year, assets)
+        apply_presentations(data, recognition)
+        data["iclr"]["reviewPolicy"] = policy
+        if review_coverage and review_coverage["papers"] == len(data["queries"]["papers"]["rows"]):
+            data["iclr"]["reviewCoverage"] = review_coverage
+        if data["iclr"].get("datasetStatus") == "unavailable":
+            if availability:
+                data["iclr"]["availabilityNotice"] = availability
+            elif data["iclr"].get("kind") == "journal" and manifest.get("api_reported_count") == 0:
+                journal_url = next((s["url"] for s in manifest.get("sources", [])
+                                    if s["url"].startswith("https://api.crossref.org/journals/")), None)
+                if journal_url:
+                    data["iclr"]["availabilityNotice"] = {
+                        "label": "登记库暂无记录",
+                        "description": f"快照检查时，Crossref 尚无该刊 {year} 年的论文登记记录。",
+                        "url": journal_url,
+                    }
+        if notices:
+            data["iclr"]["publisherAbstractNotices"] = notices
+        data["iclr"]["officialSubmissionCount"] = None
+        if edition_statistics:
+            data["iclr"]["statisticsSources"] = edition_statistics["sources"]
+            field = ("reportedSubmissionCount" if edition_statistics.get("participant_reported_submissions")
+                     else "officialSubmissionCount")
+            # A screened subset does not establish the overall submission count.
+            if edition_statistics["submitted"] is not None and edition_statistics.get("submitted_label") != "送审":
+                data["iclr"][field] = edition_statistics["submitted"]
+            elif approximate := edition_statistics.get("approximate_counts"):
+                data["iclr"]["reportedSubmissionCount"] = approximate["submitted"]
+            rows = data["queries"]["papers"]["rows"]
+            counts = {"paperCount": len(rows), **decision_counts(rows, edition_statistics)}
+            _, scope = conference_count_display(counts, data["iclr"].get("source", ""))
+            coverage = data["iclr"].get("coverageMessage", "")
+            data["iclr"]["coverageMessage"] = f"{coverage} {scope.rstrip('。')}。".strip()
+        if (availability and availability.get("show_when_available")
+                and data["iclr"].get("datasetStatus", "existing") in {"available", "existing"}):
+            coverage = data["iclr"].get("coverageMessage", "")
+            data["iclr"]["coverageMessage"] = f"{coverage} {availability['description']}".strip()
+            data["iclr"]["coverageNoticeSource"] = {"label": availability["label"], "url": availability["url"]}
         previous = json.loads((WEB / "src/data.json").read_text())
         if "exportPreferences" in previous:
             data["exportPreferences"] = previous["exportPreferences"]
@@ -165,34 +480,92 @@ def build_one(venue, year, project=None, builder=BUILDER):
             project = temporary / "project"
             shutil.copytree(WEB, project, copy_function=os.link, ignore=shutil.ignore_patterns("dist", "node_modules", ".data-app-offline", ".git"))
         write_json(project / "src/data.json", data)
-        subprocess.run(["node", str(builder), "build", "--project-dir", str(project), "--separate-data"], check=True, stdout=subprocess.DEVNULL)
+        subprocess.run(["node", str(builder or installed_builder()), "build", "--project-dir", str(project), "--separate-data"], check=True, stdout=subprocess.DEVNULL)
+        subprocess.run(["node", "--disable-warning=ExperimentalWarning", str(ROOT / "tools/reader/index.mjs"),
+                        str(project / "src/data.json"), str(assets), str(project / "dist/_reader.sqlite3")], check=True)
+        ready = project / "dist"
+        write_json(ready / "authored-build.json", {"inputSha256": fingerprint})
+        compress(ready)
         if assets:
             destination = dist / "data" / venue / str(year) / data["iclr"]["revision"]
             destination.parent.mkdir(parents=True, exist_ok=True)
             if not destination.exists():
+                if len(data["queries"]["papers"]["rows"]) >= MIN_INDEXED_PAPERS:
+                    prepare_search_index(assets / "_search.sqlite3")
+                compress(assets)
                 assets.rename(destination)
+            else:
+                compress(destination)
+            if data["queries"]["papers"]["rows"]:
+                prepare_snapshot_ranking((destination / "_search.sqlite3").resolve())
         target.parent.mkdir(parents=True, exist_ok=True)
         old = temporary / "old"
+        retired = temporary.parent / "retired-editions"
+        retired.mkdir(exist_ok=True)
         try:
             if target.exists():
                 target.rename(old)
-            (project / "dist").rename(target)
+            ready.rename(target)
         except BaseException:
             if old.exists():
                 if target.exists():
                     shutil.rmtree(target)
                 old.rename(target)
             raise
-        write_json(target / "authored-build.json", {"inputSha256": fingerprint})
-        compress(dist / venue / str(year))
-        if assets:
-            compress(dist / "data" / venue / str(year) / data["iclr"]["revision"])
+        if old.exists():
+            # Keep deferred cleanup outside the compiler's temporary-directory teardown.
+            retired_edition = old.rename(retired / temporary.name)
+            clear_retired_edition(retired_edition)
     print(f"Built {venue} {year}", flush=True)
+
+
+def paper_aliases(library):
+    path = library / "presentations/excluded-publication-records.jsonl"
+    aliases = {}
+    if path.exists():
+        with path.open() as stream:
+            for row in map(json.loads, stream):
+                if row.get("canonical_id"):
+                    prefix = f"{row['venue']}/{row['year']}/"
+                    year = row.get("canonical_year", row["year"])
+                    aliases[prefix + row["id"]] = f"{row['venue']}/{year}/{row['canonical_id']}"
+    return aliases
+
+
+def publish_katex_styles(source, assets):
+    fonts = assets / "fonts"
+    fonts.mkdir(exist_ok=True)
+    css_path = assets / "katex.css"
+    with tempfile.TemporaryDirectory(dir=assets) as directory:
+        staging = Path(directory)
+
+        def external_font(match):
+            data = base64.b64decode(match[1], validate=True)
+            name = hashlib.sha256(data).hexdigest()[:20] + ".woff2"
+            target = fonts / name
+            if not target.is_file():
+                temporary = staging / name
+                temporary.write_bytes(data)
+                temporary.replace(target)
+            return f"url(fonts/{name})"
+
+        css = re.sub(r"url\(data:font/woff2;base64,([A-Za-z0-9+/=]+)\)", external_font, source.read_text())
+        css = css.replace("WOFF2 fonts embedded for offline rendering", "WOFF2 fonts served from the local fonts directory")
+        if not css_path.is_file() or css_path.read_text() != css:
+            temporary = staging / css_path.name
+            temporary.write_text(css)
+            temporary.replace(css_path)
 
 
 def portal():
     entries, sections, datasets = [], [], []
+    aliases = paper_aliases(ROOT / "library")
+    write_json(WEB / "dist/paper-aliases.json", aliases)
+    # The single-paper template still has placeholders for the server to expand.
+    inline_aliases = (json.dumps(aliases, ensure_ascii=False, separators=(",", ":"))
+                      .replace("<", r"\u003c").replace("__", r"\u005f\u005f"))
     statistics = json.loads((ROOT / "library/conference-statistics.json").read_text())
+    notices = json.loads((ROOT / "library/edition-notices.json").read_text())
     for venue, (label, kind, name, homepage) in VENUES.items():
         cards = []
         for year in reversed(YEARS):
@@ -209,23 +582,20 @@ def portal():
             entry.update(decision_counts(rows, statistics.get(f"{venue}/{year}")))
             entries.append(entry)
             text = f'{len(rows):,}<span> 篇</span>' if rows else {"not_held": "本年不举办", "unavailable": "暂未获取"}.get(status, "暂未获取")
-            info = f'{entry["reviewCount"]:,} 条公开评分' if entry["reviewCount"] else "来源未提供公开评分"
-            verified = entry.get("statistics")
-            if kind != "journal" and (rows or verified):
-                admitted = entry["acceptedPaperCount"]
-                accepted = f"{admitted:,}" if admitted is not None else "—"
-                if not verified and not admitted and entry["pendingDecisionCount"]:
-                    accepted = "待定"
-                total = f'{entry["totalPaperCount"]:,}' if entry["totalPaperCount"] is not None else "—"
-                text = f'<span>{"核实" if verified else "本地"}</span> {accepted} / {total}'
-                scope = (verified["scope"]
-                         if verified else "录取数为本地记录统计；总投稿量尚未核实")
-                if verified and admitted is not None and entry["totalPaperCount"] is not None:
-                    scope += f'；录取率 {100 * admitted / entry["totalPaperCount"]:.2f}%'
-                info = f'录取 {accepted} / 总投稿 {total}；{scope}；{info}'
-            cards.append(f'<a class="year-card" data-year="{year}" data-status="{status}" href="/{venue}/{year}/" title="{html.escape(info)}" aria-label="{html.escape(label)} {year}，{len(rows):,} 条已获取记录；{html.escape(info)}"><span class="year-heading">{year}</span><span class="year-count">{text}</span><span class="year-arrow" aria-hidden="true">↗</span></a>')
+            info = f'本地收录 {entry["reviewCount"]:,} 条公开评分' if entry["reviewCount"] else "本地尚未收录公开评分"
+            if kind != "journal" and (rows or entry.get("statistics")):
+                public_submissions = notices.get(f"{venue}/{year}", {}).get("public_submissions")
+                text, submission_info = conference_count_display(entry, meta.get("source", ""),
+                                                                 public_submissions=public_submissions, include_scope=False)
+                info = f"{submission_info}；{info}"
+            if meta.get("availabilityNotice"):
+                notice = meta["availabilityNotice"]
+                text, info = html.escape(notice["label"]), notice["description"]
+            cards.append(f'<a class="year-card" data-year="{year}" data-status="{status}" href="/{venue}/{year}/" title="{html.escape(info)}">'
+                         f'<span class="sr-only">{html.escape(label)} </span><span class="year-heading">{year}</span> '
+                         f'<span class="year-count">{text}</span><span class="year-arrow" aria-hidden="true">↗</span></a>')
         type_label = {"conference": "会议", "journal": "期刊", "workshop": "Workshop"}[kind]
-        column_label = "收录论文" if kind == "journal" else "录取 / 总投稿"
+        column_label = "收录论文" if kind == "journal" else "论文统计"
         sections.append(f'<article class="conference" data-kind="{kind}"><div class="conference-header"><div><span class="conference-tag">{type_label}</span><h3>{html.escape(label)}</h3></div><a class="availability" href="{html.escape(homepage)}" target="_blank" rel="noopener noreferrer" aria-label="{html.escape(label)} 官方网站">官网 ↗</a></div><p class="venue-name">{html.escape(name)}</p><div class="year-columns" aria-hidden="true"><span>年份</span><span>{column_label}</span></div><div class="year-grid">{"".join(cards)}</div></article>')
     template = (WEB / "portal/index.html").read_text()
     template = template.replace("__VENUE_COUNT__", str(len(VENUES)))
@@ -236,21 +606,42 @@ def portal():
         links = "；".join(f'<a href="{html.escape(source["url"])}" target="_blank" rel="noopener noreferrer">{html.escape(source["label"])} ↗</a>'
                          for source in statistic["sources"])
         source_notes.append(f'<p>{html.escape(statistic["scope"])}。核实日期：{html.escape(statistic["verified_at"])}。来源：{links}</p>')
-    (WEB / "dist/index.html").write_text(template.replace("__VENUE_CARDS__", "\n".join(sections))
-                                      .replace("__STATISTICS_SOURCES__", "\n".join(source_notes)))
-    shutil.copy2(WEB / "portal/library.css", WEB / "dist/library.css")
-    for asset in ["portal.js", "authors.js", "reading-state.mjs"]:
-        shutil.copy2(WEB / "portal" / asset, WEB / "dist" / asset)
+    publish_html(WEB / "dist/index.html", template.replace("__VENUE_CARDS__", "\n".join(sections))
+                 .replace("__STATISTICS_SOURCES__", "\n".join(source_notes)))
+    publish_asset(WEB / "portal/library.css", WEB / "dist/library.css")
+    tools = ROOT / "tools/reader"
+    if not (tools / "node_modules/esbuild/package.json").is_file():
+        subprocess.run(["npm", "ci", "--prefix", str(tools), "--no-audit", "--no-fund"], check=True)
+    with tempfile.TemporaryDirectory(dir=WEB / "dist") as staging:
+        subprocess.run(["node", str(tools / "build.mjs"), staging], check=True)
+        for name in ["reader.js", "reader.css"]:
+            (Path(staging) / name).replace(WEB / "dist" / name)
+    for template, destination in [("paper-reader.html", "_paper-reader.html"),
+                                  ("authors.html", "authors/index.html"),
+                                  ("reading-list.html", "reading-list/index.html"),
+                                  ("daily-papers.html", "daily-papers/index.html")]:
+        page = (WEB / "portal" / template).read_text()
+        output = WEB / "dist" / destination
+        output.parent.mkdir(exist_ok=True)
+        publish_html(output, page.replace("__PAPER_ALIASES__", inline_aliases))
+    for asset in ["reading-state.mjs", "portal.js", "authors.js", "reading-list.js", "paper-title.mjs"]:
+        publish_asset(WEB / "portal" / asset, WEB / "dist" / asset)
     author_assets = WEB / "dist/author-assets"
     author_assets.mkdir(exist_ok=True)
-    for asset in ["katex.mjs", "katex.css", "LICENSE"]:
-        shutil.copy2(WEB / "src/content/assets/katex" / asset, author_assets / asset)
-    shutil.copy2(WEB / "src/content/dashboard/abstract-math.mjs", author_assets / "abstract-math.mjs")
-    (WEB / "dist/authors").mkdir(exist_ok=True)
-    shutil.copy2(WEB / "portal/authors.html", WEB / "dist/authors/index.html")
+    katex_source = WEB / "src/content/assets/katex"
+    for asset in ["katex.mjs", "LICENSE"]:
+        publish_asset(katex_source / asset, author_assets / asset)
+    publish_katex_styles(katex_source / "katex.css", author_assets)
+    publish_asset(WEB / "portal/katex-loader.mjs", author_assets / "katex-loader.mjs")
+    publish_asset(WEB / "src/content/dashboard/abstract-math.mjs", author_assets / "abstract-math.mjs")
+    publish_asset(WEB / "src/content/shared/copy-text.mjs", author_assets / "copy-text.mjs")
+    publish_asset(WEB / "src/content/shared/paper-reading-state.mjs", author_assets / "paper-reading-state.mjs")
     write_json(WEB / "dist/catalog.json", {"title": "PaperReading", "datasets": entries})
     build_tracking(WEB / "dist", datasets)
-    compress(WEB / "dist")
+    # Each edition compresses its own build and data. The portal owns only these entries.
+    for path in (WEB / "dist").iterdir():
+        if path.is_file() or path.name in {"authors", "reading-list", "daily-papers", "author-assets"}:
+            compress(path)
 
 
 def main():
@@ -260,6 +651,8 @@ def main():
     parser.add_argument("--portal-only", action="store_true")
     args = parser.parse_args()
     (ROOT / ".runtime").mkdir(exist_ok=True)
+    for edition in (ROOT / ".runtime/retired-editions").glob("library-build-*"):
+        clear_retired_edition(edition)
     if not args.portal_only:
         with tempfile.TemporaryDirectory(prefix="library-compiler-", dir=ROOT / ".runtime") as directory:
             project = Path(directory) / "project"

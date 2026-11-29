@@ -11,7 +11,7 @@
   <script type="module" src="/authors.js"></script>
 </head>
 <body>
-  <header class="topbar"><a class="brand" href="/"><span class="brand-icon" aria-hidden="true">P<span>r</span></span>PaperReading</a><nav aria-label="主导航"><a href="/">论文库</a><a href="/authors/" aria-current="page">作者跟踪</a></nav></header>
+  <header class="topbar"><a class="brand" href="/"><span class="brand-icon" aria-hidden="true">P<span>r</span></span>PaperReading</a><nav aria-label="主导航"><a href="/">论文库</a><a href="/reading-list/">待阅读</a><a href="/authors/" aria-current="page">作者跟踪</a></nav></header>
   <main>
     <header class="library-intro"><h1>作者跟踪</h1></header>
     <p id="load-status" role="status">正在读取本地作者索引…</p>
@@ -31,5 +31,6 @@
     </div>
     <footer><span>PaperReading · 作者跟踪</span><p>档案与核实证据保存在本地仓库。<br>来源未公开作者或尚未收录的论文，不会出现在跟踪结果中。</p></footer>
   </main>
+  <script type="application/json" id="paper-aliases">__PAPER_ALIASES__</script>
 </body>
 </html>

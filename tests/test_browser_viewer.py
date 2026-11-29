@@ -13,7 +13,7 @@ from unittest.mock import patch
 from websockets.asyncio.client import connect
 from websockets.exceptions import InvalidStatus
 
-from scripts.browser_viewer import serve_viewer
+from scripts.browser_viewer import read_asset, serve_viewer
 from scripts.serve_paperreading import DashboardHandler
 
 
@@ -113,6 +113,33 @@ class BrowserViewerTests(unittest.IsolatedAsyncioTestCase):
             status, _, body = await self.get(path, cookie=True)
             self.assertEqual(status, 404, path)
             self.assertNotIn(b"PRIVATE PROFILE CONTENT", body)
+
+    async def test_slow_asset_does_not_block_viewer_page_or_vnc(self):
+        loop = asyncio.get_running_loop()
+        started = asyncio.Event()
+        release = threading.Event()
+
+        def slow_read(root, path):
+            loop.call_soon_threadsafe(started.set)
+            if not release.wait(15):
+                raise TimeoutError("Test did not release the asset read")
+            return read_asset(root, path)
+
+        with patch("scripts.browser_viewer.read_asset", side_effect=slow_read):
+            asset = asyncio.create_task(self.get("/browser/core/rfb.js", cookie=True))
+            try:
+                await asyncio.wait_for(started.wait(), 5)
+                status, _, body = await self.get("/browser/", cookie=True)
+                self.assertEqual(status, 200)
+                self.assertIn(b"./core/rfb.js", body)
+                async with connect(f"ws://127.0.0.1:{self.port}/browser/websockify", additional_headers=self.cookie,
+                                   origin=self.origin, proxy=None) as websocket:
+                    self.assertEqual(await asyncio.wait_for(websocket.recv(), 5), b"RFB 003.008\n")
+            finally:
+                release.set()
+                status, _, body = await asset
+            self.assertEqual(status, 200)
+            self.assertIn(b"class RFB", body)
 
     async def test_websocket_requires_cookie_and_same_origin(self):
         for headers, origin in [({}, self.origin), (self.cookie, "https://untrusted.example")]:

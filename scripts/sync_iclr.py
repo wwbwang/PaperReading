@@ -168,7 +168,7 @@ def normalize_mirror(row, provenance):
     paper = base_paper(forum, row["title"], row.get("abstract") or None,
                        row.get("status"), row.get("track", "main"),
                        "papercopilot", provenance["retrieved_at"])
-    paper["authors"] = public_author_names(row.get("author"))
+    paper["authors"] = [] if provenance.get("conference") == "ICLR 2027" else public_author_names(row.get("author"))
     fields = ["reviewers", *REVIEW_FIELDS]
     parts = {k: str(row[k] if row.get(k) is not None else "").split(";") for k in fields}
     count = len(parts["reviewers"]) if row.get("reviewers") else 0
@@ -234,7 +234,8 @@ def normalize_official(row, provenance):
 
 
 def export(records, provenance, output, track, year=2027):
-    if provenance.get("conference", f"ICLR {year}") != f"ICLR {year}":
+    provenance = {"conference": f"ICLR {year}", **provenance}
+    if provenance["conference"] != f"ICLR {year}":
         raise ValueError("Source conference does not match the requested year")
     scale = {"min": 1, "max": 4, "values": [1, 2, 3, 4]} if year == 2027 else {"min": 0, "max": 10, "values": [0, 2, 4, 6, 8, 10]}
     papers, reviews = [], []

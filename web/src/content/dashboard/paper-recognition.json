@@ -1,0 +1,484 @@
+{
+  "cvpr/2025": {
+    "source": "https://cvpr.thecvf.com/Conferences/2025/BestPapersDemos",
+    "groups": {
+      "Best Paper": ["VGGT: Visual Geometry Grounded Transformer"],
+      "Best Student Paper": ["Neural Inverse Rendering from Propagating Light"],
+      "Honorable Mention": [
+        "MegaSaM: Accurate, Fast and Robust Structure and Motion from Casual Dynamic Videos",
+        "Navigation World Models",
+        "Molmo and PixMo: Open Weights and Open Data for State-of-the-Art Vision-Language Models",
+        "3D Student Splatting and Scooping"
+      ],
+      "Student Honorable Mention": ["Generative Multimodal Pretraining with Discrete Diffusion Timestep Tokens"]
+    }
+  },
+  "cvpr/2026": {
+    "source": "https://cvpr.thecvf.com/Conferences/2026/News/Best_Papers",
+    "groups": {
+      "Best Paper": ["Efficiently Reconstructing Dynamic Scenes One D4RT at a Time"],
+      "Best Student Paper": ["Native and Compact Structured Latents for 3D Generation"],
+      "Honorable Mention": ["NitroGen: An Open Foundation Model for Generalist Gaming Agents", "SAM 3D: 3Dfy Anything in Images"],
+      "Student Honorable Mention": ["ChordEdit: One-Step Low-Energy Transport for Image Editing"]
+    }
+  },
+  "iclr/2025": {
+    "source": "https://blog.iclr.cc/2025/04/22/announcing-the-outstanding-paper-awards-at-iclr-2025/",
+    "groups": {
+      "Outstanding Paper": [
+        "Safety Alignment Should be Made More Than Just a Few Tokens Deep",
+        "Learning Dynamics of LLM Finetuning",
+        "AlphaEdit: Null-Space Constrained Knowledge Editing for Language Models"
+      ],
+      "Honorable Mention": [
+        "Data Shapley in One Training Run",
+        "SAM 2: Segment Anything in Images and Videos",
+        "Faster Cascades via Speculative Decoding"
+      ]
+    }
+  },
+  "iclr/2026": {
+    "source": "https://blog.iclr.cc/2026/04/23/announcing-the-iclr-2026-outstanding-papers/",
+    "groups": {
+      "Outstanding Paper": ["Transformers are Inherently Succinct", "LLMs Get Lost In Multi-Turn Conversation"],
+      "Honorable Mention": ["The Polar Express: Optimal Matrix Sign Methods and their Application to the Muon Algorithm"]
+    }
+  },
+  "icml/2025": {
+    "source": "https://icml.cc/virtual/2025/awards_detail",
+    "groups": {
+      "Outstanding Paper": [
+        "CollabLLM: From Passive Responders to Active Collaborators",
+        "Conformal Prediction as Bayesian Quadrature",
+        "Roll the dice & look before you leap: Going beyond the creative limits of next-token prediction",
+        "Score Matching with Missing Data",
+        "The Value of Prediction in Identifying the Worst-Off",
+        "Train for the Worst, Plan for the Best: Understanding Token Ordering in Masked Diffusions"
+      ],
+      "Outstanding Position Paper": [
+        "Position: AI Safety should prioritize the Future of Work",
+        "Position: The AI Conference Peer Review Crisis Demands Author Feedback and Reviewer Rewards"
+      ]
+    }
+  },
+  "icml/2026": {
+    "source": "https://blog.icml.cc/2026/07/05/announcing-the-icml-2026-awards/",
+    "groups": {
+      "Outstanding Paper": [
+        "The Flexibility Trap: Rethinking the Value of Arbitrary Order in Diffusion Language Models",
+        "High-Accuracy Sampling for Diffusion Models and Log-Concave Distributions"
+      ],
+      "Outstanding Position Paper": [
+        "Position: The Alignment Community is Unintentionally Building a Censor’s Toolkit"
+      ],
+      "Outstanding Position Paper Honorable Mention": [
+        "Position: AI/ML Deepfake Research is Misaligned with AI Generated Non-Consensual Intimate Imagery (AIG-NCII)"
+      ],
+      "Honorable Mention": [
+        "The Obfuscation Atlas: Mapping Where Honesty Emerges in RLVR with Deception Probes",
+        "Motion Attribution for Video Generation",
+        "How much can language models memorize?",
+        "A Random Matrix Perspective on the Consistency of Diffusion Models",
+        "To Grok Grokking: Provable Grokking in Ridge Regression"
+      ]
+    }
+  },
+  "neurips/2025": {
+    "source": "https://blog.neurips.cc/2025/11/26/announcing-the-neurips-2025-best-paper-awards/",
+    "groups": {
+      "Best Paper": [
+        "Artificial Hivemind: The Open-Ended Homogeneity of Language Models (and Beyond)",
+        "Gated Attention for Large Language Models: Non-linearity, Sparsity, and Attention-Sink-Free",
+        "1000 Layer Networks for Self-Supervised RL: Scaling Depth Can Enable New Goal-Reaching Capabilities",
+        "Why Diffusion Models Don’t Memorize: The Role of Implicit Dynamical Regularization in Training"
+      ],
+      "Runner-Up": [
+        "Does Reinforcement Learning Really Incentivize Reasoning Capacity in LLMs Beyond the Base Model?",
+        "Optimal Mistake Bounds for Transductive Online Learning",
+        "Superposition Yields Robust Neural Scaling"
+      ]
+    }
+  },
+  "iccv/2025": {
+    "source": "https://www.thecvf.com/?page_id=413",
+    "groupSources": {
+      "Highlight": "https://iccv.thecvf.com/Conferences/2025/AcceptedPapers",
+      "Best Student Paper Honorable Mention": "https://www.wjscheirer.com/misc/pamitc/pamitc_newsletter_november_2025.pdf"
+    },
+    "groups": {
+      "Highlight": [
+        "2.5 Years in Class: A Multimodal Textbook for Vision-Language Pretraining",
+        "A Constrained Optimization Approach for Gaussian Splatting from Coarsely-posed Images and Noisy Lidar Point Clouds",
+        "A Linear N-Point Solver for Structure and Motion from Asynchronous Tracks",
+        "A Plug-and-Play Physical Motion Restoration Approach for In-the-Wild High-Difficulty Motions",
+        "A Unified Interpretation of Training-Time Out-of-Distribution Detection",
+        "AAA-Gaussians: Anti-Aliased and Artifact-Free 3D Gaussian Rendering",
+        "Adaptive Dual Uncertainty Optimization: Boosting Monocular 3D Object Detection under Test-Time Shifts",
+        "AdvDreamer Unveils: Are Vision-Language Models Truly Ready for Real-World 3D Variations?",
+        "Adversarial Distribution Matching for Diffusion Distillation Towards Efficient Image and Video Synthesis",
+        "AIM: Amending Inherent Interpretability via Self-Supervised Masking",
+        "AnimalClue: Recognizing Animals by their Traces",
+        "Asynchronous Event Error-Minimizing Noise for Safeguarding Event Dataset",
+        "ATCTrack: Aligning Target-Context Cues with Dynamic Target States for Robust Vision-Language Tracking",
+        "Att-Adapter: A Robust and Precise Domain-Specific Multi-Attributes T2I Diffusion Adapter via Conditional Variational Autoencoder",
+        "AutoOcc: Automatic Open-Ended Semantic Occupancy Annotation via Vision-Language Guided Gaussian Splatting",
+        "Backdoor Mitigation by Distance-Driven Detoxification",
+        "Benchmarking Egocentric Visual-Inertial SLAM at City Scale",
+        "Beyond Losses Reweighting: Empowering Multi-Task Learning via the Generalization Perspective",
+        "Beyond Spatial Frequency: Pixel-wise Temporal Frequency-based Deepfake Video Detection",
+        "Beyond Walking: A Large-Scale Image-Text Benchmark for Text-based Person Anomaly Search",
+        "Bi-Level Optimization for Self-Supervised AI-Generated Face Detection",
+        "Bidirectional Likelihood Estimation with Multi-Modal Large Language Models for Text-Video Retrieval",
+        "Blended Point Cloud Diffusion for Localized Text-guided Shape Editing",
+        "Bokehlicious: Photorealistic Bokeh Rendering with Controllable Apertures",
+        "Boosting Domain Generalized and Adaptive Detection with Diffusion Models: Fitness, Generalization, and Transferability",
+        "Bootstrapping Grounded Chain-of-Thought in Multimodal LLMs for Data-Efficient Model Adaptation",
+        "BridgeDepth: Bridging Monocular and Stereo Reasoning with Latent Alignment",
+        "BUFFER-X: Towards Zero-Shot Point Cloud Registration in Diverse Scenes",
+        "CaptionSmiths: Flexibly Controlling Language Pattern in Image Captioning",
+        "CasP: Improving Semi-Dense Feature Matching Pipeline Leveraging Cascaded Correspondence Priors for Guidance",
+        "ChartCap: Mitigating Hallucination of Dense Chart Captioning",
+        "CHROME: Clothed Human Reconstruction with Occlusion-Resilience and Multiview-Consistency from a Single Image",
+        "CObL: Toward Zero-Shot Ordinal Layering without User Prompting",
+        "CoMatch: Dynamic Covisibility-Aware Transformer for Bilateral Subpixel-Level Semi-Dense Image Matching",
+        "Combinative Matching for Geometric Shape Assembly",
+        "Confound from All Sides, Distill with Resilience: Multi-Objective Adversarial Paths to Zero-Shot Robustness",
+        "Consensus-Driven Active Model Selection",
+        "Contact-Aware Amodal Completion for Human-Object Interaction via Multi-Regional Inpainting",
+        "Contrastive Test-Time Composition of Multiple LoRA Models for Image Generation",
+        "CoopTrack: Exploring End-to-End Learning for Efficient Cooperative Sequential Perception",
+        "Corvid: Improving Multimodal Large Language Models Towards Chain-of-Thought Reasoning",
+        "CoST: Efficient Collaborative Perception From Unified Spatiotemporal Perspective",
+        "CoTracker3: Simpler and Better Point Tracking by Pseudo-Labelling Real Videos",
+        "CounterPC: Counterfactual Feature Realignment for Unsupervised Domain Adaptation on Point Clouds",
+        "CountSE: Soft Exemplar Open-set Object Counting",
+        "Cross-Architecture Distillation Made Simple with Redundancy Suppression",
+        "CT-ScanGaze: A Dataset and Baselines for 3D Volumetric Scanpath Modeling",
+        "DADet: Safeguarding Image Conditional Diffusion Models against Adversarial and Backdoor Attacks via Diffusion Anomaly Detection",
+        "DAP-MAE: Domain-Adaptive Point Cloud Masked Autoencoder for Effective Cross-Domain Learning",
+        "Dataset Distillation via Vision-Language Category Prototype",
+        "DCT-Shield: A Robust Frequency Domain Defense against Malicious Image Editing",
+        "Degradation-Modeled Multipath Diffusion for Tunable Metalens Photography",
+        "Derm1M: A Million-scale Vision-Language Dataset Aligned with Clinical Ontology Knowledge for Dermatology",
+        "DexVLG: Dexterous Vision-Language-Grasp Model at Scale",
+        "DiffRefine: Diffusion-based Proposal Specific Point Cloud Densification for Cross-Domain Object Detection",
+        "DIMO: Diverse 3D Motion Generation for Arbitrary Objects",
+        "Diorama: Unleashing Zero-shot Single-view 3D Indoor Scene Modeling",
+        "Dirichlet-Constrained Variational Codebook Learning for Temporally Coherent Video Face Restoration",
+        "Discontinuity-aware Normal Integration for Generic Central Camera Models",
+        "DisCoRD: Discrete Tokens to Continuous Motion via Rectified Flow Decoding",
+        "DisenQ: Disentangling Q-Former for Activity-Biometrics",
+        "Disentangled Clothed Avatar Generation with Layered Representation",
+        "Dissecting Generalized Category Discovery: Multiplex Consensus under Self-Deconstruction",
+        "DLF: Extreme Image Compression with Dual-generative Latent Fusion",
+        "DreamLayer: Simultaneous Multi-Layer Generation via Diffusion Model",
+        "DropletVideo: A Dataset and Approach to Explore Integral Spatio-Temporal Consistent Video Generation",
+        "DSO: Aligning 3D Generators with Simulation Feedback for Physical Soundness",
+        "Dynamic Point Maps: A Versatile Representation for Dynamic 3D Reconstruction",
+        "DynFaceRestore: Balancing Fidelity and Quality in Diffusion-Guided Blind Face Restoration with Dynamic Blur-Level Mapping and Guidance",
+        "Edit360: 2D Image Edits to 3D Assets from Any Angle",
+        "EDM: Efficient Deep Feature Matching",
+        "Efficient Input-level Backdoor Defense on Text-to-Image Synthesis via Neuron Activation Variation",
+        "Embodied Image Captioning: Self-supervised Learning Agents for Spatially Coherent Image Descriptions",
+        "Embodied VideoAgent: Persistent Memory from Egocentric Videos and Embodied Sensors Enables Dynamic Scene Understanding",
+        "Emulating Self-attention with Convolution for Efficient Image Super-Resolution",
+        "Enrich and Detect: Video Temporal Grounding with Multimodal LLMs",
+        "Ensemble Foreground Management for Unsupervised Object Discovery",
+        "ESSENTIAL: Episodic and Semantic Memory Integration for Video Class-Incremental Learning",
+        "ETCH: Generalizing Body Fitting to Clothed Humans via Equivariant Tightness",
+        "Evading Data Provenance in Deep Neural Networks",
+        "EventUPS: Uncalibrated Photometric Stereo Using an Event Camera",
+        "EVEv2: Improved Baselines for Encoder-Free Vision-Language Models",
+        "Explaining Human Preferences via Metrics for Structured 3D Reconstruction",
+        "Exploring View Consistency for Scene-Adaptive Low-Light Light Field Image Enhancement",
+        "F-Bench: Rethinking Human Preference Evaluation Metrics for Benchmarking Face Generation, Customization, and Restoration",
+        "Fast Globally Optimal and Geometrically Consistent 3D Shape Matching",
+        "Feature Purification Matters: Suppressing Outlier Propagation for Training-Free Open-Vocabulary Semantic Segmentation",
+        "Few-Shot Pattern Detection via Template Matching and Regression",
+        "Find Any Part in 3D",
+        "Fine-structure Preserved Real-world Image Super-resolution via Transfer VAE Training",
+        "FlashDepth: Real-time Streaming Video Depth Estimation at 2K Resolution",
+        "FlowR: Flowing from Sparse to Dense 3D Reconstructions",
+        "FPEM: Face Prior Enhanced Facial Attractiveness Prediction for Live Videos with Face Retouching",
+        "From Image to Video: An Empirical Study of Diffusion Representations",
+        "FuXi-RTM: A Physics-Guided Prediction Framework with Radiative Transfer Modeling",
+        "GameFactory: Creating New Games with Generative Interactive Videos",
+        "GazeGaussian: High-Fidelity Gaze Redirection with 3D Gaussian Splatting",
+        "GECKO: Gigapixel Vision-Concept Contrastive Pretraining in Histopathology",
+        "GENMO: A GENeralist Model for Human MOtion",
+        "Geo4D: Leveraging Video Generators for Geometric 4D Scene Reconstruction",
+        "GEOBench-VLM: Benchmarking Vision-Language Models for Geospatial Tasks",
+        "Geometry Distributions",
+        "GFPack++: Attention-Driven Gradient Fields for Optimizing 2D Irregular Packing",
+        "GGTalker: Talking Head Systhesis with Generalizable Gaussian Priors and Identity-Specific Adaptation",
+        "Go to Zero: Towards Zero-shot Motion Generation with Million-scale Data",
+        "Guiding Diffusion-Based Articulated Object Generation by Partial Point Cloud Alignment and Physical Plausibility Constraints",
+        "HccePose (BF): Predicting Front & Back Surfaces to Construct Ultra-Dense 2D-3D Correspondences for Pose Estimation",
+        "Height-Fidelity Dense Global Fusion for Multi-modal 3D Object Detection",
+        "Hierarchical Material Recognition from Local Appearance",
+        "HiNeuS: High-fidelity Neural Surface Mitigating Low-texture and Reflective Ambiguity",
+        "HouseCrafter: Lifting Floorplans to 3D Scenes with 2D Diffusion Models",
+        "Human-in-the-Loop Local Corrections of 3D Scene Layouts via Infilling",
+        "Images as Noisy Labels: Unleashing the Potential of the Diffusion Model for Open-Vocabulary Semantic Segmentation",
+        "InfiniteYou: Flexible Photo Recrafting While Preserving Your Identity",
+        "Integrating Biological Knowledge for Robust Microscopy Image Profiling on De Novo Cell Lines",
+        "Interaction-Merged Motion Planning: Effectively Leveraging Diverse Motion Datasets for Robust Planning",
+        "Interpretable point cloud classification using multiple instance learning",
+        "Inverse 3D Microscopy Rendering for Cell Shape Inference with Active Mesh",
+        "Inverse Image-Based Rendering for Light Field Generation from Single Images",
+        "IQA-Adapter: Exploring Knowledge Transfer from Image Quality Assessment to Diffusion-based Generative Models",
+        "Is Tracking really more challenging in First Person Egocentric Vision?",
+        "ISP2HRNet: Learning to Reconstruct High Resolution Image from Irregularly Sampled Pixels via Hierarchical Gradient Learning",
+        "Kaleidoscopic Background Attack: Disrupting Pose Estimation with Multi-Fold Radial Symmetry Textures",
+        "LBM: Latent Bridge Matching for Fast Image-to-Image Translation",
+        "Learning Large Motion Estimation from Intermediate Representations with a High-Resolution Optical Flow Dataset Featuring Long-Range Dynamic Motion",
+        "Learning Robust Stereo Matching in the Wild with Selective Mixture-of-Experts",
+        "Learning to Generalize without Bias for Open-Vocabulary Action Recognition",
+        "LEGION: Learning to Ground and Explain for Synthetic Image Detection",
+        "Less is More: Empowering GUI Agent with Context-Aware Simplification",
+        "Leveraging Prior Knowledge of Diffusion Model for Person Search",
+        "Lidar Waveforms are Worth 40x128x33 Words",
+        "LMM4LMM: Benchmarking and Evaluating Large-multimodal Image Generation with LMMs",
+        "Long-LRM: Long-sequence Large Reconstruction Model for Wide-coverage Gaussian Splats",
+        "LVBench: An Extreme Long Video Understanding Benchmark",
+        "LVFace: Progressive Cluster Optimization for Large Vision Models in Face Recognition",
+        "M2SFormer: Multi-Spectral and Multi-Scale Attention with Edge-Aware Difficulty Guidance for Image Forgery Localization",
+        "Magic Insert: Style-Aware Drag-and-Drop",
+        "MaGS: Reconstructing and Simulating Dynamic 3D Objects with Mesh-adsorbed Gaussian Splatting",
+        "Mastering Collaborative Multi-modal Data Selection: A Focus on Informativeness, Uniqueness, and Representativeness",
+        "MaterialMVP: Illumination-Invariant Material Generation via Multi-view PBR Diffusion",
+        "MEGA: Memory-Efficient 4D Gaussian Splatting for Dynamic Scenes",
+        "MEMFOF: High-Resolution Training for Memory-Efficient Multi-Frame Optical Flow Estimation",
+        "MeshLLM: Empowering Large Language Models to Progressively Understand and Generate 3D Mesh",
+        "MetaScope: Optics-Driven Neural Network for Ultra-Micro Metalens Endoscopy",
+        "Mind the Gap: Preserving and Compensating for the Modality Gap in CLIP-Based Continual Learning",
+        "Mixture of Experts Guided by Gaussian Splatters Matters: A new Approach to Weakly-Supervised Video Anomaly Detection",
+        "Modeling Saliency Dataset Bias",
+        "MoGA: 3D Generative Avatar Prior for Monocular Gaussian Avatar Reconstruction",
+        "Move to Understand a 3D Scene: Bridging Visual Grounding and Exploration for Efficient and Versatile Embodied Navigation",
+        "Multispectral Demosaicing via Dual Cameras",
+        "MVQA: Mamba with Unified Sampling for Efficient Video Quality Assessment",
+        "NeuFrameQ: Neural Frame Fields for Scalable and Generalizable Anisotropic Quadrangulation",
+        "NeuraLeaf: Neural Parametric Leaf Models with Shape and Deformation Disentanglement",
+        "No Pose at All: Self-Supervised Pose-Free 3D Gaussian Splatting from Sparse Views",
+        "Noise-Modeled Diffusion Models for Low-Light Spike Image Restoration",
+        "Not All Frame Features Are Equal: Video-to-4D Generation via Decoupling Dynamic-Static Features",
+        "ObjectMate: A Recurrence Prior for Object Insertion and Subject-Driven Generation",
+        "ObjectRelator: Enabling Cross-View Object Relation Understanding Across Ego-Centric and Exo-Centric Perspectives",
+        "OminiControl: Minimal and Universal Control for Diffusion Transformer",
+        "OmniHuman-1: Rethinking the Scaling-Up of One-Stage Conditioned Human Animation Models",
+        "OmniSAM: Omnidirectional Segment Anything Model for UDA in Panoramic Semantic Segmentation",
+        "On the Provable Importance of Gradients for Autonomous Language-Assisted Image Clustering",
+        "On the Recovery of Cameras from Fundamental Matrices",
+        "One Trajectory, One Token: Grounded Video Tokenization via Panoptic Sub-object Trajectory",
+        "Outlier-Aware Post-Training Quantization for Image Super-Resolution",
+        "PanoLlama: Generating Endless and Coherent Panoramas with Next-Token-Prediction LLMs",
+        "Phantom: Subject-Consistent Video Generation via Cross-Modal Alignment",
+        "Planar Affine Rectification from Local Change of Scale and Orientation",
+        "PLMP - Point-Line Minimal Problems for Projective SfM",
+        "PolarAnything: Diffusion-based Polarimetric Image Synthesis",
+        "PriOr-Flow: Enhancing Primitive Panoramic Optical Flow with Orthogonal View",
+        "Prior2Former - Evidential Modeling of Mask Transformers for Assumption-Free Open-World Panoptic Segmentation",
+        "PRM: Photometric Stereo based Large Reconstruction Model",
+        "Processing and acquisition traces in visual encoders: What does CLIP know about your camera?",
+        "ProGait: A Multi-Purpose Video Dataset and Benchmark for Transfemoral Prosthesis Users",
+        "Progressive Test Time Energy Adaptation for Medical Image Segmentation",
+        "Radiant Foam: Real-Time Differentiable Ray Tracing",
+        "RAGDiffusion: Faithful Cloth Generation via External Knowledge Assimilation",
+        "RALoc: Enhancing Outdoor LiDAR Localization via Rotation Awareness",
+        "RayletDF: Raylet Distance Fields for Generalizable 3D Surface Reconstruction from Point Clouds or Gaussians",
+        "Rectifying Magnitude Neglect in Linear Attention",
+        "ReFlex: Text-Guided Editing of Real Images in Rectified Flow via Mid-Step Feature Extraction and Attention Adaptation",
+        "Region-based Cluster Discrimination for Visual Representation Learning",
+        "Registration beyond Points: General Affine Subspace Alignment via Geodesic Distance on Grassmann Manifold",
+        "ReME: A Data-Centric Framework for Training-Free Open-Vocabulary Segmentation",
+        "Rep-MTL: Unleashing the Power of Representation-level Task Saliency for Multi-Task Learning",
+        "RESCUE: Crowd Evacuation Simulation via Controlling SDM-United Characters",
+        "ResidualViT for Efficient Temporally Dense Video Encoding",
+        "Rethinking DPO-style Diffusion Aligning Frameworks",
+        "Rethinking Key-frame-based Micro-expression Recognition: A Robust and Accurate Framework Against Key-frame Errors",
+        "ReTracker: Exploring Image Matching for Robust Online Any Point Tracking",
+        "RhythmGuassian: Repurposing Generalizable Gaussian Model For Remote Physiological Measurement",
+        "Riemannian-Geometric Fingerprints of Generative Models",
+        "SAC-GNC: SAmple Consensus for adaptive Graduated Non-Convexity",
+        "SAFT: Shape and Appearance of Fabrics from Template via Differentiable Physical Simulations from Monocular Video",
+        "SANA-Sprint: One-Step Diffusion with Continuous-Time Consistency Distillation",
+        "Scalable Dual Fingerprinting for Hierarchical Attribution of Text-to-Image Models",
+        "Scaling Language-Free Visual Representation Learning",
+        "Scendi Score: Prompt‑Aware Diversity Evaluation via Schur Complement of CLIP Embeddings",
+        "SceneMI: Motion In-betweening for Modeling Human-Scene Interaction",
+        "SCORE: Scene Context Matters in Open-Vocabulary Remote Sensing Instance Segmentation",
+        "Seeing the Trees for the Forest: Rethinking Weakly-Supervised Medical Visual Grounding",
+        "SEGA: A Stepwise Evolution Paradigm for Content-Aware Layout Generation with Design Prior",
+        "Self-Calibrating Gaussian Splatting for Large Field-of-View Reconstruction",
+        "Sequential keypoint density estimator: an overlooked baseline of skeleton-based video anomaly detection",
+        "SGAD: Semantic and Geometric-aware Descriptor for Local Feature Matching",
+        "Shape of Motion: 4D Reconstruction from a Single Video",
+        "Similarity Memory Prior is All You Need for Medical Image Segmentation",
+        "Sliced Wasserstein Bridge for Open-Vocabulary Video Instance Segmentation",
+        "SMSTracker: Tri-path Score Mask Sigma Fusion for Multi-Modal Tracking",
+        "Sparfels: Fast Reconstruction from Sparse Unposed Imagery",
+        "Spatio-Spectral Pattern Illumination for Direct and Indirect Separation from a Single Hyperspectral Image",
+        "SRefiner: Soft-Braid Attention for Multi-Agent Trajectory Refinement",
+        "Stable-Sim2Real: Exploring Simulation of Real-Captured 3D Data with Two-Stage Depth Diffusion",
+        "StableDepth: Scene-Consistent and Scale-Invariant Monocular Depth",
+        "Stereo Any Video: Temporally Consistent Stereo Matching",
+        "Stochastic Gradient Estimation for Higher-Order Differentiable Rendering",
+        "StolenLoRA: Exploring LoRA Extraction Attacks via Synthetic Data",
+        "Straighten Viscous Rectified Flow via Noise Optimization",
+        "Structure Matters: Revisiting Boundary Refinement in Video Object Segmentation",
+        "SummDiff: Generative Modeling of Video Summarization with Diffusion",
+        "Super Resolved Imaging with Adaptive Optics",
+        "SuperEvent: Cross-Modal Learning of Event-based Keypoint Detection for SLAM",
+        "Synthesizing Near-Boundary OOD Samples for Out-of-Distribution Detection",
+        "Test-time Adaptation for Foundation Medical Segmentation Model Without Parametric Updates",
+        "Test-Time Prompt Tuning for Zero-Shot Depth Completion",
+        "The Scalability of Simplicity: Empirical Analysis of Vision-Language Learning with a Single Transformer",
+        "The Silent Assistant: NoiseQuery as Implicit Guidance for Goal-Driven Image Generation",
+        "Thermal Polarimetric Multi-view Stereo",
+        "TikZero: Zero-Shot Text-Guided Graphics Program Synthesis",
+        "Tiling artifacts and trade-offs of feature normalization in the segmentation of large biological images",
+        "Token-Efficient VLM: High-Resolution Image Understanding via Dynamic Region Proposal",
+        "Towards Immersive Human-X Interaction: A Real-Time Framework for Physically Plausible Motion Synthesis",
+        "Towards Robust Defense against Customization via Protective Perturbation Resistant to Diffusion-based Purification",
+        "Towards Scalable Spatial Intelligence via 2D-to-3D Data Lifting",
+        "TPG-INR: Target Prior-Guided Implicit 3D CT Reconstruction for Enhanced Sparse-view Imaging",
+        "TurboVSR: Fantastic Video Upscalers and Where to Find Them",
+        "Two Losses, One Goal: Balancing Conflict Gradients for Semi-supervised Semantic Segmentation",
+        "UDC-VIT: A Real-World Video Dataset for Under-Display Cameras",
+        "Underwater Visual SLAM with Depth Uncertainty and Medium Modeling",
+        "UniDxMD: Towards Unified Representation for Cross-Modal Unsupervised Domain Adaptation in 3D Semantic Segmentation",
+        "Unified Multimodal Understanding via Byte-Pair Visual Encoding",
+        "UniPhys: Unified Planner and Controller with Diffusion for Flexible Physics-Based Character Control",
+        "Unleashing Vecset Diffusion Model for Fast Shape Generation",
+        "UnrealZoo: Enriching Photo-realistic Virtual Worlds for Embodied AI",
+        "Unsupervised Joint Learning of Optical Flow and Intensity with Event Cameras",
+        "UnZipLoRA: Separating Content and Style from a Single Image",
+        "Video Individual Counting for Moving Drones",
+        "Video Motion Graphs",
+        "Visual Chronicles: Using Multimodal LLMs to Analyze Massive Collections of Images",
+        "Visual Test-time Scaling for GUI Agent Grounding",
+        "VMem: Consistent Interactive Video Scene Generation with Surfel-Indexed View Memory",
+        "VolumetricSMPL: A Neural Volumetric Body Model for Efficient Interactions, Contacts, and Collisions",
+        "VRM: Knowledge Distillation via Virtual Relation Matching",
+        "Wasserstein Style Distribution Analysis and Transform for Stylized Image Generation",
+        "WeaveSeg: Iterative Contrast-weaving and Spectral Feature-refining for Nuclei Instance Segmentation",
+        "What to Distill? Fast Knowledge Distillation with Adaptive Sampling",
+        "When Confidence Fails: Revisiting Pseudo-Label Selection in Semi-supervised Semantic Segmentation",
+        "Where, What, Why: Towards Explainable Driver Attention Prediction",
+        "WINS: Winograd Structured Pruning for Fast Winograd Convolution",
+        "WonderPlay: Dynamic 3D Scene Generation from a Single Image and Actions",
+        "X-Dancer: Expressive Music to Human Dance Video Generation",
+        "ZIM: Zero-Shot Image Matting for Anything"
+      ],
+      "Best Paper": ["Generating Physically Stable and Buildable Brick Structures from Text"],
+      "Best Student Paper": ["FlowEdit: Inversion-Free Text-Based Editing Using Pre-Trained Flow Models"],
+      "Honorable Mention": ["Spatially-Varying Autofocus"],
+      "Best Student Paper Honorable Mention": ["RayZer: A Self-supervised Large View Synthesis Model"]
+    }
+  },
+  "eccv/2026": {
+    "source": "https://eccv.ecva.net/Conferences/2026/AcceptedPapers",
+    "groups": {
+      "Best Paper": ["Heat Kernel Textures -- the Geodesic Gaussians That Do Not Splat"],
+      "Honorable Mention": [
+        "LSRM: High-Fidelity Object-Centric Reconstruction via Scaled Context Windows",
+        "Poppy: Polarization-Based Plug-and-Play Guidance for Enhancing Surface Normal Estimation"
+      ]
+    }
+  },
+  "aaai/2025": {
+    "source": "https://aaai.org/about-aaai/aaai-awards/aaai-conference-paper-awards-and-recognition/",
+    "groups": {
+      "Outstanding Paper": [
+        "Every Bit Helps: Achieving the Optimal Distortion with a Few Queries",
+        "Efficient Rectification of Neuro-Symbolic Reasoning Inconsistencies by Abductive Reflection",
+        "Revelations: A Decidable Class of POMDPs with Omega-Regular Objectives",
+        "DivShift: Exploring Domain-Specific Distribution Shifts in Large-Scale, Volunteer-Collected Biodiversity Datasets"
+      ],
+      "Best Poster": [
+        "Computing Game Symmetries and Equilibria That Respect Them",
+        "BindGPT: A Scalable Framework for 3D Molecular Design via Language Modeling and Reinforcement Learning",
+        "Eliminating Majority Illusion is Easy"
+      ]
+    }
+  },
+  "wacv/2025": {
+    "source": "https://drzhang.org/news/PAMI_TC_2025-3/",
+    "groups": {
+      "Best Paper (Algorithms)": ["RayGauss: Volumetric Gaussian-Based Ray Casting for Photorealistic Novel View Synthesis"],
+      "Best Paper (Applications)": ["Optimizing Vision-Language Model for Road Crossing Intention Estimation"],
+      "Best Student Paper": ["GeoDiffuser: Geometry-Based Image Editing with Diffusion Models"],
+      "Best Student Paper Honorable Mention": ["Cross-Domain and Cross-Dimension Learning for Image-to-Graph Transformers"]
+    }
+  },
+  "icassp/2025": {
+    "source": "https://www.linkedin.com/posts/ieeeicassp_congratulations-to-the-icassp-2025-best-activity-7316447897581936641-__1T",
+    "groups": {
+      "Best Paper": ["Bayesian Filtering on Graphs"],
+      "Best Industry Paper": ["Efficient Streaming LLM for Speech Recognition"],
+      "Best Student Paper": [
+        "Network Games Induced Prior for Graph Topology Learning",
+        "SwapTalk: Audio-Driven Talking Face Generation with One-Shot Customization in Latent Space",
+        "Universal Training of Neural Networks to Achieve Bayes Optimal Classification Accuracy",
+        "Let There Be Light: Robust Lensless Imaging Under External Illumination With Deep Learning",
+        "Label-constrained Unsupervised Domain Adaptation for Semantic Segmentation with Diffusion Models"
+      ]
+    }
+  },
+  "icassp/2026": {
+    "source": "https://www.linkedin.com/posts/ieeeicassp_ieee-ieeesps-icassp2026-activity-7459581262651969536-IhVb",
+    "groups": {
+      "Best Paper": ["The Impact of Antenna Spacing on DOA Estimation Error in Dense Arrays"],
+      "Best Industry Paper": ["Less Redundancy: Boosting Practicality of Vision Language Model in Walking Assistants"],
+      "Best Student Paper": [
+        "Conformal Inference for Time Series Over Graphs",
+        "Deep Lossless Point Cloud Attribute Compression via EED Prediction",
+        "Audio-to-Score Jazz Solo Transcription with the Rhythm Perceiver",
+        "SSVD-O: Parameter-Efficient Fine-Tuning with Structured SVD for Speech Recognition",
+        "Improving Maximum Margin Backdoor Detection by Class Subspace Decorrelation"
+      ]
+    }
+  },
+  "icip/2025": {
+    "source": "https://www.linkedin.com/posts/ieeeicip_congratulations-to-the-icip-2025-best-activity-7374146976449335297-6hXz",
+    "groups": {
+      "Best Paper": ["Quanta Diffusion"],
+      "Best Student Paper": ["Pose-Free 3D Gaussian Splatting Via Shape-Ray Estimation"],
+      "Best Industry Paper": ["A Generative Face Video Coding Framework with Disentangled and Consistent Background"]
+    }
+  },
+  "icip/2026": {
+    "source": "https://fr.linkedin.com/in/prashant-ghimire-8579b6188",
+    "groupSources": {
+      "Best Industry Paper": "https://sf219.github.io/#news"
+    },
+    "groups": {
+      "Best Student Paper": ["When Simplicity Wins: Bottleneck-Aware Context Modeling for Lightweight Semantic Segmentation"],
+      "Best Industry Paper": ["FaSST: Fast Sparsifying Secondary Transform"]
+    }
+  },
+  "aaai/2026": {
+    "source": "https://aaai.org/about-aaai/aaai-awards/aaai-conference-paper-awards-and-recognition/",
+    "groups": {
+      "Outstanding Paper": [
+        "Model Change for Description Logic Concepts",
+        "Causal Structure Learning for Dynamical Systems with Theoretical Score Analysis",
+        "ReconVLA: Reconstructive Vision-Language-Action Model as Effective Robot Perceiver",
+        "High-Pass Matters: Theoretical Insights and Sheaflet-Based Design for Hypergraph Neural Networks",
+        "LLM2CLIP: Powerful Language Model Unlocks Richer Cross-Modality Representation"
+      ],
+      "Best Paper": [
+        "On the Alignment of Large Language Models with Global Human Opinion",
+        "PlantTraitNet: An Uncertainty-Aware Multimodal Framework for Global-Scale Plant Trait Inference from Citizen Science Data",
+        "Generalizable Slum Detection from Satellite Imagery with Mixture-of-Experts"
+      ],
+      "Best Poster": [
+        "MindCross: Fast New Subject Adaptation with Limited Data for Cross-subject Video Reconstruction from Brain Signals",
+        "CAMAR: Continuous Actions Multi-Agent Routing",
+        "Preference Elicitation for Step-Wise Explanations in Logic Puzzles",
+        "Fractured Glass, Failing Cameras: Simulating PhysicsBased Adversarial Samples for Autonomous Driving Systems"
+      ]
+    }
+  }
+}

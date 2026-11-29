@@ -1,0 +1,319 @@
+"""Reconcile peer-reviewed NeurIPS research tracks with the local mirror and program supplement."""
+import argparse
+import hashlib
+import html
+import json
+import re
+import sys
+import unicodedata
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from scripts.sync_library import Cache, DATA, base, clean, write_json, write_papers
+from scripts.openreview_tracks import NEURIPS_TRACKS
+from scripts.paper_keywords import public_author_names
+from scripts.paper_links import openreview_id, valid_forum, verified_links
+
+PROGRAM_URL = "https://neurips.cc/static/virtual/data/neurips-{}-orals-posters.json"
+
+
+def title_key(title):
+    return "".join(c for c in unicodedata.normalize("NFKC", title).lower() if c.isalnum())
+
+
+def creative_publications(cache, known):
+    host = "https://proceedings.neurips.cc"
+    volume = cache.get(f"{host}/paper_files/paper/2025").decode()
+    paths = re.findall(r'href="(/paper_files/paper/2025/hash/[a-f0-9]+-Abstract-Creative_AI_Track\.html)"', volume)
+    if not paths or len(set(paths)) != len(paths):
+        raise ValueError("Missing or duplicate publications in the 2025 Creative AI volume")
+    for path in paths:
+        url = host + path
+        identity = hashlib.sha256(url.encode()).hexdigest()[:24]
+        if identity in known:
+            continue
+        article = cache.get(url).decode()
+        title = re.search(r'name="citation_title" content="([^"]+)"', article)
+        pdf = re.search(r'name="citation_pdf_url" content="([^"]+)"', article)
+        abstract = re.search(r'<p class="paper-abstract">(.*?)</section>', article, re.S)
+        names = re.findall(r'name="citation_author" content="([^"]+)"', article)
+        if not all((title, pdf, abstract, names)):
+            raise ValueError(f"Incomplete NeurIPS publication metadata at {url}")
+        paper = base("neurips", 2025, identity, html.unescape(title[1]), url)
+        authors = [" ".join(reversed(html.unescape(name).split(", ", 1))) for name in names]
+        paper.update(authors=public_author_names(authors), abstract=clean(abstract[1]), pdf_url=html.unescape(pdf[1]),
+                     program_type="Creative AI Track", source="NeurIPS Creative AI 正式论文集")
+        yield paper
+
+
+def mlrc_forums(cache):
+    announcement = "https://blog.neurips.cc/2026/11/04/mlrc-2026-announcing-the-accepted-papers/"
+    # The announcement gives each work a numbered title, then its TMLR forum link.
+    blocks = re.split(r"<li>\s*<strong>(.*?)</strong>\s*</li>", cache.get(announcement).decode(), flags=re.S)
+    forums = {}
+    for title, body in zip(blocks[1::2], blocks[2::2]):
+        ids = set(re.findall(r'href="https://openreview\.net/forum\?id=([A-Za-z0-9_-]{10})"', body))
+        if len(ids) == 1:
+            forums[title_key(clean(title))] = ids.pop()
+    return forums
+
+
+def reconcile_titles(directory, papers, events, tracks):
+    path = directory / "program-titles.jsonl"
+    corrections = {p["id"]: p for p in map(json.loads, path.read_text().splitlines())} if path.exists() else {}
+    by_id = {p["id"]: p for p in papers}
+    seen = {}
+    changed = False
+    for event in events:
+        if event["eventtype"] != "Poster" or event["sourceurl"] not in tracks:
+            continue
+        forum = re.fullmatch(r"https://openreview\.net/forum\?id=([A-Za-z0-9_-]{10})", event["paper_url"] or "")
+        if not forum or forum[1] not in by_id:
+            continue
+        paper = by_id[forum[1]]
+        program_url = "https://neurips.cc" + event["virtualsite_url"]
+        if program_url not in (paper.get("paper_url"), paper.get("program_url")):
+            continue
+        title = event["name"].strip()
+        if not title or seen.setdefault(forum[1], title) != title:
+            raise ValueError(f"Missing or conflicting official title for {forum[1]}")
+        prior = corrections.get(forum[1], {})
+        aliases = list(dict.fromkeys(t for t in [*prior.get("aliases", ()), prior.get("title"), paper["title"]] if t and t != title))
+        if aliases:
+            entry = {"id": forum[1], "title": title, "aliases": aliases, "program_url": program_url}
+            if entry != prior:
+                corrections[forum[1]] = entry
+                changed = True
+    if changed:
+        write_papers(path, corrections.values())
+
+
+def sync_presentation_ids(events, tracks, path, *, creative_posters=()):
+    if not path.is_file():
+        return
+    audit = json.loads(path.read_text())
+    edition = audit["neurips/2026"]
+    names = {"Oral": set(), "Spotlight": set()}
+    forums = {label: set() for label in (*names, "Poster")}
+    track_forums = {track: set() for track in NEURIPS_TRACKS[2026].values()}
+    for event in events:
+        track = tracks.get(event["sourceurl"])
+        if not track or event["eventtype"] != "Poster":
+            continue
+        match = re.fullmatch(r"https://openreview\.net/forum\?id=([A-Za-z0-9_-]{10})", event["paper_url"] or "")
+        if not match:
+            raise ValueError(f"Missing forum for {track} paper {event['id']}")
+        forum = match[1]
+        track_forums[track].add(forum)
+        if event.get("visible") and event.get("session") and event.get("poster_position"):
+            forums["Poster"].add(forum)
+        decision = (event.get("decision") or "").lower()
+        label = {"accept (oral)": "Oral", "accept (spotlight)": "Spotlight"}.get(decision)
+        if not label:
+            continue
+        forums[label].add(forum)
+        if track == "Main Conference Track":
+            names[label].add(event["name"].strip())
+    if not all(names.values()) or forums["Oral"] & forums["Spotlight"]:
+        raise ValueError("Incomplete or conflicting NeurIPS presentation labels")
+    scheduled_posters = len(forums["Poster"])
+    detail_only = set(edition.get("mainPosterPages", {})).difference(*track_forums.values())
+    forums["Poster"].update(detail_only, creative_posters)
+    fields = {"groups": names, "groupIds": forums}
+    updated = {field: {**edition[field], **{label: sorted(values) for label, values in groups.items()}}
+               for field, groups in fields.items()}
+    updated["groupSources"] = {**edition.get("groupSources", {}), "Poster": PROGRAM_URL.format(2026)}
+    updated["officialCounts"] = {**edition.get("officialCounts", {}), "Poster": len(forums["Poster"])}
+    main = track_forums["Main Conference Track"]
+    datasets = track_forums["Evaluations and Datasets Track"]
+    position = track_forums["Position Paper Track"]
+
+    def counts(ids):
+        return f"{len(ids & forums['Oral']):,} 篇 Oral、{len(ids & forums['Spotlight']):,} 篇 Spotlight"
+
+    updated["scheduleNote"] = (
+        f"按官方结构化日程的论坛 ID 合并场次。主赛道日程共 {len(main):,} 篇，含 {counts(main)}。"
+        f"Evaluations and Datasets 有 {counts(datasets)}，Position 有 {counts(position)}。"
+        f"结构化日程列出 {scheduled_posters:,} 篇有海报场次和展位的研究论文。"
+        + (f"另有 {len(detail_only):,} 篇主赛道海报已通过官方单篇页面核对。" if detail_only else "")
+    )
+    if any(edition.get(field) != values for field, values in updated.items()):
+        edition.update(updated)
+        write_json(path, audit)
+
+
+def presenting_journal(year, source):
+    if year == 2025:
+        if re.fullmatch(r"https://api\.github\.com/repos/JmlrOrg/v(?:25|26)", source):
+            return "JMLR"
+        if (source == "https://imstat.org/journals-and-publications/annals-of-statistics/annals-of-statistics-future-papers/"
+                or re.fullmatch(r"https://projecteuclid\.org/journals/annals-of-statistics/volume-\d+/issue-\d+", source)):
+            return "AoS"
+    if year == 2026:
+        journal = re.fullmatch(r"journal-track/NeurIPS_2026-Posters_(TMLR|JMLR|AoS)\.xlsx", source)
+        if journal:
+            return journal[1]
+    return None
+
+
+def journal_paper_links(journal, url):
+    url = (url or "").strip()
+    if journal == "TMLR":
+        forum = re.fullmatch(r"https://openreview\.net/(?:forum|pdf)\?id=([A-Za-z0-9_-]{10})", url)
+        if forum:
+            return {"paper_url": f"https://openreview.net/forum?id={forum[1]}", "pdf_url": f"https://openreview.net/pdf?id={forum[1]}"}
+    if journal == "JMLR" and re.fullmatch(r"https://(?:www\.)?jmlr\.org/papers/v\d+/[\w-]+\.html", url):
+        return {"paper_url": url}
+    if journal == "AoS":
+        doi = re.fullmatch(r"https://projecteuclid\.org/journals/annals-of-statistics/[^?#]+/(10\.1214/\d+-AOS\d+)(?:\.(?:short|full))?", url, re.I)
+        if doi:
+            return {"paper_url": "https://doi.org/" + doi[1].lower(), "doi": doi[1].lower()}
+    return {}
+
+
+def record_research_pdf_links(year, papers, events, tracks, source, directory):
+    """Persist forum PDFs for papers whose official program page is their local landing page."""
+    verified = verified_links("neurips", year, directory)
+    pending = {p["id"]: p for p in papers if not p.get("pdf_url") and p["id"] not in verified
+               and p["status"] in {"Accepted", "Oral", "Poster", "Spotlight"}}
+    updates = {}
+    for event in events:
+        if event.get("eventtype") != "Poster" or event.get("sourceurl") not in tracks:
+            continue
+        forum = openreview_id(event.get("paper_url"))
+        paper = pending.get(forum)
+        if not paper or not valid_forum(forum):
+            continue
+        path = event.get("virtualsite_url")
+        if path != f"/virtual/{year}/poster/{event['id']}":
+            continue
+        page = "https://neurips.cc" + path
+        if paper["paper_url"] != page or title_key(event["name"]) != title_key(paper["title"]):
+            continue
+        updates[forum] = {"schedule_url": page, "publisher_url": page,
+                          "pdf_url": f"https://openreview.net/pdf?id={forum}",
+                          "verification_urls": [source, f"https://openreview.net/forum?id={forum}"]}
+    if updates:
+        write_json(directory / f"neurips-{year}.json", {**verified, **updates})
+    return len(updates)
+
+
+def supplement(year, cache):
+    venue = "neurips"
+    directory = DATA / venue / str(year)
+    destination = DATA / "presentations" / f"neurips-{year}-papers.jsonl"
+    with (directory / "papers.jsonl").open() as stream:
+        local = [json.loads(line) for line in stream]
+    previous = [json.loads(line) for line in destination.read_text().splitlines()] if destination.exists() else []
+    before = len(previous)
+    scheduled_invite = False
+    invited = {row["paper_url"]: row for row in previous if row.get("source") == "NeurIPS 官方期刊邀请名单"}
+    known = {p["id"] for p in local + previous}
+    titles = {title_key(p["title"]) for p in local + previous}
+    historical = {p["id"]: p for p in previous if p["status"] == "Mirror only"} if year == 2026 else {}
+    refreshed_historical = False
+    source = PROGRAM_URL.format(year)
+    response = cache.json(source)
+    events = response["results"]
+    if response.get("next") or len(events) != response["count"]:
+        raise ValueError("Incomplete official NeurIPS program")
+    abstracts = cache.json(source.replace("orals-posters", "abstracts")) if year == 2026 else {}
+    tracks = {f"https://openreview.net/group?id=NeurIPS.cc/{year}/{key}": label for key, label in NEURIPS_TRACKS[year].items()}
+    if year == 2026:
+        reconcile_titles(directory, local, events, tracks)
+        creative_posters = {paper["id"] for paper in previous if paper.get("program_type") == "Creative AI Track"
+                            and paper["status"] == "Poster" and paper.get("source") == "NeurIPS Creative AI 官方日程"}
+        sync_presentation_ids(events, tracks, DATA / "presentations/ml.json", creative_posters=creative_posters)
+    forums = None
+    for event in events:
+        track = tracks.get(event["sourceurl"])
+        if event["eventtype"] != "Poster":
+            continue
+        journal = presenting_journal(year, event["sourceurl"] or "")
+        is_mlrc = year == 2026 and event["sourceurl"] == "mlrc-2026"
+        if journal or is_mlrc:
+            identity = f"journal-{event['id']}"
+            page = "https://neurips.cc" + event["virtualsite_url"]
+            links = journal_paper_links(journal, event.get("url"))
+            invitation = invited.get(links.get("paper_url"))
+            if invitation and title_key(invitation["title"]) == title_key(event["name"]):
+                invitation.update(program_url=page, source="NeurIPS 期刊展示官方日程",
+                                  program_type=f"{journal} · 受邀期刊展示")
+                scheduled_invite = True
+                continue
+            if identity in known or title_key(event["name"]) in titles:
+                continue
+            paper = base(venue, year, identity, event["name"], page)
+            paper.update(status="Journal Presentation", program_type="MLRC 复现赛道 · TMLR" if is_mlrc else f"{journal} · 受邀期刊展示",
+                         authors=public_author_names([a["fullname"] for a in event["authors"]]),
+                         abstract=event.get("abstract") or abstracts.get(str(event["id"]), ""),
+                         source="NeurIPS 期刊展示官方日程")
+            if paper["abstract"]:
+                paper.update(abstract_source="NeurIPS 官方展示日程", abstract_url=page)
+            paper["program_url"] = page
+            if journal:
+                paper.update(links)
+            if is_mlrc:
+                if forums is None:
+                    forums = mlrc_forums(cache)
+                forum = forums.get(title_key(paper["title"]))
+                if forum:
+                    paper.update(paper_url=f"https://openreview.net/forum?id={forum}",
+                                 pdf_url=f"https://openreview.net/pdf?id={forum}", program_url=page)
+                paper["source"] = "NeurIPS MLRC 官方日程"
+            previous.append(paper)
+            known.add(identity)
+            titles.add(title_key(paper["title"]))
+            continue
+        if not track:
+            continue
+        url = event["paper_url"]
+        match = re.fullmatch(r"https://openreview\.net/forum\?id=([A-Za-z0-9_-]{10})", url or "")
+        if not match:
+            raise ValueError(f"Missing OpenReview identity for {track} paper {event['id']}")
+        identity = match[1]
+        key = title_key(event["name"])
+        decision = (event["decision"] or "").lower()
+        existing = historical.get(identity)
+        restore = (existing and existing["paper_url"] == url and existing.get("program_type") == track
+                   and title_key(existing["title"]) == key
+                   and event["virtualsite_url"] == f"/virtual/{year}/poster/{event['id']}"
+                   and re.fullmatch(r"accept(?: \((?:poster|spotlight|oral)\))?", decision))
+        if not restore and (identity in known or key in titles):
+            continue
+        paper = base(venue, year, identity, event["name"], url)
+        paper.update(abstract=event.get("abstract") or abstracts.get(str(event["id"]), ""),
+                     authors=public_author_names([a["fullname"] for a in event["authors"]]),
+                     keywords=";".join(event["keywords"] or []),
+                     pdf_url=f"https://openreview.net/pdf?id={identity}",
+                     status="Oral" if "(oral)" in decision else "Spotlight" if "(spotlight)" in decision else "Poster",
+                     program_url="https://neurips.cc" + event["virtualsite_url"], program_type=track, source="NeurIPS 官方研究赛道日程")
+        if restore:
+            for field in ("authors", "keywords", "abstract", "pdf_url", "status", "program_url", "source"):
+                if paper[field]:
+                    existing[field] = paper[field]
+            if paper["abstract"]:
+                existing.update(abstract_source="NeurIPS 官方研究赛道日程", abstract_url=paper["program_url"])
+            historical.pop(identity)
+            refreshed_historical = True
+            continue
+        previous.append(paper)
+        known.add(identity)
+        titles.add(key)
+    if year == 2025:
+        for paper in creative_publications(cache, known):
+            if title_key(paper["title"]) not in titles:
+                previous.append(paper)
+                titles.add(title_key(paper["title"]))
+    if scheduled_invite or refreshed_historical or len(previous) != before:
+        destination.parent.mkdir(parents=True, exist_ok=True)
+        write_papers(destination, previous)
+    record_research_pdf_links(year, local, events, tracks, source, DATA / "paper-links")
+
+
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--year", type=int, choices=(2025, 2026), required=True)
+    parser.add_argument("--refresh", action="store_true")
+    args = parser.parse_args()
+    supplement(args.year, Cache(DATA / "neurips" / str(args.year) / "raw", refresh=args.refresh))

@@ -3,6 +3,8 @@
 
 import argparse
 import gzip
+import html
+import io
 import json
 import os
 import re
@@ -12,15 +14,33 @@ from contextlib import closing
 from functools import partial
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
+from stat import S_ISREG
 from urllib.parse import parse_qs, urlsplit
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
-from scripts.review_text import retrieve
+from scripts.openreview_tracks import paper_review_track
+from scripts.paper_links import publication_exclusions, valid_forum, verified_links
+from scripts.review_text import REVIEW_VENUES, retrieve
+from scripts.review_coverage import live_coverage
 from scripts.paper_keywords import keyword_search_text
-from scripts.paper_topics import topic_index, topic_key
+from scripts.paper_topics import summarize_topics, topic_index, topic_key
+from scripts.snapshot_abstracts import archived_abstracts
+from scripts.search_index import search_rows
+from scripts.search_subtopics import expand_parent, expansion_candidates, matched_direction, matches_parent
 from scripts.browser_viewer import proxy_browser
 from scripts.paper_venues import valid_dataset
+
+
+def dashboard_snapshot_name(path, file_version):
+    """Read the snapshot reference from the current dashboard HTML."""
+    with path.open("rb") as source:
+        stat = os.fstat(source.fileno())
+        if (stat.st_ino, stat.st_mtime_ns, stat.st_size) != file_version:
+            return ""
+        match = re.search(rb'<meta name="data-app-local-snapshot" content="(snapshot\.[a-f0-9]{64}\.json)">',
+                          source.read(8192))
+    return match[1].decode("ascii") if match else ""
 
 
 class DashboardHandler(SimpleHTTPRequestHandler):
@@ -32,9 +52,18 @@ class DashboardHandler(SimpleHTTPRequestHandler):
         else:
             super().log_request(code, size)
 
+    def accepted_encodings(self):
+        quality = {}
+        for header in self.headers.get_all("Accept-Encoding", []):
+            for part in header.lower().split(","):
+                match = re.fullmatch(r"(br|gzip|\*)(?:\s*;\s*q\s*=\s*(0(?:\.\d{0,3})?|1(?:\.0{0,3})?))?", part.strip())
+                if match:
+                    quality[match[1]] = float(match[2] or 1)
+        preferences = [(coding, quality.get(coding, quality.get("*", 0))) for coding in ("br", "gzip")]
+        return [coding for coding, weight in sorted(preferences, key=lambda item: -item[1]) if weight > 0]
+
     def accepts_gzip(self):
-        return any(re.fullmatch(r"gzip(?:\s*;\s*q=(?!0(?:\.0*)?$)[01](?:\.\d+)?)?", part.strip())
-                   for part in self.headers.get("Accept-Encoding", "").split(","))
+        return "gzip" in self.accepted_encodings()
 
     def do_GET(self):
         if urlsplit(self.path).path == "/browser":
@@ -48,8 +77,14 @@ class DashboardHandler(SimpleHTTPRequestHandler):
             self.search()
         elif urlsplit(self.path).path == "/api/reviews":
             self.reviews()
+        elif urlsplit(self.path).path == "/api/review-coverage":
+            self.review_coverage()
         elif urlsplit(self.path).path == "/api/keywords":
-            self.keywords()
+            self.paper_fields()
+        elif urlsplit(self.path).path == "/api/paper-previews":
+            self.paper_fields(include_abstracts=True)
+        elif urlsplit(self.path).path == "/api/paper-detail":
+            self.paper_detail()
         else:
             super().do_GET()
 
@@ -62,14 +97,22 @@ class DashboardHandler(SimpleHTTPRequestHandler):
             if not 0 < length <= 2_000_000 or self.headers.get_content_type() != "application/json":
                 raise ValueError("Invalid body")
             params = json.loads(self.rfile.read(length))
-            if not isinstance(params, dict) or not {"year", "revision", "ids"} <= set(params) <= {"year", "revision", "ids", "conference"}:
+            if not isinstance(params, dict) or not {"year", "revision", "ids"} <= set(params) <= {"year", "revision", "ids", "conference", "offset", "limit", "exclude"}:
                 raise ValueError("Invalid fields")
             year, revision, ids = params["year"], params["revision"], params["ids"]
+            exclude = params.get("exclude", False)
             venue = params.get("conference", "iclr")
             if not isinstance(venue, str) or not valid_dataset(venue, year) or not isinstance(revision, str) or not re.fullmatch(r"[a-f0-9]{64}", revision):
                 raise ValueError("Invalid snapshot")
-            if not isinstance(ids, list) or len(ids) > 50_000 or any(not isinstance(value, str) or not re.fullmatch(r"[A-Za-z0-9_-]{1,100}", value) for value in ids):
+            # A null scope selects all records in this exact snapshot.
+            if type(exclude) is not bool or (exclude and ids is None):
+                raise ValueError("Invalid exclusion scope")
+            if ids is not None and (not isinstance(ids, list) or len(ids) > 50_000 or any(
+                    not isinstance(value, str) or not re.fullmatch(r"[A-Za-z0-9_-]{1,100}", value) for value in ids)):
                 raise ValueError("Invalid paper IDs")
+            offset, limit = params.get("offset", 0), params.get("limit", 60)
+            if type(offset) is not int or offset < 0 or type(limit) is not int or not 1 <= limit <= 60:
+                raise ValueError("Invalid topic page")
         except (ValueError, TypeError):
             self.send_error(400, "Invalid word cloud request")
             return
@@ -78,25 +121,25 @@ class DashboardHandler(SimpleHTTPRequestHandler):
             self.send_error(409, "Snapshot unavailable; reload the page")
             return
         try:
-            result = topic_index(path).summarize(ids)
+            result = summarize_topics(path, ids, limit=limit, offset=offset, exclude=exclude)
+        except (sqlite3.Error, OSError, json.JSONDecodeError):
+            self.send_error(503, "Word cloud unavailable")
+            return
         except ValueError:
             self.send_error(400, "Unknown paper in this snapshot")
             return
-        except sqlite3.Error:
-            self.send_error(503, "Word cloud unavailable")
-            return
-        self.json_response({"revision": revision, **result})
+        self.json_response({"revision": revision, "offset": offset, **result})
 
-    def keywords(self):
+    def paper_fields(self, include_abstracts=False):
         params = parse_qs(urlsplit(self.path).query)
         if not {"year", "revision", "ids"} <= set(params) <= {"year", "revision", "ids", "conference"} or any(len(v) != 1 for v in params.values()):
-            self.send_error(400, "Invalid keyword request")
+            self.send_error(400, "Invalid paper field request")
             return
         year, revision, ids = (params[k][0] for k in ["year", "revision", "ids"])
         venue = params.get("conference", ["iclr"])[0]
         ids = ids.split(",")
         if not valid_dataset(venue, year) or not re.fullmatch(r"[a-f0-9]{64}", revision) or len(ids) > 25 or any(not re.fullmatch(r"[A-Za-z0-9_-]{1,100}", value) for value in ids):
-            self.send_error(400, "Invalid keyword request")
+            self.send_error(400, "Invalid paper field request")
             return
         path = Path(self.directory) / "data" / venue / year / revision / "_search.sqlite3"
         if not path.is_file():
@@ -104,15 +147,78 @@ class DashboardHandler(SimpleHTTPRequestHandler):
             return
         try:
             with closing(sqlite3.connect(path.as_uri() + "?mode=ro", uri=True)) as database:
-                rows = dict(database.execute("SELECT id, keywords FROM papers WHERE id IN (" + ",".join("?" for _ in ids) + ")", ids))
-        except sqlite3.Error:
-            self.send_error(503, "Keywords unavailable")
+                placeholders = ",".join("?" for _ in ids)
+                keywords = dict(database.execute(f"SELECT id, keywords FROM papers WHERE id IN ({placeholders})", ids))
+                result = {"revision": revision, "keywords": keywords}
+                if include_abstracts:
+                    texts = {}
+                    if database.execute("SELECT 1 FROM sqlite_master WHERE type='table' AND name='abstracts'").fetchone():
+                        texts = dict(database.execute(f"SELECT id, text FROM abstracts WHERE id IN ({placeholders})", ids))
+                    missing = keywords.keys() - texts.keys()
+                    if missing:
+                        texts.update(archived_abstracts(path.parent, missing))
+                        if not missing.issubset(texts):
+                            self.send_error(409, "Snapshot details unavailable; reload the page")
+                            return
+                    result["abstracts"] = texts
+        except (sqlite3.Error, OSError, ValueError):
+            self.send_error(503, "Paper fields unavailable")
             return
-        self.json_response({"revision": revision, "keywords": rows})
+        cache_control = "private, max-age=3600" if include_abstracts and keywords.keys() == set(ids) else "no-store"
+        self.json_response(result, cache_control=cache_control)
+
+    def review_coverage(self):
+        params = parse_qs(urlsplit(self.path).query, keep_blank_values=True)
+        if set(params) != {"conference", "year", "revision"} or any(len(v) != 1 for v in params.values()):
+            self.send_error(400, "Invalid coverage request")
+            return
+        venue, year, revision = (params[key][0] for key in ("conference", "year", "revision"))
+        if venue not in REVIEW_VENUES or not valid_dataset(venue, year) or not re.fullmatch(r"[a-f0-9]{64}", revision):
+            self.send_error(400, "Invalid coverage request")
+            return
+        directory = Path(self.directory) / venue / year
+        try:
+            report = live_coverage(directory, venue, int(year), revision, ROOT)
+        except FileNotFoundError:
+            self.send_error(409, "Coverage unavailable for this snapshot")
+            return
+        except (OSError, sqlite3.Error, ValueError, KeyError, TypeError):
+            self.send_error(503, "Coverage unavailable")
+            return
+        self.json_response({"revision": revision, **report})
+
+    def paper_detail(self):
+        params = parse_qs(urlsplit(self.path).query, keep_blank_values=True)
+        if set(params) != {"conference", "year", "revision", "paper_id"} or any(len(v) != 1 for v in params.values()):
+            self.send_error(400, "Invalid paper detail request")
+            return
+        venue, year, revision, paper_id = (params[key][0] for key in ("conference", "year", "revision", "paper_id"))
+        if (not valid_dataset(venue, year) or not re.fullmatch(r"[a-f0-9]{64}", revision)
+                or not re.fullmatch(r"[A-Za-z0-9_-]{1,100}", paper_id)):
+            self.send_error(400, "Invalid paper detail request")
+            return
+        path = Path(self.directory) / venue / year / "_reader.sqlite3"
+        try:
+            with closing(sqlite3.connect(path.as_uri() + "?mode=ro", uri=True)) as database:
+                row = database.execute("""
+                    SELECT json_extract(edition.metadata, '$.revision'), papers.payload
+                    FROM edition LEFT JOIN papers ON papers.id = ?
+                """, (paper_id,)).fetchone()
+            if row is None or row[0] != revision:
+                self.send_error(409, "Paper detail revision unavailable")
+                return
+            if row[1] is None:
+                self.send_error(404, "Unknown paper in this snapshot")
+                return
+            detail = json.loads(row[1])["detail"]
+        except (OSError, sqlite3.Error, ValueError, TypeError, KeyError):
+            self.send_error(503, "Paper detail unavailable")
+            return
+        self.json_response({"revision": revision, "detail": detail}, cache_control="private, max-age=3600")
 
     def reviews(self):
         params = parse_qs(urlsplit(self.path).query)
-        if not {"year", "revision", "paper_id"} <= set(params) <= {"year", "revision", "paper_id", "conference"} or any(len(v) != 1 for v in params.values()):
+        if not {"year", "revision", "paper_id"} <= set(params) <= {"year", "revision", "paper_id", "conference", "refresh"} or any(len(v) != 1 for v in params.values()) or params.get("refresh", ["0"])[0] not in ("0", "1"):
             self.send_error(400, "Invalid review request")
             return
         year, revision, paper_id = (params[k][0] for k in ["year", "revision", "paper_id"])
@@ -127,26 +233,47 @@ class DashboardHandler(SimpleHTTPRequestHandler):
         try:
             with closing(sqlite3.connect(database_path.as_uri() + "?mode=ro", uri=True)) as database:
                 exists = database.execute("SELECT 1 FROM papers WHERE id = ?", (paper_id,)).fetchone()
-        except sqlite3.Error:
+            if exists and venue in REVIEW_VENUES:
+                # A retained search revision can include papers removed from the current edition.
+                index = Path(self.directory) / venue / year / "_reader.sqlite3"
+                with closing(sqlite3.connect(index.as_uri() + "?mode=ro", uri=True)) as database:
+                    current_paper = database.execute("""
+                        SELECT json_extract(payload, '$.paper.program_type'), json_extract(payload, '$.paper.status')
+                        FROM papers WHERE id = ?
+                    """, (paper_id,)).fetchone()
+                exists = current_paper is not None
+        except (OSError, sqlite3.Error):
             self.json_response({"status": "unavailable", "paper_id": paper_id, "reviews": [],
                                 "message": "论文索引暂时不可用，请稍后重试。"}, 503)
             return
         if not exists:
             self.send_error(404, "Unknown paper in this year")
             return
-        if venue != "iclr" or year == "2025":
+        forum_id = paper_id
+        if venue in REVIEW_VENUES and not valid_forum(paper_id):
+            forum_id = verified_links(venue, year).get(paper_id, {}).get("forum_id", paper_id)
+        if venue not in REVIEW_VENUES or (venue != "iclr" and not valid_forum(forum_id)):
             self.json_response({"status": "empty", "paper_id": paper_id, "reviews": [],
                                 "message": "该本地来源尚未提供公开审稿正文，请通过论文原始页面核实。"})
             return
+        options = {}
+        if (venue, year) == ("neurips", "2026"):
+            track, status = current_paper
+            options["allow_neurips_archive"] = (
+                paper_review_track(venue, int(year), {"program_type": track, "status": status}) == "Conference"
+            )
         try:
-            result, status = retrieve(int(year), paper_id)
+            result, status = retrieve(int(year), forum_id, venue=venue, refresh=params.get("refresh") == ["1"],
+                                      revalidate=True, **options)
+            if forum_id != paper_id:
+                result = {**result, "forum_id": forum_id, "paper_id": paper_id}
         except (sqlite3.Error, OSError):
             result, status = {"status": "unavailable", "reviews": [], "message": "本地评价缓存暂时不可用，请稍后重试。"}, 503
         except (ValueError, KeyError, TypeError):
             result, status = {"status": "unavailable", "reviews": [], "message": "OpenReview 返回的数据暂时无法解析。"}, 502
         self.json_response(result, status)
 
-    def json_response(self, value, status=200):
+    def json_response(self, value, status=200, *, cache_control="no-store"):
         body = json.dumps(value, ensure_ascii=False, separators=(",", ":")).encode()
         use_gzip = self.accepts_gzip() and len(body) > 1024
         if use_gzip:
@@ -154,7 +281,7 @@ class DashboardHandler(SimpleHTTPRequestHandler):
         self.send_response(status)
         self.send_header("Content-Type", "application/json; charset=utf-8")
         self.send_header("Content-Length", str(len(body)))
-        self.send_header("Cache-Control", "no-store")
+        self.send_header("Cache-Control", cache_control)
         self.send_header("Vary", "Accept-Encoding")
         if use_gzip:
             self.send_header("Content-Encoding", "gzip")
@@ -164,15 +291,16 @@ class DashboardHandler(SimpleHTTPRequestHandler):
     def search(self):
         params = parse_qs(urlsplit(self.path).query, keep_blank_values=True)
         required = {"conference", "year", "revision", "q"}
-        valid = required <= set(params) <= required | {"keywords", "keyword_scope", "authors", "topics"} and all(len(v) == 1 for v in params.values())
+        valid = required <= set(params) <= required | {"keywords", "exclude", "keyword_scope", "authors", "topics", "topic_mode", "subtopics"} and all(len(v) == 1 for v in params.values())
         values = {k: v[0] for k, v in params.items()}
         scope = values.get("keyword_scope", "both")
-        if not valid or scope not in {"all", "both", "keywords", "title", "abstract"} or not valid_dataset(values["conference"], values["year"]) or not re.fullmatch(r"[a-f0-9]{64}", values["revision"]) or any(len(values.get(key, "")) > 500 for key in ["q", "keywords", "authors"]):
+        topic_mode = values.get("topic_mode", "all")
+        if not valid or scope not in {"all", "both", "keywords", "title", "abstract"} or not valid_dataset(values["conference"], values["year"]) or not re.fullmatch(r"[a-f0-9]{64}", values["revision"]) or any(len(values.get(key, "")) > 500 for key in ["q", "keywords", "exclude", "authors"]):
             self.send_error(400, "Invalid search")
             return
         try:
             topics = json.loads(values.get("topics", "[]"))
-            if not isinstance(topics, list) or len(topics) > 12 or any(not isinstance(topic, str) or not topic_key(topic) or len(topic) > 200 for topic in topics):
+            if values.get("subtopics", "0") not in {"0", "1"} or topic_mode not in {"all", "any"} or not isinstance(topics, list) or len(topics) > 12 or any(not isinstance(topic, str) or not topic_key(topic) or len(topic) > 200 for topic in topics):
                 raise ValueError("Invalid topics")
             topics = {topic_key(topic) for topic in topics}
         except (ValueError, TypeError):
@@ -184,31 +312,71 @@ class DashboardHandler(SimpleHTTPRequestHandler):
             return
         keyword_query = values.get("keywords", "").strip()
         terms = list(dict.fromkeys(keyword_search_text(keyword_query).split()))
+        parent, extra_terms = expand_parent(keyword_query) if values.get("subtopics") == "1" else (None, [])
+        excluded_terms = list(dict.fromkeys(keyword_search_text(values.get("exclude", "")).split()))
         author_query = values.get("authors", "").strip()
         author_terms = list(dict.fromkeys(keyword_search_text(author_query).split()))
+        query = values["q"].strip().lower()
         try:
             with closing(sqlite3.connect(path.as_uri() + "?mode=ro", uri=True)) as database:
+                database.execute("BEGIN")
                 if author_query and not database.execute("SELECT 1 FROM authors LIMIT 1").fetchone():
                     self.json_response({"status": "unavailable", "reason": "missing_public_authors",
                                         "message": "当前快照未提供正式公开作者信息，无法按作者搜索。" + ("ICLR 2027 审稿期间采用双盲，作者身份在审稿结束后公开。" if values["conference"] == "iclr" and values["year"] == "2027" else "")}, 422)
                     return
                 columns = {"all": ["keyword_search", "title_search", "abstract_search"], "both": ["keyword_search", "title_search"], "keywords": ["keyword_search"], "title": ["title_search"], "abstract": ["abstract_search"]}[scope]
-                clause = " AND (" + " OR ".join(f"instr({column}, ?) > 0" for column in columns) + ")"
-                sql = "SELECT id FROM papers WHERE instr(search, ?) > 0" + clause * len(terms)
-                arguments = (values["q"].strip().lower(), *(term for term in terms for _ in columns))
+                if "abstract_search" in columns and (terms or excluded_terms):
+                    if not database.execute("SELECT 1 FROM pragma_table_info('papers') WHERE name='abstract_search'").fetchone():
+                        # Early ICLR indexes stored the title on line one and the abstract after it.
+                        database.create_function("legacy_abstract", 1,
+                                                 lambda text: keyword_search_text(text.partition("\n")[2]), deterministic=True)
+                        columns = ["legacy_abstract(search)" if c == "abstract_search" else c for c in columns]
+                match_term = "(" + " OR ".join(f"instr({column}, ?) > 0" for column in columns) + ")"
+                # Fetch the scoped fields only for an explicitly expanded parent.
+                fields = ", " + ", ".join(columns) if parent else ""
+                required_terms = extra_terms if parent else terms
+                condition = "instr(search, ?) > 0" if query else "search IS NOT NULL"
+                sql = f"SELECT id{fields} FROM papers WHERE {condition}" + (" AND " + match_term) * len(required_terms)
+                arguments = ((query,) if query else ()) + tuple(term for term in required_terms for _ in columns)
+                if excluded_terms:
+                    sql += " AND NOT (" + " AND ".join([match_term] * len(excluded_terms)) + ")"
+                    arguments += tuple(term for term in excluded_terms for _ in columns)
                 if author_terms:
                     sql += " AND EXISTS (SELECT 1 FROM authors WHERE authors.paper_id = papers.id" + " AND instr(authors.search, ?) > 0" * len(author_terms) + ")"
                     arguments += tuple(author_terms)
-                ids = [] if (keyword_query and not terms) or (author_query and not author_terms) else [row[0] for row in database.execute(sql, arguments)]
+                ids, matches = [], {}
+                if not ((keyword_query and not terms) or (author_query and not author_terms)):
+                    alternatives = expansion_candidates(parent) if parent else ()
+                    for paper_id, *fields in search_rows(database, sql, arguments, (query, *required_terms), alternatives=alternatives):
+                        if parent and not matches_parent(parent, fields):
+                            direction = matched_direction(parent, fields)
+                            if not direction:
+                                continue
+                            matches[paper_id] = direction
+                        ids.append(paper_id)
             if topics:
                 index = topic_index(path)
-                ids = [paper_id for paper_id in ids if index.matches(paper_id, topics)]
-        except sqlite3.Error:
+                ids = [paper_id for paper_id in ids if index.matches(paper_id, topics, topic_mode)]
+        except (sqlite3.Error, OSError, json.JSONDecodeError):
             self.send_error(503, "Search unavailable")
             return
-        self.json_response({"revision": values["revision"], "ids": ids})
+        response = {"revision": values["revision"], "ids": ids}
+        if parent:
+            response["matches"] = {key: matches[key] for key in ids if key in matches}
+        self.json_response(response)
 
     def send_head(self):
+        parts = urlsplit(self.path)
+        edition = re.fullmatch(r"/([a-z0-9-]+)/(\d{4})/?", parts.path)
+        query = parse_qs(parts.query, keep_blank_values=True)
+        if edition and "paper" in query and valid_dataset(*edition.groups()):
+            ids = query["paper"]
+            if len(ids) != 1 or not re.fullmatch(r"[a-zA-Z0-9_-]{1,100}", ids[0]):
+                self.send_error(400, "Invalid paper ID")
+                return None
+            root = Path(self.directory)
+            if (root.joinpath(*edition.groups()) / "_reader.sqlite3").is_file() and (root / "_paper-reader.html").is_file():
+                return self.single_paper(*edition.groups(), ids[0])
         path = Path(self.translate_path(self.path))
         if any(part.startswith("_") for part in path.relative_to(self.directory).parts) or path.suffix == ".sqlite3":
             self.send_error(404, "Not found")
@@ -222,27 +390,113 @@ class DashboardHandler(SimpleHTTPRequestHandler):
                 self.end_headers()
                 return None
             path = path / "index.html"
-        if not path.is_file():
+        try:
+            source_stat = path.stat()
+        except FileNotFoundError:
             self.send_error(404, "Not found")
             return None
-        use_gzip = self.accepts_gzip() and path.with_name(path.name + ".gz").is_file()
-        content = path.with_name(path.name + ".gz") if use_gzip else path
-        stat = content.stat()
-        etag = f'"{stat.st_mtime_ns:x}-{stat.st_size:x}"'
+        if not S_ISREG(source_stat.st_mode):
+            self.send_error(404, "Not found")
+            return None
+        for encoding in self.accepted_encodings():
+            variant = path.with_name(path.name + (".gz" if encoding == "gzip" else ".br"))
+            try:
+                stream = variant.open("rb")
+            except (FileNotFoundError, IsADirectoryError):
+                continue
+            stat = os.fstat(stream.fileno())
+            if stat.st_mtime_ns >= source_stat.st_mtime_ns:
+                coding = encoding
+                break
+            stream.close()
+        else:
+            try:
+                stream = path.open("rb")
+            except (FileNotFoundError, IsADirectoryError):
+                self.send_error(404, "Not found")
+                return None
+            # A build can replace the file between path lookup and open.
+            source_stat = stat = os.fstat(stream.fileno())
+            coding = "identity"
+        etag = f'"{stat.st_mtime_ns:x}-{stat.st_size:x}-{coding}"'
         immutable = re.search(r"[a-f0-9]{64}", str(path.relative_to(self.directory))) is not None
         self.send_response(304 if self.headers.get("If-None-Match") == etag else 200)
         self.send_header("ETag", etag)
         self.send_header("Vary", "Accept-Encoding")
         self.send_header("Cache-Control", "public, max-age=31536000, immutable" if immutable else "no-cache")
+        if edition and path.name == "index.html" and valid_dataset(*edition.groups()):
+            version = (source_stat.st_ino, source_stat.st_mtime_ns, source_stat.st_size)
+            try:
+                snapshot = dashboard_snapshot_name(path, version)
+            except OSError:
+                snapshot = ""
+            if snapshot:
+                venue, year = edition.groups()
+                self.send_header("Link", f"</{venue}/{year}/{snapshot}>; rel=preload; as=fetch; crossorigin=anonymous")
         if self.headers.get("If-None-Match") == etag:
+            stream.close()
             self.end_headers()
             return None
         self.send_header("Content-Type", self.guess_type(str(path)))
         self.send_header("Content-Length", str(stat.st_size))
-        if use_gzip:
+        if coding != "identity":
+            self.send_header("Content-Encoding", coding)
+        self.end_headers()
+        return stream
+
+    def single_paper(self, venue, year, paper_id):
+        root = Path(self.directory)
+        index = root / venue / year / "_reader.sqlite3"
+        try:
+            with closing(sqlite3.connect(index.as_uri() + "?mode=ro", uri=True)) as db:
+                row = db.execute("SELECT payload FROM papers WHERE id = ?", (paper_id,)).fetchone()
+                if row is not None:
+                    metadata = json.loads(db.execute("SELECT metadata FROM edition").fetchone()[0])
+            if row is None:
+                source_year, source_id = year, paper_id
+                visited = {(source_year, source_id)}
+                while alias := publication_exclusions(venue, source_year).get(source_id):
+                    canonical = alias.get("canonical_id") or ""
+                    canonical_year = str(alias.get("canonical_year", source_year))
+                    key = canonical_year, canonical
+                    if (key in visited or not valid_dataset(venue, canonical_year)
+                            or not re.fullmatch(r"[A-Za-z0-9_-]{1,100}", canonical)):
+                        break
+                    visited.add(key)
+                    destination = root / venue / canonical_year / "_reader.sqlite3"
+                    if destination.is_file():
+                        with closing(sqlite3.connect(destination.as_uri() + "?mode=ro", uri=True)) as db:
+                            exists = db.execute("SELECT 1 FROM papers WHERE id = ?", (canonical,)).fetchone()
+                        if exists:
+                            self.send_response(301)
+                            self.send_header("Location", f"/{venue}/{canonical_year}/?paper={canonical}")
+                            self.send_header("Content-Length", "0")
+                            self.end_headers()
+                            return None
+                    source_year, source_id = key
+                self.send_error(404, "Unknown paper in this edition")
+                return None
+            record = json.loads(row[0])
+            template = (root / "_paper-reader.html").read_text()
+        except (OSError, sqlite3.Error, ValueError):
+            self.send_error(503, "Paper reader temporarily unavailable")
+            return None
+        # Replace only placeholders from the template. Titles and imported data can contain markup.
+        payload = json.dumps({**record, "metadata": metadata}, ensure_ascii=False, separators=(",", ":")).replace("<", "\\u003c")
+        fields = {"__TITLE__": html.escape(record["paper"]["title"]), "__PAPER__": payload}
+        body = re.sub(r"__TITLE__|__PAPER__", lambda match: fields[match[0]], template).encode()
+        compressed = self.accepts_gzip()
+        if compressed:
+            body = gzip.compress(body, compresslevel=3)
+        self.send_response(200)
+        self.send_header("Content-Type", "text/html; charset=utf-8")
+        self.send_header("Content-Length", str(len(body)))
+        self.send_header("Cache-Control", "no-cache")
+        self.send_header("Vary", "Accept-Encoding")
+        if compressed:
             self.send_header("Content-Encoding", "gzip")
         self.end_headers()
-        return content.open("rb")
+        return io.BytesIO(body)
 
 
 def main():

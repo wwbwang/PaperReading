@@ -1,3 +1,4 @@
+import hashlib
 import json
 import tempfile
 import unittest
@@ -5,11 +6,299 @@ from pathlib import Path
 from unittest.mock import patch
 
 from scripts.paper_venues import VENUES, YEARS, not_held, valid_dataset
-from scripts.sync_library import crossref_paper, cvf, journal, matches_container, sync_one, mirror, siggraph_program
-from scripts.build_library import decision_counts, snapshot, write_json
+from scripts.sync_library import (
+    Cache, backfill_keywords, base, crossref_paper, cvf, fill_springer_keywords, journal,
+    matches_container, merge_program_papers, mirror, official_list, siggraph_program, springer_keywords, sync_one,
+)
+from scripts.build_library import conference_count_display, decision_counts, snapshot, write_json
 
 
 class LibraryTests(unittest.TestCase):
+    def test_bmvc_proceedings_reads_authors_after_the_title_link(self):
+        index = b'''<tr><td><strong>12</strong><br />
+            Example title<br /></td><td><strong><a href="/proceedings/12/">Example title</a></strong><br />
+            First Author (University); Second Author (Institute)<br />
+            <a href="https://example.org/12/paper.pdf">PDF</a></td></tr>'''
+        with tempfile.TemporaryDirectory() as directory, \
+                patch.object(Cache, "get", side_effect=[index, b"<h3>Abstract</h3><p>Example abstract.</p>"]):
+            paper, = official_list(Cache(Path(directory)), "bmvc", 2025)
+        self.assertEqual(paper["authors"], ["First Author", "Second Author"])
+
+    def test_offline_sync_applies_title_corrections_without_other_supplements(self):
+        venue, year, forum = "iclr", 2025, "Abcdef1234"
+        url = f"https://openreview.net/forum?id={forum}"
+        pdf = "https://proceedings.iclr.cc/paper_files/paper/2025/file/example-Paper-Conference.pdf"
+        paper = base(venue, year, forum, "Submission title", url)
+        paper.update(status="Poster", ratings=[6], rating_mean=6)
+        raw = (json.dumps(paper) + "\n").encode()
+        with tempfile.TemporaryDirectory() as folder, patch("scripts.sync_library.DATA", Path(folder)), \
+                patch("scripts.sync_library.verified_links", return_value={}):
+            directory = Path(folder) / venue / str(year)
+            directory.mkdir(parents=True)
+            source = directory / "papers.jsonl"
+            source.write_bytes(raw)
+            (directory / "manifest.json").write_text(json.dumps({
+                "status": "available", "paper_count": 1, "sha256": hashlib.sha256(raw).hexdigest(),
+            }))
+            (directory / "program-titles.jsonl").write_text(json.dumps({
+                "id": forum, "title": "Published title", "aliases": ["Submission title"], "program_url": url, "pdf_url": pdf,
+            }) + "\n")
+            sync_one(venue, year, {})
+            actual = source.read_bytes()
+            sync_one(venue, year, {})
+            self.assertEqual(source.read_bytes(), actual)
+        self.assertEqual(json.loads(actual), {**paper, "title": "Published title", "title_aliases": ["Submission title"], "pdf_url": pdf})
+
+    def test_accv_official_program_keeps_presentation_status_after_sync(self):
+        oral = '''<li class="paper" data-presentation-id="O1-1"><a href="https://openreview.net/forum?id=OralForum1">Oral paper</a>
+            <div class="paper-authors">Rafał Scherer; Second Author</div></li>'''
+        poster = '''<li class="paper" data-presentation-id="P1-1"><a href="https://openreview.net/forum?id=PosterFor1">Poster paper</a></li>'''
+        legacy = '''<li class="paper"><a href="https://openreview.net/forum?id=LegacyFor1">Legacy paper</a></li>'''
+        # An oral repeats in the poster session with its original oral identifier.
+        schedule = (oral + poster + oral + legacy).encode()
+        roster = b'''<table><tr><th>PAPER ID</th><th>PAPER TITLE</th><th>AUTHORS</th></tr>
+            <tr><td>1</td><td>Earlier oral title</td><td>Rafal Scherer, Second Author</td></tr>
+            <tr><td>2</td><td>Poster paper</td><td>Third Author</td></tr>
+            <tr><td>3</td><td>Legacy paper</td><td>Fourth Author</td></tr>
+            <tr><td>4</td><td>Unscheduled paper</td><td>Fifth Author</td></tr></table>'''
+        rescheduled = (oral + poster + '''<li class="paper" data-presentation-id="P1-2">
+            <a href="https://openreview.net/forum?id=NewestFor1">Unscheduled paper</a></li>''').encode()
+        conflicting = roster.replace(b"Rafal Scherer", b"Another Author")
+        with tempfile.TemporaryDirectory() as temporary, patch("scripts.sync_library.DATA", Path(temporary)), \
+                patch("scripts.sync_library.Cache.get",
+                      side_effect=[schedule, roster, rescheduled, roster, schedule, b"<table></table>",
+                                   rescheduled, conflicting]) as get:
+            folder = Path(temporary) / "accv/2026"
+            folder.mkdir(parents=True)
+            (folder / "program-titles.jsonl").write_text(json.dumps({
+                "id": "OralForum1", "title": "Oral paper", "aliases": ["Earlier oral title"],
+                "program_url": "https://openreview.net/forum?id=OralForum1",
+            }) + "\n")
+            sync_one("accv", 2026, {"paths": []}, refresh=True)
+            raw = (folder / "papers.jsonl").read_bytes()
+            self.assertTrue(json.loads((folder / "manifest.json").read_text())["official_coverage_verified"])
+            self.assertEqual([call.args[0] for call in get.call_args_list], [
+                "https://accv2026.org/conference-program/", "https://accv2026.org/accepted-papers/",
+            ])
+            sync_one("accv", 2026, {"paths": []}, refresh=True)
+            updated = (folder / "papers.jsonl").read_bytes()
+            rescheduled_papers = {p["id"]: p for p in map(json.loads, updated.splitlines())}
+            self.assertEqual(set(rescheduled_papers), {p["id"] for p in map(json.loads, raw.splitlines())})
+            self.assertEqual(rescheduled_papers["accv-2026-accepted-4"]["status"], "Poster")
+            self.assertEqual(rescheduled_papers["LegacyFor1"]["status"], "Accepted")
+            self.assertEqual(rescheduled_papers["LegacyFor1"]["pdf_url"], "https://openreview.net/pdf?id=LegacyFor1")
+            sync_one("accv", 2026, {"paths": []}, refresh=True)
+            self.assertEqual((folder / "papers.jsonl").read_bytes(), updated)
+            self.assertTrue((folder / "refresh-error.json").is_file())
+            sync_one("accv", 2026, {"paths": []}, refresh=True)
+            self.assertEqual((folder / "papers.jsonl").read_bytes(), updated)
+            self.assertIn("Conflicting ACCV author lists", (folder / "refresh-error.json").read_text())
+            papers = {p["id"]: p for p in map(json.loads, raw.splitlines())}
+        self.assertEqual({key: row["status"] for key, row in papers.items()},
+                         {"OralForum1": "Oral", "PosterFor1": "Poster", "LegacyFor1": "Accepted",
+                          "accv-2026-accepted-4": "Accepted"})
+        self.assertEqual(papers["OralForum1"]["authors"], ["Rafał Scherer", "Second Author"])
+        self.assertEqual(papers["PosterFor1"]["authors"], ["Third Author"])
+        self.assertEqual(papers["accv-2026-accepted-4"]["pdf_url"], "")
+
+    def test_catalog_resolves_existing_iclr_edition_without_reporting_zero(self):
+        from scripts import sync_library
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            library = root / "library"
+            nested = library / "iclr/2027"
+            nested.mkdir(parents=True)
+            (nested / "manifest.json").write_text('{"status":"existing","local_path":"iclr2027","paper_count":0}')
+            native = root / "iclr2027"
+            native.mkdir()
+            (native / "manifest.json").write_text(json.dumps({
+                "paper_count": 12, "papers_without_abstract": 2, "papers_without_ratings": 3,
+                "provenance": {"source": "papercopilot"},
+            }))
+            with patch.object(sync_library, "ROOT", root), patch.object(sync_library, "DATA", library):
+                sync_library.write_catalog()
+            entry = json.loads((library / "catalog.json").read_text())["datasets"][0]
+            self.assertEqual((entry["paper_count"], entry["abstract_count"], entry["scored_count"]), (12, 10, 9))
+            self.assertIsNone(entry["author_count"])
+            reference = json.loads((nested / "manifest.json").read_text())
+            self.assertEqual(reference["paper_count"], 12)
+            self.assertIsNone(reference["keyword_count"])
+            self.assertEqual(entry["manifest_sha256"], hashlib.sha256((nested / "manifest.json").read_bytes()).hexdigest())
+            raw = json.dumps([{"id": "main", "author": "A", "keywords": "vision"},
+                              {"id": "workshop", "author": "B", "keywords": "other"}]).encode()
+            (native / "raw").mkdir()
+            (native / "raw/papercopilot.json").write_bytes(raw)
+            (native / "papers.jsonl").write_text('{"id":"main"}\n')
+            manifest = json.loads((native / "manifest.json").read_text())
+            manifest.update(paper_count=1, papers_without_abstract=0, papers_without_ratings=0)
+            manifest["provenance"]["sha256"] = hashlib.sha256(raw).hexdigest()
+            (native / "manifest.json").write_text(json.dumps(manifest))
+            with patch.object(sync_library, "ROOT", root), patch.object(sync_library, "DATA", library):
+                sync_library.sync_one("iclr", 2027, {})
+                sync_library.write_catalog()
+            entry = json.loads((library / "catalog.json").read_text())["datasets"][0]
+            self.assertEqual((entry["author_count"], entry["keyword_count"]), (1, 1))
+            reference = json.loads((nested / "manifest.json").read_text())
+            for key in ("paper_count", "abstract_count", "scored_count", "author_count", "keyword_count", "source_manifest"):
+                self.assertEqual(reference[key], entry[key])
+
+    def test_official_program_merge_distinguishes_same_title_papers_by_doi(self):
+        original = {"id": "original", "title": "Shared title", "doi": "10.1/one"}
+        papers = [original.copy()]
+        additions = [
+            {**original, "id": "separate", "doi": "10.1/two"},
+            {**original, "id": "republished", "title": "Alternate spelling"},
+            {**original, "id": "ambiguous", "doi": ""},
+        ]
+        with tempfile.TemporaryDirectory() as folder, patch("scripts.sync_library.DATA", Path(folder)):
+            path = Path(folder) / "presentations/icassp-2026-papers.jsonl"
+            path.parent.mkdir()
+            path.write_text("\n".join(json.dumps(dict(p, venue="icassp", year=2026)) for p in additions))
+            self.assertEqual(merge_program_papers("icassp", 2026, papers), 1)
+            self.assertEqual(merge_program_papers("icassp", 2026, papers), 0)
+        self.assertEqual([p["id"] for p in papers], ["original", "separate"])
+
+    def test_icassp_program_only_poster_keeps_id_and_is_excluded_from_decisions(self):
+        poster = {"id": "icassp-2026-program-14249", "title": "Program poster",
+                  "status": "Poster", "program_type": "海报 · 仅见于官方日程"}
+        published = {**poster, "id": "published", "doi": "10.1/published"}
+        papers = [poster.copy(), published.copy()]
+        with tempfile.TemporaryDirectory() as folder:
+            path = Path(folder) / "program.jsonl"
+            path.write_text("\n".join(json.dumps(dict(p, venue="icassp", year=2026, status="Poster (program only)"))
+                                      for p in papers))
+            self.assertEqual(merge_program_papers("icassp", 2026, papers, path), 1)
+            self.assertEqual(merge_program_papers("icassp", 2026, papers, path), 0)
+        self.assertEqual(papers, [{**poster, "status": "Poster (program only)"}, published])
+        self.assertEqual(decision_counts(papers)["acceptedPaperCount"], 1)
+
+    def test_program_abstract_source_applies_only_to_its_existing_record(self):
+        url = "https://cvpr.thecvf.com/virtual/2026/poster/36715"
+        scheduled = {"id": "scheduled", "title": "Scheduled", "paper_url": url, "abstract": "Same abstract"}
+        published = {**scheduled, "id": "published", "title": "Published", "paper_url": "https://openaccess.thecvf.com/paper"}
+        papers = [scheduled.copy(), published.copy()]
+        provenance = {"abstract_source": "CVPR 官方展示页摘要", "abstract_url": url}
+        with tempfile.TemporaryDirectory() as folder:
+            path = Path(folder) / "program.jsonl"
+            path.write_text("\n".join(json.dumps({**p, **provenance, "venue": "cvpr", "year": 2026})
+                                      for p in papers))
+            self.assertEqual(merge_program_papers("cvpr", 2026, papers, path), 1)
+            self.assertEqual(merge_program_papers("cvpr", 2026, papers, path), 0)
+        self.assertEqual(papers, [{**scheduled, **provenance}, published])
+
+    def test_wacv_old_roster_entry_keeps_abstract_and_leaves_current_acceptances(self):
+        poster = {"id": "poster", "title": "Earlier poster", "status": "Poster", "abstract": "Cached abstract",
+                  "source": "WACV 2027 官方录用名单", "program_url": "https://wacv.thecvf.com/virtual/2027/poster/123"}
+        published = {**poster, "id": "published", "source": "CVF 官方公开论文集", "status": "Published"}
+        papers = [poster.copy(), published.copy()]
+        with tempfile.TemporaryDirectory() as folder:
+            path = Path(folder) / "program.jsonl"
+            path.write_text("\n".join(json.dumps(dict(p, venue="wacv", year=2027, status="Unknown", abstract="",
+                                                      unavailable_paper_url=p["program_url"])) for p in papers))
+            self.assertEqual(merge_program_papers("wacv", 2027, papers, path), 1)
+            self.assertEqual(merge_program_papers("wacv", 2027, papers, path), 0)
+        self.assertEqual(papers, [{**poster, "status": "Unknown", "unavailable_paper_url": poster["program_url"]}, published])
+        self.assertEqual(decision_counts(papers)["acceptedPaperCount"], 1)
+
+    def test_wacv_relisted_poster_restores_the_verified_event_link(self):
+        url = "https://wacv.thecvf.com/virtual/2027/poster/123"
+        previous = {**base("wacv", 2027, "stable-id", "Earlier poster", url), "status": "Unknown",
+                    "source": "WACV 2027 官方录用名单", "program_url": url,
+                    "unavailable_paper_url": url, "abstract": "Cached abstract",
+                    "program_type": "曾列于官方录取名单 · 原论文页已下线"}
+        papers = [previous.copy()]
+        current = {k: v for k, v in previous.items() if k not in {"unavailable_paper_url", "program_type"}}
+        current.update(status="Poster", abstract="")
+        with tempfile.TemporaryDirectory() as folder:
+            path = Path(folder) / "program.jsonl"
+            path.write_text(json.dumps({**current, "program_url": url + "4"}) + "\n")
+            self.assertEqual(merge_program_papers("wacv", 2027, papers, path), 1)
+            self.assertEqual(papers[0]["status"], "Unknown")
+            self.assertEqual(papers[0]["unavailable_paper_url"], url)
+            papers[0]["program_url"] = url
+            path.write_text(json.dumps(current) + "\n")
+            self.assertEqual(merge_program_papers("wacv", 2027, papers, path), 1)
+            self.assertEqual(merge_program_papers("wacv", 2027, papers, path), 0)
+        self.assertEqual(papers, [{**current, "abstract": previous["abstract"]}])
+
+    def test_ijcv_keywords_use_the_visible_list_and_require_exact_doi(self):
+        doi = "10.1007/s11263-026-02801-7"
+        page = (f'<meta name="citation_doi" content="{doi}"/>'
+                '<script type="application/ld+json">{"keywords":["Vision","Computer Imaging"]}</script>'
+                '<h3 class="c-article__sub-heading">Keywords</h3>'
+                '<ul class="c-article-subject-list"><li><a>Image &amp; Video</a></li>'
+                '<li><span>Diffusion Models</span></li></ul>')
+        self.assertEqual(springer_keywords(page, doi), "Image & Video;Diffusion Models")
+        self.assertEqual(springer_keywords(page, "10.1007/s11263-026-02789-0"), "")
+        self.assertEqual(springer_keywords(page.split("<h3")[0], doi), "")
+
+    def test_eccv_keyword_chapter_match_normalizes_spacing_and_requires_unique_title(self):
+        book = "https://link.springer.com/book/10.1007/978-3-032-36984-0"
+        doi = "10.1007/978-3-032-36984-0_12"
+        chapter = "https://link.springer.com/chapter/" + doi
+        title = "Image &amp;#xa0; Restoration"
+        paper = {"title": title, "authors": ["Test Writer"], "keywords": ""}
+
+        class Cache:
+            pages = {
+                book: f'<a href="/chapter/{doi}">ImageRestoration</a>',
+                chapter: (f'<meta name="citation_doi" content="{doi}">'
+                          '<meta name="citation_title" content="Image Restoration">'
+                          '<meta name="citation_author" content="Writer, Test">'
+                          '<h3>Keywords</h3><ul class="c-article-subject-list"><li>Denoising</li></ul>'),
+            }
+
+            def get(self, url):
+                return self.pages[url].encode()
+
+        cache = Cache()
+        normal = dict(paper)
+        self.assertEqual(fill_springer_keywords(cache, [normal], "eccv", 2026), 1)
+        self.assertEqual((normal["keywords"], normal["keywords_source"]), ("Denoising", chapter))
+        self.assertEqual(fill_springer_keywords(cache, [{**paper, "authors": ["Different Writer"]}], "eccv", 2026), 0)
+        abstract = ("We evaluate the same restoration pipeline under four degradation settings. "
+                    "Each experiment uses controlled noise and compression across image datasets. "
+                    "The results are reported across multiple baselines using reconstruction error. "
+                    "Ablations vary the amount of training data and the order of model components. "
+                    "The pipeline improves recovery for high-frequency details while retaining stable performance. "
+                    "We use the same datasets for all variants.")
+        cache.pages[chapter] += '<meta name="citation_author" content="Reader, Example">'
+        cache.pages[chapter] += f'<div id="Abs1-content"><p>{abstract}</p></div>'
+        variant = {**paper, "authors": ["Test R Writer", "Example Reader"], "abstract": abstract}
+        self.assertEqual(fill_springer_keywords(cache, [{**variant, "abstract": "Unrelated work" * 40}], "eccv", 2026), 0)
+        self.assertEqual(fill_springer_keywords(cache, [{**variant, "authors": ["Test R Writer", "Another Person"]}], "eccv", 2026), 0)
+        self.assertEqual(fill_springer_keywords(cache, [variant], "eccv", 2026), 1)
+        cache.pages[book] += '<a href="/chapter/10.1007/978-3-032-36984-0_13">Image Restoration</a>'
+        self.assertEqual(fill_springer_keywords(cache, [paper], "eccv", 2026), 0)
+
+    def test_keyword_backfill_accepts_older_manifest_and_preserves_other_fields(self):
+        with tempfile.TemporaryDirectory() as folder:
+            dataset = Path(folder) / "ijcv/2025"
+            dataset.mkdir(parents=True)
+            paper = {"id": "a", "title": "Example", "abstract": "Summary", "keywords": ""}
+            old = json.dumps(paper).encode() + b"\n"
+            (dataset / "papers.jsonl").write_bytes(old)
+            (dataset / "manifest.json").write_text(json.dumps(
+                {"sha256": hashlib.sha256(old).hexdigest(), "keyword_count": 0, "sources": []}))
+
+            def fill(cache, papers, venue, year):
+                url = "https://link.springer.com/article/10.1007/s11263-025-02489-1"
+                cache.sources.append({"url": url})
+                cache.attempted_sources.append(url)
+                papers[0].update(keywords="Example Topic", keywords_source=url)
+                return 1
+
+            with patch("scripts.sync_library.DATA", Path(folder)), patch("scripts.sync_library.fill_springer_keywords", side_effect=fill):
+                backfill_keywords("ijcv", 2025)
+            result = (dataset / "papers.jsonl").read_bytes()
+            updated = json.loads(result)
+            self.assertEqual({field: updated[field] for field in paper if field != "keywords"},
+                             {field: paper[field] for field in paper if field != "keywords"})
+            self.assertEqual(updated["keywords"], "Example Topic")
+            manifest = json.loads((dataset / "manifest.json").read_text())
+            self.assertEqual(manifest["keyword_count"], 1)
+            self.assertEqual(manifest["sha256"], hashlib.sha256(result).hexdigest())
+
     def test_siggraph_mirror_does_not_mix_posters_or_invited_tog_presentations(self):
         class Cache:
             def get(self, url):
@@ -65,6 +354,48 @@ class LibraryTests(unittest.TestCase):
                 self.assertEqual(papers[0]["status"], expected)
                 self.assertEqual(decision_counts(papers)["acceptedPaperCount"], int(expected == "Published"))
 
+    def test_local_cvf_audit_repairs_pdf_and_requires_exact_publication_coverage(self):
+        from scripts.sync_library import base
+
+        url = "https://openaccess.thecvf.com/WACV2025?day=all"
+        page = "/content/WACV2025/html/test.html"
+        pdf = "/content/WACV2025/papers/test.pdf"
+        entry = (f'<dt class="ptitle"><a href="{page}">Title</a></dt>'
+                 '<dd><input name="query_author" value="Public  Author"></dd>'
+                 f'<dd><a href="{pdf}">pdf</a></dd>')
+        paper = base("wacv", 2025, "mirror-id", "Title", "https://openaccess.thecvf.com" + page)
+        paper["abstract"] = "Saved abstract"
+        extra = dict(base("wacv", 2025, "mirror-only", "Extra", "https://example.org/extra"), status="Mirror only")
+        raw = b"".join(json.dumps(row).encode() + b"\n" for row in (paper, extra))
+        with tempfile.TemporaryDirectory() as temporary:
+            directory = Path(temporary)
+            folder = directory / "wacv/2025"
+            cached = folder / "raw" / hashlib.sha256(url.encode()).hexdigest()
+            cached.parent.mkdir(parents=True)
+            manifest_path = folder / "manifest.json"
+            manifest_path.write_text(json.dumps({"status": "available", "paper_count": 2,
+                                                 "sha256": hashlib.sha256(raw).hexdigest(),
+                                                 "source_label": "Paper Copilot 公开镜像"}))
+            papers_path = folder / "papers.jsonl"
+            papers_path.write_bytes(raw)
+            with patch("scripts.sync_library.DATA", directory), patch("scripts.sync_library.build_opener") as network:
+                for content, complete in [(entry, True), (entry + entry.replace("test.", "other."), False)]:
+                    payload = content.encode()
+                    cached.write_bytes(payload)
+                    source = {"url": url, "sha256": hashlib.sha256(payload).hexdigest()}
+                    cached.with_suffix(".json").write_text(json.dumps(source))
+                    sync_one("wacv", 2025, {})
+                    manifest = json.loads(manifest_path.read_text())
+                    self.assertEqual(manifest["official_coverage_verified"], complete)
+                    self.assertEqual(manifest["sources"], [source])
+                    self.assertEqual(manifest["sha256"], hashlib.sha256(papers_path.read_bytes()).hexdigest())
+                    result = {row["id"]: row for row in map(json.loads, papers_path.read_text().splitlines())}
+                    self.assertEqual(result["mirror-id"],
+                                     {**paper, "pdf_url": "https://openaccess.thecvf.com" + pdf,
+                                      "authors": ["Public Author"]})
+                    self.assertEqual(result["mirror-only"], extra)
+                network.assert_not_called()
+
     def test_failed_or_empty_refresh_keeps_the_last_usable_snapshot(self):
         for outcome in [TimeoutError("offline"), []]:
             with self.subTest(outcome=outcome), tempfile.TemporaryDirectory() as directory:
@@ -81,18 +412,62 @@ class LibraryTests(unittest.TestCase):
                 self.assertEqual((folder / "papers.jsonl").read_text(), "previous paper\n")
                 self.assertTrue((folder / "refresh-error.json").is_file())
 
+    def test_journal_refresh_keeps_sourced_abstract_for_same_doi_and_title(self):
+        def paper(number, title, abstract=""):
+            return crossref_paper({"DOI": f"10.1016/j.patcog.{number}", "title": [title],
+                                   "abstract": abstract, "published": {"date-parts": [[2026]]}}, "pr", 2026)
+
+        archived = paper(1, "A spatial–frequency method", "Cached abstract")
+        archived.update(abstract_source="OpenAlex", abstract_url="https://openalex.org/W1")
+        other = [paper(2, "Available abstract", "Earlier text"), paper(3, "Different work", "Unrelated text")]
+        fresh = [paper(1, "A spatial-frequency method"), paper(2, "Available abstract", "Fresh text"),
+                 paper(3, "Different article"), paper(4, "Newly indexed article")]
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            folder = root / "pr/2026"
+            folder.mkdir(parents=True)
+            path = folder / "papers.jsonl"
+            raw = "".join(json.dumps(row) + "\n" for row in [archived, *other]).encode()
+            path.write_bytes(raw)
+            (folder / "manifest.json").write_text(json.dumps({
+                "status": "available", "paper_count": 3, "sha256": hashlib.sha256(raw).hexdigest(),
+            }))
+            with patch("scripts.sync_library.DATA", root), patch("scripts.sync_library.journal", return_value=(fresh, {})):
+                sync_one("pr", 2026, {}, refresh=True)
+            results = {row["doi"]: row for row in map(json.loads, path.read_text().splitlines())}
+            retained = results[archived["doi"]]
+            for field in ("abstract", "abstract_source", "abstract_url"):
+                self.assertEqual(retained[field], archived[field])
+            self.assertEqual(results[other[0]["doi"]]["abstract"], "Fresh text")
+            self.assertEqual(results[other[1]["doi"]]["abstract"], "")
+            self.assertEqual(len(results), 4)
+
     def test_mirror_numeric_zero_survives_normalization(self):
         class Cache:
             def get(self, url):
-                return json.dumps([{"id": "paper", "title": "Title", "reviewers": "A", "rating": 0}]).encode()
+                return json.dumps([{"id": "abcDef1234", "title": "Title", "reviewers": "A", "rating": 0}]).encode()
         papers = mirror(Cache(), "icml", 2025, {"sha": "commit", "paths": {"icml/icml2025.json"}})
         self.assertEqual(papers[0]["ratings"], [0])
         self.assertEqual(papers[0]["rating_mean"], 0)
 
     def test_decision_counts_use_explicit_statuses_not_scores(self):
         rows = [{"status": status, "rating_mean": 10} for status in
-                ["Poster", "Oral", "Spotlight", "Highlight", "Award Candidate", "Accepted", "Published", "Reject", "Desk Reject", "Withdraw", "Active", "Unknown"]]
+                ["Poster", "Oral", "Spotlight", "Highlight", "Award Candidate", "Accepted", "Published", "Journal Presentation", "Reject", "Desk Reject", "Withdraw", "Retracted Acceptance", "Active", "Unknown"]]
         self.assertEqual(decision_counts(rows), {"acceptedPaperCount": 7, "pendingDecisionCount": 2, "totalPaperCount": None})
+
+    def test_icml_2025_retractions_override_the_program_and_keep_saved_ids(self):
+        from scripts.paper_links import verified_links
+        from scripts.sync_library import repair_mirror_links
+        ids = {"WISfJyOA6M", "23iGt7BBtl", "TyArXyYnvz"}
+        links = verified_links("icml", 2025)
+        rows = [{"id": key, "status": "Spotlight", "paper_url": links[key]["schedule_url"]} for key in ids]
+        self.assertEqual(repair_mirror_links("icml", 2025, rows), 3)
+        self.assertEqual(repair_mirror_links("icml", 2025, rows), 0)
+        self.assertEqual({p["id"] for p in rows if p["status"] == "Retracted Acceptance"}, ids)
+        self.assertTrue(all("noteId=" in links[key]["verification_urls"][0] for key in ids))
+        audit = json.loads((Path(__file__).resolve().parents[1] / "library/presentations/ml.json").read_text())
+        for featured in audit["icml/2025"]["groupIds"].values():
+            self.assertTrue(ids.isdisjoint(featured))
 
     def test_proceedings_only_never_imply_a_submission_total_or_acceptance_rate(self):
         self.assertEqual(decision_counts([{"status": "Published"}, {"status": "Accepted"}]),
@@ -125,11 +500,90 @@ class LibraryTests(unittest.TestCase):
         self.assertIs(counts["statistics"], statistics)
         self.assertAlmostEqual(100 * counts["acceptedPaperCount"] / counts["totalPaperCount"], 26.93, places=2)
 
+    def test_homepage_distinguishes_local_collection_from_official_submissions(self):
+        partial = {"accepted": 12, "submitted": None, "scope": "主会", "sources": [{"url": "https://example.org"}]}
+        cases = [
+            (["Active"], None, "待定 · <span>收录</span> 1", "镜像收录 1"),
+            (["Published"], None, "1 · <span>收录</span> 1", "录取 1（本地记录）"),
+            (["Published"], partial, "12 · <span>收录</span> 1", "录取 12（已核实）"),
+            (["Published"], {**partial, "accepted": 1}, "1 · <span>总投稿待核实</span>", "录取 1（已核实）"),
+            (["Published"], {**partial, "submitted": 100}, "12 / <span>总投稿</span> 100", "录取率 12.00%"),
+            (["Published"], {**partial, "submitted": 100, "submitted_label": "送审"},
+             "12 / <span>送审</span> 100", "录取 12 / 送审 100"),
+        ]
+        for statuses, statistic, counts, scope in cases:
+            with self.subTest(counts=counts):
+                rows = [{"status": status} for status in statuses]
+                entry = {"paperCount": len(rows), **decision_counts(rows, statistic)}
+                text, tooltip = conference_count_display(entry, "Paper Copilot 公开镜像")
+                self.assertIn(counts, text)
+                self.assertIn(scope, tooltip)
+                if entry["totalPaperCount"] is None:
+                    self.assertIn("官方总投稿仍待核实", tooltip)
+                    self.assertNotIn("录取率", tooltip)
+
+    def test_iclr_card_keeps_the_dated_public_count_when_the_mirror_changes(self):
+        notice_path = Path(__file__).resolve().parents[1] / "library/edition-notices.json"
+        observed = json.loads(notice_path.read_text())["iclr/2027"]["public_submissions"]
+        entry = {**decision_counts([{"status": "Active"}]), "paperCount": 42789}
+        card, tooltip = conference_count_display(entry, "Paper Copilot 公开镜像", public_submissions=observed)
+        self.assertEqual(card, "<span>录取</span> 待定 · <span>镜像收录</span> 42,790")
+        self.assertIn("镜像收录 42,789", tooltip)
+        self.assertIn("官方总投稿仍待核实", tooltip)
+        self.assertIn("2026-11-15 核对的镜像收录 42,790", tooltip)
+        self.assertIsNone(entry["totalPaperCount"])
+
     def test_statistics_reject_invalid_counts_or_missing_evidence(self):
         for accepted, submitted, sources in [(3, 2, [{}]), (0, 0, [{}]), (-1, 3, [{}]),
                                              (True, 3, [{}]), (1, 3, [])]:
             with self.subTest(accepted=accepted, submitted=submitted, sources=sources), self.assertRaises(ValueError):
                 decision_counts([], {"accepted": accepted, "submitted": submitted, "sources": sources})
+
+    def test_conference_approximations_keep_distinct_scopes_without_computing_a_rate(self):
+        statistics = json.loads((Path(__file__).resolve().parents[1] / "library/conference-statistics.json").read_text())["icassp/2026"]
+        counts = decision_counts([{"status": "Published"}], statistics)
+        self.assertIsNone(counts["totalPaperCount"])
+        self.assertEqual(counts["acceptedPaperCount"], 4750)
+        self.assertEqual(counts["acceptanceListCount"], 4589)
+        text, tooltip = conference_count_display({"paperCount": 1, **counts}, "")
+        self.assertEqual(text, "<span>录取</span> 4,750 · <span>常规投稿</span>约 11,200")
+        self.assertIn("录取 4,750", tooltip)
+        self.assertIn("常规投稿约 11,200", tooltip)
+        self.assertIn("4,589 个唯一编号", tooltip)
+        self.assertNotIn("录取率", tooltip)
+        approximate_only = {"paperCount": 1, **decision_counts([], {**statistics, "accepted": None})}
+        self.assertEqual(conference_count_display(approximate_only, "")[0],
+                         "<span>录取</span> 约 4,800 · <span>常规投稿</span>约 11,200")
+        for value in [{}, {"accepted": True, "submitted": 11200}, {"accepted": 4800, "submitted": 0}]:
+            with self.subTest(value=value), self.assertRaises(ValueError):
+                decision_counts([], {**statistics, "approximate_counts": value})
+
+    def test_reported_acceptance_rate_does_not_imply_exact_counts(self):
+        stats = {"accepted": None, "submitted": None, "reported_acceptance_rate": 39.6,
+                 "scope": "投稿超过 1,100 篇", "sources": [{"url": "https://example.org"}]}
+        counts = decision_counts([{"status": "Poster"}, {"status": "Journal Presentation"}], stats)
+        self.assertIsNone(counts["acceptedPaperCount"])
+        self.assertIsNone(counts["totalPaperCount"])
+        self.assertEqual(counts["localAcceptedPaperCount"], 1)
+        text, tooltip = conference_count_display({"paperCount": 2, **counts}, "")
+        self.assertIn("39.6% · <span>收录</span> 2", text)
+        self.assertIn(stats["scope"], tooltip)
+        for rate in [None, -1, 101, True, "39.6"]:
+            with self.subTest(rate=rate), self.assertRaises(ValueError):
+                decision_counts([], {**stats, "reported_acceptance_rate": rate})
+
+    def test_proceedings_count_does_not_imply_an_acceptance_total(self):
+        path = Path(__file__).resolve().parents[1] / "library/conference-statistics.json"
+        statistics = json.loads(path.read_text())
+        for edition, published, collected in [("aim/2025", 23, 27), ("ntire/2026", 106, 113)]:
+            with self.subTest(edition=edition):
+                entry = {"paperCount": collected, **decision_counts([], statistics[edition])}
+                card, tooltip = conference_count_display(entry, "")
+                self.assertEqual(card, f"<span>已刊</span> {published} · <span>总投稿待核实</span>")
+                self.assertIn(f"本地收录 {collected}", tooltip)
+                self.assertIsNone(entry["acceptedPaperCount"])
+                self.assertIsNone(entry["totalPaperCount"])
+                self.assertNotIn("录取率", tooltip)
 
     def test_staging_snapshot_does_not_overwrite_hardlinked_editable_source(self):
         import os
@@ -165,6 +619,34 @@ class LibraryTests(unittest.TestCase):
         self.assertEqual(paper["ratings"], [])
         self.assertIsNone(paper["rating_mean"])
         self.assertEqual(paper["doi"], "10.1/test")
+
+    def test_mathml_titles_keep_scripts_and_text_only_search_aliases(self):
+        from scripts.abstract_backfill import title_key
+        from scripts.sync_library import normalize_mathml_title
+
+        math = '<mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML">{}</mml:math>'
+        raised = math.format('<mml:msup><mml:mrow/><mml:mn>3</mml:mn></mml:msup>')
+        sub = math.format('<mml:msub><mml:mi>L</mml:mi><mml:mi>p</mml:mi></mml:msub><mml:mo>&lt;</mml:mo>')
+        title = f'M{raised}ixup with {sub}1 and <SEG>'
+        paper = crossref_paper({"DOI": "10.1016/j.patcog.example", "title": [title]}, "pr", 2025)
+        self.assertEqual(paper["title"], "M³ixup with Lₚ<1 and <SEG>")
+        self.assertEqual(paper["title_aliases"], ["M3ixup with Lp<1 and <SEG>"])
+        self.assertFalse(normalize_mathml_title(paper))
+        old = {"title": title}
+        self.assertTrue(normalize_mathml_title(old))
+        self.assertEqual(title_key(old["title"]), title_key(title))
+
+    def test_acm_registered_pdf_requires_the_exact_publication(self):
+        doi = "10.1145/3767308.3834977"
+        pdf = f"https://dl.acm.org/doi/pdf/{doi}"
+        raw = {"DOI": doi, "title": ["Paper"], "link": [
+            {"URL": pdf.replace("dl.acm.org", "example.org"), "content-version": "vor"},
+            {"URL": pdf.replace("3834977", "3834978"), "content-version": "vor"},
+            {"URL": pdf, "content-version": "am"},
+        ]}
+        self.assertEqual(crossref_paper(raw, "acmmm", 2026)["pdf_url"], "")
+        raw["link"].append({"URL": pdf, "content-type": "unspecified", "content-version": "vor"})
+        self.assertEqual(crossref_paper(raw, "acmmm", 2026)["pdf_url"], pdf)
 
     def test_aim_odd_year_uses_iccv_workshops(self):
         class Cache:

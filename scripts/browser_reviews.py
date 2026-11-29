@@ -7,6 +7,7 @@ from urllib.parse import urlsplit
 from websockets.exceptions import WebSocketException
 
 from scripts import browser_session
+from scripts.openreview_tracks import REVIEW_VENUES, review_tracks
 
 
 class BrowserReviewError(Exception):
@@ -15,22 +16,22 @@ class BrowserReviewError(Exception):
         self.status = status
 
 
-async def fetch_page(target, year, paper_id, offset):
-    return await fetch_public_page(target, year, {"forum": paper_id, "offset": offset, "limit": 1000}, paper_id)
+async def fetch_page(target, year, paper_id, offset, venue="iclr"):
+    return await fetch_public_page(target, year, {"forum": paper_id, "offset": offset, "limit": 1000}, paper_id, venue)
 
 
-async def fetch_submission_page(target, year, offset, limit):
+async def fetch_submission_page(target, year, offset, limit, venue="iclr", track="Conference"):
     return await fetch_public_page(target, year, {
-        "invitation": f"ICLR.cc/{year}/Conference/-/Submission", "details": "directReplies",
+        "invitation": f"{REVIEW_VENUES[venue]}/{year}/{track}/-/Submission", "details": "directReplies",
         "offset": offset, "limit": limit, "sort": "number:asc",
-    })
+    }, venue=venue)
 
 
-async def fetch_public_page(target, year, query, paper_id=None):
+async def fetch_public_page(target, year, query, paper_id=None, venue="iclr"):
     # Filter before data leaves Chrome, including field-level reader restrictions.
     expression = """(async () => {
       if (location.pathname === '/login') return {status: 'login_required'};
-      const [year, params, forum] = ARGS;
+      const [domain, params, forum, tracks] = ARGS;
       try {
         const query = new URLSearchParams({...params, count: true});
         const response = await fetch('https://api2.openreview.net/notes?' + query, {
@@ -51,21 +52,35 @@ async def fetch_public_page(target, year, query, paper_id=None):
         const data = await response.json();
         if (!Array.isArray(data.notes) || !Number.isInteger(data.count) || data.count < 0)
           return {status: 'invalid_response'};
+        const publicNote = n => n.readers?.includes('everyone') && !n.nonreaders?.length;
+        const publicField = v => !v?.nonreaders?.length && (!v?.readers || v.readers.includes('everyone'));
         const reviews = (items, id) => items.filter(n => n.forum === id && !n.ddate &&
-          n.readers?.includes('everyone') && n.invitations?.some(i =>
-            i.startsWith(`ICLR.cc/${year}/Conference/`) && i.endsWith('/-/Official_Review')))
+          publicNote(n) && n.invitations?.some(i =>
+            tracks.some(track => i.startsWith(domain + '/' + track + '/') &&
+              /^(?:Paper|Submission)[0-9]+[/]-[/](?:Official_Review|Review)$/.test(i.slice((domain + '/' + track + '/').length)))))
           .map(n => ({id:n.id, forum:n.forum, readers:n.readers, invitations:n.invitations,
             signatures:n.signatures, mdate:n.mdate, content:Object.fromEntries(
-              Object.entries(n.content || {}).filter(([, v]) =>
-                !v || typeof v !== 'object' || !v.readers || v.readers.includes('everyone')))}));
-        if (forum) return {status: 'ok', notes: reviews(data.notes, forum), count: data.count, received: data.notes.length};
-        const submissions = data.notes.filter(n => !n.ddate && n.readers?.includes('everyone') &&
-          n.invitations?.includes(`ICLR.cc/${year}/Conference/-/Submission`));
+              Object.entries(n.content || {}).filter(([, v]) => publicField(v)))}));
+        if (forum) {
+          const visible = data.notes.some(n => n.id === forum && !n.ddate && publicNote(n) &&
+            n.invitations?.some(i => tracks.some(t => i.startsWith(domain + '/' + t + '/'))));
+          return {status: 'ok', notes: reviews(data.notes, forum), visible, count: data.count, received: data.notes.length};
+        }
+        const submissions = data.notes.filter(n => !n.ddate && publicNote(n) &&
+          n.invitations?.includes(params.invitation));
         if (submissions.some(n => !Array.isArray(n.details?.directReplies))) return {status:'invalid_response'};
-        const papers = submissions.map(n => ({id:n.id, notes:reviews(n.details.directReplies, n.id)}));
+        const papers = submissions.map(n => {
+          const paper = {id:n.id, notes:reviews(n.details.directReplies, n.id)};
+          for (const field of ['title', 'abstract']) {
+            const item = n.content?.[field];
+            if (typeof item?.value === 'string' && publicField(item))
+              paper[field] = item.value;
+          }
+          return paper;
+        });
         return {status:'ok', papers, count:data.count, received:data.notes.length};
       } catch { return {status: 'unavailable'}; }
-    })()""".replace("ARGS", json.dumps([year, query, paper_id]))
+    })()""".replace("ARGS", json.dumps([f"{REVIEW_VENUES[venue]}/{year}", query, paper_id, review_tracks(venue, year)]))
     result = await browser_session.command("Runtime.evaluate", {
         "expression": expression, "returnByValue": True, "awaitPromise": True,
     }, target)
@@ -74,7 +89,7 @@ async def fetch_public_page(target, year, query, paper_id=None):
     return result.get("result", {}).get("value", {})
 
 
-async def task_target(year, paper_id=None):
+async def task_target(year, paper_id=None, venue="iclr"):
     state = browser_session.read_state()
     if not browser_session.alive(state) or state.get("phase") != "ready":
         raise BrowserReviewError("browser_unavailable", "当前机器的持久浏览器未运行，请先启动浏览器。")
@@ -83,11 +98,11 @@ async def task_target(year, paper_id=None):
     target = next((t["targetId"] for t in targets if t["type"] == "page"
                    and urlsplit(t["url"]).hostname == "openreview.net"
                    and (urlsplit(t["url"]).path in ("/forum", "/challenge")
-                        or t["url"] == f"https://openreview.net/group?id=ICLR.cc/{year}/Conference")), None)
+                        or t["url"] == f"https://openreview.net/group?id={REVIEW_VENUES[venue]}/{year}/Conference")), None)
     if target is None:
         target = (await browser_session.command("Target.createTarget", {
             "url": (f"https://openreview.net/forum?id={paper_id}" if paper_id
-                    else f"https://openreview.net/group?id=ICLR.cc/{year}/Conference"),
+                    else f"https://openreview.net/group?id={REVIEW_VENUES[venue]}/{year}/Conference"),
         }))["targetId"]
         # Let normal navigation settle; never click or automate a verification challenge.
         await asyncio.sleep(2)
@@ -96,8 +111,10 @@ async def task_target(year, paper_id=None):
 
 def check_status(page):
     status = page.get("status", "invalid_response")
-    if status in ("verification_required", "login_required"):
-        raise BrowserReviewError(status, "请在当前机器的私有浏览器中完成 OpenReview 验证或登录，再重试。在其他电脑登录不会同步到这里。")
+    if status == "verification_required":
+        raise BrowserReviewError(status, "OpenReview 仍要求浏览器验证。如果验证成功后又回到 Verify，无需反复点击，可稍后再试。")
+    if status == "login_required":
+        raise BrowserReviewError(status, "OpenReview 要求登录。请在本机私有浏览器登录后重试。")
     if status == "rate_limited":
         raise BrowserReviewError(status, "OpenReview 正在限流，请稍后重试。")
     if status == "access_denied":
@@ -106,29 +123,31 @@ def check_status(page):
         raise BrowserReviewError(status, "浏览器暂时无法读取 OpenReview 的公开评审接口。")
 
 
-async def collect(year, paper_id):
-    target = await task_target(year, paper_id)
+async def collect(year, paper_id, venue="iclr"):
+    target = await task_target(year, paper_id, venue)
     pages, offset = [], 0
     for _ in range(100):
-        page = await fetch_page(target, year, paper_id, offset)
+        page = await fetch_page(target, year, paper_id, offset, venue)
         check_status(page)
         pages.append(page)
         offset += page["received"]
         if offset >= page["count"]:
+            if not any(p.get("visible") or p["notes"] for p in pages):
+                raise BrowserReviewError("unavailable", "尚未核实此论文的公开论坛记录。")
             return pages
         if not page["received"]:
             break
     raise BrowserReviewError("invalid_response", "OpenReview 评审分页未完整返回，未缓存部分结果。")
 
 
-def retrieve_pages(year, paper_id):
-    return run(collect(year, paper_id))
+def retrieve_pages(year, paper_id, venue="iclr"):
+    return run(collect(year, paper_id, venue))
 
 
-def retrieve_submission_page(year, offset, limit=50):
+def retrieve_submission_page(year, offset, limit=50, venue="iclr", track="Conference"):
     async def read():
-        target = await task_target(year)
-        page = await fetch_submission_page(target, year, offset, limit)
+        target = await task_target(year, venue=venue)
+        page = await fetch_submission_page(target, year, offset, limit, venue, track)
         check_status(page)
         return page
     return run(read())
