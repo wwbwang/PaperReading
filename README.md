@@ -394,6 +394,8 @@ ICIP 2026 另收录 30 篇期刊论文展示和 62 条一页摘要。其中 28 �
 
 ACM Multimedia 2025、2026 的获奖论文可在「奖项与展示」中筛选。Best Paper、Outstanding Paper 等标签依据各届官网公布的奖项，按论文题名及作者核对。[2025 获奖名单](https://acmmm2025.org/awards/) · [2026 获奖名单](https://2026.acmmm.org/site/awards.html)
 
+NTIRE 2025 的 Oral 筛选收录 14 项具名报告，其中 *Efficient Video Quality Enhancement via Look-up Tables* 和 *SPAN-F* 的题名、报告者和时间来自官方日程，出版状态待核实。两项只计入展示，录取和出版统计排除这两项。[NTIRE 2025 官方日程](https://cvlai.net/ntire/2025/#schedule)
+
 NTIRE 2026 可在「奖项与展示」筛选 13 篇现场口头挑战报告和 76 项海报。海报中 69 篇有 CVF 正式论文，另 7 项已核实海报场次，出版信息待确认。[官方日程](https://cvlai.net/ntire/2026/#schedule) · [CVF 论文集](https://openaccess.thecvf.com/CVPR2026_workshops/NTIRE)
 海报 195-2 的详情已链接 CVF 官方挑战报告第 7.3 节。报告的参考文献 [85] 列出海报原题和两位作者，站内仍保留官方海报日程作为原始记录。[官方挑战报告](https://openaccess.thecvf.com/content/CVPR2026W/NTIRE/papers/Seizinger_The_First_Controllable_Bokeh_Rendering_Challenge_at_NTIRE_2026_CVPRW_2026_paper.pdf#page=6)
 

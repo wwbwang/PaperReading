@@ -15763,8 +15763,12 @@
       "Oral": "https://cvlai.net/ntire/2025/",
       "Poster": "https://cvlai.net/ntire/2025/#schedule"
     },
-    "note": "按官方日程具名单篇研究论文的报告核对。另有两个竞赛方案报告（Efficient Video Quality Enhancement via Look-up Tables、SPAN-F），未核实为独立录用论文。 官方海报日程列出 66 项，65 篇可对应 CVF 论文，另 1 篇按官方日程和作者预印本收录。",
+    "note": "Oral 收录官方日程的 14 项具名报告，其中 2 项为仅见于日程的竞赛方案报告，未计入录取或发表。官方海报日程列出 66 项，65 篇可对应 CVF 论文，另 1 篇按官方日程和作者预印本收录。",
     "groupIds": {
+      "Oral": [
+        "ntire-2025-oral-1110",
+        "ntire-2025-oral-1445"
+      ],
       "Poster": [
         "03fb4e8ee218a68496de4ebf",
         "05c804c3908ae724c38e89c7",
