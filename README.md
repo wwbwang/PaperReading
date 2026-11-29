@@ -342,6 +342,8 @@ Pattern Recognition 2026 从智利安第斯大学机构库补入 1 篇摘要，�
 
 Pattern Recognition 2025–2027 有 6 篇新增正式关键词，来自出版方、机构知识库或 NASA SciX 的同 DOI 记录。原词及来源保存在 `library/keywords/pr-*.jsonl`。动画线稿着色论文另提供同题同署名的 SSRN 作者稿入口。STARNet、PIM-Net 和 STCO 的作者代码单独标注。[SSRN 作者稿](https://doi.org/10.2139/ssrn.4774826) · [SciX 出版记录](https://scixplorer.org/abs/2025PatRe.16711745H/abstract)
 
+11 月 29 日重新核对 Pattern Recognition 2027 的 Crossref 结果。返回的 677 条登记中有 5 条为编委会名单，论文库保留其余 672 条，论文记录与刷新前一致。[Crossref 期刊登记](https://api.crossref.org/journals/0031-3203/works?filter=from-pub-date%3A2027-01-01%2Cuntil-pub-date%3A2027-12-31%2Ctype%3Ajournal-article&rows=1000)
+
 Pattern Recognition 的已核实记录在论文详情和单篇阅读页提供独立的 arXiv 入口。候选先由 OpenAlex 的出版 DOI 和题名关联，再用固定的 arXiv 元数据核对版本。arXiv 未登记出版 DOI 时要求题名与完整作者名单均匹配。出版方的开放 PDF 另按 Crossref 登记的文章编号核对。逐篇链接记录在 `library/paper-links/pr-*.json`，原始 OpenAlex 响应位于 `library/raw/pr-openalex/`。[arXiv 元数据版本 313](https://www.kaggle.com/datasets/Cornell-University/arxiv/versions/313)
 
 TPAMI、IJCV、TIP、TMM、TCSVT 和 TCI 的 2025–2026 年论文已补入 2,247 个 arXiv 阅读入口。运行 `python -m scripts.sync_journal_arxiv_links --venues tpami ijcv tip tmm tcsvt tci --years 2025 2026` 可复查。先按正式出版 DOI 从 OpenAlex 取候选，再以 arXiv 版本元数据核对。arXiv 未登记出版 DOI 时要求同题、完整作者匹配且发表信息无冲突。链接固定至已核实的版本，证据保存在 `library/paper-links/`。同步时给 `python scripts/sync_library.py --apply-local` 和 `python scripts/build_library.py` 传相同的会议或期刊及年份参数。论文正式作者仍采用出版记录。[OpenAlex 字段说明](https://help.openalex.org/data/works/attributes/) · [arXiv API](https://info.arxiv.org/help/api/user-manual.html)
@@ -423,6 +425,8 @@ PDF 开头不足以解析前两页时，可加 `--complete` 抓取并验证大�
 临时连接中断会重试一次。日志记录未核实的论文编号，使用 `--id` 可逐篇复核。
 
 已可用的数据刷新失败或意外返回空列表时，保留上一份论文和清单；失败详情保存在该年份的 `refresh-error.json`，下次成功刷新后清除。未逐篇核实 track 的会议论文集不宣称全部属于主会。
+
+只刷新期刊、ACCV 或 ICLR 2026/2027 的本地索引时无需请求 Paper Copilot 的 GitHub 索引。混合刷新时，镜像索引故障后仍可更新独立来源。若某届已使用镜像且本次无可用镜像记录，会保留上一份快照及其评分。
 
 期刊刷新时，如同一 DOI 和题名的记录暂时缺少摘要，保留已有正文和来源。Pattern Recognition 卷期重新核对后，论文 `10.1016/j.patcog.2026.115395` 归入 2027 年，原入口跳转到新年份，已读和待读状态随记录转移。[Crossref 出版登记](https://api.crossref.org/works/10.1016/j.patcog.2026.115395)
 

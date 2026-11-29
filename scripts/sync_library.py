@@ -37,6 +37,7 @@ from scripts.sync_iclr import numeric
 
 DATA = ROOT / "library"
 CVF_MIRROR_EDITIONS = {("cvpr", 2025), ("iccv", 2025), ("wacv", 2025)}
+MIRROR_INDEX_URL = "https://api.github.com/repos/papercopilot/paperlists/git/trees/main?recursive=1"
 _crossref_lock = threading.Lock()
 _crossref_next = 0
 
@@ -260,12 +261,18 @@ def mirror(cache, venue, year, tree):
     url = f'https://raw.githubusercontent.com/papercopilot/paperlists/{tree["sha"]}/{path}'
     content = cache.get(url)
     if content.startswith(b"version https://git-lfs"):
-        sha = re.search(rb"oid sha256:([a-f0-9]{64})", content)[1].decode()
+        pointer = re.search(rb"oid sha256:([a-f0-9]{64})", content)
+        if not pointer:
+            raise ValueError("Invalid mirror Git LFS pointer")
+        sha = pointer[1].decode()
         content = cache.get(f'https://media.githubusercontent.com/media/papercopilot/paperlists/{tree["sha"]}/{path}')
         if hashlib.sha256(content).hexdigest() != sha:
             raise ValueError("Mirror Git LFS checksum mismatch")
+    records = json.loads(content)
+    if not isinstance(records, list) or any(not isinstance(raw, dict) for raw in records):
+        raise ValueError("Invalid mirror paper list")
     rows = []
-    for raw in json.loads(content):
+    for raw in records:
         if raw.get("track", "main") not in {"main", "Main"}:
             continue
         if venue == "siggraph" and raw.get("status") != "Technical Paper":
@@ -1251,6 +1258,11 @@ def iclr_reference(local_path):
     return manifest
 
 
+def uses_mirror(venue, year):
+    return (venue not in ISSNS and venue != "accv" and (venue, year) not in {("iclr", 2026), ("iclr", 2027)}
+            and not not_held(venue, year))
+
+
 def sync_one(venue, year, tree, refresh=False, refresh_sources=False):
     directory = DATA / venue / str(year)
     cache = Cache(directory / "raw", refresh=refresh_sources)
@@ -1342,9 +1354,23 @@ def sync_one(venue, year, tree, refresh=False, refresh_sources=False):
                 rows = accv_official_papers(cache, year, directory)
                 meta.update(source_label="ACCV 官方录取名单及主会议程", official_coverage_verified=True)
             else:
-                rows = mirror(cache, venue, year, tree)
+                mirror_error = tree.get("error")
+                if mirror_error:
+                    cache.attempted_sources.append(MIRROR_INDEX_URL)
+                else:
+                    try:
+                        rows = mirror(cache, venue, year, tree)
+                    except (OSError, ValueError, KeyError, TypeError) as error:
+                        mirror_error = f"{type(error).__name__}: {error}"
+                if mirror_error:
+                    meta["errors"].append(f"Paper Copilot: {mirror_error}")
                 if rows:
                     meta["source_label"] = "Paper Copilot 公开镜像"
+                elif (previous and previous.get("status") == "available"
+                      and "Paper Copilot" in previous.get("source_label", "")):
+                    # A proceedings fallback may omit the submissions and reviews in the mirror.
+                    if not mirror_error:
+                        meta["errors"].append("Paper Copilot returned no usable records")
                 elif venue == "siggraph":
                     rows = siggraph_program(cache, year)
                     meta["source_label"] = "SIGGRAPH 官方 Technical Papers 日程"
@@ -1469,11 +1495,20 @@ def main():
             list(pool.map(lambda target: backfill_keywords(*target, args.refresh_sources), targets))
         write_catalog()
         return
-    cache = Cache(DATA / "raw", refresh=args.refresh_sources)
-    raw_tree = cache.json("https://api.github.com/repos/papercopilot/paperlists/git/trees/main?recursive=1")
-    tree = {"sha": raw_tree["sha"], "paths": {r["path"] for r in raw_tree["tree"]}}
+    targets = [(v, y) for v in args.venues for y in args.years]
+    tree = {}
+    if any(uses_mirror(*target) for target in targets):
+        cache = Cache(DATA / "raw", refresh=args.refresh_sources)
+        try:
+            raw_tree = cache.json(MIRROR_INDEX_URL)
+            if not isinstance(raw_tree, dict) or raw_tree.get("truncated"):
+                raise ValueError("GitHub returned an incomplete mirror index")
+            tree = {"sha": raw_tree["sha"], "paths": {r["path"] for r in raw_tree["tree"]}}
+        except (OSError, ValueError, KeyError, TypeError) as error:
+            tree = {"error": f"{type(error).__name__}: {error}"}
+            print(f"Paper Copilot index unavailable: {tree['error']}", file=sys.stderr, flush=True)
     with concurrent.futures.ThreadPoolExecutor(max_workers=4) as pool:
-        list(pool.map(lambda item: sync_one(*item, tree, refresh=args.refresh or args.refresh_sources, refresh_sources=args.refresh_sources), [(v, y) for v in args.venues for y in args.years]))
+        list(pool.map(lambda item: sync_one(*item, tree, refresh=args.refresh or args.refresh_sources, refresh_sources=args.refresh_sources), targets))
     write_catalog()
 
 

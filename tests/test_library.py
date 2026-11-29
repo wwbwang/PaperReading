@@ -5,6 +5,7 @@ import unittest
 from pathlib import Path
 from unittest.mock import patch
 
+from scripts import sync_library as sync
 from scripts.paper_venues import VENUES, YEARS, not_held, valid_dataset
 from scripts.raw_sources import source_bytes
 from scripts.sync_library import (
@@ -412,6 +413,48 @@ class LibraryTests(unittest.TestCase):
                 self.assertEqual(json.loads((folder / "manifest.json").read_text()), previous)
                 self.assertEqual((folder / "papers.jsonl").read_text(), "previous paper\n")
                 self.assertTrue((folder / "refresh-error.json").is_file())
+
+    def test_mirror_outage_does_not_block_independent_syncs_or_replace_mirror_records(self):
+        with tempfile.TemporaryDirectory() as folder:
+            root = Path(folder)
+            data = root / "library"
+            directory = data / "icml/2026"
+            directory.mkdir(parents=True)
+            (directory / "manifest.json").write_text(json.dumps({
+                "venue": "icml", "year": 2026, "status": "available", "paper_count": 1,
+                "source_label": "Paper Copilot 公开镜像",
+            }))
+            old = directory / "papers.jsonl"
+            old.write_text("existing reviewed submission\n")
+            cvf_url = "https://openaccess.thecvf.com/content/CVPR2026/html/Example_paper.html"
+            proceedings = base("cvpr", 2026, "poster", "Proceedings record", cvf_url)
+            article = crossref_paper({"DOI": "10.1109/tip.2026.1", "title": ["Journal article"],
+                                      "published": {"date-parts": [[2026]]}}, "tip", 2026)
+            args = ["sync_library.py", "--venues", "icml", "cvpr", "tip", "--years", "2026", "--refresh-sources"]
+            with patch.multiple(sync, ROOT=root, DATA=data), patch.object(sync.sys, "argv", args), \
+                    patch.object(Cache, "json", side_effect=TimeoutError("mirror index unavailable")) as index, \
+                    patch.object(sync, "cvf", return_value=[proceedings]), \
+                    patch.object(sync, "journal", return_value=([article], {})), \
+                    patch.object(sync, "conference_crossref") as fallback:
+                sync.main()
+                index.assert_called_once_with(sync.MIRROR_INDEX_URL)
+                fallback.assert_not_called()
+            self.assertEqual(old.read_text(), "existing reviewed submission\n")
+            failure = json.loads((directory / "refresh-error.json").read_text())
+            self.assertIn(sync.MIRROR_INDEX_URL, failure["attempted_sources"])
+            self.assertIn("mirror index unavailable", failure["errors"][0])
+            self.assertEqual(json.loads((data / "cvpr/2026/papers.jsonl").read_text())["title"], "Proceedings record")
+            self.assertEqual(json.loads((data / "tip/2026/papers.jsonl").read_text())["title"], "Journal article")
+
+    def test_journal_only_sync_skips_the_mirror_index(self):
+        with tempfile.TemporaryDirectory() as folder:
+            root = Path(folder)
+            args = ["sync_library.py", "--venues", "tip", "--years", "2027", "--refresh-sources"]
+            with patch.multiple(sync, ROOT=root, DATA=root / "library"), patch.object(sync.sys, "argv", args), \
+                    patch.object(Cache, "json") as index, patch.object(sync, "journal", return_value=([], {})) as journal:
+                sync.main()
+            index.assert_not_called()
+            journal.assert_called_once()
 
     def test_journal_refresh_keeps_sourced_abstract_for_same_doi_and_title(self):
         def paper(number, title, abstract=""):
