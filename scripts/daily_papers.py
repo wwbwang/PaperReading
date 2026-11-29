@@ -4,7 +4,6 @@ from collections import defaultdict
 from datetime import date, datetime, timedelta, timezone
 import fcntl
 import gzip
-import hashlib
 import json
 import logging
 import os
@@ -13,6 +12,7 @@ import tempfile
 
 from scripts.abstract_backfill import read_entries
 from scripts.paper_venues import valid_dataset
+from scripts.raw_sources import source_bytes
 
 
 DATE_TYPES = ("published-online", "published", "issued", "created")
@@ -37,11 +37,8 @@ def crossref_dates(folder, dois, today):
         url = source["url"]
         if not url.startswith("https://api.crossref.org/"):
             continue
-        path = folder / "raw" / hashlib.sha256(url.encode()).hexdigest()
-        if not path.is_file():
-            continue
-        content = path.read_bytes()
-        if source.get("sha256") and hashlib.sha256(content).hexdigest() != source["sha256"]:
+        content = source_bytes(folder / "raw", source)
+        if content is None:
             continue
         response = json.loads(content).get("message")
         if not isinstance(response, dict):

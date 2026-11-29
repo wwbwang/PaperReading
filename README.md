@@ -309,6 +309,8 @@ python scripts/build_library.py --venues ijcai ijcv eccv --years 2025 2026
 
 来源依次使用公开镜像、官方论文集／录用名单及出版机构登记的 Crossref 元数据，逐来源标注覆盖情况。会议记录按会议届次归档，期刊按 Crossref 的 `published/issued` 年归档，可能与 Early Access 或印刷卷期年份不同。期刊缺失摘要可经已发表 DOI 与 OpenAlex 精确关联；作者保留出版机构正式公开名单，不从预印本推断。镜像中的逐人评分可视化为精确均分，不把录用状态、综合评分或缺失值伪造成审稿人评分。新来源尚未提供的审稿正文明确显示缺失；不声称会议或期刊没有审稿。
 
+Crossref 期刊同步会核对分页返回的唯一 DOI 数量。刷新同一来源时会保留此前的响应内容，已发布快照继续按清单中的 SHA-256 读取原版本。
+
 缺失摘要按出版 DOI 和题名核对，每条保留来源链接。运行 `python scripts/abstract_pr.py --editions pr/2026` 可核对大学论文库和公开存档。`python scripts/abstract_semantic_scholar.py --venues pr --years 2025 2026 2027 --exact-doi` 只批查本地缺摘要的 DOI，并缓存每批响应。随后运行 `python scripts/sync_library.py --apply-local` 将补录内容合入论文库。
 
 从作者 PDF 提取摘要需要 Poppler 的 `pdftotext`。缺少该工具时，多来源批处理会继续核对其他来源，并报告 PDF 步骤未执行。

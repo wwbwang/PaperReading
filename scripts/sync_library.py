@@ -3,6 +3,7 @@
 
 import argparse
 import concurrent.futures
+import fcntl
 import hashlib
 import html
 import json
@@ -31,6 +32,7 @@ from scripts.track_sources import ARCHIVES
 from scripts.paper_links import openreview_id, publication_exclusions, valid_forum, verified_links
 from scripts.paper_venues import ISSNS, VENUES, YEARS, not_held
 from scripts.paper_keywords import apply_manuscript_keywords, keyword_search_text, public_author_names
+from scripts.raw_sources import preserve_previous_source, source_bytes
 from scripts.sync_iclr import numeric
 
 DATA = ROOT / "library"
@@ -140,15 +142,19 @@ class Cache:
                     delay = error.headers.get("Retry-After", "") if isinstance(error, HTTPError) else ""
                     time.sleep(min(45, int(delay) if delay.isdigit() else 10 * (attempt + 1) if isinstance(error, HTTPError) and error.code == 429 else 2 ** attempt))
             record = {"url": url, "retrieved_at": now(), "sha256": hashlib.sha256(content).hexdigest(), "bytes": len(content)}
-            with tempfile.NamedTemporaryFile(dir=path.parent, prefix=path.name + ".", suffix=".tmp", delete=False) as stream:
-                temporary = Path(stream.name)
-                try:
-                    stream.write(content)
-                    stream.close()
-                    temporary.replace(path)
-                finally:
-                    temporary.unlink(missing_ok=True)
-            write_json(meta, record)
+            with (path.parent / ".cache-write.lock").open("ab") as lock:
+                fcntl.flock(lock, fcntl.LOCK_EX)
+                if url.startswith("https://api.crossref.org/"):
+                    preserve_previous_source(path, record["sha256"])
+                with tempfile.NamedTemporaryFile(dir=path.parent, prefix=path.name + ".", suffix=".tmp", delete=False) as stream:
+                    temporary = Path(stream.name)
+                    try:
+                        stream.write(content)
+                        stream.close()
+                        temporary.replace(path)
+                    finally:
+                        temporary.unlink(missing_ok=True)
+                write_json(meta, record)
         self.sources.append(record)
         return content
 
@@ -491,7 +497,7 @@ def recover_cached_acm_pdfs(cache, papers):
     return count
 
 
-def recover_cached_pr_abstract_urls(cache, papers, sources):
+def recover_cached_pr_abstract_urls(raw_directory, papers, sources):
     """Replay publisher links for older snapshots from verified Crossref cache pages."""
     pending = {paper["doi"]: paper for paper in papers if paper.get("doi") and not (
         paper.get("publisher_abstract_url") or paper.get("abstract") or paper.get("preprint_abstract"))}
@@ -500,9 +506,12 @@ def recover_cached_pr_abstract_urls(cache, papers, sources):
         if not pending:
             break
         url = source["url"]
-        if not url.startswith("https://api.crossref.org/journals/0031-3203/works?") or not cache.has(url):
+        if not url.startswith("https://api.crossref.org/journals/0031-3203/works?"):
             continue
-        for raw in cache.json(url)["message"].get("items", []):
+        content = source_bytes(raw_directory, source)
+        if content is None:
+            continue
+        for raw in json.loads(content)["message"].get("items", []):
             doi = (raw.get("DOI") or "").lower()
             paper = pending.get(doi)
             if (paper and title_key(paper["title"]) == title_key(mathml_title((raw.get("title") or [""])[0]))
@@ -612,18 +621,26 @@ def journal(cache, venue, year):
     cursor = "*"
     result = {}
     expected = None
+    seen = set()
     while True:
         url = f"https://api.crossref.org/journals/{ISSNS[venue]}/works?" + urlencode({
             "filter": f"from-pub-date:{year}-01-01,until-pub-date:{year}-12-31,type:journal-article",
             "rows": 1000, "cursor": cursor})
         page = cache.json(url)["message"]
-        expected = page["total-results"] if expected is None else expected
+        if expected is None:
+            expected = page["total-results"]
+        elif page["total-results"] != expected:
+            raise ValueError("Crossref journal count changed during pagination")
         for row in page["items"]:
+            doi = row["DOI"].lower()
+            if doi in seen:
+                raise ValueError("Crossref journal pagination returned a repeated DOI")
+            seen.add(doi)
             # Crossref's 'pub-date' range matches any publication date; use the
             # canonical published/issued year to avoid duplicate year assignments.
             date = row.get("published", row.get("issued", {})).get("date-parts", [[]])[0]
-            if date and date[0] == year and row.get("DOI") and row.get("title"):
-                result[row["DOI"].lower()] = crossref_paper(row, venue, year)
+            if date and date[0] == year and row.get("title"):
+                result[doi] = crossref_paper(row, venue, year)
         if len(page["items"]) < 1000:
             break
         next_cursor = page.get("next-cursor")
@@ -631,6 +648,8 @@ def journal(cache, venue, year):
             raise ValueError("Crossref pagination did not advance")
         cursor = next_cursor
         time.sleep(.3)
+    if len(seen) != expected:
+        raise ValueError(f"Crossref journal pagination returned {len(seen)} of {expected} records")
     # OpenAlex contributes abstracts only on exact DOI joins. Formal author names
     # remain the publisher-deposited Crossref names, never preprint guesses.
     page_number = 1
@@ -1268,7 +1287,7 @@ def sync_one(venue, year, tree, refresh=False, refresh_sources=False):
             excluded = remove_publication_matter(papers, exclusions)
             link_changes = repair_mirror_links(venue, year, papers)
             preprint_changes = apply_author_preprints(venue, year, papers, preprint_dir)
-            publisher_abstracts = (recover_cached_pr_abstract_urls(cache, papers, previous.get("sources", ()))
+            publisher_abstracts = (recover_cached_pr_abstract_urls(cache.directory, papers, previous.get("sources", ()))
                                    if venue == "pr" and not refresh_sources else 0)
             publication_notices = apply_publication_notices(venue, papers, year=year, directory=abstract_path.parent)
             external_changes = apply_external_abstracts(venue, year, papers, abstract_path.parent)

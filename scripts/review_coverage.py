@@ -1,6 +1,5 @@
 """Report local public review coverage separately from the publication policy of each edition."""
 import argparse
-import hashlib
 import json
 import re
 import sqlite3
@@ -17,6 +16,7 @@ from scripts.paper_venues import VENUES
 from scripts.paper_links import verified_links
 from scripts.openreview_tracks import NEURIPS_TRACKS, paper_review_track
 from scripts.review_text import cache_priority, read_review_file, review_directory, save
+from scripts.raw_sources import source_bytes
 
 
 @lru_cache(maxsize=8)
@@ -238,10 +238,10 @@ def publisher_relations(directory, sources, dois):
     for source in sources:
         if not source["url"].startswith("https://api.crossref.org/"):
             continue
-        path = directory / "raw" / hashlib.sha256(source["url"].encode()).hexdigest()
-        if not path.is_file():
+        content = source_bytes(directory / "raw", source)
+        if content is None:
             continue
-        result = json.loads(path.read_bytes()).get("message", {})
+        result = json.loads(content).get("message", {})
         if not isinstance(result, dict):
             continue
         for work in result.get("items", []):

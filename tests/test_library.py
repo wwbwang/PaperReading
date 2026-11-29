@@ -6,6 +6,7 @@ from pathlib import Path
 from unittest.mock import patch
 
 from scripts.paper_venues import VENUES, YEARS, not_held, valid_dataset
+from scripts.raw_sources import source_bytes
 from scripts.sync_library import (
     Cache, backfill_keywords, base, crossref_paper, cvf, fill_springer_keywords, journal,
     matches_container, merge_program_papers, mirror, official_list, siggraph_program, springer_keywords, sync_one,
@@ -697,6 +698,34 @@ class LibraryTests(unittest.TestCase):
         self.assertEqual(papers[0]["abstract"], "Correct abstract")
         self.assertEqual(papers[0]["authors"], ["Official Author"])
         self.assertIsNone(metadata["abstract_enrichment_error"])
+
+    def test_crossref_refresh_keeps_previous_response_addressable_by_digest(self):
+        from contextlib import nullcontext
+        from io import BytesIO
+
+        url = "https://api.crossref.org/journals/1057-7149/works"
+        with tempfile.TemporaryDirectory() as tmp:
+            folder = Path(tmp)
+            with patch("scripts.sync_library.build_opener") as opener, patch("scripts.sync_library.time.sleep"):
+                opener.return_value.open.side_effect = [
+                    nullcontext(BytesIO(b'{"message":"previous"}')),
+                    nullcontext(BytesIO(b'{"message":"new"}')),
+                ]
+                cache = Cache(folder)
+                previous = cache.get(url)
+                receipt = cache.sources[0]
+                latest = Cache(folder, refresh=True)
+                self.assertNotEqual(latest.get(url), previous)
+            self.assertEqual(source_bytes(folder, receipt), previous)
+            self.assertEqual(source_bytes(folder, latest.sources[0]), b'{"message":"new"}')
+
+    def test_journal_rejects_incomplete_crossref_result(self):
+        class Cache:
+            def json(self, url):
+                return {"message": {"total-results": 1, "items": []}}
+
+        with self.assertRaisesRegex(ValueError, "returned 0 of 1"):
+            journal(Cache(), "tip", 2027)
 
 
 if __name__ == "__main__":

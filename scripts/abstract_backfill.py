@@ -20,10 +20,12 @@ if __package__:
     from .abstract_preprints import collect_linked_api, collect_preprints
     from .abstract_programs import accv_proceedings_pdf, collect_accv_proceedings, collect_ieee_abstracts, collect_programs
     from .abstract_repositories import archive_abstracts, deposit_links, repository_abstracts
+    from .raw_sources import source_bytes
 else:
     from abstract_preprints import collect_linked_api, collect_preprints
     from abstract_programs import accv_proceedings_pdf, collect_accv_proceedings, collect_ieee_abstracts, collect_programs
     from abstract_repositories import archive_abstracts, deposit_links, repository_abstracts
+    from raw_sources import source_bytes
 
 ROOT = Path(__file__).resolve().parents[1]
 LIBRARY = ROOT / 'library'
@@ -124,10 +126,10 @@ def ieee_journal_article_numbers(targets, library=LIBRARY):
             url = source['url']
             if not url.startswith('https://api.crossref.org/journals/'):
                 continue
-            path = edition / 'raw' / hashlib.sha256(url.encode()).hexdigest()
-            if not path.is_file():
+            content = source_bytes(edition / 'raw', source)
+            if content is None:
                 continue
-            for record in json.loads(path.read_bytes())['message']['items']:
+            for record in json.loads(content)['message']['items']:
                 doi = record['DOI'].lower()
                 if doi not in pending or title_key((record.get('title') or [''])[0]) != pending[doi]:
                     continue

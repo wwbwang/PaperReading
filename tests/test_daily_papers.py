@@ -83,6 +83,11 @@ class DailyPapersTests(unittest.TestCase):
                 {"url": url, "sha256": hashlib.sha256(raw).hexdigest()},
             ]}))
             result = daily_papers(root, [(meta, rows)], today)
+            versions = folder / "raw/versions"
+            versions.mkdir()
+            (versions / hashlib.sha256(raw).hexdigest()).write_bytes(raw)
+            (folder / "raw" / hashlib.sha256(url.encode()).hexdigest()).write_bytes(b'{"message":{}}')
+            self.assertEqual(daily_papers(root, [(meta, rows)], today), result)
         self.assertEqual(result["through"], "2026-11-29")
         self.assertEqual([(entry["date"], [(p["key"], p["date_type"]) for p in entry["papers"]])
                           for entry in result["days"]], [

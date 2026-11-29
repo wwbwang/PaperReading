@@ -120,17 +120,13 @@ class ExternalAbstractTests(unittest.TestCase):
                         {"DOI": "10.1016/j.patrec.2026.114812"}, {"update-to": [{"type": "correction"}]}):
             self.assertNotIn("publisher_abstract_url", crossref_paper({**record, **changed}, "pr", 2027))
 
-        class Cache:
-            def has(self, url):
-                return True
-
-            def json(self, url):
-                return {"message": {"items": [record]}}
-
-        sources = [{"url": "https://api.crossref.org/journals/0031-3203/works?rows=1000"}]
+        source_url = "https://api.crossref.org/journals/0031-3203/works?rows=1000"
+        content = json.dumps({"message": {"items": [record]}}).encode()
+        sources = [{"url": source_url, "sha256": hashlib.sha256(content).hexdigest()}]
+        (self.root / hashlib.sha256(source_url.encode()).hexdigest()).write_bytes(content)
         del paper["publisher_abstract_url"]
-        self.assertEqual(recover_cached_pr_abstract_urls(Cache(), [{**paper, "title": "Another paper"}], sources), 0)
-        self.assertEqual(recover_cached_pr_abstract_urls(Cache(), [paper], sources), 1)
+        self.assertEqual(recover_cached_pr_abstract_urls(self.root, [{**paper, "title": "Another paper"}], sources), 0)
+        self.assertEqual(recover_cached_pr_abstract_urls(self.root, [paper], sources), 1)
         self.assertEqual(paper["publisher_abstract_url"], url)
         paper["abstract"] = "An abstract is now cached."
         self.assertEqual(apply_external_abstracts("pr", 2027, [paper], self.root), 1)
