@@ -1,0 +1,15 @@
+{
+  "venue": "neurips",
+  "year": 2025,
+  "source": "PRISM public conference review archive",
+  "archive_url": "https://huggingface.co/datasets/thanhkt/prism-data/tree/24418063b8d614a47e0713fffd4edafc2238adad",
+  "archive_sha256": "dc0b083fa96a0bcd68284ddbffc3b888b3cdde76bdfb5be4edd72f0939b9ddbc",
+  "archive_date": "2026-06-29",
+  "snapshot_papers": 6139,
+  "covered_papers": 5536,
+  "papers_with_text": 5536,
+  "public_reviews_with_text": 22353,
+  "papers_without_public_text_in_archive": 0,
+  "outside_archive_or_unconfirmed": 603,
+  "title_or_id_conflicts": []
+}

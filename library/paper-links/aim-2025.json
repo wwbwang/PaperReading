@@ -1,0 +1,11 @@
+{
+  "0a0b1b4a9af842c193aebfe2": {
+    "arxiv_url": "https://arxiv.org/abs/2504.16951v2",
+    "arxiv_title": "DIFFRACT: Diffusion-based Restoration via Adaptive Control and Thresholding for Diffraction Imaging",
+    "arxiv_author_roster_hash": "c42a3a7e6ddb56049c94b0649e4c8fc96a4da5f987617791c8e8379089610e98",
+    "verification_urls": [
+      "https://openaccess.thecvf.com/content/ICCV2025W/AIM/html/Falaleev_DIFFRACT_Diffusion-based_Restoration_via_Adaptive_Control_and_Thresholding_for_Diffraction_ICCVW_2025_paper.html",
+      "https://arxiv.org/abs/2504.16951v2"
+    ]
+  }
+}

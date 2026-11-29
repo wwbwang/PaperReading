@@ -12,34 +12,34 @@
     ]
   },
   "scope": "main",
-  "generated_at": "2026-11-15T03:23:02.587153+00:00",
+  "generated_at": "2026-11-29T06:32:25.818674+00:00",
   "provenance": {
-    "source": "papercopilot",
     "conference": "ICLR 2027",
+    "source": "papercopilot",
     "repository": "https://github.com/papercopilot/paperlists",
-    "commit": "2a56c85a36140b68be4510bc504d169d29a16b05",
-    "source_commit_time": "2026-11-15T00:15:56Z",
-    "url": "https://media.githubusercontent.com/media/papercopilot/paperlists/2a56c85a36140b68be4510bc504d169d29a16b05/iclr/iclr2027.json",
-    "sha256": "ef0de3dc1244307995beffd6d896e668f32b945f36e1852c932f0c8e5f395a7c",
-    "bytes": 210916864,
-    "retrieved_at": "2026-11-15T03:22:10.750196+00:00",
+    "commit": "f63a91cb91382d19c7bdf6dd5779ea93c9d10349",
+    "source_commit_time": "2026-11-29T00:18:59Z",
+    "url": "https://media.githubusercontent.com/media/papercopilot/paperlists/f63a91cb91382d19c7bdf6dd5779ea93c9d10349/iclr/iclr2027.json",
+    "sha256": "4f576554dea4f2a20fc8588236614e6504bdf135c099c9c43288c24a02faadad",
+    "bytes": 210874863,
+    "retrieved_at": "2026-11-29T06:32:18.383242+00:00",
     "upstream_collection_time": null,
     "official_coverage_verified": false
   },
-  "source_record_count": 42790,
-  "paper_count": 42790,
-  "review_count": 126389,
-  "rating_count": 126389,
+  "source_record_count": 42789,
+  "paper_count": 42789,
+  "review_count": 126418,
+  "rating_count": 126418,
   "papers_without_ratings": 1989,
   "papers_without_abstract": 0,
   "zero_ratings_preserved": 0,
   "statuses": {
-    "Active": 37452,
-    "Withdraw": 3627,
-    "Desk Reject": 1711
+    "Active": 33471,
+    "Withdraw": 7112,
+    "Desk Reject": 2206
   },
   "tracks": {
-    "main": 42790
+    "main": 42789
   },
   "limitations": [
     "Coverage of a mirror is not proof of the official public submission total.",
@@ -49,8 +49,8 @@
     "ICLR 2027 is in its review/discussion period in this snapshot; scores can change and Active is not an acceptance decision."
   ],
   "output_sha256": {
-    "papers.jsonl": "e26f958ba279e0605b1d7cf1725247f37bc66b9906ff18e6d6bf5b3a226f91c9",
-    "papers.csv": "13ab437f59fb854df7bb1922c3803afe8ccb3a75077843508d6a4724ce9c389c",
-    "reviews.csv": "8e129648abc08d74f005a1d6210bc7f276e4003ddb8abd9e03c9eb93c2ed8daa"
+    "papers.jsonl": "45a36e769e73b2021a7d049ada0298752e354e5a6eb7048a989fb3785cf0cbd2",
+    "papers.csv": "b67ea62dd87e97225669daa35d5dac8fd391d3cea3d35b7587bd2c8d54dc91c5",
+    "reviews.csv": "d2ccf9a07f3a5aca019c59058d757dd4827cf8016da84dc542c17aa7be74ec8a"
   }
 }

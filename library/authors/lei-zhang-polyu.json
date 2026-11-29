@@ -1,0 +1,440 @@
+{
+  "retrieved_at": "2026-11-29T05:54:11.531019+00:00",
+  "sources": [
+    {
+      "url": "https://research.polyu.edu.hk/en/persons/lei-zhang-2/",
+      "retrieved_at": "2026-11-29T05:54:11.531019+00:00"
+    },
+    {
+      "url": "https://www4.comp.polyu.edu.hk/~cslzhang/papers.htm",
+      "retrieved_at": "2026-11-29T05:54:11.531019+00:00",
+      "sha256": "255d530a095c36a4215ab61f41dbd61b43f1dca4a0b66e39e917ad1cd1d87894"
+    },
+    {
+      "url": "https://pub.orcid.org/v3.0/0000-0002-2078-4215/works",
+      "retrieved_at": "2026-11-29T05:54:11.531019+00:00",
+      "sha256": "2c92324399d1029bee6235146b8b49131708d3b1b58eed8f4b81b0b0c96aa217"
+    },
+    {
+      "url": "https://openaccess.thecvf.com/content/ICCV2025/html/Huang_Reverse_Convolution_and_Its_Applications_to_Image_Restoration_ICCV_2025_paper.html",
+      "retrieved_at": "2026-11-29T05:54:11.531019+00:00"
+    }
+  ],
+  "publications": [
+    {
+      "title": "Reverse Convolution and Its Applications to Image Restoration",
+      "venue": "ICCV 2025",
+      "url": "https://openaccess.thecvf.com/content/ICCV2025/html/Huang_Reverse_Convolution_and_Its_Applications_to_Image_Restoration_ICCV_2025_paper.html"
+    },
+    {
+      "title": "Rotation Equivariant Mamba for Vision Tasks",
+      "venue": "IEEE Trans. on Pattern Analysis and Machine Intelligence, 2026",
+      "url": "https://www4.comp.polyu.edu.hk/~cslzhang/papers.htm"
+    },
+    {
+      "title": "BitMTP : When Multi-Token Prediction Meets Low-Bit Large Language Models",
+      "venue": "NeurIPS 2026",
+      "url": "https://www4.comp.polyu.edu.hk/~cslzhang/papers.htm"
+    },
+    {
+      "title": "Two Halves are More than One: Phase-wise Velocity Distillation for Fast and High-Quality Image Generation",
+      "venue": "NeurIPS 2026",
+      "url": "https://www4.comp.polyu.edu.hk/~cslzhang/papers.htm"
+    },
+    {
+      "title": "LDM-is-AE: Latent Diffusion is an Auto-Encoder for End-to-End Image Generation",
+      "venue": "NeurIPS 2026",
+      "url": "https://www4.comp.polyu.edu.hk/~cslzhang/papers.htm"
+    },
+    {
+      "title": "MESS: Multi-Exposure Sequence Synthesis for Generalizable Image Enhancement",
+      "venue": "NeurIPS 2026",
+      "url": "https://www4.comp.polyu.edu.hk/~cslzhang/papers.htm"
+    },
+    {
+      "title": "DepthMaster : Unified Monocular Depth Estimation for Perspective and Panoramic Images",
+      "venue": "NeurIPS 2026",
+      "url": "https://www4.comp.polyu.edu.hk/~cslzhang/papers.htm"
+    },
+    {
+      "title": "Text-Vision Co-Instructed Image Editing",
+      "venue": "NeurIPS 2026",
+      "url": "https://www4.comp.polyu.edu.hk/~cslzhang/papers.htm"
+    },
+    {
+      "title": "Tool-IQA: Augmenting Image Quality Assessment with Simple Tools",
+      "venue": "NeurIPS 2026",
+      "url": "https://www4.comp.polyu.edu.hk/~cslzhang/papers.htm"
+    },
+    {
+      "title": "Memorize When Needed: Decoupled Memory Control for Spatially Consistent Long-Horizon Video Generation",
+      "venue": "NeurIPS 2026",
+      "url": "https://www4.comp.polyu.edu.hk/~cslzhang/papers.htm"
+    },
+    {
+      "title": "AURA: An Autonomous Retouching Agent with Photographic Visual Thinking",
+      "venue": "NeurIPS 2026",
+      "url": "https://www4.comp.polyu.edu.hk/~cslzhang/papers.htm"
+    },
+    {
+      "title": "NSARM: Next-Scale Autoregressive Modeling for Robust Real-World Image Super-Resolution",
+      "venue": "NeurIPS 2026",
+      "url": "https://www4.comp.polyu.edu.hk/~cslzhang/papers.htm"
+    },
+    {
+      "title": "Breaking Modality Heterogeneity in Low-Bit Quantization for Large Vision-Language Models",
+      "venue": "NeurIPS 2026",
+      "url": "https://www4.comp.polyu.edu.hk/~cslzhang/papers.htm"
+    },
+    {
+      "title": "Towards Effective Multiple-in-One Image Restoration: A Sequential and Prompt Learning Strategy",
+      "venue": "Machine Intelligence Research, 2026",
+      "url": "https://www4.comp.polyu.edu.hk/~cslzhang/papers.htm"
+    },
+    {
+      "title": "LocateAnything : Fast and High-Quality Vision-Language Grounding with Parallel Box Decoding",
+      "venue": "ECCV 2026",
+      "url": "https://www4.comp.polyu.edu.hk/~cslzhang/papers.htm"
+    },
+    {
+      "title": "TIIF-Bench: How Does Your T2I Model Follow Your Instructions?",
+      "venue": "ECCV 2026",
+      "url": "https://www4.comp.polyu.edu.hk/~cslzhang/papers.htm"
+    },
+    {
+      "title": "Self-transcendence: Is External Feature Guidance Indispensable for Accelerating Diffusion Transformer Training?",
+      "venue": "ECCV 2026",
+      "url": "https://www4.comp.polyu.edu.hk/~cslzhang/papers.htm"
+    },
+    {
+      "title": "PhyDetEx : Detecting and Explaining the Physical Plausibility of T2V Models",
+      "venue": "ECCV 2026",
+      "url": "https://www4.comp.polyu.edu.hk/~cslzhang/papers.htm"
+    },
+    {
+      "title": "Dual Distribution Estimation for Zero-shot Noisy Test-Time Adaptation with VLMs",
+      "venue": "ECCV 2026",
+      "url": "https://www4.comp.polyu.edu.hk/~cslzhang/papers.htm"
+    },
+    {
+      "title": "OREO: Fidelity Alignment in 3D Generation via On-the-fly Rendering-Editing Optimization",
+      "venue": "ECCV 2026",
+      "url": "https://www4.comp.polyu.edu.hk/~cslzhang/papers.htm"
+    },
+    {
+      "title": "FlowPainter : Inpainting Optical Flow via Confidence-Guided Completion",
+      "venue": "ECCV 2026",
+      "url": "https://www4.comp.polyu.edu.hk/~cslzhang/papers.htm"
+    },
+    {
+      "title": "There and Back Again: A Flexible-Frame Transformer for Multi-Exposure Fusion",
+      "venue": "ECCV 2026",
+      "url": "https://www4.comp.polyu.edu.hk/~cslzhang/papers.htm"
+    },
+    {
+      "title": "ExpoMotion : A Large-Scale Benchmark and A Householder Projection Network for Multi-Exposure Fusion",
+      "venue": "ECCV 2026",
+      "url": "https://www4.comp.polyu.edu.hk/~cslzhang/papers.htm"
+    },
+    {
+      "title": "Perceiving Better Moments: Cover Frame Reselection and Enhancement for Live Photos with the Live2K Dataset",
+      "venue": "ECCV 2026",
+      "url": "https://www4.comp.polyu.edu.hk/~cslzhang/papers.htm"
+    },
+    {
+      "title": "CoCoEdit : Content-Consistent Image Editing via Region Regularized Reinforcement Learning",
+      "venue": "ICML 2026",
+      "url": "https://www4.comp.polyu.edu.hk/~cslzhang/papers.htm"
+    },
+    {
+      "title": "Diversity-Preserved Distribution Matching Distillation for Fast Visual Synthesis",
+      "venue": "ICML 2026",
+      "url": "https://www4.comp.polyu.edu.hk/~cslzhang/papers.htm"
+    },
+    {
+      "title": "LayerT2V: A Unified Multi-Layer Video Generation Framework",
+      "venue": "ICML 2026",
+      "url": "https://www4.comp.polyu.edu.hk/~cslzhang/papers.htm"
+    },
+    {
+      "title": "VOSR: A Vision-Only Generative Model for Image Super-Resolution",
+      "venue": "CVPR 2026",
+      "url": "https://www4.comp.polyu.edu.hk/~cslzhang/papers.htm"
+    },
+    {
+      "title": "GDPO-SR: Group Direct Preference Optimization for One-Step Generative Image Super-Resolution",
+      "venue": "CVPR 2026",
+      "url": "https://www4.comp.polyu.edu.hk/~cslzhang/papers.htm"
+    },
+    {
+      "title": "BinaryAttention : One-Bit QK-Attention for Vision and Diffusion Transformers",
+      "venue": "CVPR 2026",
+      "url": "https://www4.comp.polyu.edu.hk/~cslzhang/papers.htm"
+    },
+    {
+      "title": "Omni-3DEdit: Generalized Versatile 3D Editing in One-Pass",
+      "venue": "CVPR 2026. ( Highlight! )",
+      "url": "https://www4.comp.polyu.edu.hk/~cslzhang/papers.htm"
+    },
+    {
+      "title": "MICo-150K: A Comprehensive Dataset Advancing Multi-Image Composition",
+      "venue": "CVPR 2026",
+      "url": "https://www4.comp.polyu.edu.hk/~cslzhang/papers.htm"
+    },
+    {
+      "title": "VideoITG : Improving Multimodal Video Understanding with Instructed Temporal Grounding",
+      "venue": "CVPR 2026. ( Highlight! )",
+      "url": "https://www4.comp.polyu.edu.hk/~cslzhang/papers.htm"
+    },
+    {
+      "title": "Photo3D: Advancing Photorealistic 3D Generation through Structure‑Aligned Detail Enhancement",
+      "venue": "CVPR 2026",
+      "url": "https://www4.comp.polyu.edu.hk/~cslzhang/papers.htm"
+    },
+    {
+      "title": "ANTS: Adaptive Negative Textual Space Shaping for OOD Detection via Test-Time MLLM Understanding and Reasoning",
+      "venue": "CVPR 2026. ( Oral! )",
+      "url": "https://www4.comp.polyu.edu.hk/~cslzhang/papers.htm"
+    },
+    {
+      "title": "It Takes Two: A Duet of Periodicity and Directionality for Burst Flicker Removal",
+      "venue": "CVPR 2026",
+      "url": "https://www4.comp.polyu.edu.hk/~cslzhang/papers.htm"
+    },
+    {
+      "title": "One2Scene: Geometric Consistent Explorable 3D Scene Generation from a Single Image",
+      "venue": "ICLR 2026",
+      "url": "https://www4.comp.polyu.edu.hk/~cslzhang/papers.htm"
+    },
+    {
+      "title": "Many-for-Many: Unify the Training of Multiple Video and Image Generation and Manipulation Tasks",
+      "venue": "ICLR 2026",
+      "url": "https://www4.comp.polyu.edu.hk/~cslzhang/papers.htm"
+    },
+    {
+      "title": "BEVDilation : LiDAR-Centric Multi-Modal Fusion for 3D Object Detection",
+      "venue": "AAAI 2026",
+      "url": "https://www4.comp.polyu.edu.hk/~cslzhang/papers.htm"
+    },
+    {
+      "title": "Fast Multi-view Consistent 3D Editing with Video Priors",
+      "venue": "AAAI 2026",
+      "url": "https://www4.comp.polyu.edu.hk/~cslzhang/papers.htm"
+    },
+    {
+      "title": "AlignCVC : Aligning Cross-View Consistency for Single-Image-to-3D Generation",
+      "venue": "AAAI 2026",
+      "url": "https://www4.comp.polyu.edu.hk/~cslzhang/papers.htm"
+    },
+    {
+      "title": "GPSToken : Gaussian Parameterized Spatially-adaptive Tokenization for Image Representation and Generation",
+      "venue": "NeurIPS 2025",
+      "url": "https://www4.comp.polyu.edu.hk/~cslzhang/papers.htm"
+    },
+    {
+      "title": "DP 2 O-SR: Direct Perceptual Preference Optimization for Real-World Image Super-Resolution",
+      "venue": "NeurIPS 2025",
+      "url": "https://www4.comp.polyu.edu.hk/~cslzhang/papers.htm"
+    },
+    {
+      "title": "One-Step Diffusion for Detail-Rich and Temporally Consistent Video Super-Resolution",
+      "venue": "NeurIPS 2025",
+      "url": "https://www4.comp.polyu.edu.hk/~cslzhang/papers.htm"
+    },
+    {
+      "title": "InstructRestore : Region-Customized Image Restoration with Human Instructions",
+      "venue": "NeurIPS 2025",
+      "url": "https://www4.comp.polyu.edu.hk/~cslzhang/papers.htm"
+    },
+    {
+      "title": "DNAEdit : Direct Noise Alignment for Text-Guided Rectified Flow Editing",
+      "venue": "NeurIPS 2025 ( Spotlight )",
+      "url": "https://www4.comp.polyu.edu.hk/~cslzhang/papers.htm"
+    },
+    {
+      "title": "VisualQuality-R1: Reasoning-Induced Image Quality Assessment via Reinforcement Learning to Rank",
+      "venue": "NeurIPS 2025 ( Spotlight )",
+      "url": "https://www4.comp.polyu.edu.hk/~cslzhang/papers.htm"
+    },
+    {
+      "title": "MIRAGE: Assessing Hallucination in Multimodal Reasoning Chains of MLLM",
+      "venue": "NeurIPS 2025",
+      "url": "https://www4.comp.polyu.edu.hk/~cslzhang/papers.htm"
+    },
+    {
+      "title": "Perceive Anything: Recognize, Explain, Caption, and Segment Anything in Images and Videos",
+      "venue": "NeurIPS 2025",
+      "url": "https://www4.comp.polyu.edu.hk/~cslzhang/papers.htm"
+    },
+    {
+      "title": "Polyline Path Masked Attention for Vision Transformer",
+      "venue": "NeurIPS 2025 ( Spotlight )",
+      "url": "https://www4.comp.polyu.edu.hk/~cslzhang/papers.htm"
+    },
+    {
+      "title": "BurstDeflicker : A Benchmark Dataset for Flicker Removal in Dynamic Scenes",
+      "venue": "NeurIPS 2025 (Datasets and Benchmarks Track)",
+      "url": "https://www4.comp.polyu.edu.hk/~cslzhang/papers.htm"
+    },
+    {
+      "title": "Fine-structure Preserved Real-world Image Super-resolution via Transfer VAE Training",
+      "venue": "ICCV 2025",
+      "url": "https://www4.comp.polyu.edu.hk/~cslzhang/papers.htm"
+    },
+    {
+      "title": "Perceive, Understand and Restore: Real-World Image Super-Resolution with Autoregressive Multimodal Generative Models",
+      "venue": "ICCV 2025",
+      "url": "https://www4.comp.polyu.edu.hk/~cslzhang/papers.htm"
+    },
+    {
+      "title": "Generalized and Efficient 2D Gaussian Splatting for Arbitrary-Scale Super-Resolution",
+      "venue": "ICCV 2025",
+      "url": "https://www4.comp.polyu.edu.hk/~cslzhang/papers.htm"
+    },
+    {
+      "title": "Integrating Visual Interpretation and Linguistic Reasoning for Math Problem Solving",
+      "venue": "ICCV 2025",
+      "url": "https://www4.comp.polyu.edu.hk/~cslzhang/papers.htm"
+    },
+    {
+      "title": "InsViE-1M: Effective Instruction-based Video Editing with Elaborate Dataset Construction",
+      "venue": "ICCV 2025",
+      "url": "https://www4.comp.polyu.edu.hk/~cslzhang/papers.htm"
+    },
+    {
+      "title": "FiVE : A Fine-grained Video Editing Benchmark for Evaluating Emerging Diffusion and Rectified Flow Models",
+      "venue": "ICCV 2025",
+      "url": "https://www4.comp.polyu.edu.hk/~cslzhang/papers.htm"
+    },
+    {
+      "title": "Toward Generalized Image Quality Assessment: Relaxing the Perfect Reference Quality Assumption",
+      "venue": "CVPR 2025",
+      "url": "https://www4.comp.polyu.edu.hk/~cslzhang/papers.htm"
+    },
+    {
+      "title": "Pixel-level and Semantic-level Adjustable Super-resolution: A Dual- LoRA Approach",
+      "venue": "CVPR 2025",
+      "url": "https://www4.comp.polyu.edu.hk/~cslzhang/papers.htm"
+    },
+    {
+      "title": "MaSS13K: A Matting-level Semantic Segmentation Benchmark",
+      "venue": "CVPR 2025",
+      "url": "https://www4.comp.polyu.edu.hk/~cslzhang/papers.htm"
+    },
+    {
+      "title": "Progressive Rendering Distillation: Adapting Stable Diffusion for Instant Text-to-Mesh Generation without 3D Data",
+      "venue": "CVPR 2025",
+      "url": "https://www4.comp.polyu.edu.hk/~cslzhang/papers.htm"
+    },
+    {
+      "title": "RORem : Training a Robust Object Remover with Human-in-the-Loop",
+      "venue": "CVPR 2025",
+      "url": "https://www4.comp.polyu.edu.hk/~cslzhang/papers.htm"
+    },
+    {
+      "title": "Adversarial Diffusion Compression for Real-World Image Super-Resolution",
+      "venue": "CVPR 2025",
+      "url": "https://www4.comp.polyu.edu.hk/~cslzhang/papers.htm"
+    },
+    {
+      "title": "OSMamba : Omnidirectional Spectral Mamba with Dual-Domain Prior Generator for Exposure Correction",
+      "venue": "CVPR 2025",
+      "url": "https://www4.comp.polyu.edu.hk/~cslzhang/papers.htm"
+    },
+    {
+      "title": "Spatial-Mamba: Effective Visual State Space Models via Structure-Aware State Fusion",
+      "venue": "ICLR 2025",
+      "url": "https://www4.comp.polyu.edu.hk/~cslzhang/papers.htm"
+    },
+    {
+      "title": "FreCaS : Efficient Higher-Resolution Image Generation via Frequency-aware Cascaded Sampling",
+      "venue": "ICLR 2025",
+      "url": "https://www4.comp.polyu.edu.hk/~cslzhang/papers.htm"
+    },
+    {
+      "title": "Toward Generalizing Visual Brain Decoding to Unseen Subjects",
+      "venue": "ICLR 2025",
+      "url": "https://www4.comp.polyu.edu.hk/~cslzhang/papers.htm"
+    },
+    {
+      "title": "Visual-O1: Understanding Ambiguous Instructions via Multi-modal Multi-turn Chain-of-thoughts Reasoning",
+      "venue": "ICLR 2025",
+      "url": "https://www4.comp.polyu.edu.hk/~cslzhang/papers.htm"
+    },
+    {
+      "title": "GaussianSR : High Fidelity 2D Gaussian Splatting for Arbitrary-Scale Image Super-Resolution",
+      "venue": "AAAI 2025",
+      "url": "https://www4.comp.polyu.edu.hk/~cslzhang/papers.htm"
+    },
+    {
+      "title": "SyncNoise : Geometrically Consistent Noise Prediction for Text-based 3D Scene Editing",
+      "venue": "AAAI 2025",
+      "url": "https://www4.comp.polyu.edu.hk/~cslzhang/papers.htm"
+    },
+    {
+      "title": "Improving the Stability and Efficiency of Diffusion Models for Content Consistent Super-Resolution",
+      "venue": "IEEE Trans. on Image Processing, 2026",
+      "url": "https://www4.comp.polyu.edu.hk/~cslzhang/papers.htm"
+    },
+    {
+      "title": "TokenPacker : Efficient Visual Projector for Multimodal LLM",
+      "venue": "International Journal of Computer Vision , 2025",
+      "url": "https://www4.comp.polyu.edu.hk/~cslzhang/papers.htm"
+    },
+    {
+      "title": "Restoration Adaptation for Semantic Segmentation on Low Quality Images",
+      "venue": "International Journal of Computer Vision , 2026",
+      "url": "https://www4.comp.polyu.edu.hk/~cslzhang/papers.htm"
+    },
+    {
+      "title": "Don’t Let Your Robot Be Harmful: Responsible Robotic Manipulation via Safety-As-Policy",
+      "venue": "IEEE Robotics and Automation Letters 2025",
+      "url": "https://doi.org/10.1109/LRA.2025.3623027"
+    },
+    {
+      "title": "Knowledge Regularized Negative Feature Tuning of Vision-Language Models for Out-of-Distribution Detection",
+      "venue": "Proceedings of the 33rd ACM International Conference on Multimedia 2025",
+      "url": "https://doi.org/10.1145/3746027.3755120"
+    },
+    {
+      "title": "EMBANet: A flexible efficient multi-branch attention network",
+      "venue": "Neural Networks 2025",
+      "url": "https://doi.org/10.1016/j.neunet.2025.107248"
+    },
+    {
+      "title": "A Comprehensive Study of Multimodal Large Language Models for Image Quality Assessment",
+      "venue": "Lecture Notes in Computer Science 2025",
+      "url": "https://doi.org/10.1007/978-3-031-72904-1_9"
+    },
+    {
+      "title": "General Geometry-Aware Weakly Supervised 3D Object Detection",
+      "venue": "Lecture Notes in Computer Science 2025",
+      "url": "https://doi.org/10.1007/978-3-031-72983-6_17"
+    },
+    {
+      "title": "IVAC-$\\mathbf {P^{2}L}$: Leveraging Irregular Repetition Priors for Improving Video Action Counting",
+      "venue": "IEEE Transactions on Multimedia 2025",
+      "url": "https://doi.org/10.1109/TMM.2025.3604935"
+    },
+    {
+      "title": "Open Vocabulary 3D Scene Understanding via Geometry Guided Self-Distillation",
+      "venue": "Lecture Notes in Computer Science 2025",
+      "url": "https://doi.org/10.1007/978-3-031-72633-0_25"
+    },
+    {
+      "title": "ScaleDreamer: Scalable Text-to-3D Synthesis with Asynchronous Score Distillation",
+      "venue": "Lecture Notes in Computer Science 2025",
+      "url": "https://doi.org/10.1007/978-3-031-72667-5_1"
+    },
+    {
+      "title": "Source Prompt Disentangled Inversion for Boosting Image Editability with Diffusion Models",
+      "venue": "Lecture Notes in Computer Science 2025",
+      "url": "https://doi.org/10.1007/978-3-031-73347-5_23"
+    },
+    {
+      "title": "Point-DAE: Denoising Autoencoders for Self-Supervised Point Cloud Learning",
+      "venue": "IEEE Transactions on Neural Networks and Learning Systems 2025",
+      "url": "https://doi.org/10.1109/TNNLS.2025.3557055"
+    }
+  ]
+}

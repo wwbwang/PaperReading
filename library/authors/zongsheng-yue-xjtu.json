@@ -1,0 +1,61 @@
+{
+  "retrieved_at": "2026-11-29T06:28:24.766734+00:00",
+  "sources": [
+    {
+      "url": "https://zsyoaoa.github.io/",
+      "retrieved_at": "2026-11-29T06:28:24.766734+00:00"
+    },
+    {
+      "url": "https://zsyoaoa.github.io/",
+      "retrieved_at": "2026-11-29T06:28:24.766734+00:00",
+      "sha256": "0a22c7f2d3a6ac6801e3808d4f0ee9f9cc4424563f5145e4ada32cf015db0980"
+    },
+    {
+      "url": "https://openaccess.thecvf.com/CVPR2025?day=all",
+      "retrieved_at": "2026-11-29T06:28:24.766734+00:00",
+      "sha256": "2f08dc191b870530993ba6a5a79e8c8ae812f158b6a30b21a96f3b190af96bfa"
+    },
+    {
+      "url": "https://openaccess.thecvf.com/ICCV2025?day=all",
+      "retrieved_at": "2026-11-29T06:28:24.766734+00:00",
+      "sha256": "e684fe760c417a35c2f1e9a5acb3015a192fce10e566086e2d4bf7f78cbb97fe"
+    }
+  ],
+  "publications": [
+    {
+      "title": "Degradation-Guided One-Step Image Super-Resolution with Diffusion Priors",
+      "venue": "IEEE Transactions on Image Processing( TIP ), 2025.",
+      "url": "https://zsyoaoa.github.io/"
+    },
+    {
+      "title": "AnyBokeh: Physics-Guided Any-to-Any Bokeh Editing with Optical Fingerprint Transfer",
+      "venue": "Neural Information Processing Systems( NeurIPS ), 2026.",
+      "url": "https://zsyoaoa.github.io/"
+    },
+    {
+      "title": "MOWA: Multiple-in-One Image Warping Model",
+      "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence( TPAMI ), 2025.",
+      "url": "https://zsyoaoa.github.io/"
+    },
+    {
+      "title": "Arbitrary-steps Image Super-resolution via Diffusion Inversion",
+      "venue": "CVPR 2025",
+      "url": "https://openaccess.thecvf.com/content/CVPR2025/html/Yue_Arbitrary-steps_Image_Super-resolution_via_Diffusion_Inversion_CVPR_2025_paper.html"
+    },
+    {
+      "title": "Denoising as Adaptation: Noise-Space Domain Adaptation for Image Restoration",
+      "venue": "International Conference on Learning Representations( ICLR ), 2025.",
+      "url": "https://zsyoaoa.github.io/"
+    },
+    {
+      "title": "Efficient Diffusion Model for Image Restoration by Residual Shifting",
+      "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence( TPAMI ), 2025.",
+      "url": "https://zsyoaoa.github.io/"
+    },
+    {
+      "title": "Omegance: A Single Parameter for Various Granularities in Diffusion-Based Synthesis",
+      "venue": "ICCV 2025",
+      "url": "https://openaccess.thecvf.com/content/ICCV2025/html/Hou_Omegance_A_Single_Parameter_for_Various_Granularities_in_Diffusion-Based_Synthesis_ICCV_2025_paper.html"
+    }
+  ]
+}

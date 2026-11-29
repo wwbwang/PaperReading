@@ -1,0 +1,1355 @@
+{
+  "35edcba9a60629774c276514": {
+    "doi": "10.1145/3799902.3811147",
+    "publisher_url": "https://doi.org/10.1145/3799902.3811147",
+    "schedule_url": "https://doi.org/10.1145/3799902.3811147",
+    "pdf_url": "",
+    "arxiv_url": "https://arxiv.org/abs/2604.19039v1"
+  },
+  "4b066e32bd118cc8e245fdce": {
+    "doi": "10.1145/3799902.3811149",
+    "publisher_url": "https://doi.org/10.1145/3799902.3811149",
+    "schedule_url": "https://doi.org/10.1145/3799902.3811149",
+    "pdf_url": "",
+    "arxiv_url": "https://arxiv.org/abs/2606.21300v1"
+  },
+  "8aa938540a28e7edf7e4fb30": {
+    "doi": "10.1145/3799902.3811067",
+    "publisher_url": "https://doi.org/10.1145/3799902.3811067",
+    "schedule_url": "https://doi.org/10.1145/3799902.3811067",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3799902.3811067"
+  },
+  "papers_1023": {
+    "doi": "10.1145/3799902.3811172",
+    "publisher_url": "https://doi.org/10.1145/3799902.3811172",
+    "schedule_url": "https://doi.org/10.1145/3799902.3811172",
+    "pdf_url": "",
+    "arxiv_url": "https://arxiv.org/abs/2606.22945v2"
+  },
+  "papers_1049": {
+    "doi": "10.1145/3799902.3811174",
+    "publisher_url": "https://doi.org/10.1145/3799902.3811174",
+    "schedule_url": "https://doi.org/10.1145/3799902.3811174",
+    "pdf_url": "",
+    "arxiv_url": "https://arxiv.org/abs/2605.13293v1"
+  },
+  "papers_1102": {
+    "doi": "10.1145/3799902.3811185",
+    "publisher_url": "https://doi.org/10.1145/3799902.3811185",
+    "schedule_url": "https://doi.org/10.1145/3799902.3811185",
+    "pdf_url": "",
+    "arxiv_url": "https://arxiv.org/abs/2605.24390v1"
+  },
+  "papers_1103": {
+    "doi": "10.1145/3799902.3811186",
+    "publisher_url": "https://doi.org/10.1145/3799902.3811186",
+    "schedule_url": "https://doi.org/10.1145/3799902.3811186",
+    "pdf_url": "",
+    "arxiv_url": "https://arxiv.org/abs/2606.04880v1"
+  },
+  "papers_1123": {
+    "doi": "10.1145/3811369",
+    "publisher_url": "https://doi.org/10.1145/3811369",
+    "schedule_url": "https://doi.org/10.1145/3811369",
+    "pdf_url": "",
+    "arxiv_url": "https://arxiv.org/abs/2602.05081v2"
+  },
+  "papers_1130": {
+    "doi": "10.1145/3799902.3811189",
+    "publisher_url": "https://doi.org/10.1145/3799902.3811189",
+    "schedule_url": "https://doi.org/10.1145/3799902.3811189",
+    "pdf_url": "",
+    "arxiv_url": "https://arxiv.org/abs/2602.00898v2"
+  },
+  "papers_1138": {
+    "doi": "10.1145/3811371",
+    "publisher_url": "https://doi.org/10.1145/3811371",
+    "schedule_url": "https://doi.org/10.1145/3811371",
+    "pdf_url": "",
+    "arxiv_url": "https://arxiv.org/abs/2602.12105v2"
+  },
+  "papers_1212": {
+    "doi": "10.1145/3799902.3811200",
+    "publisher_url": "https://doi.org/10.1145/3799902.3811200",
+    "schedule_url": "https://doi.org/10.1145/3799902.3811200",
+    "pdf_url": "",
+    "arxiv_url": "https://arxiv.org/abs/2605.06658v1"
+  },
+  "papers_1219": {
+    "doi": "10.1145/3799902.3811202",
+    "publisher_url": "https://doi.org/10.1145/3799902.3811202",
+    "schedule_url": "https://doi.org/10.1145/3799902.3811202",
+    "pdf_url": "",
+    "arxiv_url": "https://arxiv.org/abs/2512.18181v3"
+  },
+  "papers_1260": {
+    "doi": "10.1145/3799902.3811203",
+    "publisher_url": "https://doi.org/10.1145/3799902.3811203",
+    "schedule_url": "https://doi.org/10.1145/3799902.3811203",
+    "pdf_url": "",
+    "arxiv_url": "https://arxiv.org/abs/2608.15934v1"
+  },
+  "papers_1273": {
+    "doi": "10.1145/3799902.3811205",
+    "publisher_url": "https://doi.org/10.1145/3799902.3811205",
+    "schedule_url": "https://doi.org/10.1145/3799902.3811205",
+    "pdf_url": "",
+    "arxiv_url": "https://arxiv.org/abs/2605.13333v1"
+  },
+  "papers_128": {
+    "doi": "10.1145/3811278",
+    "publisher_url": "https://doi.org/10.1145/3811278",
+    "schedule_url": "https://doi.org/10.1145/3811278",
+    "pdf_url": "",
+    "arxiv_url": "https://arxiv.org/abs/2506.18867v4"
+  },
+  "papers_1360": {
+    "doi": "10.1145/3811378",
+    "publisher_url": "https://doi.org/10.1145/3811378",
+    "schedule_url": "https://doi.org/10.1145/3811378",
+    "pdf_url": "",
+    "arxiv_url": "https://arxiv.org/abs/2605.06593v1"
+  },
+  "papers_1388": {
+    "doi": "10.1145/3799902.3811212",
+    "publisher_url": "https://doi.org/10.1145/3799902.3811212",
+    "schedule_url": "https://doi.org/10.1145/3799902.3811212",
+    "pdf_url": "",
+    "arxiv_url": "https://arxiv.org/abs/2604.28016v1"
+  },
+  "papers_1390": {
+    "doi": "10.1145/3799902.3811213",
+    "publisher_url": "https://doi.org/10.1145/3799902.3811213",
+    "schedule_url": "https://doi.org/10.1145/3799902.3811213",
+    "pdf_url": "",
+    "arxiv_url": "https://arxiv.org/abs/2607.16739v1"
+  },
+  "papers_1402": {
+    "doi": "10.1145/3799902.3811214",
+    "publisher_url": "https://doi.org/10.1145/3799902.3811214",
+    "schedule_url": "https://doi.org/10.1145/3799902.3811214",
+    "pdf_url": "",
+    "arxiv_url": "https://arxiv.org/abs/2602.06937v2"
+  },
+  "papers_1405": {
+    "doi": "10.1145/3811380",
+    "publisher_url": "https://doi.org/10.1145/3811380",
+    "schedule_url": "https://doi.org/10.1145/3811380",
+    "pdf_url": "",
+    "arxiv_url": "https://arxiv.org/abs/2605.03623v1"
+  },
+  "papers_1416": {
+    "doi": "10.1145/3799902.3811215",
+    "publisher_url": "https://doi.org/10.1145/3799902.3811215",
+    "schedule_url": "https://doi.org/10.1145/3799902.3811215",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3799902.3811215",
+    "arxiv_url": "https://arxiv.org/abs/2605.20872v1"
+  },
+  "papers_1432": {
+    "doi": "10.1145/3811385",
+    "publisher_url": "https://doi.org/10.1145/3811385",
+    "schedule_url": "https://doi.org/10.1145/3811385",
+    "pdf_url": "",
+    "arxiv_url": "https://arxiv.org/abs/2607.16946v1"
+  },
+  "papers_145": {
+    "doi": "10.1145/3799902.3811038",
+    "publisher_url": "https://doi.org/10.1145/3799902.3811038",
+    "schedule_url": "https://doi.org/10.1145/3799902.3811038",
+    "pdf_url": "",
+    "arxiv_url": "https://arxiv.org/abs/2606.29148v1"
+  },
+  "papers_148": {
+    "doi": "10.1145/3811282",
+    "publisher_url": "https://doi.org/10.1145/3811282",
+    "schedule_url": "https://doi.org/10.1145/3811282",
+    "pdf_url": "",
+    "arxiv_url": "https://arxiv.org/abs/2512.03028v3"
+  },
+  "papers_1506": {
+    "doi": "10.1145/3799902.3811220",
+    "publisher_url": "https://doi.org/10.1145/3799902.3811220",
+    "schedule_url": "https://doi.org/10.1145/3799902.3811220",
+    "pdf_url": "",
+    "arxiv_url": "https://arxiv.org/abs/2607.14645v2"
+  },
+  "papers_159": {
+    "doi": "10.1145/3811284",
+    "publisher_url": "https://doi.org/10.1145/3811284",
+    "schedule_url": "https://doi.org/10.1145/3811284",
+    "pdf_url": "",
+    "arxiv_url": "https://arxiv.org/abs/2607.08741v1"
+  },
+  "papers_1624": {
+    "doi": "10.1145/3811396",
+    "publisher_url": "https://doi.org/10.1145/3811396",
+    "schedule_url": "https://doi.org/10.1145/3811396",
+    "pdf_url": "",
+    "arxiv_url": "https://arxiv.org/abs/2602.10712v2"
+  },
+  "papers_1711": {
+    "doi": "10.1145/3799902.3811229",
+    "publisher_url": "https://doi.org/10.1145/3799902.3811229",
+    "schedule_url": "https://doi.org/10.1145/3799902.3811229",
+    "pdf_url": "",
+    "arxiv_url": "https://arxiv.org/abs/2605.06408v1"
+  },
+  "papers_1717": {
+    "doi": "10.1145/3811400",
+    "publisher_url": "https://doi.org/10.1145/3811400",
+    "schedule_url": "https://doi.org/10.1145/3811400",
+    "pdf_url": "",
+    "arxiv_url": "https://arxiv.org/abs/2606.02919v3"
+  },
+  "papers_185": {
+    "doi": "10.1145/3799902.3811044",
+    "publisher_url": "https://doi.org/10.1145/3799902.3811044",
+    "schedule_url": "https://doi.org/10.1145/3799902.3811044",
+    "pdf_url": "",
+    "arxiv_url": "https://arxiv.org/abs/2606.24564v5"
+  },
+  "papers_204": {
+    "doi": "10.1145/3799902.3811046",
+    "publisher_url": "https://doi.org/10.1145/3799902.3811046",
+    "schedule_url": "https://doi.org/10.1145/3799902.3811046",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3799902.3811046",
+    "arxiv_url": "https://arxiv.org/abs/2606.12562v2"
+  },
+  "papers_239": {
+    "doi": "10.1145/3799902.3811049",
+    "publisher_url": "https://doi.org/10.1145/3799902.3811049",
+    "schedule_url": "https://doi.org/10.1145/3799902.3811049",
+    "pdf_url": "",
+    "arxiv_url": "https://arxiv.org/abs/2604.22554v1"
+  },
+  "papers_251": {
+    "doi": "10.1145/3811299",
+    "publisher_url": "https://doi.org/10.1145/3811299",
+    "schedule_url": "https://doi.org/10.1145/3811299",
+    "pdf_url": "",
+    "arxiv_url": "https://arxiv.org/abs/2605.11536v2"
+  },
+  "papers_264": {
+    "doi": "10.1145/3799902.3811053",
+    "publisher_url": "https://doi.org/10.1145/3799902.3811053",
+    "schedule_url": "https://doi.org/10.1145/3799902.3811053",
+    "pdf_url": "",
+    "arxiv_url": "https://arxiv.org/abs/2506.22899v3"
+  },
+  "papers_283": {
+    "doi": "10.1145/3799902.3811054",
+    "publisher_url": "https://doi.org/10.1145/3799902.3811054",
+    "schedule_url": "https://doi.org/10.1145/3799902.3811054",
+    "pdf_url": "",
+    "arxiv_url": "https://arxiv.org/abs/2601.23065v2"
+  },
+  "papers_295": {
+    "doi": "10.1145/3799902.3811057",
+    "publisher_url": "https://doi.org/10.1145/3799902.3811057",
+    "schedule_url": "https://doi.org/10.1145/3799902.3811057",
+    "pdf_url": "",
+    "arxiv_url": "https://arxiv.org/abs/2606.31579v1"
+  },
+  "papers_298": {
+    "doi": "10.1145/3799902.3811058",
+    "publisher_url": "https://doi.org/10.1145/3799902.3811058",
+    "schedule_url": "https://doi.org/10.1145/3799902.3811058",
+    "pdf_url": "",
+    "arxiv_url": "https://arxiv.org/abs/2605.09279v1"
+  },
+  "papers_320": {
+    "doi": "10.1145/3811304",
+    "publisher_url": "https://doi.org/10.1145/3811304",
+    "schedule_url": "https://doi.org/10.1145/3811304",
+    "pdf_url": "",
+    "arxiv_url": "https://arxiv.org/abs/2605.00658v1"
+  },
+  "papers_332": {
+    "doi": "10.1145/3799902.3811064",
+    "publisher_url": "https://doi.org/10.1145/3799902.3811064",
+    "schedule_url": "https://doi.org/10.1145/3799902.3811064",
+    "pdf_url": "",
+    "arxiv_url": "https://arxiv.org/abs/2605.25426v1"
+  },
+  "papers_354": {
+    "doi": "10.1145/3811308",
+    "publisher_url": "https://doi.org/10.1145/3811308",
+    "schedule_url": "https://doi.org/10.1145/3811308",
+    "pdf_url": "",
+    "arxiv_url": "https://arxiv.org/abs/2606.18243v1"
+  },
+  "papers_393": {
+    "doi": "10.1145/3799902.3811075",
+    "publisher_url": "https://doi.org/10.1145/3799902.3811075",
+    "schedule_url": "https://doi.org/10.1145/3799902.3811075",
+    "pdf_url": "",
+    "arxiv_url": "https://arxiv.org/abs/2511.04025v2"
+  },
+  "papers_395": {
+    "doi": "10.1145/3799902.3811076",
+    "publisher_url": "https://doi.org/10.1145/3799902.3811076",
+    "schedule_url": "https://doi.org/10.1145/3799902.3811076",
+    "pdf_url": "",
+    "arxiv_url": "https://arxiv.org/abs/2507.01110v4"
+  },
+  "papers_413": {
+    "doi": "10.1145/3811312",
+    "publisher_url": "https://doi.org/10.1145/3811312",
+    "schedule_url": "https://doi.org/10.1145/3811312",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3811312"
+  },
+  "papers_428": {
+    "doi": "10.1145/3811313",
+    "publisher_url": "https://doi.org/10.1145/3811313",
+    "schedule_url": "https://doi.org/10.1145/3811313",
+    "pdf_url": "",
+    "arxiv_url": "https://arxiv.org/abs/2606.06498v2"
+  },
+  "papers_439": {
+    "doi": "10.1145/3799902.3811085",
+    "publisher_url": "https://doi.org/10.1145/3799902.3811085",
+    "schedule_url": "https://doi.org/10.1145/3799902.3811085",
+    "pdf_url": "",
+    "arxiv_url": "https://arxiv.org/abs/2601.19843v3"
+  },
+  "papers_465": {
+    "doi": "10.1145/3811315",
+    "publisher_url": "https://doi.org/10.1145/3811315",
+    "schedule_url": "https://doi.org/10.1145/3811315",
+    "pdf_url": "",
+    "arxiv_url": "https://arxiv.org/abs/2607.17725v1"
+  },
+  "papers_482": {
+    "doi": "10.1145/3799902.3811092",
+    "publisher_url": "https://doi.org/10.1145/3799902.3811092",
+    "schedule_url": "https://doi.org/10.1145/3799902.3811092",
+    "pdf_url": "",
+    "arxiv_url": "https://arxiv.org/abs/2605.30925v1"
+  },
+  "papers_497": {
+    "doi": "10.1145/3799902.3811095",
+    "publisher_url": "https://doi.org/10.1145/3799902.3811095",
+    "schedule_url": "https://doi.org/10.1145/3799902.3811095",
+    "pdf_url": "",
+    "arxiv_url": "https://arxiv.org/abs/2510.18189v2"
+  },
+  "papers_553": {
+    "doi": "10.1145/3799902.3811099",
+    "publisher_url": "https://doi.org/10.1145/3799902.3811099",
+    "schedule_url": "https://doi.org/10.1145/3799902.3811099",
+    "pdf_url": "",
+    "arxiv_url": "https://arxiv.org/abs/2605.05664v1"
+  },
+  "papers_570": {
+    "doi": "10.1145/3811323",
+    "publisher_url": "https://doi.org/10.1145/3811323",
+    "schedule_url": "https://doi.org/10.1145/3811323",
+    "pdf_url": "",
+    "arxiv_url": "https://arxiv.org/abs/2605.01536v1"
+  },
+  "papers_593": {
+    "doi": "10.1145/3799902.3811104",
+    "publisher_url": "https://doi.org/10.1145/3799902.3811104",
+    "schedule_url": "https://doi.org/10.1145/3799902.3811104",
+    "pdf_url": "",
+    "arxiv_url": "https://arxiv.org/abs/2605.00548v2"
+  },
+  "papers_613": {
+    "doi": "10.1145/3799902.3811108",
+    "publisher_url": "https://doi.org/10.1145/3799902.3811108",
+    "schedule_url": "https://doi.org/10.1145/3799902.3811108",
+    "pdf_url": "",
+    "arxiv_url": "https://arxiv.org/abs/2609.16385v1"
+  },
+  "papers_624": {
+    "doi": "10.1145/3811327",
+    "publisher_url": "https://doi.org/10.1145/3811327",
+    "schedule_url": "https://doi.org/10.1145/3811327",
+    "pdf_url": "",
+    "arxiv_url": "https://arxiv.org/abs/2605.23088v1"
+  },
+  "papers_658": {
+    "doi": "10.1145/3799902.3811119",
+    "publisher_url": "https://doi.org/10.1145/3799902.3811119",
+    "schedule_url": "https://doi.org/10.1145/3799902.3811119",
+    "pdf_url": "",
+    "arxiv_url": "https://arxiv.org/abs/2605.05095v1"
+  },
+  "papers_678": {
+    "doi": "10.1145/3811330",
+    "publisher_url": "https://doi.org/10.1145/3811330",
+    "schedule_url": "https://doi.org/10.1145/3811330",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3811330",
+    "arxiv_url": "https://arxiv.org/abs/2601.19683v2"
+  },
+  "papers_708": {
+    "doi": "10.1145/3799902.3811122",
+    "publisher_url": "https://doi.org/10.1145/3799902.3811122",
+    "schedule_url": "https://doi.org/10.1145/3799902.3811122",
+    "pdf_url": "",
+    "arxiv_url": "https://arxiv.org/abs/2601.18993v2"
+  },
+  "papers_716": {
+    "doi": "10.1145/3799902.3811124",
+    "publisher_url": "https://doi.org/10.1145/3799902.3811124",
+    "schedule_url": "https://doi.org/10.1145/3799902.3811124",
+    "pdf_url": "",
+    "arxiv_url": "https://arxiv.org/abs/2602.09016v3"
+  },
+  "papers_732": {
+    "doi": "10.1145/3799902.3811126",
+    "publisher_url": "https://doi.org/10.1145/3799902.3811126",
+    "schedule_url": "https://doi.org/10.1145/3799902.3811126",
+    "pdf_url": "",
+    "arxiv_url": "https://arxiv.org/abs/2602.04349v3"
+  },
+  "papers_744": {
+    "doi": "10.1145/3811338",
+    "publisher_url": "https://doi.org/10.1145/3811338",
+    "schedule_url": "https://doi.org/10.1145/3811338",
+    "pdf_url": "",
+    "arxiv_url": "https://arxiv.org/abs/2509.00406v3"
+  },
+  "papers_753": {
+    "doi": "10.1145/3799902.3811129",
+    "publisher_url": "https://doi.org/10.1145/3799902.3811129",
+    "schedule_url": "https://doi.org/10.1145/3799902.3811129",
+    "pdf_url": "",
+    "arxiv_url": "https://arxiv.org/abs/2605.23178v1"
+  },
+  "papers_764": {
+    "doi": "10.1145/3799902.3811133",
+    "publisher_url": "https://doi.org/10.1145/3799902.3811133",
+    "schedule_url": "https://doi.org/10.1145/3799902.3811133",
+    "pdf_url": "",
+    "arxiv_url": "https://arxiv.org/abs/2606.06901v1"
+  },
+  "papers_791": {
+    "doi": "10.1145/3811343",
+    "publisher_url": "https://doi.org/10.1145/3811343",
+    "schedule_url": "https://doi.org/10.1145/3811343",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3811343"
+  },
+  "papers_795": {
+    "doi": "10.1145/3799902.3811135",
+    "publisher_url": "https://doi.org/10.1145/3799902.3811135",
+    "schedule_url": "https://doi.org/10.1145/3799902.3811135",
+    "pdf_url": "",
+    "arxiv_url": "https://arxiv.org/abs/2605.13838v3"
+  },
+  "papers_808": {
+    "doi": "10.1145/3811344",
+    "publisher_url": "https://doi.org/10.1145/3811344",
+    "schedule_url": "https://doi.org/10.1145/3811344",
+    "pdf_url": "",
+    "arxiv_url": "https://arxiv.org/abs/2607.13563v1"
+  },
+  "papers_835": {
+    "doi": "10.1145/3799902.3811141",
+    "publisher_url": "https://doi.org/10.1145/3799902.3811141",
+    "schedule_url": "https://doi.org/10.1145/3799902.3811141",
+    "pdf_url": "",
+    "arxiv_url": "https://arxiv.org/abs/2604.23774v2"
+  },
+  "papers_836": {
+    "doi": "10.1145/3799902.3811142",
+    "publisher_url": "https://doi.org/10.1145/3799902.3811142",
+    "schedule_url": "https://doi.org/10.1145/3799902.3811142",
+    "pdf_url": "",
+    "arxiv_url": "https://arxiv.org/abs/2601.05127v2"
+  },
+  "papers_837": {
+    "doi": "10.1145/3811346",
+    "publisher_url": "https://doi.org/10.1145/3811346",
+    "schedule_url": "https://doi.org/10.1145/3811346",
+    "pdf_url": "",
+    "arxiv_url": "https://arxiv.org/abs/2605.28401v1"
+  },
+  "papers_839": {
+    "doi": "10.1145/3811347",
+    "publisher_url": "https://doi.org/10.1145/3811347",
+    "schedule_url": "https://doi.org/10.1145/3811347",
+    "pdf_url": "",
+    "arxiv_url": "https://arxiv.org/abs/2604.27361v1"
+  },
+  "papers_840": {
+    "doi": "10.1145/3811348",
+    "publisher_url": "https://doi.org/10.1145/3811348",
+    "schedule_url": "https://doi.org/10.1145/3811348",
+    "pdf_url": "",
+    "arxiv_url": "https://arxiv.org/abs/2604.27329v1"
+  },
+  "papers_860": {
+    "doi": "10.1145/3799902.3811145",
+    "publisher_url": "https://doi.org/10.1145/3799902.3811145",
+    "schedule_url": "https://doi.org/10.1145/3799902.3811145",
+    "pdf_url": "",
+    "arxiv_url": "https://arxiv.org/abs/2606.22880v1"
+  },
+  "papers_861": {
+    "doi": "10.1145/3799902.3811146",
+    "publisher_url": "https://doi.org/10.1145/3799902.3811146",
+    "schedule_url": "https://doi.org/10.1145/3799902.3811146",
+    "pdf_url": "",
+    "arxiv_url": "https://arxiv.org/abs/2605.03235v1"
+  },
+  "papers_869": {
+    "doi": "10.1145/3811350",
+    "publisher_url": "https://doi.org/10.1145/3811350",
+    "schedule_url": "https://doi.org/10.1145/3811350",
+    "pdf_url": "",
+    "arxiv_url": "https://arxiv.org/abs/2605.08824v1"
+  },
+  "papers_877": {
+    "doi": "10.1145/3811351",
+    "publisher_url": "https://doi.org/10.1145/3811351",
+    "schedule_url": "https://doi.org/10.1145/3811351",
+    "pdf_url": "",
+    "arxiv_url": "https://arxiv.org/abs/2606.14173v2"
+  },
+  "papers_881": {
+    "doi": "10.1145/3811352",
+    "publisher_url": "https://doi.org/10.1145/3811352",
+    "schedule_url": "https://doi.org/10.1145/3811352",
+    "pdf_url": "",
+    "arxiv_url": "https://arxiv.org/abs/2605.21766v1"
+  },
+  "papers_898": {
+    "doi": "10.1145/3799902.3811155",
+    "publisher_url": "https://doi.org/10.1145/3799902.3811155",
+    "schedule_url": "https://doi.org/10.1145/3799902.3811155",
+    "pdf_url": "",
+    "arxiv_url": "https://arxiv.org/abs/2604.23537v1"
+  },
+  "papers_901": {
+    "doi": "10.1145/3799902.3811156",
+    "publisher_url": "https://doi.org/10.1145/3799902.3811156",
+    "schedule_url": "https://doi.org/10.1145/3799902.3811156",
+    "pdf_url": "",
+    "arxiv_url": "https://arxiv.org/abs/2508.07240v3"
+  },
+  "papers_912": {
+    "doi": "10.1145/3799902.3811157",
+    "publisher_url": "https://doi.org/10.1145/3799902.3811157",
+    "schedule_url": "https://doi.org/10.1145/3799902.3811157",
+    "pdf_url": "",
+    "arxiv_url": "https://arxiv.org/abs/2605.02742v1"
+  },
+  "papers_934": {
+    "doi": "10.1145/3799902.3811159",
+    "publisher_url": "https://doi.org/10.1145/3799902.3811159",
+    "schedule_url": "https://doi.org/10.1145/3799902.3811159",
+    "pdf_url": "",
+    "arxiv_url": "https://arxiv.org/abs/2606.12153v1"
+  },
+  "papers_946": {
+    "doi": "10.1145/3799902.3811162",
+    "publisher_url": "https://doi.org/10.1145/3799902.3811162",
+    "schedule_url": "https://doi.org/10.1145/3799902.3811162",
+    "pdf_url": "",
+    "arxiv_url": "https://arxiv.org/abs/2510.13048v3"
+  },
+  "papers_959": {
+    "doi": "10.1145/3799902.3811166",
+    "publisher_url": "https://doi.org/10.1145/3799902.3811166",
+    "schedule_url": "https://doi.org/10.1145/3799902.3811166",
+    "pdf_url": "",
+    "arxiv_url": "https://arxiv.org/abs/2508.10201v4"
+  },
+  "papers_961": {
+    "doi": "10.1145/3799902.3811167",
+    "publisher_url": "https://doi.org/10.1145/3799902.3811167",
+    "schedule_url": "https://doi.org/10.1145/3799902.3811167",
+    "pdf_url": "",
+    "arxiv_url": "https://arxiv.org/abs/2607.14481v1"
+  },
+  "papers_968": {
+    "doi": "10.1145/3811356",
+    "publisher_url": "https://doi.org/10.1145/3811356",
+    "schedule_url": "https://doi.org/10.1145/3811356",
+    "pdf_url": "",
+    "arxiv_url": "https://arxiv.org/abs/2609.04500v1"
+  },
+  "papers_996": {
+    "doi": "10.1145/3811360",
+    "publisher_url": "https://doi.org/10.1145/3811360",
+    "schedule_url": "https://doi.org/10.1145/3811360",
+    "pdf_url": "",
+    "arxiv_url": "https://arxiv.org/abs/2604.21689v1"
+  },
+  "papers_998": {
+    "doi": "10.1145/3799902.3811169",
+    "publisher_url": "https://doi.org/10.1145/3799902.3811169",
+    "schedule_url": "https://doi.org/10.1145/3799902.3811169",
+    "pdf_url": "",
+    "arxiv_url": "https://arxiv.org/abs/2606.23270v1"
+  },
+  "papers_466": {
+    "doi": "10.1145/3799902.3811088",
+    "arxiv_url": "https://arxiv.org/abs/2602.22960v2",
+    "arxiv_title": "UCM: Unified Modeling of Camera Control and Memory with Time-aware Positional Encoding Warping for World Models",
+    "arxiv_author_roster_hash": "c7256e9946e86f4bbf4c6223e1d4bb292e2a6d83701b73a96cad9689630dcb83",
+    "arxiv_preprint_title": "UCM: Unified Modeling of Camera Control and Memory with Time-aware Positional Encoding Warping for World Models",
+    "arxiv_verification": "题名和完整署名（姓名空格差异）"
+  },
+  "papers_381": {
+    "doi": "10.1145/3799902.3811073",
+    "arxiv_url": "https://arxiv.org/abs/2602.05676v2",
+    "arxiv_title": "ShapeUP: Scalable Image-Conditioned 3D Editing",
+    "arxiv_author_roster_hash": "6df2e5f5b94d1d2d6f0986175cdc1c86f60334105226818581dd9473fdbd819d",
+    "arxiv_preprint_title": "ShapeUP: Scalable Image-Conditioned 3D Editing",
+    "arxiv_verification": "题名和完整署名"
+  },
+  "papers_216": {
+    "doi": "10.1145/3799902.3811047",
+    "arxiv_url": "https://arxiv.org/abs/2605.12498v1",
+    "arxiv_title": "EgoForce: Forearm-Guided Camera-Space 3D Hand Pose from a Monocular Egocentric Camera",
+    "arxiv_author_roster_hash": "6abe8fa44aabbe92b034fe997830eb0db685f7abee3faf9bd233cf9ca0d6e4d5",
+    "arxiv_preprint_title": "EgoForce: Forearm-Guided Camera-Space 3D Hand Pose from a Monocular Egocentric Camera",
+    "arxiv_verification": "题名和完整署名"
+  },
+  "papers_199": {
+    "doi": "10.1145/3799902.3811045",
+    "arxiv_url": "https://arxiv.org/abs/2602.08198v1",
+    "arxiv_title": "PEGAsus: 3D Personalization of Geometry and Appearance",
+    "arxiv_author_roster_hash": "a0d95f6ba5a478b5a41ef6bc9b24f913e855e9dc4c7189da9edc01fa75df2cf3",
+    "arxiv_preprint_title": "PEGAsus: 3D Personalization of Geometry and Appearance",
+    "arxiv_verification": "题名和完整署名"
+  },
+  "papers_383": {
+    "doi": "10.1145/3799902.3811074",
+    "arxiv_url": "https://arxiv.org/abs/2603.28762v2",
+    "arxiv_title": "On-the-fly Repulsion in the Contextual Space for Rich Diversity in Diffusion Transformers",
+    "arxiv_author_roster_hash": "f12138f86f73578438a2e50dfc58fc12c2d3580780200c0ff23cfa06970b4304",
+    "arxiv_preprint_title": "On-the-fly Repulsion in the Contextual Space for Rich Diversity in Diffusion Transformers",
+    "arxiv_verification": "题名和完整署名"
+  },
+  "721f47b57c69a9c0338e213e": {
+    "doi": "10.1145/3799902.3811065",
+    "arxiv_url": "https://arxiv.org/abs/2604.27375v2",
+    "arxiv_title": "VeraRetouch: A Lightweight Fully Differentiable Framework for Multi-Task Reasoning Photo Retouching",
+    "arxiv_author_roster_hash": "6debe3d84006a18988f4213120b57d89fb80556bfd51f501cafb0379f38a7a6c",
+    "arxiv_preprint_title": "VeraRetouch: A Lightweight Fully Differentiable Framework for Multi-Task Reasoning Photo Retouching",
+    "arxiv_verification": "题名和完整署名"
+  },
+  "papers_263": {
+    "doi": "10.1145/3799902.3811052",
+    "arxiv_url": "https://arxiv.org/abs/2601.16096v3",
+    "arxiv_title": "Neural Particle Automata: Learning Self-Organizing Particle Dynamics",
+    "arxiv_author_roster_hash": "81887b247de599c6c5c31159a48ff9a710590d796f68346b08a74cddc52b1752",
+    "arxiv_preprint_title": "Neural Particle Automata: Learning Self-Organizing Particle Dynamics",
+    "arxiv_verification": "题名和完整署名"
+  },
+  "papers_399": {
+    "doi": "10.1145/3799902.3811077",
+    "arxiv_url": "https://arxiv.org/abs/2602.03826v1",
+    "arxiv_title": "Continuous Control of Editing Models via Adaptive-Origin Guidance",
+    "arxiv_author_roster_hash": "3f5dc3a2a5a1270550488e9e9baac97abb0999979d9511f610f8d6c884659505",
+    "arxiv_preprint_title": "Continuous Control of Editing Models via Adaptive-Origin Guidance",
+    "arxiv_verification": "题名和完整署名"
+  },
+  "papers_416": {
+    "doi": "10.1145/3799902.3811080",
+    "arxiv_url": "https://arxiv.org/abs/2512.08309v4",
+    "arxiv_title": "InfiniteDiffusion: Bridging Learned Fidelity and Procedural Utility for Open-World Terrain Generation",
+    "arxiv_author_roster_hash": "f54f5491a51e5815964f516b3f37d488c75fe7373182ab26e3badfb6ddabfae9",
+    "arxiv_preprint_title": "InfiniteDiffusion: Bridging Learned Fidelity and Procedural Utility for Open-World Terrain Generation",
+    "arxiv_verification": "题名和完整署名"
+  },
+  "papers_352": {
+    "doi": "10.1145/3799902.3811066",
+    "arxiv_url": "https://arxiv.org/abs/2605.28272v1",
+    "arxiv_title": "EchoAvatar: Real-time Generative Avatar Animation from Audio Streams",
+    "arxiv_author_roster_hash": "3c3e76c701f39b84c8da76a4efbab8f2ad494fde6e4396558f9186718cacf16a",
+    "arxiv_preprint_title": "EchoAvatar: Real-time Generative Avatar Animation from Audio Streams",
+    "arxiv_verification": "题名和完整署名"
+  },
+  "papers_427": {
+    "doi": "10.1145/3799902.3811081",
+    "arxiv_url": "https://arxiv.org/abs/2605.22013v1",
+    "arxiv_title": "PointLLM-R: Enhancing 3D Point Cloud Reasoning via Chain-of-Thought",
+    "arxiv_author_roster_hash": "bfcd6a4bec0732b86456df48ad3ba0efebaf75551202b67eaf65e90efa937728",
+    "arxiv_preprint_title": "PointLLM-R: Enhancing 3D Point Cloud Reasoning via Chain-of-Thought",
+    "arxiv_verification": "题名和完整署名"
+  },
+  "papers_371": {
+    "doi": "10.1145/3799902.3811071",
+    "arxiv_url": "https://arxiv.org/abs/2606.15238v1",
+    "arxiv_title": "HairLRM: Strand-based Hair Modeling via Large Reconstruction Models",
+    "arxiv_author_roster_hash": "690dbcd34e10d90d4b7381bf955fceb1f2247d5399f69c4ff045c91d63f4cf39",
+    "arxiv_preprint_title": "HairLRM: Strand-based Hair Modeling via Large Reconstruction Models",
+    "arxiv_verification": "题名和完整署名"
+  },
+  "papers_292": {
+    "doi": "10.1145/3799902.3811055",
+    "arxiv_url": "https://arxiv.org/abs/2601.17740v2",
+    "arxiv_title": "Learning Sewing Patterns via Latent Flow Matching of Implicit Fields",
+    "arxiv_author_roster_hash": "f71e31d0524b313749092c0501ec7eea58711481d3ac0471d99053b1ec87b507",
+    "arxiv_preprint_title": "Learning Sewing Patterns via Latent Flow Matching of Implicit Fields",
+    "arxiv_verification": "题名和完整署名"
+  },
+  "papers_294": {
+    "doi": "10.1145/3799902.3811056",
+    "arxiv_url": "https://arxiv.org/abs/2601.19425v2",
+    "arxiv_title": "It’s Not Just a Phase: Creating Phase-Aligned Peripheral Metamers",
+    "arxiv_author_roster_hash": "6e8020d0e63833e36f7092ed16e698a2a087268995c307a69a392b6049a021ea",
+    "arxiv_preprint_title": "It's Not Just a Phase: Creating Phase-Aligned Peripheral Metamers",
+    "arxiv_verification": "题名和完整署名"
+  },
+  "papers_166": {
+    "doi": "10.1145/3799902.3811041",
+    "arxiv_url": "https://arxiv.org/abs/2605.09117v1",
+    "arxiv_title": "Rao-Blackwellized Markov chain Monte Carlo Light Transport",
+    "arxiv_author_roster_hash": "e9311097f552ff785387c089471355bf00c97a8ee3bd8c7df316c539eb5652bf",
+    "arxiv_preprint_title": "Rao-Blackwellized Markov chain Monte Carlo Light Transport",
+    "arxiv_verification": "题名和完整署名"
+  },
+  "papers_313": {
+    "doi": "10.1145/3799902.3811062",
+    "arxiv_url": "https://arxiv.org/abs/2607.11644v1",
+    "arxiv_title": "Motion4Motion: Motion Transfer Across Subjects at Inference",
+    "arxiv_author_roster_hash": "3cb09cd40da8d0de74b6a8aa4c8d47f742c8afe87a0a922f60c15228a9d2d23f",
+    "arxiv_preprint_title": "Motion4Motion: Motion Transfer Across Subjects at Inference",
+    "arxiv_verification": "题名和完整署名"
+  },
+  "papers_436": {
+    "doi": "10.1145/3799902.3811083",
+    "arxiv_url": "https://arxiv.org/abs/2605.10409v1",
+    "arxiv_title": "Progressive Photorealistic Simplification",
+    "arxiv_author_roster_hash": "97e5b1e9ee03d5320ce2a29a82e0fcb17a5df2a96fe350867ec5c26a4dc8caf7",
+    "arxiv_preprint_title": "Progressive Photorealistic Simplification",
+    "arxiv_verification": "题名和完整署名"
+  },
+  "papers_766": {
+    "doi": "10.1145/3799902.3811134",
+    "arxiv_url": "https://arxiv.org/abs/2602.04672v4",
+    "arxiv_title": "AGILE: Hand-object Interaction Reconstruction from Video via Agentic Generation",
+    "arxiv_author_roster_hash": "5d4add5a3fec0d573c13d648ffd43957dce373cf3cb53077a4012c30500d42f5",
+    "arxiv_preprint_title": "AGILE: Hand-Object Interaction Reconstruction from Video via Agentic Generation",
+    "arxiv_verification": "题名和完整署名"
+  },
+  "papers_760": {
+    "doi": "10.1145/3799902.3811131",
+    "arxiv_url": "https://arxiv.org/abs/2601.17756v3",
+    "arxiv_title": "MV-S2V: Multi-View Subject-Consistent Video Generation",
+    "arxiv_author_roster_hash": "8e709a1dd59941edee323ecc3ea22506df1ebe38dd2dbde20d641152299c390f",
+    "arxiv_preprint_title": "MV-S2V: Multi-View Subject-Consistent Video Generation",
+    "arxiv_verification": "题名和完整署名"
+  },
+  "b0dc9a5fd76fb1603c8a1665": {
+    "doi": "10.1145/3799902.3811096",
+    "arxiv_url": "https://arxiv.org/abs/2601.22693v2",
+    "arxiv_title": "PEAR: Pixel-aligned Expressive humAn mesh Recovery",
+    "arxiv_author_roster_hash": "a6265b6fa3f777561e418cad07ead123b0d901496d76a0d67530b4eb3ffaf7a5",
+    "arxiv_preprint_title": "PEAR: Pixel-aligned Expressive humAn mesh Recovery",
+    "arxiv_verification": "题名和完整署名"
+  },
+  "papers_650": {
+    "doi": "10.1145/3799902.3811114",
+    "arxiv_url": "https://arxiv.org/abs/2601.21716v1",
+    "arxiv_title": "DreamActor-M2: Universal Character Image Animation via Spatiotemporal In-Context Learning",
+    "arxiv_author_roster_hash": "7ac368d171efac111b9eabec9e4ea2e7fcc2b698d8158d10bc0b52f64ffa782e",
+    "arxiv_preprint_title": "DreamActor-M2: Universal Character Image Animation via Spatiotemporal In-Context Learning",
+    "arxiv_verification": "题名和完整署名"
+  },
+  "0b6be1fb0597081c320850a8": {
+    "doi": "10.1145/3799902.3811132",
+    "arxiv_url": "https://arxiv.org/abs/2505.21502v2",
+    "arxiv_title": "Generalizable and Relightable Gaussian Splatting for Human Novel View Synthesis",
+    "arxiv_author_roster_hash": "db364f3c35d7d5676985d5865037becf0157fe9f8a59c6af3b7a193c4e7bb958",
+    "arxiv_preprint_title": "Generalizable and Relightable Gaussian Splatting for Human Novel View Synthesis",
+    "arxiv_verification": "题名和完整署名"
+  },
+  "papers_654": {
+    "doi": "10.1145/3799902.3811116",
+    "arxiv_url": "https://arxiv.org/abs/2604.00157v2",
+    "arxiv_title": "Dual Contouring of Signed Distance Data",
+    "arxiv_author_roster_hash": "1145982be388e1c840fac170f3f07423bc2176dd4c5087431b6102f0f4ce6992",
+    "arxiv_preprint_title": "Dual Contouring of Signed Distance Data",
+    "arxiv_verification": "题名和完整署名"
+  },
+  "papers_758": {
+    "doi": "10.1145/3799902.3811130",
+    "arxiv_url": "https://arxiv.org/abs/2605.16355v1",
+    "arxiv_title": "Generative 3D Gaussians with Learned Density Control",
+    "arxiv_author_roster_hash": "011e5bc0e426734cfb21b33346388540e3a937ce17819e3aa947e29a11b00053",
+    "arxiv_preprint_title": "Generative 3D Gaussians with Learned Density Control",
+    "arxiv_verification": "题名和完整署名"
+  },
+  "papers_483": {
+    "doi": "10.1145/3799902.3811093",
+    "arxiv_url": "https://arxiv.org/abs/2606.20891v1",
+    "arxiv_title": "Go-with-the-Track: Video Compositing and Motion Control with Point Tracking",
+    "arxiv_author_roster_hash": "02ec223e2dafeaa2760c95c186710db4dd756b163a81cd031cc5b97cef4f2a16",
+    "arxiv_preprint_title": "Go-with-the-Track: Video Compositing and Motion Control with Point Tracking",
+    "arxiv_verification": "题名和完整署名（中间名缩写或重音差异）"
+  },
+  "papers_495": {
+    "doi": "10.1145/3799902.3811094",
+    "arxiv_url": "https://arxiv.org/abs/2604.25129v1",
+    "arxiv_title": "8DNA: 8D Neural Asset Light Transport by Distribution Learning",
+    "arxiv_author_roster_hash": "57256fc82c57b1e2192cfc12e3bcd81bbab5165c1d9bf6802fd5908c7bedf10b",
+    "arxiv_preprint_title": "8DNA: 8D Neural Asset Light Transport by Distribution Learning",
+    "arxiv_verification": "题名和完整署名"
+  },
+  "papers_692": {
+    "doi": "10.1145/3799902.3811121",
+    "arxiv_url": "https://arxiv.org/abs/2602.08615v3",
+    "arxiv_title": "Inspiration Seeds: Learning Non-Literal Visual Combinations for Generative Exploration",
+    "arxiv_author_roster_hash": "7b8ca085e55a6bddde266c13882bc3dd9362d0710b5fde3e0d09f55b4c581eec",
+    "arxiv_preprint_title": "Inspiration Seeds: Learning Non-Literal Visual Combinations for Generative Exploration",
+    "arxiv_verification": "题名和完整署名"
+  },
+  "papers_813": {
+    "doi": "10.1145/3799902.3811138",
+    "arxiv_url": "https://arxiv.org/abs/2605.11424v1",
+    "arxiv_title": "VidSplat: Gaussian Splatting Reconstruction with Geometry-Guided Video Diffusion Priors",
+    "arxiv_author_roster_hash": "a6dfe3056547c3f98d2042eaf3d0c67f21d1eb98ce8b6a9e620a7403aa4d624d",
+    "arxiv_preprint_title": "VidSplat: Gaussian Splatting Reconstruction with Geometry-Guided Video Diffusion Priors",
+    "arxiv_verification": "题名和完整署名"
+  },
+  "papers_802": {
+    "doi": "10.1145/3799902.3811136",
+    "arxiv_url": "https://arxiv.org/abs/2605.10995v1",
+    "arxiv_title": "Streaming of rendered content with adaptive frame rate and resolution",
+    "arxiv_author_roster_hash": "8f1a1d958ae814beb73f32ed56475e11e471b9af980a4596569bf06f2a0c6f2f",
+    "arxiv_preprint_title": "Streaming of rendered content with adaptive frame rate and resolution",
+    "arxiv_verification": "题名和完整署名（中间名缩写或重音差异）"
+  },
+  "papers_599": {
+    "doi": "10.1145/3799902.3811106",
+    "arxiv_url": "https://arxiv.org/abs/2605.15875v1",
+    "arxiv_title": "Distributed Affine Body Dynamics with Adaptive Consensus",
+    "arxiv_author_roster_hash": "4d0ad6dc05be9c5b8f663a90b26296061b1fa179dcabe581ebb454442629724e",
+    "arxiv_preprint_title": "Distributed Affine Body Dynamics with Adaptive Consensus",
+    "arxiv_verification": "题名和完整署名"
+  },
+  "papers_718": {
+    "doi": "10.1145/3799902.3811125",
+    "arxiv_url": "https://arxiv.org/abs/2605.07450v1",
+    "arxiv_title": "LoBoFit: Flexible Garment Refitting via Local Bone Mapping Blending",
+    "arxiv_author_roster_hash": "64decbc7acd215e6b727dd86d3cfc04abdc22eb5484114e13a3739e49572f73c",
+    "arxiv_preprint_title": "LoBoFit: Flexible Garment Refitting via Local Bone Mapping Blending",
+    "arxiv_verification": "题名和完整署名"
+  },
+  "papers_640": {
+    "doi": "10.1145/3799902.3811110",
+    "arxiv_url": "https://arxiv.org/abs/2606.17935v1",
+    "arxiv_title": "MoonSplat: Monocular Online Gaussian Splatting with Sim(3) Global Optimization",
+    "arxiv_author_roster_hash": "97b0b57a34081ef236552f2601946d86c7ac0dee2acfe163299f4648d20090b0",
+    "arxiv_preprint_title": "MoonSplat: Monocular Online Gaussian Splatting with Sim(3) Global Optimization",
+    "arxiv_verification": "题名和完整署名"
+  },
+  "papers_803": {
+    "doi": "10.1145/3799902.3811137",
+    "arxiv_url": "https://arxiv.org/abs/2606.21270v1",
+    "arxiv_title": "Non-line-of-sight imaging with arbitrary relay surface geometries via 3D Gaussian Transient Rendering",
+    "arxiv_author_roster_hash": "01004efdcfe24e6ab78882878e998743975fc7c232e2b2dd80f74bcbb88046fb",
+    "arxiv_preprint_title": "Non-line-of-sight imaging with arbitrary relay surface geometries via 3D Gaussian Transient Rendering",
+    "arxiv_verification": "题名和完整署名"
+  },
+  "papers_551": {
+    "doi": "10.1145/3799902.3811098",
+    "arxiv_url": "https://arxiv.org/abs/2605.17543v3",
+    "arxiv_title": "HL-OutPaint: Coarse-to-Fine Video Outpainting for High-Resolution Long-Range Videos",
+    "arxiv_author_roster_hash": "61b3ca6e5899292337483676fd16b218a7fd8a25db78f9a3b3338c86831ce801",
+    "arxiv_preprint_title": "HL-OutPaint: Coarse-to-Fine Video Outpainting for High-Resolution Long-Range Videos",
+    "arxiv_verification": "题名和完整署名"
+  },
+  "papers_1056": {
+    "doi": "10.1145/3799902.3811175",
+    "arxiv_url": "https://arxiv.org/abs/2605.10922v1",
+    "arxiv_title": "Pixal3D: Pixel-Aligned 3D Generation from Images",
+    "arxiv_author_roster_hash": "7a3fcf3277e31d5b5cb3043abb44412414d9a24d74476b99a36907c20b03fff9",
+    "arxiv_preprint_title": "Pixal3D: Pixel-Aligned 3D Generation from Images",
+    "arxiv_verification": "题名和完整署名"
+  },
+  "papers_1135": {
+    "doi": "10.1145/3799902.3811191",
+    "arxiv_url": "https://arxiv.org/abs/2604.10708v2",
+    "arxiv_title": "Audio-Omni: Extending Multi-modal Understanding to Versatile Audio Generation and Editing",
+    "arxiv_author_roster_hash": "5c48e81acf704e6e25b5e20db4f88f1084904aaff91da6f71b39ce9d2236a3bf",
+    "arxiv_preprint_title": "Audio-Omni: Extending Multi-modal Understanding to Versatile Audio Generation and Editing",
+    "arxiv_verification": "题名和完整署名"
+  },
+  "papers_1067": {
+    "doi": "10.1145/3799902.3811180",
+    "arxiv_url": "https://arxiv.org/abs/2603.30045v1",
+    "arxiv_title": "OmniRoam: World Wandering via Long-Horizon Panoramic Video Generation",
+    "arxiv_author_roster_hash": "54cf2086aeb8f1445c7a57b1329d0000f4b4b96247674a6295d5f6f7c6c2729e",
+    "arxiv_preprint_title": "OmniRoam: World Wandering via Long-Horizon Panoramic Video Generation",
+    "arxiv_verification": "题名和完整署名"
+  },
+  "papers_1106": {
+    "doi": "10.1145/3799902.3811187",
+    "arxiv_url": "https://arxiv.org/abs/2404.17692v3",
+    "arxiv_title": "Walking on Spheres and Talking to Neighbors: Variance Reduction for Laplace's Equation",
+    "arxiv_author_roster_hash": "d2d95c69779e42906da2098b86a20cc546d5874fc461c6cfd996afe19bcc30f7",
+    "arxiv_preprint_title": "Walking on Spheres and Talking to Neighbors: Variance Reduction for Laplace's Equation",
+    "arxiv_verification": "题名和完整署名"
+  },
+  "papers_1028": {
+    "doi": "10.1145/3799902.3811173",
+    "arxiv_url": "https://arxiv.org/abs/2603.23386v1",
+    "arxiv_title": "SimArt: Decomposing Monolithic Meshes into Sim-ready Articulated Assets via MLLM",
+    "arxiv_author_roster_hash": "b0375864caea8a2967859fb78f3c5694a570f0bacec028a410bf366ac78388ca",
+    "arxiv_preprint_title": "SIMART: Decomposing Monolithic Meshes into Sim-ready Articulated Assets via MLLM",
+    "arxiv_verification": "题名和完整署名"
+  },
+  "papers_878": {
+    "doi": "10.1145/3799902.3811152",
+    "arxiv_url": "https://arxiv.org/abs/2605.03359v1",
+    "arxiv_title": "Mix3R: Mixing Feed-forward Reconstruction and Generative 3D Priors for Joint Multi-view Aligned 3D Reconstruction and Pose Estimation",
+    "arxiv_author_roster_hash": "1e4c1d06985b8d192f231e53fc99f8fe22ebd86e37895864ee6ba8fd476c1674",
+    "arxiv_preprint_title": "Mix3R: Mixing Feed-forward Reconstruction and Generative 3D Priors for Joint Multi-view Aligned 3D Reconstruction and Pose Estimation",
+    "arxiv_verification": "题名和完整署名"
+  },
+  "a9c9eb40a4fbd12c5b1d1432": {
+    "doi": "10.1145/3799902.3811183",
+    "arxiv_url": "https://arxiv.org/abs/2602.04441v1",
+    "arxiv_title": "SynthVerse: A Large-Scale Diverse Synthetic Dataset for Point Tracking",
+    "arxiv_author_roster_hash": "361f2e1cc7f4dbcdd2114ac713ef11025541a6d330fe57e1ca3ca481d62319f7",
+    "arxiv_preprint_title": "SynthVerse: A Large-Scale Diverse Synthetic Dataset for Point Tracking",
+    "arxiv_verification": "题名和完整署名"
+  },
+  "papers_1071": {
+    "doi": "10.1145/3799902.3811181",
+    "arxiv_url": "https://arxiv.org/abs/2601.16272v2",
+    "arxiv_title": "GR3EN: Generative Relighting for 3D Environments",
+    "arxiv_author_roster_hash": "cc7690b1a2223c9a8c3e135a43115c358c319904ba3b597e9134f54583f856b8",
+    "arxiv_preprint_title": "GR3EN: Generative Relighting for 3D Environments",
+    "arxiv_verification": "题名和完整署名"
+  },
+  "papers_1152": {
+    "doi": "10.1145/3799902.3811193",
+    "arxiv_url": "https://arxiv.org/abs/2602.05330v2",
+    "arxiv_title": "MTPano: Multi-Task Panoramic Scene Understanding via Label-Free Integration of Dense Prediction Priors",
+    "arxiv_author_roster_hash": "07957a8bbe17ff6193c0b18013faff9b659fc1753be8eb81b22cc18f4c5a4761",
+    "arxiv_preprint_title": "MTPano: Multi-Task Panoramic Scene Understanding via Label-Free Integration of Dense Prediction Priors",
+    "arxiv_verification": "题名和完整署名"
+  },
+  "papers_1134": {
+    "doi": "10.1145/3799902.3811190",
+    "arxiv_url": "https://arxiv.org/abs/2602.07272v2",
+    "arxiv_title": "VideoNeuMat: Neural Material Extraction from Generative Video Models",
+    "arxiv_author_roster_hash": "e511781dccf339d7a55e68009cc15a00ca3523c3a876c0ec3a174b29a72a22a0",
+    "arxiv_preprint_title": "VideoNeuMat: Neural Material Extraction from Generative Video Models",
+    "arxiv_verification": "题名和完整署名"
+  },
+  "e08818d96cb9223849e5dc7b": {
+    "doi": "10.1145/3799902.3811184",
+    "arxiv_url": "https://arxiv.org/abs/2602.04439v2",
+    "arxiv_title": "TrajVG: 3D Trajectory-Coupled Visual Geometry Learning",
+    "arxiv_author_roster_hash": "af4a1b9e2f58aa97fcb93d5c18308789ac9e25f17b30f632c03f6b00fd935688",
+    "arxiv_preprint_title": "TrajVG: 3D Trajectory-Coupled Visual Geometry Learning",
+    "arxiv_verification": "题名和完整署名"
+  },
+  "papers_875": {
+    "doi": "10.1145/3799902.3811151",
+    "arxiv_url": "https://arxiv.org/abs/2607.08770v1",
+    "arxiv_title": "LongE2V: Long-Horizon Event-based Video Reconstruction, Prediction, and Frame Interpolation with Video Diffusion Models",
+    "arxiv_author_roster_hash": "16e33aff98b3158a1721f1ea12c93045e523b8facbea5184c1fab39c90964c60",
+    "arxiv_preprint_title": "LongE2V: Long-Horizon Event-based Video Reconstruction, Prediction, and Frame Interpolation with Video Diffusion Models",
+    "arxiv_verification": "题名和完整署名"
+  },
+  "papers_1196": {
+    "doi": "10.1145/3799902.3811199",
+    "arxiv_url": "https://arxiv.org/abs/2605.04773v1",
+    "arxiv_title": "AGIPC: Adaptive In-Solve Algebraic Coarsening for GPU IPC",
+    "arxiv_author_roster_hash": "cd7be09803e55f98e355d09a5d18cb2e9fb9b6d8bd8731339dda109bce1b6e68",
+    "arxiv_preprint_title": "AGIPC: Adaptive In-Solve Algebraic Coarsening for GPU IPC",
+    "arxiv_verification": "题名和完整署名"
+  },
+  "papers_1077": {
+    "doi": "10.1145/3799902.3811182",
+    "arxiv_url": "https://arxiv.org/abs/2603.05079v1",
+    "arxiv_title": "Beyond Positional Encoding: A 5D Spatio-Directional Hash Encoding",
+    "arxiv_author_roster_hash": "76a0648bab5fcb1fdd965cf33d9b6036d4c5154917641c5a1c2d7c81319f0aa4",
+    "arxiv_preprint_title": "Beyond Positional Encoding: A 5D Spatio-Directional Hash Encoding",
+    "arxiv_verification": "题名和完整署名"
+  },
+  "papers_873": {
+    "doi": "10.1145/3799902.3811150",
+    "arxiv_url": "https://arxiv.org/abs/2602.12280v2",
+    "arxiv_title": "Stroke of Surprise: Progressive Semantic Illusions in Vector Sketching",
+    "arxiv_author_roster_hash": "79cd7fe6408efd913cbc1bacaa5e2291b4e6bad4fb52664f7af08b4a27aaeaa3",
+    "arxiv_preprint_title": "Stroke of Surprise: Progressive Semantic Illusions in Vector Sketching",
+    "arxiv_verification": "题名和完整署名"
+  },
+  "papers_1111": {
+    "doi": "10.1145/3799902.3811188",
+    "arxiv_url": "https://arxiv.org/abs/2605.09299v1",
+    "arxiv_title": "LagrangianSplats: Divergence-Free Transport of Gaussian Primitives for Fluid Reconstruction",
+    "arxiv_author_roster_hash": "0f632015ca736484fcc17f6bb2c19c7218afdac36ccf61290038152b662e7b4b",
+    "arxiv_preprint_title": "LagrangianSplats: Divergence-Free Transport of Gaussian Primitives for Fluid Reconstruction",
+    "arxiv_verification": "题名和完整署名"
+  },
+  "papers_943": {
+    "doi": "10.1145/3799902.3811161",
+    "arxiv_url": "https://arxiv.org/abs/2605.06063v2",
+    "arxiv_title": "Reality Check: How Avatar and Face Representation Affect the Perceptual Evaluation of Synthesized Gestures",
+    "arxiv_author_roster_hash": "4c3ff837ce12ec4ac6b1dc64d7276ce7278b5d62edf75cdcba1d76dbff63743b",
+    "arxiv_preprint_title": "Reality Check: How Avatar and Face Representation Affect the Perceptual Evaluation of Synthesized Gestures",
+    "arxiv_verification": "题名和完整署名"
+  },
+  "papers_980": {
+    "doi": "10.1145/3799902.3811168",
+    "arxiv_url": "https://arxiv.org/abs/2604.08526v1",
+    "arxiv_title": "FIT: A Large-Scale Dataset for Fit-Aware Virtual Try-On",
+    "arxiv_author_roster_hash": "405c7aaeefde24ae28f10bd6da86edd4e64345f51856391ef3ea1b38fdd391dc",
+    "arxiv_preprint_title": "FIT: A Large-Scale Dataset for Fit-Aware Virtual Try-On",
+    "arxiv_verification": "题名和完整署名"
+  },
+  "papers_1189": {
+    "doi": "10.1145/3799902.3811197",
+    "arxiv_url": "https://arxiv.org/abs/2601.17733v1",
+    "arxiv_title": "Flatten the Complex: Joint B-Rep Generation via Compositional k-Cell Particles",
+    "arxiv_author_roster_hash": "46336b6e0147e305c262884124daf1a38eee9cc3523eb166ae76aa6aafe8fb6a",
+    "arxiv_preprint_title": "Flatten The Complex: Joint B-Rep Generation via Compositional $k$-Cell Particles",
+    "arxiv_verification": "题名和完整署名"
+  },
+  "papers_1217": {
+    "doi": "10.1145/3799902.3811201",
+    "arxiv_url": "https://arxiv.org/abs/2605.31283v1",
+    "arxiv_title": "Topologically Consistent Multi-view 3D Head Reconstruction via Coarse-Guided Layered Surface Sampling",
+    "arxiv_author_roster_hash": "d1e8c5c4406d6a87be3a9dc19cf0ed7ff8430561bba713c9df78120c15876e66",
+    "arxiv_preprint_title": "Topologically Consistent Multi-view 3D Head Reconstruction via Coarse-Guided Layered Surface Sampling",
+    "arxiv_verification": "题名和完整署名"
+  },
+  "papers_950": {
+    "doi": "10.1145/3799902.3811163",
+    "arxiv_url": "https://arxiv.org/abs/2603.07664v3",
+    "arxiv_title": "Ref-DGS: Reflective Dual Gaussian Splatting",
+    "arxiv_author_roster_hash": "70f0d536034e5e80f6529bb27eacfdf09e0710363dc912f19651f39529781fd5",
+    "arxiv_preprint_title": "Ref-DGS: Reflective Dual Gaussian Splatting",
+    "arxiv_verification": "题名和完整署名"
+  },
+  "papers_955": {
+    "doi": "10.1145/3799902.3811165",
+    "arxiv_url": "https://arxiv.org/abs/2607.09125v1",
+    "arxiv_title": "4D Human-Scene Reconstruction from Low-Overlap Captures",
+    "arxiv_author_roster_hash": "b6b2a7f138e4a2ea849265bfe5692bb43d283a5bf0aed07301765e1db847bca7",
+    "arxiv_preprint_title": "4D Human-Scene Reconstruction from Low-Overlap Captures",
+    "arxiv_verification": "题名和完整署名"
+  },
+  "papers_1664": {
+    "doi": "10.1145/3799902.3811226",
+    "arxiv_url": "https://arxiv.org/abs/2602.08068v1",
+    "arxiv_title": "ReRoPE: Repurposing RoPE for Relative Camera Control",
+    "arxiv_author_roster_hash": "ae11d622bdb291dd7a12ba102be8ae3f4c06874573e87ead5c2940756c365d1a",
+    "arxiv_preprint_title": "ReRoPE: Repurposing RoPE for Relative Camera Control",
+    "arxiv_verification": "题名和完整署名"
+  },
+  "b04d7f594db2bcbff498ad34": {
+    "doi": "10.1145/3799902.3811208",
+    "arxiv_url": "https://arxiv.org/abs/2510.25772v1",
+    "arxiv_title": "VFXMaster: Unlocking Dynamic Visual Effect Generation via In-Context Learning",
+    "arxiv_author_roster_hash": "abaac5a98a3305b0c3efe7880a3f10fb40ee52a89ab0c7a9608f58a9f5143496",
+    "arxiv_preprint_title": "VFXMaster: Unlocking Dynamic Visual Effect Generation via In-Context Learning",
+    "arxiv_verification": "题名和完整署名"
+  },
+  "papers_1504": {
+    "doi": "10.1145/3799902.3811219",
+    "arxiv_url": "https://arxiv.org/abs/2511.21691v1",
+    "arxiv_title": "Canvas-to-Image: Compositional Image Generation with Multimodal Controls",
+    "arxiv_author_roster_hash": "9f48ff65732defd92243ddc70fa65146abaf6065272c69e0e6e1ebffbe63292a",
+    "arxiv_preprint_title": "Canvas-to-Image: Compositional Image Generation with Multimodal Controls",
+    "arxiv_verification": "题名和完整署名"
+  },
+  "papers_1605": {
+    "doi": "10.1145/3799902.3811223",
+    "arxiv_url": "https://arxiv.org/abs/2512.03034v2",
+    "arxiv_title": "MAViD: A Multimodal Framework for Audio-Visual Dialogue Understanding and Generation",
+    "arxiv_author_roster_hash": "5ba91aa42977d6cc568ee752e966d695f11a48edebffa1a4d625111048460757",
+    "arxiv_preprint_title": "MAViD: A Multimodal Framework for Audio-Visual Dialogue Understanding and Generation",
+    "arxiv_verification": "题名和完整署名"
+  },
+  "papers_116": {
+    "doi": "10.1145/3811276",
+    "arxiv_url": "https://arxiv.org/abs/2603.08079v2",
+    "arxiv_title": "M-ABD: Scalable, Efficient, and Robust Multi-Affine-Body Dynamics",
+    "arxiv_author_roster_hash": "508814fc0f9a01806de5d8a9586126238886c7a2eaae77e0cb120a525dc4bb29",
+    "arxiv_preprint_title": "M-ABD: Scalable, Efficient, and Robust Multi-Affine-Body Dynamics",
+    "arxiv_verification": "题名和完整署名"
+  },
+  "papers_164": {
+    "doi": "10.1145/3811286",
+    "arxiv_url": "https://arxiv.org/abs/2604.09132v2",
+    "arxiv_title": "Strips as Tokens: Artist Mesh Generation with Native UV Segmentation",
+    "arxiv_author_roster_hash": "8dc2f14dff1a955e8cb1b701aa89db3a3cc80a1067c405f4f9699fb793c49be9",
+    "arxiv_preprint_title": "Strips as Tokens: Artist Mesh Generation with Native UV Segmentation",
+    "arxiv_verification": "题名和完整署名"
+  },
+  "papers_1349": {
+    "doi": "10.1145/3799902.3811209",
+    "arxiv_url": "https://arxiv.org/abs/2602.03749v1",
+    "arxiv_title": "See-through: Single-image Layer Decomposition for Anime Characters",
+    "arxiv_author_roster_hash": "b9fd886af8e6ae61f2d70bfc7fbb450f546de7280a67818877c4c4ea575313bf",
+    "arxiv_preprint_title": "See-through: Single-image Layer Decomposition for Anime Characters",
+    "arxiv_verification": "题名和完整署名"
+  },
+  "papers_1355": {
+    "doi": "10.1145/3799902.3811210",
+    "arxiv_url": "https://arxiv.org/abs/2606.14988v1",
+    "arxiv_title": "Toward Richer Material Generation via Procedural Data Enhancement",
+    "arxiv_author_roster_hash": "fec5888fa882c55ed2608dd020923c482eee294575f1f9d47b450335a59da2d7",
+    "arxiv_preprint_title": "Toward Richer Material Generation via Procedural Data Enhancement",
+    "arxiv_verification": "题名和完整署名"
+  },
+  "papers_160": {
+    "doi": "10.1145/3811285",
+    "arxiv_url": "https://arxiv.org/abs/2405.13729v3",
+    "arxiv_title": "ComboStoc: Combinatorial Stochasticity for Diffusion Generative Models",
+    "arxiv_author_roster_hash": "74b7940fe8da1b6f27e1394d6f6eec970926ead95a7678ae15420cbb56b1639b",
+    "arxiv_preprint_title": "ComboStoc: Combinatorial Stochasticity for Diffusion Generative Models",
+    "arxiv_verification": "题名和完整署名"
+  },
+  "papers_109": {
+    "doi": "10.1145/3811273",
+    "arxiv_url": "https://arxiv.org/abs/2602.07687v2",
+    "arxiv_title": "Low-Rank Koopman Deformables with Log-Linear Time Integration",
+    "arxiv_author_roster_hash": "864878d187ed40e3aa4d94fe9a2dbdb2c79e506b902730ab3c4731924c384df9",
+    "arxiv_preprint_title": "Low-Rank Koopman Deformables with Log-Linear Time Integration",
+    "arxiv_verification": "题名和完整署名"
+  },
+  "papers_1498": {
+    "doi": "10.1145/3799902.3811217",
+    "arxiv_url": "https://arxiv.org/abs/2605.04509v1",
+    "arxiv_title": "CoherentRaster: Efficient 3D Gaussian Splatting for Light Field Displays",
+    "arxiv_author_roster_hash": "90209d81989029023d14882bb0f84bee93b8857b5db88ec71560fb7c475a6251",
+    "arxiv_preprint_title": "CoherentRaster: Efficient 3D Gaussian Splatting for Light Field Displays",
+    "arxiv_verification": "题名和完整署名"
+  },
+  "papers_1502": {
+    "doi": "10.1145/3799902.3811218",
+    "arxiv_url": "https://arxiv.org/abs/2606.02565v1",
+    "arxiv_title": "Policy-based Foveated Imaging and Perception",
+    "arxiv_author_roster_hash": "3c83f82b3b815c4620050cf35b49bd6b207bbc6d152ba908daba9681a9829999",
+    "arxiv_preprint_title": "Policy-based Foveated Imaging and Perception",
+    "arxiv_verification": "题名和完整署名"
+  },
+  "papers_1324": {
+    "doi": "10.1145/3799902.3811207",
+    "arxiv_url": "https://arxiv.org/abs/2605.19411v1",
+    "arxiv_title": "BrepForge: Factorized B-rep Synthesis via Wireframe Composition and Boundary-Conditioned Surface Instantiation",
+    "arxiv_author_roster_hash": "fa38e301470db6f5403a349c6374418c2060f0e87e220ac9c1fbffe0353e5d79",
+    "arxiv_preprint_title": "BrepForge: Factorized B-rep Synthesis via Wireframe Composition and Boundary-Conditioned Surface Instantiation",
+    "arxiv_verification": "题名和完整署名"
+  },
+  "papers_101": {
+    "doi": "10.1145/3811271",
+    "arxiv_url": "https://arxiv.org/abs/2605.02224v1",
+    "arxiv_title": "Manifold k-NN: Accelerated k-NN Queries for Manifold Point Clouds",
+    "arxiv_author_roster_hash": "df074fb70e0e3c87829b254eac23cbee031eec56120f2adef7423e825aa85dd2",
+    "arxiv_preprint_title": "Manifold k-NN: Accelerated k-NN Queries for Manifold Point Clouds",
+    "arxiv_verification": "题名和完整署名"
+  },
+  "papers_182": {
+    "doi": "10.1145/3811291",
+    "arxiv_url": "https://arxiv.org/abs/2605.02302v1",
+    "arxiv_title": "Structural MAT: Clean and Scalable Medial Axis Simplification via Explicit Surface Correspondence",
+    "arxiv_author_roster_hash": "f81e90d7d258e00d2876b3143158784828fa8099297a21c57ecb078ba397b8af",
+    "arxiv_preprint_title": "Structural MAT: Clean and Scalable Medial Axis Simplification via Explicit Surface Correspondence",
+    "arxiv_verification": "题名和完整署名"
+  },
+  "papers_1528": {
+    "doi": "10.1145/3799902.3811222",
+    "arxiv_url": "https://arxiv.org/abs/2605.12399v1",
+    "arxiv_title": "GeoQuery: Geometry-Query Diffusion for Sparse-View Reconstruction",
+    "arxiv_author_roster_hash": "d350abdbb9b28a5fb4538bf4a6ca91761662e00da8dbf06be9ee5f4331805f0a",
+    "arxiv_preprint_title": "GeoQuery: Geometry-Query Diffusion for Sparse-View Reconstruction",
+    "arxiv_verification": "题名和完整署名"
+  },
+  "papers_1680": {
+    "doi": "10.1145/3799902.3811228",
+    "arxiv_url": "https://arxiv.org/abs/2605.24894v1",
+    "arxiv_title": "BFS: Back-to-Front Layered Image Synthesis via Knowledge Transfer",
+    "arxiv_author_roster_hash": "4f1cc209185cca498f7f04b1717bad18203cbaa6c5a5e5aa880e3aa1853d708b",
+    "arxiv_preprint_title": "BFS: Back-to-Front Layered Image Synthesis via Knowledge Transfer",
+    "arxiv_verification": "题名和完整署名"
+  },
+  "papers_1634": {
+    "doi": "10.1145/3799902.3811224",
+    "arxiv_url": "https://arxiv.org/abs/2605.06667v1",
+    "arxiv_title": "ActCam: Zero-Shot Joint Camera and 3D Motion Control for Video Generation",
+    "arxiv_author_roster_hash": "41ab6bdc9c90c4f07afbb0e6650387e4dc3d300e22d221e099af2ae79b32e9da",
+    "arxiv_preprint_title": "ActCam: Zero-Shot Joint Camera and 3D Motion Control for Video Generation",
+    "arxiv_verification": "题名和完整署名"
+  },
+  "papers_218": {
+    "doi": "10.1145/3811297",
+    "arxiv_url": "https://arxiv.org/abs/2604.08746v2",
+    "arxiv_title": "AniGen: Unified $S^3$ Fields for Animatable 3D Asset Generation",
+    "arxiv_author_roster_hash": "67f967ed5259c37cf27d9e91cf0b91deead4695a4e9eaec98ff41b9d3b42b377",
+    "arxiv_preprint_title": "AniGen: Unified $S^3$ Fields for Animatable 3D Asset Generation",
+    "arxiv_verification": "题名和完整署名"
+  },
+  "papers_693": {
+    "doi": "10.1145/3811333",
+    "arxiv_url": "https://arxiv.org/abs/2604.26518v1",
+    "arxiv_title": "GMT: A Geometric Multigrid Transformer Solver for Microstructure Homogenization",
+    "arxiv_author_roster_hash": "6270a9a1bd0b21e1fb43c9b4b133e09aba658fcd82f7832501d8adc649fba981",
+    "arxiv_preprint_title": "GMT: A Geometric Multigrid Transformer Solver for Microstructure Homogenization",
+    "arxiv_verification": "题名和完整署名"
+  },
+  "papers_789": {
+    "doi": "10.1145/3811342",
+    "arxiv_url": "https://arxiv.org/abs/2605.02222v1",
+    "arxiv_title": "Generative Modeling with Orbit-Space Particle Flow Matching",
+    "arxiv_author_roster_hash": "0a48a9fb98b01e47cd8823082e57cbdfeca09f7eab90b57a90b358de70515e88",
+    "arxiv_preprint_title": "Generative Modeling with Orbit-Space Particle Flow Matching",
+    "arxiv_verification": "题名和完整署名"
+  },
+  "papers_560": {
+    "doi": "10.1145/3811321",
+    "arxiv_url": "https://arxiv.org/abs/2604.21717v1",
+    "arxiv_title": "Monte Carlo PDE Solvers for Nonlinear Radiative Boundary Conditions",
+    "arxiv_author_roster_hash": "547951fecb6e216ab397cf3a7c6d2e8d3398afd5bd13602e243ccf7838524531",
+    "arxiv_preprint_title": "Monte Carlo PDE Solvers for Nonlinear Radiative Boundary Conditions",
+    "arxiv_verification": "题名和完整署名"
+  },
+  "papers_683": {
+    "doi": "10.1145/3811332",
+    "arxiv_url": "https://arxiv.org/abs/2601.16330v2",
+    "arxiv_title": "Single-View Holographic Volumetric 3D Printing with Coupled Differentiable Wave-Optical and Photochemical Optimization",
+    "arxiv_author_roster_hash": "e7a6c34612c602115fc39aea40d4fa61f712f84d8f99b8678db658d0408175fe",
+    "arxiv_preprint_title": "Single-View Holographic Volumetric 3D Printing with Coupled Differentiable Wave-Optical and Photochemical Optimization",
+    "arxiv_verification": "题名和完整署名"
+  },
+  "papers_206": {
+    "doi": "10.1145/3811294",
+    "arxiv_url": "https://arxiv.org/abs/2602.07853v3",
+    "arxiv_title": "MPM Lite: Linear Kernels and Integration without Particles",
+    "arxiv_author_roster_hash": "2081fce7cfb1b2fa619f1865ca01450ee05c155893e308a9441ea183193cda4b",
+    "arxiv_preprint_title": "MPM Lite: Linear Kernels and Integration without Particles",
+    "arxiv_verification": "题名和完整署名"
+  },
+  "papers_191": {
+    "doi": "10.1145/3811293",
+    "arxiv_url": "https://arxiv.org/abs/2601.18585v2",
+    "arxiv_title": "GimmBO: Interactive Generative Image Model Merging via Bayesian Optimization",
+    "arxiv_author_roster_hash": "8ab495a4aab16110675fbddb1ab5f0188665e13fe8cbe2d143283b3c35225644",
+    "arxiv_preprint_title": "GimmBO: Interactive Generative Image Model Merging via Bayesian Optimization",
+    "arxiv_verification": "题名和完整署名"
+  },
+  "papers_717": {
+    "doi": "10.1145/3811335",
+    "arxiv_url": "https://arxiv.org/abs/2603.15796v1",
+    "arxiv_title": "A Two-Millisecond Passthrough Headset for Perceptual Studies",
+    "arxiv_author_roster_hash": "bdf8e448a5763be5c235608833f01a66529b0e72dc17177765ed1b576e8a8e07",
+    "arxiv_preprint_title": "Perceptual Requirements for Low-Latency Head-Mounted Displays",
+    "arxiv_verification": "arXiv 登记的出版 DOI 和完整署名"
+  },
+  "papers_307": {
+    "doi": "10.1145/3811303",
+    "arxiv_url": "https://arxiv.org/abs/2605.05636v1",
+    "arxiv_title": "Learning a Delighting Prior for Facial Appearance Capture in the Wild",
+    "arxiv_author_roster_hash": "79a035acdfa7aa655400944cc4bddc528879c07af276616a75610313148abdfd",
+    "arxiv_preprint_title": "Learning a Delighting Prior for Facial Appearance Capture in the Wild",
+    "arxiv_verification": "题名和完整署名"
+  },
+  "papers_329": {
+    "doi": "10.1145/3811307",
+    "arxiv_url": "https://arxiv.org/abs/2509.05030v2",
+    "arxiv_title": "Learned Universal Interoperable Virtual Try-ON",
+    "arxiv_author_roster_hash": "4830a4911498ea2b2aa8530ce63c81dd2ed3f15a47b41412b537e4474d9456cd",
+    "arxiv_preprint_title": "LUIVITON: Learned Universal Interoperable VIrtual Try-ON",
+    "arxiv_verification": "完整署名和题名（简称或重音差异）"
+  },
+  "papers_770": {
+    "doi": "10.1145/3811341",
+    "arxiv_url": "https://arxiv.org/abs/2604.25936v1",
+    "arxiv_title": "SAND: Spatially Adaptive Network Depth for Fast Sampling of Neural Implicit Surfaces",
+    "arxiv_author_roster_hash": "d3940d4eeb30711e6128f43e388a4b95e865f95bf0566cb9e300950f5e48e800",
+    "arxiv_preprint_title": "SAND: Spatially Adaptive Network Depth for Fast Sampling of Neural Implicit Surfaces",
+    "arxiv_verification": "题名和完整署名"
+  },
+  "papers_324": {
+    "doi": "10.1145/3811306",
+    "arxiv_url": "https://arxiv.org/abs/2608.30184v1",
+    "arxiv_title": "ATGS: Anchored Temporal Gaussian Splatting for Long Volumetric Video Representation",
+    "arxiv_author_roster_hash": "4c6f8f2ce0e92e466763f794739ba3fd89631801103471bf3ce64717301c1a01",
+    "arxiv_preprint_title": "ATGS: Anchored Temporal Gaussian Splatting for Long Volumetric Video Representation",
+    "arxiv_verification": "题名和完整署名"
+  },
+  "papers_386": {
+    "doi": "10.1145/3811309",
+    "arxiv_url": "https://arxiv.org/abs/2605.19305v1",
+    "arxiv_title": "Matérn Noise for Triangulation-Agnostic Flow Matching on Meshes",
+    "arxiv_author_roster_hash": "68b1fb888db4f5ce015f80b99a3a553bc70ebe2c7e01c9a5dce68a218b498c1c",
+    "arxiv_preprint_title": "Mat\\'ern Noise for Triangulation-Agnostic Flow Matching on Meshes",
+    "arxiv_verification": "完整署名和题名（简称或重音差异）"
+  },
+  "9f70817c7fcd85ae20aee602": {
+    "doi": "10.1145/3811390",
+    "arxiv_url": "https://arxiv.org/abs/2411.14295v3",
+    "arxiv_title": "DissolveStereo: Coarse Depth Injection for Zero-Shot Stereo Video Generation",
+    "arxiv_author_roster_hash": "d502a181ebd90ce31395924e3492dda81b82f6ad394b0a0ac0a520cb8eaf5da2",
+    "arxiv_preprint_title": "DissolveStereo: Coarse Depth Injection for Zero-Shot Stereo Video Generation",
+    "arxiv_verification": "题名和完整署名"
+  },
+  "papers_1142": {
+    "doi": "10.1145/3811372",
+    "arxiv_url": "https://arxiv.org/abs/2604.21984v2",
+    "arxiv_title": "Soft Anisotropic Diagrams for Differentiable Image Representation",
+    "arxiv_author_roster_hash": "ab40113cb4ad9ae4315a842c899c743207c4268fd2cbaf59bf2b8de8aac2b081",
+    "arxiv_preprint_title": "Soft Anisotropic Diagrams for Differentiable Image Representation",
+    "arxiv_verification": "题名和完整署名"
+  },
+  "papers_1157": {
+    "doi": "10.1145/3811375",
+    "arxiv_url": "https://arxiv.org/abs/2604.25781v3",
+    "arxiv_title": "Sketch2Arti: Sketch-based Articulation Modeling of CAD Objects",
+    "arxiv_author_roster_hash": "32d58cba4534b8c8180176fa87d6e590822a7ee9411003e7bdf3524b0ac1c7bb",
+    "arxiv_preprint_title": "Sketch2Arti: Sketch-based Articulation Modeling of CAD Objects",
+    "arxiv_verification": "题名和完整署名"
+  },
+  "papers_932": {
+    "doi": "10.1145/3811354",
+    "arxiv_url": "https://arxiv.org/abs/2605.19355v1",
+    "arxiv_title": "Skinned Motion Retargeting with Spatially Adaptive Interaction Guidance",
+    "arxiv_author_roster_hash": "4a3755e17d7090eecad4e36d8fa80f60e9ec8462e68a2641a0ffdb7f338343af",
+    "arxiv_preprint_title": "Skinned Motion Retargeting with Spatially Adaptive Interaction Guidance",
+    "arxiv_verification": "题名和完整署名"
+  },
+  "papers_1351": {
+    "doi": "10.1145/3811377",
+    "arxiv_url": "https://arxiv.org/abs/2602.08642v1",
+    "arxiv_title": "Forget Superresolution, Sample Adaptively (when Path Tracing)",
+    "arxiv_author_roster_hash": "6a5761f9556e40f4f60605facaf2bc381271527c002c6e275c96b3db14d50f35",
+    "arxiv_preprint_title": "Forget Superresolution, Sample Adaptively (when Path Tracing)",
+    "arxiv_verification": "题名和完整署名（中间名缩写或重音差异）"
+  },
+  "papers_974": {
+    "doi": "10.1145/3811358",
+    "arxiv_url": "https://arxiv.org/abs/2606.00454v1",
+    "arxiv_title": "Subgrid Marching Tetrahedra",
+    "arxiv_author_roster_hash": "3a8bd25594cb2507b92542111baac54294f31e5cf3311a120947529b2a3aa630",
+    "arxiv_preprint_title": "Subgrid Marching Tetrahedra",
+    "arxiv_verification": "题名和完整署名"
+  },
+  "papers_1156": {
+    "doi": "10.1145/3811374",
+    "arxiv_url": "https://arxiv.org/abs/2604.19976v1",
+    "arxiv_title": "Lucky High Dynamic Range Smartphone Imaging",
+    "arxiv_author_roster_hash": "f4f085f24ae96912931f6d9189f9790a7ea224c72a39ec474a40fcd69e0495d3",
+    "arxiv_preprint_title": "Lucky High Dynamic Range Smartphone Imaging",
+    "arxiv_verification": "题名和完整署名"
+  },
+  "papers_1122": {
+    "doi": "10.1145/3811368",
+    "arxiv_url": "https://arxiv.org/abs/2605.02770v1",
+    "arxiv_title": "Implicit Minimal Surfaces for Bijective Correspondences",
+    "arxiv_author_roster_hash": "a21cc4ce8406773982e8b18670571d998755be401c51c298f1da7b8d3b75e576",
+    "arxiv_preprint_title": "Implicit Minimal Surfaces for Bijective Correspondences",
+    "arxiv_verification": "题名和完整署名"
+  },
+  "papers_1715": {
+    "doi": "10.1145/3811399",
+    "arxiv_url": "https://arxiv.org/abs/2603.16869v3",
+    "arxiv_title": "SegviGen: Repurposing 3D Generative Model for Part Segmentation",
+    "arxiv_author_roster_hash": "435642d61b163390cd646a29fc371b27b151b427e6e40812596a5ddd4e743f25",
+    "arxiv_preprint_title": "SegviGen: Repurposing 3D Generative Model for Part Segmentation",
+    "arxiv_verification": "题名和完整署名"
+  }
+}

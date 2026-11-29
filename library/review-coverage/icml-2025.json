@@ -1,0 +1,15 @@
+{
+  "venue": "icml",
+  "year": 2025,
+  "source": "PRISM public conference review archive",
+  "archive_url": "https://huggingface.co/datasets/thanhkt/prism-data/tree/24418063b8d614a47e0713fffd4edafc2238adad",
+  "archive_sha256": "f4914c26b2a4c46f1e9d540388c53321a505712eab870d2b2248adcf40d535c5",
+  "archive_date": "2026-06-29",
+  "snapshot_papers": 3431,
+  "covered_papers": 3422,
+  "papers_with_text": 3422,
+  "public_reviews_with_text": 13102,
+  "papers_without_public_text_in_archive": 0,
+  "outside_archive_or_unconfirmed": 9,
+  "title_or_id_conflicts": []
+}

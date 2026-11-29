@@ -1,0 +1,17 @@
+{
+  "source": "https://huggingface.co/datasets/latkes/ai-research-index-iclr-openreview/blob/4c9e09931a7814d7500630ffd064b74f1c01bcf3/raw/neurips2025.jsonl",
+  "archive_sha256": "f7300ff0cb7b54bdb53ae1b7cb126d7ff7b91245d9367f5e9c6a5aa996c836f1",
+  "archive_date": "2026-08-09T07:08:29+00:00",
+  "venue": "neurips",
+  "year": 2025,
+  "track": "Conference",
+  "decisions": {
+    "Accepted": 5286,
+    "Reject": 254
+  },
+  "indexed_rejects": 4,
+  "forums_with_text": 4,
+  "review_notes": 16,
+  "scored_forums": 4,
+  "scored_notes": 16
+}

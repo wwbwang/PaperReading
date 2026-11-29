@@ -1,0 +1,179 @@
+{
+  "retrieved_at": "2026-11-24T11:37:50.544463+00:00",
+  "sources": [
+    {
+      "url": "https://owen718.github.io/pubs/",
+      "retrieved_at": "2026-11-24T11:33:55.517325+00:00",
+      "sha256": "5114dec15fe8ec3e72a4e3da746d336fc7848f0afc4998bb9da8409eae0e4df5",
+      "bytes": 20768
+    },
+    {
+      "url": "https://sites.google.com/site/indexlzhu/publication-list",
+      "retrieved_at": "2026-11-24T11:33:58.236664+00:00",
+      "sha256": "224509c7af1e752d6cb826c07168e5a5a529ba5a85eb243db8b5398a4fa14081",
+      "bytes": 523843
+    }
+  ],
+  "publications": [
+    {
+      "title": "UltraFlux: Data-Model Co-Design for High-quality Native 4K Text-to-Image Generation across Diverse Aspect Ratios",
+      "venue": "CVPR 2026 Highlight",
+      "url": "https://owen718.github.io/pubs/36-2026-arxiv-ultraflux/"
+    },
+    {
+      "title": "PosterCraft: Rethinking High-Quality Aesthetic Poster Generation in a Unified Framework",
+      "venue": "ICLR 2026",
+      "url": "https://owen718.github.io/pubs/40-2026-iclr-postercraft/"
+    },
+    {
+      "title": "LucidFlux: Caption-Free Universal Image Restoration via a Large-Scale Diffusion Transformer",
+      "venue": "ICLR 2026",
+      "url": "https://owen718.github.io/pubs/27-2026-arxiv-lucidflux/"
+    },
+    {
+      "title": "GlassWizard: Harvesting Diffusion Priors for Glass Surface Detection",
+      "venue": "ICCV 2025",
+      "url": "https://owen718.github.io/pubs/05-2025-iccv-glasswizard/"
+    },
+    {
+      "title": "PromptHaze: Prompting Real-world Dehazing via Depth Anything Model",
+      "venue": "AAAI 2025",
+      "url": "https://owen718.github.io/pubs/13-2025-prompthaze/"
+    },
+    {
+      "title": "AGLLDiff: Guiding Diffusion Models Towards Unsupervised Training-free Real-world Low-light Image Enhancement",
+      "venue": "AAAI 2025",
+      "url": "https://owen718.github.io/pubs/12-2025-aglldiff/"
+    },
+    {
+      "title": "Learning Diffusion Texture Priors for Image Restoration",
+      "venue": "CVPR 2024 Highlight",
+      "url": "https://owen718.github.io/pubs/17-2024-cvpr-dtpm/"
+    },
+    {
+      "title": "Meissonic: Revitalizing Masked Generative Transformers for Efficient High-Resolution Text-to-Image Synthesis",
+      "venue": "ICLR 2025",
+      "url": "https://owen718.github.io/pubs/11-2025-meissonic/"
+    },
+    {
+      "title": "Sparse Sampling Transformer with Uncertainty-Driven Ranking for Unified Removal of Raindrops and Rain Streaks",
+      "venue": "ICCV 2023",
+      "url": "https://owen718.github.io/pubs/19-2023-iccv-udr/"
+    },
+    {
+      "title": "Adverse Weather Removal with Codebook Priors",
+      "venue": "ICCV 2023",
+      "url": "https://owen718.github.io/pubs/20-2023-iccv-codebook/"
+    },
+    {
+      "title": "Perceiving and Modeling Density for Image Dehazing",
+      "venue": "ECCV 2022 Oral",
+      "url": "https://owen718.github.io/pubs/32-2022-eccv-dest/"
+    },
+    {
+      "title": "LucidNFT: A Consistency-Aware Reward Model and Multi-Reward Reinforcement Learning for Real-World Super-Resolution",
+      "venue": "To appear in NeurIPS, 2026.",
+      "url": "https://sites.google.com/site/indexlzhu/publication-list"
+    },
+    {
+      "title": "GenEvolve: Self-Evolving Image Generation Agents via Tool-Orchestrated Visual Experience Distillation",
+      "venue": "To appear in NeurIPS, 2026.",
+      "url": "https://sites.google.com/site/indexlzhu/publication-list"
+    },
+    {
+      "title": "S2DLight: Single Step Diffusion Network via Degradation-Aware Adaptation for Surgical Endoscopic Image Low-Light Enhancement",
+      "venue": "In MICCAI, pp. 444-454, 2026.",
+      "url": "https://sites.google.com/site/indexlzhu/publication-list"
+    },
+    {
+      "title": "PosterOmni: Generalized Artistic Poster Creation via Task Distillation and Unified Reward Feedback",
+      "venue": "In CVPR, pp. 5978-5987, 2026.",
+      "url": "https://sites.google.com/site/indexlzhu/publication-list"
+    },
+    {
+      "title": "S2DRain: Single-Step Diffusion Network via Degradation-Aware Adaptation for Image Deraining",
+      "venue": "To appear in ACM TOMM, 2026.",
+      "url": "https://sites.google.com/site/indexlzhu/publication-list"
+    },
+    {
+      "title": "Standing on the Giants: Informative Messenger Prompts with Self-adapter for Image Restoration",
+      "venue": "IEEE TCSVT, Vol. 36, No.7, pp.10302-10318, 2026.",
+      "url": "https://sites.google.com/site/indexlzhu/publication-list"
+    },
+    {
+      "title": "Temporal Prompt Learning with Depth Memory for Video Mirror Detection",
+      "venue": "IEEE TMM, Vol. 28, pp.715-725, 2026.",
+      "url": "https://sites.google.com/site/indexlzhu/publication-list"
+    },
+    {
+      "title": "SegMamba-V2: Long-range Sequential ModelingMamba For General 3D Medical Image",
+      "venue": "IEEE TMI, Vol. 45, No. 1, pp.4 - 15, 2026.",
+      "url": "https://sites.google.com/site/indexlzhu/publication-list"
+    },
+    {
+      "title": "Farther Than Mirror: Explore Pattern-Compensated Depth of Mirror with Temporal Changes for Video Mirror Detection",
+      "venue": "In ACM MM, pp. 7434-7443, 2025.",
+      "url": "https://sites.google.com/site/indexlzhu/publication-list"
+    },
+    {
+      "title": "GenHaze: Pioneering Controllable One-Step Realistic Haze Generation for Real-World Dehazing",
+      "venue": "In IEEE/CVF ICCV, pp. 9194-9205, 2025.",
+      "url": "https://sites.google.com/site/indexlzhu/publication-list"
+    },
+    {
+      "title": "SnowMaster: Comprehensive Real-world Image Desnowing via MLLM with Multi-Model Feedback Optimization",
+      "venue": "In IEEE/CVF CVPR, pp. 4302-4312, 2025.",
+      "url": "https://sites.google.com/site/indexlzhu/publication-list"
+    },
+    {
+      "title": "Detect Any Mirrors: Boosting Learning Reliability on Large-Scale Unlabeled Data with an Iterative Data Engine",
+      "venue": "In IEEE/CVF CVPR, pp. 25476-25486, 2025.",
+      "url": "https://sites.google.com/site/indexlzhu/publication-list"
+    },
+    {
+      "title": "POSTA: A Go-to Framework for Customized Artistic Poster Generation",
+      "venue": "In IEEE/CVF CVPR, pp. 28694-28704, 2025.",
+      "url": "https://sites.google.com/site/indexlzhu/publication-list"
+    },
+    {
+      "title": "Residual Diffusion Deblurring Model for Single Image Defocus Deblurring",
+      "venue": "In AAAI, pp. 2960-2968, 2025.",
+      "url": "https://sites.google.com/site/indexlzhu/publication-list"
+    },
+    {
+      "title": "Triplane-Smoothed Video Dehazing with CLIP-Enhanced Generalization",
+      "venue": "International Journal of Computer Vision (IJCV), Vol.133, pp. 475–488, 2025.",
+      "url": "https://sites.google.com/site/indexlzhu/publication-list"
+    },
+    {
+      "title": "RestoreAgent: Autonomous Image Restoration Agent via Multimodal Large Language Models",
+      "venue": "In NeurIPS, pp.110643-110666, 2024. [Code]",
+      "url": "https://sites.google.com/site/indexlzhu/publication-list"
+    },
+    {
+      "title": "Teaching Tailored to Talent: Adverse Weather Restoration via Prompt Pool and Depth-Anything Constraint",
+      "venue": "In ECCV, pp. 95-115, 2024.",
+      "url": "https://sites.google.com/site/indexlzhu/publication-list"
+    },
+    {
+      "title": "SegMamba: Long-range Sequential Modeling Mamba For 3D Medical Image Segmentation",
+      "venue": "In MICCAI, pp. 578-588, 2024. (Early accept) (Spotlight) [Code]",
+      "url": "https://sites.google.com/site/indexlzhu/publication-list"
+    },
+    {
+      "title": "Cross-conditioned Diffusion Model for Medical Image to Image Translation",
+      "venue": "In MICCAI, pp. 201-211, 2024.",
+      "url": "https://sites.google.com/site/indexlzhu/publication-list"
+    },
+    {
+      "title": "Timeline and Boundary Guided Diffusion Network for Video Shadow Detection",
+      "venue": "In ACM MM, pp. 166-175, 2024. (Oral; Top 3.97%)",
+      "url": "https://sites.google.com/site/indexlzhu/publication-list"
+    },
+    {
+      "title": "Uncertainty-Driven Dynamic Degradation Perceiving and Background Modeling for Efficient Single Image Desnowing",
+      "venue": "In ACM MM, Pages 4269–4280, 2023.",
+      "url": "https://sites.google.com/site/indexlzhu/publication-list"
+    }
+  ]
+}

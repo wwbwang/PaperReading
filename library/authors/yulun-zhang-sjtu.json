@@ -1,0 +1,272 @@
+{
+  "retrieved_at": "2026-11-29T06:08:17.535461+00:00",
+  "sources": [
+    {
+      "url": "https://cs.sjtu.edu.cn/en/jiaoshiml/zhangyulun.html",
+      "retrieved_at": "2026-11-29T06:08:17.535461+00:00",
+      "sha256": "726e402f2d8871b2ccf7249327bb1d8be0509968b3a848a85be695ad277f35fa"
+    },
+    {
+      "url": "https://yulunzhang.com/",
+      "retrieved_at": "2026-11-29T06:08:17.535461+00:00",
+      "sha256": "6b12cf0d0e94bab3342e2fa3173763a082a04b73e540303ea3fecbe7c511bbbb"
+    },
+    {
+      "url": "https://yulunzhang.com/publications/",
+      "retrieved_at": "2026-11-29T06:08:17.535461+00:00",
+      "sha256": "5974876b4bd6cf11cf0c28c25e658de1afcaa843339dd77cf332ca8351ede8e6"
+    }
+  ],
+  "publications": [
+    {
+      "title": "QuantDemoire: Quantization with Outlier Aware for Image Demoireing",
+      "venue": "Advances in Neural Information Processing Systems (NeurIPS), 2026",
+      "url": "https://yulunzhang.com/publications/#chen2026quantdemoire"
+    },
+    {
+      "title": "TwinPrune: Density-Aware Two-Phase Token Pruning for Vision-Language Models",
+      "venue": "Advances in Neural Information Processing Systems (NeurIPS), 2026",
+      "url": "https://yulunzhang.com/publications/#liu2026twinprune"
+    },
+    {
+      "title": "RIFLE: Removal of Image Flicker-Banding via Latent Diffusion Enhancement",
+      "venue": "Advances in Neural Information Processing Systems (NeurIPS), 2026",
+      "url": "https://yulunzhang.com/publications/#zhu2026rifle"
+    },
+    {
+      "title": "Accelerating Rectified Flow Models via Trajectory-Aware Caching",
+      "venue": "Advances in Neural Information Processing Systems (NeurIPS), 2026",
+      "url": "https://yulunzhang.com/publications/#liu2026accelerating"
+    },
+    {
+      "title": "G 2 TR: Generation-Guided Visual Token Reduction for Separate-Encoder Unified Multimodal Models",
+      "venue": "Advances in Neural Information Processing Systems (NeurIPS), 2026",
+      "url": "https://yulunzhang.com/publications/#li2026g2tr"
+    },
+    {
+      "title": "PRISM: Prior Rectification and Uncertainty-Aware Structure Modeling for Diffusion-Based Text Image Super-Resolution",
+      "venue": "Advances in Neural Information Processing Systems (NeurIPS), 2026",
+      "url": "https://yulunzhang.com/publications/#xu2026prism"
+    },
+    {
+      "title": "Bricker to BRACE: A Bracket Exposure RAW Dataset and Restoration Model for Flicker-Banding",
+      "venue": "Advances in Neural Information Processing Systems (NeurIPS), 2026",
+      "url": "https://yulunzhang.com/publications/#zhou2026bricker"
+    },
+    {
+      "title": "D 2 Quant: Accurate Low-bit Post-Training Weight Quantization for LLMs",
+      "venue": "Advances in Neural Information Processing Systems (NeurIPS), 2026",
+      "url": "https://yulunzhang.com/publications/#yan2026d2quant"
+    },
+    {
+      "title": "GHOST: Geometry-Hierarchical Online Streaming Token Eviction for Efficient 3D Reconstruction",
+      "venue": "Advances in Neural Information Processing Systems (NeurIPS), 2026",
+      "url": "https://yulunzhang.com/publications/#chen2026ghost"
+    },
+    {
+      "title": "PermuQuant: Lowering Per-Group Quantization Error by Reordering Channels for Diffusion Models",
+      "venue": "Advances in Neural Information Processing Systems (NeurIPS), 2026",
+      "url": "https://yulunzhang.com/publications/#cheng2026permuquant"
+    },
+    {
+      "title": "SPHQuant: Efficient extreme low bit weight quantization for Vision-Language Models",
+      "venue": "Advances in Neural Information Processing Systems (NeurIPS), 2026",
+      "url": "https://yulunzhang.com/publications/#zhang2026sphquant"
+    },
+    {
+      "title": "DRScaffold: Boosting Dense-Scene Reasoning in Lightweight Vision Language Models",
+      "venue": "Advances in Neural Information Processing Systems (NeurIPS), 2026",
+      "url": "https://yulunzhang.com/publications/#shi2026drscaffold"
+    },
+    {
+      "title": "PVRF: All-in-one Adverse Weather Removal via Prior-modulated and Velocity-constrained Rectified Flow",
+      "venue": "Advances in Neural Information Processing Systems (NeurIPS), 2026",
+      "url": "https://yulunzhang.com/publications/#dong2026pvrf"
+    },
+    {
+      "title": "HonestFace: Towards Honest Face Restoration with One-Step Diffusion Model",
+      "venue": "ACM International Conference on Multimedia (ACM MM), 2026",
+      "url": "https://yulunzhang.com/publications/#wang2026honestface"
+    },
+    {
+      "title": "Spectral and Trajectory Regularization for Diffusion Transformer Super-Resolution",
+      "venue": "European Conference on Computer Vision (ECCV), 2026",
+      "url": "https://yulunzhang.com/publications/#wang2026spectral"
+    },
+    {
+      "title": "Freqformer: Image-Demoir\\backslash’eing Transformer via Efficient Frequency Decomposition",
+      "venue": "European Conference on Computer Vision (ECCV), 2026",
+      "url": "https://yulunzhang.com/publications/#liu2025freqformer"
+    },
+    {
+      "title": "RobuQ: Pushing DiTs to W1.58A2 via Robust Activation Quantization",
+      "venue": "International Conference on Machine Learning (ICML), 2026",
+      "url": "https://yulunzhang.com/publications/#yang2025robuq"
+    },
+    {
+      "title": "Q-DiT4SR: Exploration of Detail-Preserving Diffusion Transformer Quantization for Real-World Image Super-Resolution",
+      "venue": "International Conference on Machine Learning (ICML), 2026",
+      "url": "https://yulunzhang.com/publications/#zhang2026q-dit4sr"
+    },
+    {
+      "title": "LSGQuant: Layer-Sensitivity Guided Quantization for One-Step Diffusion Real-World Video Super-Resolution",
+      "venue": "International Conference on Machine Learning (ICML), 2026",
+      "url": "https://yulunzhang.com/publications/#wu2026lsgquant"
+    },
+    {
+      "title": "InfVSR: Breaking Length Limits of Generic Video Super-Resolution",
+      "venue": "International Conference on Machine Learning (ICML), 2026",
+      "url": "https://yulunzhang.com/publications/#zhang2025infvsr"
+    },
+    {
+      "title": "Light Up Your Face: A Physically Consistent Dataset and Diffusion Model for Face Fill-Light Enhancement",
+      "venue": "International Conference on Machine Learning (ICML), 2026",
+      "url": "https://yulunzhang.com/publications/#gong2026light"
+    },
+    {
+      "title": "VEQ: Modality-Adaptive Quantization for MoE Vision-Language Models",
+      "venue": "International Conference on Machine Learning (ICML), 2026",
+      "url": "https://yulunzhang.com/publications/#qin2026veq"
+    },
+    {
+      "title": "AdaSVD: Adaptive Singular Value Decomposition for Large Language Models",
+      "venue": "Computer Vision and Pattern Recognition (CVPR), 2026",
+      "url": "https://yulunzhang.com/publications/#li2025adasvd"
+    },
+    {
+      "title": "DenoiseGS: Gaussian Reconstruction Model for Burst Denoising",
+      "venue": "Computer Vision and Pattern Recognition Findings (CVPRF), 2026",
+      "url": "https://yulunzhang.com/publications/#cheng2025denoisegs"
+    },
+    {
+      "title": "Grounding-IQA: Multimodal Language Grounding Model for Image Quality Assessment",
+      "venue": "International Conference on Learning Representations (ICLR), 2026",
+      "url": "https://yulunzhang.com/publications/#chen2026grounding-iqa"
+    },
+    {
+      "title": "FideDiff: Efficient Diffusion Model for High-Fidelity Image Motion Deblurring",
+      "venue": "International Conference on Learning Representations (ICLR), 2026",
+      "url": "https://yulunzhang.com/publications/#liu2026fidediff"
+    },
+    {
+      "title": "PT 2 -LLM: Post-Training Ternarization for Large Language Models",
+      "venue": "International Conference on Learning Representations (ICLR), 2026",
+      "url": "https://yulunzhang.com/publications/#yan2026pt"
+    },
+    {
+      "title": "Quant-dLLM: Post-Training Extreme Low-Bit Quantization for Diffusion Large Language Models",
+      "venue": "International Conference on Learning Representations (ICLR), 2026",
+      "url": "https://yulunzhang.com/publications/#zhang2026quant"
+    },
+    {
+      "title": "DVD-Quant: Data-free Video Diffusion Transformers Quantization",
+      "venue": "International Conference on Learning Representations (ICLR), 2026",
+      "url": "https://yulunzhang.com/publications/#li2026dvd"
+    },
+    {
+      "title": "Steering One-Step Diffusion Model with Fidelity-Rich Decoder for Fast Image Compression",
+      "venue": "The AAAI Conference on Artificial Intelligence (AAAI), 2026",
+      "url": "https://yulunzhang.com/publications/#chai2025quantvsr"
+    },
+    {
+      "title": "QuantVSR: Low-Bit Post-Training Quantization for Real-World Video Super-Resolution",
+      "venue": "The AAAI Conference on Artificial Intelligence (AAAI), 2026",
+      "url": "https://yulunzhang.com/publications/#chai2025quantvss"
+    },
+    {
+      "title": "SODiff: Semantic-Oriented Diffusion Model for JPEG Compression Artifacts Removal",
+      "venue": "The AAAI Conference on Artificial Intelligence (AAAI), 2026",
+      "url": "https://yulunzhang.com/publications/#yang2025sodiff"
+    },
+    {
+      "title": "DOVE: Efficient One-Step Diffusion Model for Real-World Video Super-Resolution",
+      "venue": "Advances in Neural Information Processing Systems (NeurIPS), 2025",
+      "url": "https://yulunzhang.com/publications/#chen2025dove"
+    },
+    {
+      "title": "HAODiff: Human-Aware One-Step Diffusion via Dual-Prompt Guidance",
+      "venue": "Advances in Neural Information Processing Systems (NeurIPS), 2025",
+      "url": "https://yulunzhang.com/publications/#gong2025haodifg"
+    },
+    {
+      "title": "Unleashing the Power of One-Step Diffusion based Image Super-Resolution via a Large-Scale Diffusion Discriminator",
+      "venue": "Advances in Neural Information Processing Systems (NeurIPS), 2025",
+      "url": "https://yulunzhang.com/publications/#li2024distillation-free"
+    },
+    {
+      "title": "OmniVCus: Feedforward Subject-driven Video Customization with Multimodal Control Conditions",
+      "venue": "Advances in Neural Information Processing Systems (NeurIPS), 2025",
+      "url": "https://yulunzhang.com/publications/#cai2025omnivcus"
+    },
+    {
+      "title": "OSCAR: One-Step Diffusion Codec Across Multiple Bit-rates",
+      "venue": "Advances in Neural Information Processing Systems (NeurIPS), 2025",
+      "url": "https://yulunzhang.com/publications/#guo2025oscar"
+    },
+    {
+      "title": "Compression-Aware One-Step Diffusion Model for JPEG Artifact Removal",
+      "venue": "International Conference on Computer Vision (ICCV), 2025",
+      "url": "https://yulunzhang.com/publications/#guo2025compression"
+    },
+    {
+      "title": "QuantCache: Adaptive Importance-Guided Quantization with Hierarchical Latent and Layer Caching for Video Generation",
+      "venue": "International Conference on Computer Vision (ICCV), 2025",
+      "url": "https://yulunzhang.com/publications/#wu2025quantcache"
+    },
+    {
+      "title": "One Diffusion Step to Real-World Super-Resolution via Flow Trajectory Distillation",
+      "venue": "International Conference on Machine Learning (ICML), 2025",
+      "url": "https://yulunzhang.com/publications/#li2025one"
+    },
+    {
+      "title": "Human Body Restoration with One-Step Diffusion Model and A New Benchmark",
+      "venue": "International Conference on Machine Learning (ICML), 2025",
+      "url": "https://yulunzhang.com/publications/#gong2025human"
+    },
+    {
+      "title": "BiMaCoSR: Binary One-Step Diffusion Model Leveraging Flexible Matrix Compression for Real Super-Resolution",
+      "venue": "International Conference on Machine Learning (ICML), 2025",
+      "url": "https://yulunzhang.com/publications/#liu2025bimacosr"
+    },
+    {
+      "title": "OSDFace: One-Step Diffusion Model for Face Restoration",
+      "venue": "Computer Vision and Pattern Recognition (CVPR), 2025",
+      "url": "https://yulunzhang.com/publications/#wang2025osdface"
+    },
+    {
+      "title": "PassionSR: Post-Training Quantization with Adaptive Scale in One-Step Diffusion based Image Super-Resolution",
+      "venue": "Computer Vision and Pattern Recognition (CVPR), 2025",
+      "url": "https://yulunzhang.com/publications/#zhu2025passionsr"
+    },
+    {
+      "title": "ARB-LLM: Alternating Refined Binarizations for Large Language Models",
+      "venue": "International Conference on Learning Representations (ICLR), 2025",
+      "url": "https://yulunzhang.com/publications/#li2025arb-llm"
+    },
+    {
+      "title": "GenDataAgent: On-the-fly Dataset Augmentation with Synthetic Data",
+      "venue": "International Conference on Learning Representations (ICLR), 2025",
+      "url": "https://yulunzhang.com/publications/#li2025gendataagent"
+    },
+    {
+      "title": "Gap Preserving Distillation by Building Bidirectional Mappings with A Dynamic Teacher",
+      "venue": "International Conference on Learning Representations (ICLR), 2025",
+      "url": "https://yulunzhang.com/publications/#guo2025gap"
+    },
+    {
+      "title": "Overcoming False Illusions in Real-World Face Restoration with Multi-Modal Guided Diffusion Model",
+      "venue": "International Conference on Learning Representations (ICLR), 2025",
+      "url": "https://yulunzhang.com/publications/#tao2025overcoming"
+    },
+    {
+      "title": "Reti-Diff: Illumination Degradation Image Restoration with Retinex-based Latent Diffusion Model",
+      "venue": "International Conference on Learning Representations (ICLR), 2025",
+      "url": "https://yulunzhang.com/publications/#he2025reti-diff"
+    },
+    {
+      "title": "S 2 -Transformer for Mask-aware Hyperspectral Image Reconstruction",
+      "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence (TPAMI), 2025",
+      "url": "https://yulunzhang.com/publications/#xia2023diffi2i"
+    }
+  ]
+}

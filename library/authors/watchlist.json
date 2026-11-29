@@ -220,12 +220,419 @@
       ],
       "profile_url": "https://xinntao.github.io/",
       "team_url": "https://kling.ai/",
-      "publications_url": "https://xpixel.group/publication.html",
-      "identity_verified_at": "2026-11-18",
+      "publications_url": "https://xinntao.github.io/",
+      "identity_verified_at": "2026-11-29",
+      "publication_sources": {}
+    },
+    {
+      "id": "song-fei-hkust-gz",
+      "name": "费崧",
+      "name_en": "Song Fei",
+      "initials": "费",
+      "affiliation": "香港科技大学（广州）",
+      "department": "博士生 · Lei Zhu 课题组",
+      "topics": [
+        "图像复原",
+        "超分辨率",
+        "扩散模型"
+      ],
+      "aliases": [
+        "Song Fei",
+        "费崧"
+      ],
+      "profile_url": "https://feisong123.github.io/",
+      "team_url": "https://sites.google.com/site/indexlzhu/people",
+      "publications_url": "https://feisong123.github.io/index.html?view=publications",
+      "identity_verified_at": "2026-11-24",
       "publication_sources": {
-        "https://xpixel.group/publication.html": "xpixel",
-        "https://liangbinxie.github.io/": "liangbin"
+        "https://sites.google.com/site/indexlzhu/publication-list": "numbered",
+        "https://owen718.github.io/pubs/": "tian-ye"
       }
+    },
+    {
+      "id": "tian-ye-hkust-gz",
+      "name": "Tian Ye",
+      "name_en": "",
+      "initials": "TY",
+      "affiliation": "香港科技大学（广州）",
+      "department": "博士生",
+      "topics": [
+        "生成式视觉",
+        "多模态基础模型",
+        "自动化科研智能体"
+      ],
+      "aliases": [
+        "Tian Ye",
+        "Tian Owen Ye"
+      ],
+      "profile_url": "https://owen718.github.io/",
+      "team_url": null,
+      "publications_url": "https://owen718.github.io/pubs/",
+      "identity_verified_at": "2026-11-24",
+      "publication_sources": {
+        "https://owen718.github.io/pubs/": "tian-ye",
+        "https://sites.google.com/site/indexlzhu/publication-list": "numbered"
+      }
+    },
+    {
+      "id": "lei-zhu-hkust-gz",
+      "name": "朱磊",
+      "name_en": "Lei Zhu",
+      "initials": "朱",
+      "affiliation": "香港科技大学（广州）",
+      "department": "机器人与自主系统 · 数据科学与分析",
+      "topics": [
+        "计算机视觉",
+        "图像生成与复原",
+        "医学影像"
+      ],
+      "aliases": [
+        "Lei Zhu",
+        "朱磊"
+      ],
+      "profile_url": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page/ZHU-Lei/leizhu",
+      "team_url": "https://sites.google.com/site/indexlzhu/home",
+      "publications_url": "https://sites.google.com/site/indexlzhu/publication-list",
+      "identity_verified_at": "2026-11-24",
+      "publication_sources": {
+        "https://sites.google.com/site/indexlzhu/publication-list": "numbered",
+        "https://owen718.github.io/pubs/": "tian-ye"
+      }
+    },
+    {
+      "id": "jianlin-su",
+      "name": "苏剑林",
+      "name_en": "Jianlin Su",
+      "initials": "苏",
+      "affiliation": "月之暗面（公开论文署名）",
+      "department": "",
+      "topics": [
+        "大语言模型",
+        "注意力机制",
+        "模型训练与优化"
+      ],
+      "aliases": [
+        "Jianlin Su",
+        "苏剑林"
+      ],
+      "profile_url": "https://spaces.ac.cn/me.html",
+      "team_url": null,
+      "publications_url": "https://openreview.net/profile?id=~Jianlin_Su1",
+      "identity_verified_at": "2026-11-28",
+      "publication_sources": {}
+    },
+    {
+      "id": "yang-song-diffusion",
+      "name": "宋飏",
+      "name_en": "Yang Song",
+      "initials": "宋",
+      "affiliation": "Meta Superintelligence Labs",
+      "department": "",
+      "topics": [
+        "扩散模型",
+        "一致性模型",
+        "生成建模"
+      ],
+      "aliases": [
+        "Yang Song",
+        "宋飏"
+      ],
+      "profile_url": "https://yang-song.net/",
+      "team_url": null,
+      "publications_url": "https://yang-song.net/publications/",
+      "identity_verified_at": "2026-11-28",
+      "publication_sources": {}
+    },
+    {
+      "id": "lei-zhang-polyu",
+      "name": "张磊",
+      "name_en": "Lei Zhang",
+      "initials": "张",
+      "affiliation": "香港理工大学",
+      "department": "电子计算学系 · 讲座教授",
+      "topics": [
+        "图像复原",
+        "图像质量评估",
+        "计算机视觉"
+      ],
+      "aliases": [
+        "Lei Zhang",
+        "张磊",
+        "張磊",
+        "John Lei Zhang"
+      ],
+      "profile_url": "https://research.polyu.edu.hk/en/persons/lei-zhang-2/",
+      "team_url": null,
+      "publications_url": "https://www4.comp.polyu.edu.hk/~cslzhang/papers.htm",
+      "identity_verified_at": "2026-11-29",
+      "publication_sources": {}
+    },
+    {
+      "id": "kai-zhang-nju",
+      "name": "张凯",
+      "name_en": "Kai Zhang",
+      "initials": "张",
+      "affiliation": "南京大学",
+      "department": "苏州智能科学与技术学院 · 副教授",
+      "topics": [
+        "图像复原",
+        "视频增强",
+        "低层视觉"
+      ],
+      "aliases": [
+        "Kai Zhang",
+        "张凯",
+        "張凱"
+      ],
+      "profile_url": "https://njusz.nju.edu.cn/4e/74/c53016a675444/page.htm",
+      "team_url": null,
+      "publications_url": "https://cszn.github.io/",
+      "identity_verified_at": "2026-11-29",
+      "publication_sources": {}
+    },
+    {
+      "id": "yulun-zhang-sjtu",
+      "name": "张宇伦",
+      "name_en": "Yulun Zhang",
+      "initials": "张",
+      "affiliation": "上海交通大学",
+      "department": "计算机学院先进人工智能研究所 · 长聘教轨副教授",
+      "topics": [
+        "图像与视频复原",
+        "超分辨率",
+        "高效视觉模型"
+      ],
+      "aliases": [
+        "Yulun Zhang",
+        "张宇伦",
+        "張宇倫"
+      ],
+      "profile_url": "https://cs.sjtu.edu.cn/en/jiaoshiml/zhangyulun.html",
+      "team_url": null,
+      "publications_url": "https://yulunzhang.com/publications/",
+      "identity_verified_at": "2026-11-29",
+      "publication_sources": {}
+    },
+    {
+      "id": "jingyun-liang",
+      "name": "Jingyun Liang",
+      "name_en": "Jingyun Liang",
+      "initials": "JL",
+      "affiliation": "Adobe Research",
+      "department": "高级研究科学家",
+      "topics": [
+        "视频复原",
+        "视频超分辨率",
+        "视频生成与编辑"
+      ],
+      "aliases": [
+        "Jingyun Liang"
+      ],
+      "profile_url": "https://jingyunliang.github.io/",
+      "team_url": null,
+      "publications_url": "https://jingyunliang.github.io/",
+      "identity_verified_at": "2026-11-29",
+      "publication_sources": {}
+    },
+    {
+      "id": "xiaohong-liu-sjtu",
+      "name": "刘笑宏",
+      "name_en": "Xiaohong Liu",
+      "initials": "刘",
+      "affiliation": "上海交通大学",
+      "department": "计算机学院 · 约翰·霍普克罗夫特计算机科学中心",
+      "topics": [
+        "视频复原",
+        "时空超分辨率",
+        "视频画质评估"
+      ],
+      "aliases": [
+        "Xiaohong Liu",
+        "刘笑宏",
+        "劉笑宏"
+      ],
+      "profile_url": "https://www.cs.sjtu.edu.cn/en/jiaoshiml/liuxiaohong.html",
+      "team_url": null,
+      "publications_url": "https://jhc.sjtu.edu.cn/~xiaohongliu/publications/",
+      "identity_verified_at": "2026-11-29",
+      "publication_sources": {}
+    },
+    {
+      "id": "zongsheng-yue-xjtu",
+      "name": "岳宗胜",
+      "name_en": "Zongsheng Yue",
+      "initials": "岳",
+      "affiliation": "西安交通大学",
+      "department": "数学与统计学院",
+      "topics": [
+        "盲图像复原",
+        "扩散超分辨率",
+        "噪声建模"
+      ],
+      "aliases": [
+        "Zongsheng Yue",
+        "岳宗胜",
+        "岳宗勝"
+      ],
+      "profile_url": "https://zsyoaoa.github.io/",
+      "team_url": null,
+      "publications_url": "https://zsyoaoa.github.io/",
+      "identity_verified_at": "2026-11-29",
+      "publication_sources": {}
+    },
+    {
+      "id": "shangchen-zhou",
+      "name": "Shangchen Zhou",
+      "name_en": "Shangchen Zhou",
+      "initials": "SZ",
+      "affiliation": "帝国理工学院",
+      "department": "计算机系",
+      "topics": [
+        "视频超分辨率",
+        "视频修补",
+        "生成式复原"
+      ],
+      "aliases": [
+        "Shangchen Zhou"
+      ],
+      "profile_url": "https://profiles.imperial.ac.uk/s.zhou1/about",
+      "team_url": null,
+      "publications_url": "https://shangchenzhou.com/#publications",
+      "identity_verified_at": "2026-11-29",
+      "publication_sources": {}
+    },
+    {
+      "id": "wangmeng-zuo-hit",
+      "name": "左旺孟",
+      "name_en": "Wangmeng Zuo",
+      "initials": "左",
+      "affiliation": "哈尔滨工业大学",
+      "department": "计算学部",
+      "topics": [
+        "图像去噪",
+        "盲图像复原",
+        "视觉生成"
+      ],
+      "aliases": [
+        "Wangmeng Zuo",
+        "左旺孟"
+      ],
+      "profile_url": "https://homepage.hit.edu.cn/wangmengzuo?lang=zh",
+      "team_url": null,
+      "publications_url": "https://orcid.org/0000-0002-3330-783X",
+      "identity_verified_at": "2026-11-29",
+      "publication_sources": {}
+    },
+    {
+      "id": "radu-timofte",
+      "name": "Radu Timofte",
+      "name_en": "Radu Timofte",
+      "initials": "RT",
+      "affiliation": "维尔茨堡大学",
+      "department": "计算机视觉实验室",
+      "topics": [
+        "图像超分辨率",
+        "复原评测",
+        "计算摄影"
+      ],
+      "aliases": [
+        "Radu Timofte"
+      ],
+      "profile_url": "https://www.informatik.uni-wuerzburg.de/computervision/",
+      "team_url": null,
+      "publications_url": "https://orcid.org/0000-0002-1478-0402",
+      "identity_verified_at": "2026-11-29",
+      "publication_sources": {}
+    },
+    {
+      "id": "chen-change-loy-ntu",
+      "name": "Chen Change Loy",
+      "name_en": "Chen Change Loy",
+      "initials": "CCL",
+      "affiliation": "南洋理工大学",
+      "department": "MMLab@NTU",
+      "topics": [
+        "图像与视频复原",
+        "可控视觉生成",
+        "多模态模型"
+      ],
+      "aliases": [
+        "Chen Change Loy",
+        "Chen Change (Cavan) Loy",
+        "賴健成",
+        "赖健成"
+      ],
+      "profile_url": "https://www.mmlab-ntu.com/person/ccloy/index.html",
+      "team_url": null,
+      "publications_url": "https://www.mmlab-ntu.com/person/ccloy/publication_year.html",
+      "identity_verified_at": "2026-11-29",
+      "publication_sources": {}
+    },
+    {
+      "id": "dahua-lin-cuhk",
+      "name": "林达华",
+      "name_en": "Dahua Lin",
+      "initials": "林",
+      "affiliation": "香港中文大学",
+      "department": "信息工程学系 · 人工智能交叉学科研究所",
+      "topics": [
+        "多模态视觉",
+        "视觉生成",
+        "视频理解"
+      ],
+      "aliases": [
+        "Dahua Lin",
+        "林达华",
+        "林達華"
+      ],
+      "profile_url": "https://research.cuhk.edu.hk/en/persons/dahua-lin/",
+      "team_url": null,
+      "publications_url": "https://orcid.org/0000-0002-8865-7896",
+      "identity_verified_at": "2026-11-29",
+      "publication_sources": {}
+    },
+    {
+      "id": "limin-wang-nju",
+      "name": "王利民",
+      "name_en": "Limin Wang",
+      "initials": "王",
+      "affiliation": "南京大学",
+      "department": "计算机学院 · 媒体计算研究组",
+      "topics": [
+        "视频理解",
+        "视频基础模型",
+        "时空表征学习"
+      ],
+      "aliases": [
+        "Limin Wang",
+        "王利民"
+      ],
+      "profile_url": "https://cs.nju.edu.cn/2f/cc/c2639a274380/page.htm",
+      "team_url": null,
+      "publications_url": "https://wanglimin.github.io/publication.html",
+      "identity_verified_at": "2026-11-29",
+      "publication_sources": {}
+    },
+    {
+      "id": "rongyuan-wu-polyu",
+      "name": "Rongyuan Wu",
+      "name_en": "Rongyuan Wu",
+      "initials": "RW",
+      "affiliation": "香港理工大学",
+      "department": "电子计算学系 · Visual Computing Lab",
+      "topics": [
+        "低层视觉",
+        "真实图像超分辨率",
+        "生成模型"
+      ],
+      "aliases": [
+        "Rongyuan Wu"
+      ],
+      "profile_url": "https://www.polyu.edu.hk/comp/people/research-staff-and-students/",
+      "team_url": "https://polyu-vclab.github.io/",
+      "publications_url": "https://cswry.github.io/",
+      "identity_verified_at": "2026-11-29",
+      "publication_sources": {}
     }
   ]
 }

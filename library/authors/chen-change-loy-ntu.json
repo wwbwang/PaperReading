@@ -1,0 +1,271 @@
+{
+  "retrieved_at": "2026-11-29T06:28:24.766734+00:00",
+  "sources": [
+    {
+      "url": "https://www.mmlab-ntu.com/person/ccloy/index.html",
+      "retrieved_at": "2026-11-29T06:28:24.766734+00:00"
+    },
+    {
+      "url": "https://www.mmlab-ntu.com/person/ccloy/publication_year.html",
+      "retrieved_at": "2026-11-29T06:28:24.766734+00:00",
+      "sha256": "35f6122a79c2ded3da5a59322b48f4c032769984fe43b7ea4be0d60ee97d6df2"
+    },
+    {
+      "url": "https://openaccess.thecvf.com/CVPR2025?day=all",
+      "retrieved_at": "2026-11-29T06:28:24.766734+00:00",
+      "sha256": "2f08dc191b870530993ba6a5a79e8c8ae812f158b6a30b21a96f3b190af96bfa"
+    },
+    {
+      "url": "https://openaccess.thecvf.com/ICCV2025?day=all",
+      "retrieved_at": "2026-11-29T06:28:24.766734+00:00",
+      "sha256": "e684fe760c417a35c2f1e9a5acb3015a192fce10e566086e2d4bf7f78cbb97fe"
+    }
+  ],
+  "publications": [
+    {
+      "title": "Paint Bucket Colorization Using Anime Character Color Design Sheets",
+      "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence, 2026 (TPAMI)",
+      "url": "https://www.mmlab-ntu.com/person/ccloy/publication_year.html"
+    },
+    {
+      "title": "Point-In-Context: Understanding Point Cloud via In-Context Learning",
+      "venue": "International Journal of Computer Vision, 2026 (IJCV)",
+      "url": "https://www.mmlab-ntu.com/person/ccloy/publication_year.html"
+    },
+    {
+      "title": "PointHPS: Cascaded 3D Human Pose and Shape Estimation from Point Clouds",
+      "venue": "International Journal of Computer Vision, 2026 (IJCV)",
+      "url": "https://www.mmlab-ntu.com/person/ccloy/publication_year.html"
+    },
+    {
+      "title": "ObjCtrl-2.5D: Training-free Object Control with Camera Poses",
+      "venue": "International Journal of Computer Vision, 2026 (IJCV)",
+      "url": "https://www.mmlab-ntu.com/person/ccloy/publication_year.html"
+    },
+    {
+      "title": "AITTI: Learning Adaptive Inclusive Token for Text-to-Image Generation",
+      "venue": "International Journal of Computer Vision, 2026 (IJCV)",
+      "url": "https://www.mmlab-ntu.com/person/ccloy/publication_year.html"
+    },
+    {
+      "title": "Zero-Shot Video Translation and Editing with Frame Spatial-Temporal Correspondence",
+      "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence, 2026 (TPAMI)",
+      "url": "https://www.mmlab-ntu.com/person/ccloy/publication_year.html"
+    },
+    {
+      "title": "XOV-Action: Towards Generalizable Open-Vocabulary Action Recognition",
+      "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence, 2026 (TPAMI)",
+      "url": "https://www.mmlab-ntu.com/person/ccloy/publication_year.html"
+    },
+    {
+      "title": "CuDi: Curve Distillation for Efficient and Controllable Exposure Adjustment",
+      "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence, 2026 (TPAMI)",
+      "url": "https://www.mmlab-ntu.com/person/ccloy/publication_year.html"
+    },
+    {
+      "title": "AnyBokeh: Physics-Guided Any-to-Any Bokeh Editing with Optical Fingerprint Transfer",
+      "venue": "in Proceedings of Neural Information Processing Systems, 2026 (NeurIPS)",
+      "url": "https://www.mmlab-ntu.com/person/ccloy/publication_year.html"
+    },
+    {
+      "title": "Generate Your Talking Avatar from Video Reference",
+      "venue": "ACM Transactions on Graphics, 2026 (SIGGRAPH ASIA)",
+      "url": "https://www.mmlab-ntu.com/person/ccloy/publication_year.html"
+    },
+    {
+      "title": "Zoom-IQA: Image Quality Assessment with Reliable Region-Aware Reasoning",
+      "venue": "European Conference on Computer Vision, 2026 (ECCV)",
+      "url": "https://www.mmlab-ntu.com/person/ccloy/publication_year.html"
+    },
+    {
+      "title": "HippoCamp: Benchmarking Contextual Agents on Personal Computers",
+      "venue": "European Conference on Computer Vision, 2026 (ECCV)",
+      "url": "https://www.mmlab-ntu.com/person/ccloy/publication_year.html"
+    },
+    {
+      "title": "4RC: 4D Reconstruction via Conditional Querying Anytime and Anywhere",
+      "venue": "in Proceedings of International Conference on Machine Learning, 2026 (ICML)",
+      "url": "https://www.mmlab-ntu.com/person/ccloy/publication_year.html"
+    },
+    {
+      "title": "VLANeXt: Recipes for Building Strong VLA Models",
+      "venue": "in Proceedings of International Conference on Machine Learning, 2026 (ICML)",
+      "url": "https://www.mmlab-ntu.com/person/ccloy/publication_year.html"
+    },
+    {
+      "title": "Direct 3D-Aware Object Insertion via Decomposed Visual Proxies",
+      "venue": "in Proceedings of International Conference on Machine Learning, 2026 (ICML)",
+      "url": "https://www.mmlab-ntu.com/person/ccloy/publication_year.html"
+    },
+    {
+      "title": "SeedVR2: One-Step Video Restoration via Diffusion Adversarial Post-Training",
+      "venue": "International Conference on Learning Representations, 2026 (ICLR)",
+      "url": "https://www.mmlab-ntu.com/person/ccloy/publication_year.html"
+    },
+    {
+      "title": "STream3R: Scalable Sequential 3D Reconstruction with Causal Transformer",
+      "venue": "International Conference on Learning Representations, 2026 (ICLR)",
+      "url": "https://www.mmlab-ntu.com/person/ccloy/publication_year.html"
+    },
+    {
+      "title": "Thinking with Camera: A Unified Multimodal Model for Camera-Centric Understanding and Generation",
+      "venue": "International Conference on Learning Representations, 2026 (ICLR)",
+      "url": "https://www.mmlab-ntu.com/person/ccloy/publication_year.html"
+    },
+    {
+      "title": "Next Visual Granularity Generation",
+      "venue": "International Conference on Learning Representations, 2026 (ICLR)",
+      "url": "https://www.mmlab-ntu.com/person/ccloy/publication_year.html"
+    },
+    {
+      "title": "Differentiable Prompt Learning for Vision-Language Models",
+      "venue": "In K. Zhou, Z. Liu, P. Gao (Eds.), Large Vision-Language Models, Springer, 2025",
+      "url": "https://www.mmlab-ntu.com/person/ccloy/publication_year.html"
+    },
+    {
+      "title": "Open-Vocabulary Object Detection Based on Detection Transformers",
+      "venue": "In K. Zhou, Z. Liu, P. Gao (Eds.), Large Vision-Language Models, Springer, 2025",
+      "url": "https://www.mmlab-ntu.com/person/ccloy/publication_year.html"
+    },
+    {
+      "title": "Unlocking CLIP for Zero-Shot Dense Segmentation",
+      "venue": "In K. Zhou, Z. Liu, P. Gao (Eds.), Large Vision-Language Models, Springer, 2025",
+      "url": "https://www.mmlab-ntu.com/person/ccloy/publication_year.html"
+    },
+    {
+      "title": "LN3Diff++: Scalable Latent Neural Fields Diffusion for Speedy 3D Generation",
+      "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence, 2025 (TPAMI)",
+      "url": "https://www.mmlab-ntu.com/person/ccloy/publication_year.html"
+    },
+    {
+      "title": "EdgeSAM: Prompt-In-the-Loop Distillation for SAM",
+      "venue": "International Journal of Computer Vision, 2025 (IJCV)",
+      "url": "https://www.mmlab-ntu.com/person/ccloy/publication_year.html"
+    },
+    {
+      "title": "Control Color: Multimodal Diffusion-based Interactive Image Colorization",
+      "venue": "International Journal of Computer Vision, 2025 (IJCV)",
+      "url": "https://www.mmlab-ntu.com/person/ccloy/publication_year.html"
+    },
+    {
+      "title": "E3DGE: Self-Supervised Geometry-Aware Encoder for Style-Based 3D GAN Inversion",
+      "venue": "International Journal of Computer Vision, 2025 (IJCV)",
+      "url": "https://www.mmlab-ntu.com/person/ccloy/publication_year.html"
+    },
+    {
+      "title": "SMPLest-X: Ultimate Scaling for Expressive Human Pose and Shape Estimation",
+      "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence, 2025 (TPAMI)",
+      "url": "https://www.mmlab-ntu.com/person/ccloy/publication_year.html"
+    },
+    {
+      "title": "MeViS: A Multi-Modal Dataset for Referring Motion Expression Video Segmentation",
+      "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence, 2025 (TPAMI)",
+      "url": "https://www.mmlab-ntu.com/person/ccloy/publication_year.html"
+    },
+    {
+      "title": "Enhanced Generative Structure Prior for Chinese Text Image Super-resolution",
+      "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence, 2025 (TPAMI)",
+      "url": "https://www.mmlab-ntu.com/person/ccloy/publication_year.html"
+    },
+    {
+      "title": "MOWA: Multiple-in-One Image Warping Model",
+      "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence, 2025 (TPAMI)",
+      "url": "https://www.mmlab-ntu.com/person/ccloy/publication_year.html"
+    },
+    {
+      "title": "DST-Det: Simple Dynamic Self-Training for Open-Vocabulary Object Detection",
+      "venue": "IEEE Transactions on Circuits and Systems for Video Technology, 2025 (TCVST)",
+      "url": "https://www.mmlab-ntu.com/person/ccloy/publication_year.html"
+    },
+    {
+      "title": "Controllable Human-centric Keyframe Interpolation with Generative Prior",
+      "venue": "in Proceedings of Neural Information Processing Systems, 2025 (NeurIPS)",
+      "url": "https://www.mmlab-ntu.com/person/ccloy/publication_year.html"
+    },
+    {
+      "title": "Light-SQ: Structure-aware Shape Abstraction with Superquadrics for Generated Meshes",
+      "venue": "SIGGRAPH ASIA, 2025 (SIGGRAPH ASIA)",
+      "url": "https://www.mmlab-ntu.com/person/ccloy/publication_year.html"
+    },
+    {
+      "title": "Omegance: A Single Parameter for Various Granularities in Diffusion-Based Synthesis",
+      "venue": "ICCV 2025",
+      "url": "https://openaccess.thecvf.com/content/ICCV2025/html/Hou_Omegance_A_Single_Parameter_for_Various_Granularities_in_Diffusion-Based_Synthesis_ICCV_2025_paper.html"
+    },
+    {
+      "title": "Harmonizing Visual Representations for Unified Multimodal Understanding and Generation",
+      "venue": "ICCV 2025",
+      "url": "https://openaccess.thecvf.com/content/ICCV2025/html/Wu_Harmonizing_Visual_Representations_for_Unified_Multimodal_Understanding_and_Generation_ICCV_2025_paper.html"
+    },
+    {
+      "title": "SA-LUT: Spatial Adaptive 4D Look-Up Table for Photorealistic Style Transfer",
+      "venue": "ICCV 2025",
+      "url": "https://openaccess.thecvf.com/content/ICCV2025/html/Gong_SA-LUT_Spatial_Adaptive_4D_Look-Up_Table_for_Photorealistic_Style_Transfer_ICCV_2025_paper.html"
+    },
+    {
+      "title": "Trans-Adapter: A Plug-and-Play Framework for Transparent Image Inpainting",
+      "venue": "ICCV 2025",
+      "url": "https://openaccess.thecvf.com/content/ICCV2025/html/Dai_Trans-Adapter_A_Plug-and-Play_Framework_for_Transparent_Image_Inpainting_ICCV_2025_paper.html"
+    },
+    {
+      "title": "GausSim: Foreseeing Reality by Gaussian Simulator for Elastic Objects",
+      "venue": "ICCV 2025",
+      "url": "https://openaccess.thecvf.com/content/ICCV2025/html/Shao_GausSim_Foreseeing_Reality_by_Gaussian_Simulator_for_Elastic_Objects_ICCV_2025_paper.html"
+    },
+    {
+      "title": "MatAnyone: Stable Video Matting with Consistent Memory Propagation",
+      "venue": "CVPR 2025",
+      "url": "https://openaccess.thecvf.com/content/CVPR2025/html/Yang_MatAnyone_Stable_Video_Matting_with_Consistent_Memory_Propagation_CVPR_2025_paper.html"
+    },
+    {
+      "title": "SeedVR: Seeding Infinity in Diffusion Transformer Towards Generic Video Restoration",
+      "venue": "CVPR 2025",
+      "url": "https://openaccess.thecvf.com/content/CVPR2025/html/Wang_SeedVR_Seeding_Infinity_in_Diffusion_Transformer_Towards_Generic_Video_Restoration_CVPR_2025_paper.html"
+    },
+    {
+      "title": "Arbitrary-steps Image Super-resolution via Diffusion Inversion",
+      "venue": "CVPR 2025",
+      "url": "https://openaccess.thecvf.com/content/CVPR2025/html/Yue_Arbitrary-steps_Image_Super-resolution_via_Diffusion_Inversion_CVPR_2025_paper.html"
+    },
+    {
+      "title": "3DEnhancer: Consistent Multi-View Diffusion for 3D Enhancement",
+      "venue": "CVPR 2025",
+      "url": "https://openaccess.thecvf.com/content/CVPR2025/html/Luo_3DEnhancer_Consistent_Multi-View_Diffusion_for_3D_Enhancement_CVPR_2025_paper.html"
+    },
+    {
+      "title": "F-LMM: Grounding Frozen Large Multimodal Models",
+      "venue": "CVPR 2025",
+      "url": "https://openaccess.thecvf.com/content/CVPR2025/html/Wu_F-LMM_Grounding_Frozen_Large_Multimodal_Models_CVPR_2025_paper.html"
+    },
+    {
+      "title": "EdgeTAM: On-Device Track Anything Model",
+      "venue": "CVPR 2025",
+      "url": "https://openaccess.thecvf.com/content/CVPR2025/html/Zhou_EdgeTAM_On-Device_Track_Anything_Model_CVPR_2025_paper.html"
+    },
+    {
+      "title": "MEAT: Multiview Diffusion Model for Human Generation on Megapixels with Mesh Attention",
+      "venue": "CVPR 2025",
+      "url": "https://openaccess.thecvf.com/content/CVPR2025/html/Wang_MEAT_Multiview_Diffusion_Model_for_Human_Generation_on_Megapixels_with_CVPR_2025_paper.html"
+    },
+    {
+      "title": "DoF-Gaussian: Controllable Depth-of-Field for 3D Gaussian Splatting",
+      "venue": "CVPR 2025",
+      "url": "https://openaccess.thecvf.com/content/CVPR2025/html/Shen_DoF-Gaussian_Controllable_Depth-of-Field_for_3D_Gaussian_Splatting_CVPR_2025_paper.html"
+    },
+    {
+      "title": "Denoising as Adaptation: Noise-Space Domain Adaptation for Image Restoration",
+      "venue": "International Conference on Learning Representations, 2025 (ICLR)",
+      "url": "https://www.mmlab-ntu.com/person/ccloy/publication_year.html"
+    },
+    {
+      "title": "GaussianAnything: Interactive Point Cloud Latent Diffusion for 3D Generation",
+      "venue": "International Conference on Learning Representations, 2025 (ICLR)",
+      "url": "https://www.mmlab-ntu.com/person/ccloy/publication_year.html"
+    },
+    {
+      "title": "Explore In-Context Segmentation via Latent Diffusion Models",
+      "venue": "in Proceedings of AAAI Conference on Artificial Intelligence, 2025 (AAAI)",
+      "url": "https://www.mmlab-ntu.com/person/ccloy/publication_year.html"
+    }
+  ]
+}

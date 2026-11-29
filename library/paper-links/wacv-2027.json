@@ -1,0 +1,1893 @@
+{
+  "0042ddbbc83da605a1a9561b": {
+    "arxiv_url": "https://arxiv.org/abs/2611.04534v1",
+    "arxiv_title": "A Universal Raw-IQ Radar Encoder for Cross-Sensor Human Sensing",
+    "arxiv_author_roster_hash": "700e7f6f20e8fb2935a4ca12fdd052635203b7465d82288e319bdd5ab716801b"
+  },
+  "00982dbc8f1ea351ff7b9b40": {
+    "arxiv_url": "https://arxiv.org/abs/2602.19736v3",
+    "arxiv_title": "InfScene-SR: Seamless Super-Resolution of Arbitrarily Large Remote-Sensing Scenes via Variance-Preserving Joint Denoising",
+    "arxiv_author_roster_hash": "a73ec57d931265e0c94933a03a5b0209d5154d08f29a54bb29f35212dbff8c4c"
+  },
+  "00d1aaf048ec62b5293678bb": {
+    "arxiv_url": "https://arxiv.org/abs/2609.13251v1",
+    "arxiv_title": "Preserving Subject-Clarity in Image Outpainting with Multiscale Wavelet Supervision",
+    "arxiv_author_roster_hash": "b59c28f6f715f2470d4ca746ac9198c2403005ebc037a54c925b996ec9fe6603"
+  },
+  "00e8e315d8e9ca75fe93764a": {
+    "arxiv_url": "https://arxiv.org/abs/2610.25369v2",
+    "arxiv_title": "Painting Change Map as guidance for generating painting processes",
+    "arxiv_author_roster_hash": "25c0d668b2764ae8a95558d0fab640bf0573d60c50c4f1641940f70543827a42"
+  },
+  "01dc555b59d3f9d8502eaa9b": {
+    "arxiv_url": "https://arxiv.org/abs/2606.17296v1",
+    "arxiv_title": "Pareto LoRA: Mitigating Modality Imbalance in Unified Multimodal Models via Pareto-Optimal Gradient Integration",
+    "arxiv_author_roster_hash": "c3ef35b73c9091607b1d5085118ebd685fa8e390e96e89459b240f43d09d6bfd"
+  },
+  "0213bba1870275e8d83dc0b9": {
+    "arxiv_url": "https://arxiv.org/abs/2611.22903v1",
+    "arxiv_title": "BRepA: Graph-Based B-Rep Pretraining for Unified CAD Understanding and Generation",
+    "arxiv_author_roster_hash": "226369f46c62a7591033e3c95462368bd9574c60e69c1c0b2cc95fd492951433"
+  },
+  "037c05d0538060c63c3690c3": {
+    "arxiv_url": "https://arxiv.org/abs/2610.37178v1",
+    "arxiv_title": "INTR++: INterpretable TRansformer with better Accuracy, Interpretability, and Adaptability",
+    "arxiv_author_roster_hash": "16643b8ad6ff69775d2e6abd2a381a5efd7d10407f8473a313b889d13efc15c7"
+  },
+  "0399a4fbcb7453e840e7d2cd": {
+    "arxiv_url": "https://arxiv.org/abs/2610.22751v1",
+    "arxiv_title": "MedSTP: Preserving Subspace and Transition Evidence for Medical VQA Token Pruning",
+    "arxiv_author_roster_hash": "304962276b17da7e6de050e77ea298afcee6997da42d0c1d67f3e113e7bb70eb"
+  },
+  "03d8965996e4fc23308b318e": {
+    "arxiv_url": "https://arxiv.org/abs/2609.04273v2",
+    "arxiv_title": "Scalable Neural Video Representation Compression",
+    "arxiv_author_roster_hash": "ac0f476115bd8201366a8643014ecb4782c456174ddb963376b30e570a811a27"
+  },
+  "048c3bb449b02cc782f9ed8b": {
+    "arxiv_url": "https://arxiv.org/abs/2609.16946v2",
+    "arxiv_title": "High-Fidelity Video Quality Assessment with VQA-Specific Saliency",
+    "arxiv_author_roster_hash": "a6e298466b2b4e1f54cf4e5fa7c18c78b31d0e1ea89ad3524447c80b1812110b"
+  },
+  "0520bee565ccb3d6cd6dfa79": {
+    "arxiv_url": "https://arxiv.org/abs/2608.30689v1",
+    "arxiv_title": "CANVAS: Consistency-Aware Navigation via Visual Adaptive Sampling for Long-Context Text-to-SVG Generation",
+    "arxiv_author_roster_hash": "00b1f2a0dc4560bab20bf2110aaebe0d2bdd04da3a201214c3ac639eb94fe3be"
+  },
+  "05dbf760038a47b3948d40ed": {
+    "arxiv_url": "https://arxiv.org/abs/2604.07279v2",
+    "arxiv_title": "Mem3R: Streaming 3D Reconstruction with Hybrid Memory",
+    "arxiv_author_roster_hash": "bb9c694aa2dfce714edc2b7d59dd83f8f2e2c53c2da246003eb3a8f030f3f2bb"
+  },
+  "065faca5be65017140ec0e66": {
+    "arxiv_url": "https://arxiv.org/abs/2610.41789v1",
+    "arxiv_title": "Hard Sample-Conditioned Decorrelated Attention for Robust Face Recognition",
+    "arxiv_author_roster_hash": "a4c132e4650ee7481385e8d8d92d6310b05f632000884c8795a943dc419588fe"
+  },
+  "0752dec7224dda005c777a7a": {
+    "arxiv_url": "https://arxiv.org/abs/2611.09458v1",
+    "arxiv_title": "Left-Right-Consistent Iterative Stereo Matching via Cross-Injection",
+    "arxiv_author_roster_hash": "e6b81419d4ef6ec474a25603ae518aecc6da4f195dc57f86f34c8bdf613ba4a2"
+  },
+  "0914ab31f38b4b2619f086a9": {
+    "arxiv_url": "https://arxiv.org/abs/2611.07941v1",
+    "arxiv_title": "IDPrior: Decoupling Identity Generation from Facial Image Synthesis",
+    "arxiv_author_roster_hash": "29226e60d10d04cb604fd173587774dfe21c9dbfb14c1dabb39cd5cbe45eea96"
+  },
+  "0959ec1a268eb26ffd0de3de": {
+    "arxiv_url": "https://arxiv.org/abs/2610.38007v2",
+    "arxiv_title": "Frequency-Adaptive Gaussian Grids for Efficient Image Representation",
+    "arxiv_author_roster_hash": "a3c47052fff3416b96ee7b162f02084241ef9a462cadc7264f1f899d606ca539"
+  },
+  "0976462d36ad618bcaabd1d3": {
+    "arxiv_url": "https://arxiv.org/abs/2505.21698v3",
+    "arxiv_title": "Adapting Foundation Vision-Language Models to Medical Diagnosis via Query-Driven Expert Bridging",
+    "arxiv_author_roster_hash": "e4d5505635f67067693be393374e306846b893c492dde048e77c2c19e34e690f"
+  },
+  "0a54171df7cc1d3081a6c6e0": {
+    "arxiv_url": "https://arxiv.org/abs/2606.01612v1",
+    "arxiv_title": "Self-Improving Small Object Grounding in LVLMs",
+    "arxiv_author_roster_hash": "a626ea10b3229229fb0adb176090bbd5cbf1c29d1d06672b34c51c66f3d9b145"
+  },
+  "0b1803d9a6297bbf64847f34": {
+    "arxiv_url": "https://arxiv.org/abs/2611.04438v1",
+    "arxiv_title": "Entropy-Gated Dynamic Rectification for Object Hallucination in Large Vision-Language Models",
+    "arxiv_author_roster_hash": "663aedaaf45b8330904b250ba8075b5c539f2179f64f7a5cbbed88a3222a7825"
+  },
+  "0b8261e54963276136dcbc66": {
+    "arxiv_url": "https://arxiv.org/abs/2611.04811v1",
+    "arxiv_title": "NightIQA: A Comprehensive Dataset and Benchmark for MLLM-Based Nighttime Image Quality Assessment",
+    "arxiv_author_roster_hash": "59f6f01d123caeab5736d79d067ab6f4a369e613d05ce2d1518d75bb65d56ac9"
+  },
+  "0b82691e4b132d3051ff98f2": {
+    "arxiv_url": "https://arxiv.org/abs/2510.23581v1",
+    "arxiv_title": "Lookahead Anchoring: Preserving Character Identity in Audio-Driven Human Animation",
+    "arxiv_author_roster_hash": "77da6b827cceba1e1608dc6a1e92d734cc9520977531a0f4c47b19669543e9a7"
+  },
+  "0c479b5e29c81fbf93e1ccb1": {
+    "arxiv_url": "https://arxiv.org/abs/2611.01688v1",
+    "arxiv_title": "SEALECT: Scene-Conditioned Pose Priors for Plausible Maritime Vessel Retrieval",
+    "arxiv_author_roster_hash": "68212227bee0e5f9c73fbd6bfe3bc0420d3715f621f1ad0b18132df0423ba43c"
+  },
+  "0d2721b900bca3669d85b66b": {
+    "arxiv_url": "https://arxiv.org/abs/2610.23454v1",
+    "arxiv_title": "TriINR: Unsupervised Atmospheric Turbulence Mitigation with Triple Implicit Neural Representations",
+    "arxiv_author_roster_hash": "8dedf85802029b06e63e88a67b62737a04b389f40808e0fe9c3601e9b3e02ef8"
+  },
+  "0d4e18737b745f0be5d783bd": {
+    "arxiv_url": "https://arxiv.org/abs/2611.04423v1",
+    "arxiv_title": "SWAP-INR: Implicit Neural Representation with Switchable Attention Paths for Time-varying Multivariate Scientific Data Compression",
+    "arxiv_author_roster_hash": "3762fb8233d3974852727cd8bf238e51fa0bf2375bd10bac6339a17bc7aa41f9"
+  },
+  "0de279ed5c1fbcb6e2b7ff80": {
+    "arxiv_url": "https://arxiv.org/abs/2608.13007v1",
+    "arxiv_title": "Structure-aware Riemannian Growth Fields for 4D Plant Modeling",
+    "arxiv_author_roster_hash": "c99097498004d4c2fb057418b731eef87c5af7cbe786d0d259b55b0856446ccb"
+  },
+  "0e6293598eed7cb81c672c06": {
+    "arxiv_url": "https://arxiv.org/abs/2610.32220v2",
+    "arxiv_title": "Angular Supervision for Visual Object Grounding in Autoregressive Vision-Language Models",
+    "arxiv_author_roster_hash": "676d6460c04b2f5b6e899209c3e4cd758cf92675d47807859463c6365cc08031"
+  },
+  "0f1d1246cb90f4e290a578ec": {
+    "arxiv_url": "https://arxiv.org/abs/2610.26898v1",
+    "arxiv_title": "EGGHead: Efficient Generalizable Gaussian Heads from a Single Image",
+    "arxiv_author_roster_hash": "d7ad01df7daf22ca11bc40abb363862d514eb3d581e8712b66411f37c0c56a5e"
+  },
+  "0f2908369d63fdd299a59308": {
+    "arxiv_url": "https://arxiv.org/abs/2611.10066v1",
+    "arxiv_title": "VLM as an Editing Pilot: VLM-Steered Velocity Control for Flow-Based Image Editing",
+    "arxiv_author_roster_hash": "52c2d36fad7f060eb127ac78bea10e3ebbb79514369cadf31088ed9448a42403"
+  },
+  "0f8d750041906305fd050cf9": {
+    "arxiv_url": "https://arxiv.org/abs/2611.21403v1",
+    "arxiv_title": "Portrait Fitness as a Pretext: Probing Implicit Demographic Bias in VLMs",
+    "arxiv_author_roster_hash": "7ab70d83333160f14f86ad856dc6b6341e3b5f9a31b0804a72a56ea2dea97af8"
+  },
+  "0f9885576f2e952768bb4021": {
+    "arxiv_url": "https://arxiv.org/abs/2610.28776v1",
+    "arxiv_title": "Complexity-Aware Surgical Video Reasoning Segmentation with Digital Twin and Context Memory",
+    "arxiv_author_roster_hash": "cdc57abe3739cdfa05418ad1a739a17ab15380a72c6d5643cbdcf68f566ae93a"
+  },
+  "0fcfa47c46081c83041a1732": {
+    "arxiv_url": "https://arxiv.org/abs/2603.27016v1",
+    "arxiv_title": "Generative Shape Reconstruction with Geometry-Guided Langevin Dynamics",
+    "arxiv_author_roster_hash": "faa2843fd296badc44ee6b8fd97cf8ed033fea0b8b7e98e9c0203b7618c76bf1"
+  },
+  "109466898be76e118cd8044b": {
+    "arxiv_url": "https://arxiv.org/abs/2611.06781v2",
+    "arxiv_title": "Semantic Residual Vector Quantization for Sign Language Generation",
+    "arxiv_author_roster_hash": "60415d970d37c4d3ebef3503520e6c8581ecfa8d8d16b10773d44785a4bc5a31"
+  },
+  "10bbab050b588919bfbfb501": {
+    "arxiv_url": "https://arxiv.org/abs/2610.24016v2",
+    "arxiv_title": "CLARO: Clutter Aware Robot Orchestrator for Open-Vocabulary Grasping using VLM Agents",
+    "arxiv_author_roster_hash": "a2ac7c2d404b4d4d0e72b0211083604d7bbc5b23b9d3d4797ef7d40de376bea4"
+  },
+  "116be1148d2c0a9ba77a70d0": {
+    "arxiv_url": "https://arxiv.org/abs/2609.02717v1",
+    "arxiv_title": "MV-dVRK: A Multi-Viewpoint Benchmark for Spatial Surgical Perception",
+    "arxiv_author_roster_hash": "d0370cc8972dda51429241f8d2dbdac7929ae5406a718f2da5929bd9b245630a"
+  },
+  "1198493cd2dcf194956a43f9": {
+    "arxiv_url": "https://arxiv.org/abs/2604.18575v1",
+    "arxiv_title": "ReCap: Lightweight Referential Grounding for Coherent Story Visualization",
+    "arxiv_author_roster_hash": "acac4144453e471e3ec3d52e0b6757ca647b299eedca82b6c88d2fe017196af6"
+  },
+  "11aa2982c4a39cd57f3c1e82": {
+    "arxiv_url": "https://arxiv.org/abs/2611.04111v1",
+    "arxiv_title": "Generalizable AI-Generated Image Detection with Embedding-Space Explanations",
+    "arxiv_author_roster_hash": "f0ff37b134801dd043e2a9cfdd0310bcc2b4ffb91fc202c96ca78a0897c7f5d2"
+  },
+  "12648ea9551d12e1aa4659f9": {
+    "arxiv_url": "https://arxiv.org/abs/2610.25595v1",
+    "arxiv_title": "ViMoLa: Discrete Motion Tokens for Language-Guided Video Generation",
+    "arxiv_author_roster_hash": "f40fa8e6de4de5e505d67f64c5c435ef81df14438c485df836afe293f8005b19"
+  },
+  "126b90fb108e65cccfc8d434": {
+    "arxiv_url": "https://arxiv.org/abs/2509.10759v3",
+    "arxiv_title": "Every Camera Effect, Every Time, All at Once: 4D Gaussian Ray Tracing for Physics-based Camera Effect Data Generation",
+    "arxiv_author_roster_hash": "eeaafd3b50efacbceabc17507e8898b3cfefa78200c68e52df9bb344c36f8f6a"
+  },
+  "12ecb8e8dccb29f6244a195c": {
+    "arxiv_url": "https://arxiv.org/abs/2611.20241v1",
+    "arxiv_title": "EvoMem3D: Adaptive-Depth Temporal Representation Memory for Multi-Camera 3D Detection",
+    "arxiv_author_roster_hash": "43eacfccad248b57780e1860204ae8abae8d3c5dfb479f1209c8913cdee3786e"
+  },
+  "146b2b37df63b33394e3e924": {
+    "arxiv_url": "https://arxiv.org/abs/2611.09316v1",
+    "arxiv_title": "Keyline Detection with YOLO: Runway Perception for Vision-Based Aircraft Landing",
+    "arxiv_author_roster_hash": "241c3817233f78462e78b6ad9f4915ec71328a225904bb74af2c2c3a1fcee2fb"
+  },
+  "147281daca45f485105b3a40": {
+    "arxiv_url": "https://arxiv.org/abs/2609.23003v1",
+    "arxiv_title": "M3GA-Wild: A Large-Scale Dataset and Benchmark for Multi-Modal Multi-session Ground-to-Aerial Place Recognition in Forests",
+    "arxiv_author_roster_hash": "a521af5e3f1dc8ca320883e45dcdc4fce70bcf2c513cf784cf68f5da2340adb0"
+  },
+  "14efa10f8ddff60a32161d7b": {
+    "arxiv_url": "https://arxiv.org/abs/2610.08279v1",
+    "arxiv_title": "Whose Face Is It Anyway? A Multi-Model Audit of Facial Affect Recognition on Children, and Why the Gap Is the Head, Not the Features",
+    "arxiv_author_roster_hash": "ae982be3b5bb4ed0450ccbbf28732775f8e7931daa72413ae9aae82178dc6c71"
+  },
+  "152afac6f3eb2ea97562a810": {
+    "arxiv_url": "https://arxiv.org/abs/2611.18869v1",
+    "arxiv_title": "UnSPAD: Uncertainty-aware Single Photon Burst Photography",
+    "arxiv_author_roster_hash": "a0efc30b08861dcd63e946991bbb3ab8640e9f148c42e9e22e006febcd7cd855"
+  },
+  "1634c39d263e2b1757c76822": {
+    "arxiv_url": "https://arxiv.org/abs/2610.25137v1",
+    "arxiv_title": "HullProbe: Measuring Interventional Part Reliance in Maritime Vessel Classifiers",
+    "arxiv_author_roster_hash": "68212227bee0e5f9c73fbd6bfe3bc0420d3715f621f1ad0b18132df0423ba43c"
+  },
+  "163f206a34718191939d00d0": {
+    "arxiv_url": "https://arxiv.org/abs/2610.33492v1",
+    "arxiv_title": "Explicit Frictional Contact Modeling in Neural Garment Simulation",
+    "arxiv_author_roster_hash": "dfe17f6f95f6a9960ca364cdd8a4d6cb9f1523dae917ac41663f8aa44865ab48"
+  },
+  "184426cdec448209ed8e102d": {
+    "arxiv_url": "https://arxiv.org/abs/2607.10575v2",
+    "arxiv_title": "Why Domain Matters: Domain-Aware Benchmarking of Underwater Object Detection and Annotation Quality",
+    "arxiv_author_roster_hash": "ef3a887766d185c793602e3a7c1cfa8d62fbe78d4108433dfd802584c1ce7e8e"
+  },
+  "19648847071df64ce5b4aee9": {
+    "arxiv_url": "https://arxiv.org/abs/2610.41080v1",
+    "arxiv_title": "Grounding Image Composition with Label-Conditioned Visual Evidence",
+    "arxiv_author_roster_hash": "9855ca309cab17f15f6e45f4d3d29d024f6f0c7dec794b44e64b51c9cd47e82e"
+  },
+  "196eb3bb59e29e70d2632703": {
+    "arxiv_url": "https://arxiv.org/abs/2611.17146v1",
+    "arxiv_title": "HiVE-VQA: Hierarchical Interaction via Volumetric Embedding for Video Quality Assessment",
+    "arxiv_author_roster_hash": "7b57249ff9752a57a7b8f73efeb6dd45c58bf2a51c98f5daa3a95fde183d9cf5"
+  },
+  "19aae7ef5306f52aacf02e8d": {
+    "arxiv_url": "https://arxiv.org/abs/2610.38086v1",
+    "arxiv_title": "From Next Day Wildfire to Next Days Wildfire: A New Multi-Continent Dataset of Active-Fire Spread for Sequence-to-Sequence Forecasting",
+    "arxiv_author_roster_hash": "cc45226f7947ac2b02dcfcf13b359b5fdee7f4ffb049957504bf4237593478db"
+  },
+  "1b3bed53149ad7808ee84c14": {
+    "arxiv_url": "https://arxiv.org/abs/2609.15320v1",
+    "arxiv_title": "Hypergraph-Regularized Gramian Volumes for Multimodal Retrieval",
+    "arxiv_author_roster_hash": "34a83b9c7253b92571a894899fcfda0328221bd66d6fa6c69141d252e59394b8"
+  },
+  "1bba11ce7425b8c3cb581ea7": {
+    "arxiv_url": "https://arxiv.org/abs/2609.02018v1",
+    "arxiv_title": "Source-Free Class Relearning: Diagnosing Forgetting in Class Unlearning",
+    "arxiv_author_roster_hash": "b831be72fbba81887885014380db5940f4f92f5d94be8c5b7b102491999a360e"
+  },
+  "1c2ca8aeb26998980c5163b1": {
+    "arxiv_url": "https://arxiv.org/abs/2611.07811v1",
+    "arxiv_title": "MV-Sign: Multi-View 3D Motion Integration and Enhanced Text-to-Motion Conditioning for Sign Language Production",
+    "arxiv_author_roster_hash": "bbe591b6fb2bb964b8397026c42d7818e69011cd6b6e75e35ba8c5f5c8cbfac0"
+  },
+  "1d1c766221224a161684c79e": {
+    "arxiv_url": "https://arxiv.org/abs/2610.33868v1",
+    "arxiv_title": "RelateGS: Reliable Semantic and Relational Evidence for 3D Scene Understanding with Gaussian Splatting",
+    "arxiv_author_roster_hash": "b6dfe5ed1978a05e54ce2033dd4ba2d6a8e54fd9fd1b286f67294590cb7afbd7"
+  },
+  "1d7fbf528283019fc98e2799": {
+    "arxiv_url": "https://arxiv.org/abs/2611.24042v1",
+    "arxiv_title": "CURVTON-205K: A Mask-Free Difficulty-Stratified Synthetic Dataset for Robust and Scalable Virtual Try-On",
+    "arxiv_author_roster_hash": "9feedefe36d16aa6e14bbd3874116f34faf618a596b9fa1304a79fd83cb0436b"
+  },
+  "1ebc1c70d6ef4fa59fe2ea71": {
+    "arxiv_url": "https://arxiv.org/abs/2507.02321v2",
+    "arxiv_title": "Heeding the Inner Voice: Aligning ControlNet Training via Intermediate Features Feedback",
+    "arxiv_author_roster_hash": "a60cae8639ff83614a22794520e04afdcfef453f16b891320f5e8f54a18f319a"
+  },
+  "1f3e26f757e69cb6b580715a": {
+    "arxiv_url": "https://arxiv.org/abs/2610.27944v1",
+    "arxiv_title": "In PRAISE of Attributes: Grounding Retrieval Geometry with Query-Conditioned Subspaces for Person Re-Identification",
+    "arxiv_author_roster_hash": "22ce2dd8b1a4ffa2beb57f14acc79347d3d155de8522d7e862df05eb16d466e4"
+  },
+  "2002ee2628c6aac266457aff": {
+    "arxiv_url": "https://arxiv.org/abs/2611.03588v1",
+    "arxiv_title": "3D-BBDA: Backpropagation-Free Black-Box Domain Adaptation for Robust 3D Point Cloud Recognition",
+    "arxiv_author_roster_hash": "e65facbbaeb47e8cf33a9711c36648c6e906f72b7ed24a4a3ab798ea136f725d"
+  },
+  "2094685684d59304c5dd928c": {
+    "arxiv_url": "https://arxiv.org/abs/2606.26636v4",
+    "arxiv_title": "FracEvent: Event-Camera Simulation via Fractional-Relaxation Pixel Dynamics",
+    "arxiv_author_roster_hash": "0fce50bb3298bc65115a2fda48212fb27405b59a039f713af6019968f13b9932"
+  },
+  "20ef06aa95063d5f4f727751": {
+    "arxiv_url": "https://arxiv.org/abs/2412.04591v2",
+    "arxiv_title": "Aberration Correcting Vision Transformers for High-Fidelity Metalens Imaging",
+    "arxiv_author_roster_hash": "f98d541b815334eb0041f8b010534b0aad8a96b92db04da8b89c1d46582d55bd"
+  },
+  "224af424b648b3a9b173418b": {
+    "arxiv_url": "https://arxiv.org/abs/2606.11480v2",
+    "arxiv_title": "FedRAN: Accurate and Efficient Analytic Federated Continual Learning",
+    "arxiv_author_roster_hash": "0138f76a0b9a0ac4848a26bf9e4e61b934ff7ae836f693186cabbec0a5cd2c60"
+  },
+  "23eb8db1c06a71232576baf7": {
+    "arxiv_url": "https://arxiv.org/abs/2611.01913v1",
+    "arxiv_title": "SurgQ-VLM: Question-Conditioned Dual-Stream Compression and Answer-Type-Aware Reinforcement for Surgical Video Question Answering",
+    "arxiv_author_roster_hash": "5b61f1b8729a953f40c4743141a7ff4b0af362f5042df3b130b8fa8d9745d7a9"
+  },
+  "2449d1eab25b262ca74d4843": {
+    "arxiv_url": "https://arxiv.org/abs/2610.29232v1",
+    "arxiv_title": "Think-Capture: Active 3D Geometry Acquisition for Spatial Reasoning in Vision-Language Models",
+    "arxiv_author_roster_hash": "64ad939bafa321fe4af3bd4f4e523c5149a15ccd9ea1a01166090cc9e2533754"
+  },
+  "24e418585259bf1c0c3c6349": {
+    "arxiv_url": "https://arxiv.org/abs/2604.07923v3",
+    "arxiv_title": "Stitch4D: 4D Urban Reconstruction from Sparse Multi-Location Observations via Spatio-Temporal Interpolation",
+    "arxiv_author_roster_hash": "d2c29a1f03a63aa7504a4e4adad9a1718e228bb1f4a9d2a2c038e1b63a6f3126"
+  },
+  "24eea090bdf15402ccf1388d": {
+    "arxiv_url": "https://arxiv.org/abs/2611.03377v1",
+    "arxiv_title": "Same Outputs, Different Scores: Auditing the Unchecked Graders of Multimodal LLM Benchmarks",
+    "arxiv_author_roster_hash": "1ad488233bb1ab32ef4698d33a9815e6345ff22a017dc5f157fa5f2b58efc88c"
+  },
+  "259e68c59614cb821f277cfc": {
+    "arxiv_url": "https://arxiv.org/abs/2603.18558v3",
+    "arxiv_title": "HiMu: Hierarchical Multimodal Frame Selection for Long Video Question Answering",
+    "arxiv_author_roster_hash": "745de6266860f471abc5c416118d54f8babef298f1a85a7a0ca59e0dd40ae786"
+  },
+  "268436936c23d082c408898d": {
+    "arxiv_url": "https://arxiv.org/abs/2611.05451v1",
+    "arxiv_title": "From Tokens to Trajectories: Parameter-Efficient Continuous Adaptation of Unified Multimodal Models",
+    "arxiv_author_roster_hash": "d3061abb051aedcc12620196d182586c6a6712d3d6f550445cd41ff838abc389"
+  },
+  "2783a3fccee757e855f9b675": {
+    "arxiv_url": "https://arxiv.org/abs/2606.29453v3",
+    "arxiv_title": "Resonant Brane Splatting for Arbitrary-Scale Super-Resolution",
+    "arxiv_author_roster_hash": "e44accb35071242bf722b1626159bed47d4765e3da924613e9b72bfabbd87677"
+  },
+  "27c5f9c97a50d0d2b578e0a1": {
+    "arxiv_url": "https://arxiv.org/abs/2609.00446v2",
+    "arxiv_title": "CRAD: Class-wise Reliability-Aware Distillation for Decentralized Heterogeneous Federated Learning",
+    "arxiv_author_roster_hash": "7eca93370c2437154c899436d49839fed7c94e00d99e97d3711c6d5281ad31c5"
+  },
+  "28af6fa9277318f0f2a4149d": {
+    "arxiv_url": "https://arxiv.org/abs/2610.32517v1",
+    "arxiv_title": "VERA-Hand: A Verified Multidimensional Benchmark for 2D Hand Pose Estimation in Third-Person Dynamic Gesture Videos",
+    "arxiv_author_roster_hash": "cc3eb8b2bc8cb11a6dabde58e11e2cec10be4644144df6b09846c5e43ceeaa03"
+  },
+  "291f68183c5e21605c441064": {
+    "arxiv_url": "https://arxiv.org/abs/2607.03589v2",
+    "arxiv_title": "Vision Non-Causal Trapezoidal Mamba: Eliminating Directional Scanning in Vision SSMs with Second-Order Dynamics",
+    "arxiv_author_roster_hash": "47381e86e2824bb8e82b04a9bce532ed2c948746d52d0ddba1dc54a78fe5e93c"
+  },
+  "29936e3a84b08621170f1fd1": {
+    "arxiv_url": "https://arxiv.org/abs/2603.25931v1",
+    "arxiv_title": "DiReCT: Disentangled Regularization of Contrastive Trajectories for Physics-Refined Video Generation",
+    "arxiv_author_roster_hash": "c81cec667e6326f79e0ba2b5a7e1b1d79ee913801d675219db6c0c553b99c892"
+  },
+  "299c77733c787c889292a507": {
+    "arxiv_url": "https://arxiv.org/abs/2610.36460v2",
+    "arxiv_title": "Full Collapse Is Suboptimal: Controlled Partial Neural Collapse for Long-Tailed Recognition",
+    "arxiv_author_roster_hash": "2938eb3a4ab582b35a99c66b98268cc3fab0d9e89d974c3625a775ec53442b8b"
+  },
+  "2ba8386ad0ac8384bc8b2074": {
+    "arxiv_url": "https://arxiv.org/abs/2609.34895v3",
+    "arxiv_title": "LVMT: Video Mask Transformer for Long-term Video Segmentation",
+    "arxiv_author_roster_hash": "f05cd4c09a1752be8e863fa4357cd876f8bfe5b527a9374b6b033c6f8b689275"
+  },
+  "2bcf54c27cca956ec1eb6e8f": {
+    "arxiv_url": "https://arxiv.org/abs/2610.34403v1",
+    "arxiv_title": "No Cones, No Duals: A Fast and Scalable Solver for NRSfM",
+    "arxiv_author_roster_hash": "6554becce6f94aeeccb2d2fbac725b09ffc903a5bf6bd616939adfdcb5536c01"
+  },
+  "2bd5cdc2548abada5171a76d": {
+    "arxiv_url": "https://arxiv.org/abs/2608.11777v1",
+    "arxiv_title": "VOLA: Improving Open-World Driving by VLM-Based Semantic Attribute Prediction",
+    "arxiv_author_roster_hash": "a392a2f71b456a839ec4456f67e633d0c2660af39276df56694d582f09cfd402"
+  },
+  "2c0306ef2ec75298e58ec364": {
+    "arxiv_url": "https://arxiv.org/abs/2610.28598v1",
+    "arxiv_title": "Neural Implicit Energy Optimization for LiDAR Mapping",
+    "arxiv_author_roster_hash": "9bb5a9b6e6134ab040e6e35716c4ab31a3a67813a90e45d52d7e9dbbe0a093b2"
+  },
+  "2c4311e4cb8ee63955b3d32f": {
+    "arxiv_url": "https://arxiv.org/abs/2611.18324v1",
+    "arxiv_title": "Unlocking Cross-Attention in Label-Scarce Regimes: A Weakly Supervised Approach for Video Semantic Segmentation",
+    "arxiv_author_roster_hash": "d032ffbd3415d4b6e5fa3b1b67c00129ee99a6902b96b643aeb0bd3bdca87526"
+  },
+  "2cc99cb1c44f09527d439414": {
+    "arxiv_url": "https://arxiv.org/abs/2610.28856v2",
+    "arxiv_title": "Depth-guided Geometric Adaptation for Few-shot Image Classification",
+    "arxiv_author_roster_hash": "9f286ae73f613959d19f4834a4e2da6fed1f263a6d8f7f9a4f0f1b3ffa36e2f2"
+  },
+  "2d1553083f0f0132fa283612": {
+    "arxiv_url": "https://arxiv.org/abs/2611.05565v1",
+    "arxiv_title": "Discarded or Unreachable? Diagnosing and Repairing Spatial Relation Failure in Vision–Language Similarity",
+    "arxiv_author_roster_hash": "afc7d8df6d8f48ef671ac6e16c802f411db4d4209f4ed130d105a2428dee0bc2"
+  },
+  "2d9f2ff702ba671c5ffd27c1": {
+    "arxiv_url": "https://arxiv.org/abs/2608.30762v2",
+    "arxiv_title": "ChessQueries: Toward Better Chess Board Recognition",
+    "arxiv_author_roster_hash": "785838698bd623c2d4c45098959c35abb4411bf3eafa6820e2f1e12dfceda46c"
+  },
+  "2da70be348fc5af1947e6e53": {
+    "arxiv_url": "https://arxiv.org/abs/2511.14028v1",
+    "arxiv_title": "LINGUAL: Language-INtegrated GUidance in Active Learning for Medical Image Segmentation",
+    "arxiv_author_roster_hash": "3340577560aa93d04489be7c090c8159b041795cb06e5318fd0b39fb6a8f6847"
+  },
+  "2e518f4670af5056645a563c": {
+    "arxiv_url": "https://arxiv.org/abs/2609.01224v1",
+    "arxiv_title": "S$^{2}$Prune: Spatially Structured Visual Token Pruning for Multimodal Large Language Models",
+    "arxiv_author_roster_hash": "d9297d37e0ee8e9cd312f15870951eba316b647afb28a5509b77cad27c6a86ff"
+  },
+  "2eae5c3b087f397d1117f61b": {
+    "arxiv_url": "https://arxiv.org/abs/2609.27149v2",
+    "arxiv_title": "Temporally Ordered Region-Token Mamba with Logit-Space Diffusion for Remote Sensing Change Detection",
+    "arxiv_author_roster_hash": "e8b91f5b9d2667d913a430acbbfaa732f34cf00f1cf3bda45358bf190be48bec"
+  },
+  "2eb5540ca64113a02af12d93": {
+    "arxiv_url": "https://arxiv.org/abs/2611.04195v1",
+    "arxiv_title": "SettleSplat: Monocular Gaussian Mapping under In-View Scene Changes",
+    "arxiv_author_roster_hash": "8ffe513d55c5cc940546ce69c0d17fe64b677bf4f512a73713901e33d4c645d5"
+  },
+  "2eb867b14495286106aa4495": {
+    "arxiv_url": "https://arxiv.org/abs/2609.06547v1",
+    "arxiv_title": "SHIFT: Surface-aware High-speed Integration For TSDFs",
+    "arxiv_author_roster_hash": "1c355ffeeb585d41a84c19051ae6321458f5f0b2775f7052648397c9329dc8ab"
+  },
+  "2fd317a7282628a4cc8da6dd": {
+    "arxiv_url": "https://arxiv.org/abs/2606.19817v3",
+    "arxiv_title": "Training-Free Metrics for Synthetic Object Detection Data: A Proxy for Detector Performance",
+    "arxiv_author_roster_hash": "09bc9befbcadeddbe55ccb65abca8e9d6979d4fba4379b72320c66e82be31117"
+  },
+  "338c10f443fe48e965d1cf05": {
+    "arxiv_url": "https://arxiv.org/abs/2611.04242v1",
+    "arxiv_title": "Improving Diffusion-Based Augmentation for Data-Scarce Image Classification via Mask-Guided Reference Attention and Repulsive Noise Optimization",
+    "arxiv_author_roster_hash": "216e78fcd3ab37b3f1490a6b9855923a5208f01bd7a9bbb87a63736160609a60"
+  },
+  "357a8a36482c1db5997fbf0d": {
+    "arxiv_url": "https://arxiv.org/abs/2609.31364v1",
+    "arxiv_title": "OpenVAM: Open-World Visual Attention Modeling with VLMs",
+    "arxiv_author_roster_hash": "22e96c9b63bd504ba13b555f9a74e24d4793843cba452175984e3ef165dd586a"
+  },
+  "36104fe40c183a81e3261e18": {
+    "arxiv_url": "https://arxiv.org/abs/2608.15705v1",
+    "arxiv_title": "PixelControl: Fine-Grained Condition Fidelity in Text-to-Image Diffusion",
+    "arxiv_author_roster_hash": "107489c96395db3575167380fcd10233d2c79adfde1888efdcb674ba7abebddb"
+  },
+  "3644289d5d0c18eb7ca6bdca": {
+    "arxiv_url": "https://arxiv.org/abs/2603.21309v4",
+    "arxiv_title": "Test-Time Adaptation via Cache Personalization for Facial Expression Recognition in Videos",
+    "arxiv_author_roster_hash": "167be272a54e02dce6caeaffae12b53123d451d25108a38dfd03c3a870f85ffa"
+  },
+  "36b05a8d0113eab303622e31": {
+    "arxiv_url": "https://arxiv.org/abs/2611.17126v1",
+    "arxiv_title": "STeP-C: Real-Time Neural Compression for Distributed Fiber-Optic Sensing at Scale",
+    "arxiv_author_roster_hash": "2864b83f6922cbaa48f89860015eab9435208a719d632b127cc9ee83440d1f5e"
+  },
+  "36be58884e5513e1dff8f200": {
+    "arxiv_url": "https://arxiv.org/abs/2602.00192v2",
+    "arxiv_title": "AI-Generated Image Detectors Exploit Global Artifacts: Evidence from Inpainting Exchange",
+    "arxiv_author_roster_hash": "3d0130ce5079dbd736e55112d62e8c4cd6c54565b0df9f458afff16cf7b1549a"
+  },
+  "385c957ed4fa1c69a5bf25d9": {
+    "arxiv_url": "https://arxiv.org/abs/2608.30751v2",
+    "arxiv_title": "Autoregressive Mosaics: Probing 2D Spatial Reasoning in Text-Only Language Models",
+    "arxiv_author_roster_hash": "6385a7b4d9be888326e6d3e807101dbcb7acaac162f5d4bde6e24e6404b79ef7"
+  },
+  "39c508f2082c8705b5a578b9": {
+    "arxiv_url": "https://arxiv.org/abs/2610.24205v1",
+    "arxiv_title": "PREEMPT: Proactive Robustness Evaluation under Editing for Media Protection Techniques",
+    "arxiv_author_roster_hash": "b0ed3266fd50cc0f66f4ca32a6f1c41eafa424c3b0b7f6034464688e44e0af5f"
+  },
+  "3a190a840ec849d21b651313": {
+    "arxiv_url": "https://arxiv.org/abs/2611.12443v1",
+    "arxiv_title": "MoSTE: Mixture of Spatio-Temporal Experts for Deepfake Detection in Videos",
+    "arxiv_author_roster_hash": "b34bcbda7c79fd6fd231cae6d34d7516bb39f572550508cfd44146401fc647b3"
+  },
+  "3a431832feb0c8eb8601ba08": {
+    "arxiv_url": "https://arxiv.org/abs/2610.22606v1",
+    "arxiv_title": "Three LiDARs, Twenty-Five Datasets: Cross-Source Generalization in Tree-Species Recognition",
+    "arxiv_author_roster_hash": "34d61f7e9139584c2ff4bfedd6dbe220fd75966faf8d86296ea3545700734a65"
+  },
+  "3b7c3036f8badb189d906a9d": {
+    "arxiv_url": "https://arxiv.org/abs/2607.10321v1",
+    "arxiv_title": "Discontinuous Prior-Mode Sections and the Geometry of Ambiguity in Intrinsic Image Decomposition",
+    "arxiv_author_roster_hash": "8c8819d529d44b3159f8458698217620cac7562ff63dbcbbf4900310ffad4da1"
+  },
+  "3bc92f364f347be7585f2849": {
+    "arxiv_url": "https://arxiv.org/abs/2611.06870v1",
+    "arxiv_title": "PixelSpline: Continuous Space-Time Video Super-Resolution via Endpoint-Anchored Shared Pixel Trajectories",
+    "arxiv_author_roster_hash": "f240012c69a1d462d75dbc8f5bd79d51c7ddf147e0704ae60e7173b34b5c6c21"
+  },
+  "3c08e4c067ab820f57751fc5": {
+    "arxiv_url": "https://arxiv.org/abs/2510.15520v2",
+    "arxiv_title": "Discovering Intersectional Bias via Directional Alignment in Face Recognition Embeddings",
+    "arxiv_author_roster_hash": "fcb320a17bcd6a7274b8e4fd55f9d680f4107c7f3c48c1e1bff24ef417cc091c"
+  },
+  "3cfc34161d755fc66059c852": {
+    "arxiv_url": "https://arxiv.org/abs/2611.23600v1",
+    "arxiv_title": "Entropy-Regularized Integrated Gradients for Stable Feature Attribution",
+    "arxiv_author_roster_hash": "85a5be93ab56e29bd7750e75d1b9195ed7fdbe02750ea4f34083889456615a9b"
+  },
+  "3db66b842451d5af4d777b73": {
+    "arxiv_url": "https://arxiv.org/abs/2606.03774v1",
+    "arxiv_title": "AmbientEye: A Dataset for Pupil Segmentation under Natural Ambient Infrared Illumination",
+    "arxiv_author_roster_hash": "ee5d5bc9de4ffccae4a08bc142bf70a45639297cca0925b084569576ed39aef0"
+  },
+  "3dc3970a89fbecb195d66a78": {
+    "arxiv_url": "https://arxiv.org/abs/2610.41204v1",
+    "arxiv_title": "Shifting Focus by Reliability: Geometric Fusion Modulation for Robust RGB-T Detection",
+    "arxiv_author_roster_hash": "95908f10cc633a2a26a013dcc99941ea2d7b1ce1d2f043780995a9e6f064391e"
+  },
+  "3dd3d622c2ce0ef1f1f98276": {
+    "arxiv_url": "https://arxiv.org/abs/2611.10575v1",
+    "arxiv_title": "ROLECUE: Diagnosing Cross-Lingual Role-Binding Failures in Vision-Language Models",
+    "arxiv_author_roster_hash": "cc97eff1ae8cdcc2515af35cbac80e563b5f7626ccb2cde020c268f57031c5be"
+  },
+  "3e3dd38c4c37c3f8a19eca45": {
+    "arxiv_url": "https://arxiv.org/abs/2501.13558v5",
+    "arxiv_title": "GoDe: Gaussians on Demand for Backbone-Agnostic Progressive Compression",
+    "arxiv_author_roster_hash": "46f7cf834b67937ba688f1387d9ca2b55fbeed11633e44caa5ad1f0808fba113"
+  },
+  "3e3f73a82359b7c24dd095cd": {
+    "arxiv_url": "https://arxiv.org/abs/2610.36079v1",
+    "arxiv_title": "Closed-Loop Aware Planning via Imitation-Free Speed Scoring for End-to-End Autonomous Driving",
+    "arxiv_author_roster_hash": "5285805860270f5920c379e5bce5bf15daf9b4a39f39c8acc3a40adbe3d82edc"
+  },
+  "3eb827cccb006b27e5ffe52d": {
+    "arxiv_url": "https://arxiv.org/abs/2611.01850v1",
+    "arxiv_title": "Biological Congruence: Evaluating Microscopy Generation Across Representations",
+    "arxiv_author_roster_hash": "9986d8242aee19e1bcdd5ed53415b01949b5cb892563ccc4443aae7665915e57"
+  },
+  "3f505c3039b1e4f4a9befec0": {
+    "arxiv_url": "https://arxiv.org/abs/2607.15058v2",
+    "arxiv_title": "SUFLECA: Scaling Up Feature Learning for CAD-to-image Alignment",
+    "arxiv_author_roster_hash": "7b8ae4a6d743a0eac753a37e8b2645af0c3f9597f330f5559ffc97400270de8a"
+  },
+  "40379b508e00e7fa2db7bc27": {
+    "arxiv_url": "https://arxiv.org/abs/2609.00342v1",
+    "arxiv_title": "SlideBank: A Persistent Hierarchical Evidence Bank for Consistent Whole-Slide Reasoning",
+    "arxiv_author_roster_hash": "8da3bce10eaa3ddd7482987f0c0550638d3947d05a6640e61a16761ed3cd6975"
+  },
+  "418c4b4813419f995e5eaa41": {
+    "arxiv_url": "https://arxiv.org/abs/2611.09304v1",
+    "arxiv_title": "T2I Models Rarely Invert Negation but Often Fail to Suppress Negated Concepts: Benchmarking Negation Suppression in Text-to-Image Generation",
+    "arxiv_author_roster_hash": "a19d58c17c945efad535f69dc38c9f078736c9c8e691485f4f57335f6bf59f1c"
+  },
+  "41a4b537dd9c3594616e5655": {
+    "arxiv_url": "https://arxiv.org/abs/2609.08117v1",
+    "arxiv_title": "DriveMotion: A Large-Scale Multi-Source Benchmark for Driver Motion Sequence Modeling and Forecasting",
+    "arxiv_author_roster_hash": "5cc02e70af1735e7c2f065a0c7deeab258cec4e0ca66a0004d663eb110d71a8c"
+  },
+  "41b6fb571987eba40da8a56c": {
+    "arxiv_url": "https://arxiv.org/abs/2611.02581v1",
+    "arxiv_title": "SMILE: A Structured Multi-Agent Clinical Reasoning for Liver Ultrasound Understanding",
+    "arxiv_author_roster_hash": "f9b76f618d829da92bb7b3461df93e0f85c9134c4f861df880e633c8eac4633d"
+  },
+  "4432079d3114ad29cc8d1635": {
+    "arxiv_url": "https://arxiv.org/abs/2603.12421v2",
+    "arxiv_title": "A Neuro-Symbolic Framework Combining Inductive and Deductive Reasoning for Autonomous Driving Planning",
+    "arxiv_author_roster_hash": "a86ff6d62a206eeb241fd142fe9bea5e12d1d198747cb3c2ec342348dc9a4843"
+  },
+  "453c0671645ed76594fad7d9": {
+    "arxiv_url": "https://arxiv.org/abs/2605.27960v1",
+    "arxiv_title": "Mags-RL: Wearing Multimodal LLMs a Magnifying Glass via Agentic Reinforcement Learning For Complex Scene Reasoning",
+    "arxiv_author_roster_hash": "1d144f448403c5e1bade5ab65669ae956a17771ecd8a456caa6056c4fae28422"
+  },
+  "469e7536d9affe992f57412a": {
+    "arxiv_url": "https://arxiv.org/abs/2610.40153v1",
+    "arxiv_title": "Hierarchical Step Decomposition for Training-free Online Video Step Grounding",
+    "arxiv_author_roster_hash": "060cddc1955c53c105db1073a2e46ac61b16e49532f4c6c5d9f23eb521779b4a"
+  },
+  "46dae97391f22cdacaab0486": {
+    "arxiv_url": "https://arxiv.org/abs/2611.06258v1",
+    "arxiv_title": "CrossPressor: Scalable Cross-View Fusion for Feed-Forward 3D Gaussian Splatting",
+    "arxiv_author_roster_hash": "f043c8ecc1f9beada65f69b6c6c10187baf085536e35b89d6f5336e658a3dc47"
+  },
+  "47cbd367fc17406217c81b70": {
+    "arxiv_url": "https://arxiv.org/abs/2610.33059v1",
+    "arxiv_title": "MOSAIC: Towards a Universal Latent Space for Computational Pathology Foundation Models",
+    "arxiv_author_roster_hash": "f024c96d5cdc8cfb5d1a6a0fda7214ae92132dd026f7177d3e2455d661f6c6a8"
+  },
+  "49dd52d794e406cf0d9492a5": {
+    "arxiv_url": "https://arxiv.org/abs/2607.09164v2",
+    "arxiv_title": "What Pixels Are Enough? SEAMS: Sufficiency Saliency via MSE-Preservation Soft-Masks",
+    "arxiv_author_roster_hash": "a7d0e0d0ce955700febe591784db647a56719c057f0a4c69949834d4ed102466"
+  },
+  "4a139add81a04555d4106bc1": {
+    "arxiv_url": "https://arxiv.org/abs/2610.27298v1",
+    "arxiv_title": "Generalizing Multimodal Foundational Models in Context-Driven Class Incremental Learning",
+    "arxiv_author_roster_hash": "6fd55193e4f02fc2a98f0f414d786fadc55d1ad6ab767a5c54e492fbecc268dd"
+  },
+  "4afe023bd1911577eaa3b9ad": {
+    "arxiv_url": "https://arxiv.org/abs/2508.11870v2",
+    "arxiv_title": "AdaRing: Towards Ultra-Light Vision-Language Adaptation via Cross-Layer Tensor Ring Decomposition",
+    "arxiv_author_roster_hash": "17c022c3bcb047e4820c02772fc7330c299e9ac4dd51c34b821946b24a9e10d9"
+  },
+  "4b935983c703db2eccaf35fc": {
+    "arxiv_url": "https://arxiv.org/abs/2605.13674v3",
+    "arxiv_title": "Weakly Supervised Segmentation as Semantic-Based Regularization",
+    "arxiv_author_roster_hash": "89ab4f6d8a4f4496ab1f67f52a3de795e73ffca61e125c52c8854d51ee8fefcf"
+  },
+  "4c70e3c435760f8677c8a9cb": {
+    "arxiv_url": "https://arxiv.org/abs/2611.08538v1",
+    "arxiv_title": "Subliminal Learning in Vision-Language Models",
+    "arxiv_author_roster_hash": "972fcf8829e9f901ac5d2a874ba67a5145ef619f1f289cd7faf7ab0817ca274f"
+  },
+  "4cf868926a4b5f90539c3f55": {
+    "arxiv_url": "https://arxiv.org/abs/2610.24783v1",
+    "arxiv_title": "ATLAS: Learning to Adapt LVLM Attention for Reasoning Video Segmentation",
+    "arxiv_author_roster_hash": "dae51e551bbce1334cf1d24394a51f8f7bec82b708521280d63f0391c2ed9c34"
+  },
+  "4d5300ad15ee0431e8d01da5": {
+    "arxiv_url": "https://arxiv.org/abs/2611.18363v1",
+    "arxiv_title": "Adaptable Watermarking: Transforming Image Watermarking Models via Lightweight Adapters",
+    "arxiv_author_roster_hash": "721e8a1104fc7339494dabe5b06f7e0c41e75ac706ba71e598b13c90f03170df"
+  },
+  "4d71c038cee984ba6ad19c0b": {
+    "arxiv_url": "https://arxiv.org/abs/2610.26517v1",
+    "arxiv_title": "Interpretable Face Contrast Modeling for Smartphone Portrait Rendering",
+    "arxiv_author_roster_hash": "9e4286fcd178cfaf44ac3c15dc86181459e07f853bb91f5b33ce1973b46cad28"
+  },
+  "4f3316ebab20939c7d6461fe": {
+    "arxiv_url": "https://arxiv.org/abs/2603.29630v3",
+    "arxiv_title": "BigEarthNet.txt: A Large-Scale Multi-Sensor Image-Text Dataset and Benchmark for Earth Observation",
+    "arxiv_author_roster_hash": "76cf545ca8d7171351278c5d8fc475505d7b46b094c012959627643a388cafbb"
+  },
+  "515d0124cc03555b9304d472": {
+    "arxiv_url": "https://arxiv.org/abs/2610.32440v1",
+    "arxiv_title": "PROVE: Probabilistic Visual Grounding via Patch-Level Evidence for Vision-Language Models",
+    "arxiv_author_roster_hash": "d7226d06aca46625498c836239187ac112c4d3c37a5905ffe9dc133f155dd945"
+  },
+  "51a5565698a5453d92f04d41": {
+    "arxiv_url": "https://arxiv.org/abs/2611.03098v1",
+    "arxiv_title": "Ray-SCR: Generalizing Scene Coordinate Regression Across Camera Models",
+    "arxiv_author_roster_hash": "114c340879fdf49a843d066ef7f78a1b5d9aaf55a52869b75ead9b9639164e12"
+  },
+  "51dd83ec78b1b6b5ec57a067": {
+    "arxiv_url": "https://arxiv.org/abs/2610.32566v1",
+    "arxiv_title": "Reuse, Don’t Retrain: Efficient, Modality-Versatile Geospatial Foundation Models through Feature Distillation",
+    "arxiv_author_roster_hash": "f5aa49a27b3269ea7cd71e60d551d270a1b51637839e59320152b162fc3c5b48"
+  },
+  "5370ba951ab3f0a23bc131c9": {
+    "arxiv_url": "https://arxiv.org/abs/2611.24296v1",
+    "arxiv_title": "AnchorUp: Anchoring Feature Upsampling on a Classical Interpolation",
+    "arxiv_author_roster_hash": "0812fde35b58004aee8f43a6c7c39736295aa3a52817d9a66d848ebe6212ce68"
+  },
+  "5470bd14ea6a66d4695a6ac4": {
+    "arxiv_url": "https://arxiv.org/abs/2601.17723v3",
+    "arxiv_title": "Implicit Neural Representation-Based Continuous Single Image Super-Resolution: An Empirical Benchmark",
+    "arxiv_author_roster_hash": "f328452290b7e43e1bbe9ac28e08915bd93d5b75ac381cce5b33e2022d683fb9"
+  },
+  "551e3650f74611e2d9d7651c": {
+    "arxiv_url": "https://arxiv.org/abs/2611.23891v1",
+    "arxiv_title": "SixthView: A Benchmark for Hidden-View Reconstruction and 3D Assembly Reasoning",
+    "arxiv_author_roster_hash": "ae1dc410c43338d645d8302cbcc109bc17235967c7c3efb599fc8a84685d3335"
+  },
+  "5533bf66f129a5a6a5b8721b": {
+    "arxiv_url": "https://arxiv.org/abs/2611.09987v1",
+    "arxiv_title": "Stochastic Deep Supervision for Gallery-Consistent Early-Exit Face Recognition",
+    "arxiv_author_roster_hash": "a4c132e4650ee7481385e8d8d92d6310b05f632000884c8795a943dc419588fe"
+  },
+  "55d52959d8f7c25bd1a5c960": {
+    "arxiv_url": "https://arxiv.org/abs/2611.04452v1",
+    "arxiv_title": "DynOSeg: Dynamic Object Segmentation via Motion-Geometry Fusion",
+    "arxiv_author_roster_hash": "98b45b2f1692a303eca54a4d413478139de947bb219d291718d1a81ace2ea3e0"
+  },
+  "5707966830f2c0a88c1b4c42": {
+    "arxiv_url": "https://arxiv.org/abs/2610.29651v1",
+    "arxiv_title": "Spatially Gated Demographic Steering for Debiasing Multi-Person Text-to-Image Generation",
+    "arxiv_author_roster_hash": "eb2cb73a22175d6ff2ae5af54e7ab846efe8cd61aeb202b9fa5a9184d2516acd"
+  },
+  "577c401065f8d4d99bc510f2": {
+    "arxiv_url": "https://arxiv.org/abs/2608.29005v3",
+    "arxiv_title": "When Does Corruption Break the Plan? A Degradation-Tolerance Benchmark for Camera-Only End-to-End Driving",
+    "arxiv_author_roster_hash": "779f834456d578cdc1697e398a81d37955ceaf3a9164210f1d539e490d580c66"
+  },
+  "5835494ff164694c4103a775": {
+    "arxiv_url": "https://arxiv.org/abs/2610.28419v1",
+    "arxiv_title": "DISTRACT: Degradation-Indexed Study of Textual Reference Across Competing Targets",
+    "arxiv_author_roster_hash": "5b23aa43d711af05de43c3c76eafa10bf5fc30a55f14518b4d5693e5bac9827b"
+  },
+  "58804bafbeedfc7280d2600d": {
+    "arxiv_url": "https://arxiv.org/abs/2610.03942v1",
+    "arxiv_title": "Dynamic Time Step Prediction in Inverse Heat Dissipation for Blur-Like Image Restoration Tasks",
+    "arxiv_author_roster_hash": "9e51bd3b2218b7caa28de203395247c1fa3d4caf7b6a2a5053bb8794d2a78be4"
+  },
+  "58a71f20a2239fa16352fc45": {
+    "arxiv_url": "https://arxiv.org/abs/2606.25732v2",
+    "arxiv_title": "Efficient Real-World Dehazing via Physics-Inspired Global-Local Decoupling",
+    "arxiv_author_roster_hash": "9a257be33a1bd83fcbc7da1286edf6bf433bffcd674efd583b590e1f7a96a65c"
+  },
+  "594c9636d69c1bdc75453d51": {
+    "arxiv_url": "https://arxiv.org/abs/2611.16162v1",
+    "arxiv_title": "GOOSELoc: A Multimodal Benchmark for Ground-to-Aerial Localization in Unstructured Off-Road Terrain",
+    "arxiv_author_roster_hash": "5bfd5c92e8370611adcd45332759f0587870ef8b6c57042fb912f7501e8e7044"
+  },
+  "5acd96d74007a0d0e761a65f": {
+    "arxiv_url": "https://arxiv.org/abs/2509.24980v4",
+    "arxiv_title": "SDPose: Exploiting Diffusion Priors for Out-of-Domain and Robust Pose Estimation",
+    "arxiv_author_roster_hash": "52a1321dd5045ad02131d3ba3a679a99c9fb78c7ea3784eeab6dabfe25f60609"
+  },
+  "5c39a227c6afe0e81ac32532": {
+    "arxiv_url": "https://arxiv.org/abs/2511.18991v2",
+    "arxiv_title": "Do View-Consistent Representations Matter for Camera-Controlled Video Generation?",
+    "arxiv_author_roster_hash": "4ef06f43cde5c3329f8e94f26620dec5b2ba3b8157fe4cfb989ff452a997345c"
+  },
+  "5cb916da2549cdad9ec5bff2": {
+    "arxiv_url": "https://arxiv.org/abs/2610.27728v1",
+    "arxiv_title": "CILA: Confusion-based Instance-wise Logit Adjustment for Long-Tailed Recognition",
+    "arxiv_author_roster_hash": "1b0fa4bfbd23ad646f2606c0166f077c4999aec9bd41ef94037e87d867238599"
+  },
+  "5e22bbbe3e02fcefa76ff229": {
+    "arxiv_url": "https://arxiv.org/abs/2512.10524v2",
+    "arxiv_title": "Inverse problems with diffusion models: MAP estimation via mode-seeking loss",
+    "arxiv_author_roster_hash": "4de1e9136a25de9a7d45dd537791a4e3c4fb9cff1863fb022713840b9fea9de0"
+  },
+  "5e4207ade41c8876b9f7df86": {
+    "arxiv_url": "https://arxiv.org/abs/2609.10333v1",
+    "arxiv_title": "Learning to Adapt and Calibrate: Score Distribution Alignment for Few-Shot Uncertainty Prediction in Medical VLMs",
+    "arxiv_author_roster_hash": "247f8f4a3b435e0ab3498996b5db9ee5f718bc453c4345df877caddaacb5712f"
+  },
+  "5e4de441407e23b318c06d8d": {
+    "arxiv_url": "https://arxiv.org/abs/2611.11678v1",
+    "arxiv_title": "SurfScaff3D: Bridging Geometric and Semantic Representations for LLM-based 3D Object Generation",
+    "arxiv_author_roster_hash": "f3d42838cbb06e3ac59eba0353bba5ce9999aee5d583b09ed58761b7c21fbe64"
+  },
+  "5f1622c6bb8bb0c0196fc4fe": {
+    "arxiv_url": "https://arxiv.org/abs/2610.25284v2",
+    "arxiv_title": "Learning Lane-Structured Conditioning Fields for Online HD Mapping",
+    "arxiv_author_roster_hash": "376fdfdabb1189ca51878df21b903f5c0b78ca5745c1ddf2c19fb9b825ac7db4"
+  },
+  "6138a58eac0cde4cae81b4f4": {
+    "arxiv_url": "https://arxiv.org/abs/2607.21628v3",
+    "arxiv_title": "Wavelet Phase Diffusion for Structurally and Semantically Consistent Sim-to-Real Translation",
+    "arxiv_author_roster_hash": "68bcba4ee9138a0ceb67743c9f556e9f0ad72301d4e13779eb2db32bd62a74fb"
+  },
+  "62129c4836627ecafaf9ae16": {
+    "arxiv_url": "https://arxiv.org/abs/2603.24257v2",
+    "arxiv_title": "Memory-Augmented Vision–Language Agents for Persistent and Semantically Consistent Object Captioning",
+    "arxiv_author_roster_hash": "590e0a7d6e260b33740bc9c19f2e53981666ae494c1d90702237861a4bf5e7db"
+  },
+  "6256ddcc0f7edd10ee8820bb": {
+    "arxiv_url": "https://arxiv.org/abs/2604.06061v2",
+    "arxiv_title": "PromptEvolver: Prompt Inversion through Evolutionary Optimization in Natural-Language Space",
+    "arxiv_author_roster_hash": "3ea9541b7c10315e50355863fe95567bc6ad7e9a08107c3b9793d456bc4daa2e"
+  },
+  "627186e85825da677bfee169": {
+    "arxiv_url": "https://arxiv.org/abs/2606.07642v3",
+    "arxiv_title": "Do VLMs See What Sensors Feel? A Scalable Expert-Guided Design for Wheelchair Accessibility Assessment from Street View",
+    "arxiv_author_roster_hash": "392513e84508783a0921d46dcda784e39bfd1d23cc8412357282e0e370d1a397"
+  },
+  "63506a1fc4a9091eec971b9f": {
+    "arxiv_url": "https://arxiv.org/abs/2610.33695v1",
+    "arxiv_title": "Scalable Unrolled Chains for MRI Reconstruction",
+    "arxiv_author_roster_hash": "9afb8644c6e861f68d63ee65fd85de7ce35b09969d144ebb75fcc3f741d1ce5a"
+  },
+  "63d62fef721dba9c319ea768": {
+    "arxiv_url": "https://arxiv.org/abs/2610.34850v1",
+    "arxiv_title": "Recovering Black-Box Point Cloud Models from Pose Shifts via Derivative-Free Optimization",
+    "arxiv_author_roster_hash": "8013cf9544cc0e55650ec7abe4b5c3a9c5989c9a25e6fd4019c6bbff543d1d12"
+  },
+  "64b553301f88dcc79067a2b7": {
+    "arxiv_url": "https://arxiv.org/abs/2505.20858v3",
+    "arxiv_title": "Track-Free Dense Structure from Motion",
+    "arxiv_author_roster_hash": "44650f5518e321b4b2e456d8408c1872ef1a0ed84ee8ae25745c9ed4b4d54f50"
+  },
+  "653946201754125e00972ede": {
+    "arxiv_url": "https://arxiv.org/abs/2610.35076v1",
+    "arxiv_title": "Blendshape Generation for Models with Disconnected Parts: Adding ARKit/MediaPipe Blendshapes to Anime-Style Character Models",
+    "arxiv_author_roster_hash": "3149e62e5bc4423fcf85bdb6df615309e2daf1872c038763ec128b094ed7542a"
+  },
+  "66c94350c3adc6be7a55d7cf": {
+    "arxiv_url": "https://arxiv.org/abs/2611.15760v1",
+    "arxiv_title": "Image Deblending with Diffusion Models",
+    "arxiv_author_roster_hash": "3379d20fac00df7253db536aee0b7c19c2dd90e2aa4b2143f89804ecd62afd99"
+  },
+  "672894a7e18d8e7ec5e8574c": {
+    "arxiv_url": "https://arxiv.org/abs/2610.41618v1",
+    "arxiv_title": "Attention Maps Know When to Think: Training-Free Difficulty-Aware Chain-of-Thought for Reasoning Segmentation",
+    "arxiv_author_roster_hash": "2e8fefa9e8addb5bb8c5ea0f1ba8cd7d592f3842a793176196930dd84a1c5caa"
+  },
+  "679d3a921d715e80ba96e875": {
+    "arxiv_url": "https://arxiv.org/abs/2610.27608v1",
+    "arxiv_title": "WaveSpec: Multi-Spectral Iris Presentation Attack Detection via Wavelength-Conditioned Spectral Coherence Adaptation",
+    "arxiv_author_roster_hash": "6ad5271d87277b4baa339cd7e9ae2d4e9ff197c4f67ec45b3e1ed3bc72fc7a63"
+  },
+  "688b08c5d501f9b20f19c0ca": {
+    "arxiv_url": "https://arxiv.org/abs/2608.31033v1",
+    "arxiv_title": "FaceSnap: Real-Time Personalized Lightstage Facial Performance Capture",
+    "arxiv_author_roster_hash": "92019af3f3898f6ce59287e56e51429f4f2baadb8cbff9cc1965080223dba4b3"
+  },
+  "695d87448e213671bd9db0ba": {
+    "arxiv_url": "https://arxiv.org/abs/2610.22146v2",
+    "arxiv_title": "FastVLA: Task-Conditioned and Temporally Adaptive Visual Token Compression for Efficient Vision-Language-Action Models",
+    "arxiv_author_roster_hash": "e33b137a67119e36a7c8977639fad643c8d0cf7c73d7e30cd4b5f8c77e038961"
+  },
+  "69e46a8e0a7987e20ed6eaef": {
+    "arxiv_url": "https://arxiv.org/abs/2607.12278v1",
+    "arxiv_title": "Auditing Data Leakage in Whole-Slide Image Multimodal Benchmarks",
+    "arxiv_author_roster_hash": "139125d2670e6229dbf2c8bf5b399e68928dfdbf1180cd3b71b2fc93f610a1f0"
+  },
+  "69f30bcd4286087bd9d8036e": {
+    "arxiv_url": "https://arxiv.org/abs/2610.23324v2",
+    "arxiv_title": "CatchUp: Depth-Aware Re-Admission of Visual Tokens for Efficient Large Vision-Language Models",
+    "arxiv_author_roster_hash": "f06e56c7d85c25308addf4a18155ec03625216f25405c96f838792be2f89eca4"
+  },
+  "6abc39ac11aa71de4ed110be": {
+    "arxiv_url": "https://arxiv.org/abs/2506.23529v1",
+    "arxiv_title": "When Test-Time Adaptation Meets Self-Supervised Models",
+    "arxiv_author_roster_hash": "899ccce183253f2a876cfe7a940a95591d9e88ca43099fea07662332055a6d0f"
+  },
+  "6b15965ea760d8f78b30ca5e": {
+    "arxiv_url": "https://arxiv.org/abs/2601.20064v1",
+    "arxiv_title": "DiSa: Saliency-Aware Foreground-Background Disentangled Framework for Open-Vocabulary Semantic Segmentation",
+    "arxiv_author_roster_hash": "7a25e7719b8bc0f3228bb8ccbb8159538e08387eafa33e6ab67a3fee83f39342"
+  },
+  "6b976ea9fc8016d89509e7c8": {
+    "arxiv_url": "https://arxiv.org/abs/2610.27982v1",
+    "arxiv_title": "Beyond the Frame: Redundancy, Not Trajectory, Carries the Privacy Leak in Video Unlearning",
+    "arxiv_author_roster_hash": "ef55cc64d1b1f0a5f05d3e6a0b9a6d55515f8fd24a67d1688765127222abe4e1"
+  },
+  "6c082c706739b705ef17d82e": {
+    "arxiv_url": "https://arxiv.org/abs/2609.18823v2",
+    "arxiv_title": "Using OCR Heads to Verbalize Image Semantics",
+    "arxiv_author_roster_hash": "e5e02d0ea64cc7f20c635cb8dd45c4e4c2bfc6df11fb6c71311d79447006ad0e"
+  },
+  "6ce6492ac77c6df24aaf4bf6": {
+    "arxiv_url": "https://arxiv.org/abs/2610.25649v2",
+    "arxiv_title": "InteractAgent: Agentic Human Motion Interaction with Memory-Augmented Reflection",
+    "arxiv_author_roster_hash": "b610f319f160a8666b7c6d99af2c62b60a48d595196f4742040bf6c6fa7bd5ce"
+  },
+  "6cea0af087f3c17b83e45bf1": {
+    "arxiv_url": "https://arxiv.org/abs/2512.10607v3",
+    "arxiv_title": "Track and Caption Any Motion: Open-Vocabulary Spatiotemporal Captioning via Trajectory-Conditioned Generation",
+    "arxiv_author_roster_hash": "f40fa8e6de4de5e505d67f64c5c435ef81df14438c485df836afe293f8005b19"
+  },
+  "6da725939af1c2eed3e9ca5e": {
+    "arxiv_url": "https://arxiv.org/abs/2512.13690v1",
+    "arxiv_title": "DiffusionBrowser: Interactive Diffusion Previews via Multi-Branch Decoders",
+    "arxiv_author_roster_hash": "3714a70546ce1882d767dd60d8b7cfd201f7fad53f6073993f9541c5fa5710bb"
+  },
+  "6deb64221405616e357dd0f9": {
+    "arxiv_url": "https://arxiv.org/abs/2604.09213v2",
+    "arxiv_title": "SHIFT: Steering Hidden Intermediates in Flow Transformers",
+    "arxiv_author_roster_hash": "63ba4ea864a8fb09d0f662b822fc2c85147fe8072987deee5bd40a73025201f1"
+  },
+  "6e4631ab129840b4991293b0": {
+    "arxiv_url": "https://arxiv.org/abs/2606.29400v2",
+    "arxiv_title": "Adaptive Densification for High-Fidelity and Efficient Sparse Gaussian Splatting in Arbitrary-Scale Super-Resolution",
+    "arxiv_author_roster_hash": "e44accb35071242bf722b1626159bed47d4765e3da924613e9b72bfabbd87677"
+  },
+  "6e9c38e3106858e5a8733b7a": {
+    "arxiv_url": "https://arxiv.org/abs/2609.06020v1",
+    "arxiv_title": "What Does Animal Re-Identification Learn? Linear Biological Concepts and Their Origins in Visual Representations",
+    "arxiv_author_roster_hash": "7c6e617820be9587aa878140684e2bff669a9a6fe2866097ba544e5882981440"
+  },
+  "6edf085c64ef381e51440391": {
+    "arxiv_url": "https://arxiv.org/abs/2608.30230v2",
+    "arxiv_title": "Rethinking the Test-Time Prompt Tuning Objective from the Perspective of Calibration",
+    "arxiv_author_roster_hash": "7bb9373bd0f3a5593c1703206d584b7a4272a89032d29cd1f8b16fda463f9c74"
+  },
+  "70ebdc668c6ed59228dba444": {
+    "arxiv_url": "https://arxiv.org/abs/2610.29811v1",
+    "arxiv_title": "Compositionality with Primitives: A Unified View from Euclidean to Hyperbolic Vision-Language Models",
+    "arxiv_author_roster_hash": "6e9aa5087e7c8b93f3a8da059841a5f117a3ba4b4d23bf851e023e375f60c827"
+  },
+  "71adecf41cefef4f4eb51779": {
+    "arxiv_url": "https://arxiv.org/abs/2610.30313v1",
+    "arxiv_title": "SciFusion: Physics-Guided Compositional Diffusion for Multimodal 3D Scientific Image Generation",
+    "arxiv_author_roster_hash": "af058230cc805c6ddce1ae4e31b85bc3279ffabcf0566db534b90a6a545a6d5e"
+  },
+  "72fdadb5f6b8c08f98eb9b0c": {
+    "arxiv_url": "https://arxiv.org/abs/2610.25074v1",
+    "arxiv_title": "MoWE: Spatially Adaptive Mixture-of-Wavelet-Experts Pooling for Ultrasound Lesion Segmentation",
+    "arxiv_author_roster_hash": "347c208b5479ee150f9dd3c6d74721d8b6355e9c3941cd10778732f50f1551fd"
+  },
+  "735b8cf732daa5f098889eae": {
+    "arxiv_url": "https://arxiv.org/abs/2509.22592v4",
+    "arxiv_title": "OT-MeanFlow3D: Bridging Optimal Transport and Meanflow for Efficient 3D Point Cloud Generation",
+    "arxiv_author_roster_hash": "7ba51a86bdac0d2f4393342f54fc7bd09e4b8a368154cb7f58e0f1ee44fc585e"
+  },
+  "73a97e9d9cad49f1f3626451": {
+    "arxiv_url": "https://arxiv.org/abs/2611.02751v1",
+    "arxiv_title": "Pair-Relative Partial Equivariance for Rotation-Robust Keypoint Descriptor Matching",
+    "arxiv_author_roster_hash": "96d3e5dbb7d6564fcfc33dcdd6219aad8bbbcecb3ebf0d8c66c7521c427fb1fb"
+  },
+  "73d461ece81381cd8268dfd3": {
+    "arxiv_url": "https://arxiv.org/abs/2611.09130v1",
+    "arxiv_title": "Auditing Grasp Feasibility Predictors with Planner-Verified Counterfactuals",
+    "arxiv_author_roster_hash": "25c60b9db3a13d936cef40e8004217a8a3c4598c30ce58498817b2ea85cf7204"
+  },
+  "74982e3f63714ef0f39328b1": {
+    "arxiv_url": "https://arxiv.org/abs/2610.26729v1",
+    "arxiv_title": "PlanarCityLoc: Breaking Silhouette Ambiguity in LoD Aerial Localization via 3D Planes",
+    "arxiv_author_roster_hash": "e2d6e06f2a51583366fe97fdc605cca2b45b7a81d6266605242a856eb5ed0912"
+  },
+  "74c33ad6d88b4ce21e41b98f": {
+    "arxiv_url": "https://arxiv.org/abs/2605.24604v1",
+    "arxiv_title": "LC-Flow: Learning Local Continuous Optical Flow and Confidence from Events",
+    "arxiv_author_roster_hash": "15eac49efec11cfcf45246bbd7d1e39a607e39ce68a34e8028f31187c39c6646"
+  },
+  "770804b491fa302a3f574ae4": {
+    "arxiv_url": "https://arxiv.org/abs/2611.05192v1",
+    "arxiv_title": "From Natural Images to Medical Scans: Transferability of Diffusion Models for Medical Image Generation",
+    "arxiv_author_roster_hash": "4df48feb6c34624c67a50d849edd7aca95a5aa2780c35567e4c0e86e09f586c6"
+  },
+  "77d76874c7cc383b9288ddaa": {
+    "arxiv_url": "https://arxiv.org/abs/2610.39423v1",
+    "arxiv_title": "FDSML: Formula-Driven Supervised Metric Learning with Parameter-Aware Triplet Loss",
+    "arxiv_author_roster_hash": "6c7f9771f6cd9ab772273d746292c6e8d4f27123fd07aac4abbd843b3acb1455"
+  },
+  "78d4fa443a948356345f43a2": {
+    "arxiv_url": "https://arxiv.org/abs/2611.07900v1",
+    "arxiv_title": "Structure from Collision via Hypothesis-Space Reasoning",
+    "arxiv_author_roster_hash": "09bb3b0b1bc8a6b1cc8af842940cdda26a0295ebfca194a9cbc57eac2a32a10c"
+  },
+  "791877f643d96910cbd7cbb3": {
+    "arxiv_url": "https://arxiv.org/abs/2607.04449v2",
+    "arxiv_title": "Fields of the Planet: Field Boundary Mapping Beyond 10m",
+    "arxiv_author_roster_hash": "484c54f213f556343833664aaa4e0db3ea5ae5deff6cf4ef7bc6fae8f80dd4a1"
+  },
+  "79b9265078cc46efebdce84f": {
+    "arxiv_url": "https://arxiv.org/abs/2610.39553v2",
+    "arxiv_title": "BEACON: Distilled Begin/End-Aware Structured Decoding for Continuous Sign Language Segmentation",
+    "arxiv_author_roster_hash": "c8e38780d85356927b68d8821d6c44339d88c77fe56a31b23fbb861dddc9379e"
+  },
+  "7acc00dbdcc2cbee65eb517e": {
+    "arxiv_url": "https://arxiv.org/abs/2611.09521v1",
+    "arxiv_title": "Embedding Predictive Adaptation and Refinement for Multi-Modal Industrial Anomaly Detection",
+    "arxiv_author_roster_hash": "89e166e209dc39169966fc5d4b7f322aa95509db276a90d04571870efe3435ea"
+  },
+  "7c01d9e2921c5f5702238d1e": {
+    "arxiv_url": "https://arxiv.org/abs/2611.09302v1",
+    "arxiv_title": "A Stochastic Latent Variable Generalization of Joint-Embedding Predictive Architectures",
+    "arxiv_author_roster_hash": "f0b5667819eed5b1eb3b741c1ae8e2386876b929eebb60fc23c0872f6e1c8ead"
+  },
+  "7caa2d012bbafa46185c0da3": {
+    "arxiv_url": "https://arxiv.org/abs/2511.17361v5",
+    "arxiv_title": "SuperQuadricOcc: Real-Time Self-Supervised Semantic Occupancy Estimation with Superquadric Volume Rendering",
+    "arxiv_author_roster_hash": "e1c9448cd329a06ec583fcc0da7825090f5db366fda4eb696fd8e80ac8b4932c"
+  },
+  "7cdfdcd48b5a4596592601ca": {
+    "arxiv_url": "https://arxiv.org/abs/2603.14375v2",
+    "arxiv_title": "The Pulse of Motion: Measuring Physical Frame Rate from Visual Dynamics",
+    "arxiv_author_roster_hash": "16a12b3e97e692bdd7ea7e9ebf337c843ba444d8f33c856cf8db0f23846136f3"
+  },
+  "7e72fbe4d72dc6964ad8a63a": {
+    "arxiv_url": "https://arxiv.org/abs/2610.41695v1",
+    "arxiv_title": "Retrieval-Augmented Initialization with Dual-Guided Inversion for Flow-Based Inverse Problem Solvers",
+    "arxiv_author_roster_hash": "87c4aef5313fe3d2c1aaf8d948f2503d57e089f176f426af5a64142a0bcbe40d"
+  },
+  "7e8868367479f78c0d288acd": {
+    "arxiv_url": "https://arxiv.org/abs/2603.26638v3",
+    "arxiv_title": "RigidDriveGS: Object-Centric Vehicle Reconstruction from Fixed Multi-Camera Drive-Through Captures",
+    "arxiv_author_roster_hash": "44c4302e8caf7661d28f6ba9a4d2bf9282d621f1bd0fd43b1f9fdd016100dec4"
+  },
+  "7f924e9d8d5704c8128a95b9": {
+    "arxiv_url": "https://arxiv.org/abs/2610.22921v1",
+    "arxiv_title": "MaskMerge: Structure-aware Token Merging for Efficient Instance Segmentation",
+    "arxiv_author_roster_hash": "5dbf05f5bb6607c15cda121dc564b8114b51c72a6077d31a3e2890401facee66"
+  },
+  "806bf6f6bab262194d408164": {
+    "arxiv_url": "https://arxiv.org/abs/2611.02512v1",
+    "arxiv_title": "Latent Spectral Prompting for Multimodal Hyperspectral Object Tracking",
+    "arxiv_author_roster_hash": "f9cd0f6e4d35ebd6e5ec08745cd997803e9d5e97ad30e111949c37e8be0e6bbb"
+  },
+  "811a2b92372581d99240baa0": {
+    "arxiv_url": "https://arxiv.org/abs/2511.22029v1",
+    "arxiv_title": "PAGen: Phase-guided Amplitude Generation for Domain-adaptive Object Detection",
+    "arxiv_author_roster_hash": "8f9c658d0451bcb7a8ce3f1e0262f8cc421c4d75e32eec61e210f0da69310d4b"
+  },
+  "813b4e30d755ff36078b0ab6": {
+    "arxiv_url": "https://arxiv.org/abs/2511.12708v3",
+    "arxiv_title": "FSDAM: Few-Shot Driving Attention Modeling via Vision-Language Coupling",
+    "arxiv_author_roster_hash": "f52f358576ceb0802481c887c3b800e842a0b402d8e0507b2c3351bb6e253f12"
+  },
+  "819115ffd6bc65e6710c15b3": {
+    "arxiv_url": "https://arxiv.org/abs/2610.38482v1",
+    "arxiv_title": "Geometry-Aware Trajectory State Modeling for Few-Shot Action Recognition",
+    "arxiv_author_roster_hash": "28a1e79da99a50e902a4883b40cb18249a58a86f8736467612646e91eb722d04"
+  },
+  "8328859248e13c5094bec35e": {
+    "arxiv_url": "https://arxiv.org/abs/2609.37687v3",
+    "arxiv_title": "WISE-ATTA: When to Ask for Labels in Budgeted Active Test-Time Adaptation",
+    "arxiv_author_roster_hash": "1363c45dc8032df212965e231ec8d527e8ce4bb720c8d66e21241130f2090902"
+  },
+  "83a78473da32a42c48e17ecd": {
+    "arxiv_url": "https://arxiv.org/abs/2608.11838v1",
+    "arxiv_title": "GeoBridge: Decoupled Semantic Conditioning for Generative Image Geolocalization",
+    "arxiv_author_roster_hash": "dfaf6c2101ef407e8066850241978b34eabee82e928fbc324478b313bf9823c0"
+  },
+  "83ebe1656566f29a4f3ae7ad": {
+    "arxiv_url": "https://arxiv.org/abs/2611.03033v1",
+    "arxiv_title": "GPU-Native Real-Time Textured Mesh Reconstruction with Seam-Aware Multi-View Radiometric Correction",
+    "arxiv_author_roster_hash": "2822a58e9ca1d36ded0c807eefb64dec4f49cf6ebee7d4d4f3dbd8637600d903"
+  },
+  "84463152f09c7899c80f260a": {
+    "arxiv_url": "https://arxiv.org/abs/2610.41642v1",
+    "arxiv_title": "TADP: Dual-Branch Temporally Adaptive Differential Privacy for Expression-Aware Video Anonymization",
+    "arxiv_author_roster_hash": "b83495288a7306daacdeff9da88f5bcded8efedd96d046e4052b54763ab6ad06"
+  },
+  "851ede322f3a0793e8d9ea3e": {
+    "arxiv_url": "https://arxiv.org/abs/2602.15819v2",
+    "arxiv_title": "VideoSketcher: Repurposing Video Priors for Data-Efficient Sequential Sketch Generation",
+    "arxiv_author_roster_hash": "fc1c637421eabf99b693ef3c745d9d356c8f9d8087eeecaf9e79fd01a6d52893"
+  },
+  "85892d18f266decee619eb3a": {
+    "arxiv_url": "https://arxiv.org/abs/2610.25481v2",
+    "arxiv_title": "Multimodal-Conditioned Latent Diffusion Models for Spatiotemporal Brain MRI Forecasting",
+    "arxiv_author_roster_hash": "45850c23247a828b6b7ca6be4345ed8117d20caf786ea3b927bcefaa8da434eb"
+  },
+  "85cc69411bd2839a7dbf13c6": {
+    "arxiv_url": "https://arxiv.org/abs/2611.15429v1",
+    "arxiv_title": "IncR-3DSGG: Incremental Posed RGB Image Based 3D Scene Graph Generation via Privileged Depth Supervision",
+    "arxiv_author_roster_hash": "a8bb11d1ed59b784f7336917649918e2b65fba18d95268dd8931cc9e72d3609d"
+  },
+  "86f4b76bb1720ba9a841234a": {
+    "arxiv_url": "https://arxiv.org/abs/2611.04485v1",
+    "arxiv_title": "All-For-One: Distilling Visual Foundation Models to a Fast, Memory-Efficient Visuomotor Policy",
+    "arxiv_author_roster_hash": "85a8541a3eab320b000248220a10fb8bbf49a781c6daa2ffa4cf0cafe9fec5f0"
+  },
+  "88fb36e719329bc03b7431f8": {
+    "arxiv_url": "https://arxiv.org/abs/2607.00774v2",
+    "arxiv_title": "Soft Mixture-of-Recursions: Going Deeper with Recursive Vision Transformers",
+    "arxiv_author_roster_hash": "2cb75295e973642b8cde33152b1af7d986d9b26ddd2d46db276b3f63ecfa65f6"
+  },
+  "8b39bd89a2d5cf1c97f9dce4": {
+    "arxiv_url": "https://arxiv.org/abs/2611.04712v1",
+    "arxiv_title": "VISAGE: Vertex-based Intrinsic Surface Appearance GEneration via Dual-Stream Diffusion for Arbitrary 3D Heads",
+    "arxiv_author_roster_hash": "cc1c07fd419267feaa663ed1913a87ca6bb84eb9176529b4496a0f34df9ddc9e"
+  },
+  "8bd8217dde0a7ce988dcda0d": {
+    "arxiv_url": "https://arxiv.org/abs/2610.39584v1",
+    "arxiv_title": "DOSE: Dominance-Guided Ordinal Severity Estimation from Sparse Relative Annotations",
+    "arxiv_author_roster_hash": "3265b17417960c7810740d70735df6358f572115d5f90b4499ab85ebd33dbb0c"
+  },
+  "8c404e3af29a9f7ea1b1f447": {
+    "arxiv_url": "https://arxiv.org/abs/2610.28289v1",
+    "arxiv_title": "CPVB-RG: Cross-Prior Visual Bridging for Prior-Aware Chest X-Ray Report Generation",
+    "arxiv_author_roster_hash": "aade3e8780a096c2f59342d0fc7c972c85593893e897d449770ad1960657f0c3"
+  },
+  "8e96a9a7ab8ff89e0d88423c": {
+    "arxiv_url": "https://arxiv.org/abs/2610.37545v1",
+    "arxiv_title": "GroundControl: Satellite-Conditioned Multi-View Diffusion for Reconstruction-Free Novel View Synthesis",
+    "arxiv_author_roster_hash": "6fe5edff6d219619612c1e34827c234968d3dcbbc58a06a688962aa5e9f8feb4"
+  },
+  "8ed09834127b94d7c8aeaea4": {
+    "arxiv_url": "https://arxiv.org/abs/2611.15435v1",
+    "arxiv_title": "ThermalSplat: Generalizable Pose-Free Gaussian Splatting for Sparse-View Thermal 3D Reconstruction",
+    "arxiv_author_roster_hash": "574a371822b5e13d465b21acc3489c5c69785f4e50941a5ff6b17543f4589b8c"
+  },
+  "8fd844412863c54b6d60d692": {
+    "arxiv_url": "https://arxiv.org/abs/2611.21098v1",
+    "arxiv_title": "MedicalDPO: Multi-Objective Direct Preference Optimization for CT to PET translation",
+    "arxiv_author_roster_hash": "81a95575966a11ec3e147842bcb47ce24d659cd9113129d99683dca09e4af46e"
+  },
+  "9022dc92b3f304a6046982e0": {
+    "arxiv_url": "https://arxiv.org/abs/2605.22467v2",
+    "arxiv_title": "Auditing Metrics for Synthetic Data Utility: A Cross-Domain Study of Appearance and Geometry",
+    "arxiv_author_roster_hash": "ba0534abc1814ea9169b080f06f8b40531404c21e4fde74db6dd71869021ea4d"
+  },
+  "90b8e7cfb1599013f225d1d5": {
+    "arxiv_url": "https://arxiv.org/abs/2607.05598v3",
+    "arxiv_title": "SSA-3DGS: Unsupervised Removal of Screen-Space Artifacts for 3D Gaussian Splatting",
+    "arxiv_author_roster_hash": "ee9a70eedd9ab45e419f2536a09ccaf386997688bf632b2c58d9eb421a054963"
+  },
+  "9164ed1681d5e0abab5fdf0c": {
+    "arxiv_url": "https://arxiv.org/abs/2610.39416v2",
+    "arxiv_title": "Decoding Geometry, Not Tokens: Efficient VLMs for Robot Affordance and Trajectory Prediction",
+    "arxiv_author_roster_hash": "cc018f02253d324594f0b6c3d6372dc8ecbd748ca865fd26dd452c1ec89db7f2"
+  },
+  "91af194476bba4f390bd4d6a": {
+    "arxiv_url": "https://arxiv.org/abs/2608.15652v3",
+    "arxiv_title": "Scalable Black-Box Model Attribution for Images",
+    "arxiv_author_roster_hash": "2312d640c103f4e7b02abfd361051ea93d5d97324f3a3977d2eb4b323ed6dd9a"
+  },
+  "9223b2dc4d8d2cb430caff6c": {
+    "arxiv_url": "https://arxiv.org/abs/2610.21367v1",
+    "arxiv_title": "SATOR: Backpropagation-Free 3D Test-Time Adaptation via Sample-Adaptive Token Routing",
+    "arxiv_author_roster_hash": "2d22f0e52162c83b80fc371b6b584dacd27ebf86b160517ca30a3356d30d6539"
+  },
+  "92e77a4dd842d3a7567fa1e8": {
+    "arxiv_url": "https://arxiv.org/abs/2609.02341v2",
+    "arxiv_title": "Towards Zero-Shot Transfer Across Embodiments For Driving VLAs",
+    "arxiv_author_roster_hash": "90443df0bae06da33d432f2249485e8a7c70627e7ac0378157ef34078ee9e37c"
+  },
+  "92fdf67308e23cd7f44616d9": {
+    "arxiv_url": "https://arxiv.org/abs/2608.09579v2",
+    "arxiv_title": "You Only Flow Once: Calibrated and Real-Time Radar Pose Estimation with Multi-Hypothesis Normalizing Flows",
+    "arxiv_author_roster_hash": "14dc087814519e61908de30ad1fe5224143c7afbce7cd85e6a89a2cc0508df93"
+  },
+  "930f461106f38f310b3750fc": {
+    "arxiv_url": "https://arxiv.org/abs/2409.14170v1",
+    "arxiv_title": "LFP: Efficient and Accurate End-to-End Lane-Level Planning via Camera-LiDAR Fusion",
+    "arxiv_author_roster_hash": "0d0f8ffa7eee1a052963b7d6c8d1c2546516d7131055ff64c8b4b87fd7808a2b"
+  },
+  "9330769f4760c4ed68645112": {
+    "arxiv_url": "https://arxiv.org/abs/2603.03718v2",
+    "arxiv_title": "Glass Segmentation with Fusion of Learned and General Visual Features",
+    "arxiv_author_roster_hash": "a5a49c3894134297f11136f710783d0c06cd018c16b202349f7480f66cce2916"
+  },
+  "9354e9b363dcd1cedac23e7f": {
+    "arxiv_url": "https://arxiv.org/abs/2606.14703v1",
+    "arxiv_title": "Gaze Heads: How VLMs Look at What They Describe",
+    "arxiv_author_roster_hash": "ff28d4a7785fe8d986941f08d4e6a00b0811cc4c11defd5ee3e1a21a750c43a2"
+  },
+  "949ed69094ca80d8014d7d5b": {
+    "arxiv_url": "https://arxiv.org/abs/2603.06570v2",
+    "arxiv_title": "SUREON: A Benchmark and Vision-Language Model for Surgical Reasoning",
+    "arxiv_author_roster_hash": "ddf61d36251236fb1bf98c534efac3902b53495c44dbf27d8bfa93092f8e65d3"
+  },
+  "976a271535ec9f78078ff77a": {
+    "arxiv_url": "https://arxiv.org/abs/2609.29225v1",
+    "arxiv_title": "ComplexSync: High-Fidelity and Real-Time Lip Sync in Complex Scenarios",
+    "arxiv_author_roster_hash": "90d04b0c3b7ef9f8be54a07ea94b2eb6f0fc0ce32cff3592bd2e1180dc926a09"
+  },
+  "984918188023832da483c9a5": {
+    "arxiv_url": "https://arxiv.org/abs/2605.08530v2",
+    "arxiv_title": "A Two-Stage Shape- and Motion-Aware Framework for mmWave-based Human Mesh Recovery",
+    "arxiv_author_roster_hash": "2b00c2bccc19203f00ada857e1755353195ca433da638949460d0952f95596db"
+  },
+  "991dc76b0f0a4f77e35a78be": {
+    "arxiv_url": "https://arxiv.org/abs/2610.28410v1",
+    "arxiv_title": "A Multi-Agent Framework for Automated Machine Learning with Evidence-based Planning for Medical Image Analysis",
+    "arxiv_author_roster_hash": "cdc57abe3739cdfa05418ad1a739a17ab15380a72c6d5643cbdcf68f566ae93a"
+  },
+  "9963bbd44b19ac58b18998ea": {
+    "arxiv_url": "https://arxiv.org/abs/2603.23975v2",
+    "arxiv_title": "HyDRA: Hybrid Domain-Aware Robust Architecture for Heterogeneous Collaborative Perception",
+    "arxiv_author_roster_hash": "bc3114287b68ffe521ea133e2ade316cc01c6d774e5689e5f55371c0f16838f6"
+  },
+  "9cafeb1ac73bc2ad8540f9cf": {
+    "arxiv_url": "https://arxiv.org/abs/2607.13892v1",
+    "arxiv_title": "Fine-Grained Vision-Language Pretraining with Organ-Conditioned Pattern Tokens for CT Understanding",
+    "arxiv_author_roster_hash": "f7638b5553a5cedbe3f43b472964040c09d922e308975e07c509c510f5922baf"
+  },
+  "9d6eec7f7e19c011865496b2": {
+    "arxiv_url": "https://arxiv.org/abs/2603.18282v2",
+    "arxiv_title": "CycleCap: Improving VLMs Captioning Performance via Self-Supervised Cycle Consistency Fine-Tuning",
+    "arxiv_author_roster_hash": "da32a921bec14f742cbd072e647fab0c089a5e96e8f7aa168431e1292fa760d3"
+  },
+  "9e2a728a13c972cf48320cf8": {
+    "arxiv_url": "https://arxiv.org/abs/2512.24946v3",
+    "arxiv_title": "HaineiFRDM: Structure-Preserving Diffusion for Film Restoration under Fast Motion and Diverse Defects",
+    "arxiv_author_roster_hash": "8b1ce6a57a073f69db8e55e0a635d162c54dc178168e30a0696368ea35a2540f"
+  },
+  "9f063679ee7eae81668f15f3": {
+    "arxiv_url": "https://arxiv.org/abs/2505.05848v4",
+    "arxiv_title": "RefRef: A Dataset and Benchmark for Reconstructing Refractive and Reflective Objects",
+    "arxiv_author_roster_hash": "9b4bc7be0f32b8ffc146fc166d9d47f36741671452b7551175e78feb1a28c6c0"
+  },
+  "a013449a7050340c74edb7c1": {
+    "arxiv_url": "https://arxiv.org/abs/2611.11076v1",
+    "arxiv_title": "ADC-RANet: Improving Resolution Adaptive Neural Networks with Attention, Distillation and Calibration",
+    "arxiv_author_roster_hash": "164f715b9f695e3a0820f9c94881609af0d460202f2c167ed3035b3f40b613bf"
+  },
+  "a04b1d2ed6833a7b941bf3c8": {
+    "arxiv_url": "https://arxiv.org/abs/2609.01041v1",
+    "arxiv_title": "ViTAMINS: An Empirical Study of Training Self-Supervised Vision Transformers with Synthetic Hard Negatives",
+    "arxiv_author_roster_hash": "78b635e975cad5b74fe0dae450a9cbe1ae41f6df9a4f66b19360242d4808ab84"
+  },
+  "a06bf0e8a498f4c94ef7d601": {
+    "arxiv_url": "https://arxiv.org/abs/2611.06455v1",
+    "arxiv_title": "CoDecide: Content-Adaptive Video Decoding for High-Throughput Video Analytics",
+    "arxiv_author_roster_hash": "1d978b98f775c5f304b609d99835a82d8a8f222f11bd02e465be387c7326aee5"
+  },
+  "a1bcbe831f8a5cdfc368bf16": {
+    "arxiv_url": "https://arxiv.org/abs/2611.13172v1",
+    "arxiv_title": "Continuous Angular Control in Text-to-Image Generation via Geometric Token Encoding",
+    "arxiv_author_roster_hash": "7c7c2d0b923cb32d7dcef29d39c24f8e7e497ced6a6becd2fe5c054f01f5810f"
+  },
+  "a27e90fd36bd1be21505e620": {
+    "arxiv_url": "https://arxiv.org/abs/2610.31222v1",
+    "arxiv_title": "GLOW-FM: Efficient Generative Low-Light Image Enhancement with One-Step Latent Flow Matching",
+    "arxiv_author_roster_hash": "f589df1bb645fb5b72478c61c899f9b7c30347ff1ba35fb870ac82f12a71d849"
+  },
+  "a3d3490e4f3282f9876e6a25": {
+    "arxiv_url": "https://arxiv.org/abs/2611.07566v1",
+    "arxiv_title": "Guidance Is a Field, Not a Scalar: Interval-Integrated Classifier-Free Guidance for One-Step Video Generation",
+    "arxiv_author_roster_hash": "8b86569e33b61dd431e1b874210c7286af4ccb1d82574ea0c52c1252e56cb039"
+  },
+  "a3fb9ff615bfec634c369c8f": {
+    "arxiv_url": "https://arxiv.org/abs/2610.03792v4",
+    "arxiv_title": "What Do Verifiable Rewards Teach Video–Language Models About Time? A Controlled Multi-Model Study",
+    "arxiv_author_roster_hash": "05fe054163b687375d0c7d4c9a1103746783da01df5fab2c69517a0e6af817c5"
+  },
+  "a443aadcc8b6bd65ba6c5a33": {
+    "arxiv_url": "https://arxiv.org/abs/2606.29360v1",
+    "arxiv_title": "SAFE-DiT: Semantics-Aware Fast-path Execution for High-Resolution Diffusion Transformers",
+    "arxiv_author_roster_hash": "2ad914b12d1c0d9b58d4e9d90f7a457964048220075face362d4d16e5641efef"
+  },
+  "a45df8cbcbb21bd1f4a5958a": {
+    "arxiv_url": "https://arxiv.org/abs/2609.17953v2",
+    "arxiv_title": "Uncovering Faithfulness Gaps in VLMs via Explanation-Driven Counterfactual Testing",
+    "arxiv_author_roster_hash": "cf66071f59b0be971af38fd922740c591620ca7ccad88df88c5ef2336de3954f"
+  },
+  "a748cc951d8a2e51cb710191": {
+    "arxiv_url": "https://arxiv.org/abs/2610.37000v2",
+    "arxiv_title": "GPA-VGGT: Geometry-Preserving Acceleration of VGGT",
+    "arxiv_author_roster_hash": "dd3c652592aae0c3cf1bf10fe0d9a555aaa56474d2c75363e85b8eb2dbb505d3"
+  },
+  "a8050fe8da9494e46621b8f2": {
+    "arxiv_url": "https://arxiv.org/abs/2609.01289v1",
+    "arxiv_title": "Agentic Multimodal Models for Environmental Hyperspectral Unmixing",
+    "arxiv_author_roster_hash": "66d5aaeb8da3d1d7e5d802ebbb0c26f9fc226c063f43467069cace30e3c4ce0c"
+  },
+  "a8e2e983b2b21bbc09850db5": {
+    "arxiv_url": "https://arxiv.org/abs/2608.12035v3",
+    "arxiv_title": "How Far from Clinical Deployment? Evaluating the Complete Unsupervised Domain Adaptation Pipeline in Medical Imaging",
+    "arxiv_author_roster_hash": "68a47dcc118609aa7f8e234bb2b984ad48a09a1e1c0150aa5e1952b8279a394b"
+  },
+  "a8f52b5ebf75c52ff47db031": {
+    "arxiv_url": "https://arxiv.org/abs/2609.31651v1",
+    "arxiv_title": "PalmLeaf-VQA: A Multi-Script Visual Question Answering Benchmark for Historical Palm-Leaf Manuscript Understanding Across Diverse Regions",
+    "arxiv_author_roster_hash": "9b034efba15624cdd2e66f1232a1e358c0a0bb017bea31cba3fbc805f88b27ba"
+  },
+  "a911f44ef008c0bac66593cd": {
+    "arxiv_url": "https://arxiv.org/abs/2606.24874v1",
+    "arxiv_title": "FLUX3D: High-Fidelity 3D Gaussian Generation with Diffusion-Aligned Sparse Representation",
+    "arxiv_author_roster_hash": "65e5014817b0b457e089fad3730afa07ffdfba5606bc433d994a5fe3ff6196f1"
+  },
+  "a94771a291d5028ab77355df": {
+    "arxiv_url": "https://arxiv.org/abs/2610.38013v1",
+    "arxiv_title": "Where Can We Fool the Model's Mind? Response-Guided Semantic Probing and Adaptive Routing for Transferable Attacks on Black-Box MLLMs",
+    "arxiv_author_roster_hash": "59587bf4cc32d37dae38b24f021318ba6ecac7def9239cd36751f74753e88803"
+  },
+  "ab6fc34da950e54d31398cd8": {
+    "arxiv_url": "https://arxiv.org/abs/2611.01263v1",
+    "arxiv_title": "StreamClarify: Proactive Clarification for Grounded Streaming Video Question Answering",
+    "arxiv_author_roster_hash": "0a970e5150eeb5f6d5eec79399c69fb025a4927a3f91c58d1b36d6fbf583726a"
+  },
+  "ace801797bbd8020a1d61ecc": {
+    "arxiv_url": "https://arxiv.org/abs/2607.16362v1",
+    "arxiv_title": "OmniStyle-INR: Universal and Multimodal Style Transfer for INRs",
+    "arxiv_author_roster_hash": "9aeadafef8e5c43c942ac26c9a8c8c52de3b7b09e1b2956533014a3ff2f82508"
+  },
+  "ad7d71cbf06499977c4384c8": {
+    "arxiv_url": "https://arxiv.org/abs/2512.10888v4",
+    "arxiv_title": "PubTables-v2: A new large-scale dataset for full-page and multi-page table extraction",
+    "arxiv_author_roster_hash": "40615b61ca87e23e2f180965838e61e0aa2649d841cbf866ba9a60dccff12a85"
+  },
+  "adb762d3de0e8bc80c4cc3f5": {
+    "arxiv_url": "https://arxiv.org/abs/2611.05172v1",
+    "arxiv_title": "PadLoc: Training-Free Floor-Plan Localization by Sparse Geometric Matching",
+    "arxiv_author_roster_hash": "dea58b8abbc4a7e0047fd170ac8eb551d2a48833877b7e306259fbe8ccd58749"
+  },
+  "ae2f40a2117a20033c744233": {
+    "arxiv_url": "https://arxiv.org/abs/2611.15652v1",
+    "arxiv_title": "Taming Neural Fields with a Frequency-Lipschitz Curriculum for Sparse-View CT Reconstruction",
+    "arxiv_author_roster_hash": "5474a8c72cb397e2af14820bac59e87da45f47bede7bde45ba5c1879d70872d8"
+  },
+  "aee55c94da22920ef431771f": {
+    "arxiv_url": "https://arxiv.org/abs/2511.17747v2",
+    "arxiv_title": "AEGIS: Preserving Privacy of 3D Facial Avatars with Adversarial Perturbations",
+    "arxiv_author_roster_hash": "8959fc9300bb89dc2795989f65db47c567765c29c3736ffc8f369928428b2575"
+  },
+  "b08b48ad4e961b0014a4fd9b": {
+    "arxiv_url": "https://arxiv.org/abs/2610.13309v2",
+    "arxiv_title": "NovaSplat: Model-Free 6D Object Pose Estimation via 3D Gaussian Splatting Onboarding and Refinement",
+    "arxiv_author_roster_hash": "04bfe6c4adf981b28c4ac58becbb1e11480db486b1bd0e689d10e2f15ac55464"
+  },
+  "b18fba7fad6372e40329ffa1": {
+    "arxiv_url": "https://arxiv.org/abs/2607.14962v3",
+    "arxiv_title": "Multi-Axis Max@K Reinforcement Learning for Representative Diversity in Text-to-Image Generation",
+    "arxiv_author_roster_hash": "26b4ac52763503a675de5484eb8cb04a460104f172766afa6c4ffca01672cd11"
+  },
+  "b2be92f4d730b9fdcd3a371b": {
+    "arxiv_url": "https://arxiv.org/abs/2610.28195v3",
+    "arxiv_title": "Attractive Faces Skew Text-to-Image Reward Models and Leaderboards",
+    "arxiv_author_roster_hash": "0da9a87ef37dd84bf8a5c6463dfb365369fb500851b24b91c4109ff3a1ba9d10"
+  },
+  "b402eee6ad0fc5c0200918c9": {
+    "arxiv_url": "https://arxiv.org/abs/2512.05391v4",
+    "arxiv_title": "LoC-Path: Learning to Compress for Pathology Multimodal Large Language Models",
+    "arxiv_author_roster_hash": "da4ae8d0bd34f64cc96fdc327da26ce071fd0f46f70010500d926304d738291f"
+  },
+  "b4e71179e311766946824f1a": {
+    "arxiv_url": "https://arxiv.org/abs/2610.39201v1",
+    "arxiv_title": "COGS: A Diagnostic Benchmark for Attribute-Aware Object-Level 3D Gaussian Splatting Perception",
+    "arxiv_author_roster_hash": "60f32415bc270bd742976b1b2e00f046f93cc3a55fb8baa09b514837c846a393"
+  },
+  "b62f9a171635f431d720c43e": {
+    "arxiv_url": "https://arxiv.org/abs/2610.32612v1",
+    "arxiv_title": "DriveOSS: Dataset and Benchmark for 3D Anomaly Segmentation and Open-set Semantic Segmentation in Autonomous Driving",
+    "arxiv_author_roster_hash": "a361286767da9aa711d07d1e5e8beb2dd349a8c0c1032d5a88c0c7f6dada4318"
+  },
+  "b66d018778e30990044698fb": {
+    "arxiv_url": "https://arxiv.org/abs/2611.07502v2",
+    "arxiv_title": "Coverage Hides Churn: Auditing and Preserving Conformal Decisions as VLM Label Registries Grow",
+    "arxiv_author_roster_hash": "82be71d6788249082bbe2ede508578bf59fa6ec4072b7f00ea89e6a955069a41"
+  },
+  "b6dcfa2c650c01f18422af11": {
+    "arxiv_url": "https://arxiv.org/abs/2611.10199v1",
+    "arxiv_title": "RigidGS: Geometry-Aware Object Decoupling for Rigid-Body Interaction in 3D Gaussian Splatting",
+    "arxiv_author_roster_hash": "c01d860cf19ee303a6591dbfdd05e3566c7913974f7222d99ed961c17728b535"
+  },
+  "b74a03fa59ed2b12f45d44e2": {
+    "arxiv_url": "https://arxiv.org/abs/2610.28316v1",
+    "arxiv_title": "ABACUS: A Benchmark for image editing models to Assess object Category and Counting Under Scene conservation",
+    "arxiv_author_roster_hash": "db137f5462ed73c948f1e11e6e22a80c39ee195a2c1d2706cb338aeae11038e7"
+  },
+  "b7523cd5254a3c202704de80": {
+    "arxiv_url": "https://arxiv.org/abs/2603.20191v1",
+    "arxiv_title": "Deterministic Mode Proposals: An Efficient Alternative to Generative Sampling for Ambiguous Segmentation",
+    "arxiv_author_roster_hash": "c0a499b1ff29bc135214ce3c8a4aefb555efecb0c89fd9d8eecf529947edb12c"
+  },
+  "b7bb8bfadbebee29e33e5976": {
+    "arxiv_url": "https://arxiv.org/abs/2611.08288v1",
+    "arxiv_title": "Hierarchical Incremental Beta Splatting for Online Reconstruction",
+    "arxiv_author_roster_hash": "f2b2761723c1d7c60b8694dfa12fbe8dfe5f93434b70af633d200bea4f25481b"
+  },
+  "b8d3054a2780c82f6899d490": {
+    "arxiv_url": "https://arxiv.org/abs/2611.06688v1",
+    "arxiv_title": "Don't Replace, Complement: A Detector-Agnostic Subspace Signal for Near-OOD Detection",
+    "arxiv_author_roster_hash": "4a092ef2a8fd59a679d12ee17f483c6422c1cd7ef0cd00ee70d102c4b9022eee"
+  },
+  "b8e8f7f83d9e0557192812ea": {
+    "arxiv_url": "https://arxiv.org/abs/2611.05443v1",
+    "arxiv_title": "SurgTransfer: Multi-Step Latent Action Modeling for Action Transfer in Surgical World Model",
+    "arxiv_author_roster_hash": "01af3a746622c0cbc11e512d085c9d7ad4640111774c28fb311c579fd7060a0f"
+  },
+  "b9628e4cb2a9dcd59314a97e": {
+    "arxiv_url": "https://arxiv.org/abs/2605.24420v2",
+    "arxiv_title": "Batch Normalization Amplifies Memorization and Privacy Risks",
+    "arxiv_author_roster_hash": "c93796c89227213e1078867d0a7b4cc262a4e4102101ae4956572c98ab49f115"
+  },
+  "be6e1509d3478f74ad0fea3b": {
+    "arxiv_url": "https://arxiv.org/abs/2510.07441v3",
+    "arxiv_title": "A Closer Look at Evaluation of Text-to-Video Models Under Camera Motion",
+    "arxiv_author_roster_hash": "b05c67cd45d36afef4491a723465aabd419a3b3622dc8c170a6b15e8767efe64"
+  },
+  "bf481e5a4f63ab0580b828d7": {
+    "arxiv_url": "https://arxiv.org/abs/2611.09956v1",
+    "arxiv_title": "MAPA: Mode-Aware Prototype Allocation for Latent Dataset Distillation in 3D Medical Classification",
+    "arxiv_author_roster_hash": "148832c7ad81fcc0e70689be375b43aa32ecb2585a8feeee660250feb6b65d9e"
+  },
+  "bf928581c498b7d56144abb6": {
+    "arxiv_url": "https://arxiv.org/abs/2606.09303v1",
+    "arxiv_title": "Reason Twice: Segmentation via Candidate Discovery and Comparative Reasoning",
+    "arxiv_author_roster_hash": "5e81cc5f33f710b586e8822c69e72cbea9e97baa4c0be95303a75f12d342f7a7"
+  },
+  "bfaf3d8af662d9de52ca8cca": {
+    "arxiv_url": "https://arxiv.org/abs/2611.02327v1",
+    "arxiv_title": "Findings-aware Language-Image Pretraining for CT Volume Interpretation",
+    "arxiv_author_roster_hash": "7fbe9d9c3befc7cc94acb0fcacae23a4a28fedc213643426022bf3f87c511ec0"
+  },
+  "c046f30ee7122ba309797f38": {
+    "arxiv_url": "https://arxiv.org/abs/2512.01946v6",
+    "arxiv_title": "Guardian: Detecting Robotic Manipulation Failures with Vision-Language Models",
+    "arxiv_author_roster_hash": "d785a07b5ee0789a70044bd6a3a257739764580daaa37477b917d622b8287966"
+  },
+  "c058442827786536a8bc99bd": {
+    "arxiv_url": "https://arxiv.org/abs/2610.34149v1",
+    "arxiv_title": "Humans in Space: Can MLLMs Construct Human-Centric Spatial Understanding via Active Exocentric Exploration?",
+    "arxiv_author_roster_hash": "baf9be85bd31abe42f1c45e63feed58e8a6b138775476af9e5ad6ff9ede9b718"
+  },
+  "c0ef021cac37b79b7cbf8ad0": {
+    "arxiv_url": "https://arxiv.org/abs/2601.02126v3",
+    "arxiv_title": "Remote Sensing Change Detection via Weak Temporal Supervision",
+    "arxiv_author_roster_hash": "4d66cca4071fd3222785876c3fde8433261e3dad0f2159000328e1da6a1cefc6"
+  },
+  "c1392209fc8be8138ec74730": {
+    "arxiv_url": "https://arxiv.org/abs/2610.41834v1",
+    "arxiv_title": "ObjectGuidedMap: An Object-Aware Model for Robust Bird's Eye View Map Prediction in High-Occlusion Scenarios",
+    "arxiv_author_roster_hash": "41b3be1f94e79b9753dc173d1b96f0a9abc4341f12d6a7a1d3fd3232b7dcca1f"
+  },
+  "c2e1c2636ad0151606b7d381": {
+    "arxiv_url": "https://arxiv.org/abs/2604.22507v2",
+    "arxiv_title": "Railway Artificial Intelligence Learning Benchmark (RAIL-BENCH): A Benchmark Suite for Perception in the Railway Domain",
+    "arxiv_author_roster_hash": "65ff2ef6f779e182cd3f3852a8f9413e6588b80b9539170a475488e57ea54f26"
+  },
+  "c2f2c3f365ac354c9411c3a0": {
+    "arxiv_url": "https://arxiv.org/abs/2511.20565v2",
+    "arxiv_title": "DINO-Tok: Adapting DINO for Visual Tokenizers",
+    "arxiv_author_roster_hash": "6832d685e76b363b85d15ad3b7cb8d9e2a93fc35fe3efa7c8bf933e39b85db8a"
+  },
+  "c3227a6c4774760e0a726638": {
+    "arxiv_url": "https://arxiv.org/abs/2608.08685v2",
+    "arxiv_title": "Semi-Dense Matching Uncertainty Is Not Just Local Confidence",
+    "arxiv_author_roster_hash": "f5b019a31449fa1fe49bfe567cf4ddf62cc1939545a9b08bbef59ecf8babab19"
+  },
+  "c350acabbb8321560cd594a7": {
+    "arxiv_url": "https://arxiv.org/abs/2611.09652v1",
+    "arxiv_title": "Breaking the Privacy Promise: Gradient Inversion Attacks on Federated Low-Rank Adapted Vision Transformers",
+    "arxiv_author_roster_hash": "ffc330909753175f0632a96b952b34a2c5173b80e1536077fd085765302f0613"
+  },
+  "c352c88f09a82e9ac2c5c87b": {
+    "arxiv_url": "https://arxiv.org/abs/2603.06860v1",
+    "arxiv_title": "ColonSplat: Reconstruction of Peristaltic Motion in Colonoscopy with Dynamic Gaussian Splatting",
+    "arxiv_author_roster_hash": "3b5566a3fd6fcb402ce046cf5dd4a37e8e176e28624b1084b5e4ba1c40330b5e"
+  },
+  "c359c17ec5fd41d827edc2e3": {
+    "arxiv_url": "https://arxiv.org/abs/2611.08080v2",
+    "arxiv_title": "Spatiotemporal Dynamics-Aware Industrial Anomaly Detection and Reasoning",
+    "arxiv_author_roster_hash": "2c7d2395939670fdfb23d43ed785189963bf1d519d44a8f20958afe87bc481c3"
+  },
+  "c3c6b512141aa305de24c591": {
+    "arxiv_url": "https://arxiv.org/abs/2611.09816v1",
+    "arxiv_title": "BEV3SR: Evidence-Aware 3D Spatial Reasoning from Video",
+    "arxiv_author_roster_hash": "ce7f187d5ab8b9df976c6bc0c4bb160ffcfe03656866079854579c3eb03990e4"
+  },
+  "c49a34d6c117aec1d872502d": {
+    "arxiv_url": "https://arxiv.org/abs/2611.04616v1",
+    "arxiv_title": "Gradient-Guided Orientation Learning for Weakly Supervised Oriented Object Detection",
+    "arxiv_author_roster_hash": "ca6ff3f5f8526dee1d38bd53091a78a0a89285f5a2a2de7027534ace7152752e"
+  },
+  "c4a467bbe7772bf5eeaa5459": {
+    "arxiv_url": "https://arxiv.org/abs/2610.41069v1",
+    "arxiv_title": "Single-Annotation, Multi-Hypothesis Segmentation with Semantic-Spatial Residual Banks",
+    "arxiv_author_roster_hash": "6b1a0b2f3bf391097a42446674c2af7b8118db50fae2f9af68b18216d10680f0"
+  },
+  "c57e16a420ba93fa1483cd9c": {
+    "arxiv_url": "https://arxiv.org/abs/2609.08108v1",
+    "arxiv_title": "SynthGait-19K: A Physically Grounded Synthetic Video Dataset for Gait Parameter Estimation",
+    "arxiv_author_roster_hash": "e447fe24ad1f21fa50d7ec408066a2be6c6178983a2f9d9710702525c7859860"
+  },
+  "c84717c28b9e977ce2e8b418": {
+    "arxiv_url": "https://arxiv.org/abs/2603.29943v2",
+    "arxiv_title": "Diagnosing Long-Video Quantitative Reasoning in Multimodal LLMs via Enumeration and Counting",
+    "arxiv_author_roster_hash": "1010390eb274c4cf6eab78b81dea685a1bcd9a42d6955c6a0487bd9475b6be11"
+  },
+  "c8dd2ec7cc6c9140477697d2": {
+    "arxiv_url": "https://arxiv.org/abs/2610.22143v2",
+    "arxiv_title": "FALCON: FPGA-Accelerated Latency-Certifiable Occupancy Networks for Camera-Based Autonomous Driving",
+    "arxiv_author_roster_hash": "4d305641bd1372ee2f6993b6fccd09a010f53addd6f61c484a48a408ea404e1e"
+  },
+  "c95629af4f88e939928e75d0": {
+    "arxiv_url": "https://arxiv.org/abs/2512.05240v1",
+    "arxiv_title": "IE2Video: Adapting Pretrained Diffusion Models for Event-Based Video Reconstruction",
+    "arxiv_author_roster_hash": "bb72ecdbe8373a26510fd50445440381a39590cd1d9cd637d048bdc574668fb9"
+  },
+  "ca005381f520f9ad2e825ca8": {
+    "arxiv_url": "https://arxiv.org/abs/2611.03465v1",
+    "arxiv_title": "HIVE-Diff: High Frame Rate HDR Video Reconstruction from a Single LDR Frame and Events",
+    "arxiv_author_roster_hash": "ab071f7ab5434370a109a3732296b6ba2beb26ea44f9233dc1c0fe870afcd710"
+  },
+  "ca9ffe5b062d57a3292b9dd7": {
+    "arxiv_url": "https://arxiv.org/abs/2611.04948v1",
+    "arxiv_title": "PATTS: Parallel-Aware Test-Time Scaling for Thought-Image Generation in Multimodal Discrete Diffusion LLMs",
+    "arxiv_author_roster_hash": "8b2fc5afe6bbaa4dbfe4f5a24e11c661a481cca6dd1122c0e4f5d9436567e531"
+  },
+  "cc98cacbcc42c81b832fce1e": {
+    "arxiv_url": "https://arxiv.org/abs/2602.05785v2",
+    "arxiv_title": "ReText: Text Boosts Generalization in Image-Based Person Re-identification",
+    "arxiv_author_roster_hash": "f2f71d8cf4c8f2bdb899a5ba98ef2a23c13edf258beca70f775fb9a086acdcb9"
+  },
+  "cd2f2eca0e479a5e918a19aa": {
+    "arxiv_url": "https://arxiv.org/abs/2610.30740v1",
+    "arxiv_title": "Where Did the Light Come From? Diagnosing Cast-Shadow Reasoning in VLMs and Borrowing the Missing Shadow Prior from Image Generation Models",
+    "arxiv_author_roster_hash": "68e94147ab37237cf78deb1fffd1616fa25867c512ef91f3e37a5e7cb9cb71ea"
+  },
+  "ce8f51524d1932298d8d22a1": {
+    "arxiv_url": "https://arxiv.org/abs/2610.24885v2",
+    "arxiv_title": "Goal Images Are Control Targets: Spatially-Grounded Goal-Image Synthesis for Robotic Manipulation",
+    "arxiv_author_roster_hash": "9592d014ea95d797dec5f4ae8ff5d5fe68827072fc8a91e1fdf6854320bd5f62"
+  },
+  "d17ad18a6e7bfb8403a9ade5": {
+    "arxiv_url": "https://arxiv.org/abs/2606.30968v2",
+    "arxiv_title": "PhotoQuilt: Training-Free Arbitrary-Resolution Photomosaics via Bootstrapped Tiled Denoising",
+    "arxiv_author_roster_hash": "36dc8d89ce22c1d90e7066d09b8ff86be09412e1f288a5d3300ff58028cbfcc1"
+  },
+  "d3380431e165f2286960cc73": {
+    "arxiv_url": "https://arxiv.org/abs/2610.33478v2",
+    "arxiv_title": "MarineLife-16K: An Attribute-Rich Video-Text Dataset for Motion-Aware Marine Video Understanding",
+    "arxiv_author_roster_hash": "58d4cccaef4cd52e6719e01cc86fd6d22cd2b82392769c42f4ec633401bfbc87"
+  },
+  "d36ed066d9e52f7205568ea3": {
+    "arxiv_url": "https://arxiv.org/abs/2610.36340v2",
+    "arxiv_title": "CrowdCC: Jointly Benchmarking Corruption Robustness and Deployment Quantization in Crowd Counting",
+    "arxiv_author_roster_hash": "78aa2b8fe25ae57cce604becd6cfa8eb0eb3b331253a500daf7bcd5e302cab16"
+  },
+  "d3a16314e6455cc953c5a100": {
+    "arxiv_url": "https://arxiv.org/abs/2507.05751v4",
+    "arxiv_title": "SenseShift6D: Multimodal RGB-D Benchmarking for Robust 6D Pose Estimation across Environment and Sensor Variations",
+    "arxiv_author_roster_hash": "81d8ec09063d5eb1aa4a02ca39c896abb37c127e5359b018e24c8fe982a1b82a"
+  },
+  "d3d0dfe218093ce9ccea24e3": {
+    "arxiv_url": "https://arxiv.org/abs/2611.03283v1",
+    "arxiv_title": "ReVA-HPE: Relative 6DoF Head Pose Estimation with Synthetic Pose Supervision and Personalized Virtual Anchors",
+    "arxiv_author_roster_hash": "0279c04f0c4cd7326f5a15422c0a75da16ea7b496f2962e598cc35e9e2292c02"
+  },
+  "d45f51c95655f3e5e294d3db": {
+    "arxiv_url": "https://arxiv.org/abs/2611.10699v1",
+    "arxiv_title": "PLS-GS: Probabilistic Lidar Scaffolds for Compact, Surface-Aligned Gaussian Splatting",
+    "arxiv_author_roster_hash": "e298a59e4a9959951cd3685dc75f2af5af46e983cc895fface24172ba22afd97"
+  },
+  "d46b2a941dfadd290651e64d": {
+    "arxiv_url": "https://arxiv.org/abs/2611.26234v1",
+    "arxiv_title": "Attention Drift Regularization with Adaptive Initialization for Domain-Robust Visual Recognition",
+    "arxiv_author_roster_hash": "e21e085039ee6fc3da46de40c0e6fbfa71f1c9afb68d8778473b63d598e25035"
+  },
+  "d599a798db7103b5200c84ec": {
+    "arxiv_url": "https://arxiv.org/abs/2610.24238v1",
+    "arxiv_title": "Ghost Attack: Using 19th-Century Illusions to Fool 21st-Century Biometrics",
+    "arxiv_author_roster_hash": "4731d76631c9d7c48361b37e99ea2b58944e3bfbe8c2d7957d39fc442f7a3325"
+  },
+  "d60ebef68931f974b2340fff": {
+    "arxiv_url": "https://arxiv.org/abs/2611.01084v1",
+    "arxiv_title": "QVR3D: Query-Guided Visual Reasoning for Training-Free 3D Grounding",
+    "arxiv_author_roster_hash": "09e381e044490f2435f0235e96b4a22bb937f9ee2aaded3ee381bc70417aea92"
+  },
+  "d63d7d1f38edc565b602eac6": {
+    "arxiv_url": "https://arxiv.org/abs/2611.19429v1",
+    "arxiv_title": "Prepare Lighter and Faster for Open-Vocabulary Queries: A Query-Wise 3D Segmenter for Gaussian Splatting",
+    "arxiv_author_roster_hash": "32cd83673474297015ecf5af9df0ffab7769b298298fca8d1db5c1614eb0ca10"
+  },
+  "d65567aae03413b54b352fb5": {
+    "arxiv_url": "https://arxiv.org/abs/2609.28078v1",
+    "arxiv_title": "LiAM-SAM: Lifecycle-Aware Memory for Robust SAM2-Based MOT",
+    "arxiv_author_roster_hash": "d019eea9ab136567a7982b1987e618c5eab32b81b60e9252303324e8956a13ac"
+  },
+  "d6f5bddc4f4b7b2e644ed25a": {
+    "arxiv_url": "https://arxiv.org/abs/2507.21917v3",
+    "arxiv_title": "ArtSeek: Deep artwork understanding via multimodal in-context reasoning and late interaction retrieval",
+    "arxiv_author_roster_hash": "33f21335161c9e98011eaa7338eb6d0e81b5de93105f292d313970005f532a83"
+  },
+  "d7aaf2a6f54db83a391039e9": {
+    "arxiv_url": "https://arxiv.org/abs/2510.01767v3",
+    "arxiv_title": "LoBE-GS: Load-Balanced and Efficient 3D Gaussian Splatting for Large-Scale Scene Reconstruction",
+    "arxiv_author_roster_hash": "5d4a67df5696b2c34c0d551ec2cf3f8c29746fe8fe8c747fff0c5c0dfefd6117"
+  },
+  "d8c8a56d78c76b60269ae728": {
+    "arxiv_url": "https://arxiv.org/abs/2611.13890v1",
+    "arxiv_title": "DroneSegEdit: Adapting Pretrained Generative Editors for UAV Segmentation with Language-Grounded Verification",
+    "arxiv_author_roster_hash": "13d4bb93d9e4356220f85254b59df6286a3fc85e4764bbd202a811e3baf31f6b"
+  },
+  "d8de5359f10fe204dfbad82e": {
+    "arxiv_url": "https://arxiv.org/abs/2611.04657v1",
+    "arxiv_title": "Exploiting Biases in Attention for Transformers",
+    "arxiv_author_roster_hash": "44a579ee77991ac649563fc3c2c95b30026ba69d837f15157790fac67aef3325"
+  },
+  "d9443ce4670bf5d53f9e3493": {
+    "arxiv_url": "https://arxiv.org/abs/2611.05164v1",
+    "arxiv_title": "Basin2Vec: Learning Basin-Centric Embeddings for Scalable Hydrological Modeling",
+    "arxiv_author_roster_hash": "3839abb02655997fbd490aeee4ac212ebe0a7cfe7aae2425be46eb4255fa01bf"
+  },
+  "d9e2618ce65c561871afdafb": {
+    "arxiv_url": "https://arxiv.org/abs/2607.19743v1",
+    "arxiv_title": "Efficient Tracking and Understanding Object Transformations",
+    "arxiv_author_roster_hash": "a1dba3dee74a6b721d8231df1f8e8e7e845b1482b69a09687376caee18c3aba3"
+  },
+  "db049c34f8b47e3b7af20b42": {
+    "arxiv_url": "https://arxiv.org/abs/2610.41629v1",
+    "arxiv_title": "GRIT: Gradient Masking for Visually Misgrounded Tokens in Text-Rich Reasoning",
+    "arxiv_author_roster_hash": "3c7b09703c5011df1ffe1e211acf110c986f341c01dab68e89d3eafd4fcfa52e"
+  },
+  "dbb5389cbcd7a669e4b70165": {
+    "arxiv_url": "https://arxiv.org/abs/2610.38158v1",
+    "arxiv_title": "REEL: Same Frames, Different Answers and Different Costs",
+    "arxiv_author_roster_hash": "14547325464926b31f2ebfc06f6c9d58401b47523922a4c4cc974c4a19a5acd3"
+  },
+  "dbfaf7cdf1b48fa744f9bdf2": {
+    "arxiv_url": "https://arxiv.org/abs/2611.02419v1",
+    "arxiv_title": "TERA: Task-Evidence Restoration for Underwater Object Detection under Bandwidth-Constrained Transmission",
+    "arxiv_author_roster_hash": "fa8bb2b1ee6348469d91b2cf18d9495d84daea3095f45b0d275661da80e41615"
+  },
+  "dcd46f53cf1d0aa48ee0535b": {
+    "arxiv_url": "https://arxiv.org/abs/2611.00375v2",
+    "arxiv_title": "MoRE-GS: Motion-Regime Experts for Future Gaussian Splatting",
+    "arxiv_author_roster_hash": "0b88f1bbc3ece20088fe4b9830dd71c87ea923f9634ed55d0933679da693bef8"
+  },
+  "dcfacfb983209bd0be0ed09e": {
+    "arxiv_url": "https://arxiv.org/abs/2609.03734v1",
+    "arxiv_title": "Beyond BLEU: A Case for Redefining Sign Language Translation Benchmarks",
+    "arxiv_author_roster_hash": "4336365c324eb485de8522b9a4832894bfd34c5639ffe09dcc32d4c0b9a917f9"
+  },
+  "dd1e6c3b6d4439b90a53355f": {
+    "arxiv_url": "https://arxiv.org/abs/2610.21616v1",
+    "arxiv_title": "A Decision-Aware Evaluation Protocol for Uncertainty in Medical Image Segmentation",
+    "arxiv_author_roster_hash": "b6d5776a36638e65b9c21abecb7749ccbb27cc925bc0c25bb7a856de5153c55a"
+  },
+  "dd41e1d3c0e4e3473eef4f30": {
+    "arxiv_url": "https://arxiv.org/abs/2611.09100v1",
+    "arxiv_title": "BayesCrop: Real-Time Probabilistic Multi-Crop Video Reframing",
+    "arxiv_author_roster_hash": "87b7a44fab0bd1e68e1014701ad04e2cbbd4cc7fb8d6618ee33627ea7113d312"
+  },
+  "dd6492a3a6ebce29ee244269": {
+    "arxiv_url": "https://arxiv.org/abs/2607.01140v1",
+    "arxiv_title": "Relation-Centric Open-Vocabulary 3D Gaussian Segmentation",
+    "arxiv_author_roster_hash": "d1d3fb1dd7b7f1a7e86f3c406b9a70a1b3e64c7148c69998e682cebe8b775a95"
+  },
+  "de1e5192a529a86ae135fffc": {
+    "arxiv_url": "https://arxiv.org/abs/2606.21657v2",
+    "arxiv_title": "Chehre: An Emoji-Prompted Dataset to Explore Perceptual Flexibility in Video Language Models",
+    "arxiv_author_roster_hash": "574f1823e982040b678106f797af58b45e6299f8707c5323746f47aaf431ebfb"
+  },
+  "deb858f24aedf284482cb21f": {
+    "arxiv_url": "https://arxiv.org/abs/2505.24086v1",
+    "arxiv_title": "ComposeAnything: Composite Object Priors for Text-to-Image Generation",
+    "arxiv_author_roster_hash": "521bb119162da684e58d06d22f8e8f6d19ee0ec653706003043c81c575b32598"
+  },
+  "df28485b7c55967e475a2abe": {
+    "arxiv_url": "https://arxiv.org/abs/2611.04710v1",
+    "arxiv_title": "DenseTwins: Dense Modality Decoupling for Multimodal Self-Supervision",
+    "arxiv_author_roster_hash": "4e5ac4f8c1c280d7d299cde21a840fb7910a1594ebea573c0c827f2a4d26d0f3"
+  },
+  "e1b9619ea588cacb9c908094": {
+    "arxiv_url": "https://arxiv.org/abs/2610.36896v1",
+    "arxiv_title": "PREEN: Exemplar-Based Color Style Transfer with Smartphone Editor Presets",
+    "arxiv_author_roster_hash": "29a81d254b2f543f66f58cd3a1aafb9318e162109653fbd475d4613d0f4c4e9d"
+  },
+  "e26d78b56e29256a5b5886bb": {
+    "arxiv_url": "https://arxiv.org/abs/2610.41772v1",
+    "arxiv_title": "WorkIng: A Real-World and Synthetic Highway Work-Zone Benchmark Dataset for Autonomous Navigation",
+    "arxiv_author_roster_hash": "22119ad1e099f8674cd78af80058ef391231627b65f027f08d53bdda8600bb3d"
+  },
+  "e311201c5a0bae24ed68ecec": {
+    "arxiv_url": "https://arxiv.org/abs/2508.04078v1",
+    "arxiv_title": "RLGS: Reinforcement Learning-Based Adaptive Hyperparameter Tuning for Gaussian Splatting",
+    "arxiv_author_roster_hash": "2fe0b4f867218a07fa949e7eb76239f3bd20c9bf86a031815aa5256eca73854f"
+  },
+  "e3386366f4e1622e0c9ba267": {
+    "arxiv_url": "https://arxiv.org/abs/2609.14634v1",
+    "arxiv_title": "SCOUT-SLAM: Structurally-Coupled Dual Uncertainty-Aware 3DGS SLAM in the Wild",
+    "arxiv_author_roster_hash": "f76706b9d509eefffe96f256626e824f616cdc78bd776c5f499ad5aa8fee2035"
+  },
+  "e406be2cd2cf6bb143da5f5d": {
+    "arxiv_url": "https://arxiv.org/abs/2611.10004v1",
+    "arxiv_title": "MATA: Motion-aligned Temporal Adapter",
+    "arxiv_author_roster_hash": "c4206a4efb1dbff654e814c6646d6429f076ceefc70d5f6ed72d120733831f7b"
+  },
+  "e4386bef49222aca203cafc2": {
+    "arxiv_url": "https://arxiv.org/abs/2611.19757v1",
+    "arxiv_title": "Spatiotemporal Reconstruction of Auroral Precipitations with Neural Fields",
+    "arxiv_author_roster_hash": "0b37386152448e052142a3aeae0f00a446bf54e7de4ea592f6c13779c6dbaa69"
+  },
+  "e5831ae0dcd38cae04817fdc": {
+    "arxiv_url": "https://arxiv.org/abs/2607.07922v2",
+    "arxiv_title": "Adversarial Decoys: Misdirecting Attention-Based Defenses in ViT",
+    "arxiv_author_roster_hash": "55252b939fe0ec6bffd1cde3d48d03de4af732b6541578a4cdeb9b079b68ebad"
+  },
+  "e5d56ae2da2d1ac7444fe958": {
+    "arxiv_url": "https://arxiv.org/abs/2605.20085v2",
+    "arxiv_title": "Spatially Prompted Visual Trajectory Prediction for Egocentric Manipulation",
+    "arxiv_author_roster_hash": "6e434494b3f759c1a7c8261b8a71e14a6018391bb6a3b77b60bbe0e40cf53001"
+  },
+  "e5f91cc723daf83e7b3bfb59": {
+    "arxiv_url": "https://arxiv.org/abs/2611.08731v1",
+    "arxiv_title": "eSharp: Diffusion-based Sharp Monocular Metric Event-to-Depth Estimation",
+    "arxiv_author_roster_hash": "3fa1cd966693d10d767982203ff8796990e9a97ac15f75bde1fb018f8728284e"
+  },
+  "e62229d3c95bb6c0458fb7f2": {
+    "arxiv_url": "https://arxiv.org/abs/2605.31217v2",
+    "arxiv_title": "TALON: Token-Aligned Lightweight Adapters for 6-DoF Spacecraft Pose Estimation",
+    "arxiv_author_roster_hash": "de749c0bb680c5ebd23675b39a1ab6431512213dbcae51a2a9da16d7871759a5"
+  },
+  "e6e1f72485ddcb357c47f466": {
+    "arxiv_url": "https://arxiv.org/abs/2609.01799v2",
+    "arxiv_title": "Designing Versatile Samples for Learned Trajectory Scoring",
+    "arxiv_author_roster_hash": "427582b440232fe7e856893fe4ce36dcf4c1426a69c9d4f6e215053150a1367a"
+  },
+  "e700ce9ce0b96639a957ead6": {
+    "arxiv_url": "https://arxiv.org/abs/2609.03695v1",
+    "arxiv_title": "SignSeek: Learning Transferable Representations for Sign Dictionary Retrieval",
+    "arxiv_author_roster_hash": "64c1b9d188e75071f880105658d28c8e7bb726da4ee979d68a80c4a2aa8c099c"
+  },
+  "e7151b35847e4eb64e79ae9a": {
+    "arxiv_url": "https://arxiv.org/abs/2611.09692v1",
+    "arxiv_title": "PoseRieFlow: Riemannian Flow Matching for Whole-Body Text-to-Pose Generation",
+    "arxiv_author_roster_hash": "7c9292ef20c6a61a65c39007f33f4ab731965ed13bf81ed59c6c38df669c694c"
+  },
+  "e82e2e018496bab6cd1b9858": {
+    "arxiv_url": "https://arxiv.org/abs/2607.04593v2",
+    "arxiv_title": "TORINO: Token Reduction via Interpretable Concept Overlap in Vision-Language Models",
+    "arxiv_author_roster_hash": "ab13a6f41b2b16b0b85f710c7dfffb06c806ee3a6f48ce6b901aa61326a25002"
+  },
+  "e8b8cd3d3682c8f5fa66f60d": {
+    "arxiv_url": "https://arxiv.org/abs/2610.16471v1",
+    "arxiv_title": "Auditing Observation-Quality Shortcuts in the Evaluation of Person-Centered Motion for Video Anomaly Detection",
+    "arxiv_author_roster_hash": "9f22e5fc438703870c730a00ea984270e41c61d1f8be34f98aab772d41d9d791"
+  },
+  "e9a90cc3233ade4b9b9e3283": {
+    "arxiv_url": "https://arxiv.org/abs/2610.36203v1",
+    "arxiv_title": "UT-HMR: Uncertainty-Guided Temporal Modeling for Robust 3D Human Mesh Recovery",
+    "arxiv_author_roster_hash": "c20ca0d4d0944f264aba8ceb536716e8dc48b21f0f49d8afe8b30b090a81614b"
+  },
+  "e9cecb6f03257b48cd462b06": {
+    "arxiv_url": "https://arxiv.org/abs/2611.05004v2",
+    "arxiv_title": "ScoreDial: Precise Control of Visual Attributes in Image Generation via Regressor Guidance from Limited Human Ratings",
+    "arxiv_author_roster_hash": "65dfdd6910c2f3b567d045fa37a315f1a2897d4519c907d9121ff66a5e8e48a0"
+  },
+  "eac98811cebb392a66144cfe": {
+    "arxiv_url": "https://arxiv.org/abs/2609.20817v1",
+    "arxiv_title": "FAMOS: Feed-Forward 3D Articulation Modeling from Sparse Observations",
+    "arxiv_author_roster_hash": "6633efb235d8fa44ca36051a0882917b8acdc24096d384b44116f5210229da37"
+  },
+  "eacdb3469b6e1f4b46806120": {
+    "arxiv_url": "https://arxiv.org/abs/2412.16146v4",
+    "arxiv_title": "Mamba2D: A Natively Multi-Dimensional State-Space Model for Vision Tasks",
+    "arxiv_author_roster_hash": "2b32f550707e4c335740aca0932b8dcb04e19885634d22fc0849333afaec7cd2"
+  },
+  "eb5928d5306998828d00104c": {
+    "arxiv_url": "https://arxiv.org/abs/2610.36658v1",
+    "arxiv_title": "SAGE: Semantic-Augmented Geometric Experts for Point Cloud Registration",
+    "arxiv_author_roster_hash": "3d0faefd3e37732f84a60f04b60a4e41326c7a614d3d58f86e8f0380aa81b99b"
+  },
+  "eb60a4ac2ac89efd2ab2dd4c": {
+    "arxiv_url": "https://arxiv.org/abs/2611.19593v1",
+    "arxiv_title": "Learning Spatially Aware Audio-Visual Features from Videos with Mono Audio",
+    "arxiv_author_roster_hash": "766f4e94f2a270d8ddb010206a881af1de7c3f3fa7c321cd12a997ef7cb5f290"
+  },
+  "ec0d1dd08db9acaed6fa6562": {
+    "arxiv_url": "https://arxiv.org/abs/2511.11266v5",
+    "arxiv_title": "GraphPilot: Grounded Scene Graph Conditioning for Language-Based Autonomous Driving",
+    "arxiv_author_roster_hash": "4d1dc707ff215557cc554c3130140c874439cac8afbe349efe1437f118c50597"
+  },
+  "ecc9e117bba5eb409125b3aa": {
+    "arxiv_url": "https://arxiv.org/abs/2610.23589v1",
+    "arxiv_title": "SemPurify: Semantics-Aware Data Purification for Black-box Backdoor Defense",
+    "arxiv_author_roster_hash": "83fd705186aa724fb0c0d5803abeee5f6baf13cb42d32f7ce14487a31cb3497a"
+  },
+  "ed57f46f1965c2d46a1c0149": {
+    "arxiv_url": "https://arxiv.org/abs/2606.30201v3",
+    "arxiv_title": "ShoViR: A Benchmark for Evaluating Vision Shortcut Learning in Radiology Report Generation",
+    "arxiv_author_roster_hash": "f935e422667f7189673e044d2392b8c0801f60ff89af56abd448319cfb860873"
+  },
+  "ee1cfa9d98487aaea75a316e": {
+    "arxiv_url": "https://arxiv.org/abs/2611.06000v1",
+    "arxiv_title": "Intra-Architecture Source Attribution for Stable Diffusion: A New Task with Benchmark Dataset and Baseline",
+    "arxiv_author_roster_hash": "d88e0d88d303ceb47c041e54ebaee7b9c2b13bd1c1bfecd3c092e24684c6e5fd"
+  },
+  "ee31169df0af8565d72ab4b2": {
+    "arxiv_url": "https://arxiv.org/abs/2608.07632v3",
+    "arxiv_title": "JUMP-lite: Compact, reproducible benchmarking of cell representations",
+    "arxiv_author_roster_hash": "4775695d7cb15a002301d22160e8697d2075380df9f4ed1c4d1e29b76c0bacea"
+  },
+  "eebb5c6b221139d5d67a55f2": {
+    "arxiv_url": "https://arxiv.org/abs/2608.11699v1",
+    "arxiv_title": "STAR: A Spatial-Topology Aware Routing Framework for Generalizable 3D Scene Understanding",
+    "arxiv_author_roster_hash": "b16ce1bd2e5418fb21a23a1f1970f48f22d9ee964f0934780bcb8d9b77cc5893"
+  },
+  "f0990bb0c4fb8812b54097d3": {
+    "arxiv_url": "https://arxiv.org/abs/2610.28941v2",
+    "arxiv_title": "MINER: Modeling Inter- and Intra-Person Variance for Reidentification",
+    "arxiv_author_roster_hash": "e55b3279261adaf7c72521098756e2837b868d8d929f7920bdfa6cb3a47a2d0b"
+  },
+  "f131566e79dcd7bdde35cf13": {
+    "arxiv_url": "https://arxiv.org/abs/2609.07346v1",
+    "arxiv_title": "From Explicit References to Scene Manifolds: Distributional Fidelity and Realism for Radiance Field Quality Assessment",
+    "arxiv_author_roster_hash": "cb2788a3f4d7c6d1ac1421e39d9d450f8c026f46fdf9063d8855ea99bde39709"
+  },
+  "f193a4c241838c90400ed723": {
+    "arxiv_url": "https://arxiv.org/abs/2607.00978v3",
+    "arxiv_title": "Depth-Only Open-Vocabulary 3D Semantic Segmentation For Privacy-Preserving Robotic Applications",
+    "arxiv_author_roster_hash": "63d514a76ef39e883b250aa845e9b11d2d46015cf57b5ad33b4d9c810735e61b"
+  },
+  "f22dce330c8b807005f31234": {
+    "arxiv_url": "https://arxiv.org/abs/2611.21816v1",
+    "arxiv_title": "Rethinking Perceptual Similarity for Remote Sensing: Multi-Layer Attention Scoring and Human Preference Benchmarking",
+    "arxiv_author_roster_hash": "5d6d6a16ee15ba1df4c452e197f1e53832f3316783e4bf5650b3d39f0f159faa"
+  },
+  "f24d404dc678234e52f6431c": {
+    "arxiv_url": "https://arxiv.org/abs/2508.10954v3",
+    "arxiv_title": "UniPrompt-CL: Efficient Single-Inference Continual Learning for Medical Image Classification",
+    "arxiv_author_roster_hash": "4f490fcf782a3bfaed1605a8eec6ea81d1c74523ceb8844fd9a6adef845640dc"
+  },
+  "f34f250dc9f16015fc017148": {
+    "arxiv_url": "https://arxiv.org/abs/2608.29705v1",
+    "arxiv_title": "A Calibration Audit of Confidence in Feed-Forward 3D Reconstruction",
+    "arxiv_author_roster_hash": "138f26572e0b410c68f19bc01e4bb5e5582c4e725af84cad96478950af3fff3f",
+    "arxiv_evidence": "与旧日程题名相同，作者稿包含旧日程的两位作者并增加两位署名。两版摘要均述及 7 个模型、13 个数据集及 2.4 倍偏差，开头有多处相同原句。链接指向题名相同且仍有 PDF 的 v1；旧日程署名及 WACV 状态不变。"
+  },
+  "f4197b6d1e838c485bcd1ea0": {
+    "arxiv_url": "https://arxiv.org/abs/2609.18465v2",
+    "arxiv_title": "GeoCond: A Conditioning-Aware Reliability Adapter for Feed-Forward 3D Reconstruction",
+    "arxiv_author_roster_hash": "53414349f183f0ebc469cb2eaefa37787e4fd9346446cd33117b8a9e007ae8b1"
+  },
+  "f4857d0d5f20f98856d56414": {
+    "arxiv_url": "https://arxiv.org/abs/2607.00201v1",
+    "arxiv_title": "Trust the Prior (or Not): Uncertainty-Aware Abdominal Aortic Aneurysm Segmentation",
+    "arxiv_author_roster_hash": "f8adb77730f54cb3d181ad93e6f1af08794570584167b8a3a00003d8f83480ed"
+  },
+  "f525a589d3a0f82b316d33d3": {
+    "arxiv_url": "https://arxiv.org/abs/2611.22355v1",
+    "arxiv_title": "SandBAR: A Band-Asymmetric Architecture for Underwater Image Restoration with Removable Frequency Scaffolding",
+    "arxiv_author_roster_hash": "d51dae0665ac57c265dce173a1e4ba0299850198133d53540e38a823bb989226"
+  },
+  "f58ce3c2138e29adf3ac151b": {
+    "arxiv_url": "https://arxiv.org/abs/2511.17344v4",
+    "arxiv_title": "Loomis Painter: Learning Painting Processes by Reversing Image-to-Video Generation",
+    "arxiv_author_roster_hash": "0df15a5e51efa3dd9d4fcd87c9d9c29702b8de9a697acbf6c1d693d4e6fcfcd8"
+  },
+  "f5a8b0a310dc17d4b2632386": {
+    "arxiv_url": "https://arxiv.org/abs/2611.14856v1",
+    "arxiv_title": "Honest Fusion Evaluation for Cross-Domain Deepfake Detection: Leakage Audits and Tail Robustness",
+    "arxiv_author_roster_hash": "266e79791df835df5bbf0d66ce50a2c0bf0ad853ef2d5c026d715ed5983a2c85"
+  },
+  "f5cb6fcb99430546f80c4000": {
+    "arxiv_url": "https://arxiv.org/abs/2610.10554v1",
+    "arxiv_title": "GaussianBench: Physics-Fidelity Evaluation for Gaussian Scene Representations",
+    "arxiv_author_roster_hash": "2ec49724f736d84e6d75ba875f9b33ac84ea5916315fb5adc925b5cf5a807fb1"
+  },
+  "f5e543dab59e908d6c1706b8": {
+    "arxiv_url": "https://arxiv.org/abs/2609.19463v1",
+    "arxiv_title": "ParticleSplat: Self-supervised Object-centric Latent Particle Splatting",
+    "arxiv_author_roster_hash": "3b1937fb119803955fd75ce7de84bfaafda88bb62c39ae8a1ab65202cf2505f5"
+  },
+  "f68e7b41042f41fa598f9634": {
+    "arxiv_url": "https://arxiv.org/abs/2611.23840v1",
+    "arxiv_title": "TOGBench: Benchmarking and Improving Tiny-Object Generation Fidelity in Aerial Imagery",
+    "arxiv_author_roster_hash": "b4e16e874bead3d3103d845a0a1bdc5e9a53c6e099b9ac8a3ebdff8a07fb908e"
+  },
+  "f69ff25e54490c36e328f8dc": {
+    "arxiv_url": "https://arxiv.org/abs/2611.06143v1",
+    "arxiv_title": "PTQ4SAM3: Semantics-Preserving Post-Training Quantization for Segment Anything Model 3",
+    "arxiv_author_roster_hash": "4b8ed5bd5eeed2f573091ca8677a69079a98e31955e5701a1b6215b7e914094a"
+  },
+  "f718a14d092cb599df012196": {
+    "arxiv_url": "https://arxiv.org/abs/2610.23262v1",
+    "arxiv_title": "Expand-and-Prune: Test-Time Candidate-Space Adaptation for End-to-End Autonomous Driving",
+    "arxiv_author_roster_hash": "2ca913f7909b3c3876a8ebc2c47026cf9f73c6b78e99a809e5e055143e493d65"
+  },
+  "f7324510b3de5bc730223c16": {
+    "arxiv_url": "https://arxiv.org/abs/2604.11496v2",
+    "arxiv_title": "Revisiting Compositionality in Dual-Encoder Vision-Language Models: The Role of Inference",
+    "arxiv_author_roster_hash": "bf31f2b3676daa6997a211eb64666dda27d43bdb940ee32040b7f03cfc2440cf"
+  },
+  "f7390ff684525f9bfc17a66b": {
+    "arxiv_url": "https://arxiv.org/abs/2603.22270v1",
+    "arxiv_title": "GenOpticalFlow: A Generative Approach to Unsupervised Optical Flow Learning",
+    "arxiv_author_roster_hash": "d5255b4d0bacc5b5d9791fc0fce8d2f957fdaccb008bab1a76b11a496fbc24cc"
+  },
+  "f766718f31e69e53a6e08738": {
+    "arxiv_url": "https://arxiv.org/abs/2610.33661v1",
+    "arxiv_title": "Tracking Is Not Sensing: Artifact-Aware Thermal Video Respiration Estimation in Head-Free Marmosets",
+    "arxiv_author_roster_hash": "d2a05710bbaacaa3c3e813e42b7023dedb89448c822134c86fa31f4ea4a349cf"
+  },
+  "f7eb0e26c710d42582eb107e": {
+    "arxiv_url": "https://arxiv.org/abs/2606.31679v3",
+    "arxiv_title": "Practical High-Fidelity Novel-View Synthesis of Mounted Lepidoptera",
+    "arxiv_author_roster_hash": "ee9a70eedd9ab45e419f2536a09ccaf386997688bf632b2c58d9eb421a054963"
+  },
+  "fa285aff5380e19ecaf53dd3": {
+    "arxiv_url": "https://arxiv.org/abs/2606.28780v2",
+    "arxiv_title": "Multimodal Graph RAG for Long-range Visually Rich Document Understanding",
+    "arxiv_author_roster_hash": "1a7b4c6de8b75d45eac3f2a8895e118fd747d867059f41bc524aa859026d2ed2"
+  },
+  "fa948d8945470fa2a4a5351b": {
+    "arxiv_url": "https://arxiv.org/abs/2601.15549v2",
+    "arxiv_title": "VIOLA: Towards Video In-Context Learning with Minimal Annotations",
+    "arxiv_author_roster_hash": "31afdcad9d2270e7a41a3629179896400173113d8291c30aef3074f0a1de22f2"
+  },
+  "fb32609c61023780727ff640": {
+    "arxiv_url": "https://arxiv.org/abs/2611.01962v1",
+    "arxiv_title": "Object-Only Is Not Context-Free: A Counterfactual Diagnostic for Context Removal in Object Retrieval",
+    "arxiv_author_roster_hash": "6f03fab2e37b47705ef47e004cbbddd2d4d19043b5b6f43de38d11744e670975"
+  },
+  "fb4bf7b59dee7a4e09bc7c5d": {
+    "arxiv_url": "https://arxiv.org/abs/2508.03144v2",
+    "arxiv_title": "LORE: Latent Optimization for Precise Semantic Control in Rectified Flow-based Image Editing",
+    "arxiv_author_roster_hash": "c4ddee01d51a45ee620006383083be12bf66c9f8a8791c8b6420c67de7378480"
+  },
+  "fc4566ef214151df91dc5dc5": {
+    "arxiv_url": "https://arxiv.org/abs/2611.07049v1",
+    "arxiv_title": "Gaussians Can Subtract: Neural Dissolve Fields for Hybrid Scene Rendering",
+    "arxiv_author_roster_hash": "bdad636334097693de5dc3ff0ca7f04f47979fc464897661e4239e5a248f0669"
+  },
+  "fca85f30e9d41a3639cf9d94": {
+    "arxiv_url": "https://arxiv.org/abs/2607.12304v3",
+    "arxiv_title": "What Does a Temporal Benchmark Score Measure? Decomposing Channel Use in Video VLM Evaluation",
+    "arxiv_author_roster_hash": "1e99b620220ee46d8cd72e5338c9690e37307f6705b42f5af48e30204e0d856c"
+  },
+  "fd6d68539675090273b81fb7": {
+    "arxiv_url": "https://arxiv.org/abs/2610.38259v1",
+    "arxiv_title": "ETA-Motion: Efficient Topology-Agnostic Motion Diffusion via Sparse Joint Learning",
+    "arxiv_author_roster_hash": "45a88e9f9dc7a34b58edee351a27d22a6b82fb229d09f319dee6820cd7631fc4"
+  },
+  "fdc59e84e37912deb2144d70": {
+    "arxiv_url": "https://arxiv.org/abs/2610.26255v2",
+    "arxiv_title": "XGLASS: X-Ray, Gaze and Language Assisted Slice Sequencing for CT Volumes",
+    "arxiv_author_roster_hash": "47c0b365d8da0afaab615054fd820b36d2cb774568f49f511dd886bb9378bd12"
+  },
+  "fdcc831755cd7b28e57afe3c": {
+    "arxiv_url": "https://arxiv.org/abs/2609.07369v2",
+    "arxiv_title": "DF26: We Cannot Tell Fake From Real Anymore",
+    "arxiv_author_roster_hash": "c02b1527619f48824e634fb3f5ebb5cc81c713d2bba02baa2cfb756fd932656c"
+  },
+  "fe1bba3ae65be257bfbc0832": {
+    "arxiv_url": "https://arxiv.org/abs/2608.28718v1",
+    "arxiv_title": "RoboPhys-3D: A Comprehensive Embodied World Model Evaluation via 3D Reconstruction",
+    "arxiv_author_roster_hash": "08b6de2cc7b5b5438d71b981e8cc60d602b74143f885a98258b6faa97cd1de0d"
+  },
+  "ff3a02e27481b74c1dba8e8e": {
+    "arxiv_url": "https://arxiv.org/abs/2609.24691v1",
+    "arxiv_title": "What Makes a Good Medical Image Tokenizer? Rethinking Reconstruction and Generation in Medical Image Tokenization",
+    "arxiv_author_roster_hash": "38b7cc6a50540efa8cb48108a364d258979ed43cf565c754c78dcb09f2cb4afa"
+  },
+  "ff8bcca53322b0506c078c91": {
+    "arxiv_url": "https://arxiv.org/abs/2604.10675v2",
+    "arxiv_title": "HiddenObjects: Scalable Spatial Prior Extraction for Object Placement from Diffusion Models",
+    "arxiv_author_roster_hash": "bf62b101d8cc6a773fcc68d60eaa65f33f71e0252ed9d2ad221ce94b0545ce85"
+  }
+}

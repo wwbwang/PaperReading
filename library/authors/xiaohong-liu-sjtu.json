@@ -1,0 +1,386 @@
+{
+  "retrieved_at": "2026-11-29T06:28:24.766734+00:00",
+  "sources": [
+    {
+      "url": "https://www.cs.sjtu.edu.cn/en/jiaoshiml/liuxiaohong.html",
+      "retrieved_at": "2026-11-29T06:28:24.766734+00:00"
+    },
+    {
+      "url": "https://jhc.sjtu.edu.cn/~xiaohongliu/publications/",
+      "retrieved_at": "2026-11-29T06:28:24.766734+00:00",
+      "sha256": "d756a9f13da65a806bdc07bcd6f3e375e4913a57c02e5cbb3fe66bf4ad3cd519"
+    },
+    {
+      "url": "https://openaccess.thecvf.com/CVPR2025?day=all",
+      "retrieved_at": "2026-11-29T06:28:24.766734+00:00",
+      "sha256": "2f08dc191b870530993ba6a5a79e8c8ae812f158b6a30b21a96f3b190af96bfa"
+    },
+    {
+      "url": "https://openaccess.thecvf.com/CVPR2026?day=all",
+      "retrieved_at": "2026-11-29T06:28:24.766734+00:00",
+      "sha256": "8af49e25ae802a5150596890723adbca037730365503682aa4cb1b3735ab6c74"
+    },
+    {
+      "url": "https://openaccess.thecvf.com/ICCV2025?day=all",
+      "retrieved_at": "2026-11-29T06:28:24.766734+00:00",
+      "sha256": "e684fe760c417a35c2f1e9a5acb3015a192fce10e566086e2d4bf7f78cbb97fe"
+    },
+    {
+      "url": "https://openaccess.thecvf.com/CVPR2025_workshops/NTIRE",
+      "retrieved_at": "2026-11-29T06:28:24.766734+00:00",
+      "sha256": "10ea60a5947b990624c9d790b91c26974fae51089bb9c90849cba219ea45a29f"
+    },
+    {
+      "url": "https://openaccess.thecvf.com/CVPR2026_workshops/NTIRE",
+      "retrieved_at": "2026-11-29T06:28:24.766734+00:00",
+      "sha256": "b3d937f2d917e9f06f6d6e27aedc953ef7c0dcb70b36bffe1f57f8c260e4613d"
+    }
+  ],
+  "publications": [
+    {
+      "title": "Q-REAL: Towards Naturalness and Distortion Evaluation for AI-Generated Content",
+      "venue": "European Conference on Computer Vision 2026",
+      "url": "https://jhc.sjtu.edu.cn/~xiaohongliu/papers/2026Q-REAL.pdf"
+    },
+    {
+      "title": "MedQ-Deg: A Multidimensional Benchmark for Evaluating MLLMs Across Medical Image Quality Degradations",
+      "venue": "European Conference on Computer Vision 2026",
+      "url": "https://jhc.sjtu.edu.cn/~xiaohongliu/papers/2026MedQ-Deg.pdf"
+    },
+    {
+      "title": "A 2 -Edit: Precise Reference-Guided Image Editing of Arbitrary Objects and Ambiguous Masks",
+      "venue": "European Conference on Computer Vision 2026",
+      "url": "https://jhc.sjtu.edu.cn/~xiaohongliu/papers/2026A2-Edit.pdf"
+    },
+    {
+      "title": "FUMO: Prior-Modulated Diffusion for Single Image Reflection Removal",
+      "venue": "European Conference on Computer Vision 2026",
+      "url": "https://jhc.sjtu.edu.cn/~xiaohongliu/papers/2026FUMO.pdf"
+    },
+    {
+      "title": "From Open Loop to Closed Loop: A Test-Time Iterative Optimization Framework for Reference-Consistent Image Generation",
+      "venue": "European Conference on Computer Vision 2026",
+      "url": "https://jhc.sjtu.edu.cn/~xiaohongliu/papers/2026Closed-Loop.pdf"
+    },
+    {
+      "title": "Hermes: An Evidence-Driven Agentic Framework for Trustworthy and Explainable AI-Generated Video Detection",
+      "venue": "International Conference on Machine Learning 2026",
+      "url": "https://jhc.sjtu.edu.cn/~xiaohongliu/papers/2026Hermes.pdf"
+    },
+    {
+      "title": "PRISM: Efficient Test-Time Scaling via Hierarchical Search and Self-Verification for Discrete Diffusion Language Models",
+      "venue": "International Conference on Machine Learning 2026",
+      "url": "https://jhc.sjtu.edu.cn/~xiaohongliu/papers/2026PRISM.pdf"
+    },
+    {
+      "title": "Light Up Your Face: A Physically Consistent Dataset and Diffusion Model for Face Fill-Light Enhancement",
+      "venue": "International Conference on Machine Learning 2026",
+      "url": "https://jhc.sjtu.edu.cn/~xiaohongliu/papers/2026LightYourFace.pdf"
+    },
+    {
+      "title": "LayerT2V: A Unified Multi-Layer Video Generation Framework",
+      "venue": "International Conference on Machine Learning 2026",
+      "url": "https://jhc.sjtu.edu.cn/~xiaohongliu/papers/2026LayerT2V.pdf"
+    },
+    {
+      "title": "MICE-Bench: A Challenging and Comprehensive Benchmark for Multi-Reference Image Creation and Editing",
+      "venue": "International Conference on Machine Learning 2026",
+      "url": "https://jhc.sjtu.edu.cn/~xiaohongliu/papers/2026MICE-Bench.pdf"
+    },
+    {
+      "title": "Subjective and Objective QoE Assessment for Real-Time Streaming Interactive Digital Human",
+      "venue": "ACM Transactions on Multimedia Computing, Communications and Applications 2026",
+      "url": "https://jhc.sjtu.edu.cn/~xiaohongliu/papers/2026RDHQA.pdf"
+    },
+    {
+      "title": "Scribble-Supervised Multi-Organ Segmentation via Epistemic-Driven Hardness-Adaptive Focusing",
+      "venue": "IEEE Transactions on Medical Imaging 2026",
+      "url": "https://jhc.sjtu.edu.cn/~xiaohongliu/papers/2026EDHAF.pdf"
+    },
+    {
+      "title": "Variational Bayesian Personalized Ranking",
+      "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence 2026",
+      "url": "https://jhc.sjtu.edu.cn/~xiaohongliu/papers/2026VarBPR.pdf"
+    },
+    {
+      "title": "Light-VQA+: A Video Quality Assessment Model for Exposure Correction with Vision-Language Guidance",
+      "venue": "International Journal of Computer Vision 2026",
+      "url": "https://jhc.sjtu.edu.cn/~xiaohongliu/papers/2026Light-VQA-plus.pdf"
+    },
+    {
+      "title": "Lumina-mGPT: Flexible Photorealistic Autoregressive Text-to-Image Generation",
+      "venue": "International Journal of Computer Vision 2026",
+      "url": "https://jhc.sjtu.edu.cn/~xiaohongliu/papers/2026Lumina-mGPT.pdf"
+    },
+    {
+      "title": "Perceptual Quality Assessment for Stylized Talking Heads",
+      "venue": "IEEE International Conference on Acoustics, Speech and Signal Processing 2026",
+      "url": "https://jhc.sjtu.edu.cn/~xiaohongliu/papers/2026STHQA.pdf"
+    },
+    {
+      "title": "FlowDirector: Training-Free Flow Steering for Precise Text-to-Video Editing",
+      "venue": "CVPR 2026",
+      "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Li_FlowDirector_Training-Free_Flow_Steering_for_Precise_Text-to-Video_Editing_CVPR_2026_paper.html"
+    },
+    {
+      "title": "dMLLM-TTS: Self-Verified and Efficient Test-Time Scaling for Diffusion Multi-Modal Large Language Models",
+      "venue": "CVPR 2026",
+      "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Xin_dMLLM-TTS_Self-Verified_and_Efficient_Test-Time_Scaling_for_Diffusion_Multi-Modal_Large_CVPR_2026_paper.html"
+    },
+    {
+      "title": "Bi-directional Autoregressive Diffusion for Large Complex Motion Interpolation",
+      "venue": "CVPR 2026",
+      "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Ma_Bi-directional_Autoregressive_Diffusion_for_Large_Complex_Motion_Interpolation_CVPR_2026_paper.html"
+    },
+    {
+      "title": "Matching Every Pair to Track Every Point: PairFormer for All-Pairs Tracking and Video Trajectory Fields",
+      "venue": "CVPR 2026",
+      "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Wu_Matching_Every_Pair_to_Track_Every_Point_PairFormer_for_All-Pairs_CVPR_2026_paper.html"
+    },
+    {
+      "title": "Seele: A Unified Acceleration Framework for Real-Time Gaussian Splatting on Mobile Devices",
+      "venue": "CVPR 2026",
+      "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Zhu_Seele_A_Unified_Acceleration_Framework_for_Real-Time_Gaussian_Splatting_on_CVPR_2026_paper.html"
+    },
+    {
+      "title": "Evaluating and Easing Hallucinations for GUI Grounding",
+      "venue": "IEEE/CVF Conference on Computer Vision and Pattern Recognition 2026",
+      "url": "https://jhc.sjtu.edu.cn/~xiaohongliu/papers/2026GUI-HalluBench.pdf"
+    },
+    {
+      "title": "Grounding-IQA: Grounding Multimodal Language Model for Image Quality Assessment",
+      "venue": "International Conference on Learning Representations 2026",
+      "url": "https://jhc.sjtu.edu.cn/~xiaohongliu/papers/2026GroundingIQA.pdf"
+    },
+    {
+      "title": "Realtime Video Frame Interpolation using One-Step Diffusion Sampling",
+      "venue": "International Conference on Learning Representations 2026",
+      "url": "https://jhc.sjtu.edu.cn/~xiaohongliu/papers/2026realtime.pdf"
+    },
+    {
+      "title": "Image Quality Assessment for Embodied AI",
+      "venue": "International Conference on Learning Representations 2026",
+      "url": "https://jhc.sjtu.edu.cn/~xiaohongliu/papers/2026IQAemboy.pdf"
+    },
+    {
+      "title": "Audio-Assisted Face Video Restoration with Temporal and Identity Complementary Learning",
+      "venue": "AAAI Conference on Artificial Intelligence 2026",
+      "url": "https://jhc.sjtu.edu.cn/~xiaohongliu/papers/2026Audio-Assisted.pdf"
+    },
+    {
+      "title": "GeoX-Bench: Benchmarking Cross-View Geo-Localization and Pose Estimation Capabilities of Large Multimodal Models",
+      "venue": "AAAI Conference on Artificial Intelligence 2026",
+      "url": "https://jhc.sjtu.edu.cn/~xiaohongliu/papers/2026geox.pdf"
+    },
+    {
+      "title": "HiFi-Mesh: High-Fidelity Efficient 3D Mesh Generation via Compact Autoregressive Dependence",
+      "venue": "AAAI Conference on Artificial Intelligence 2026",
+      "url": "https://jhc.sjtu.edu.cn/~xiaohongliu/papers/2026Hifi-mesh.pdf"
+    },
+    {
+      "title": "Scaling-up Perceptual Video Quality Assessment",
+      "venue": "AAAI Conference on Artificial Intelligence 2026",
+      "url": "https://jhc.sjtu.edu.cn/~xiaohongliu/papers/2026scaleassessment.pdf"
+    },
+    {
+      "title": "VQA 2 : Visual Question Answering for Video Quality Assessment",
+      "venue": "ACM International Conference on Multimedia 2025",
+      "url": "https://jhc.sjtu.edu.cn/~xiaohongliu/papers/2025VQA2.pdf"
+    },
+    {
+      "title": "Evaluating Perceptual Color Preferences in Smartphone Photography: Dataset and Challenges",
+      "venue": "ACM International Conference on Multimedia 2025",
+      "url": "https://jhc.sjtu.edu.cn/~xiaohongliu/papers/2025Smartphone.pdf"
+    },
+    {
+      "title": "Omni 2 : Unifying Omnidirectional Image Generation and Editing in an OmniModel",
+      "venue": "ACM International Conference on Multimedia 2025",
+      "url": "https://jhc.sjtu.edu.cn/~xiaohongliu/papers/2025Omni.pdf"
+    },
+    {
+      "title": "AU-IQA: A Benchmark Dataset for Perceptual Quality Assessment of AI-Enhanced User-Generated Content",
+      "venue": "ACM International Conference on Multimedia 2025",
+      "url": "https://jhc.sjtu.edu.cn/~xiaohongliu/papers/2025AUIQA.pdf"
+    },
+    {
+      "title": "Towards a New Paradigm of Visual Signal Compression",
+      "venue": "ACM International Conference on Multimedia 2025",
+      "url": "https://jhc.sjtu.edu.cn/~xiaohongliu/papers/2025CMCBench.pdf"
+    },
+    {
+      "title": "RoboFactory: Exploring Embodied Agent Collaboration with Compositional Constraints",
+      "venue": "ICCV 2025",
+      "url": "https://openaccess.thecvf.com/content/ICCV2025/html/Qin_RoboFactory_Exploring_Embodied_Agent_Collaboration_with_Compositional_Constraints_ICCV_2025_paper.html"
+    },
+    {
+      "title": "Information Density Principle for MLLM Benchmarks",
+      "venue": "ICCV 2025",
+      "url": "https://openaccess.thecvf.com/content/ICCV2025/html/Li_Information_Density_Principle_for_MLLM_Benchmarks_ICCV_2025_paper.html"
+    },
+    {
+      "title": "Learning to See in the Extremely Dark",
+      "venue": "ICCV 2025",
+      "url": "https://openaccess.thecvf.com/content/ICCV2025/html/Jiang_Learning_to_See_in_the_Extremely_Dark_ICCV_2025_paper.html"
+    },
+    {
+      "title": "Lumina-Image 2.0: A Unified and Efficient Image Generative Framework",
+      "venue": "ICCV 2025",
+      "url": "https://openaccess.thecvf.com/content/ICCV2025/html/Qin_Lumina-Image_2.0_A_Unified_and_Efficient_Image_Generative_Framework_ICCV_2025_paper.html"
+    },
+    {
+      "title": "TR-PTS: Task-Relevant Parameter and Token Selection for Efficient Tuning",
+      "venue": "ICCV 2025",
+      "url": "https://openaccess.thecvf.com/content/ICCV2025/html/Luo_TR-PTS_Task-Relevant_Parameter_and_Token_Selection_for_Efficient_Tuning_ICCV_2025_paper.html"
+    },
+    {
+      "title": "Who is a Better Talker: Subjective and Objective Quality Assessment for AI-Generated Talking Heads",
+      "venue": "ICCV 2025",
+      "url": "https://openaccess.thecvf.com/content/ICCV2025/html/Zhou_Who_is_a_Better_Talker_Subjective_and_Objective_Quality_Assessment_ICCV_2025_paper.html"
+    },
+    {
+      "title": "Advancing Zero-Shot Digital Human Quality Assessment through Text-Prompted Evaluation",
+      "venue": "IEEE Transactions on Image Processing 2025",
+      "url": "https://jhc.sjtu.edu.cn/~xiaohongliu/papers/2025humaniqa.pdf"
+    },
+    {
+      "title": "Who is a Better Imitator: Subjective and Objective Quality Assessment of Animated Humans",
+      "venue": "IEEE Transactions on Circuits and Systems for Video Technology 2025",
+      "url": "https://jhc.sjtu.edu.cn/~xiaohongliu/papers/2025imitator.pdf"
+    },
+    {
+      "title": "Multi-Dimensional Quality Assessment for Text-to-3D Assets: Dataset and Model",
+      "venue": "IEEE Transactions on Multimedia 2025",
+      "url": "https://jhc.sjtu.edu.cn/~xiaohongliu/papers/2025MDIQA.pdf"
+    },
+    {
+      "title": "CAP: An Advanced No-Reference Quality Assessment Method for AI-Generated 3D Meshes",
+      "venue": "IEEE International Conference on Multimedia and Expo 2025",
+      "url": "https://jhc.sjtu.edu.cn/~xiaohongliu/papers/2025CAP.pdf"
+    },
+    {
+      "title": "VIP-PCQA: A Multi-Modal Framework for No-reference Point Cloud Quality Assessment",
+      "venue": "IEEE International Conference on Multimedia and Expo 2025",
+      "url": "https://jhc.sjtu.edu.cn/~xiaohongliu/papers/2025VIPPCQA.pdf"
+    },
+    {
+      "title": "SI23DCQA: Perceptual Quality Assessment of Single Image-to-3D Content",
+      "venue": "IEEE International Conference on Multimedia and Expo 2025",
+      "url": "https://jhc.sjtu.edu.cn/~xiaohongliu/papers/2025SI23DCQA.pdf"
+    },
+    {
+      "title": "IllusionBench: A Large-scale and Comprehensive Benchmark for Visual Illusion Understanding in Vision-Language Models",
+      "venue": "IEEE International Conference on Multimedia and Expo 2025",
+      "url": "https://jhc.sjtu.edu.cn/~xiaohongliu/papers/2025IllusionBench.pdf"
+    },
+    {
+      "title": "R-Bench: Are your Large Multimodal Model Robust to Real-world Corruptions?",
+      "venue": "IEEE Journal of Selected Topics in Signal Processing 2025",
+      "url": "https://jhc.sjtu.edu.cn/~xiaohongliu/papers/2025R_Bench.pdf"
+    },
+    {
+      "title": "Q-Eval-100K: Evaluating Visual Quality and Alignment Level for Text-to-Vision Content",
+      "venue": "CVPR 2025",
+      "url": "https://openaccess.thecvf.com/content/CVPR2025/html/Zhang_Q-Eval-100K_Evaluating_Visual_Quality_and_Alignment_Level_for_Text-to-Vision_Content_CVPR_2025_paper.html"
+    },
+    {
+      "title": "Rethinking Vision-Language Model in Face Forensics: Multi-Modal Interpretable Forged Face Detector",
+      "venue": "CVPR 2025",
+      "url": "https://openaccess.thecvf.com/content/CVPR2025/html/Guo_Rethinking_Vision-Language_Model_in_Face_Forensics_Multi-Modal_Interpretable_Forged_Face_CVPR_2025_paper.html"
+    },
+    {
+      "title": "Samba: A Unified Mamba-based Framework for General Salient Object Detection",
+      "venue": "CVPR 2025",
+      "url": "https://openaccess.thecvf.com/content/CVPR2025/html/He_Samba_A_Unified_Mamba-based_Framework_for_General_Salient_Object_Detection_CVPR_2025_paper.html"
+    },
+    {
+      "title": "Image Quality Assessment: From Human to Machine Preference",
+      "venue": "CVPR 2025",
+      "url": "https://openaccess.thecvf.com/content/CVPR2025/html/Li_Image_Quality_Assessment_From_Human_to_Machine_Preference_CVPR_2025_paper.html"
+    },
+    {
+      "title": "Learning Hazing to Dehazing: Towards Realistic Haze Generation for Real-World Image Dehazing",
+      "venue": "CVPR 2025",
+      "url": "https://openaccess.thecvf.com/content/CVPR2025/html/Wang_Learning_Hazing_to_Dehazing_Towards_Realistic_Haze_Generation_for_Real-World_CVPR_2025_paper.html"
+    },
+    {
+      "title": "UniSTD: Towards Unified Spatio-Temporal Prediction across Diverse Disciplines",
+      "venue": "IEEE/CVF Conference on Computer Vision and Pattern Recognition 2025",
+      "url": "https://jhc.sjtu.edu.cn/~xiaohongliu/papers/2025UniSTD.pdf"
+    },
+    {
+      "title": "MoEdit: On Learning Quantity Perception for Multi-object Image Editing",
+      "venue": "CVPR 2025",
+      "url": "https://openaccess.thecvf.com/content/CVPR2025/html/Li_MoEdit_On_Learning_Quantity_Perception_for_Multi-object_Image_Editing_CVPR_2025_paper.html"
+    },
+    {
+      "title": "Q-Bench-Video: Benchmark the Video Quality Understanding of LMMs",
+      "venue": "CVPR 2025",
+      "url": "https://openaccess.thecvf.com/content/CVPR2025/html/Zhang_Q-Bench-Video_Benchmark_the_Video_Quality_Understanding_of_LMMs_CVPR_2025_paper.html"
+    },
+    {
+      "title": "Full-Reference and No-Reference Quality Assessment for Video Frame Interpolation",
+      "venue": "IEEE Transactions on Circuits and Systems for Video Technology 2025",
+      "url": "https://jhc.sjtu.edu.cn/~xiaohongliu/papers/2025full_reference.pdf"
+    },
+    {
+      "title": "A-Bench: Are LMMs Masters at Evaluating AI-Generated Images?",
+      "venue": "International Conference on Learning Representations 2025",
+      "url": "https://jhc.sjtu.edu.cn/~xiaohongliu/papers/2025ICLR_ABench.pdf"
+    },
+    {
+      "title": "Low-Light Image Enhancement via Generative Perceptual Priors",
+      "venue": "AAAI Conference on Artificial Intelligence 2025",
+      "url": "https://jhc.sjtu.edu.cn/~xiaohongliu/papers/2025AAAI_Lowlight.pdf"
+    },
+    {
+      "title": "Contrastive Learning via Randomly Generated Deep Supervision",
+      "venue": "International Conference on Acoustics, Speech and Signal Processing 2025",
+      "url": "https://jhc.sjtu.edu.cn/~xiaohongliu/papers/2024ICASSP_Con.pdf"
+    },
+    {
+      "title": "3DGCQA: A Quality Assessment Database for 3D AI-Generated Contents",
+      "venue": "International Conference on Acoustics, Speech and Signal Processing 2025",
+      "url": "https://jhc.sjtu.edu.cn/~xiaohongliu/papers/2024ICASSP_3D.pdf"
+    },
+    {
+      "title": "HazeCLIP: Towards Language Guided Real-World Image Dehazing",
+      "venue": "International Conference on Acoustics, Speech and Signal Processing 2025",
+      "url": "https://jhc.sjtu.edu.cn/~xiaohongliu/papers/2024ICASSP_HazeCLIP.pdf"
+    },
+    {
+      "title": "Explore the Hallucination on Low-level Perception for MLLMs",
+      "venue": "International Conference on Acoustics, Speech and Signal Processing 2025",
+      "url": "https://jhc.sjtu.edu.cn/~xiaohongliu/papers/2024ICASSP_MLLM.pdf"
+    },
+    {
+      "title": "UniSTD: Towards Unified Spatio-Temporal Learning across Diverse Disciplines",
+      "venue": "CVPR 2025",
+      "url": "https://openaccess.thecvf.com/content/CVPR2025/html/Tang_UniSTD_Towards_Unified_Spatio-Temporal_Learning_across_Diverse_Disciplines_CVPR_2025_paper.html"
+    },
+    {
+      "title": "Exposing and Evaluating Hallucinations for GUI Grounding",
+      "venue": "CVPR 2026",
+      "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_Exposing_and_Evaluating_Hallucinations_for_GUI_Grounding_CVPR_2026_paper.html"
+    },
+    {
+      "title": "NTIRE 2025 challenge on Text to Image Generation Model Quality Assessment",
+      "venue": "NTIRE 2025",
+      "url": "https://openaccess.thecvf.com/content/CVPR2025W/NTIRE/html/Han_NTIRE_2025_challenge_on_Text_to_Image_Generation_Model_Quality_CVPRW_2025_paper.html"
+    },
+    {
+      "title": "Leveraging Multimodal Large Language Models for Joint Discrete and Continuous Evaluation in Text-to-Image Alignment",
+      "venue": "NTIRE 2025",
+      "url": "https://openaccess.thecvf.com/content/CVPR2025W/NTIRE/html/Zhang_Leveraging_Multimodal_Large_Language_Models_for_Joint_Discrete_and_Continuous_CVPRW_2025_paper.html"
+    },
+    {
+      "title": "NTIRE 2025 XGC Quality Assessment Challenge: Methods and Results",
+      "venue": "NTIRE 2025",
+      "url": "https://openaccess.thecvf.com/content/CVPR2025W/NTIRE/html/Liu_NTIRE_2025_XGC_Quality_Assessment_Challenge_Methods_and_Results_CVPRW_2025_paper.html"
+    },
+    {
+      "title": "NTIRE 2026 X-AIGC Quality Assessment Challenge: Methods and Results",
+      "venue": "NTIRE 2026",
+      "url": "https://openaccess.thecvf.com/content/CVPR2026W/NTIRE/html/Liu_NTIRE_2026_X-AIGC_Quality_Assessment_Challenge_Methods_and_Results_CVPRW_2026_paper.html"
+    }
+  ]
+}

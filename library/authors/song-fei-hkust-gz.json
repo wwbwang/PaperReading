@@ -1,0 +1,64 @@
+{
+  "retrieved_at": "2026-11-24T11:37:50.376515+00:00",
+  "sources": [
+    {
+      "url": "https://sites.google.com/site/indexlzhu/publication-list",
+      "retrieved_at": "2026-11-24T11:33:58.236664+00:00",
+      "sha256": "224509c7af1e752d6cb826c07168e5a5a529ba5a85eb243db8b5398a4fa14081",
+      "bytes": 523843
+    },
+    {
+      "url": "https://owen718.github.io/pubs/",
+      "retrieved_at": "2026-11-24T11:33:55.517325+00:00",
+      "sha256": "5114dec15fe8ec3e72a4e3da746d336fc7848f0afc4998bb9da8409eae0e4df5",
+      "bytes": 20768
+    }
+  ],
+  "publications": [
+    {
+      "title": "LucidNFT: A Consistency-Aware Reward Model and Multi-Reward Reinforcement Learning for Real-World Super-Resolution",
+      "venue": "To appear in NeurIPS, 2026.",
+      "url": "https://sites.google.com/site/indexlzhu/publication-list"
+    },
+    {
+      "title": "MoSE: Mixture-of-Scale-Experts for Medical Image Restoration",
+      "venue": "In MICCAI, pp. 306-316, 2026.",
+      "url": "https://sites.google.com/site/indexlzhu/publication-list"
+    },
+    {
+      "title": "S2DLight: Single Step Diffusion Network via Degradation-Aware Adaptation for Surgical Endoscopic Image Low-Light Enhancement",
+      "venue": "In MICCAI, pp. 444-454, 2026.",
+      "url": "https://sites.google.com/site/indexlzhu/publication-list"
+    },
+    {
+      "title": "UltraFlux: Data-Model Co-Design for High-quality Native 4K Text-to-Image Generation across Diverse Aspect Ratios",
+      "venue": "In CVPR, pp. 22070-22079, 2026. (Highlight)",
+      "url": "https://sites.google.com/site/indexlzhu/publication-list"
+    },
+    {
+      "title": "LucidFlux: Caption-Free Universal Image Restoration via a Large-Scale Diffusion Transformer",
+      "venue": "In ICLR, 2026.",
+      "url": "https://sites.google.com/site/indexlzhu/publication-list"
+    },
+    {
+      "title": "PosterCraft:Rethinking High-Quality Aesthetic Poster Generation in a Unified Framework",
+      "venue": "In ICLR, 2026.",
+      "url": "https://sites.google.com/site/indexlzhu/publication-list"
+    },
+    {
+      "title": "S2DRain: Single-Step Diffusion Network via Degradation-Aware Adaptation for Image Deraining",
+      "venue": "To appear in ACM TOMM, 2026.",
+      "url": "https://sites.google.com/site/indexlzhu/publication-list"
+    },
+    {
+      "title": "GenHaze: Pioneering Controllable One-Step Realistic Haze Generation for Real-World Dehazing",
+      "venue": "In IEEE/CVF ICCV, pp. 9194-9205, 2025.",
+      "url": "https://sites.google.com/site/indexlzhu/publication-list"
+    },
+    {
+      "title": "SnowMaster: Comprehensive Real-world Image Desnowing via MLLM with Multi-Model Feedback Optimization",
+      "venue": "In IEEE/CVF CVPR, pp. 4302-4312, 2025.",
+      "url": "https://sites.google.com/site/indexlzhu/publication-list"
+    }
+  ]
+}

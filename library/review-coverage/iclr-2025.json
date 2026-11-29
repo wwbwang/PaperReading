@@ -1,0 +1,14 @@
+{
+  "venue": "iclr",
+  "year": 2025,
+  "source": "OpenReview public notes via third-party archive",
+  "archive_url": "https://github.com/qhjqhj00/iclr-openreview-reviews/releases/tag/v1.0",
+  "archive_sha256": "350071daf25ebf1aef854ee1d5dc3a81834e1c468917c82a4f78af5548de34fc",
+  "archive_date": "2026-05-08",
+  "snapshot_papers": 11672,
+  "covered_papers": 11672,
+  "papers_with_text": 11520,
+  "papers_without_public_text_in_archive": 152,
+  "outside_archive": 0,
+  "public_reviews_with_text": 46748
+}

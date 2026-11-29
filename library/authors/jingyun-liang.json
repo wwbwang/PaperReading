@@ -1,0 +1,50 @@
+{
+  "retrieved_at": "2026-11-29T06:28:24.766734+00:00",
+  "sources": [
+    {
+      "url": "https://jingyunliang.github.io/",
+      "retrieved_at": "2026-11-29T06:28:24.766734+00:00"
+    },
+    {
+      "url": "https://jingyunliang.github.io/",
+      "retrieved_at": "2026-11-29T06:28:24.766734+00:00",
+      "sha256": "85bdd047d95d13f82d15eb856a585a63f5417f21c727ac3a5c5c9b79a264ba2a"
+    },
+    {
+      "url": "https://openaccess.thecvf.com/ICCV2025?day=all",
+      "retrieved_at": "2026-11-29T06:28:24.766734+00:00",
+      "sha256": "e684fe760c417a35c2f1e9a5acb3015a192fce10e566086e2d4bf7f78cbb97fe"
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40030478/",
+      "retrieved_at": "2026-11-29T06:28:24.766734+00:00"
+    }
+  ],
+  "publications": [
+    {
+      "title": "RealisMotion: Decomposed Human Motion Control and Video Generation in the World Space",
+      "venue": "ICML 2026",
+      "url": "https://jingyunliang.github.io/RealisMotion/"
+    },
+    {
+      "title": "Lumos-1: On Autoregressive Video Generation with Discrete Diffusion from a Unified Model Perspective",
+      "venue": "ICLR 2026",
+      "url": "https://github.com/alibaba-damo-academy/Lumos"
+    },
+    {
+      "title": "Uni3C: Unifying Precisely 3D-Enhanced Camera and Human Motion Controls for Video Generation",
+      "venue": "SIGGRAPH Asia 2025",
+      "url": "https://alibaba-damo-academy.github.io/Uni3C/"
+    },
+    {
+      "title": "Low-Light Image Enhancement Using Event-Based Illumination Estimation",
+      "venue": "ICCV 2025",
+      "url": "https://openaccess.thecvf.com/content/ICCV2025/html/Sun_Low-Light_Image_Enhancement_Using_Event-Based_Illumination_Estimation_ICCV_2025_paper.html"
+    },
+    {
+      "title": "A Unified Framework for Event-Based Frame Interpolation With Ad-Hoc Deblurring in the Wild",
+      "venue": "TPAMI 2025",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40030478/"
+    }
+  ]
+}

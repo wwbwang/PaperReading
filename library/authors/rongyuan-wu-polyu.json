@@ -1,0 +1,104 @@
+{
+  "retrieved_at": "2026-11-29T07:22:22.946337+00:00",
+  "sources": [
+    {
+      "url": "https://www.polyu.edu.hk/comp/people/research-staff-and-students/",
+      "retrieved_at": "2026-11-29T07:22:22.946337+00:00"
+    },
+    {
+      "url": "https://cswry.github.io/",
+      "retrieved_at": "2026-11-29T07:22:22.946337+00:00"
+    },
+    {
+      "url": "https://www4.comp.polyu.edu.hk/~cslzhang/papers.htm",
+      "retrieved_at": "2026-11-29T07:22:22.946337+00:00"
+    }
+  ],
+  "publications": [
+    {
+      "title": "GDPO-SR: Group Direct Preference Optimization for One-Step Generative Image Super-Resolution",
+      "venue": "CVPR 2026",
+      "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Yi_GDPO-SR_Group_Direct_Preference_Optimization_for_One-Step_Generative_Image_Super-Resolution_CVPR_2026_paper.html"
+    },
+    {
+      "title": "VOSR: A Vision-Only Generative Model for Image Super-Resolution",
+      "venue": "CVPR 2026",
+      "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Wu_VOSR_A_Vision-Only_Generative_Model_for_Image_Super-Resolution_CVPR_2026_paper.html"
+    },
+    {
+      "title": "Self-transcendence: Is External Feature Guidance Indispensable for Accelerating Diffusion Transformer Training?",
+      "venue": "ECCV 2026",
+      "url": "https://link.springer.com/chapter/10.1007/978-3-032-37232-1_23"
+    },
+    {
+      "title": "Restoration Adaptation for Semantic Segmentation on Low Quality Images",
+      "venue": "IJCV 2026",
+      "url": "https://doi.org/10.1007/s11263-026-02828-w"
+    },
+    {
+      "title": "LDM-is-AE: Latent Diffusion is an Auto-Encoder for End-to-End Image Generation",
+      "venue": "NeurIPS 2026",
+      "url": "https://openreview.net/forum?id=6ZJ78XqDXZ"
+    },
+    {
+      "title": "MESS: Multi-Exposure Sequence Synthesis for Generalizable Image Enhancement",
+      "venue": "NeurIPS 2026",
+      "url": "https://openreview.net/forum?id=QEoJh2bExu"
+    },
+    {
+      "title": "NSARM: Next-Scale Autoregressive Modeling for Robust Real-World Image Super-Resolution",
+      "venue": "NeurIPS 2026",
+      "url": "https://neurips.cc/virtual/2026/poster/153669"
+    },
+    {
+      "title": "Two Halves are More than One: Phase-wise Velocity Distillation for Fast and High-Quality Image Generation",
+      "venue": "NeurIPS 2026",
+      "url": "https://openreview.net/forum?id=g9V4RTYjMF"
+    },
+    {
+      "title": "Adversarial Diffusion Compression for Real-World Image Super-Resolution",
+      "venue": "CVPR 2025",
+      "url": "https://openaccess.thecvf.com/content/CVPR2025/html/Chen_Adversarial_Diffusion_Compression_for_Real-World_Image_Super-Resolution_CVPR_2025_paper.html"
+    },
+    {
+      "title": "Pixel-level and Semantic-level Adjustable Super-resolution: A Dual-LoRA Approach",
+      "venue": "CVPR 2025",
+      "url": "https://openaccess.thecvf.com/content/CVPR2025/html/Sun_Pixel-level_and_Semantic-level_Adjustable_Super-resolution_A_Dual-LoRA_Approach_CVPR_2025_paper.html"
+    },
+    {
+      "title": "Progressive Rendering Distillation: Adapting Stable Diffusion for Instant Text-to-Mesh Generation without 3D Data",
+      "venue": "CVPR 2025",
+      "url": "https://openaccess.thecvf.com/content/CVPR2025/html/Ma_Progressive_Rendering_Distillation_Adapting_Stable_Diffusion_for_Instant_Text-to-Mesh_Generation_CVPR_2025_paper.html"
+    },
+    {
+      "title": "Fine-structure Preserved Real-world Image Super-resolution via Transfer VAE Training",
+      "venue": "ICCV 2025",
+      "url": "https://openaccess.thecvf.com/content/ICCV2025/html/Yi_Fine-structure_Preserved_Real-world_Image_Super-resolution_via_Transfer_VAE_Training_ICCV_2025_paper.html"
+    },
+    {
+      "title": "DP²O-SR: Direct Perceptual Preference Optimization for Real-World Image Super-Resolution",
+      "venue": "NeurIPS 2025",
+      "url": "https://openreview.net/forum?id=45bQUVXmwl"
+    },
+    {
+      "title": "GPSToken: Gaussian Parameterized Spatially-adaptive Tokenization for Image Representation and Generation",
+      "venue": "NeurIPS 2025",
+      "url": "https://openreview.net/forum?id=BxoEDR2yQM"
+    },
+    {
+      "title": "One-Step Diffusion for Detail-Rich and Temporally Consistent Video Super-Resolution",
+      "venue": "NeurIPS 2025",
+      "url": "https://openreview.net/forum?id=aqtVpWl0gI"
+    },
+    {
+      "title": "NTIRE 2025 the 2nd Restore Any Image Model (RAIM) in the Wild Challenge",
+      "venue": "NTIRE 2025",
+      "url": "https://openaccess.thecvf.com/content/CVPR2025W/NTIRE/html/Liang_NTIRE_2025_the_2nd_Restore_Any_Image_Model_RAIM_in_CVPRW_2025_paper.html"
+    },
+    {
+      "title": "Improving the Stability and Efficiency of Diffusion Models for Content Consistent Super-Resolution",
+      "venue": "TIP 2025",
+      "url": "https://doi.org/10.1109/tip.2025.3640863"
+    }
+  ]
+}

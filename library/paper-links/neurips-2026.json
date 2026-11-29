@@ -1,0 +1,3126 @@
+{
+  "1VKGfiEOgk": {
+    "schedule_url": "https://neurips.cc/virtual/2026/poster/155966",
+    "publisher_url": "https://thanhnguyentang.github.io/",
+    "forum_id": "1VKGfiEOgk",
+    "pdf_url": "https://openreview.net/pdf?id=1VKGfiEOgk",
+    "status": "Accepted",
+    "program_type": "Main Conference Track",
+    "verification_note": "作者出版目录列为 NeurIPS 2026；旧日程链接在 2026-11-26 返回 404，展示形式尚未核实。",
+    "verification_urls": [
+      "https://thanhnguyentang.github.io/",
+      "https://acceptodds.com/papers/neurips2026-155966"
+    ]
+  },
+  "kaHFJVwIAG": {
+    "schedule_url": "https://neurips.cc/virtual/2026/poster/150115",
+    "publisher_url": "https://neurips.cc/virtual/2026/loc/atlanta/poster/150115",
+    "pdf_url": "https://openreview.net/pdf?id=kaHFJVwIAG",
+    "title": "KerONet: Rethinking Cross-Attention for Physics-Informed Operator Learning",
+    "program_type": "Main Conference Track",
+    "verification_urls": [
+      "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "https://neurips.cc/virtual/2026/loc/atlanta/poster/150115"
+    ]
+  },
+  "4DqCJdPblC": {
+    "schedule_url": "https://neurips.cc/virtual/2026/poster/155616",
+    "publisher_url": "https://neurips.cc/virtual/2026/poster/155616",
+    "pdf_url": "https://openreview.net/pdf?id=4DqCJdPblC",
+    "authors": [
+      "Qianxin Xia",
+      "JIAWEI DU",
+      "Yuhan Zhang",
+      "xin zhang",
+      "Xuewan He",
+      "Wenbo Jiang",
+      "Jielei Wang",
+      "Tao Luo",
+      "Guoming Lu"
+    ],
+    "verification_note": "本地会议署名与作者公开的同题 NeurIPS 2026 会议版本一致。",
+    "verification_urls": [
+      "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "https://neurips.cc/virtual/2026/poster/155616",
+      "https://arxiv.org/abs/2602.05391v3"
+    ]
+  },
+  "8isvAhvCFo": {
+    "schedule_url": "https://neurips.cc/virtual/2026/poster/155066",
+    "publisher_url": "https://neurips.cc/virtual/2026/poster/155066",
+    "pdf_url": "https://openreview.net/pdf?id=8isvAhvCFo",
+    "authors": [
+      "Ivan Jaen Marquez",
+      "Sotirios Panagiotis Chytas",
+      "Vikas Singh"
+    ],
+    "verification_note": "正式日程署名与作者公开的同题 NeurIPS 2026 会议版本或项目引用一致。",
+    "verification_urls": [
+      "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "https://neurips.cc/virtual/2026/poster/155066",
+      "https://vsingh-group.github.io/TOR-OT/"
+    ]
+  },
+  "Be1TPDdpUo": {
+    "schedule_url": "https://neurips.cc/virtual/2026/poster/154705",
+    "publisher_url": "https://neurips.cc/virtual/2026/poster/154705",
+    "pdf_url": "https://openreview.net/pdf?id=Be1TPDdpUo",
+    "authors": [
+      "Ziqi Zhou",
+      "Yifan Hu",
+      "Yufei Song",
+      "Haowen Jiang",
+      "Xianlong Wang",
+      "Shengshan Hu",
+      "Dezhong Yao",
+      "Leo Yu Zhang"
+    ],
+    "verification_note": "本地会议署名与作者公开的同题 NeurIPS 2026 会议版本一致。",
+    "verification_urls": [
+      "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "https://neurips.cc/virtual/2026/poster/154705",
+      "https://arxiv.org/abs/2609.39265v1"
+    ]
+  },
+  "FhXYTQAvpV": {
+    "schedule_url": "https://neurips.cc/virtual/2026/poster/154176",
+    "publisher_url": "https://neurips.cc/virtual/2026/poster/154176",
+    "pdf_url": "https://openreview.net/pdf?id=FhXYTQAvpV",
+    "authors": [
+      "Ipek Oztas",
+      "Duygu Ceylan",
+      "Aybars Bugra Aksoy",
+      "Aysegul Dundar"
+    ],
+    "verification_note": "正式日程署名与作者公开的同题 NeurIPS 2026 会议版本或项目引用一致。",
+    "verification_urls": [
+      "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "https://neurips.cc/virtual/2026/poster/154176",
+      "https://ipekoztas.github.io/RoPEMover/"
+    ]
+  },
+  "H5AFWh3aMx": {
+    "schedule_url": "https://neurips.cc/virtual/2026/poster/153981",
+    "publisher_url": "https://neurips.cc/virtual/2026/poster/153981",
+    "pdf_url": "https://openreview.net/pdf?id=H5AFWh3aMx",
+    "authors": [
+      "Junhee Lee",
+      "Donghyeon Jeon",
+      "Taeoh Kim",
+      "beomYoung Kim",
+      "MyeongAh Cho"
+    ],
+    "verification_note": "正式日程署名与作者公开的同题 NeurIPS 2026 会议版本或项目引用一致。",
+    "verification_urls": [
+      "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "https://neurips.cc/virtual/2026/poster/153981",
+      "https://arxiv.org/abs/2609.36882v3"
+    ]
+  },
+  "OwCwpsL5eB": {
+    "schedule_url": "https://neurips.cc/virtual/2026/poster/152977",
+    "publisher_url": "https://neurips.cc/virtual/2026/poster/152977",
+    "pdf_url": "https://openreview.net/pdf?id=OwCwpsL5eB",
+    "authors": [
+      "Su Hyeong Lee",
+      "Risi Kondor"
+    ],
+    "verification_note": "本地会议署名与作者公开的同题 NeurIPS 2026 会议版本一致。",
+    "verification_urls": [
+      "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "https://neurips.cc/virtual/2026/poster/152977",
+      "https://arxiv.org/abs/2605.11448v2"
+    ]
+  },
+  "Ps9Yqs4apx": {
+    "schedule_url": "https://neurips.cc/virtual/2026/poster/152858",
+    "publisher_url": "https://neurips.cc/virtual/2026/poster/152858",
+    "pdf_url": "https://openreview.net/pdf?id=Ps9Yqs4apx",
+    "authors": [
+      "Aastha A K Verma",
+      "Anwoy Chatterjee",
+      "Sparsh Jain",
+      "Tanmoy Chakraborty"
+    ],
+    "verification_note": "本地会议署名与作者公开的同题 NeurIPS 2026 会议版本一致。",
+    "verification_urls": [
+      "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "https://neurips.cc/virtual/2026/poster/152858",
+      "https://arxiv.org/abs/2611.10646v1"
+    ]
+  },
+  "VLcmdFfRQc": {
+    "schedule_url": "https://neurips.cc/virtual/2026/poster/152124",
+    "publisher_url": "https://neurips.cc/virtual/2026/poster/152124",
+    "pdf_url": "https://openreview.net/pdf?id=VLcmdFfRQc",
+    "authors": [
+      "Peihua Mai",
+      "Zhuoyan Shao",
+      "Xinbao Qiao",
+      "Meng Zhang",
+      "Xinyue Zhou",
+      "Yan Pang"
+    ],
+    "verification_note": "本地会议署名与作者公开的同题 NeurIPS 2026 会议版本一致。",
+    "verification_urls": [
+      "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "https://neurips.cc/virtual/2026/poster/152124",
+      "https://arxiv.org/abs/2610.07791v1"
+    ]
+  },
+  "WHGRxkYCGV": {
+    "schedule_url": "https://neurips.cc/virtual/2026/poster/151996",
+    "publisher_url": "https://neurips.cc/virtual/2026/poster/151996",
+    "pdf_url": "https://openreview.net/pdf?id=WHGRxkYCGV",
+    "authors": [
+      "Yunchan Jeon",
+      "SooGon Kim",
+      "Seungwook Kim",
+      "CheolWon Lee",
+      "Jongmin Lee"
+    ],
+    "verification_note": "正式日程署名与作者公开的同题 NeurIPS 2026 会议版本或项目引用一致。",
+    "verification_urls": [
+      "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "https://neurips.cc/virtual/2026/poster/151996",
+      "https://arxiv.org/abs/2611.21102v2",
+      "https://spatial.cau.ac.kr/projects/beyond-family-labels/"
+    ]
+  },
+  "WSgYALKmGw": {
+    "schedule_url": "https://neurips.cc/virtual/2026/poster/151967",
+    "publisher_url": "https://neurips.cc/virtual/2026/poster/151967",
+    "pdf_url": "https://openreview.net/pdf?id=WSgYALKmGw",
+    "authors": [
+      "Muhan Yeo",
+      "Bong Gyun Kang",
+      "HyunGi Kim",
+      "Sungroh Yoon"
+    ],
+    "verification_note": "本地会议署名与作者公开的同题 NeurIPS 2026 会议版本一致。",
+    "verification_urls": [
+      "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "https://neurips.cc/virtual/2026/poster/151967",
+      "https://arxiv.org/abs/2611.03420v1",
+      "https://github.com/MuhanY/TI-SAE"
+    ]
+  },
+  "WlhX6hq6Jo": {
+    "schedule_url": "https://neurips.cc/virtual/2026/poster/151930",
+    "publisher_url": "https://neurips.cc/virtual/2026/poster/151930",
+    "pdf_url": "https://openreview.net/pdf?id=WlhX6hq6Jo",
+    "authors": [
+      "Daniel T. Levy",
+      "Vineet Jain",
+      "Tara Akhound-Sadegh",
+      "Sékou-Oumar Kaba",
+      "Siamak Ravanbakhsh"
+    ],
+    "verification_note": "正式日程署名与作者公开的同题 NeurIPS 2026 会议版本或项目引用一致。",
+    "verification_urls": [
+      "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "https://neurips.cc/virtual/2026/poster/151930",
+      "https://arxiv.org/abs/2611.17462v1"
+    ]
+  },
+  "YEBICnUue3": {
+    "schedule_url": "https://neurips.cc/virtual/2026/poster/151763",
+    "publisher_url": "https://neurips.cc/virtual/2026/poster/151763",
+    "pdf_url": "https://openreview.net/pdf?id=YEBICnUue3",
+    "authors": [
+      "Qiao Li",
+      "Jing Chen",
+      "Cong Wu",
+      "Kun He",
+      "Ruiying Du",
+      "Lei Tan"
+    ],
+    "verification_note": "正式日程署名与作者公开的同题 NeurIPS 2026 会议版本或项目引用一致。",
+    "verification_urls": [
+      "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "https://neurips.cc/virtual/2026/poster/151763",
+      "https://arxiv.org/abs/2611.04980v1"
+    ]
+  },
+  "YOHVtj0IBk": {
+    "schedule_url": "https://neurips.cc/virtual/2026/poster/151748",
+    "publisher_url": "https://neurips.cc/virtual/2026/poster/151748",
+    "pdf_url": "https://openreview.net/pdf?id=YOHVtj0IBk",
+    "authors": [
+      "Hung Phan",
+      "Thuy T Nguyen",
+      "Minh Ngoc Dinh",
+      "Nhat-Quang Tran"
+    ],
+    "verification_note": "正式日程署名与作者公开的同题 NeurIPS 2026 会议版本或项目引用一致。",
+    "verification_urls": [
+      "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "https://neurips.cc/virtual/2026/poster/151748",
+      "https://arxiv.org/abs/2609.39445v1"
+    ]
+  },
+  "aG4Bnuw2KR": {
+    "schedule_url": "https://neurips.cc/virtual/2026/poster/151488",
+    "publisher_url": "https://neurips.cc/virtual/2026/poster/151488",
+    "pdf_url": "https://openreview.net/pdf?id=aG4Bnuw2KR",
+    "authors": [
+      "Ethan Hsu",
+      "Hong Meng Yam",
+      "Ivan Ge"
+    ],
+    "verification_note": "正式日程署名与作者公开的同题 NeurIPS 2026 会议版本或项目引用一致。",
+    "verification_urls": [
+      "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "https://neurips.cc/virtual/2026/poster/151488",
+      "https://arxiv.org/abs/2605.09288v2"
+    ]
+  },
+  "bS1tznbzuA": {
+    "schedule_url": "https://neurips.cc/virtual/2026/poster/151305",
+    "publisher_url": "https://neurips.cc/virtual/2026/poster/151305",
+    "pdf_url": "https://openreview.net/pdf?id=bS1tznbzuA",
+    "authors": [
+      "Ander Artola Velasco",
+      "Dimitrios Rontogiannis",
+      "Stratis Tsirtsis",
+      "Manuel Gomez Rodriguez"
+    ],
+    "verification_note": "正式日程署名与作者公开的同题 NeurIPS 2026 会议版本或项目引用一致。",
+    "verification_urls": [
+      "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "https://neurips.cc/virtual/2026/poster/151305",
+      "https://arxiv.org/abs/2601.21839v3"
+    ]
+  },
+  "nrvMKHyUXB": {
+    "schedule_url": "https://neurips.cc/virtual/2026/poster/149723",
+    "publisher_url": "https://neurips.cc/virtual/2026/poster/149723",
+    "pdf_url": "https://openreview.net/pdf?id=nrvMKHyUXB",
+    "authors": [
+      "Ander Artola Velasco",
+      "Stratis Tsirtsis",
+      "Manuel Gomez Rodriguez"
+    ],
+    "verification_note": "正式日程署名与作者公开的同题 NeurIPS 2026 会议版本或项目引用一致。",
+    "verification_urls": [
+      "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "https://neurips.cc/virtual/2026/poster/149723",
+      "https://arxiv.org/abs/2605.06520v2"
+    ]
+  },
+  "qJv71MIpc5": {
+    "schedule_url": "https://neurips.cc/virtual/2026/poster/149404",
+    "publisher_url": "https://neurips.cc/virtual/2026/poster/149404",
+    "pdf_url": "https://openreview.net/pdf?id=qJv71MIpc5",
+    "authors": [
+      "Fariza Rashid",
+      "Duc Van Le",
+      "Rahat Masood",
+      "Gustavo Batista",
+      "Aruna Seneviratne",
+      "Suranga Seneviratne"
+    ],
+    "verification_note": "正式日程署名与作者公开的同题 NeurIPS 2026 会议版本或项目引用一致。",
+    "verification_urls": [
+      "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "https://neurips.cc/virtual/2026/poster/149404",
+      "https://github.com/fariza25/ProCTI"
+    ]
+  },
+  "sCUuF8mN4k": {
+    "schedule_url": "https://neurips.cc/virtual/2026/poster/149193",
+    "publisher_url": "https://neurips.cc/virtual/2026/poster/149193",
+    "pdf_url": "https://openreview.net/pdf?id=sCUuF8mN4k",
+    "authors": [
+      "Tao Hu",
+      "Lan Li",
+      "Zhen-Hao Xie",
+      "Da-Wei Zhou"
+    ],
+    "verification_note": "正式日程署名与作者公开的同题 NeurIPS 2026 会议版本或项目引用一致。",
+    "verification_urls": [
+      "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "https://neurips.cc/virtual/2026/poster/149193",
+      "https://arxiv.org/abs/2511.15633v2"
+    ]
+  },
+  "vBXDOH5EqA": {
+    "schedule_url": "https://neurips.cc/virtual/2026/poster/148769",
+    "publisher_url": "https://neurips.cc/virtual/2026/poster/148769",
+    "pdf_url": "https://openreview.net/pdf?id=vBXDOH5EqA",
+    "authors": [
+      "XIJIE GONG",
+      "Tingxu Han",
+      "Jiahao Zhang",
+      "Wei Song",
+      "Ziqi Ding",
+      "Hanqi Yan",
+      "Youcheng Sun",
+      "Lijie Hu"
+    ],
+    "verification_note": "正式日程署名与作者公开的同题 NeurIPS 2026 会议版本或项目引用一致。",
+    "verification_urls": [
+      "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "https://neurips.cc/virtual/2026/poster/148769",
+      "https://arxiv.org/abs/2610.09624v2"
+    ]
+  },
+  "w7YzZDE3Ei": {
+    "schedule_url": "https://neurips.cc/virtual/2026/poster/148657",
+    "publisher_url": "https://neurips.cc/virtual/2026/poster/148657",
+    "pdf_url": "https://openreview.net/pdf?id=w7YzZDE3Ei",
+    "authors": [
+      "Yutao Wu",
+      "Xiao Liu",
+      "Hanxun Huang",
+      "Xiang Zheng",
+      "Yige Li",
+      "Yifeng Gao",
+      "Cong Wang",
+      "Bo Li",
+      "Xingjun Ma",
+      "Yu-Gang Jiang"
+    ],
+    "verification_note": "正式日程署名与作者公开的同题 NeurIPS 2026 会议版本或项目引用一致。",
+    "verification_urls": [
+      "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "https://neurips.cc/virtual/2026/poster/148657",
+      "https://arxiv.org/abs/2603.23509v2",
+      "https://github.com/wuyoscar/Internal-Safety-Collapse"
+    ]
+  },
+  "2BbIJHhfqI": {
+    "schedule_url": "https://neurips.cc/virtual/2026/poster/155875",
+    "publisher_url": "https://neurips.cc/virtual/2026/poster/155875",
+    "pdf_url": "https://openreview.net/pdf?id=2BbIJHhfqI",
+    "authors": [
+      "Zhiyu Joey Cai",
+      "Yufan Zhang",
+      "Ruichen Tan",
+      "Zengxiang Lei",
+      "Satish Ukkusuri"
+    ],
+    "verification_note": "本地会议署名与作者公开的同题 NeurIPS 2026 会议 PDF 首页一致。",
+    "verification_urls": [
+      "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "https://neurips.cc/virtual/2026/poster/155875",
+      "https://arxiv.org/pdf/2610.05771v2"
+    ]
+  },
+  "KmqJXqbsh6": {
+    "schedule_url": "https://neurips.cc/virtual/2026/poster/153514",
+    "publisher_url": "https://neurips.cc/virtual/2026/poster/153514",
+    "pdf_url": "https://openreview.net/pdf?id=KmqJXqbsh6",
+    "authors": [
+      "Israfel Salazar",
+      "Stella Frank",
+      "Dan Oneata",
+      "Desmond Elliott",
+      "Constanza Fierro"
+    ],
+    "verification_note": "正式日程署名与作者公开的同题 NeurIPS 2026 会议 PDF 首页一致。",
+    "verification_urls": [
+      "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "https://neurips.cc/virtual/2026/poster/153514",
+      "https://arxiv.org/pdf/2607.03358v2"
+    ]
+  },
+  "QzN8ycFg2x": {
+    "schedule_url": "https://neurips.cc/virtual/2026/poster/152709",
+    "publisher_url": "https://neurips.cc/virtual/2026/poster/152709",
+    "pdf_url": "https://openreview.net/pdf?id=QzN8ycFg2x",
+    "authors": [
+      "Alireza Abdollahpoorrostam",
+      "Ehsan Sharifian",
+      "Buse Şen",
+      "Marco Cuturi",
+      "Daniel Kuhn"
+    ],
+    "verification_note": "正式日程署名与作者公开的同题 NeurIPS 2026 会议 PDF 首页一致。",
+    "verification_urls": [
+      "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "https://neurips.cc/virtual/2026/poster/152709",
+      "https://arxiv.org/pdf/2609.31363v1"
+    ]
+  },
+  "TOfHGk54P0": {
+    "schedule_url": "https://neurips.cc/virtual/2026/poster/152397",
+    "publisher_url": "https://neurips.cc/virtual/2026/poster/152397",
+    "pdf_url": "https://openreview.net/pdf?id=TOfHGk54P0",
+    "authors": [
+      "Kotaro Oishi",
+      "Kazuma Ikeda",
+      "Ryosei Hara",
+      "Ryo Yoshida",
+      "Mariko Isogawa",
+      "Kentaro Yoshioka"
+    ],
+    "verification_note": "正式日程署名与作者公开的同题 NeurIPS 2026 会议 PDF 首页一致。",
+    "verification_urls": [
+      "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "https://neurips.cc/virtual/2026/poster/152397",
+      "https://arxiv.org/pdf/2611.07613v1"
+    ]
+  },
+  "XDFxPupil1": {
+    "schedule_url": "https://neurips.cc/virtual/2026/poster/151879",
+    "publisher_url": "https://neurips.cc/virtual/2026/poster/151879",
+    "pdf_url": "https://openreview.net/pdf?id=XDFxPupil1",
+    "authors": [
+      "Lena Wild",
+      "Katie Z Luo",
+      "Marco Pavone"
+    ],
+    "verification_note": "正式日程署名与作者公开的同题 NeurIPS 2026 会议 PDF 首页一致。",
+    "verification_urls": [
+      "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "https://neurips.cc/virtual/2026/poster/151879",
+      "https://arxiv.org/pdf/2605.20942v2"
+    ]
+  },
+  "bXoyojlawt": {
+    "schedule_url": "https://neurips.cc/virtual/2026/poster/151285",
+    "publisher_url": "https://neurips.cc/virtual/2026/poster/151285",
+    "pdf_url": "https://openreview.net/pdf?id=bXoyojlawt",
+    "authors": [
+      "Eeshaan Jain",
+      "Linus Bleistein",
+      "Bart Deplancke",
+      "Charlotte Bunne"
+    ],
+    "verification_note": "本地会议署名与作者公开的同题 NeurIPS 2026 会议 PDF 首页一致。",
+    "verification_urls": [
+      "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "https://neurips.cc/virtual/2026/poster/151285",
+      "https://arxiv.org/pdf/2610.03454v1"
+    ]
+  },
+  "0IXZABr3Tf": {
+    "schedule_url": "https://neurips.cc/virtual/2026/poster/156113",
+    "publisher_url": "https://neurips.cc/virtual/2026/poster/156113",
+    "pdf_url": "https://openreview.net/pdf?id=0IXZABr3Tf",
+    "authors": [
+      "Leonard Hackel",
+      "Tom Burgert",
+      "Begum Demir"
+    ],
+    "verification_urls": [
+      "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "https://neurips.cc/virtual/2026/poster/156113",
+      "https://arxiv.org/abs/2601.22841v3"
+    ],
+    "verification_note": "署名已与作者公开的同题 NeurIPS 2026 会议版本核对。"
+  },
+  "0odoewxKr2": {
+    "schedule_url": "https://neurips.cc/virtual/2026/poster/156049",
+    "publisher_url": "https://neurips.cc/virtual/2026/poster/156049",
+    "pdf_url": "https://openreview.net/pdf?id=0odoewxKr2",
+    "authors": [
+      "Abtin Mogharabin",
+      "Alp Toykan Kaplan",
+      "Jiaee Cheong",
+      "Sinan Kalkan"
+    ],
+    "verification_urls": [
+      "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "https://neurips.cc/virtual/2026/poster/156049",
+      "https://arxiv.org/abs/2611.00264v1"
+    ],
+    "verification_note": "署名已与作者公开的同题 NeurIPS 2026 会议版本核对。"
+  },
+  "2Hd1h7AQap": {
+    "schedule_url": "https://neurips.cc/virtual/2026/poster/155869",
+    "publisher_url": "https://neurips.cc/virtual/2026/poster/155869",
+    "pdf_url": "https://openreview.net/pdf?id=2Hd1h7AQap",
+    "authors": [
+      "Yan Shi",
+      "Kehua Chen",
+      "Jiarui Qi",
+      "Yihong Tang",
+      "Liao Haicheng",
+      "Yinhai Wang"
+    ],
+    "verification_urls": [
+      "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "https://neurips.cc/virtual/2026/poster/155869",
+      "https://arxiv.org/abs/2610.32069v2"
+    ],
+    "verification_note": "署名已与作者公开的同题 NeurIPS 2026 会议版本核对。"
+  },
+  "3OMsg8le1w": {
+    "schedule_url": "https://neurips.cc/virtual/2026/poster/155727",
+    "publisher_url": "https://neurips.cc/virtual/2026/poster/155727",
+    "pdf_url": "https://openreview.net/pdf?id=3OMsg8le1w",
+    "authors": [
+      "Yuhang Zhang",
+      "Yang Li",
+      "Qiang Wu",
+      "Mingyuan Li"
+    ],
+    "verification_urls": [
+      "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "https://neurips.cc/virtual/2026/poster/155727",
+      "https://arxiv.org/pdf/2610.31093v1"
+    ],
+    "verification_note": "署名已与作者公开的同题 NeurIPS 2026 会议版本核对。"
+  },
+  "3cQkNNBh1Q": {
+    "schedule_url": "https://neurips.cc/virtual/2026/poster/155698",
+    "publisher_url": "https://neurips.cc/virtual/2026/poster/155698",
+    "pdf_url": "https://openreview.net/pdf?id=3cQkNNBh1Q",
+    "authors": [
+      "Yuxuan Lu",
+      "Ziyi Wang",
+      "Yingzhou Lu",
+      "Yisi Sang",
+      "Jiri Gesi",
+      "Xianfeng Tang",
+      "Yimeng Zhang",
+      "Zhenwei Dai",
+      "Hui Liu",
+      "Hanqing Lu",
+      "Chen Luo",
+      "Qi He",
+      "Benoit Dumoulin",
+      "Jing Huang",
+      "Dakuo Wang"
+    ],
+    "verification_urls": [
+      "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "https://neurips.cc/virtual/2026/poster/155698",
+      "https://arxiv.org/pdf/2605.17558v3"
+    ],
+    "verification_note": "署名已与作者公开的同题 NeurIPS 2026 会议版本核对。"
+  },
+  "7BejwX1V86": {
+    "schedule_url": "https://neurips.cc/virtual/2026/poster/155244",
+    "publisher_url": "https://neurips.cc/virtual/2026/poster/155244",
+    "pdf_url": "https://openreview.net/pdf?id=7BejwX1V86",
+    "authors": [
+      "Jinbo Yang",
+      "Mingyue Yuan",
+      "Shikai Jing"
+    ],
+    "verification_urls": [
+      "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "https://neurips.cc/virtual/2026/poster/155244",
+      "https://arxiv.org/abs/2611.03449v1"
+    ],
+    "verification_note": "署名已与作者公开的同题 NeurIPS 2026 会议版本核对。"
+  },
+  "7qAjVpGyah": {
+    "schedule_url": "https://neurips.cc/virtual/2026/poster/155159",
+    "publisher_url": "https://neurips.cc/virtual/2026/poster/155159",
+    "pdf_url": "https://openreview.net/pdf?id=7qAjVpGyah",
+    "authors": [
+      "Arash Akbari",
+      "Arman Akbari",
+      "Masih Eskandar",
+      "Qitao Tan",
+      "Yixiao Chen",
+      "Jingwu Luo",
+      "Bertha Pangaribuan",
+      "Liyun Zhang",
+      "Jennifer Dy",
+      "Geng Yuan",
+      "Xue Lin",
+      "Gaowen Liu",
+      "Stratis Ioannidis",
+      "Yanzhi Wang"
+    ],
+    "verification_urls": [
+      "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "https://neurips.cc/virtual/2026/poster/155159",
+      "https://arxiv.org/pdf/2605.24011v4"
+    ],
+    "verification_note": "署名已与作者公开的同题 NeurIPS 2026 会议版本核对。"
+  },
+  "7qK9e9Gt6l": {
+    "schedule_url": "https://neurips.cc/virtual/2026/poster/155158",
+    "publisher_url": "https://neurips.cc/virtual/2026/poster/155158",
+    "pdf_url": "https://openreview.net/pdf?id=7qK9e9Gt6l",
+    "authors": [
+      "SHIJING WANG",
+      "Yaping Huang",
+      "CHAOQUN CUI",
+      "David Wong",
+      "Yihua Cheng",
+      "Alexandros Neophytou",
+      "Hyung Jin Chang"
+    ],
+    "verification_urls": [
+      "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "https://neurips.cc/virtual/2026/poster/155158",
+      "https://arxiv.org/abs/2605.22607v2"
+    ],
+    "verification_note": "署名已与作者公开的同题 NeurIPS 2026 会议版本核对。"
+  },
+  "83C9MlXWbY": {
+    "schedule_url": "https://neurips.cc/virtual/2026/poster/155140",
+    "publisher_url": "https://neurips.cc/virtual/2026/poster/155140",
+    "pdf_url": "https://openreview.net/pdf?id=83C9MlXWbY",
+    "authors": [
+      "Dingdong WANG",
+      "Shujie LIU",
+      "Yayue Deng",
+      "Yuxuan Hu",
+      "Yunrui Cai",
+      "Jincenzi Wu",
+      "Jianwei Yu",
+      "Jinyu Li",
+      "Helen Meng"
+    ],
+    "verification_urls": [
+      "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "https://neurips.cc/virtual/2026/poster/155140",
+      "https://arxiv.org/abs/2610.04826v1"
+    ],
+    "verification_note": "署名已与作者公开的同题 NeurIPS 2026 会议版本核对。"
+  },
+  "8WF7tRvbkZ": {
+    "schedule_url": "https://neurips.cc/virtual/2026/poster/155089",
+    "publisher_url": "https://neurips.cc/virtual/2026/poster/155089",
+    "pdf_url": "https://openreview.net/pdf?id=8WF7tRvbkZ",
+    "authors": [
+      "Dengwang Tang",
+      "Dongze Ye",
+      "Botao Hao",
+      "Rahul Jain",
+      "Zheng Wen"
+    ],
+    "verification_urls": [
+      "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "https://neurips.cc/virtual/2026/poster/155089",
+      "https://arxiv.org/abs/2310.11531v3"
+    ],
+    "verification_note": "署名已与作者公开的同题 NeurIPS 2026 会议版本核对。"
+  },
+  "97Qo8sjV7p": {
+    "schedule_url": "https://neurips.cc/virtual/2026/poster/155020",
+    "publisher_url": "https://neurips.cc/virtual/2026/poster/155020",
+    "pdf_url": "https://openreview.net/pdf?id=97Qo8sjV7p",
+    "authors": [
+      "Jonghoon Lee",
+      "Seong Hyeon Park",
+      "Byungwoo Jeon",
+      "Minha Lee",
+      "Jinwoo Shin"
+    ],
+    "verification_urls": [
+      "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "https://neurips.cc/virtual/2026/poster/155020",
+      "https://arxiv.org/pdf/2606.20118v3"
+    ],
+    "verification_note": "署名已与作者公开的同题 NeurIPS 2026 会议版本核对。"
+  },
+  "A1sw6FviPQ": {
+    "schedule_url": "https://neurips.cc/virtual/2026/poster/154908",
+    "publisher_url": "https://neurips.cc/virtual/2026/poster/154908",
+    "pdf_url": "https://openreview.net/pdf?id=A1sw6FviPQ",
+    "authors": [
+      "Hee Seung Hwang",
+      "Xindi Wu",
+      "Sanghyuk Chun",
+      "Olga Russakovsky",
+      "Zhiwei Deng"
+    ],
+    "verification_urls": [
+      "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "https://neurips.cc/virtual/2026/poster/154908",
+      "https://arxiv.org/abs/2602.16704v2"
+    ],
+    "verification_note": "署名已与作者公开的同题 NeurIPS 2026 会议版本核对。"
+  },
+  "DKQN6U1wgY": {
+    "schedule_url": "https://neurips.cc/virtual/2026/poster/154474",
+    "publisher_url": "https://neurips.cc/virtual/2026/poster/154474",
+    "pdf_url": "https://openreview.net/pdf?id=DKQN6U1wgY",
+    "authors": [
+      "Yubo Huang",
+      "Yushe Cao",
+      "Zixi Wang",
+      "Jingzehua Xu",
+      "Xin Lai",
+      "Xiongyu Hu",
+      "Shuai Zhang"
+    ],
+    "verification_urls": [
+      "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "https://neurips.cc/virtual/2026/poster/154474",
+      "https://arxiv.org/abs/2610.30685v1"
+    ],
+    "verification_note": "署名已与作者公开的同题 NeurIPS 2026 会议版本核对。"
+  },
+  "DOtvhTItcX": {
+    "schedule_url": "https://neurips.cc/virtual/2026/poster/154464",
+    "publisher_url": "https://neurips.cc/virtual/2026/poster/154464",
+    "pdf_url": "https://openreview.net/pdf?id=DOtvhTItcX",
+    "authors": [
+      "Yifei Dong",
+      "Fengyi Wu",
+      "Yilong Dai",
+      "Lingdong Kong",
+      "Guangyu Chen",
+      "Yetong Sha",
+      "Qiyu Hu",
+      "Feng Liu",
+      "Siyu Huang",
+      "Qi Dai",
+      "Zhi-Qi Cheng"
+    ],
+    "verification_urls": [
+      "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "https://neurips.cc/virtual/2026/poster/154464",
+      "https://arxiv.org/abs/2603.26741v2"
+    ],
+    "verification_note": "署名已与作者公开的同题 NeurIPS 2026 会议版本核对。"
+  },
+  "F3OUp4tpG4": {
+    "schedule_url": "https://neurips.cc/virtual/2026/poster/154272",
+    "publisher_url": "https://neurips.cc/virtual/2026/poster/154272",
+    "pdf_url": "https://openreview.net/pdf?id=F3OUp4tpG4",
+    "authors": [
+      "Zihua She",
+      "Jianxi Su",
+      "Xiao Wang"
+    ],
+    "verification_urls": [
+      "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "https://neurips.cc/virtual/2026/poster/154272",
+      "https://arxiv.org/abs/2605.12951v3"
+    ],
+    "verification_note": "署名已与作者公开的同题 NeurIPS 2026 会议版本核对。"
+  },
+  "F6LR7aEwxS": {
+    "schedule_url": "https://neurips.cc/virtual/2026/poster/154261",
+    "publisher_url": "https://neurips.cc/virtual/2026/poster/154261",
+    "pdf_url": "https://openreview.net/pdf?id=F6LR7aEwxS",
+    "authors": [
+      "Anant Mehta",
+      "Xingyu Chen",
+      "Xiyuan Wei",
+      "Tianbao Yang"
+    ],
+    "verification_urls": [
+      "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "https://neurips.cc/virtual/2026/poster/154261",
+      "https://arxiv.org/abs/2601.09859v2"
+    ],
+    "verification_note": "署名已与作者公开的同题 NeurIPS 2026 会议版本核对。"
+  },
+  "GJqifj1exB": {
+    "schedule_url": "https://neurips.cc/virtual/2026/poster/154087",
+    "publisher_url": "https://neurips.cc/virtual/2026/poster/154087",
+    "pdf_url": "https://openreview.net/pdf?id=GJqifj1exB",
+    "authors": [
+      "Jingru Fei",
+      "Wei Fan",
+      "Kun Yi",
+      "Qi Zhang",
+      "Zhendong Niu"
+    ],
+    "verification_urls": [
+      "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "https://neurips.cc/virtual/2026/poster/154087",
+      "https://arxiv.org/abs/2610.25392v1"
+    ],
+    "verification_note": "署名已与作者公开的同题 NeurIPS 2026 会议版本核对。"
+  },
+  "IB0sNv6vy7": {
+    "schedule_url": "https://neurips.cc/virtual/2026/poster/153864",
+    "publisher_url": "https://neurips.cc/virtual/2026/poster/153864",
+    "pdf_url": "https://openreview.net/pdf?id=IB0sNv6vy7",
+    "authors": [
+      "Yuanpeng Li",
+      "Gefei Lin",
+      "Annie Qu",
+      "Rui Miao"
+    ],
+    "verification_urls": [
+      "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "https://neurips.cc/virtual/2026/poster/153864",
+      "https://arxiv.org/abs/2605.11473v3"
+    ],
+    "verification_note": "署名已与作者公开的同题 NeurIPS 2026 会议版本核对。"
+  },
+  "L0YFMm2CYO": {
+    "schedule_url": "https://neurips.cc/virtual/2026/poster/153488",
+    "publisher_url": "https://neurips.cc/virtual/2026/poster/153488",
+    "pdf_url": "https://openreview.net/pdf?id=L0YFMm2CYO",
+    "authors": [
+      "Han Tong",
+      "Haolin Zou",
+      "Shubhangi Ghosh",
+      "Arian Maleki"
+    ],
+    "verification_urls": [
+      "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "https://neurips.cc/virtual/2026/poster/153488",
+      "https://arxiv.org/pdf/2602.01312v2"
+    ],
+    "verification_note": "署名已与作者公开的同题 NeurIPS 2026 会议版本核对。"
+  },
+  "L9EoOgA982": {
+    "schedule_url": "https://neurips.cc/virtual/2026/poster/153458",
+    "publisher_url": "https://neurips.cc/virtual/2026/poster/153458",
+    "pdf_url": "https://openreview.net/pdf?id=L9EoOgA982",
+    "authors": [
+      "Bincheng Peng",
+      "Guang Li",
+      "Ping Liu",
+      "Takahiro Ogawa",
+      "Miki Haseyama"
+    ],
+    "verification_urls": [
+      "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "https://neurips.cc/virtual/2026/poster/153458",
+      "https://arxiv.org/abs/2605.07194v2"
+    ],
+    "verification_note": "署名已与作者公开的同题 NeurIPS 2026 会议版本核对。"
+  },
+  "Lhbpwyn5ox": {
+    "schedule_url": "https://neurips.cc/virtual/2026/poster/153393",
+    "publisher_url": "https://neurips.cc/virtual/2026/poster/153393",
+    "pdf_url": "https://openreview.net/pdf?id=Lhbpwyn5ox",
+    "authors": [
+      "Yang Liu",
+      "Yunjiang Jiang",
+      "Ayush Agarwal",
+      "Yihan Wu",
+      "Haoran Liu",
+      "Bi Xue"
+    ],
+    "verification_urls": [
+      "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "https://neurips.cc/virtual/2026/poster/153393",
+      "https://arxiv.org/abs/2510.18239v5"
+    ],
+    "verification_note": "署名已与作者公开的同题 NeurIPS 2026 会议版本核对。"
+  },
+  "MkFYo6dOiL": {
+    "schedule_url": "https://neurips.cc/virtual/2026/poster/153236",
+    "publisher_url": "https://neurips.cc/virtual/2026/poster/153236",
+    "pdf_url": "https://openreview.net/pdf?id=MkFYo6dOiL",
+    "authors": [
+      "Fazong Wu",
+      "Xin Wang",
+      "Ming Yang",
+      "Zhenyong Zhang",
+      "Xiaoming Wu"
+    ],
+    "verification_urls": [
+      "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "https://neurips.cc/virtual/2026/poster/153236",
+      "https://arxiv.org/abs/2611.07530v1"
+    ],
+    "verification_note": "署名已与作者公开的同题 NeurIPS 2026 会议版本核对。"
+  },
+  "MmJBYf16Bn": {
+    "schedule_url": "https://neurips.cc/virtual/2026/poster/153234",
+    "publisher_url": "https://neurips.cc/virtual/2026/poster/153234",
+    "pdf_url": "https://openreview.net/pdf?id=MmJBYf16Bn",
+    "authors": [
+      "Kun Zeng",
+      "Yu Huo",
+      "Siyu Zhang",
+      "haoyue liu",
+      "Yuecheng Zhuo",
+      "Zi Ye",
+      "YuQuan Lu",
+      "Junhao Wen",
+      "Xiaoying Tang"
+    ],
+    "verification_urls": [
+      "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "https://neurips.cc/virtual/2026/poster/153234",
+      "https://arxiv.org/abs/2605.06978v2"
+    ],
+    "verification_note": "署名已与作者公开的同题 NeurIPS 2026 会议版本核对。"
+  },
+  "MnqSFycNSK": {
+    "schedule_url": "https://neurips.cc/virtual/2026/poster/153232",
+    "publisher_url": "https://neurips.cc/virtual/2026/poster/153232",
+    "pdf_url": "https://openreview.net/pdf?id=MnqSFycNSK",
+    "authors": [
+      "Yingying Yan",
+      "Jiaqi Tang",
+      "Wei Wei",
+      "Qianzhou Wang",
+      "Lei Zhang",
+      "Jianmin Chen",
+      "Yuyang Xia",
+      "Botong Geng",
+      "Jinjian Wu",
+      "Qifeng Chen"
+    ],
+    "verification_urls": [
+      "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "https://neurips.cc/virtual/2026/poster/153232",
+      "https://arxiv.org/abs/2611.06844v1"
+    ],
+    "verification_note": "署名已与作者公开的同题 NeurIPS 2026 会议版本核对。"
+  },
+  "NhA2qIjt4u": {
+    "schedule_url": "https://neurips.cc/virtual/2026/poster/153129",
+    "publisher_url": "https://neurips.cc/virtual/2026/poster/153129",
+    "pdf_url": "https://openreview.net/pdf?id=NhA2qIjt4u",
+    "authors": [
+      "Kun Feng",
+      "Shaocheng Lan",
+      "Yuchen Fang",
+      "Wenchao He",
+      "Sihan Lu",
+      "Shuqi Gu",
+      "Xingyu Lu",
+      "Lintao Ma",
+      "Kan Ren"
+    ],
+    "verification_urls": [
+      "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "https://neurips.cc/virtual/2026/poster/153129",
+      "https://arxiv.org/abs/2509.25826v4"
+    ],
+    "verification_note": "署名已与作者公开的同题 NeurIPS 2026 会议版本核对。"
+  },
+  "PqIEMrqSdB": {
+    "schedule_url": "https://neurips.cc/virtual/2026/poster/152861",
+    "publisher_url": "https://neurips.cc/virtual/2026/poster/152861",
+    "pdf_url": "https://openreview.net/pdf?id=PqIEMrqSdB",
+    "authors": [
+      "Daeun Kim",
+      "Hyesong Choi",
+      "Hyejin Park",
+      "Dongbo Min"
+    ],
+    "verification_urls": [
+      "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "https://neurips.cc/virtual/2026/poster/152861",
+      "https://arxiv.org/abs/2611.10497v1"
+    ],
+    "verification_note": "署名已与作者公开的同题 NeurIPS 2026 会议版本核对。"
+  },
+  "Q5Hpa44zeJ": {
+    "schedule_url": "https://neurips.cc/virtual/2026/poster/152833",
+    "publisher_url": "https://neurips.cc/virtual/2026/poster/152833",
+    "pdf_url": "https://openreview.net/pdf?id=Q5Hpa44zeJ",
+    "authors": [
+      "Yirong Xiang",
+      "Yibo Zhou"
+    ],
+    "verification_urls": [
+      "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "https://neurips.cc/virtual/2026/poster/152833",
+      "https://arxiv.org/abs/2610.25663v1"
+    ],
+    "verification_note": "署名已与作者公开的同题 NeurIPS 2026 会议版本核对。"
+  },
+  "QLGlAPvyfZ": {
+    "schedule_url": "https://neurips.cc/virtual/2026/poster/152785",
+    "publisher_url": "https://neurips.cc/virtual/2026/poster/152785",
+    "pdf_url": "https://openreview.net/pdf?id=QLGlAPvyfZ",
+    "authors": [
+      "Moonseok Choi",
+      "Jongwon Jeong",
+      "Minki Kang",
+      "Giung Nam",
+      "Juho Lee"
+    ],
+    "verification_urls": [
+      "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "https://neurips.cc/virtual/2026/poster/152785",
+      "https://arxiv.org/abs/2611.07558v1"
+    ],
+    "verification_note": "署名已与作者公开的同题 NeurIPS 2026 会议版本核对。"
+  },
+  "Rhmuhzzjjr": {
+    "schedule_url": "https://neurips.cc/virtual/2026/poster/152625",
+    "publisher_url": "https://neurips.cc/virtual/2026/poster/152625",
+    "pdf_url": "https://openreview.net/pdf?id=Rhmuhzzjjr",
+    "authors": [
+      "Dingwen Kong",
+      "Liang Lyu",
+      "Saurabh Amin",
+      "Amine Bennouna",
+      "Daniel Huttenlocher",
+      "Asuman Ozdaglar"
+    ],
+    "verification_urls": [
+      "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "https://neurips.cc/virtual/2026/poster/152625",
+      "https://arxiv.org/pdf/2611.05870v1"
+    ],
+    "verification_note": "署名已与作者公开的同题 NeurIPS 2026 会议版本核对。"
+  },
+  "TToxD2UYY6": {
+    "schedule_url": "https://neurips.cc/virtual/2026/poster/152388",
+    "publisher_url": "https://neurips.cc/virtual/2026/poster/152388",
+    "pdf_url": "https://openreview.net/pdf?id=TToxD2UYY6",
+    "authors": [
+      "Liam Davis",
+      "Leopold Haller",
+      "Alberto Alfarano",
+      "Mark Santolucito"
+    ],
+    "verification_urls": [
+      "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "https://neurips.cc/virtual/2026/poster/152388",
+      "https://arxiv.org/pdf/2605.08605v2"
+    ],
+    "verification_note": "署名已与作者公开的同题 NeurIPS 2026 会议版本核对。"
+  },
+  "UKko2Zrtpd": {
+    "schedule_url": "https://neurips.cc/virtual/2026/poster/152270",
+    "publisher_url": "https://neurips.cc/virtual/2026/poster/152270",
+    "pdf_url": "https://openreview.net/pdf?id=UKko2Zrtpd",
+    "authors": [
+      "Zhaolu Kang",
+      "Tailong Luo",
+      "Chenxin Li",
+      "Yingjie He",
+      "Zhenyu Yu",
+      "Fengyu Zhou",
+      "Jiachen Qian",
+      "Lei Wei",
+      "Shuang Chen",
+      "Jiachen Li",
+      "Eric Hanchen Jiang",
+      "Rongchao Zhang",
+      "Zhengtao Yao",
+      "Hoi Leong Lee",
+      "Guansu Wang",
+      "Kaiyue Zhou"
+    ],
+    "verification_urls": [
+      "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "https://neurips.cc/virtual/2026/poster/152270",
+      "https://arxiv.org/abs/2610.30834v1"
+    ],
+    "verification_note": "署名已与作者公开的同题 NeurIPS 2026 会议版本核对。"
+  },
+  "XKdNelCe2Q": {
+    "schedule_url": "https://neurips.cc/virtual/2026/poster/151862",
+    "publisher_url": "https://neurips.cc/virtual/2026/poster/151862",
+    "pdf_url": "https://openreview.net/pdf?id=XKdNelCe2Q",
+    "authors": [
+      "Xingjian Wu",
+      "Zhengyu Li",
+      "Hanyin Cheng",
+      "Xiangfei Qiu",
+      "Jilin Hu",
+      "Chenjuan Guo",
+      "Bin Yang"
+    ],
+    "verification_urls": [
+      "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "https://neurips.cc/virtual/2026/poster/151862",
+      "https://arxiv.org/pdf/2512.14253v4"
+    ],
+    "verification_note": "署名已与作者公开的同题 NeurIPS 2026 会议版本核对。"
+  },
+  "XR1imv6n8x": {
+    "schedule_url": "https://neurips.cc/virtual/2026/poster/151848",
+    "publisher_url": "https://neurips.cc/virtual/2026/poster/151848",
+    "pdf_url": "https://openreview.net/pdf?id=XR1imv6n8x",
+    "authors": [
+      "Nicholas Teh",
+      "Paul W Goldberg"
+    ],
+    "verification_urls": [
+      "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "https://neurips.cc/virtual/2026/poster/151848",
+      "https://arxiv.org/abs/2610.37828v1"
+    ],
+    "verification_note": "署名已与作者公开的同题 NeurIPS 2026 会议版本核对。"
+  },
+  "XpnthdLoOn": {
+    "schedule_url": "https://neurips.cc/virtual/2026/poster/151812",
+    "publisher_url": "https://neurips.cc/virtual/2026/poster/151812",
+    "pdf_url": "https://openreview.net/pdf?id=XpnthdLoOn",
+    "authors": [
+      "Zhichen Liu",
+      "Tianle Lun",
+      "Yang Xu",
+      "Zhibin Wen",
+      "Hao An",
+      "Yulin Ou",
+      "Jianhui Xu",
+      "Hao Zhang",
+      "Wenyi Fang",
+      "YANG ZHENG"
+    ],
+    "verification_urls": [
+      "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "https://neurips.cc/virtual/2026/poster/151812",
+      "https://arxiv.org/pdf/2604.01025v2"
+    ],
+    "verification_note": "署名已与作者公开的同题 NeurIPS 2026 会议版本核对。"
+  },
+  "XzRoRbdbXp": {
+    "schedule_url": "https://neurips.cc/virtual/2026/poster/151790",
+    "publisher_url": "https://neurips.cc/virtual/2026/poster/151790",
+    "pdf_url": "https://openreview.net/pdf?id=XzRoRbdbXp",
+    "authors": [
+      "Runze Liu",
+      "Jiakang Wang",
+      "Fuzheng Zhang",
+      "Xiu Li",
+      "Guorui Zhou",
+      "Kun Gai",
+      "Ling Pan"
+    ],
+    "verification_urls": [
+      "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "https://neurips.cc/virtual/2026/poster/151790",
+      "https://arxiv.org/abs/2507.15778v3"
+    ],
+    "verification_note": "署名已与作者公开的同题 NeurIPS 2026 会议版本核对。"
+  },
+  "YRDiKZgtA9": {
+    "schedule_url": "https://neurips.cc/virtual/2026/poster/151744",
+    "publisher_url": "https://neurips.cc/virtual/2026/poster/151744",
+    "pdf_url": "https://openreview.net/pdf?id=YRDiKZgtA9",
+    "authors": [
+      "Kunhao Zheng",
+      "Pierre Chambon",
+      "Juliette Decugis",
+      "Jonas Gehring",
+      "Taco Cohen",
+      "Benjamin Negrevergne",
+      "Gabriel Synnaeve"
+    ],
+    "verification_urls": [
+      "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "https://neurips.cc/virtual/2026/poster/151744",
+      "https://arxiv.org/abs/2605.28751v2"
+    ],
+    "verification_note": "署名已与作者公开的同题 NeurIPS 2026 会议版本核对。"
+  },
+  "YTZM5qShYw": {
+    "schedule_url": "https://neurips.cc/virtual/2026/poster/151734",
+    "publisher_url": "https://neurips.cc/virtual/2026/poster/151734",
+    "pdf_url": "https://openreview.net/pdf?id=YTZM5qShYw",
+    "authors": [
+      "Shanghua Gao",
+      "Ada Fang",
+      "Marinka Zitnik"
+    ],
+    "verification_urls": [
+      "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "https://neurips.cc/virtual/2026/poster/151734",
+      "https://arxiv.org/pdf/2605.28655v2"
+    ],
+    "verification_note": "署名已与作者公开的同题 NeurIPS 2026 会议版本核对。"
+  },
+  "ZvH7ZrvJgK": {
+    "schedule_url": "https://neurips.cc/virtual/2026/poster/151537",
+    "publisher_url": "https://neurips.cc/virtual/2026/poster/151537",
+    "pdf_url": "https://openreview.net/pdf?id=ZvH7ZrvJgK",
+    "authors": [
+      "Zijun Gao",
+      "Chunbin Gu",
+      "Jinxi Xiang",
+      "Xiangde Luo",
+      "Pheng-Ann Heng"
+    ],
+    "verification_urls": [
+      "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "https://neurips.cc/virtual/2026/poster/151537",
+      "https://arxiv.org/abs/2609.36429v1"
+    ],
+    "verification_note": "署名已与作者公开的同题 NeurIPS 2026 会议版本核对。"
+  },
+  "ZxbHSaoFK1": {
+    "schedule_url": "https://neurips.cc/virtual/2026/poster/151534",
+    "publisher_url": "https://neurips.cc/virtual/2026/poster/151534",
+    "pdf_url": "https://openreview.net/pdf?id=ZxbHSaoFK1",
+    "authors": [
+      "Maojiang Su",
+      "Qijie Zhu",
+      "Yu Xiao",
+      "Shuyang Yu",
+      "Minshuo Chen",
+      "Zhaoran Wang",
+      "Han Liu"
+    ],
+    "verification_urls": [
+      "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "https://neurips.cc/virtual/2026/poster/151534",
+      "https://arxiv.org/abs/2610.28990v1"
+    ],
+    "verification_note": "署名已与作者公开的同题 NeurIPS 2026 会议版本核对。"
+  },
+  "aMYVuzvH3g": {
+    "schedule_url": "https://neurips.cc/virtual/2026/poster/151471",
+    "publisher_url": "https://neurips.cc/virtual/2026/poster/151471",
+    "pdf_url": "https://openreview.net/pdf?id=aMYVuzvH3g",
+    "authors": [
+      "Peng Chen",
+      "wenqiang wang",
+      "Yunkang Cao",
+      "Chengliang Liu",
+      "Wei Wang",
+      "Mingbo Yang",
+      "Li Shen",
+      "Wenqi Ren",
+      "XIAOCHUN CAO",
+      "Chao Huang"
+    ],
+    "verification_urls": [
+      "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "https://neurips.cc/virtual/2026/poster/151471",
+      "https://arxiv.org/pdf/2602.09850v4"
+    ],
+    "verification_note": "署名已与作者公开的同题 NeurIPS 2026 会议版本核对。"
+  },
+  "aZomMEAGSq": {
+    "schedule_url": "https://neurips.cc/virtual/2026/poster/151453",
+    "publisher_url": "https://neurips.cc/virtual/2026/poster/151453",
+    "pdf_url": "https://openreview.net/pdf?id=aZomMEAGSq",
+    "authors": [
+      "qing liu",
+      "Xinrui Chen",
+      "Yi Du",
+      "Ou Wu",
+      "Weiyao Zhu"
+    ],
+    "verification_urls": [
+      "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "https://neurips.cc/virtual/2026/poster/151453",
+      "https://arxiv.org/abs/2610.32501v1"
+    ],
+    "verification_note": "署名已与作者公开的同题 NeurIPS 2026 会议版本核对。"
+  },
+  "b7CsCWQwlK": {
+    "schedule_url": "https://neurips.cc/virtual/2026/poster/151365",
+    "publisher_url": "https://neurips.cc/virtual/2026/poster/151365",
+    "pdf_url": "https://openreview.net/pdf?id=b7CsCWQwlK",
+    "authors": [
+      "Dario Fenoglio",
+      "Pasquale Polverino",
+      "Akash Dhasade",
+      "Jacopo Quizi",
+      "Martin Gjoreski",
+      "Marc Langheinrich"
+    ],
+    "verification_urls": [
+      "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "https://neurips.cc/virtual/2026/poster/151365",
+      "https://arxiv.org/abs/2602.08617v3"
+    ],
+    "verification_note": "署名已与作者公开的同题 NeurIPS 2026 会议版本核对。"
+  },
+  "b9QDpSzHr4": {
+    "schedule_url": "https://neurips.cc/virtual/2026/poster/151359",
+    "publisher_url": "https://neurips.cc/virtual/2026/poster/151359",
+    "pdf_url": "https://openreview.net/pdf?id=b9QDpSzHr4",
+    "authors": [
+      "Junhyeon Bae",
+      "Jaebak Hwang",
+      "Gwanwoo Choi",
+      "Minung Kim",
+      "Seungyul Han"
+    ],
+    "verification_urls": [
+      "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "https://neurips.cc/virtual/2026/poster/151359",
+      "https://arxiv.org/abs/2610.40130v1"
+    ],
+    "verification_note": "署名已与作者公开的同题 NeurIPS 2026 会议版本核对。"
+  },
+  "boIBg7GaQo": {
+    "schedule_url": "https://neurips.cc/virtual/2026/poster/151246",
+    "publisher_url": "https://neurips.cc/virtual/2026/poster/151246",
+    "pdf_url": "https://openreview.net/pdf?id=boIBg7GaQo",
+    "authors": [
+      "Paul Setinek",
+      "Fabian Paischer",
+      "Nils Thuerey",
+      "Johannes Brandstetter",
+      "Felix Koehler"
+    ],
+    "verification_urls": [
+      "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "https://neurips.cc/virtual/2026/poster/151246",
+      "https://arxiv.org/abs/2610.17221v1"
+    ],
+    "verification_note": "署名已与作者公开的同题 NeurIPS 2026 会议版本核对。"
+  },
+  "cJeezfL5As": {
+    "schedule_url": "https://neurips.cc/virtual/2026/poster/151188",
+    "publisher_url": "https://neurips.cc/virtual/2026/poster/151188",
+    "pdf_url": "https://openreview.net/pdf?id=cJeezfL5As",
+    "authors": [
+      "Sreehari Rammohan",
+      "Yousef Yassin",
+      "Anthony Fuller",
+      "Junfeng Wen",
+      "Carl Vondrick",
+      "Evan Shelhamer"
+    ],
+    "verification_urls": [
+      "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "https://neurips.cc/virtual/2026/poster/151188",
+      "https://arxiv.org/abs/2609.04698v2"
+    ],
+    "verification_note": "署名已与作者公开的同题 NeurIPS 2026 会议版本核对。"
+  },
+  "fqMFvZ68kr": {
+    "schedule_url": "https://neurips.cc/virtual/2026/poster/150730",
+    "publisher_url": "https://neurips.cc/virtual/2026/poster/150730",
+    "pdf_url": "https://openreview.net/pdf?id=fqMFvZ68kr",
+    "authors": [
+      "Kuiye Ding",
+      "Yifan Hu",
+      "Hao Xue",
+      "Hanchen Wang"
+    ],
+    "verification_urls": [
+      "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "https://neurips.cc/virtual/2026/poster/150730",
+      "https://arxiv.org/abs/2608.05742v4"
+    ],
+    "verification_note": "署名已与作者公开的同题 NeurIPS 2026 会议版本核对。"
+  },
+  "g6toliY0op": {
+    "schedule_url": "https://neurips.cc/virtual/2026/poster/150708",
+    "publisher_url": "https://neurips.cc/virtual/2026/poster/150708",
+    "pdf_url": "https://openreview.net/pdf?id=g6toliY0op",
+    "authors": [
+      "Yiming Liu",
+      "Ben Wan",
+      "Tongxuan Liu",
+      "Ao Wang",
+      "Yuqi Xiong",
+      "Fan Zhang",
+      "Hui Chen",
+      "guiguang ding"
+    ],
+    "verification_urls": [
+      "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "https://neurips.cc/virtual/2026/poster/150708",
+      "https://arxiv.org/abs/2609.36433v1"
+    ],
+    "verification_note": "署名已与作者公开的同题 NeurIPS 2026 会议版本核对。"
+  },
+  "gQnti07s2m": {
+    "schedule_url": "https://neurips.cc/virtual/2026/poster/150654",
+    "publisher_url": "https://neurips.cc/virtual/2026/poster/150654",
+    "pdf_url": "https://openreview.net/pdf?id=gQnti07s2m",
+    "authors": [
+      "Jiahao Xu",
+      "Rui Hu",
+      "Zikai Zhang",
+      "Olivera Kotevska"
+    ],
+    "verification_urls": [
+      "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "https://neurips.cc/virtual/2026/poster/150654",
+      "https://arxiv.org/abs/2508.03829v4"
+    ],
+    "verification_note": "署名已与作者公开的同题 NeurIPS 2026 会议版本核对。"
+  },
+  "hlvxGsP8zJ": {
+    "schedule_url": "https://neurips.cc/virtual/2026/poster/150475",
+    "publisher_url": "https://neurips.cc/virtual/2026/poster/150475",
+    "pdf_url": "https://openreview.net/pdf?id=hlvxGsP8zJ",
+    "authors": [
+      "Chanho Kim",
+      "Muhammad Salman Ali",
+      "Kyeonghwan Gwak",
+      "Muhammad Shaheryar",
+      "Incheol Park",
+      "Jeongwan On",
+      "Seungryul Baek"
+    ],
+    "verification_urls": [
+      "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "https://neurips.cc/virtual/2026/poster/150475",
+      "https://arxiv.org/abs/2611.08330v1"
+    ],
+    "verification_note": "署名已与作者公开的同题 NeurIPS 2026 会议版本核对。"
+  },
+  "i0SU4iqgah": {
+    "schedule_url": "https://neurips.cc/virtual/2026/poster/150442",
+    "publisher_url": "https://neurips.cc/virtual/2026/poster/150442",
+    "pdf_url": "https://openreview.net/pdf?id=i0SU4iqgah",
+    "authors": [
+      "Otto Nyberg",
+      "Davide Tugnoli",
+      "Fausto Carcassi",
+      "Giovanni Cinà"
+    ],
+    "verification_urls": [
+      "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "https://neurips.cc/virtual/2026/poster/150442",
+      "https://arxiv.org/abs/2602.21889v4"
+    ],
+    "verification_note": "署名已与作者公开的同题 NeurIPS 2026 会议版本核对。"
+  },
+  "j99oLs1zyq": {
+    "schedule_url": "https://neurips.cc/virtual/2026/poster/150302",
+    "publisher_url": "https://neurips.cc/virtual/2026/poster/150302",
+    "pdf_url": "https://openreview.net/pdf?id=j99oLs1zyq",
+    "authors": [
+      "Seanie Lee",
+      "Sangwoo Park",
+      "Yumin Choi",
+      "Gyeongman Kim",
+      "Minki Kang",
+      "Jihun Yun",
+      "Sung Ju Hwang",
+      "Dongmin Park",
+      "Jongho Park"
+    ],
+    "verification_urls": [
+      "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "https://neurips.cc/virtual/2026/poster/150302",
+      "https://arxiv.org/abs/2601.23143v5"
+    ],
+    "verification_note": "署名已与作者公开的同题 NeurIPS 2026 会议版本核对。"
+  },
+  "jUAayjmSnv": {
+    "schedule_url": "https://neurips.cc/virtual/2026/poster/150262",
+    "publisher_url": "https://neurips.cc/virtual/2026/poster/150262",
+    "pdf_url": "https://openreview.net/pdf?id=jUAayjmSnv",
+    "authors": [
+      "Muhammad Asif Ali",
+      "Wenqing Wang",
+      "Huan wang",
+      "Mohammad Raza"
+    ],
+    "verification_urls": [
+      "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "https://neurips.cc/virtual/2026/poster/150262",
+      "https://arxiv.org/abs/2609.34660v3"
+    ],
+    "verification_note": "署名已与作者公开的同题 NeurIPS 2026 会议版本核对。"
+  },
+  "jfzDfme1bL": {
+    "schedule_url": "https://neurips.cc/virtual/2026/poster/150243",
+    "publisher_url": "https://neurips.cc/virtual/2026/poster/150243",
+    "pdf_url": "https://openreview.net/pdf?id=jfzDfme1bL",
+    "authors": [
+      "Theofilos Mailis",
+      "Theodore Papamarkou",
+      "Andreas Ktenidis",
+      "Kalliopi-Christina Despotidou",
+      "Konstantinos Filippopolitis",
+      "Yannis Foufoulas",
+      "Thanasis-Michail Karampatsis",
+      "Evdokia Mailli",
+      "Yannis Ioannidis"
+    ],
+    "verification_urls": [
+      "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "https://neurips.cc/virtual/2026/poster/150243",
+      "https://arxiv.org/abs/2605.21103v2"
+    ],
+    "verification_note": "署名已与作者公开的同题 NeurIPS 2026 会议版本核对。"
+  },
+  "kCWbL63oQy": {
+    "schedule_url": "https://neurips.cc/virtual/2026/poster/150163",
+    "publisher_url": "https://neurips.cc/virtual/2026/poster/150163",
+    "pdf_url": "https://openreview.net/pdf?id=kCWbL63oQy",
+    "authors": [
+      "Younghwan Kil",
+      "Giung Nam",
+      "Joonhyeong Park",
+      "Jinwoo Shin",
+      "Juho Lee"
+    ],
+    "verification_urls": [
+      "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "https://neurips.cc/virtual/2026/poster/150163",
+      "https://arxiv.org/abs/2611.20623v1"
+    ],
+    "verification_note": "署名已与作者公开的同题 NeurIPS 2026 会议版本核对。"
+  },
+  "mM9yiKjZ8m": {
+    "schedule_url": "https://neurips.cc/virtual/2026/poster/149903",
+    "publisher_url": "https://neurips.cc/virtual/2026/poster/149903",
+    "pdf_url": "https://openreview.net/pdf?id=mM9yiKjZ8m",
+    "authors": [
+      "Jinlong Yang",
+      "Lizilin",
+      "Jinke Wu",
+      "Yao Zhou"
+    ],
+    "verification_urls": [
+      "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "https://neurips.cc/virtual/2026/poster/149903",
+      "https://arxiv.org/abs/2611.10514v1"
+    ],
+    "verification_note": "署名已与作者公开的同题 NeurIPS 2026 会议版本核对。"
+  },
+  "mQqvzWsweC": {
+    "schedule_url": "https://neurips.cc/virtual/2026/poster/149895",
+    "publisher_url": "https://neurips.cc/virtual/2026/poster/149895",
+    "pdf_url": "https://openreview.net/pdf?id=mQqvzWsweC",
+    "authors": [
+      "Jiefu Zhang",
+      "Yang Xu",
+      "Haixiang Sun",
+      "Zihan Zhou",
+      "Tianyu Cao",
+      "Vaneet Aggarwal"
+    ],
+    "verification_urls": [
+      "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "https://neurips.cc/virtual/2026/poster/149895",
+      "https://arxiv.org/abs/2605.05973v2"
+    ],
+    "verification_note": "署名已与作者公开的同题 NeurIPS 2026 会议版本核对。"
+  },
+  "nooJ7FeVj4": {
+    "schedule_url": "https://neurips.cc/virtual/2026/poster/149725",
+    "publisher_url": "https://neurips.cc/virtual/2026/poster/149725",
+    "pdf_url": "https://openreview.net/pdf?id=nooJ7FeVj4",
+    "authors": [
+      "Sangwoo Park",
+      "Woongyeong Yeo",
+      "Seanie Lee",
+      "Yumin Choi",
+      "Hyomin Lee",
+      "Kangsan Kim",
+      "Jinheon Baek",
+      "Seong Joon Oh",
+      "Sung Ju Hwang"
+    ],
+    "verification_urls": [
+      "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "https://neurips.cc/virtual/2026/poster/149725",
+      "https://arxiv.org/pdf/2605.20258v2"
+    ],
+    "verification_note": "署名已与作者公开的同题 NeurIPS 2026 会议版本核对。"
+  },
+  "oFWYxd9QWu": {
+    "schedule_url": "https://neurips.cc/virtual/2026/poster/149679",
+    "publisher_url": "https://neurips.cc/virtual/2026/poster/149679",
+    "pdf_url": "https://openreview.net/pdf?id=oFWYxd9QWu",
+    "authors": [
+      "Dong Li",
+      "Yanchi Liu",
+      "Xujiang Zhao",
+      "Wei Cheng",
+      "Zhengzhang Chen",
+      "Xintao Wu",
+      "Zhong Chen",
+      "Haifeng Chen",
+      "Chen Zhao"
+    ],
+    "verification_urls": [
+      "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "https://neurips.cc/virtual/2026/poster/149679",
+      "https://arxiv.org/pdf/2607.21609v2"
+    ],
+    "verification_note": "署名已与作者公开的同题 NeurIPS 2026 会议版本核对。"
+  },
+  "oVx8Urehhw": {
+    "schedule_url": "https://neurips.cc/virtual/2026/poster/149645",
+    "publisher_url": "https://neurips.cc/virtual/2026/poster/149645",
+    "pdf_url": "https://openreview.net/pdf?id=oVx8Urehhw",
+    "authors": [
+      "Zhisheng Zhang",
+      "Yifan Mi",
+      "Yixuan Zhou",
+      "Haiyun Li",
+      "Shengbo Cai",
+      "dongfu song",
+      "Ziang Xu",
+      "Jie Hao",
+      "Zhiyong Wu"
+    ],
+    "verification_urls": [
+      "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "https://neurips.cc/virtual/2026/poster/149645",
+      "https://arxiv.org/abs/2611.14929v1"
+    ],
+    "verification_note": "署名已与作者公开的同题 NeurIPS 2026 会议版本核对。"
+  },
+  "opzL6gPOhn": {
+    "schedule_url": "https://neurips.cc/virtual/2026/poster/149607",
+    "publisher_url": "https://neurips.cc/virtual/2026/poster/149607",
+    "pdf_url": "https://openreview.net/pdf?id=opzL6gPOhn",
+    "authors": [
+      "Guanyu Chen",
+      "Shengze Xu",
+      "Pengwei Liu",
+      "Xingyu Ren",
+      "Pengkai Wang",
+      "Antonios Armaou",
+      "Tieyong Zeng",
+      "Dong Ni"
+    ],
+    "verification_urls": [
+      "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "https://neurips.cc/virtual/2026/poster/149607",
+      "https://arxiv.org/abs/2610.38273v2"
+    ],
+    "verification_note": "署名已与作者公开的同题 NeurIPS 2026 会议版本核对。"
+  },
+  "p8XR2JNWfi": {
+    "schedule_url": "https://neurips.cc/virtual/2026/poster/149573",
+    "publisher_url": "https://neurips.cc/virtual/2026/poster/149573",
+    "pdf_url": "https://openreview.net/pdf?id=p8XR2JNWfi",
+    "authors": [
+      "Gonçalo Guiomar",
+      "Elia Torre",
+      "Victoria Shavina",
+      "Pehuen Moure",
+      "Mario Giulianelli",
+      "Shih-Chii Liu",
+      "Valerio Mante"
+    ],
+    "verification_urls": [
+      "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "https://neurips.cc/virtual/2026/poster/149573",
+      "https://arxiv.org/abs/2602.08693v2"
+    ],
+    "verification_note": "署名已与作者公开的同题 NeurIPS 2026 会议版本核对。"
+  },
+  "tM4m7NFSe4": {
+    "schedule_url": "https://neurips.cc/virtual/2026/poster/149030",
+    "publisher_url": "https://neurips.cc/virtual/2026/poster/149030",
+    "pdf_url": "https://openreview.net/pdf?id=tM4m7NFSe4",
+    "authors": [
+      "Jian Zhong",
+      "Zeyu Liu",
+      "Pingchuan Cao",
+      "Rongduo Han",
+      "Shunye Tang",
+      "Guohuan Xie",
+      "Mingyuan Qin",
+      "Ran Ji",
+      "Xiao Liang",
+      "Wei Wang",
+      "Haining Zhang"
+    ],
+    "verification_urls": [
+      "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "https://neurips.cc/virtual/2026/poster/149030",
+      "https://arxiv.org/abs/2610.29467v1"
+    ],
+    "verification_note": "署名已与作者公开的同题 NeurIPS 2026 会议版本核对。"
+  },
+  "v1KYgyV6TY": {
+    "schedule_url": "https://neurips.cc/virtual/2026/poster/148802",
+    "publisher_url": "https://neurips.cc/virtual/2026/poster/148802",
+    "pdf_url": "https://openreview.net/pdf?id=v1KYgyV6TY",
+    "authors": [
+      "Dongyao Chen",
+      "Jiayun Lei",
+      "Zhiyuan Ji",
+      "Zhiying Deng",
+      "Wei Liu",
+      "Xiaobo sun"
+    ],
+    "verification_urls": [
+      "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "https://neurips.cc/virtual/2026/poster/148802",
+      "https://arxiv.org/pdf/2611.12995v1"
+    ],
+    "verification_note": "署名已与作者公开的同题 NeurIPS 2026 会议版本核对。"
+  },
+  "vHPQM0CONK": {
+    "schedule_url": "https://neurips.cc/virtual/2026/poster/148753",
+    "publisher_url": "https://neurips.cc/virtual/2026/poster/148753",
+    "pdf_url": "https://openreview.net/pdf?id=vHPQM0CONK",
+    "authors": [
+      "Ejafa Bassam",
+      "Konstantin Garbers",
+      "Yingsheng Geng",
+      "Dalton Jens",
+      "Jiaxu Qian",
+      "Guyue Liu"
+    ],
+    "verification_urls": [
+      "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "https://neurips.cc/virtual/2026/poster/148753",
+      "https://arxiv.org/abs/2610.38265v1"
+    ],
+    "verification_note": "署名已与作者公开的同题 NeurIPS 2026 会议版本核对。"
+  },
+  "wstD80hIpm": {
+    "schedule_url": "https://neurips.cc/virtual/2026/poster/148569",
+    "publisher_url": "https://neurips.cc/virtual/2026/poster/148569",
+    "pdf_url": "https://openreview.net/pdf?id=wstD80hIpm",
+    "authors": [
+      "Yulong Yang",
+      "Jiayin Liu",
+      "Vineet Bansal",
+      "Christine Allen-Blanchette"
+    ],
+    "verification_urls": [
+      "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "https://neurips.cc/virtual/2026/poster/148569",
+      "https://arxiv.org/abs/2509.23003v4"
+    ],
+    "verification_note": "署名已与作者公开的同题 NeurIPS 2026 会议版本核对。"
+  },
+  "xTSX3ivXEZ": {
+    "schedule_url": "https://neurips.cc/virtual/2026/poster/148484",
+    "publisher_url": "https://neurips.cc/virtual/2026/poster/148484",
+    "pdf_url": "https://openreview.net/pdf?id=xTSX3ivXEZ",
+    "authors": [
+      "Xiang Li",
+      "Nan Jiang"
+    ],
+    "verification_urls": [
+      "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "https://neurips.cc/virtual/2026/poster/148484",
+      "https://arxiv.org/pdf/2605.06474v3"
+    ],
+    "verification_note": "署名已与作者公开的同题 NeurIPS 2026 会议版本核对。"
+  },
+  "yNPYdsVguR": {
+    "schedule_url": "https://neurips.cc/virtual/2026/poster/148370",
+    "publisher_url": "https://neurips.cc/virtual/2026/poster/148370",
+    "pdf_url": "https://openreview.net/pdf?id=yNPYdsVguR",
+    "authors": [
+      "Guoxia Wang",
+      "Qianyue He",
+      "Siming Wu",
+      "Haoyang Xie",
+      "Qiwen Bao",
+      "Jinle Zeng",
+      "Jiabin Yang",
+      "TIAN WU",
+      "Dianhai Yu"
+    ],
+    "verification_urls": [
+      "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "https://neurips.cc/virtual/2026/poster/148370",
+      "https://arxiv.org/abs/2610.17901v1"
+    ],
+    "verification_note": "署名已与作者公开的同题 NeurIPS 2026 会议版本核对。"
+  },
+  "yZlaqwakuc": {
+    "schedule_url": "https://neurips.cc/virtual/2026/poster/148339",
+    "publisher_url": "https://neurips.cc/virtual/2026/poster/148339",
+    "pdf_url": "https://openreview.net/pdf?id=yZlaqwakuc",
+    "authors": [
+      "Zhiren Gong",
+      "Yikun Hou",
+      "Zihao Zeng",
+      "Ming Xiao",
+      "Chau Yuen",
+      "Wei Yang Bryan Lim"
+    ],
+    "verification_urls": [
+      "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "https://neurips.cc/virtual/2026/poster/148339",
+      "https://arxiv.org/pdf/2609.16055v2"
+    ],
+    "verification_note": "署名已与作者公开的同题 NeurIPS 2026 会议版本核对。"
+  },
+  "hO8NU92Rtb": {
+    "schedule_url": "https://neurips.cc/virtual/2026/poster/150540",
+    "publisher_url": "https://neurips.cc/virtual/2026/poster/150540",
+    "pdf_url": "https://openreview.net/pdf?id=hO8NU92Rtb",
+    "verification_urls": [
+      "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "https://openreview.net/forum?id=hO8NU92Rtb"
+    ]
+  },
+  "rbIH0DXMsW": {
+    "schedule_url": "https://neurips.cc/virtual/2026/poster/149266",
+    "publisher_url": "https://neurips.cc/virtual/2026/poster/149266",
+    "pdf_url": "https://openreview.net/pdf?id=rbIH0DXMsW",
+    "verification_urls": [
+      "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "https://openreview.net/forum?id=rbIH0DXMsW"
+    ]
+  },
+  "IRTohTNxhM": {
+    "schedule_url": "https://neurips.cc/virtual/2026/poster/153824",
+    "publisher_url": "https://neurips.cc/virtual/2026/poster/153824",
+    "pdf_url": "https://openreview.net/pdf?id=IRTohTNxhM",
+    "verification_urls": [
+      "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "https://openreview.net/forum?id=IRTohTNxhM"
+    ]
+  },
+  "U280pm3mcR": {
+    "schedule_url": "https://neurips.cc/virtual/2026/poster/152312",
+    "publisher_url": "https://neurips.cc/virtual/2026/poster/152312",
+    "pdf_url": "https://openreview.net/pdf?id=U280pm3mcR",
+    "verification_urls": [
+      "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "https://openreview.net/forum?id=U280pm3mcR"
+    ]
+  },
+  "qoanAQUemS": {
+    "schedule_url": "https://neurips.cc/virtual/2026/poster/149340",
+    "publisher_url": "https://neurips.cc/virtual/2026/poster/149340",
+    "pdf_url": "https://openreview.net/pdf?id=qoanAQUemS",
+    "verification_urls": [
+      "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "https://openreview.net/forum?id=qoanAQUemS"
+    ]
+  },
+  "lwteHS4l8A": {
+    "schedule_url": "https://neurips.cc/virtual/2026/poster/149953",
+    "publisher_url": "https://neurips.cc/virtual/2026/poster/149953",
+    "pdf_url": "https://openreview.net/pdf?id=lwteHS4l8A",
+    "verification_urls": [
+      "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "https://openreview.net/forum?id=lwteHS4l8A"
+    ]
+  },
+  "swVrjlNX4Q": {
+    "schedule_url": "https://neurips.cc/virtual/2026/poster/149098",
+    "publisher_url": "https://neurips.cc/virtual/2026/poster/149098",
+    "pdf_url": "https://openreview.net/pdf?id=swVrjlNX4Q",
+    "verification_urls": [
+      "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "https://openreview.net/forum?id=swVrjlNX4Q"
+    ]
+  },
+  "FikEkhzT3F": {
+    "schedule_url": "https://neurips.cc/virtual/2026/poster/154172",
+    "publisher_url": "https://neurips.cc/virtual/2026/poster/154172",
+    "pdf_url": "https://openreview.net/pdf?id=FikEkhzT3F",
+    "verification_urls": [
+      "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "https://openreview.net/forum?id=FikEkhzT3F"
+    ]
+  },
+  "DP5UdHKCti": {
+    "schedule_url": "https://neurips.cc/virtual/2026/poster/154463",
+    "publisher_url": "https://neurips.cc/virtual/2026/poster/154463",
+    "pdf_url": "https://openreview.net/pdf?id=DP5UdHKCti",
+    "verification_urls": [
+      "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "https://openreview.net/forum?id=DP5UdHKCti"
+    ]
+  },
+  "DDvFxExo8j": {
+    "schedule_url": "https://neurips.cc/virtual/2026/poster/154490",
+    "publisher_url": "https://neurips.cc/virtual/2026/poster/154490",
+    "pdf_url": "https://openreview.net/pdf?id=DDvFxExo8j",
+    "verification_urls": [
+      "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "https://openreview.net/forum?id=DDvFxExo8j"
+    ]
+  },
+  "DA12jH1hET": {
+    "schedule_url": "https://neurips.cc/virtual/2026/poster/154497",
+    "publisher_url": "https://neurips.cc/virtual/2026/poster/154497",
+    "pdf_url": "https://openreview.net/pdf?id=DA12jH1hET",
+    "verification_urls": [
+      "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "https://openreview.net/forum?id=DA12jH1hET"
+    ]
+  },
+  "ByO41cYGxg": {
+    "schedule_url": "https://neurips.cc/virtual/2026/poster/154659",
+    "publisher_url": "https://neurips.cc/virtual/2026/poster/154659",
+    "pdf_url": "https://openreview.net/pdf?id=ByO41cYGxg",
+    "verification_urls": [
+      "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "https://openreview.net/forum?id=ByO41cYGxg"
+    ]
+  },
+  "4DVNqdoLKl": {
+    "schedule_url": "https://neurips.cc/virtual/2026/poster/155618",
+    "publisher_url": "https://neurips.cc/virtual/2026/poster/155618",
+    "pdf_url": "https://openreview.net/pdf?id=4DVNqdoLKl",
+    "verification_urls": [
+      "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "https://openreview.net/forum?id=4DVNqdoLKl"
+    ]
+  },
+  "Eidz3t6qmk": {
+    "schedule_url": "https://neurips.cc/virtual/2026/poster/154303",
+    "publisher_url": "https://neurips.cc/virtual/2026/poster/154303",
+    "pdf_url": "https://openreview.net/pdf?id=Eidz3t6qmk",
+    "verification_urls": [
+      "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "https://openreview.net/forum?id=Eidz3t6qmk"
+    ]
+  },
+  "A71gEbBJUL": {
+    "schedule_url": "https://neurips.cc/virtual/2026/poster/154897",
+    "publisher_url": "https://neurips.cc/virtual/2026/poster/154897",
+    "pdf_url": "https://openreview.net/pdf?id=A71gEbBJUL",
+    "verification_urls": [
+      "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "https://openreview.net/forum?id=A71gEbBJUL"
+    ]
+  },
+  "9mEBiUiVG1": {
+    "schedule_url": "https://neurips.cc/virtual/2026/poster/154941",
+    "publisher_url": "https://neurips.cc/virtual/2026/poster/154941",
+    "pdf_url": "https://openreview.net/pdf?id=9mEBiUiVG1",
+    "verification_urls": [
+      "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "https://openreview.net/forum?id=9mEBiUiVG1"
+    ]
+  },
+  "7683TYQZFN": {
+    "schedule_url": "https://neurips.cc/virtual/2026/poster/155253",
+    "publisher_url": "https://neurips.cc/virtual/2026/poster/155253",
+    "pdf_url": "https://openreview.net/pdf?id=7683TYQZFN",
+    "verification_urls": [
+      "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "https://openreview.net/forum?id=7683TYQZFN"
+    ]
+  },
+  "5aiycPi3Qu": {
+    "schedule_url": "https://neurips.cc/virtual/2026/poster/155440",
+    "publisher_url": "https://neurips.cc/virtual/2026/poster/155440",
+    "pdf_url": "https://openreview.net/pdf?id=5aiycPi3Qu",
+    "verification_urls": [
+      "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "https://openreview.net/forum?id=5aiycPi3Qu"
+    ]
+  },
+  "fnQkgTUCzX": {
+    "schedule_url": "https://neurips.cc/virtual/2026/poster/150734",
+    "publisher_url": "https://neurips.cc/virtual/2026/poster/150734",
+    "pdf_url": "https://openreview.net/pdf?id=fnQkgTUCzX",
+    "verification_urls": [
+      "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "https://openreview.net/forum?id=fnQkgTUCzX"
+    ]
+  },
+  "4Mid5GMDGS": {
+    "schedule_url": "https://neurips.cc/virtual/2026/poster/155600",
+    "publisher_url": "https://neurips.cc/virtual/2026/poster/155600",
+    "pdf_url": "https://openreview.net/pdf?id=4Mid5GMDGS",
+    "verification_urls": [
+      "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "https://openreview.net/forum?id=4Mid5GMDGS"
+    ]
+  },
+  "3DiNfT64V7": {
+    "schedule_url": "https://neurips.cc/virtual/2026/poster/155750",
+    "publisher_url": "https://neurips.cc/virtual/2026/poster/155750",
+    "pdf_url": "https://openreview.net/pdf?id=3DiNfT64V7",
+    "verification_urls": [
+      "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "https://openreview.net/forum?id=3DiNfT64V7"
+    ]
+  },
+  "2mdgP5ws1o": {
+    "schedule_url": "https://neurips.cc/virtual/2026/poster/155800",
+    "publisher_url": "https://neurips.cc/virtual/2026/poster/155800",
+    "pdf_url": "https://openreview.net/pdf?id=2mdgP5ws1o",
+    "verification_urls": [
+      "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "https://openreview.net/forum?id=2mdgP5ws1o"
+    ]
+  },
+  "gIGw6hwmJz": {
+    "schedule_url": "https://neurips.cc/virtual/2026/poster/150681",
+    "publisher_url": "https://neurips.cc/virtual/2026/poster/150681",
+    "pdf_url": "https://openreview.net/pdf?id=gIGw6hwmJz",
+    "verification_urls": [
+      "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "https://openreview.net/forum?id=gIGw6hwmJz"
+    ]
+  },
+  "2OSsvaeOHi": {
+    "schedule_url": "https://neurips.cc/virtual/2026/poster/155856",
+    "publisher_url": "https://neurips.cc/virtual/2026/poster/155856",
+    "pdf_url": "https://openreview.net/pdf?id=2OSsvaeOHi",
+    "verification_urls": [
+      "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "https://openreview.net/forum?id=2OSsvaeOHi"
+    ]
+  },
+  "q4iZrZtAjJ": {
+    "schedule_url": "https://neurips.cc/virtual/2026/poster/149440",
+    "publisher_url": "https://neurips.cc/virtual/2026/poster/149440",
+    "pdf_url": "https://openreview.net/pdf?id=q4iZrZtAjJ",
+    "verification_urls": [
+      "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "https://openreview.net/forum?id=q4iZrZtAjJ"
+    ]
+  },
+  "vCft9tPVmL": {
+    "schedule_url": "https://neurips.cc/virtual/2026/poster/148768",
+    "publisher_url": "https://neurips.cc/virtual/2026/poster/148768",
+    "pdf_url": "https://openreview.net/pdf?id=vCft9tPVmL",
+    "verification_urls": [
+      "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "https://openreview.net/forum?id=vCft9tPVmL"
+    ]
+  },
+  "7UwsQGxwFQ": {
+    "schedule_url": "https://neurips.cc/virtual/2026/poster/155206",
+    "publisher_url": "https://neurips.cc/virtual/2026/poster/155206",
+    "pdf_url": "https://openreview.net/pdf?id=7UwsQGxwFQ",
+    "verification_urls": [
+      "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "https://openreview.net/forum?id=7UwsQGxwFQ"
+    ]
+  },
+  "zcI6E4WHeK": {
+    "schedule_url": "https://neurips.cc/virtual/2026/poster/148197",
+    "publisher_url": "https://neurips.cc/virtual/2026/poster/148197",
+    "pdf_url": "https://openreview.net/pdf?id=zcI6E4WHeK",
+    "verification_urls": [
+      "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "https://openreview.net/forum?id=zcI6E4WHeK"
+    ]
+  },
+  "mRzgdbaTNp": {
+    "schedule_url": "https://neurips.cc/virtual/2026/poster/149894",
+    "publisher_url": "https://neurips.cc/virtual/2026/poster/149894",
+    "pdf_url": "https://openreview.net/pdf?id=mRzgdbaTNp",
+    "verification_urls": [
+      "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "https://openreview.net/forum?id=mRzgdbaTNp"
+    ]
+  },
+  "pVNs5UOYq3": {
+    "schedule_url": "https://neurips.cc/virtual/2026/poster/149524",
+    "publisher_url": "https://neurips.cc/virtual/2026/poster/149524",
+    "pdf_url": "https://openreview.net/pdf?id=pVNs5UOYq3",
+    "verification_urls": [
+      "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "https://openreview.net/forum?id=pVNs5UOYq3"
+    ]
+  },
+  "a30XWAYlaJ": {
+    "schedule_url": "https://neurips.cc/virtual/2026/poster/151520",
+    "publisher_url": "https://neurips.cc/virtual/2026/poster/151520",
+    "pdf_url": "https://openreview.net/pdf?id=a30XWAYlaJ",
+    "verification_urls": [
+      "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "https://openreview.net/forum?id=a30XWAYlaJ"
+    ]
+  },
+  "a5qQCbrc2b": {
+    "schedule_url": "https://neurips.cc/virtual/2026/poster/151513",
+    "publisher_url": "https://neurips.cc/virtual/2026/poster/151513",
+    "pdf_url": "https://openreview.net/pdf?id=a5qQCbrc2b",
+    "verification_urls": [
+      "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "https://openreview.net/forum?id=a5qQCbrc2b"
+    ]
+  },
+  "YgN3LimhOJ": {
+    "schedule_url": "https://neurips.cc/virtual/2026/poster/151700",
+    "publisher_url": "https://neurips.cc/virtual/2026/poster/151700",
+    "pdf_url": "https://openreview.net/pdf?id=YgN3LimhOJ",
+    "verification_urls": [
+      "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "https://openreview.net/forum?id=YgN3LimhOJ"
+    ]
+  },
+  "tin36Zr1Ue": {
+    "schedule_url": "https://neurips.cc/virtual/2026/poster/148982",
+    "publisher_url": "https://neurips.cc/virtual/2026/poster/148982",
+    "pdf_url": "https://openreview.net/pdf?id=tin36Zr1Ue",
+    "verification_urls": [
+      "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "https://openreview.net/forum?id=tin36Zr1Ue"
+    ]
+  },
+  "C7T2iGG1Zy": {
+    "schedule_url": "https://neurips.cc/virtual/2026/poster/154638",
+    "publisher_url": "https://neurips.cc/virtual/2026/poster/154638",
+    "pdf_url": "https://openreview.net/pdf?id=C7T2iGG1Zy",
+    "verification_urls": [
+      "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "https://openreview.net/forum?id=C7T2iGG1Zy"
+    ]
+  },
+  "v81L38ZyrQ": {
+    "schedule_url": "https://neurips.cc/virtual/2026/poster/148778",
+    "publisher_url": "https://neurips.cc/virtual/2026/poster/148778",
+    "pdf_url": "https://openreview.net/pdf?id=v81L38ZyrQ",
+    "verification_urls": [
+      "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "https://openreview.net/forum?id=v81L38ZyrQ"
+    ]
+  },
+  "uhe6KW6jyO": {
+    "schedule_url": "https://neurips.cc/virtual/2026/poster/148849",
+    "publisher_url": "https://neurips.cc/virtual/2026/poster/148849",
+    "pdf_url": "https://openreview.net/pdf?id=uhe6KW6jyO",
+    "verification_urls": [
+      "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "https://openreview.net/forum?id=uhe6KW6jyO"
+    ]
+  },
+  "yglphSefi0": {
+    "schedule_url": "https://neurips.cc/virtual/2026/poster/148321",
+    "publisher_url": "https://neurips.cc/virtual/2026/poster/148321",
+    "pdf_url": "https://openreview.net/pdf?id=yglphSefi0",
+    "verification_urls": [
+      "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "https://openreview.net/forum?id=yglphSefi0"
+    ]
+  },
+  "0Hg7gv5gwK": {
+    "schedule_url": "https://neurips.cc/virtual/2026/poster/156114",
+    "publisher_url": "https://neurips.cc/virtual/2026/poster/156114",
+    "pdf_url": "https://openreview.net/pdf?id=0Hg7gv5gwK",
+    "verification_urls": [
+      "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "https://openreview.net/forum?id=0Hg7gv5gwK"
+    ]
+  },
+  "Hd6Qc6G8J4": {
+    "schedule_url": "https://neurips.cc/virtual/2026/poster/153924",
+    "publisher_url": "https://neurips.cc/virtual/2026/poster/153924",
+    "pdf_url": "https://openreview.net/pdf?id=Hd6Qc6G8J4",
+    "verification_urls": [
+      "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "https://openreview.net/forum?id=Hd6Qc6G8J4"
+    ]
+  },
+  "YYzvip7hPZ": {
+    "schedule_url": "https://neurips.cc/virtual/2026/poster/151725",
+    "publisher_url": "https://neurips.cc/virtual/2026/poster/151725",
+    "pdf_url": "https://openreview.net/pdf?id=YYzvip7hPZ",
+    "verification_urls": [
+      "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "https://openreview.net/forum?id=YYzvip7hPZ"
+    ]
+  },
+  "GlpxwFNGx2": {
+    "schedule_url": "https://neurips.cc/virtual/2026/poster/154032",
+    "publisher_url": "https://neurips.cc/virtual/2026/poster/154032",
+    "pdf_url": "https://openreview.net/pdf?id=GlpxwFNGx2",
+    "verification_urls": [
+      "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "https://openreview.net/forum?id=GlpxwFNGx2"
+    ]
+  },
+  "tDL6QlELOi": {
+    "schedule_url": "https://neurips.cc/virtual/2026/poster/149055",
+    "publisher_url": "https://neurips.cc/virtual/2026/poster/149055",
+    "pdf_url": "https://openreview.net/pdf?id=tDL6QlELOi",
+    "verification_urls": [
+      "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "https://openreview.net/forum?id=tDL6QlELOi"
+    ]
+  },
+  "sTDb6ukoob": {
+    "schedule_url": "https://neurips.cc/virtual/2026/poster/149150",
+    "publisher_url": "https://neurips.cc/virtual/2026/poster/149150",
+    "pdf_url": "https://openreview.net/pdf?id=sTDb6ukoob",
+    "verification_urls": [
+      "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "https://openreview.net/forum?id=sTDb6ukoob"
+    ]
+  },
+  "PGq5jFALJa": {
+    "schedule_url": "https://neurips.cc/virtual/2026/poster/152937",
+    "publisher_url": "https://neurips.cc/virtual/2026/poster/152937",
+    "pdf_url": "https://openreview.net/pdf?id=PGq5jFALJa",
+    "verification_urls": [
+      "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "https://openreview.net/forum?id=PGq5jFALJa"
+    ]
+  },
+  "3yresnLxCf": {
+    "schedule_url": "https://neurips.cc/virtual/2026/poster/155658",
+    "publisher_url": "https://neurips.cc/virtual/2026/poster/155658",
+    "pdf_url": "https://openreview.net/pdf?id=3yresnLxCf",
+    "verification_urls": [
+      "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "https://openreview.net/forum?id=3yresnLxCf"
+    ]
+  },
+  "j164YLIssM": {
+    "schedule_url": "https://neurips.cc/virtual/2026/poster/150314",
+    "publisher_url": "https://neurips.cc/virtual/2026/poster/150314",
+    "pdf_url": "https://openreview.net/pdf?id=j164YLIssM",
+    "verification_urls": [
+      "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "https://openreview.net/forum?id=j164YLIssM"
+    ]
+  },
+  "fqsWkQnA9w": {
+    "schedule_url": "https://neurips.cc/virtual/2026/poster/150728",
+    "publisher_url": "https://neurips.cc/virtual/2026/poster/150728",
+    "pdf_url": "https://openreview.net/pdf?id=fqsWkQnA9w",
+    "verification_urls": [
+      "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "https://openreview.net/forum?id=fqsWkQnA9w"
+    ]
+  },
+  "juTALxlaPs": {
+    "schedule_url": "https://neurips.cc/virtual/2026/poster/150211",
+    "publisher_url": "https://neurips.cc/virtual/2026/poster/150211",
+    "pdf_url": "https://openreview.net/pdf?id=juTALxlaPs",
+    "verification_urls": [
+      "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "https://openreview.net/forum?id=juTALxlaPs"
+    ]
+  },
+  "ppj0Eq4Y6y": {
+    "schedule_url": "https://neurips.cc/virtual/2026/poster/149475",
+    "publisher_url": "https://neurips.cc/virtual/2026/poster/149475",
+    "pdf_url": "https://openreview.net/pdf?id=ppj0Eq4Y6y",
+    "verification_urls": [
+      "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "https://openreview.net/forum?id=ppj0Eq4Y6y"
+    ]
+  },
+  "Xv450nsgRJ": {
+    "schedule_url": "https://neurips.cc/virtual/2026/poster/151799",
+    "publisher_url": "https://neurips.cc/virtual/2026/poster/151799",
+    "pdf_url": "https://openreview.net/pdf?id=Xv450nsgRJ",
+    "verification_urls": [
+      "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "https://openreview.net/forum?id=Xv450nsgRJ"
+    ]
+  },
+  "pP7kJXjPeY": {
+    "schedule_url": "https://neurips.cc/virtual/2026/poster/149538",
+    "publisher_url": "https://neurips.cc/virtual/2026/poster/149538",
+    "pdf_url": "https://openreview.net/pdf?id=pP7kJXjPeY",
+    "verification_urls": [
+      "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "https://openreview.net/forum?id=pP7kJXjPeY"
+    ]
+  },
+  "ouh5P3tlCS": {
+    "schedule_url": "https://neurips.cc/virtual/2026/poster/149598",
+    "publisher_url": "https://neurips.cc/virtual/2026/poster/149598",
+    "pdf_url": "https://openreview.net/pdf?id=ouh5P3tlCS",
+    "verification_urls": [
+      "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "https://openreview.net/forum?id=ouh5P3tlCS"
+    ]
+  },
+  "dPSEe9I3nw": {
+    "schedule_url": "https://neurips.cc/virtual/2026/poster/151044",
+    "publisher_url": "https://neurips.cc/virtual/2026/poster/151044",
+    "pdf_url": "https://openreview.net/pdf?id=dPSEe9I3nw",
+    "verification_urls": [
+      "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "https://openreview.net/forum?id=dPSEe9I3nw"
+    ]
+  },
+  "zJiRNIyndn": {
+    "schedule_url": "https://neurips.cc/virtual/2026/poster/148246",
+    "publisher_url": "https://neurips.cc/virtual/2026/poster/148246",
+    "pdf_url": "https://openreview.net/pdf?id=zJiRNIyndn",
+    "verification_urls": [
+      "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "https://openreview.net/forum?id=zJiRNIyndn"
+    ]
+  },
+  "yZCszLIehq": {
+    "schedule_url": "https://neurips.cc/virtual/2026/poster/148340",
+    "publisher_url": "https://neurips.cc/virtual/2026/poster/148340",
+    "pdf_url": "https://openreview.net/pdf?id=yZCszLIehq",
+    "verification_urls": [
+      "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "https://openreview.net/forum?id=yZCszLIehq"
+    ]
+  },
+  "yRKg6vh4uv": {
+    "schedule_url": "https://neurips.cc/virtual/2026/poster/148362",
+    "publisher_url": "https://neurips.cc/virtual/2026/poster/148362",
+    "pdf_url": "https://openreview.net/pdf?id=yRKg6vh4uv",
+    "verification_urls": [
+      "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "https://openreview.net/forum?id=yRKg6vh4uv"
+    ]
+  },
+  "SoPlIu3TgX": {
+    "schedule_url": "https://neurips.cc/virtual/2026/poster/152473",
+    "publisher_url": "https://neurips.cc/virtual/2026/poster/152473",
+    "pdf_url": "https://openreview.net/pdf?id=SoPlIu3TgX",
+    "verification_urls": [
+      "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "https://openreview.net/forum?id=SoPlIu3TgX"
+    ]
+  },
+  "xY4SuwZDLZ": {
+    "schedule_url": "https://neurips.cc/virtual/2026/poster/148472",
+    "publisher_url": "https://neurips.cc/virtual/2026/poster/148472",
+    "pdf_url": "https://openreview.net/pdf?id=xY4SuwZDLZ",
+    "verification_urls": [
+      "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "https://openreview.net/forum?id=xY4SuwZDLZ"
+    ]
+  },
+  "xX1gcyTLbF": {
+    "schedule_url": "https://neurips.cc/virtual/2026/poster/148475",
+    "publisher_url": "https://neurips.cc/virtual/2026/poster/148475",
+    "pdf_url": "https://openreview.net/pdf?id=xX1gcyTLbF",
+    "verification_urls": [
+      "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "https://openreview.net/forum?id=xX1gcyTLbF"
+    ]
+  },
+  "weRx6oFuWD": {
+    "schedule_url": "https://neurips.cc/virtual/2026/poster/148588",
+    "publisher_url": "https://neurips.cc/virtual/2026/poster/148588",
+    "pdf_url": "https://openreview.net/pdf?id=weRx6oFuWD",
+    "verification_urls": [
+      "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "https://openreview.net/forum?id=weRx6oFuWD"
+    ]
+  },
+  "dZhUeQa53U": {
+    "schedule_url": "https://neurips.cc/virtual/2026/poster/151017",
+    "publisher_url": "https://neurips.cc/virtual/2026/poster/151017",
+    "pdf_url": "https://openreview.net/pdf?id=dZhUeQa53U",
+    "verification_urls": [
+      "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "https://openreview.net/forum?id=dZhUeQa53U"
+    ]
+  },
+  "lj7OHtUYX1": {
+    "schedule_url": "https://neurips.cc/virtual/2026/poster/149981",
+    "publisher_url": "https://neurips.cc/virtual/2026/poster/149981",
+    "pdf_url": "https://openreview.net/pdf?id=lj7OHtUYX1",
+    "verification_urls": [
+      "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "https://openreview.net/forum?id=lj7OHtUYX1"
+    ]
+  },
+  "RpadYP6yxY": {
+    "schedule_url": "https://neurips.cc/virtual/2026/poster/152610",
+    "publisher_url": "https://neurips.cc/virtual/2026/poster/152610",
+    "pdf_url": "https://openreview.net/pdf?id=RpadYP6yxY",
+    "verification_urls": [
+      "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "https://openreview.net/forum?id=RpadYP6yxY"
+    ]
+  },
+  "kB29xkjNQK": {
+    "schedule_url": "https://neurips.cc/virtual/2026/poster/150168",
+    "publisher_url": "https://neurips.cc/virtual/2026/poster/150168",
+    "pdf_url": "https://openreview.net/pdf?id=kB29xkjNQK",
+    "verification_urls": [
+      "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "https://openreview.net/forum?id=kB29xkjNQK"
+    ]
+  },
+  "mHGzwFfdQI": {
+    "schedule_url": "https://neurips.cc/virtual/2026/poster/149912",
+    "publisher_url": "https://neurips.cc/virtual/2026/poster/149912",
+    "pdf_url": "https://openreview.net/pdf?id=mHGzwFfdQI",
+    "verification_urls": [
+      "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "https://openreview.net/forum?id=mHGzwFfdQI"
+    ]
+  },
+  "STxXui2w7z": {
+    "schedule_url": "https://neurips.cc/virtual/2026/poster/152525",
+    "publisher_url": "https://neurips.cc/virtual/2026/poster/152525",
+    "pdf_url": "https://openreview.net/pdf?id=STxXui2w7z",
+    "verification_urls": [
+      "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "https://openreview.net/forum?id=STxXui2w7z"
+    ]
+  },
+  "iCXoa3VMy0": {
+    "schedule_url": "https://neurips.cc/virtual/2026/poster/150415",
+    "publisher_url": "https://neurips.cc/virtual/2026/poster/150415",
+    "pdf_url": "https://openreview.net/pdf?id=iCXoa3VMy0",
+    "verification_urls": [
+      "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "https://openreview.net/forum?id=iCXoa3VMy0"
+    ]
+  },
+  "hmvlyb1yQu": {
+    "schedule_url": "https://neurips.cc/virtual/2026/poster/150472",
+    "publisher_url": "https://neurips.cc/virtual/2026/poster/150472",
+    "pdf_url": "https://openreview.net/pdf?id=hmvlyb1yQu",
+    "verification_urls": [
+      "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "https://openreview.net/forum?id=hmvlyb1yQu"
+    ]
+  },
+  "hdnKXEGZYs": {
+    "schedule_url": "https://neurips.cc/virtual/2026/poster/150499",
+    "publisher_url": "https://neurips.cc/virtual/2026/poster/150499",
+    "pdf_url": "https://openreview.net/pdf?id=hdnKXEGZYs",
+    "verification_urls": [
+      "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "https://openreview.net/forum?id=hdnKXEGZYs"
+    ]
+  },
+  "ge0NKL4C5c": {
+    "schedule_url": "https://neurips.cc/virtual/2026/poster/150633",
+    "publisher_url": "https://neurips.cc/virtual/2026/poster/150633",
+    "pdf_url": "https://openreview.net/pdf?id=ge0NKL4C5c",
+    "verification_urls": [
+      "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "https://openreview.net/forum?id=ge0NKL4C5c"
+    ]
+  },
+  "ehnuc3RcGX": {
+    "schedule_url": "https://neurips.cc/virtual/2026/poster/150880",
+    "publisher_url": "https://neurips.cc/virtual/2026/poster/150880",
+    "pdf_url": "https://openreview.net/pdf?id=ehnuc3RcGX",
+    "verification_urls": [
+      "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "https://openreview.net/forum?id=ehnuc3RcGX"
+    ]
+  },
+  "dcFIgr2nN2": {
+    "schedule_url": "https://neurips.cc/virtual/2026/poster/151010",
+    "publisher_url": "https://neurips.cc/virtual/2026/poster/151010",
+    "pdf_url": "https://openreview.net/pdf?id=dcFIgr2nN2",
+    "verification_urls": [
+      "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "https://openreview.net/forum?id=dcFIgr2nN2"
+    ]
+  },
+  "dVu1u4QgAp": {
+    "schedule_url": "https://neurips.cc/virtual/2026/poster/151028",
+    "publisher_url": "https://neurips.cc/virtual/2026/poster/151028",
+    "pdf_url": "https://openreview.net/pdf?id=dVu1u4QgAp",
+    "verification_urls": [
+      "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "https://openreview.net/forum?id=dVu1u4QgAp"
+    ]
+  },
+  "rheTYmImAU": {
+    "schedule_url": "https://neurips.cc/virtual/2026/poster/149258",
+    "publisher_url": "https://neurips.cc/virtual/2026/poster/149258",
+    "pdf_url": "https://openreview.net/pdf?id=rheTYmImAU",
+    "verification_urls": [
+      "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "https://openreview.net/forum?id=rheTYmImAU"
+    ]
+  },
+  "hY4qGi3waD": {
+    "schedule_url": "https://neurips.cc/virtual/2026/poster/150511",
+    "publisher_url": "https://neurips.cc/virtual/2026/poster/150511",
+    "pdf_url": "https://openreview.net/pdf?id=hY4qGi3waD",
+    "verification_urls": [
+      "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "https://openreview.net/forum?id=hY4qGi3waD"
+    ]
+  },
+  "dRhBDs50Cm": {
+    "schedule_url": "https://neurips.cc/virtual/2026/poster/151038",
+    "publisher_url": "https://neurips.cc/virtual/2026/poster/151038",
+    "pdf_url": "https://openreview.net/pdf?id=dRhBDs50Cm",
+    "verification_urls": [
+      "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "https://openreview.net/forum?id=dRhBDs50Cm"
+    ]
+  },
+  "b0AOZbejEk": {
+    "schedule_url": "https://neurips.cc/virtual/2026/poster/151389",
+    "publisher_url": "https://neurips.cc/virtual/2026/poster/151389",
+    "pdf_url": "https://openreview.net/pdf?id=b0AOZbejEk",
+    "verification_urls": [
+      "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "https://openreview.net/forum?id=b0AOZbejEk"
+    ]
+  },
+  "YySQ07LVAC": {
+    "schedule_url": "https://neurips.cc/virtual/2026/poster/151663",
+    "publisher_url": "https://neurips.cc/virtual/2026/poster/151663",
+    "pdf_url": "https://openreview.net/pdf?id=YySQ07LVAC",
+    "verification_urls": [
+      "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "https://openreview.net/forum?id=YySQ07LVAC"
+    ]
+  },
+  "XF2UgJwAIj": {
+    "schedule_url": "https://neurips.cc/virtual/2026/poster/151876",
+    "publisher_url": "https://neurips.cc/virtual/2026/poster/151876",
+    "pdf_url": "https://openreview.net/pdf?id=XF2UgJwAIj",
+    "verification_urls": [
+      "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "https://openreview.net/forum?id=XF2UgJwAIj"
+    ]
+  },
+  "XBnPswY31B": {
+    "schedule_url": "https://neurips.cc/virtual/2026/poster/151884",
+    "publisher_url": "https://neurips.cc/virtual/2026/poster/151884",
+    "pdf_url": "https://openreview.net/pdf?id=XBnPswY31B",
+    "verification_urls": [
+      "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "https://openreview.net/forum?id=XBnPswY31B"
+    ]
+  },
+  "XB3iY2q9Vb": {
+    "schedule_url": "https://neurips.cc/virtual/2026/poster/151888",
+    "publisher_url": "https://neurips.cc/virtual/2026/poster/151888",
+    "pdf_url": "https://openreview.net/pdf?id=XB3iY2q9Vb",
+    "verification_urls": [
+      "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "https://openreview.net/forum?id=XB3iY2q9Vb"
+    ]
+  },
+  "ch8Vn8e6ZM": {
+    "schedule_url": "https://neurips.cc/virtual/2026/poster/151144",
+    "publisher_url": "https://neurips.cc/virtual/2026/poster/151144",
+    "pdf_url": "https://openreview.net/pdf?id=ch8Vn8e6ZM",
+    "verification_urls": [
+      "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "https://openreview.net/forum?id=ch8Vn8e6ZM"
+    ]
+  },
+  "FZWkMbtduF": {
+    "schedule_url": "https://neurips.cc/virtual/2026/poster/154186",
+    "publisher_url": "https://neurips.cc/virtual/2026/poster/154186",
+    "pdf_url": "https://openreview.net/pdf?id=FZWkMbtduF",
+    "verification_urls": [
+      "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "https://openreview.net/forum?id=FZWkMbtduF"
+    ]
+  },
+  "20CDB8ujTA": {
+    "schedule_url": "https://neurips.cc/virtual/2026/poster/155901",
+    "publisher_url": "https://neurips.cc/virtual/2026/poster/155901",
+    "pdf_url": "https://openreview.net/pdf?id=20CDB8ujTA",
+    "verification_urls": [
+      "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "https://openreview.net/forum?id=20CDB8ujTA"
+    ]
+  },
+  "UuyALisAVj": {
+    "schedule_url": "https://neurips.cc/virtual/2026/poster/152186",
+    "publisher_url": "https://neurips.cc/virtual/2026/poster/152186",
+    "pdf_url": "https://openreview.net/pdf?id=UuyALisAVj",
+    "verification_urls": [
+      "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "https://openreview.net/forum?id=UuyALisAVj"
+    ]
+  },
+  "Uctwef4V4U": {
+    "schedule_url": "https://neurips.cc/virtual/2026/poster/152226",
+    "publisher_url": "https://neurips.cc/virtual/2026/poster/152226",
+    "pdf_url": "https://openreview.net/pdf?id=Uctwef4V4U",
+    "verification_urls": [
+      "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "https://openreview.net/forum?id=Uctwef4V4U"
+    ]
+  },
+  "41V90qR5dA": {
+    "schedule_url": "https://neurips.cc/virtual/2026/poster/155652",
+    "publisher_url": "https://neurips.cc/virtual/2026/poster/155652",
+    "pdf_url": "https://openreview.net/pdf?id=41V90qR5dA",
+    "verification_urls": [
+      "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "https://openreview.net/forum?id=41V90qR5dA"
+    ]
+  },
+  "U3GUy7xRmI": {
+    "schedule_url": "https://neurips.cc/virtual/2026/poster/152307",
+    "publisher_url": "https://neurips.cc/virtual/2026/poster/152307",
+    "pdf_url": "https://openreview.net/pdf?id=U3GUy7xRmI",
+    "verification_urls": [
+      "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "https://openreview.net/forum?id=U3GUy7xRmI"
+    ]
+  },
+  "aHGX6FOsYg": {
+    "schedule_url": "https://neurips.cc/virtual/2026/poster/151484",
+    "publisher_url": "https://neurips.cc/virtual/2026/poster/151484",
+    "pdf_url": "https://openreview.net/pdf?id=aHGX6FOsYg",
+    "verification_urls": [
+      "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "https://openreview.net/forum?id=aHGX6FOsYg"
+    ]
+  },
+  "vSHTrySbQc": {
+    "schedule_url": "https://neurips.cc/virtual/2026/poster/148733",
+    "publisher_url": "https://neurips.cc/virtual/2026/poster/148733",
+    "pdf_url": "https://openreview.net/pdf?id=vSHTrySbQc",
+    "verification_urls": [
+      "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "https://openreview.net/forum?id=vSHTrySbQc"
+    ]
+  },
+  "SAk0iIw26c": {
+    "schedule_url": "https://neurips.cc/virtual/2026/poster/152567",
+    "publisher_url": "https://neurips.cc/virtual/2026/poster/152567",
+    "pdf_url": "https://openreview.net/pdf?id=SAk0iIw26c",
+    "verification_urls": [
+      "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "https://openreview.net/forum?id=SAk0iIw26c"
+    ]
+  },
+  "S15gujrcKN": {
+    "schedule_url": "https://neurips.cc/virtual/2026/poster/152582",
+    "publisher_url": "https://neurips.cc/virtual/2026/poster/152582",
+    "pdf_url": "https://openreview.net/pdf?id=S15gujrcKN",
+    "verification_urls": [
+      "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "https://openreview.net/forum?id=S15gujrcKN"
+    ]
+  },
+  "QbYbgrobWj": {
+    "schedule_url": "https://neurips.cc/virtual/2026/poster/152753",
+    "publisher_url": "https://neurips.cc/virtual/2026/poster/152753",
+    "pdf_url": "https://openreview.net/pdf?id=QbYbgrobWj",
+    "verification_urls": [
+      "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "https://openreview.net/forum?id=QbYbgrobWj"
+    ]
+  },
+  "TbWDPX0nam": {
+    "schedule_url": "https://neurips.cc/virtual/2026/poster/152364",
+    "publisher_url": "https://neurips.cc/virtual/2026/poster/152364",
+    "pdf_url": "https://openreview.net/pdf?id=TbWDPX0nam",
+    "verification_urls": [
+      "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "https://openreview.net/forum?id=TbWDPX0nam"
+    ]
+  },
+  "vdvW81Wcy2": {
+    "schedule_url": "https://neurips.cc/virtual/2026/poster/148710",
+    "publisher_url": "https://neurips.cc/virtual/2026/poster/148710",
+    "pdf_url": "https://openreview.net/pdf?id=vdvW81Wcy2",
+    "verification_urls": [
+      "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "https://openreview.net/forum?id=vdvW81Wcy2"
+    ]
+  },
+  "dSbq1BWqRS": {
+    "schedule_url": "https://neurips.cc/virtual/2026/poster/151036",
+    "publisher_url": "https://neurips.cc/virtual/2026/poster/151036",
+    "pdf_url": "https://openreview.net/pdf?id=dSbq1BWqRS",
+    "verification_urls": [
+      "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "https://openreview.net/forum?id=dSbq1BWqRS"
+    ]
+  },
+  "NIlMvxosjw": {
+    "schedule_url": "https://neurips.cc/virtual/2026/poster/153173",
+    "publisher_url": "https://neurips.cc/virtual/2026/poster/153173",
+    "pdf_url": "https://openreview.net/pdf?id=NIlMvxosjw",
+    "verification_urls": [
+      "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "https://openreview.net/forum?id=NIlMvxosjw"
+    ]
+  },
+  "MHeZHmPRnt": {
+    "schedule_url": "https://neurips.cc/virtual/2026/poster/153300",
+    "publisher_url": "https://neurips.cc/virtual/2026/poster/153300",
+    "pdf_url": "https://openreview.net/pdf?id=MHeZHmPRnt",
+    "verification_urls": [
+      "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "https://openreview.net/forum?id=MHeZHmPRnt"
+    ]
+  },
+  "M1eBc5lFuT": {
+    "schedule_url": "https://neurips.cc/virtual/2026/poster/153350",
+    "publisher_url": "https://neurips.cc/virtual/2026/poster/153350",
+    "pdf_url": "https://openreview.net/pdf?id=M1eBc5lFuT",
+    "verification_urls": [
+      "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "https://openreview.net/forum?id=M1eBc5lFuT"
+    ]
+  },
+  "LvhItGvox7": {
+    "schedule_url": "https://neurips.cc/virtual/2026/poster/153364",
+    "publisher_url": "https://neurips.cc/virtual/2026/poster/153364",
+    "pdf_url": "https://openreview.net/pdf?id=LvhItGvox7",
+    "verification_urls": [
+      "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "https://openreview.net/forum?id=LvhItGvox7"
+    ]
+  },
+  "LfcBS0p58e": {
+    "schedule_url": "https://neurips.cc/virtual/2026/poster/153396",
+    "publisher_url": "https://neurips.cc/virtual/2026/poster/153396",
+    "pdf_url": "https://openreview.net/pdf?id=LfcBS0p58e",
+    "verification_urls": [
+      "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "https://openreview.net/forum?id=LfcBS0p58e"
+    ]
+  },
+  "LR1XtBSs7q": {
+    "schedule_url": "https://neurips.cc/virtual/2026/poster/153423",
+    "publisher_url": "https://neurips.cc/virtual/2026/poster/153423",
+    "pdf_url": "https://openreview.net/pdf?id=LR1XtBSs7q",
+    "verification_urls": [
+      "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "https://openreview.net/forum?id=LR1XtBSs7q"
+    ]
+  },
+  "Sad9HLajgI": {
+    "schedule_url": "https://neurips.cc/virtual/2026/poster/152510",
+    "publisher_url": "https://neurips.cc/virtual/2026/poster/152510",
+    "pdf_url": "https://openreview.net/pdf?id=Sad9HLajgI",
+    "verification_urls": [
+      "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "https://openreview.net/forum?id=Sad9HLajgI"
+    ]
+  },
+  "1GN874s1AI": {
+    "schedule_url": "https://neurips.cc/virtual/2026/poster/156000",
+    "publisher_url": "https://neurips.cc/virtual/2026/poster/156000",
+    "pdf_url": "https://openreview.net/pdf?id=1GN874s1AI",
+    "verification_urls": [
+      "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "https://openreview.net/forum?id=1GN874s1AI"
+    ]
+  },
+  "puXNHGNUWY": {
+    "schedule_url": "https://neurips.cc/virtual/2026/poster/149465",
+    "publisher_url": "https://neurips.cc/virtual/2026/poster/149465",
+    "pdf_url": "https://openreview.net/pdf?id=puXNHGNUWY",
+    "verification_urls": [
+      "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "https://openreview.net/forum?id=puXNHGNUWY"
+    ]
+  },
+  "5ZEdikiayy": {
+    "schedule_url": "https://neurips.cc/virtual/2026/poster/155443",
+    "publisher_url": "https://neurips.cc/virtual/2026/poster/155443",
+    "pdf_url": "https://openreview.net/pdf?id=5ZEdikiayy",
+    "status": "Oral",
+    "verification_urls": [
+      "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "https://neurips.cc/virtual/2026/poster/155443"
+    ]
+  },
+  "journal-156634": {
+    "doi": "10.1214/26-aos2664",
+    "arxiv_url": "https://arxiv.org/abs/2602.10530v1",
+    "arxiv_title": "Generalized Robust Adaptive-Bandwidth Multi-View Manifold Learning in High Dimensions with Noise",
+    "arxiv_author_roster_hash": "14238a59138e6ce6c8e15029c7be584598db675c779f2405f62368dd9f336e5d",
+    "verification_urls": [
+      "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "https://doi.org/10.1214/26-aos2664",
+      "https://arxiv.org/abs/2602.10530v1"
+    ]
+  },
+  "journal-156633": {
+    "doi": "10.1214/26-aos2624",
+    "arxiv_url": "https://arxiv.org/abs/2412.06766v4",
+    "arxiv_title": "DiPMInd: Distance profile based mutual independence testing for random objects",
+    "arxiv_author_roster_hash": "4170083d13a76c12aca99cb25a2abb82684efc1546a919d52b360be94110873d",
+    "verification_urls": [
+      "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "https://doi.org/10.1214/26-aos2624",
+      "https://arxiv.org/abs/2412.06766v4"
+    ]
+  },
+  "journal-156635": {
+    "doi": "10.1214/25-aos2600",
+    "arxiv_url": "https://arxiv.org/abs/2412.09498v3",
+    "arxiv_title": "Gradient descent inference in empirical risk minimization",
+    "arxiv_author_roster_hash": "7ff6eccd1e51c68aa9b6c902e0a00d818bda6cbfe23ab362f137d7561c486428",
+    "verification_urls": [
+      "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "https://doi.org/10.1214/25-aos2600",
+      "https://arxiv.org/abs/2412.09498v3"
+    ]
+  },
+  "journal-156639": {
+    "doi": "10.1214/26-aos2651",
+    "arxiv_url": "https://arxiv.org/abs/2508.08324v3",
+    "arxiv_title": "Consistent Bayesian Spatial Domain Partitioning Using Predictive Spanning Tree Methods",
+    "arxiv_author_roster_hash": "69483509db4cd872c98a2faa5b361f4263fc8015d906a6be4a502f297e5561f1",
+    "verification_urls": [
+      "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "https://doi.org/10.1214/26-aos2651",
+      "https://arxiv.org/abs/2508.08324v3"
+    ]
+  },
+  "journal-156637": {
+    "doi": "10.1214/26-aos2659",
+    "arxiv_url": "https://arxiv.org/abs/2510.09270v2",
+    "arxiv_title": "Fast Wasserstein rates for estimating probability distributions of probabilistic graphical models",
+    "arxiv_author_roster_hash": "23ddee8c7edaee9596afbcb2d496bfc8133dfc61552fe7662bf0111da17428e9",
+    "verification_urls": [
+      "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "https://doi.org/10.1214/26-aos2659",
+      "https://arxiv.org/abs/2510.09270v2"
+    ]
+  },
+  "0GkPaYMOa7": {
+    "arxiv_url": "https://arxiv.org/abs/2605.06077v1",
+    "arxiv_title": "Understanding diffusion models requires rethinking (again) generalization",
+    "arxiv_author_roster_hash": "87ba179668f9b35dcdc58e5e59d1f0fc86730a94f68fbacb247dda26a35c878b"
+  },
+  "1s5jL1RVFK": {
+    "arxiv_url": "https://arxiv.org/abs/2609.34458v2",
+    "arxiv_title": "Understanding Generalization Requires Universal Induction",
+    "arxiv_author_roster_hash": "b6ff5ade1300f6f5946eff872cca33d98df042fd2c406028dc6d7be4a9cdf0e0"
+  },
+  "7TUyXMSfhp": {
+    "arxiv_url": "https://arxiv.org/abs/2505.24874v1",
+    "arxiv_title": "Position: The Road to Generalizable Neuro-Symbolic Learning Should be Paved with Foundation Models",
+    "arxiv_author_roster_hash": "0f9534fc8daf336cc6d8c7275a8f6253d76c4297ab3d3bb6a2c43011d74a3a56"
+  },
+  "7sdrh3QFdg": {
+    "arxiv_url": "https://arxiv.org/abs/2610.02081v1",
+    "arxiv_title": "Wasserstein Gradient Flows and Forward-Only Diffusion Are Not Enough for Multimodal Sampling",
+    "arxiv_author_roster_hash": "3af924c153a60455133ba9ab366430edfac93d0dc246a8e67d46176f976be384"
+  },
+  "8gDb2bnWWf": {
+    "arxiv_url": "https://arxiv.org/abs/2605.18991v3",
+    "arxiv_title": "Agent Security is a Systems Problem",
+    "arxiv_author_roster_hash": "2822ef4630c815c9f898369072ea2bd45cf6793ae907d4b7854cc77be2424cac"
+  },
+  "Cx5Oy2il67": {
+    "arxiv_url": "https://arxiv.org/abs/2608.23642v4",
+    "arxiv_title": "AI Agents Push Humans Out of the Loop",
+    "arxiv_author_roster_hash": "1e17b32806a060bb8f9242300514479e000b81068c9ebf75aaf1501f4ede5ffd"
+  },
+  "DLek3EUyds": {
+    "arxiv_url": "https://arxiv.org/abs/2611.01620v1",
+    "arxiv_title": "Chain-of-Thought Oversight Requires Separate Evidence for Faithfulness and Monitorability",
+    "arxiv_author_roster_hash": "2cfd118f63e00d600a792f7e3a0109c826488491af1972ab91bc360aba8b9e6a"
+  },
+  "E7jxq4ttP2": {
+    "arxiv_url": "https://arxiv.org/abs/2611.03756v1",
+    "arxiv_title": "Language Models Can Benefit from Domain-Specific Inductive Biases",
+    "arxiv_author_roster_hash": "a06ea822c763bfc293782a12c3f0872a9f0b77474deef208fbac1546e52b6816"
+  },
+  "GEJEVd3MY5": {
+    "arxiv_url": "https://arxiv.org/abs/2303.17707v5",
+    "arxiv_title": "Stop Using Plausibility as the Criterion for Explainable AI",
+    "arxiv_author_roster_hash": "f1183f3de41c118da21c9819cbfb5a8b6435a91847e9e336e46b61076a60a3d3"
+  },
+  "Gp3C4kngKi": {
+    "arxiv_url": "https://arxiv.org/abs/2609.35880v1",
+    "arxiv_title": "From Static Policies to Adaptive Priors in Offline Reinforcement Learning",
+    "arxiv_author_roster_hash": "f071719e83c8dc473bc1c09f364208ede5cde8af3e984f922c1f3ffa3fd81471"
+  },
+  "HIJXWUeWXw": {
+    "arxiv_url": "https://arxiv.org/abs/2610.17409v1",
+    "arxiv_title": "Beyond Training Time, Test-Time Coordination is Essential for Cooperative MARL",
+    "arxiv_author_roster_hash": "ce6fcfd66f6c59f96f6a108f941ad6c5766d06101ced02b815e47a525792d13e"
+  },
+  "IeXpXu7doj": {
+    "arxiv_url": "https://arxiv.org/abs/2505.17861v2",
+    "arxiv_title": "Superplatforms Are Strategically Compelled to Counteract AI Agents",
+    "arxiv_author_roster_hash": "e97000b3bea079ef965abf34cedf1fa6df5c2f5a1a9ef6af4c6537ab9f839e86"
+  },
+  "Pl9Sb8eh7O": {
+    "arxiv_url": "https://arxiv.org/abs/2611.10501v1",
+    "arxiv_title": "Sampling Is Not Curiosity: Why LLM Agents Should Investigate",
+    "arxiv_author_roster_hash": "3e455c3738e829eaa258f10388e0a6551dc78963674390ab9e19ada81d6afcab"
+  },
+  "QL2bHhQ3h7": {
+    "arxiv_url": "https://arxiv.org/abs/2605.05403v2",
+    "arxiv_title": "When Helpfulness Becomes Sycophancy: Sycophancy is a Boundary Failure Between Social Alignment and Epistemic Integrity in Large Language Models",
+    "arxiv_author_roster_hash": "e612ad9a358843143438a6b2fa54c399fec2935e982b00a1ead815fe58b77bd8"
+  },
+  "U7mzwCsCwV": {
+    "arxiv_url": "https://arxiv.org/abs/2502.05085v2",
+    "arxiv_title": "Causality can systematically address the monsters under the bench(marks)",
+    "arxiv_author_roster_hash": "78e79dff0c4dc6cdd3a59a092b8d80107169b2b52a90506166774507957d6915"
+  },
+  "U9fAHB63gc": {
+    "arxiv_url": "https://arxiv.org/abs/2605.12678v4",
+    "arxiv_title": "No One Knows the State-of-the-Art in Geospatial Foundation Models",
+    "arxiv_author_roster_hash": "f1fe837313d4d991d1570e16e13733162447fb39572d04e0f0fbc2abd1236633"
+  },
+  "UK7onMx1HA": {
+    "arxiv_url": "https://arxiv.org/abs/2605.08586v3",
+    "arxiv_title": "Computer Science Conferences Should Require Nonrepudiable Experimental Results",
+    "arxiv_author_roster_hash": "e55e2286d9684fc07b03fd117359c4d1ae710b0e3d1ed6e821ac4e6578d6d8bc"
+  },
+  "VcG54FOUwI": {
+    "arxiv_url": "https://arxiv.org/abs/2607.27209v2",
+    "arxiv_title": "Reviewer Scores Are Not Comparable Across Research Areas in ML Peer Review",
+    "arxiv_author_roster_hash": "ec85980c9f60fd0e8633f9b68cab5c521b6543c96edc6a711edf20f4cd2f844f"
+  },
+  "VxQbci6P05": {
+    "arxiv_url": "https://arxiv.org/abs/2503.17359v3",
+    "arxiv_title": "Position: Next-Generation Game Engines Should Be Built on Interactive Generative Video",
+    "arxiv_author_roster_hash": "43bfbc64c3e01c04b0a742933b50fc6f3f0a4a969b71c1909044cbeb3ef30b43"
+  },
+  "XJkRFttnNg": {
+    "arxiv_url": "https://arxiv.org/abs/2611.18982v2",
+    "arxiv_title": "Robot Demonstration Videos Should Include Transparency Disclosures",
+    "arxiv_author_roster_hash": "57c7984396469bb9b2b7386eb661a8422e4517bacfd6ea67b7a8d5daa6c579c4"
+  },
+  "XZmIeAgd6e": {
+    "arxiv_url": "https://arxiv.org/abs/2606.25527v1",
+    "arxiv_title": "Beyond One-Size-Fits-All: Diagnosis-Driven Online Reinforcement Learning with Offline Priors",
+    "arxiv_author_roster_hash": "84fe35cb733fb4e76edf68f26235ea28a627ccf8f95fb1f235b3dd06e63034cd"
+  },
+  "c4ObiaN38X": {
+    "arxiv_url": "https://arxiv.org/abs/2505.23814v3",
+    "arxiv_title": "Watermarking Without Standards Is Not AI Governance",
+    "arxiv_author_roster_hash": "4fbd79344b77151effc0d51ad4526349f8c92e30342c663441b55bdfc8e6791e"
+  },
+  "cFJUO84S9g": {
+    "arxiv_url": "https://arxiv.org/abs/2601.07389v3",
+    "arxiv_title": "The Post-Training Dilemma: Why We Should Rethink the Sequential SFT-RL Paradigm",
+    "arxiv_author_roster_hash": "8cec6ddbf4a2718564ba58c1a8ee793aa7b3fe29ec5d919c8fc9901963a5b916"
+  },
+  "gwehHE2dU8": {
+    "arxiv_url": "https://arxiv.org/abs/2605.08956v3",
+    "arxiv_title": "Agentic AI Scientists Are Not Built For Autonomous Scientific Discovery",
+    "arxiv_author_roster_hash": "550e31dcd69eae594d42eebaa70cd0ca289ce895129ee672c632c24bf49eb7df"
+  },
+  "iyUZ5kB4ar": {
+    "arxiv_url": "https://arxiv.org/abs/2611.03166v1",
+    "arxiv_title": "Causal discovery needs explicit epistemic standards",
+    "arxiv_author_roster_hash": "7a0994c76eb65aa66d9bb569678dfa0ba6e462fbee39a502139530feb24d22af"
+  },
+  "n0eZtLIdnZ": {
+    "arxiv_url": "https://arxiv.org/abs/2610.28646v1",
+    "arxiv_title": "Peer review should constrain evaluative authority",
+    "arxiv_author_roster_hash": "4ec1e7aa0d8cae2a7dc9d93ad38d7b4c3d854f25faa462747efce6acab69cdbd"
+  },
+  "nKQfPHaJIf": {
+    "arxiv_url": "https://arxiv.org/abs/2605.10404v1",
+    "arxiv_title": "Position: Life-Logging Video Streams Make the Privacy–Utility Trade-off Inevitable",
+    "arxiv_author_roster_hash": "2c2b7e0f4127cb2579a89956fc9e487686125373641cb262682a0089f77df073"
+  },
+  "t48eq86yVj": {
+    "arxiv_url": "https://arxiv.org/abs/2506.18852v3",
+    "arxiv_title": "Mechanistic Interpretability Needs Philosophy",
+    "arxiv_author_roster_hash": "dd48c4769ca6c9535ec9f453cf2dce1766e8e04d4377e53d81fca894ec9d14a6"
+  },
+  "tJJOzoeeQH": {
+    "arxiv_url": "https://arxiv.org/abs/2611.12941v1",
+    "arxiv_title": "AI Governance Should Prioritize Control and Knowledge Boundaries Over Limiting Intelligence",
+    "arxiv_author_roster_hash": "58755f6995a61d9f56deab0ccb6e46be8df272ceb21e0ce1fa3b92bb5ebbee6c"
+  },
+  "uNtSWQW0z5": {
+    "arxiv_url": "https://arxiv.org/abs/2605.13095v4",
+    "arxiv_title": "Watermarking Should Be Treated as a Monitoring Primitive",
+    "arxiv_author_roster_hash": "7a8cbb674a7fee44228e2e57e8186680dfcaa16023d43e1219dab0fbce6c1c19"
+  },
+  "w0wOa4UDHv": {
+    "arxiv_url": "https://arxiv.org/abs/2512.18792v2",
+    "arxiv_title": "The Dead Salmons of AI Interpretability",
+    "arxiv_author_roster_hash": "051c2f53fd2e2d72599dca23ab5621e81b878b0af3f4232e49cea1c707833b1f"
+  },
+  "x04YwfpsQV": {
+    "arxiv_url": "https://arxiv.org/abs/2507.15584v2",
+    "arxiv_title": "We Need to Rethink Benchmarking in Anomaly Detection",
+    "arxiv_author_roster_hash": "9a667e0081b0986e467fdf01109ef534d6fda2827c978094878a6bf81ad53e07"
+  },
+  "y0jWumzUxx": {
+    "arxiv_url": "https://arxiv.org/abs/2602.02304v4",
+    "arxiv_title": "Comparing Explanations is not Enough,Explain the Change: New Standards are Needed to Explain Behavioral Shifts in Large Language Models",
+    "arxiv_author_roster_hash": "c2261f64afa3aaf4a831db76adc693a08e87c70a6c08157c2110e18a71199746"
+  },
+  "6iB0w2UeaM": {
+    "arxiv_url": "https://arxiv.org/abs/2610.12518v1",
+    "arxiv_title": "Looking Under the Streetlight: Evaluation in Generative Molecular Dynamics",
+    "arxiv_author_roster_hash": "af764d9d1f6c826dfb4ae5006b20f6cecb8218dfef96df7feb8d170a13c69433",
+    "verification_urls": [
+      "https://arxiv.org/abs/2610.12518v1"
+    ]
+  },
+  "82awBSyQDS": {
+    "arxiv_url": "https://arxiv.org/abs/2602.10031v2",
+    "arxiv_title": "Graph Learning Should Move Beyond Restrictive Views of Spectral and Message-Passing GNNs",
+    "arxiv_author_roster_hash": "1002e63a857e8128a41cc9c708a275c277734966eb4ed05d72efbf8b3d1bcad0",
+    "verification_urls": [
+      "https://arxiv.org/abs/2602.10031v2"
+    ]
+  },
+  "A2YHwLrLMG": {
+    "arxiv_url": "https://arxiv.org/abs/2611.14594v1",
+    "arxiv_title": "Adversarial Risk in the Generative AI Era Necessitates Dropping the Small Epsilon Ball",
+    "arxiv_author_roster_hash": "e3e98281e803c4d6299bf83f42fbc3a835b46cdd5346c021cf9fd5cacc740ca4",
+    "verification_urls": [
+      "https://arxiv.org/abs/2611.14594v1"
+    ]
+  },
+  "GgBCKP1QOb": {
+    "arxiv_url": "https://arxiv.org/abs/2504.07170v3",
+    "arxiv_title": "Trustworthy AI Must Account for Interactions",
+    "arxiv_author_roster_hash": "9f8298da92b8732f1dfa68f8956c3dc5e1327c0f2538df47f5b547f3db9dca2b",
+    "verification_urls": [
+      "https://arxiv.org/abs/2504.07170v3"
+    ]
+  },
+  "HavgE17TFU": {
+    "arxiv_url": "https://arxiv.org/abs/2610.08825v2",
+    "arxiv_title": "Autonomous Driving Research Requires a Community-Driven Data Paradigm",
+    "arxiv_author_roster_hash": "ec7b5bf099b8bbd32d90f0809ad9acba7726948e126f253f3471475432a50c3f",
+    "verification_urls": [
+      "https://arxiv.org/abs/2610.08825v2",
+      "https://tdai.osu.edu/people/chao.209"
+    ]
+  },
+  "Iv14FAc2CU": {
+    "arxiv_url": "https://arxiv.org/abs/2505.20628v5",
+    "arxiv_title": "Position: Adopt Constraints Over Fixed Penalties in Deep Learning",
+    "arxiv_author_roster_hash": "a9bc5bb087a929efd935fc2b70239fa664e899308f72e7e76347c7688de399ca",
+    "verification_urls": [
+      "https://arxiv.org/abs/2505.20628v5",
+      "https://github.com/merajhashemi/constraints-vs-penalties"
+    ]
+  },
+  "MTjR4BxEXy": {
+    "arxiv_url": "https://arxiv.org/abs/2604.03244v3",
+    "arxiv_title": "AI Evaluation Should Require Standardized Item-Level Data Releases",
+    "arxiv_author_roster_hash": "cb26ce01741c7088c2da937bd47c5dea9ead267a5f0261fdce8391f1d2ad5913",
+    "verification_urls": [
+      "https://arxiv.org/abs/2604.03244v3"
+    ]
+  },
+  "U9dDSCabjP": {
+    "arxiv_url": "https://arxiv.org/abs/2604.07962v2",
+    "arxiv_title": "We Should Distinguish Unlearning From Untraining",
+    "arxiv_author_roster_hash": "8672b0f4fbb6663331d2a722c4304862309b1cc1723dc9cdcdaa0308a44670a7",
+    "verification_urls": [
+      "https://arxiv.org/abs/2604.07962v2",
+      "https://arxiv.org/html/2604.07962v2",
+      "https://elenitriantafillou.github.io/"
+    ]
+  },
+  "ZjRcVMBODY": {
+    "arxiv_url": "https://arxiv.org/abs/2609.35854v1",
+    "arxiv_title": "Position: Let’s Strengthen Verifiability if We Can’t Enforce Reproducibility",
+    "arxiv_author_roster_hash": "1a518617a83fa26da6a04417479ab3d8e1eb4b4df69cdf90c0a4ee298da38676"
+  },
+  "a524oxDsQo": {
+    "arxiv_url": "https://arxiv.org/abs/2601.07189v2",
+    "arxiv_title": "Standardization of Post-Publication Code Verification is Possible with the Support of the Community",
+    "arxiv_author_roster_hash": "09140c94c15f1109eb91adda25b55e08c27e7d0dcde5539eface9922096cfeb1",
+    "verification_urls": [
+      "https://arxiv.org/abs/2601.07189v2"
+    ]
+  },
+  "eXkSa0pAuf": {
+    "arxiv_url": "https://arxiv.org/abs/2610.28479v1",
+    "arxiv_title": "Claims of emergence in AI should be grounded in information decomposition",
+    "arxiv_author_roster_hash": "16952587fe814794e99abaefec33eb42a0c2e352a32de95fe65f78c396e512f0",
+    "verification_urls": [
+      "https://arxiv.org/abs/2610.28479v1"
+    ]
+  },
+  "lj2lMy4avH": {
+    "arxiv_url": "https://arxiv.org/abs/2605.10425v2",
+    "arxiv_title": "Epistemic Infrastructures of Science in AI Era Should Rebalance Costs of Generation and Verification",
+    "arxiv_author_roster_hash": "ba3b00b77bbcfeabb1e85bb0663e3e296462ca27b00508647ddc9eab4515008d",
+    "verification_urls": [
+      "https://arxiv.org/abs/2605.10425v2"
+    ]
+  },
+  "uTpdwVSSKl": {
+    "arxiv_url": "https://arxiv.org/abs/2603.00643v5",
+    "arxiv_title": "Evaluation of Visual Processing Should Be Human-Centered, Not Metric-Centered",
+    "arxiv_author_roster_hash": "d8424cd15c5e16ebb5a4e092ba1ed59004d6bde24d4252bf46c06a79a93205bf",
+    "verification_urls": [
+      "https://arxiv.org/abs/2603.00643v5",
+      "https://arxiv.org/html/2603.00643v5"
+    ]
+  },
+  "KKLTKVVHkM": {
+    "arxiv_url": "https://arxiv.org/abs/2611.26759v1",
+    "arxiv_title": "Windchime: an Audiovisual Installation with Audio-Language Model implementations",
+    "arxiv_author_roster_hash": "98b1c37336174a70a06ef848e2ba6d66e630de43d9e1593bf64655ebdf91e0fd",
+    "verification_urls": [
+      "https://neurips.cc/virtual/2026/loc/sydney/160685",
+      "https://arxiv.org/abs/2611.26759v1",
+      "https://openreview.net/forum?id=KKLTKVVHkM"
+    ]
+  },
+  "rQ2KZrjFXs": {
+    "arxiv_url": "https://arxiv.org/abs/2609.27489v1",
+    "arxiv_title": "Passing: An Endless Journey through Reconstructed Spacetime with AI-Generated Sound",
+    "arxiv_author_roster_hash": "e43f13792c017b2d2df6b5520dcdd68f5e951d613aabcfd8c405978e32be433d",
+    "verification_urls": [
+      "https://neurips.cc/virtual/2026/loc/sydney/160631",
+      "https://arxiv.org/abs/2609.27489v1",
+      "https://openreview.net/forum?id=rQ2KZrjFXs"
+    ]
+  }
+}

@@ -1,5 +1,5 @@
 {
-  "retrieved_at": "2026-11-18T03:04:25.286993+00:00",
+  "retrieved_at": "2026-11-29T07:15:44.887023+00:00",
   "sources": [
     {
       "url": "https://xpixel.group/publication.html",
@@ -12,6 +12,24 @@
       "retrieved_at": "2026-11-18T03:03:14.579361+00:00",
       "sha256": "b4f92fcff5bced0619382b789919efc9c09d7246099ad36e5ae25616850f5efd",
       "bytes": 21378
+    },
+    {
+      "url": "https://xinntao.github.io/",
+      "retrieved_at": "2026-11-29T07:15:44.887023+00:00",
+      "sha256": "18db9546d68c6213c6c628f941f1aed5e0faca25b5522e909d3416c83d3030d5",
+      "bytes": 22114
+    },
+    {
+      "url": "https://xinntao.github.io/assets/js/data.js",
+      "retrieved_at": "2026-11-29T07:15:44.887023+00:00",
+      "sha256": "81cc9db6aaa233f10a88f0e05f7e774484a49eb0aa1423747a86cf8c7459d20e",
+      "bytes": 15676
+    },
+    {
+      "url": "https://xinntao.github.io/assets/js/publications-data.js",
+      "retrieved_at": "2026-11-29T07:15:44.887023+00:00",
+      "sha256": "ad9e41e73bb6145669afe6fa7e5746e28f2b7fbfd04c9c0d85bbbec04f75bc07",
+      "bytes": 13759
     }
   ],
   "publications": [
@@ -149,6 +167,325 @@
       "title": "T2I-Adapter: Learning Adapters to Dig out More Controllable Ability for Text-to-Image Diffusion Models",
       "venue": "Proceedings of the AAAI Conference on Artificial Intelligence (AAAI), 2024",
       "url": "https://liangbinxie.github.io/"
+    },
+    {
+      "title": "CineScene: Implicit 3D as Effective Scene Representation for Cinematic Video Generation",
+      "venue": "CVPR 2026",
+      "url": "https://karine-huang.github.io/CineScene/",
+      "source_name": "CineScene",
+      "verification_urls": [
+        "https://xinntao.github.io/",
+        "https://xinntao.github.io/assets/js/data.js",
+        "https://openaccess.thecvf.com/content/CVPR2026/html/Huang_CineScene_Implicit_3D_as_Effective_Scene_Representation_for_Cinematic_Video_CVPR_2026_paper.html",
+        "https://karine-huang.github.io/CineScene/"
+      ]
+    },
+    {
+      "title": "DUO-VSR: Dual-Stream Distillation for One-Step Video Super-Resolution",
+      "venue": "CVPR 2026",
+      "url": "https://cszy98.github.io/DUO-VSR/",
+      "source_name": "DUO-VSR",
+      "verification_urls": [
+        "https://xinntao.github.io/",
+        "https://xinntao.github.io/assets/js/data.js",
+        "https://openaccess.thecvf.com/content/CVPR2026/html/Lv_DUO-VSR_Dual-Stream_Distillation_for_One-Step_Video_Super-Resolution_CVPR_2026_paper.html",
+        "https://cszy98.github.io/DUO-VSR/"
+      ]
+    },
+    {
+      "title": "GRPO-Guard: Mitigating Implicit Over-Optimization in Flow Matching via Regulated Clipping",
+      "venue": "CVPR 2026",
+      "url": "https://jingw193.github.io/GRPO-Guard/",
+      "source_name": "GRPO-Guard",
+      "verification_urls": [
+        "https://xinntao.github.io/",
+        "https://xinntao.github.io/assets/js/data.js",
+        "https://openaccess.thecvf.com/content/CVPR2026/html/Wang_GRPO-Guard_Mitigating_Implicit_Over-Optimization_in_Flow_Matching_via_Regulated_Clipping_CVPR_2026_paper.html",
+        "https://jingw193.github.io/GRPO-Guard/"
+      ]
+    },
+    {
+      "title": "MultiShotMaster: A Controllable Multi-Shot Video Generation Framework",
+      "venue": "CVPR 2026",
+      "url": "https://xinntao.github.io/",
+      "source_name": "MultiShotMaster",
+      "verification_urls": [
+        "https://xinntao.github.io/",
+        "https://xinntao.github.io/assets/js/data.js",
+        "https://openaccess.thecvf.com/content/CVPR2026/html/Wang_MultiShotMaster_A_Controllable_Multi-Shot_Video_Generation_Framework_CVPR_2026_paper.html"
+      ]
+    },
+    {
+      "title": "Visual-Aware CoT: Achieving High-Fidelity Visual Consistency in Unified Models",
+      "venue": "CVPR 2026",
+      "url": "https://xinntao.github.io/",
+      "source_name": "VACoT",
+      "verification_urls": [
+        "https://xinntao.github.io/",
+        "https://xinntao.github.io/assets/js/data.js",
+        "https://openaccess.thecvf.com/content/CVPR2026/html/Ye_Visual-Aware_CoT_Achieving_High-Fidelity_Visual_Consistency_in_Unified_Models_CVPR_2026_paper.html"
+      ]
+    },
+    {
+      "title": "AdaViewPlanner: Adapting Video Diffusion Models for Viewpoint Planning in 4D Scenes",
+      "venue": "ICLR 2026",
+      "url": "https://yuli0103.github.io/AdaViewPlanner/",
+      "source_name": "AdaViewPlanner",
+      "verification_urls": [
+        "https://xinntao.github.io/",
+        "https://xinntao.github.io/assets/js/data.js",
+        "https://openreview.net/forum?id=c2EfS9E5CJ",
+        "https://yuli0103.github.io/AdaViewPlanner/"
+      ]
+    },
+    {
+      "title": "FilMaster: Bridging Cinematic Principles and Generative AI for Automated Film Generation",
+      "venue": "ICLR 2026",
+      "url": "https://filmaster-ai.github.io/",
+      "source_name": "FilmMaster",
+      "verification_urls": [
+        "https://xinntao.github.io/",
+        "https://xinntao.github.io/assets/js/data.js",
+        "https://openreview.net/forum?id=ovSDneawKY",
+        "https://filmaster-ai.github.io/"
+      ]
+    },
+    {
+      "title": "Latent Diffusion Model without Variational Autoencoder",
+      "venue": "ICLR 2026",
+      "url": "https://howlin-wang.github.io/svg/",
+      "source_name": "SVG",
+      "verification_urls": [
+        "https://xinntao.github.io/",
+        "https://xinntao.github.io/assets/js/data.js",
+        "https://openreview.net/forum?id=kdpeJNbFyf",
+        "https://howlin-wang.github.io/svg/"
+      ]
+    },
+    {
+      "title": "Learning Video Generation for Robotic Manipulation with Collaborative Trajectory Control",
+      "venue": "ICLR 2026",
+      "url": "https://fuxiao0719.github.io/projects/robomaster/",
+      "source_name": "RoboMaster",
+      "verification_urls": [
+        "https://xinntao.github.io/",
+        "https://xinntao.github.io/assets/js/data.js",
+        "https://openreview.net/forum?id=OeDwYtp8n1",
+        "https://fuxiao0719.github.io/projects/robomaster/"
+      ]
+    },
+    {
+      "title": "SimpleGVR: A Simple Baseline for Latent-Cascaded Generative Video Super-Resolution",
+      "venue": "ICLR 2026",
+      "url": "https://simplegvr.github.io/",
+      "source_name": "SimpleGVR",
+      "verification_urls": [
+        "https://xinntao.github.io/",
+        "https://xinntao.github.io/assets/js/data.js",
+        "https://openreview.net/forum?id=ZnwBhBZhFb",
+        "https://simplegvr.github.io/"
+      ]
+    },
+    {
+      "title": "Unified In-Context Video Editing",
+      "venue": "ICLR 2026",
+      "url": "https://zixuan-ye.github.io/UNIC/",
+      "source_name": "UNIC",
+      "verification_urls": [
+        "https://xinntao.github.io/",
+        "https://xinntao.github.io/assets/js/data.js",
+        "https://openreview.net/forum?id=Vb4nE3WWf5",
+        "https://zixuan-ye.github.io/UNIC/"
+      ]
+    },
+    {
+      "title": "UniVideo: Unified Understanding, Generation, and Editing for Videos",
+      "venue": "ICLR 2026",
+      "url": "https://congwei1230.github.io/UniVideo/",
+      "source_name": "UniVideo",
+      "verification_urls": [
+        "https://xinntao.github.io/",
+        "https://xinntao.github.io/assets/js/data.js",
+        "https://openreview.net/forum?id=EDCJTaR9bk",
+        "https://congwei1230.github.io/UniVideo/"
+      ]
+    },
+    {
+      "title": "Native Spatio-Temporal 4D Variational Autoencoder",
+      "venue": "ICML 2026",
+      "url": "https://proceedings.mlr.press/v306/ding26u.html",
+      "source_name": "Native4DVA",
+      "verification_urls": [
+        "https://xinntao.github.io/",
+        "https://xinntao.github.io/assets/js/data.js",
+        "https://openreview.net/forum?id=uiGXPEvTH4",
+        "https://proceedings.mlr.press/v306/ding26u.html"
+      ]
+    },
+    {
+      "title": "VR-Thinker: Boosting Multimodal Reward Models through Think with Image Reasoning",
+      "venue": "ICML 2026",
+      "url": "https://proceedings.mlr.press/v306/wang26ep.html",
+      "source_name": "VR-Thinker",
+      "verification_urls": [
+        "https://xinntao.github.io/",
+        "https://xinntao.github.io/assets/js/data.js",
+        "https://openreview.net/forum?id=LD9mlgF5WU",
+        "https://proceedings.mlr.press/v306/wang26ep.html"
+      ]
+    },
+    {
+      "title": "VFXMaster: Unlocking Dynamic Visual Effect Generation via In-Context Learning",
+      "venue": "SIGGRAPH 2026",
+      "url": "https://libaolu312.github.io/VFXMaster/",
+      "source_name": "VFXMaster",
+      "verification_urls": [
+        "https://xinntao.github.io/",
+        "https://xinntao.github.io/assets/js/data.js",
+        "https://doi.org/10.1145/3799902.3811208",
+        "https://libaolu312.github.io/VFXMaster/"
+      ]
+    },
+    {
+      "title": "CustomCrafter: Customized Video Generation with Preserving Motion and Concept Composition Abilities",
+      "venue": "AAAI 2025",
+      "url": "https://xinntao.github.io/",
+      "source_name": "CustomCrafter",
+      "verification_urls": [
+        "https://xinntao.github.io/",
+        "https://xinntao.github.io/assets/js/data.js",
+        "https://doi.org/10.1609/aaai.v39i8.32914"
+      ]
+    },
+    {
+      "title": "PatchVSR: Breaking Video Diffusion Resolution Limits with Patch-wise Video Super-Resolution",
+      "venue": "CVPR 2025",
+      "url": "https://xinntao.github.io/",
+      "source_name": "PatchVSR",
+      "verification_urls": [
+        "https://xinntao.github.io/",
+        "https://xinntao.github.io/assets/js/data.js",
+        "https://openaccess.thecvf.com/content/CVPR2025/html/Du_PatchVSR_Breaking_Video_Diffusion_Resolution_Limits_with_Patch-wise_Video_Super-Resolution_CVPR_2025_paper.html"
+      ]
+    },
+    {
+      "title": "SketchVideo: Sketch-based Video Generation and Editing",
+      "venue": "CVPR 2025",
+      "url": "https://xinntao.github.io/",
+      "source_name": "SketchVideo",
+      "verification_urls": [
+        "https://xinntao.github.io/",
+        "https://xinntao.github.io/assets/js/data.js",
+        "https://openaccess.thecvf.com/content/CVPR2025/html/Liu_SketchVideo_Sketch-based_Video_Generation_and_Editing_CVPR_2025_paper.html"
+      ]
+    },
+    {
+      "title": "StyleMaster: Stylize Your Video with Artistic Generation and Translation",
+      "venue": "CVPR 2025",
+      "url": "https://zixuan-ye.github.io/stylemaster/",
+      "source_name": "StyleMaster",
+      "verification_urls": [
+        "https://xinntao.github.io/",
+        "https://xinntao.github.io/assets/js/data.js",
+        "https://openaccess.thecvf.com/content/CVPR2025/html/Ye_StyleMaster_Stylize_Your_Video_with_Artistic_Generation_and_Translation_CVPR_2025_paper.html",
+        "https://zixuan-ye.github.io/stylemaster/"
+      ]
+    },
+    {
+      "title": "FullDiT: Video Generative Foundation Models with Multimodal Control via Full Attention",
+      "venue": "ICCV 2025",
+      "url": "https://fulldit.github.io/",
+      "source_name": "FullDiT",
+      "verification_urls": [
+        "https://xinntao.github.io/",
+        "https://xinntao.github.io/assets/js/data.js",
+        "https://openaccess.thecvf.com/content/ICCV2025/html/Ju_FullDiT_Video_Generative_Foundation_Models_with_Multimodal_Control_via_Full_ICCV_2025_paper.html",
+        "https://fulldit.github.io/"
+      ]
+    },
+    {
+      "title": "GameFactory: Creating New Games with Generative Interactive Videos",
+      "venue": "ICCV 2025",
+      "url": "https://yuwen-wangf.github.io/gamefactory/",
+      "source_name": "GameFactory",
+      "verification_urls": [
+        "https://xinntao.github.io/",
+        "https://xinntao.github.io/assets/js/data.js",
+        "https://openaccess.thecvf.com/content/ICCV2025/html/Yu_GameFactory_Creating_New_Games_with_Generative_Interactive_Videos_ICCV_2025_paper.html",
+        "https://yuwen-wangf.github.io/gamefactory/"
+      ]
+    },
+    {
+      "title": "ReCamMaster: Camera-Controlled Generative Rendering from A Single Video",
+      "venue": "ICCV 2025",
+      "url": "https://jianhongbai.github.io/ReCamMaster/",
+      "source_name": "ReCamMaster",
+      "verification_urls": [
+        "https://xinntao.github.io/",
+        "https://xinntao.github.io/assets/js/data.js",
+        "https://openaccess.thecvf.com/content/ICCV2025/html/Bai_ReCamMaster_Camera-Controlled_Generative_Rendering_from_A_Single_Video_ICCV_2025_paper.html",
+        "https://jianhongbai.github.io/ReCamMaster/"
+      ]
+    },
+    {
+      "title": "3DTrajMaster: Mastering 3D Trajectory for Multi-Entity Motion in Video Generation",
+      "venue": "ICLR 2025",
+      "url": "https://fuxiao0719.github.io/projects/3dtrajmaster/",
+      "source_name": "3DTrajMaster",
+      "verification_urls": [
+        "https://xinntao.github.io/",
+        "https://xinntao.github.io/assets/js/data.js",
+        "https://iclr.cc/virtual/2025/poster/30249",
+        "https://fuxiao0719.github.io/projects/3dtrajmaster/"
+      ]
+    },
+    {
+      "title": "SynCamMaster: Synchronizing Multi-Camera Video Generation from Diverse Viewpoints",
+      "venue": "ICLR 2025",
+      "url": "https://jianhongbai.github.io/SynCamMaster/",
+      "source_name": "SynCamMaster",
+      "verification_urls": [
+        "https://xinntao.github.io/",
+        "https://xinntao.github.io/assets/js/data.js",
+        "https://iclr.cc/virtual/2025/poster/28481",
+        "https://jianhongbai.github.io/SynCamMaster/"
+      ]
+    },
+    {
+      "title": "Flow-GRPO: Training Flow Matching Models via Online RL",
+      "venue": "NeurIPS 2025",
+      "url": "https://gongyeliu.github.io/Flow-GRPO/",
+      "source_name": "Flow-GRPO",
+      "verification_urls": [
+        "https://xinntao.github.io/",
+        "https://xinntao.github.io/assets/js/data.js",
+        "https://openreview.net/forum?id=oCBKGw5HNf",
+        "https://gongyeliu.github.io/Flow-GRPO/"
+      ]
+    },
+    {
+      "title": "Improving Video Generation with Human Feedback",
+      "venue": "NeurIPS 2025",
+      "url": "https://gongyeliu.github.io/videoalign/",
+      "source_name": "VideoAlign",
+      "verification_urls": [
+        "https://xinntao.github.io/",
+        "https://xinntao.github.io/assets/js/data.js",
+        "https://openreview.net/forum?id=nHkg4yc7SP",
+        "https://gongyeliu.github.io/videoalign/"
+      ]
+    },
+    {
+      "title": "MVU-Eval: Towards Multi-Video Understanding Evaluation for Multimodal LLMs",
+      "venue": "NeurIPS 2025",
+      "url": "https://github.com/NJU-LINK/MVU-Eval",
+      "source_name": "MVU-Eval",
+      "verification_urls": [
+        "https://xinntao.github.io/",
+        "https://xinntao.github.io/assets/js/data.js",
+        "https://proceedings.neurips.cc/paper_files/paper/2025/hash/4dbb159f2c68b359b3b6ed7dd039481c-Abstract-Datasets_and_Benchmarks_Track.html",
+        "https://github.com/NJU-LINK/MVU-Eval"
+      ]
     }
   ]
 }

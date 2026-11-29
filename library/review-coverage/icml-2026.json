@@ -1,0 +1,15 @@
+{
+  "venue": "icml",
+  "year": 2026,
+  "source": "Twice-Told Critiques public OpenReview raw notes",
+  "archive_url": "https://huggingface.co/datasets/IlyaGusev/twicetold/blob/ea182f9e6518266b665ee16f9a9da2ba1d8ab41d/raw/icml2026_raw.jsonl",
+  "archive_sha256": "b4580467e1404bc5b5e0dca498bf174783da1c793d4f5cf29f2f231b20f06c1a",
+  "archive_date": "2026-11-10",
+  "snapshot_papers": 6554,
+  "covered_papers": 6341,
+  "papers_with_text": 6341,
+  "public_reviews_with_text": 24378,
+  "papers_without_public_text_in_archive": 0,
+  "outside_archive_or_unconfirmed": 213,
+  "archive_forums_outside_snapshot": 0
+}

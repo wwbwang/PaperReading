@@ -1,0 +1,4542 @@
+{
+  "01c3548d55": {
+    "doi": "10.1145/3721238.3730694",
+    "publisher_url": "https://doi.org/10.1145/3721238.3730694",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_761&sess=sess139",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3721238.3730694",
+    "program_type": "Conference Papers",
+    "authors": [
+      "Qingqin Liu",
+      "Ziqi Fang",
+      "Jiayi Wu",
+      "Shaoyu Cai",
+      "Jianhui Yan",
+      "Tiande Mo",
+      "Shuk Ching Chan",
+      "Kening Zhu"
+    ]
+  },
+  "024d5e65da": {
+    "doi": "10.1145/3721238.3730621",
+    "publisher_url": "https://doi.org/10.1145/3721238.3730621",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_292&sess=sess143",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3721238.3730621",
+    "program_type": "Conference Papers",
+    "authors": [
+      "Inbar Gat",
+      "Sigal Raab",
+      "Guy Tevet",
+      "Yuval Reshef",
+      "Amit Haim Bermano",
+      "Daniel Cohen-Or"
+    ]
+  },
+  "03420472b4": {
+    "doi": "10.1145/3730937",
+    "publisher_url": "https://doi.org/10.1145/3730937",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_1351&sess=sess139",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3730937",
+    "program_type": "Journal (ACM TOG)",
+    "authors": [
+      "Chengxu Zuo",
+      "Jiawei Huang",
+      "Xiao Jiang",
+      "Yuan Yao",
+      "Xiangren Shi",
+      "Rui Cao",
+      "Xinyu Yi",
+      "Feng Xu",
+      "Shihui Guo",
+      "Yipeng Qin"
+    ],
+    "arxiv_url": "https://arxiv.org/abs/2506.10580v1"
+  },
+  "045521b897": {
+    "doi": "10.1145/3721238.3730712",
+    "publisher_url": "https://doi.org/10.1145/3721238.3730712",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_867&sess=sess155",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3721238.3730712",
+    "program_type": "Conference Papers",
+    "authors": [
+      "Navid Ansari",
+      "Hans-Peter Seidel",
+      "Vahid Babaei"
+    ]
+  },
+  "0548c41b7d": {
+    "doi": "10.1145/3721238.3730645",
+    "publisher_url": "https://doi.org/10.1145/3721238.3730645",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_426&sess=sess113",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3721238.3730645",
+    "program_type": "Conference Papers",
+    "authors": [
+      "Xuejun Hu",
+      "Jinfan Lu",
+      "Kun Xu"
+    ]
+  },
+  "0577d506fc": {
+    "doi": "10.1145/3721238.3730604",
+    "publisher_url": "https://doi.org/10.1145/3721238.3730604",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_217&sess=sess146",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3721238.3730604",
+    "program_type": "Conference Papers",
+    "authors": [
+      "Jinbo Xing",
+      "Long Mai",
+      "Cusuh Ham",
+      "Jiahui Huang",
+      "Aniruddha Mahapatra",
+      "Chi-Wing Fu",
+      "Tien-Tsin Wong",
+      "Feng Liu"
+    ]
+  },
+  "08ae3caa31": {
+    "doi": "10.1145/3721238.3730654",
+    "publisher_url": "https://doi.org/10.1145/3721238.3730654",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_491&sess=sess112",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3721238.3730654",
+    "program_type": "Conference Papers",
+    "authors": [
+      "Michal Edelstein",
+      "Hsueh-Ti Derek Liu",
+      "Mirela Ben-Chen"
+    ],
+    "arxiv_url": "https://arxiv.org/abs/2505.18772v1"
+  },
+  "0965aeed1f": {
+    "doi": "10.1145/3721238.3730644",
+    "publisher_url": "https://doi.org/10.1145/3721238.3730644",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_415&sess=sess148",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3721238.3730644",
+    "program_type": "Conference Papers",
+    "authors": [
+      "Rameen Abdal",
+      "Or Patashnik",
+      "Ivan Skorokhodov",
+      "Willi Menapace",
+      "Aliaksandr Siarohin",
+      "Sergey Tulyakov",
+      "Daniel Cohen-Or",
+      "Kfir Aberman"
+    ]
+  },
+  "0a6c0106b1": {
+    "doi": "10.1145/3721238.3730713",
+    "publisher_url": "https://doi.org/10.1145/3721238.3730713",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_872&sess=sess105",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3721238.3730713",
+    "program_type": "Conference Papers",
+    "authors": [
+      "Ziyi Zhang",
+      "Nicolas Roussel",
+      "Thomas Muller",
+      "Tizian Zeltner",
+      "Merlin Nimier-David",
+      "Fabrice Rousselle",
+      "Wenzel Jakob"
+    ],
+    "arxiv_url": "https://arxiv.org/abs/2501.18627v2"
+  },
+  "0bbd61e36d": {
+    "doi": "10.1145/3721238.3730617",
+    "publisher_url": "https://doi.org/10.1145/3721238.3730617",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_277&sess=sess156",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3721238.3730617",
+    "program_type": "Conference Papers",
+    "authors": [
+      "Jungnam Park",
+      "Euikyun Jung",
+      "Jehee Lee",
+      "Jungdam Won"
+    ]
+  },
+  "0be8c34b84": {
+    "doi": "10.1145/3730822",
+    "publisher_url": "https://doi.org/10.1145/3730822",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_130&sess=sess111",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3730822",
+    "program_type": "Journal (ACM TOG)",
+    "authors": [
+      "Xinyu Yi",
+      "Shaohua Pan",
+      "Feng Xu"
+    ],
+    "arxiv_url": "https://arxiv.org/abs/2505.05010v1"
+  },
+  "0c2bfda0a9": {
+    "doi": "10.1145/3721238.3730590",
+    "publisher_url": "https://doi.org/10.1145/3721238.3730590",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_102&sess=sess114",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3721238.3730590",
+    "program_type": "Conference Papers",
+    "authors": [
+      "Zizhou Huang",
+      "Chrystiano Araújo",
+      "Andrew Kunz",
+      "Denis Zorin",
+      "Daniele Panozzo",
+      "Victor Zordan"
+    ]
+  },
+  "0c411767c0": {
+    "doi": "10.1145/3730888",
+    "publisher_url": "https://doi.org/10.1145/3730888",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_750&sess=sess124",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3730888",
+    "program_type": "Journal (ACM TOG)",
+    "authors": [
+      "Di Zhang",
+      "Ligang Liu"
+    ]
+  },
+  "0c84027bb6": {
+    "doi": "10.1145/3721238.3730599",
+    "publisher_url": "https://doi.org/10.1145/3721238.3730599",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_192&sess=sess153",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3721238.3730599",
+    "program_type": "Conference Papers",
+    "authors": [
+      "Forrest Iandola",
+      "Stanislav Pidhorskyi",
+      "Igor Santesteban",
+      "Divam Gupta",
+      "Anuj Pahuja",
+      "Nemanja Bartolovic",
+      "Frank Yu",
+      "Emanuel Garbin",
+      "Tomas Simon",
+      "Shunsuke Saito"
+    ],
+    "arxiv_url": "https://arxiv.org/abs/2412.15171v4"
+  },
+  "0d46fead2e": {
+    "doi": "10.1145/3721238.3730675",
+    "publisher_url": "https://doi.org/10.1145/3721238.3730675",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_640&sess=sess124",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3721238.3730675",
+    "program_type": "Conference Papers",
+    "authors": [
+      "Pengbin Tang",
+      "Bernhard Thomaszewski",
+      "Stelian Coros",
+      "Bernd Bickel"
+    ]
+  },
+  "0e71a502ef": {
+    "doi": "10.1145/3721238.3730690",
+    "publisher_url": "https://doi.org/10.1145/3721238.3730690",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_740&sess=sess132",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3721238.3730690",
+    "program_type": "Conference Papers",
+    "authors": [
+      "Zhenyu Wang",
+      "Min Lu"
+    ]
+  },
+  "0eb33e6639": {
+    "doi": "10.1145/3721238.3730751",
+    "publisher_url": "https://doi.org/10.1145/3721238.3730751",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_1278&sess=sess123",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3721238.3730751",
+    "program_type": "Conference Papers",
+    "authors": [
+      "Saeed Hadadan",
+      "Benedikt Bitterli",
+      "Tizian Zeltner",
+      "Jan Novák",
+      "Fabrice Rousselle",
+      "Jacob Munkberg",
+      "Jon Hasselgren",
+      "Bartlomiej Wronski",
+      "Matthias Zwicker"
+    ],
+    "arxiv_url": "https://arxiv.org/abs/2502.13994v2"
+  },
+  "0f41fa7df2": {
+    "doi": "10.1145/3721238.3730660",
+    "publisher_url": "https://doi.org/10.1145/3721238.3730660",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_539&sess=sess149",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3721238.3730660",
+    "program_type": "Conference Papers",
+    "authors": [
+      "Junhao Zhuang",
+      "Lingen Li",
+      "Xuan Ju",
+      "Zhaoyang Zhang",
+      "Chun Yuan",
+      "Ying Shan"
+    ]
+  },
+  "1000a5f819": {
+    "doi": "10.1145/3730854",
+    "publisher_url": "https://doi.org/10.1145/3730854",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_516&sess=sess138",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3730854",
+    "program_type": "Journal (ACM TOG)",
+    "authors": [
+      "Bernhard Braun",
+      "Jan Bender",
+      "Nils Thuerey"
+    ]
+  },
+  "111b544915": {
+    "doi": "10.1145/3731200",
+    "publisher_url": "https://doi.org/10.1145/3731200",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_986&sess=sess159",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3731200",
+    "program_type": "Journal (ACM TOG)",
+    "authors": [
+      "Jipeng Sun",
+      "Kaixuan Wei",
+      "Thomas Eboli",
+      "Congli Wang",
+      "Cheng Zheng",
+      "Zhihao Zhou",
+      "Arka Majumdar",
+      "Wolfgang Heidrich",
+      "Felix Heide"
+    ],
+    "arxiv_url": "https://arxiv.org/abs/2506.04061v1"
+  },
+  "11409b1ca7": {
+    "doi": "10.1145/3731216",
+    "publisher_url": "https://doi.org/10.1145/3731216",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_1362&sess=sess118",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3731216",
+    "program_type": "Journal (ACM TOG)",
+    "authors": [
+      "Ryan Capouellez",
+      "Rodrigo Singh",
+      "Martin Heistermann",
+      "David Bommes",
+      "Denis Zorin"
+    ]
+  },
+  "1161110a79": {
+    "doi": "10.1145/3730843",
+    "publisher_url": "https://doi.org/10.1145/3730843",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_396&sess=sess148",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3730843",
+    "program_type": "Journal (ACM TOG)",
+    "authors": [
+      "Daniel Garibi",
+      "Shahar Yadin",
+      "Roni Paiss",
+      "Omer Tov",
+      "Shiran Zada",
+      "Ariel Ephrat",
+      "Tomer Michaeli",
+      "Inbar Mosseri",
+      "Tali Dekel"
+    ]
+  },
+  "13569053c6": {
+    "doi": "10.1145/3721238.3730630",
+    "publisher_url": "https://doi.org/10.1145/3721238.3730630",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_319&sess=sess112",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3721238.3730630",
+    "program_type": "Conference Papers",
+    "authors": [
+      "Dong Xiao",
+      "Renjie Chen"
+    ],
+    "arxiv_url": "https://arxiv.org/abs/2501.14068v4"
+  },
+  "13cc2f85c0": {
+    "doi": "10.1145/3731155",
+    "publisher_url": "https://doi.org/10.1145/3731155",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_332&sess=sess136",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3731155",
+    "program_type": "Journal (ACM TOG)",
+    "authors": [
+      "Michael Liu",
+      "Xinlei Wang",
+      "Minchen Li"
+    ],
+    "arxiv_url": "https://arxiv.org/abs/2412.10399v4"
+  },
+  "144a3754d6": {
+    "doi": "10.1145/3731166",
+    "publisher_url": "https://doi.org/10.1145/3731166",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_552&sess=sess120",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3731166",
+    "program_type": "Journal (ACM TOG)",
+    "authors": [
+      "Jing-En Jiang",
+      "Hanxiao Wang",
+      "Mingyang Zhao",
+      "Dong-Ming Yan",
+      "Shuangmin Chen",
+      "Shiqing Xin",
+      "Changhe Tu",
+      "Wenping Wang"
+    ]
+  },
+  "14ce595b84": {
+    "doi": "10.1145/3730848",
+    "publisher_url": "https://doi.org/10.1145/3730848",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_472&sess=sess137",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3730848",
+    "program_type": "Journal (ACM TOG)",
+    "authors": [
+      "Wenbin Song",
+      "Heng Zhang",
+      "Yang Wang",
+      "Xiaopei Liu"
+    ]
+  },
+  "150df23cf4": {
+    "doi": "10.1145/3721238.3730634",
+    "publisher_url": "https://doi.org/10.1145/3721238.3730634",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_362&sess=sess148",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3721238.3730634",
+    "program_type": "Conference Papers",
+    "authors": [
+      "Or Patashnik",
+      "Rinon Gal",
+      "Daniil Ostashev",
+      "Sergey Tulyakov",
+      "Kfir Aberman",
+      "Daniel Cohen-Or"
+    ]
+  },
+  "1571ee8edf": {
+    "doi": "10.1145/3731214",
+    "publisher_url": "https://doi.org/10.1145/3731214",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_1268&sess=sess105",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3731214",
+    "program_type": "Journal (ACM TOG)",
+    "authors": [
+      "Junkai Huang",
+      "Saswat Subhajyoti Mallick",
+      "Alejandro Amat",
+      "Marc Ruiz Olle",
+      "Albert Mosella-Montoro",
+      "Bernhard Kerbl",
+      "Francisco Vicente Carrasco",
+      "Fernando De la Torre"
+    ]
+  },
+  "16d124df0b": {
+    "doi": "10.1145/3721238.3730673",
+    "publisher_url": "https://doi.org/10.1145/3721238.3730673",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_626&sess=sess141",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3721238.3730673",
+    "program_type": "Conference Papers",
+    "authors": [
+      "Yuxuan Bian",
+      "Zhaoyang Zhang",
+      "Xuan Ju",
+      "Mingdeng Cao",
+      "Liangbin Xie",
+      "Ying Shan",
+      "Qiang Xu"
+    ]
+  },
+  "17296e1d53": {
+    "doi": "10.1145/3721238.3730734",
+    "publisher_url": "https://doi.org/10.1145/3721238.3730734",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_1090&sess=sess139",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3721238.3730734",
+    "program_type": "Conference Papers",
+    "authors": [
+      "Fengqi Liu",
+      "Longji Huang",
+      "Zhengyu Huang",
+      "Zeyu Wang"
+    ]
+  },
+  "177ebdf3fb": {
+    "doi": "10.1145/3731172",
+    "publisher_url": "https://doi.org/10.1145/3731172",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_611&sess=sess122",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3731172",
+    "program_type": "Journal (ACM TOG)",
+    "authors": [
+      "Luchao Qi",
+      "Jiaye Wu",
+      "Bang Gong",
+      "Annie N. Wang",
+      "David W. Jacobs",
+      "Roni Sengupta"
+    ]
+  },
+  "183bd503b3": {
+    "doi": "10.1145/3721238.3730693",
+    "publisher_url": "https://doi.org/10.1145/3721238.3730693",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_757&sess=sess118",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3721238.3730693",
+    "program_type": "Conference Papers",
+    "authors": [
+      "Yuan-Yuan Cheng",
+      "Qing Fang",
+      "Ligang Liu",
+      "Xiao-Ming Fu"
+    ]
+  },
+  "18afefbcbd": {
+    "doi": "10.1145/3721238.3730620",
+    "publisher_url": "https://doi.org/10.1145/3721238.3730620",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_290&sess=sess138",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3721238.3730620",
+    "program_type": "Conference Papers",
+    "authors": [
+      "Jingrui Xing",
+      "Bin Wang",
+      "Mengyu Chu",
+      "Baoquan Chen"
+    ]
+  },
+  "1a129b86ae": {
+    "doi": "10.1145/3721238.3730613",
+    "publisher_url": "https://doi.org/10.1145/3721238.3730613",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_265&sess=sess142",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3721238.3730613",
+    "program_type": "Conference Papers",
+    "authors": [
+      "Etai Sella",
+      "Yanir Kleiman",
+      "Hadar Averbuch-Elor"
+    ],
+    "arxiv_url": "https://arxiv.org/abs/2505.05678v3"
+  },
+  "1afe77849e": {
+    "doi": "10.1145/3731425",
+    "publisher_url": "https://doi.org/10.1145/3731425",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_334&sess=sess156",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3731425",
+    "program_type": "Journal (ACM TOG)",
+    "authors": [
+      "Minsu Kim",
+      "Eunho Jung",
+      "Yoonsang Lee"
+    ],
+    "arxiv_url": "https://arxiv.org/abs/2504.21216v2"
+  },
+  "1b2526e161": {
+    "doi": "10.1145/3721238.3730762",
+    "publisher_url": "https://doi.org/10.1145/3721238.3730762",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_1516&sess=sess139",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3721238.3730762",
+    "program_type": "Conference Papers",
+    "authors": [
+      "Rafael Wampfler",
+      "Chen Yang",
+      "Dillon Elste",
+      "Nikola Kovacevic",
+      "Philine Witzig",
+      "Markus Gross"
+    ],
+    "arxiv_url": "https://arxiv.org/abs/2601.01027v1"
+  },
+  "1bd1b2ba5a": {
+    "doi": "10.1145/3731207",
+    "publisher_url": "https://doi.org/10.1145/3731207",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_1052&sess=sess155",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3731207",
+    "program_type": "Journal (ACM TOG)",
+    "authors": [
+      "Federico Sichetti",
+      "Enrico Puppo",
+      "Zizhou Huang",
+      "Marco Attene",
+      "Denis Zorin",
+      "Daniele Panozzo"
+    ]
+  },
+  "1ecd091f5b": {
+    "doi": "10.1145/3721238.3730701",
+    "publisher_url": "https://doi.org/10.1145/3721238.3730701",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_807&sess=sess130",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3721238.3730701",
+    "program_type": "Conference Papers",
+    "authors": [
+      "Nuri Ryu",
+      "Jiyun Won",
+      "Jooeun Son",
+      "Minsu Gong",
+      "Joo-Haeng Lee",
+      "Sunghyun Cho"
+    ],
+    "arxiv_url": "https://arxiv.org/abs/2507.11465v1"
+  },
+  "1ee1a9d0d5": {
+    "doi": "10.1145/3721238.3730743",
+    "publisher_url": "https://doi.org/10.1145/3721238.3730743",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_1176&sess=sess154",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3721238.3730743",
+    "program_type": "Conference Papers",
+    "authors": [
+      "Yufan Deng",
+      "Yuhao Zhang",
+      "Chen Geng",
+      "Shangzhe Wu",
+      "Jiajun Wu"
+    ]
+  },
+  "1f938eb50f": {
+    "doi": "10.1145/3730825",
+    "publisher_url": "https://doi.org/10.1145/3730825",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_164&sess=sess110",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3730825",
+    "program_type": "Journal (ACM TOG)",
+    "authors": [
+      "Yuxuan Han",
+      "Junfeng Lyu",
+      "Kuan Sheng",
+      "Minghao Que",
+      "Qixuan Zhang",
+      "Lan Xu",
+      "Feng Xu"
+    ]
+  },
+  "1f9c13283a": {
+    "doi": "10.1145/3721238.3730635",
+    "publisher_url": "https://doi.org/10.1145/3721238.3730635",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_366&sess=sess153",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3721238.3730635",
+    "program_type": "Conference Papers",
+    "authors": [
+      "Luchuan Song",
+      "Yang Zhou",
+      "Zhan Xu",
+      "Yi Zhou",
+      "Deepali Aneja",
+      "Chenliang Xu"
+    ]
+  },
+  "205469a90e": {
+    "doi": "10.1145/3721238.3730682",
+    "publisher_url": "https://doi.org/10.1145/3721238.3730682",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_679&sess=sess124",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3721238.3730682",
+    "program_type": "Conference Papers",
+    "authors": [
+      "Tianyang Xue",
+      "Longdu Liu",
+      "Lin Lu",
+      "Paul Henderson",
+      "Pengbin Tang",
+      "Haochen Li",
+      "Jikai Liu",
+      "Haisen Zhao",
+      "Hao Peng",
+      "Bernd Bickel"
+    ],
+    "arxiv_url": "https://arxiv.org/abs/2502.02607v2"
+  },
+  "217c89f1f6": {
+    "doi": "10.1145/3721238.3730731",
+    "publisher_url": "https://doi.org/10.1145/3721238.3730731",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_1060&sess=sess102",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3721238.3730731",
+    "program_type": "Conference Papers",
+    "authors": [
+      "Lanjiong Li",
+      "Guanhua Zhao",
+      "Lingting Zhu",
+      "Zeyu Cai",
+      "Lequan Yu",
+      "Jian Zhang",
+      "Zeyu Wang"
+    ]
+  },
+  "232928af7a": {
+    "doi": "10.1145/3721238.3730596",
+    "publisher_url": "https://doi.org/10.1145/3721238.3730596",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_170&sess=sess119",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3721238.3730596",
+    "program_type": "Conference Papers",
+    "authors": [
+      "Yunxiang Zhang",
+      "Bingxuan Li",
+      "Alexandr Kuznetsov",
+      "Akshay Jindal",
+      "Stavros Diolatzis",
+      "Kenneth Chen",
+      "Anton Sochenov",
+      "Anton Kaplanyan",
+      "Qi Sun"
+    ],
+    "arxiv_url": "https://arxiv.org/abs/2407.01866v2"
+  },
+  "23683431fc": {
+    "doi": "10.1145/3721238.3730740",
+    "publisher_url": "https://doi.org/10.1145/3721238.3730740",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_1157&sess=sess129",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3721238.3730740",
+    "program_type": "Conference Papers",
+    "authors": [
+      "Michael Birsak",
+      "John Femiani",
+      "Biao Zhang",
+      "Peter Wonka"
+    ],
+    "arxiv_url": "https://arxiv.org/abs/2501.15981v2"
+  },
+  "264116b170": {
+    "doi": "10.1145/3731148",
+    "publisher_url": "https://doi.org/10.1145/3731148",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_139&sess=sess140",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3731148",
+    "program_type": "Journal (ACM TOG)",
+    "authors": [
+      "Yue Chang",
+      "Otman Benchekroun",
+      "Maurizio M. Chiaramonte",
+      "Peter Yichen Chen",
+      "Eitan Grinspun"
+    ]
+  },
+  "268d8243d7": {
+    "doi": "10.1145/3721238.3730688",
+    "publisher_url": "https://doi.org/10.1145/3721238.3730688",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_718&sess=sess154",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3721238.3730688",
+    "program_type": "Conference Papers",
+    "authors": [
+      "Wenning Xu",
+      "Shiyu Fan",
+      "Paul Henderson",
+      "Edmond S. L. Ho"
+    ]
+  },
+  "2939b068af": {
+    "doi": "10.1145/3721238.3730719",
+    "publisher_url": "https://doi.org/10.1145/3721238.3730719",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_932&sess=sess157",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3721238.3730719",
+    "program_type": "Conference Papers",
+    "authors": [
+      "Janghyeok Han",
+      "Gyujin Sim",
+      "Geonung Kim",
+      "Hyun-Seung Lee",
+      "Kyuha Choi",
+      "Youngseok Han",
+      "Sunghyun Cho"
+    ],
+    "arxiv_url": "https://arxiv.org/abs/2502.03502v2"
+  },
+  "297cb7591e": {
+    "doi": "10.1145/3721238.3730683",
+    "publisher_url": "https://doi.org/10.1145/3721238.3730683",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_685&sess=sess148",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3721238.3730683",
+    "program_type": "Conference Papers",
+    "authors": [
+      "Shiyi Zhang",
+      "Junhao Zhuang",
+      "Zhaoyang Zhang",
+      "Ying Shan",
+      "Yansong Tang"
+    ],
+    "arxiv_url": "https://arxiv.org/abs/2505.03730v1"
+  },
+  "2b8b50111f": {
+    "doi": "10.1145/3721238.3730727",
+    "publisher_url": "https://doi.org/10.1145/3721238.3730727",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_1022&sess=sess105",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3721238.3730727",
+    "program_type": "Conference Papers",
+    "authors": [
+      "Nicolas Violante",
+      "Andréas Meuleman",
+      "Alban Gauthier",
+      "Fredo Durand",
+      "Thibault Groueix",
+      "George Drettakis"
+    ],
+    "arxiv_url": "https://arxiv.org/abs/2506.06462v1"
+  },
+  "2c66215dc4": {
+    "doi": "10.1145/3731143",
+    "publisher_url": "https://doi.org/10.1145/3731143",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_104&sess=sess116",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3731143",
+    "program_type": "Journal (ACM TOG)",
+    "authors": [
+      "Julian Knodt"
+    ]
+  },
+  "2df216c454": {
+    "doi": "10.1145/3721238.3730724",
+    "publisher_url": "https://doi.org/10.1145/3721238.3730724",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_1011&sess=sess144",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3721238.3730724",
+    "program_type": "Conference Papers",
+    "authors": [
+      "Karran Pandey",
+      "Anita Hu",
+      "Clement Fuji Tsang",
+      "Or Perel",
+      "Karan Singh",
+      "Maria Shugrina"
+    ]
+  },
+  "2e10432d43": {
+    "doi": "10.1145/3721238.3730752",
+    "publisher_url": "https://doi.org/10.1145/3721238.3730752",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_1280&sess=sess125",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3721238.3730752",
+    "program_type": "Conference Papers",
+    "authors": [
+      "Minghao Yin",
+      "Yukang Cao",
+      "Songyou Peng",
+      "Kai Han"
+    ]
+  },
+  "2ea6787f62": {
+    "doi": "10.1145/3721238.3730661",
+    "publisher_url": "https://doi.org/10.1145/3721238.3730661",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_546&sess=sess120",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3721238.3730661",
+    "program_type": "Conference Papers",
+    "authors": [
+      "Pu Li",
+      "Wenhao Zhang",
+      "Jinglu Chen",
+      "Dongming Yan"
+    ]
+  },
+  "2f079c0a6d": {
+    "doi": "10.1145/3721238.3730708",
+    "publisher_url": "https://doi.org/10.1145/3721238.3730708",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_845&sess=sess124",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3721238.3730708",
+    "program_type": "Conference Papers",
+    "authors": [
+      "András Simon",
+      "Danwu Chen",
+      "Philipp Urban",
+      "Vincent Duveiller",
+      "Henning Lübbe"
+    ]
+  },
+  "302504f663": {
+    "doi": "10.1145/3730913",
+    "publisher_url": "https://doi.org/10.1145/3730913",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_1024&sess=sess125",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3730913",
+    "program_type": "Journal (ACM TOG)",
+    "authors": [
+      "Andreas Meuleman",
+      "Ishaan Shah",
+      "Alexandre Lanvin",
+      "Bernhard Kerbl",
+      "George Drettakis"
+    ],
+    "arxiv_url": "https://arxiv.org/abs/2506.05558v1"
+  },
+  "305ebe86fa": {
+    "doi": "10.1145/3721238.3730668",
+    "publisher_url": "https://doi.org/10.1145/3721238.3730668",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_591&sess=sess141",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3721238.3730668",
+    "program_type": "Conference Papers",
+    "authors": [
+      "Manuel Kansy",
+      "Jacek Naruniec",
+      "Christopher Schroers",
+      "Markus Gross",
+      "Romann M. Weber"
+    ],
+    "arxiv_url": "https://arxiv.org/abs/2408.00458v2"
+  },
+  "30c1ea53b2": {
+    "doi": "10.1145/3721238.3730606",
+    "publisher_url": "https://doi.org/10.1145/3721238.3730606",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_224&sess=sess152",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3721238.3730606",
+    "program_type": "Conference Papers",
+    "authors": [
+      "Mia Tang",
+      "Yael Vinker",
+      "Chuan Yan",
+      "Lvmin Zhang",
+      "Maneesh Agrawala"
+    ],
+    "arxiv_url": "https://arxiv.org/abs/2502.09608v2"
+  },
+  "315a5ceba1": {
+    "doi": "10.1145/3721238.3730653",
+    "publisher_url": "https://doi.org/10.1145/3721238.3730653",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_489&sess=sess144",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3721238.3730653",
+    "program_type": "Conference Papers",
+    "authors": [
+      "Avinab Saha",
+      "Yu-Chih Chen",
+      "Jean-Charles Bazin",
+      "Christian Häne",
+      "Ioannis Katsavounidis",
+      "Alexandre Chapiro",
+      "Alan Bovik"
+    ]
+  },
+  "32c711b078": {
+    "doi": "10.1145/3721238.3730739",
+    "publisher_url": "https://doi.org/10.1145/3721238.3730739",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_1137&sess=sess122",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3721238.3730739",
+    "program_type": "Conference Papers",
+    "authors": [
+      "Shaofei Wang",
+      "Tomas Simon",
+      "Igor Santesteban",
+      "Timur Bagautdinov",
+      "Junxuan Li",
+      "Vasu Agrawal",
+      "Fabian Prada",
+      "Shoou-I Yu",
+      "Pace Nalbone",
+      "Matt Gramlich",
+      "Roman Lubachersky",
+      "Chenglei Wu",
+      "Javier Romero",
+      "Jason Saragih",
+      "Michael Zollhoefer",
+      "Andreas Geiger",
+      "Siyu Tang",
+      "Shunsuke Saito"
+    ]
+  },
+  "33857b08eb": {
+    "doi": "10.1145/3721238.3730628",
+    "publisher_url": "https://doi.org/10.1145/3721238.3730628",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_307&sess=sess122",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3721238.3730628",
+    "program_type": "Conference Papers",
+    "authors": [
+      "Howard Zhang",
+      "Yuval Alaluf",
+      "Sizhuo Ma",
+      "Achuta Kadambi",
+      "Jian Wang",
+      "Kfir Aberman"
+    ]
+  },
+  "345836c868": {
+    "doi": "10.1145/3721238.3730741",
+    "publisher_url": "https://doi.org/10.1145/3721238.3730741",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_1165&sess=sess150",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3721238.3730741",
+    "program_type": "Conference Papers",
+    "authors": [
+      "Anindita Ghosh",
+      "Bing Zhou",
+      "Rishabh Dabral",
+      "Jian Wang",
+      "Vladislav Golyanik",
+      "Christian Theobalt",
+      "Philipp Slusallek",
+      "Chuan Guo"
+    ],
+    "arxiv_url": "https://arxiv.org/abs/2506.18680v1"
+  },
+  "34b231c3d8": {
+    "doi": "10.1145/3731162",
+    "publisher_url": "https://doi.org/10.1145/3731162",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_496&sess=sess134",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3731162",
+    "program_type": "Journal (ACM TOG)",
+    "authors": [
+      "Ahmed H. Mahmoud",
+      "Serban D. Porumbescu",
+      "John D. Owens"
+    ]
+  },
+  "34caa8f13b": {
+    "doi": "10.1145/3730935",
+    "publisher_url": "https://doi.org/10.1145/3730935",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_1332&sess=sess115",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3730935",
+    "program_type": "Journal (ACM TOG)",
+    "authors": [
+      "Junke Zhu",
+      "Zehan Wu",
+      "Qixing Zhang",
+      "Cheng Liao",
+      "Zhangjin Huang"
+    ]
+  },
+  "34cb8714e1": {
+    "doi": "10.1145/3730828",
+    "publisher_url": "https://doi.org/10.1145/3730828",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_198&sess=sess129",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3730828",
+    "program_type": "Journal (ACM TOG)",
+    "authors": [
+      "Zhengze Liu",
+      "Yuchi Huo",
+      "Yifan Peng",
+      "Rui Wang"
+    ]
+  },
+  "354cb05d05": {
+    "doi": "10.1145/3721238.3730602",
+    "publisher_url": "https://doi.org/10.1145/3721238.3730602",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_204&sess=sess119",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3721238.3730602",
+    "program_type": "Conference Papers",
+    "authors": [
+      "Xijie Yang",
+      "Linning Xu",
+      "Lihan Jiang",
+      "Dahua Lin",
+      "Bo Dai"
+    ],
+    "arxiv_url": "https://arxiv.org/abs/2505.06523v1"
+  },
+  "35a767fa6a": {
+    "doi": "10.1145/3731426",
+    "publisher_url": "https://doi.org/10.1145/3731426",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_574&sess=sess144",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3731426",
+    "program_type": "Journal (ACM TOG)",
+    "authors": [
+      "Seonghyeon Kim",
+      "Chang Wook Seo",
+      "Kwanggyoon Seo",
+      "Seung Han Song",
+      "Junyong Noh"
+    ]
+  },
+  "3727e59143": {
+    "doi": "10.1145/3731161",
+    "publisher_url": "https://doi.org/10.1145/3731161",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_492&sess=sess103",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3731161",
+    "program_type": "Journal (ACM TOG)",
+    "authors": [
+      "Selena Ling",
+      "Merlin Nimier-David",
+      "Alec Jacobson",
+      "Nicholas Sharp"
+    ],
+    "arxiv_url": "https://arxiv.org/abs/2505.20473v1"
+  },
+  "37935be047": {
+    "doi": "10.1145/3731168",
+    "publisher_url": "https://doi.org/10.1145/3731168",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_566&sess=sess153",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3731168",
+    "program_type": "Journal (ACM TOG)",
+    "authors": [
+      "Wesley Chang",
+      "Andrew L. Russell",
+      "Stephane Grabli",
+      "Matt Jen-Yuan Chiang",
+      "Christophe Hery",
+      "Doug Roble",
+      "Ravi Ramamoorthi",
+      "Tzu-Mao Li",
+      "Olivier Maury"
+    ]
+  },
+  "38ae396612": {
+    "doi": "10.1145/3721238.3730592",
+    "publisher_url": "https://doi.org/10.1145/3721238.3730592",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_129&sess=sess133",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3721238.3730592",
+    "program_type": "Conference Papers",
+    "authors": [
+      "Ruben Wiersma",
+      "Julien Philip",
+      "Miloš Hašan",
+      "Krishna Mullia",
+      "Fujun Luan",
+      "Elmar Eisemann",
+      "Valentin Deschaintre"
+    ],
+    "arxiv_url": "https://arxiv.org/abs/2406.17774v3"
+  },
+  "39b7cebaec": {
+    "doi": "10.1145/3721238.3730754",
+    "publisher_url": "https://doi.org/10.1145/3721238.3730754",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_1339&sess=sess115",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3721238.3730754",
+    "program_type": "Conference Papers",
+    "authors": [
+      "Pedro Figueiredo",
+      "Qihao He",
+      "Steve Bako",
+      "Nima Khademi Kalantari"
+    ],
+    "arxiv_url": "https://arxiv.org/abs/2505.11729v1"
+  },
+  "3a965ecf10": {
+    "doi": "10.1145/3721238.3730674",
+    "publisher_url": "https://doi.org/10.1145/3721238.3730674",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_632&sess=sess113",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3721238.3730674",
+    "program_type": "Conference Papers",
+    "authors": [
+      "Venkataram Edavamadathil Sivaram",
+      "Ravi Ramamoorthi",
+      "Tzu-Mao Li"
+    ]
+  },
+  "3ac471120a": {
+    "doi": "10.1145/3721238.3730637",
+    "publisher_url": "https://doi.org/10.1145/3721238.3730637",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_378&sess=sess156",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3721238.3730637",
+    "program_type": "Conference Papers",
+    "authors": [
+      "Jinseok Bae",
+      "Younghwan Lee",
+      "Donggeun Lim",
+      "Young Min Kim"
+    ]
+  },
+  "3b05dd9e0a": {
+    "doi": "10.1145/3730866",
+    "publisher_url": "https://doi.org/10.1145/3730866",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_593&sess=sess140",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3730866",
+    "program_type": "Journal (ACM TOG)",
+    "authors": [
+      "Yiling Pan",
+      "Zhixin Xu",
+      "Bin Wang",
+      "Bailin Deng"
+    ],
+    "arxiv_url": "https://arxiv.org/abs/2501.15258v2"
+  },
+  "3c48c7849a": {
+    "doi": "10.1145/3731180",
+    "publisher_url": "https://doi.org/10.1145/3731180",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_689&sess=sess145",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3731180",
+    "program_type": "Journal (ACM TOG)",
+    "authors": [
+      "Yuchen Sun",
+      "Junlin Li",
+      "Ruicheng Wang",
+      "Sinan Wang",
+      "Zhiqi Li",
+      "Bart G. van Bloemen Waanders",
+      "Bo Zhu"
+    ]
+  },
+  "3c581cd581": {
+    "doi": "10.1145/3730868",
+    "publisher_url": "https://doi.org/10.1145/3730868",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_610&sess=sess134",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3730868",
+    "program_type": "Journal (ACM TOG)",
+    "authors": [
+      "Cyprien Plateau-Holleville",
+      "Benjamin Stamm",
+      "Vincent Nivoliers",
+      "Maxime Maria",
+      "Stéphane Mérillou"
+    ]
+  },
+  "3e70ed34eb": {
+    "doi": "10.1145/3721238.3730710",
+    "publisher_url": "https://doi.org/10.1145/3721238.3730710",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_858&sess=sess122",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3721238.3730710",
+    "program_type": "Conference Papers",
+    "authors": [
+      "Gengyan Li",
+      "Paulo Gotardo",
+      "Timo Bolkart",
+      "Stephan Garbin",
+      "Kripasindhu Sarkar",
+      "Abhimitra Meka",
+      "Alexandros Lattas",
+      "Thabo Beeler"
+    ],
+    "arxiv_url": "https://arxiv.org/abs/2505.05672v1"
+  },
+  "3f5899f94c": {
+    "doi": "10.1145/3731422",
+    "publisher_url": "https://doi.org/10.1145/3731422",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_1425&sess=sess140",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3731422",
+    "program_type": "Journal (ACM TOG)",
+    "authors": [
+      "Ana Dodik",
+      "Isabella Yu",
+      "Kartik Chandra",
+      "Jonathan Ragan-Kelley",
+      "Joshua Tenenbaum",
+      "Vincent Sitzmann",
+      "Justin Solomon"
+    ],
+    "arxiv_url": "https://arxiv.org/abs/2605.14960v1"
+  },
+  "3fa122caf3": {
+    "doi": "10.1145/3731151",
+    "publisher_url": "https://doi.org/10.1145/3731151",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_256&sess=sess135",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3731151",
+    "program_type": "Journal (ACM TOG)",
+    "authors": [
+      "Xiaodi Yuan",
+      "Fanbo Xiang",
+      "Yin Yang",
+      "Hao Su"
+    ]
+  },
+  "3fc546f0ce": {
+    "doi": "10.1145/3721238.3730677",
+    "publisher_url": "https://doi.org/10.1145/3721238.3730677",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_651&sess=sess122",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3721238.3730677",
+    "program_type": "Conference Papers",
+    "authors": [
+      "Hendrik Junkawitsch",
+      "Guoxing Sun",
+      "Heming Zhu",
+      "Christian Theobalt",
+      "Marc Habermann"
+    ],
+    "arxiv_url": "https://arxiv.org/abs/2505.15385v1"
+  },
+  "40e0c4ad24": {
+    "doi": "10.1145/3731428",
+    "publisher_url": "https://doi.org/10.1145/3731428",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_791&sess=sess104",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3731428",
+    "program_type": "Journal (ACM TOG)",
+    "authors": [
+      "Yucheol Jung",
+      "Hyomin Kim",
+      "Hyejeong Yoon",
+      "Yoonha Hwang",
+      "Seungyong Lee"
+    ]
+  },
+  "40e73e9266": {
+    "doi": "10.1145/3730942",
+    "publisher_url": "https://doi.org/10.1145/3730942",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_1475&sess=sess121",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3730942",
+    "program_type": "Journal (ACM TOG)",
+    "authors": [
+      "Paul Himmler",
+      "Tobias Günther"
+    ]
+  },
+  "41da2d899b": {
+    "doi": "10.1145/3731152",
+    "publisher_url": "https://doi.org/10.1145/3731152",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_271&sess=sess121",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3731152",
+    "program_type": "Journal (ACM TOG)",
+    "authors": [
+      "Bailey Miller",
+      "Rohan Sawhney",
+      "Keenan Crane",
+      "Ioannis Gkioulekas"
+    ],
+    "arxiv_url": "https://arxiv.org/abs/2506.08237v1"
+  },
+  "422506485a": {
+    "doi": "10.1145/3730889",
+    "publisher_url": "https://doi.org/10.1145/3730889",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_765&sess=sess118",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3730889",
+    "program_type": "Journal (ACM TOG)",
+    "authors": [
+      "Zhongxuan Liang",
+      "Wei Du",
+      "Xiao-Ming Fu"
+    ]
+  },
+  "43ce7f1350": {
+    "doi": "10.1145/3721238.3730608",
+    "publisher_url": "https://doi.org/10.1145/3721238.3730608",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_230&sess=sess113",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3721238.3730608",
+    "program_type": "Conference Papers",
+    "authors": [
+      "Jiawei Huang",
+      "Shaokun Zheng",
+      "Kun Xu",
+      "Yoshifumi Kitamura",
+      "Jiaping Wang"
+    ]
+  },
+  "46512e324a": {
+    "doi": "10.1145/3721238.3730676",
+    "publisher_url": "https://doi.org/10.1145/3721238.3730676",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_646&sess=sess103",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3721238.3730676",
+    "program_type": "Conference Papers",
+    "authors": [
+      "Mingyang Song",
+      "Yang Zhang",
+      "Marko Mihajlovic",
+      "Siyu Tang",
+      "Markus Gross",
+      "Tunç Ozan Aydın"
+    ],
+    "arxiv_url": "https://arxiv.org/abs/2507.07521v2"
+  },
+  "46d202d506": {
+    "doi": "10.1145/3731178",
+    "publisher_url": "https://doi.org/10.1145/3731178",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_672&sess=sess129",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3731178",
+    "program_type": "Journal (ACM TOG)",
+    "authors": [
+      "Mengqi (Mandy) Xia",
+      "Zhaoyang Zhang",
+      "Sumit Chaturvedi",
+      "Yutong Yi",
+      "Rundong Wu",
+      "Holly Rushmeier",
+      "Julie Dorsey"
+    ]
+  },
+  "475ee69ff5": {
+    "doi": "10.1145/3721238.3730700",
+    "publisher_url": "https://doi.org/10.1145/3721238.3730700",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_790&sess=sess158",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3721238.3730700",
+    "program_type": "Conference Papers",
+    "authors": [
+      "Weizheng Zhang",
+      "Hao Pan",
+      "Lin Lu",
+      "Xiaowei Duan",
+      "Xin Yan",
+      "Ruonan Wang",
+      "Qiang Du"
+    ],
+    "arxiv_url": "https://arxiv.org/abs/2504.02830v2"
+  },
+  "47f99cd90a": {
+    "doi": "10.1145/3721238.3730658",
+    "publisher_url": "https://doi.org/10.1145/3721238.3730658",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_526&sess=sess133",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3721238.3730658",
+    "program_type": "Conference Papers",
+    "authors": [
+      "Kechun Wang",
+      "Renjie Chen"
+    ]
+  },
+  "498983dc4f": {
+    "doi": "10.1145/3731145",
+    "publisher_url": "https://doi.org/10.1145/3731145",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_114&sess=sess113",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3731145",
+    "program_type": "Journal (ACM TOG)",
+    "authors": [
+      "Zhimin Fan",
+      "Chen Wang",
+      "Yiming Wang",
+      "Boxuan Li",
+      "Yuxuan Guo",
+      "Ling-Qi Yan",
+      "Yanwen Guo",
+      "Jie Guo"
+    ]
+  },
+  "4b6ad528c4": {
+    "doi": "10.1145/3730892",
+    "publisher_url": "https://doi.org/10.1145/3730892",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_825&sess=sess125",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3730892",
+    "program_type": "Journal (ACM TOG)",
+    "authors": [
+      "Letian Huang",
+      "Dongwei Ye",
+      "Jialin Dan",
+      "Chengzhi Tao",
+      "Huiwen Liu",
+      "Kun Zhou",
+      "Bo Ren",
+      "Yuanqi Li",
+      "Yanwen Guo",
+      "Jie Guo"
+    ],
+    "arxiv_url": "https://arxiv.org/abs/2504.18768v2"
+  },
+  "4b8798e902": {
+    "doi": "10.1145/3731173",
+    "publisher_url": "https://doi.org/10.1145/3731173",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_613&sess=sess152",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3731173",
+    "program_type": "Journal (ACM TOG)",
+    "authors": [
+      "Linjie Lyu",
+      "Valentin Deschaintre",
+      "Yannick Hold-Geoffroy",
+      "Miloš Hašan",
+      "Jae Shin Yoon",
+      "Thomas Leimkühler",
+      "Christian Theobalt",
+      "Iliyan Georgiev"
+    ],
+    "arxiv_url": "https://arxiv.org/abs/2505.08889v2"
+  },
+  "4ba93b9d3a": {
+    "doi": "10.1145/3721238.3730753",
+    "publisher_url": "https://doi.org/10.1145/3721238.3730753",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_1286&sess=sess125",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3721238.3730753",
+    "program_type": "Conference Papers",
+    "authors": [
+      "Zhaoyang Lv",
+      "Maurizio Monge",
+      "Ka Chen",
+      "Yufeng Zhu",
+      "Michael Goesele",
+      "Jakob Engel",
+      "Zhao Dong",
+      "Richard Newcombe"
+    ]
+  },
+  "4e8016a4ad": {
+    "doi": "10.1145/3721238.3730600",
+    "publisher_url": "https://doi.org/10.1145/3721238.3730600",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_195&sess=sess128",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3721238.3730600",
+    "program_type": "Conference Papers",
+    "authors": [
+      "Yansong Qu",
+      "Dian Chen",
+      "Xinyang Li",
+      "Xiaofan Li",
+      "Shengchuan Zhang",
+      "Liujuan Cao",
+      "Rongrong Ji"
+    ]
+  },
+  "4f6bfbcfbe": {
+    "doi": "10.1145/3721238.3730745",
+    "publisher_url": "https://doi.org/10.1145/3721238.3730745",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_1219&sess=sess158",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3721238.3730745",
+    "program_type": "Conference Papers",
+    "authors": [
+      "Bosheng Li",
+      "Nikolas Schwarz",
+      "Wojtek Palubicki",
+      "Sören Pirk",
+      "Dominik L. Michels",
+      "Bedrich Benes"
+    ]
+  },
+  "4f8b6645cf": {
+    "doi": "10.1145/3721238.3730720",
+    "publisher_url": "https://doi.org/10.1145/3721238.3730720",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_955&sess=sess155",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3721238.3730720",
+    "program_type": "Conference Papers",
+    "authors": [
+      "Chunlei Li",
+      "Peng Yu",
+      "Tiantian Liu",
+      "Siyuan Yu",
+      "Yuting Xiao",
+      "Shuai Li",
+      "Aimin Hao",
+      "Yang Gao",
+      "Qinping Zhao"
+    ],
+    "arxiv_url": "https://arxiv.org/abs/2505.13390v1"
+  },
+  "4fb305b47d": {
+    "doi": "10.1145/3721238.3730648",
+    "publisher_url": "https://doi.org/10.1145/3721238.3730648",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_454&sess=sess128",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3721238.3730648",
+    "program_type": "Conference Papers",
+    "authors": [
+      "Xiao-Lei Li",
+      "Hao-Xiang Chen",
+      "Yanni Zhang",
+      "Kai Ma",
+      "Alan Zhao",
+      "Tai-Jiang Mu",
+      "Hao-Xiang Guo",
+      "Ran Zhang"
+    ]
+  },
+  "5065765a97": {
+    "doi": "10.1145/3731147",
+    "publisher_url": "https://doi.org/10.1145/3731147",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_122&sess=sess155",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3731147",
+    "program_type": "Journal (ACM TOG)",
+    "authors": [
+      "Khoa Do",
+      "David Coeurjolly",
+      "Pooran Memari",
+      "Nicolas Bonneel"
+    ]
+  },
+  "50666ca6f7": {
+    "doi": "10.1145/3721238.3730680",
+    "publisher_url": "https://doi.org/10.1145/3721238.3730680",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_666&sess=sess110",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3721238.3730680",
+    "program_type": "Conference Papers",
+    "authors": [
+      "Yiqian Wu",
+      "Malte Prinzler",
+      "Xiaogang Jin",
+      "Siyu Tang"
+    ],
+    "arxiv_url": "https://arxiv.org/abs/2504.15835v1"
+  },
+  "506e62fe82": {
+    "doi": "10.1145/3721238.3730636",
+    "publisher_url": "https://doi.org/10.1145/3721238.3730636",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_377&sess=sess149",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3721238.3730636",
+    "program_type": "Conference Papers",
+    "authors": [
+      "Ipek Oztas",
+      "Duygu Ceylan",
+      "Aysegul Dundar"
+    ],
+    "arxiv_url": "https://arxiv.org/abs/2504.21836v1"
+  },
+  "50b40675a7": {
+    "doi": "10.1145/3731197",
+    "publisher_url": "https://doi.org/10.1145/3731197",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_946&sess=sess140",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3731197",
+    "program_type": "Journal (ACM TOG)",
+    "authors": [
+      "Theo Braune",
+      "Mark Gillespie",
+      "Yiying Tong",
+      "Mathieu Desbrun"
+    ]
+  },
+  "50d65df3e8": {
+    "doi": "10.1145/3721238.3730594",
+    "publisher_url": "https://doi.org/10.1145/3721238.3730594",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_140&sess=sess142",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3721238.3730594",
+    "program_type": "Conference Papers",
+    "authors": [
+      "Eric Chen",
+      "Žiga Kovačič",
+      "Madhav Aggarwal",
+      "Abe Davis"
+    ]
+  },
+  "520320208a": {
+    "doi": "10.1145/3731429",
+    "publisher_url": "https://doi.org/10.1145/3731429",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_843&sess=sess159",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3731429",
+    "program_type": "Journal (ACM TOG)",
+    "authors": [
+      "Minseok Chae",
+      "Chun Chen",
+      "Seung-Woo Nam",
+      "Yoonchan Jeong"
+    ],
+    "arxiv_url": "https://arxiv.org/abs/2507.04374v1"
+  },
+  "5337d679a4": {
+    "doi": "10.1145/3730842",
+    "publisher_url": "https://doi.org/10.1145/3730842",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_385&sess=sess120",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3730842",
+    "program_type": "Journal (ACM TOG)",
+    "authors": [
+      "Yilin Liu",
+      "Duoteng Xu",
+      "Xingyao Yu",
+      "Xiang Xu",
+      "Daniel Cohen-Or",
+      "Hao Zhang",
+      "Hui Huang"
+    ]
+  },
+  "53dc9a35dd": {
+    "doi": "10.1145/3721238.3730626",
+    "publisher_url": "https://doi.org/10.1145/3721238.3730626",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_303&sess=sess123",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3721238.3730626",
+    "program_type": "Conference Papers",
+    "authors": [
+      "Zilin Xu",
+      "Xiang Chen",
+      "Chen Liu",
+      "Beibei Wang",
+      "Lu Wang",
+      "Zahra Montazeri",
+      "Ling-Qi Yan"
+    ]
+  },
+  "563d3252fc": {
+    "doi": "10.1145/3721238.3730687",
+    "publisher_url": "https://doi.org/10.1145/3721238.3730687",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_716&sess=sess119",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3721238.3730687",
+    "program_type": "Conference Papers",
+    "authors": [
+      "Lei Lan",
+      "Tianjia Shao",
+      "Zixuan Lu",
+      "Yu Zhang",
+      "Chenfanfu Jiang",
+      "Yin Yang"
+    ]
+  },
+  "565f159112": {
+    "doi": "10.1145/3731194",
+    "publisher_url": "https://doi.org/10.1145/3731194",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_903&sess=sess145",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3731194",
+    "program_type": "Journal (ACM TOG)",
+    "authors": [
+      "Zhiqi Li",
+      "Candong Lin",
+      "Duowen Chen",
+      "Xinyi Zhou",
+      "Shiying Xiong",
+      "Bo Zhu"
+    ]
+  },
+  "570740cc0d": {
+    "doi": "10.1145/3730900",
+    "publisher_url": "https://doi.org/10.1145/3730900",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_887&sess=sess131",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3730900",
+    "program_type": "Journal (ACM TOG)",
+    "authors": [
+      "Ugo Finnendahl",
+      "Markus Worchel",
+      "Tobias Jüterbock",
+      "Daniel Wujecki",
+      "Fabian Brinkmann",
+      "Stefan Weinzierl",
+      "Marc Alexa"
+    ]
+  },
+  "578de7e0aa": {
+    "doi": "10.1145/3730940",
+    "publisher_url": "https://doi.org/10.1145/3730940",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_1379&sess=sess116",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3730940",
+    "program_type": "Journal (ACM TOG)",
+    "authors": [
+      "Tobias Kohler",
+      "Martin Heistermann",
+      "David Bommes"
+    ]
+  },
+  "57f45bdd90": {
+    "doi": "10.1145/3721238.3730736",
+    "publisher_url": "https://doi.org/10.1145/3721238.3730736",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_1108&sess=sess141",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3721238.3730736",
+    "program_type": "Conference Papers",
+    "authors": [
+      "Hongbo Zhao",
+      "Jiaxing Li",
+      "Peiyi Zhang",
+      "Peng Xiao",
+      "Jianxin Lin",
+      "Yijun Wang"
+    ]
+  },
+  "595675cc70": {
+    "doi": "10.1145/3730874",
+    "publisher_url": "https://doi.org/10.1145/3730874",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_650&sess=sess130",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3730874",
+    "program_type": "Journal (ACM TOG)",
+    "authors": [
+      "Maria Larsson",
+      "Hodaka Yamaguchi",
+      "Ehsan Pajouheshgar",
+      "I-Chao Shen",
+      "Kenji Tojo",
+      "Chia-Ming Chang",
+      "Lars Hansson",
+      "Olof Broman",
+      "Takashi Ijiri",
+      "Ariel Shamir",
+      "Wenzel Jakob",
+      "Takeo Igarashi"
+    ]
+  },
+  "5987dee71c": {
+    "doi": "10.1145/3730840",
+    "publisher_url": "https://doi.org/10.1145/3730840",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_357&sess=sess126",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3730840",
+    "program_type": "Journal (ACM TOG)",
+    "authors": [
+      "Longwen Zhang",
+      "Qixuan Zhang",
+      "Haoran Jiang",
+      "Yinuo Bai",
+      "Wei Yang",
+      "Lan Xu",
+      "Jingyi Yu"
+    ],
+    "arxiv_url": "https://arxiv.org/abs/2507.21493v1"
+  },
+  "5b97499b7e": {
+    "doi": "10.1145/3721238.3730631",
+    "publisher_url": "https://doi.org/10.1145/3721238.3730631",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_331&sess=sess152",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3721238.3730631",
+    "program_type": "Conference Papers",
+    "authors": [
+      "Omer Dahary",
+      "Yehonathan Cohen",
+      "Or Patashnik",
+      "Kfir Aberman",
+      "Daniel Cohen-Or"
+    ]
+  },
+  "5c119ba8e1": {
+    "doi": "10.1145/3731208",
+    "publisher_url": "https://doi.org/10.1145/3731208",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_1094&sess=sess147",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3731208",
+    "program_type": "Journal (ACM TOG)",
+    "authors": [
+      "Huanyu Chen",
+      "Jiahao Wen",
+      "Jernej Barbič"
+    ]
+  },
+  "5eda7167a1": {
+    "doi": "10.1145/3731195",
+    "publisher_url": "https://doi.org/10.1145/3731195",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_909&sess=sess147",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3731195",
+    "program_type": "Journal (ACM TOG)",
+    "authors": [
+      "Chris Giles",
+      "Elie Diaz",
+      "Cem Yuksel"
+    ]
+  },
+  "5f211c2c14": {
+    "doi": "10.1145/3730872",
+    "publisher_url": "https://doi.org/10.1145/3730872",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_633&sess=sess135",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3730872",
+    "program_type": "Journal (ACM TOG)",
+    "authors": [
+      "Guirec Maloisel",
+      "Ruben Grandia",
+      "Christian Schumacher",
+      "Espen Knoop",
+      "Moritz Bächer"
+    ]
+  },
+  "5f3f91c4c7": {
+    "doi": "10.1145/3721238.3730642",
+    "publisher_url": "https://doi.org/10.1145/3721238.3730642",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_411&sess=sess146",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3721238.3730642",
+    "program_type": "Conference Papers",
+    "authors": [
+      "Yongtao Ge",
+      "Kangyang Xie",
+      "Guangkai Xu",
+      "Li Ke",
+      "Mingyu Liu",
+      "Longtao Huang",
+      "Hui Xue",
+      "Hao Chen",
+      "Chunhua Shen"
+    ],
+    "arxiv_url": "https://arxiv.org/abs/2508.07905v1"
+  },
+  "5f970751e1": {
+    "doi": "10.1145/3721238.3730597",
+    "publisher_url": "https://doi.org/10.1145/3721238.3730597",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_172&sess=sess151",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3721238.3730597",
+    "program_type": "Conference Papers",
+    "authors": [
+      "Yue Chang",
+      "Mengfei Liu",
+      "Zhecheng Wang",
+      "Peter Yichen Chen",
+      "Eitan Grinspun"
+    ]
+  },
+  "6027ba8fba": {
+    "doi": "10.1145/3721238.3730678",
+    "publisher_url": "https://doi.org/10.1145/3721238.3730678",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_655&sess=sess157",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3721238.3730678",
+    "program_type": "Conference Papers",
+    "authors": [
+      "Youngsik Yun",
+      "Jeongmin Bae",
+      "Hyunseung Son",
+      "Seoha Kim",
+      "Hahyun Lee",
+      "Gun Bang",
+      "Youngjung Uh"
+    ]
+  },
+  "618d983c38": {
+    "doi": "10.1145/3721238.3730624",
+    "publisher_url": "https://doi.org/10.1145/3721238.3730624",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_297&sess=sess142",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3721238.3730624",
+    "program_type": "Conference Papers",
+    "authors": [
+      "Sara Dorfman",
+      "Dana Cohen-Bar",
+      "Rinon Gal",
+      "Daniel Cohen-Or"
+    ]
+  },
+  "626c422ebb": {
+    "doi": "10.1145/3731179",
+    "publisher_url": "https://doi.org/10.1145/3731179",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_673&sess=sess155",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3731179",
+    "program_type": "Journal (ACM TOG)",
+    "authors": [
+      "Behrooz Zarebavani",
+      "Danny M. Kaufman",
+      "David I. W. Levin",
+      "Maryam Mehri Dehnavi"
+    ],
+    "arxiv_url": "https://arxiv.org/abs/2501.04011v2"
+  },
+  "627e66b801": {
+    "doi": "10.1145/3730841",
+    "publisher_url": "https://doi.org/10.1145/3730841",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_364&sess=sess103",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3730841",
+    "program_type": "Journal (ACM TOG)",
+    "authors": [
+      "Kaixin Yao",
+      "Longwen Zhang",
+      "Xinhao Yan",
+      "Yan Zeng",
+      "Qixuan Zhang",
+      "Lan Xu",
+      "Wei Yang",
+      "Jiayuan Gu",
+      "Jingyi Yu"
+    ]
+  },
+  "64d1700fcc": {
+    "doi": "10.1145/3731421",
+    "publisher_url": "https://doi.org/10.1145/3731421",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_1370&sess=sess112",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3731421",
+    "program_type": "Journal (ACM TOG)",
+    "authors": [
+      "Élie Michel",
+      "Alec Jacobson",
+      "Siddhartha Chaudhuri",
+      "Jean-Marc Thiery"
+    ]
+  },
+  "676a6a4678": {
+    "doi": "10.1145/3721238.3730716",
+    "publisher_url": "https://doi.org/10.1145/3721238.3730716",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_920&sess=sess119",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3721238.3730716",
+    "program_type": "Conference Papers",
+    "authors": [
+      "Rong Liu",
+      "Dylan Sun",
+      "Meida Chen",
+      "Yue Wang",
+      "Andrew Feng"
+    ]
+  },
+  "686e0cdad3": {
+    "doi": "10.1145/3721238.3730733",
+    "publisher_url": "https://doi.org/10.1145/3721238.3730733",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_1080&sess=sess115",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3721238.3730733",
+    "program_type": "Conference Papers",
+    "authors": [
+      "Shaohua Mo",
+      "Chuankun Zheng",
+      "Zihao Lin",
+      "Dianbing Xi",
+      "Qi Ye",
+      "Rui Wang",
+      "Hujun Bao",
+      "Yuchi Huo"
+    ]
+  },
+  "6a3fed5cec": {
+    "doi": "10.1145/3721238.3730742",
+    "publisher_url": "https://doi.org/10.1145/3721238.3730742",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_1166&sess=sess137",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3721238.3730742",
+    "program_type": "Conference Papers",
+    "authors": [
+      "Sean Memery",
+      "Kevin Denamganaï",
+      "Jiaxin Zhang",
+      "Zehai Tu",
+      "Yiwen Guo",
+      "Kartic Subr"
+    ]
+  },
+  "6b4961f01c": {
+    "doi": "10.1145/3731199",
+    "publisher_url": "https://doi.org/10.1145/3731199",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_984&sess=sess129",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3731199",
+    "program_type": "Journal (ACM TOG)",
+    "authors": [
+      "Xiaohe Ma",
+      "Valentin Deschaintre",
+      "Miloš Hašan",
+      "Fujun Luan",
+      "Kun Zhou",
+      "Hongzhi Wu",
+      "Yiwei Hu"
+    ],
+    "arxiv_url": "https://arxiv.org/abs/2412.03225v3"
+  },
+  "6c4b798e69": {
+    "doi": "10.1145/3730879",
+    "publisher_url": "https://doi.org/10.1145/3730879",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_686&sess=sess133",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3730879",
+    "program_type": "Journal (ACM TOG)",
+    "authors": [
+      "Hangming Fan",
+      "Yuchi Huo",
+      "Chuankun Zheng",
+      "Chonghao Hu",
+      "Yazhen Yuan",
+      "Rui Wang"
+    ]
+  },
+  "6cbfe67149": {
+    "doi": "10.1145/3721238.3730671",
+    "publisher_url": "https://doi.org/10.1145/3721238.3730671",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_612&sess=sess116",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3721238.3730671",
+    "program_type": "Conference Papers",
+    "authors": [
+      "Huibiao Wen",
+      "Guilong He",
+      "Rui Xu",
+      "Shuangmin Chen",
+      "Shiqing Xin",
+      "Zhenyu Shu",
+      "Taku Komura",
+      "Jieqing Feng",
+      "Wenping Wang",
+      "Changhe Tu"
+    ]
+  },
+  "6ce3703213": {
+    "doi": "10.1145/3731163",
+    "publisher_url": "https://doi.org/10.1145/3731163",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_525&sess=sess159",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3731163",
+    "program_type": "Journal (ACM TOG)",
+    "authors": [
+      "Suyeon Choi",
+      "Brian Chao",
+      "Jacqueline Yang",
+      "Manu Gopakumar",
+      "Gordon Wetzstein"
+    ]
+  },
+  "6d80330137": {
+    "doi": "10.1145/3721238.3730760",
+    "publisher_url": "https://doi.org/10.1145/3721238.3730760",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_1437&sess=sess110",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3721238.3730760",
+    "program_type": "Conference Papers",
+    "authors": [
+      "Youyang Du",
+      "Lu Wang",
+      "Beibei Wang"
+    ]
+  },
+  "6e1219b660": {
+    "doi": "10.1145/3730834",
+    "publisher_url": "https://doi.org/10.1145/3730834",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_308&sess=sess147",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3730834",
+    "program_type": "Journal (ACM TOG)",
+    "authors": [
+      "Ziqiu Zeng",
+      "Siyuan Luo",
+      "Fan Shi",
+      "Zhongkai Zhang"
+    ]
+  },
+  "6e3de0b6c6": {
+    "doi": "10.1145/3721238.3730735",
+    "publisher_url": "https://doi.org/10.1145/3721238.3730735",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_1099&sess=sess148",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3721238.3730735",
+    "program_type": "Conference Papers",
+    "authors": [
+      "Luozhou Wang",
+      "Ziyang Mai",
+      "Guibao Shen",
+      "Yixun Liang",
+      "Xin Tao",
+      "Pengfei Wan",
+      "Di Zhang",
+      "Yijun Li",
+      "Ying-Cong Chen"
+    ]
+  },
+  "6f97caa411": {
+    "doi": "10.1145/3731213",
+    "publisher_url": "https://doi.org/10.1145/3731213",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_1248&sess=sess144",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3731213",
+    "program_type": "Journal (ACM TOG)",
+    "authors": [
+      "Edward Lu",
+      "Anthony Rowe"
+    ]
+  },
+  "7054494440": {
+    "doi": "10.1145/3721238.3730707",
+    "publisher_url": "https://doi.org/10.1145/3721238.3730707",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_835&sess=sess149",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3721238.3730707",
+    "program_type": "Conference Papers",
+    "authors": [
+      "Peiying Zhang",
+      "Nanxuan Zhao",
+      "Jing Liao"
+    ],
+    "arxiv_url": "https://arxiv.org/abs/2505.10558v1"
+  },
+  "70723ebe3e": {
+    "doi": "10.1145/3730853",
+    "publisher_url": "https://doi.org/10.1145/3730853",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_503&sess=sess130",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3730853",
+    "program_type": "Journal (ACM TOG)",
+    "authors": [
+      "Marco Maida",
+      "Alberto Crescini",
+      "Marco Perronet",
+      "Elena Camuffo"
+    ],
+    "arxiv_url": "https://arxiv.org/abs/2505.08666v1"
+  },
+  "707d65326c": {
+    "doi": "10.1145/3730845",
+    "publisher_url": "https://doi.org/10.1145/3730845",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_420&sess=sess134",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3730845",
+    "program_type": "Journal (ACM TOG)",
+    "authors": [
+      "Hugo Schott",
+      "Theo Thonat",
+      "Thibaud Lambert",
+      "Eric Guérin",
+      "Eric Galin",
+      "Axel Paris"
+    ]
+  },
+  "731c408e9a": {
+    "doi": "10.1145/3721238.3730667",
+    "publisher_url": "https://doi.org/10.1145/3721238.3730667",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_588&sess=sess132",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3721238.3730667",
+    "program_type": "Conference Papers",
+    "authors": [
+      "Davide Sforza",
+      "Marzia Riso",
+      "Filippo Muzzini",
+      "Nicola Capodieci",
+      "Fabio Pellacini"
+    ]
+  },
+  "74b7deceff": {
+    "doi": "10.1145/3731158",
+    "publisher_url": "https://doi.org/10.1145/3731158",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_402&sess=sess130",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3731158",
+    "program_type": "Journal (ACM TOG)",
+    "authors": [
+      "Yuqing Zhang",
+      "Hao Xu",
+      "Yiqian Wu",
+      "Sirui Chen",
+      "Sirui Lin",
+      "Xiang Li",
+      "Xifeng Gao",
+      "Xiaogang Jin"
+    ]
+  },
+  "765c66576d": {
+    "doi": "10.1145/3721238.3730686",
+    "publisher_url": "https://doi.org/10.1145/3721238.3730686",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_702&sess=sess127",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3721238.3730686",
+    "program_type": "Conference Papers",
+    "authors": [
+      "Xiaochun Tong",
+      "Toshiya Hachisuka"
+    ]
+  },
+  "78b0484870": {
+    "doi": "10.1145/3721238.3730763",
+    "publisher_url": "https://doi.org/10.1145/3721238.3730763",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_1541&sess=sess157",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3721238.3730763",
+    "program_type": "Conference Papers",
+    "authors": [
+      "Ben Weiss"
+    ],
+    "arxiv_url": "https://arxiv.org/abs/2505.22938v1"
+  },
+  "79bb823e17": {
+    "doi": "10.1145/3731191",
+    "publisher_url": "https://doi.org/10.1145/3731191",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_881&sess=sess103",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3731191",
+    "program_type": "Journal (ACM TOG)",
+    "authors": [
+      "Jianjun Xia",
+      "Tao Ju"
+    ]
+  },
+  "7a4fdea5e5": {
+    "doi": "10.1145/3731182",
+    "publisher_url": "https://doi.org/10.1145/3731182",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_714&sess=sess151",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3731182",
+    "program_type": "Journal (ACM TOG)",
+    "authors": [
+      "Zixuan Lu",
+      "Ziheng Liu",
+      "Lei Lan",
+      "Huamin Wang",
+      "Yuko Ishiwaka",
+      "Chenfanfu Jiang",
+      "Kui Wu",
+      "Yin Yang"
+    ]
+  },
+  "7a555b716b": {
+    "doi": "10.1145/3730851",
+    "publisher_url": "https://doi.org/10.1145/3730851",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_493&sess=sess116",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3730851",
+    "program_type": "Journal (ACM TOG)",
+    "authors": [
+      "Alexandre Binninger",
+      "Ruben Wiersma",
+      "Philipp Herholz",
+      "Olga Sorkine-Hornung"
+    ],
+    "arxiv_url": "https://arxiv.org/abs/2505.04590v2"
+  },
+  "7bd6d57f23": {
+    "doi": "10.1145/3731202",
+    "publisher_url": "https://doi.org/10.1145/3731202",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_1019&sess=sess151",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3731202",
+    "program_type": "Journal (ACM TOG)",
+    "authors": [
+      "Jiayi Eris Zhang",
+      "Doug L. James",
+      "Danny M. Kaufman"
+    ]
+  },
+  "7d0812297d": {
+    "doi": "10.1145/3721238.3730619",
+    "publisher_url": "https://doi.org/10.1145/3721238.3730619",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_289&sess=sess151",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3721238.3730619",
+    "program_type": "Conference Papers",
+    "authors": [
+      "Diyang Zhang",
+      "Zhendong Wang",
+      "Zegao Liu",
+      "Xinming Pei",
+      "Weiwei Xu",
+      "Huamin Wang"
+    ]
+  },
+  "7dbfb31587": {
+    "doi": "10.1145/3721238.3730691",
+    "publisher_url": "https://doi.org/10.1145/3721238.3730691",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_745&sess=sess110",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3721238.3730691",
+    "program_type": "Conference Papers",
+    "authors": [
+      "Tingting Liao",
+      "Yujian Zheng",
+      "Yuliang Xiu",
+      "Adilbek Karmanov",
+      "Liwen Hu",
+      "Leyang Jin",
+      "Hao Li"
+    ],
+    "arxiv_url": "https://arxiv.org/abs/2505.05022v2"
+  },
+  "7df5fce64f": {
+    "doi": "10.1145/3721238.3730593",
+    "publisher_url": "https://doi.org/10.1145/3721238.3730593",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_138&sess=sess121",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3721238.3730593",
+    "program_type": "Conference Papers",
+    "authors": [
+      "Tianyu Huang",
+      "Jingwang Ling",
+      "Shuang Zhao",
+      "Feng Xu"
+    ]
+  },
+  "8384705371": {
+    "doi": "10.1145/3721238.3730625",
+    "publisher_url": "https://doi.org/10.1145/3721238.3730625",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_298&sess=sess151",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3721238.3730625",
+    "program_type": "Conference Papers",
+    "authors": [
+      "Chengzhu He",
+      "Zhendong Wang",
+      "Zhaorui Meng",
+      "Junfeng Yao",
+      "Shihui Guo",
+      "Huamin Wang"
+    ]
+  },
+  "83a11ab8c0": {
+    "doi": "10.1145/3731177",
+    "publisher_url": "https://doi.org/10.1145/3731177",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_660&sess=sess114",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3731177",
+    "program_type": "Journal (ACM TOG)",
+    "authors": [
+      "Xuan Li",
+      "Chang Yu",
+      "Wenxin Du",
+      "Ying Jiang",
+      "Tianyi Xie",
+      "Yunuo Chen",
+      "Yin Yang",
+      "Chenfanfu Jiang"
+    ]
+  },
+  "84e6c9b1f7": {
+    "doi": "10.1145/3721238.3730638",
+    "publisher_url": "https://doi.org/10.1145/3721238.3730638",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_386&sess=sess128",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3721238.3730638",
+    "program_type": "Conference Papers",
+    "authors": [
+      "Xueqi Ma",
+      "Yilin Liu",
+      "Tianlong Gao",
+      "Qirui Huang",
+      "Hui Huang"
+    ]
+  },
+  "8745f16f0b": {
+    "doi": "10.1145/3731150",
+    "publisher_url": "https://doi.org/10.1145/3731150",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_247&sess=sess159",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3731150",
+    "program_type": "Journal (ACM TOG)",
+    "authors": [
+      "Juhyeon Kim",
+      "Craig Benko",
+      "Magnus Wrenninge",
+      "Ryusuke Villemin",
+      "Zeb Barber",
+      "Wojciech Jarosz",
+      "Adithya Pediredla"
+    ]
+  },
+  "8ab9fdf00e": {
+    "doi": "10.1145/3721238.3730657",
+    "publisher_url": "https://doi.org/10.1145/3721238.3730657",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_512&sess=sess158",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3721238.3730657",
+    "program_type": "Conference Papers",
+    "authors": [
+      "Fanchao Zhong",
+      "Yang Wang",
+      "Peng-Shuai Wang",
+      "Lin Lu",
+      "Haisen Zhao"
+    ]
+  },
+  "8cb5ede6bb": {
+    "doi": "10.1145/3731146",
+    "publisher_url": "https://doi.org/10.1145/3731146",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_116&sess=sess131",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3731146",
+    "program_type": "Journal (ACM TOG)",
+    "authors": [
+      "Mariia Soroka",
+      "Christoph Peters",
+      "Steve Marschner"
+    ]
+  },
+  "8d0387b38b": {
+    "doi": "10.1145/3721238.3730726",
+    "publisher_url": "https://doi.org/10.1145/3721238.3730726",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_1014&sess=sess147",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3721238.3730726",
+    "program_type": "Conference Papers",
+    "authors": [
+      "Leticia Mattos Da Silva",
+      "Silvia Sellán",
+      "Natalia Pacheco-Tallaj",
+      "Justin Solomon"
+    ]
+  },
+  "8d3043b77f": {
+    "doi": "10.1145/3721238.3730732",
+    "publisher_url": "https://doi.org/10.1145/3721238.3730732",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_1074&sess=sess132",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3721238.3730732",
+    "program_type": "Conference Papers",
+    "authors": [
+      "Jingwen Ye",
+      "Yuze He",
+      "Yanning Zhou",
+      "Yiqin Zhu",
+      "Kaiwen Xiao",
+      "Yong-Jin Liu",
+      "Wei Yang",
+      "Xiao Han"
+    ]
+  },
+  "8eb4bf87e0": {
+    "doi": "10.1145/3731192",
+    "publisher_url": "https://doi.org/10.1145/3731192",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_899&sess=sess145",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3731192",
+    "program_type": "Journal (ACM TOG)",
+    "authors": [
+      "Duowen Chen",
+      "Zhiqi Li",
+      "Taiyuan Zhang",
+      "Jinjin He",
+      "Junwei Zhou",
+      "Bart G. van Bloemen Waanders",
+      "Bo Zhu"
+    ]
+  },
+  "8ebf784ce6": {
+    "doi": "10.1145/3730824",
+    "publisher_url": "https://doi.org/10.1145/3730824",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_150&sess=sess137",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3730824",
+    "program_type": "Journal (ACM TOG)",
+    "authors": [
+      "Ziqi Wang",
+      "Wenjun Liu",
+      "Jingwen Wang",
+      "Gabriel Vallat",
+      "Fan Shi",
+      "Stefana Parascho",
+      "Maryam Kamgarpour"
+    ]
+  },
+  "8ee6b3de81": {
+    "doi": "10.1145/3730826",
+    "publisher_url": "https://doi.org/10.1145/3730826",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_179&sess=sess138",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3730826",
+    "program_type": "Journal (ACM TOG)",
+    "authors": [
+      "Siyuan Chen",
+      "Yixin Chen",
+      "Jonathan Panuelos",
+      "Otman Benchekroun",
+      "Yue Chang",
+      "Eitan Grinspun",
+      "Zhecheng Wang"
+    ],
+    "arxiv_url": "https://arxiv.org/abs/2502.05339v2"
+  },
+  "8ee6ff245c": {
+    "doi": "10.1145/3721238.3730650",
+    "publisher_url": "https://doi.org/10.1145/3721238.3730650",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_467&sess=sess152",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3721238.3730650",
+    "program_type": "Conference Papers",
+    "authors": [
+      "Amirhossein Alimohammadi",
+      "Aryan Mikaeili",
+      "Sauradip Nag",
+      "Negar Hassanpour",
+      "Andrea Tagliasacchi",
+      "Ali Mahdavi-Amiri"
+    ],
+    "arxiv_url": "https://arxiv.org/abs/2505.23907v1"
+  },
+  "8f16b29796": {
+    "doi": "10.1145/3731164",
+    "publisher_url": "https://doi.org/10.1145/3731164",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_527&sess=sess126",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3731164",
+    "program_type": "Journal (ACM TOG)",
+    "authors": [
+      "Yuezhi Yang",
+      "Haitao Yang",
+      "Kiyohiro Nakayama",
+      "Xiangru Huang",
+      "Leonidas Guibas",
+      "Qixing Huang"
+    ]
+  },
+  "8f19b3096a": {
+    "doi": "10.1145/3721238.3730744",
+    "publisher_url": "https://doi.org/10.1145/3721238.3730744",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_1197&sess=sess146",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3721238.3730744",
+    "program_type": "Conference Papers",
+    "authors": [
+      "Xiuli Bi",
+      "Jianfei Yuan",
+      "Bo Liu",
+      "Yong Zhang",
+      "Xiaodong Cun",
+      "Chi-Man Pun",
+      "Bin Xiao"
+    ]
+  },
+  "8f941728a8": {
+    "doi": "10.1145/3731149",
+    "publisher_url": "https://doi.org/10.1145/3731149",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_181&sess=sess154",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3731149",
+    "program_type": "Journal (ACM TOG)",
+    "authors": [
+      "Isabella Liu",
+      "Zhan Xu",
+      "Wang Yifan",
+      "Hao Tan",
+      "Zexiang Xu",
+      "Xiaolong Wang",
+      "Hao Su",
+      "Zifan Shi"
+    ],
+    "arxiv_url": "https://arxiv.org/abs/2502.09615v2"
+  },
+  "8fe1eb9386": {
+    "doi": "10.1145/3721238.3730612",
+    "publisher_url": "https://doi.org/10.1145/3721238.3730612",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_264&sess=sess128",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3721238.3730612",
+    "program_type": "Conference Papers",
+    "authors": [
+      "Ellie Arar",
+      "Yarden Frenkel",
+      "Daniel Cohen-Or",
+      "Ariel Shamir",
+      "Yael Vinker"
+    ]
+  },
+  "916bd5a65e": {
+    "doi": "10.1145/3721238.3730610",
+    "publisher_url": "https://doi.org/10.1145/3721238.3730610",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_258&sess=sess126",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3721238.3730610",
+    "program_type": "Conference Papers",
+    "authors": [
+      "Changhao Li",
+      "Yu Xin",
+      "Xiaowei Zhou",
+      "Ariel Shamir",
+      "Hao Zhang",
+      "Ligang Liu",
+      "Ruizhen Hu"
+    ]
+  },
+  "93be9243b0": {
+    "doi": "10.1145/3731201",
+    "publisher_url": "https://doi.org/10.1145/3731201",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_988&sess=sess136",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3731201",
+    "program_type": "Journal (ACM TOG)",
+    "authors": [
+      "Zhanyu Yang",
+      "Aryamaan Jain",
+      "Guillaume Cordonnier",
+      "Marie-Paule Cani",
+      "Zhaopeng Wang",
+      "Bedrich Benes"
+    ]
+  },
+  "95591b47c2": {
+    "doi": "10.1145/3731189",
+    "publisher_url": "https://doi.org/10.1145/3731189",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_853&sess=sess125",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3731189",
+    "program_type": "Journal (ACM TOG)",
+    "authors": [
+      "Pinxuan Dai",
+      "Peiquan Zhang",
+      "Zheng Dong",
+      "Ke Xu",
+      "Yifan Peng",
+      "Dandan Ding",
+      "Yujun Shen",
+      "Yin Yang",
+      "Xinguo Liu",
+      "Rynson W. H. Lau",
+      "Weiwei Xu"
+    ]
+  },
+  "959b1e9057": {
+    "doi": "10.1145/3730880",
+    "publisher_url": "https://doi.org/10.1145/3730880",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_688&sess=sess137",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3730880",
+    "program_type": "Journal (ACM TOG)",
+    "authors": [
+      "Hewen Xiao",
+      "Xiuping Liu",
+      "Hang Zhao",
+      "Jian Liu",
+      "Kai Xu"
+    ]
+  },
+  "960f9207c5": {
+    "doi": "10.1145/3731193",
+    "publisher_url": "https://doi.org/10.1145/3731193",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_902&sess=sess145",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3731193",
+    "program_type": "Journal (ACM TOG)",
+    "authors": [
+      "Zhiqi Li",
+      "Ruicheng Wang",
+      "Junlin Li",
+      "Duowen Chen",
+      "Sinan Wang",
+      "Bo Zhu"
+    ]
+  },
+  "969a65f9fc": {
+    "doi": "10.1145/3730908",
+    "publisher_url": "https://doi.org/10.1145/3730908",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_974&sess=sess120",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3730908",
+    "program_type": "Journal (ACM TOG)",
+    "authors": [
+      "Yingyu Yang",
+      "Xiaohong Jia",
+      "Bolun Wang",
+      "Jieyin Yang",
+      "Shiqing Xin",
+      "Dong-Ming Yan"
+    ]
+  },
+  "96c98bbf11": {
+    "doi": "10.1145/3731181",
+    "publisher_url": "https://doi.org/10.1145/3731181",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_706&sess=sess140",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3731181",
+    "program_type": "Journal (ACM TOG)",
+    "authors": [
+      "Haikuan Zhu",
+      "Hongbo Li",
+      "Hsueh-Ti Derek Liu",
+      "Wenping Wang",
+      "Jing Hua",
+      "Zichun Zhong"
+    ]
+  },
+  "9726025549": {
+    "doi": "10.1145/3731154",
+    "publisher_url": "https://doi.org/10.1145/3731154",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_318&sess=sess144",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3731154",
+    "program_type": "Journal (ACM TOG)",
+    "authors": [
+      "Zhaofeng Luo",
+      "Zhitong Cui",
+      "Shijian Luo",
+      "Mengyu Chu",
+      "Minchen Li"
+    ],
+    "arxiv_url": "https://arxiv.org/abs/2412.00814v5"
+  },
+  "9bbcbb67fe": {
+    "doi": "10.1145/3721238.3730643",
+    "publisher_url": "https://doi.org/10.1145/3721238.3730643",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_413&sess=sess117",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3721238.3730643",
+    "program_type": "Conference Papers",
+    "authors": [
+      "Shuai Yang",
+      "Jing Tan",
+      "Mengchen Zhang",
+      "Tong Wu",
+      "Gordon Wetzstein",
+      "Ziwei Liu",
+      "Dahua Lin"
+    ]
+  },
+  "9bd98c9ff3": {
+    "doi": "10.1145/3721238.3730614",
+    "publisher_url": "https://doi.org/10.1145/3721238.3730614",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_269&sess=sess117",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3721238.3730614",
+    "program_type": "Conference Papers",
+    "authors": [
+      "Henglei Lv",
+      "Bailin Deng",
+      "Jianzhu Guo",
+      "Xiaoqiang Liu",
+      "Pengfei Wan",
+      "Di Zhang",
+      "Lin Gao"
+    ],
+    "arxiv_url": "https://arxiv.org/abs/2610.30619v1"
+  },
+  "9c22046192": {
+    "doi": "10.1145/3721238.3730641",
+    "publisher_url": "https://doi.org/10.1145/3721238.3730641",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_410&sess=sess150",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3721238.3730641",
+    "program_type": "Conference Papers",
+    "authors": [
+      "Linjun Wu",
+      "Xiangjun Tang",
+      "Jingyuan Cong",
+      "He Wang",
+      "Bo Hu",
+      "Xu Gong",
+      "Songnan Li",
+      "Yuchen Liao",
+      "Yiqian Wu",
+      "Chen Liu",
+      "Xiaogang Jin"
+    ]
+  },
+  "9d019a8a9e": {
+    "doi": "10.1145/3731142",
+    "publisher_url": "https://doi.org/10.1145/3731142",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_103&sess=sess135",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3731142",
+    "program_type": "Journal (ACM TOG)",
+    "authors": [
+      "Zizhou Huang",
+      "Maxwell Paik",
+      "Zachary Ferguson",
+      "Daniele Panozzo",
+      "Denis Zorin"
+    ],
+    "arxiv_url": "https://arxiv.org/abs/2402.00719v3"
+  },
+  "9d25c09732": {
+    "doi": "10.1145/3721238.3730750",
+    "publisher_url": "https://doi.org/10.1145/3721238.3730750",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_1272&sess=sess154",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3721238.3730750",
+    "program_type": "Conference Papers",
+    "authors": [
+      "Ziyi Chang",
+      "He Wang",
+      "George Koulieris",
+      "Hubert P. H. Shum"
+    ]
+  },
+  "9ddcf05eff": {
+    "doi": "10.1145/3721238.3730633",
+    "publisher_url": "https://doi.org/10.1145/3721238.3730633",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_358&sess=sess129",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3721238.3730633",
+    "program_type": "Conference Papers",
+    "authors": [
+      "Liwen Wu",
+      "Fujun Luan",
+      "Miloš Hašan",
+      "Ravi Ramamoorthi"
+    ]
+  },
+  "9e12358b51": {
+    "doi": "10.1145/3731209",
+    "publisher_url": "https://doi.org/10.1145/3731209",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_1116&sess=sess102",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3731209",
+    "program_type": "Journal (ACM TOG)",
+    "authors": [
+      "Jiaju Ma",
+      "Maneesh Agrawala"
+    ],
+    "arxiv_url": "https://arxiv.org/abs/2502.13372v2"
+  },
+  "9ee89f642c": {
+    "doi": "10.1145/3731424",
+    "publisher_url": "https://doi.org/10.1145/3731424",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_278&sess=sess156",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3731424",
+    "program_type": "Journal (ACM TOG)",
+    "authors": [
+      "Minseok Kim",
+      "Wonjeong Seo",
+      "Sung-Hee Lee",
+      "Jungdam Won"
+    ]
+  },
+  "a21551c006": {
+    "doi": "10.1145/3731423",
+    "publisher_url": "https://doi.org/10.1145/3731423",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_1534&sess=sess102",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3731423",
+    "program_type": "Journal (ACM TOG)",
+    "authors": [
+      "Xinrui Liu",
+      "Longxiulin Deng",
+      "Abe Davis"
+    ]
+  },
+  "a252d072e6": {
+    "doi": "10.1145/3721238.3730679",
+    "publisher_url": "https://doi.org/10.1145/3721238.3730679",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_665&sess=sess123",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3721238.3730679",
+    "program_type": "Conference Papers",
+    "authors": [
+      "Liwen Wu",
+      "Sai Bi",
+      "Zexiang Xu",
+      "Hao Tan",
+      "Kai Zhang",
+      "Fujun Luan",
+      "Haolin Lu",
+      "Ravi Ramamoorthi"
+    ]
+  },
+  "a35fcef419": {
+    "doi": "10.1145/3731183",
+    "publisher_url": "https://doi.org/10.1145/3731183",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_715&sess=sess143",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3731183",
+    "program_type": "Journal (ACM TOG)",
+    "authors": [
+      "Lei Lan",
+      "Zixuan Lu",
+      "Chun Yuan",
+      "Weiwei Xu",
+      "Hao Su",
+      "Huamin Wang",
+      "Chenfanfu Jiang",
+      "Yin Yang"
+    ]
+  },
+  "a4f2ff39d5": {
+    "doi": "10.1145/3721238.3730595",
+    "publisher_url": "https://doi.org/10.1145/3721238.3730595",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_160&sess=sess115",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3721238.3730595",
+    "program_type": "Conference Papers",
+    "authors": [
+      "Chong Zeng",
+      "Yue Dong",
+      "Pieter Peers",
+      "Hongzhi Wu",
+      "Xin Tong"
+    ],
+    "arxiv_url": "https://arxiv.org/abs/2505.21925v1"
+  },
+  "a4fa18f8ff": {
+    "doi": "10.1145/3731198",
+    "publisher_url": "https://doi.org/10.1145/3731198",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_951&sess=sess145",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3731198",
+    "program_type": "Journal (ACM TOG)",
+    "authors": [
+      "Sinan Wang",
+      "Junwei Zhou",
+      "Fan Feng",
+      "Zhiqi Li",
+      "Yuchen Sun",
+      "Duowen Chen",
+      "Greg Turk",
+      "Bo Zhu"
+    ],
+    "arxiv_url": "https://arxiv.org/abs/2505.21946v1"
+  },
+  "a57f006fa7": {
+    "doi": "10.1145/3721238.3730721",
+    "publisher_url": "https://doi.org/10.1145/3721238.3730721",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_969&sess=sess129",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3721238.3730721",
+    "program_type": "Conference Papers",
+    "authors": [
+      "Laurent Belcour",
+      "Alban Fichet",
+      "Pascal Barla"
+    ],
+    "arxiv_url": "https://arxiv.org/abs/2505.19672v1"
+  },
+  "a63945636e": {
+    "doi": "10.1145/3730925",
+    "publisher_url": "https://doi.org/10.1145/3730925",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_1192&sess=sess119",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3730925",
+    "program_type": "Journal (ACM TOG)",
+    "authors": [
+      "Keyang Ye",
+      "Tianjia Shao",
+      "Kun Zhou"
+    ],
+    "arxiv_url": "https://arxiv.org/abs/2504.17545v2"
+  },
+  "a745b00b80": {
+    "doi": "10.1145/3721238.3730706",
+    "publisher_url": "https://doi.org/10.1145/3721238.3730706",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_829&sess=sess110",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3721238.3730706",
+    "program_type": "Conference Papers",
+    "authors": [
+      "Yisheng He",
+      "Xiaodong Gu",
+      "Xiaodan Ye",
+      "Chao Xu",
+      "Zhengyi Zhao",
+      "Yuan Dong",
+      "Weihao Yuan",
+      "Zilong Dong",
+      "Liefeng Bo"
+    ]
+  },
+  "a756e86501": {
+    "doi": "10.1145/3731427",
+    "publisher_url": "https://doi.org/10.1145/3731427",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_596&sess=sess116",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3731427",
+    "program_type": "Journal (ACM TOG)",
+    "authors": [
+      "Wonjong Jang",
+      "Yucheol Jung",
+      "Gyeongmin Lee",
+      "Seungyong Lee"
+    ]
+  },
+  "a894607141": {
+    "doi": "10.1145/3721238.3730598",
+    "publisher_url": "https://doi.org/10.1145/3721238.3730598",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_191&sess=sess141",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3721238.3730598",
+    "program_type": "Conference Papers",
+    "authors": [
+      "Karlis Martins Briedis",
+      "Abdelaziz Djelouah",
+      "Raphaël Ortiz",
+      "Markus Gross",
+      "Christopher Schroers"
+    ]
+  },
+  "a8dfb5c9b9": {
+    "doi": "10.1145/3721238.3730623",
+    "publisher_url": "https://doi.org/10.1145/3721238.3730623",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_296&sess=sess141",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3721238.3730623",
+    "program_type": "Conference Papers",
+    "authors": [
+      "Feng-Lin Liu",
+      "Shi-Yang Li",
+      "Yan-Pei Cao",
+      "Hongbo Fu",
+      "Lin Gao"
+    ]
+  },
+  "a9b0bca595": {
+    "doi": "10.1145/3721238.3730627",
+    "publisher_url": "https://doi.org/10.1145/3721238.3730627",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_305&sess=sess131",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3721238.3730627",
+    "program_type": "Conference Papers",
+    "authors": [
+      "Kai Yan",
+      "Cheng Zhang",
+      "Sébastien Speierer",
+      "Guangyan Cai",
+      "Yufeng Zhu",
+      "Zhao Dong",
+      "Shuang Zhao"
+    ]
+  },
+  "ab2728d55c": {
+    "doi": "10.1145/3721238.3730709",
+    "publisher_url": "https://doi.org/10.1145/3721238.3730709",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_846&sess=sess157",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3721238.3730709",
+    "program_type": "Conference Papers",
+    "authors": [
+      "Louis Sugy"
+    ],
+    "arxiv_url": "https://arxiv.org/abs/2507.19926v1"
+  },
+  "ab2af2cba2": {
+    "doi": "10.1145/3721238.3730747",
+    "publisher_url": "https://doi.org/10.1145/3721238.3730747",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_1255&sess=sess152",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3721238.3730747",
+    "program_type": "Conference Papers",
+    "authors": [
+      "Aleksandar Cvejic",
+      "Abdelrahman Eldesokey",
+      "Peter Wonka"
+    ],
+    "arxiv_url": "https://arxiv.org/abs/2502.04050v2"
+  },
+  "ab9d033b40": {
+    "doi": "10.1145/3731157",
+    "publisher_url": "https://doi.org/10.1145/3731157",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_348&sess=sess116",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3731157",
+    "program_type": "Journal (ACM TOG)",
+    "authors": [
+      "Daniel Zint",
+      "Zhouyuan Chen",
+      "Yifei Zhu",
+      "Denis Zorin",
+      "Teseo Schneider",
+      "Daniele Panozzo"
+    ]
+  },
+  "ac3fc6b707": {
+    "doi": "10.1145/3721238.3730705",
+    "publisher_url": "https://doi.org/10.1145/3721238.3730705",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_828&sess=sess132",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3721238.3730705",
+    "program_type": "Conference Papers",
+    "authors": [
+      "Junming Huang",
+      "Chi Wang",
+      "Letian Li",
+      "Changxin Huang",
+      "Qiang Dai",
+      "Weiwei Xu"
+    ],
+    "arxiv_url": "https://arxiv.org/abs/2505.04051v1"
+  },
+  "ac45385769": {
+    "doi": "10.1145/3721238.3730616",
+    "publisher_url": "https://doi.org/10.1145/3721238.3730616",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_276&sess=sess156",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3721238.3730616",
+    "program_type": "Conference Papers",
+    "authors": [
+      "Michael Xu",
+      "Yi Shi",
+      "KangKang Yin",
+      "Xue Bin Peng"
+    ],
+    "arxiv_url": "https://arxiv.org/abs/2505.04002v1"
+  },
+  "ace251f4da": {
+    "doi": "10.1145/3721238.3730749",
+    "publisher_url": "https://doi.org/10.1145/3721238.3730749",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_1270&sess=sess117",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3721238.3730749",
+    "program_type": "Conference Papers",
+    "authors": [
+      "Mutian Tong",
+      "Rundi Wu",
+      "Changxi Zheng"
+    ],
+    "arxiv_url": "https://arxiv.org/abs/2508.08384v1"
+  },
+  "ad86a9142d": {
+    "doi": "10.1145/3730891",
+    "publisher_url": "https://doi.org/10.1145/3730891",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_812&sess=sess104",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3730891",
+    "program_type": "Journal (ACM TOG)",
+    "authors": [
+      "Peng Li",
+      "Zeyong Wei",
+      "Honghua Chen",
+      "Xuefeng Yan",
+      "Mingqiang Wei"
+    ]
+  },
+  "ad935a0aa4": {
+    "doi": "10.1145/3721238.3730651",
+    "publisher_url": "https://doi.org/10.1145/3721238.3730651",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_478&sess=sess114",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3721238.3730651",
+    "program_type": "Conference Papers",
+    "authors": [
+      "Ren Li",
+      "Cong Cao",
+      "Corentin Dumery",
+      "Yingxuan You",
+      "Hao Li",
+      "Pascal Fua"
+    ]
+  },
+  "ae90e7b312": {
+    "doi": "10.1145/3721238.3730725",
+    "publisher_url": "https://doi.org/10.1145/3721238.3730725",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_1013&sess=sess134",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3721238.3730725",
+    "program_type": "Conference Papers",
+    "authors": [
+      "Abhishek Madan",
+      "Nicholas Sharp",
+      "Francis Williams",
+      "Ken Museth",
+      "David I.W. Levin"
+    ],
+    "arxiv_url": "https://arxiv.org/abs/2506.02219v1"
+  },
+  "af32bf6bac": {
+    "doi": "10.1145/3721238.3730703",
+    "publisher_url": "https://doi.org/10.1145/3721238.3730703",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_811&sess=sess114",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3721238.3730703",
+    "program_type": "Conference Papers",
+    "authors": [
+      "Anran Qi",
+      "Nico Pietroni",
+      "Maria Korosteleva",
+      "Olga Sorkine-Hornung",
+      "Adrien Bousseau"
+    ]
+  },
+  "b0ed18cf9f": {
+    "doi": "10.1145/3721238.3730663",
+    "publisher_url": "https://doi.org/10.1145/3721238.3730663",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_576&sess=sess149",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3721238.3730663",
+    "program_type": "Conference Papers",
+    "authors": [
+      "Sihui Ji",
+      "Yiyang Wang",
+      "Xi Chen",
+      "Xiaogang Xu",
+      "Hao Luo",
+      "Hengshuang Zhao"
+    ]
+  },
+  "b1c6ced420": {
+    "doi": "10.1145/3731204",
+    "publisher_url": "https://doi.org/10.1145/3731204",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_1036&sess=sess147",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3731204",
+    "program_type": "Journal (ACM TOG)",
+    "authors": [
+      "Jiahao Wen",
+      "Jernej Barbič",
+      "Danny M. Kaufman"
+    ]
+  },
+  "b20aa9dd62": {
+    "doi": "10.1145/3730829",
+    "publisher_url": "https://doi.org/10.1145/3730829",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_237&sess=sess136",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3730829",
+    "program_type": "Journal (ACM TOG)",
+    "authors": [
+      "Mengyun Liu",
+      "Kai Bai",
+      "Xiaopei Liu"
+    ]
+  },
+  "b23649de0d": {
+    "doi": "10.1145/3721238.3730702",
+    "publisher_url": "https://doi.org/10.1145/3721238.3730702",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_809&sess=sess149",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3721238.3730702",
+    "program_type": "Conference Papers",
+    "authors": [
+      "Yuxuan Zhang",
+      "Yirui Yuan",
+      "Yiren Song",
+      "Jiaming Liu"
+    ]
+  },
+  "b26689c447": {
+    "doi": "10.1145/3721238.3730655",
+    "publisher_url": "https://doi.org/10.1145/3721238.3730655",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_497&sess=sess149",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3721238.3730655",
+    "program_type": "Conference Papers",
+    "authors": [
+      "Liyuan Zhu",
+      "Shengqu Cai",
+      "Shengyu Huang",
+      "Gordon Wetzstein",
+      "Naji Khosravan",
+      "Iro Armeni"
+    ]
+  },
+  "b311442984": {
+    "doi": "10.1145/3731212",
+    "publisher_url": "https://doi.org/10.1145/3731212",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_1241&sess=sess104",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3731212",
+    "program_type": "Journal (ACM TOG)",
+    "authors": [
+      "Daniel Scrivener",
+      "Daniel Cui",
+      "Ellis Coldren",
+      "S. Mazdak Abulnaga",
+      "Mikhail Bessmeltsev",
+      "Edward Chien"
+    ]
+  },
+  "b337570fc5": {
+    "doi": "10.1145/3721238.3730681",
+    "publisher_url": "https://doi.org/10.1145/3721238.3730681",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_677&sess=sess130",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3721238.3730681",
+    "program_type": "Conference Papers",
+    "authors": [
+      "Crane He Chen",
+      "Vladimir Kim"
+    ],
+    "arxiv_url": "https://arxiv.org/abs/2506.23388v1"
+  },
+  "b3d31b8bed": {
+    "doi": "10.1145/3721238.3730615",
+    "publisher_url": "https://doi.org/10.1145/3721238.3730615",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_270&sess=sess142",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3721238.3730615",
+    "program_type": "Conference Papers",
+    "authors": [
+      "Elad Richardson",
+      "Yuval Alaluf",
+      "Ali Mahdavi-Amiri",
+      "Daniel Cohen-Or"
+    ]
+  },
+  "b6127fe2c9": {
+    "doi": "10.1145/3730943",
+    "publisher_url": "https://doi.org/10.1145/3730943",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_1494&sess=sess126",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3730943",
+    "program_type": "Journal (ACM TOG)",
+    "authors": [
+      "Giulio Viganò",
+      "Maks Ovsjanikov",
+      "Simone Melzi"
+    ]
+  },
+  "b6b41d3d0e": {
+    "doi": "10.1145/3721238.3730672",
+    "publisher_url": "https://doi.org/10.1145/3721238.3730672",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_614&sess=sess153",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3721238.3730672",
+    "program_type": "Conference Papers",
+    "authors": [
+      "Yifang Pan",
+      "Karan Singh",
+      "Luiz Gustavo Hafemann"
+    ],
+    "arxiv_url": "https://arxiv.org/abs/2505.01319v2"
+  },
+  "b71c74e762": {
+    "doi": "10.1145/3731174",
+    "publisher_url": "https://doi.org/10.1145/3731174",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_619&sess=sess131",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3731174",
+    "program_type": "Journal (ACM TOG)",
+    "authors": [
+      "Lifan Wu",
+      "Nathan Morrical",
+      "Sai Praveen Bangaru",
+      "Rohan Sawhney",
+      "Shuang Zhao",
+      "Chris Wyman",
+      "Ravi Ramamoorthi",
+      "Aaron Lefohn"
+    ]
+  },
+  "b7424571c7": {
+    "doi": "10.1145/3721238.3730640",
+    "publisher_url": "https://doi.org/10.1145/3721238.3730640",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_407&sess=sess154",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3721238.3730640",
+    "program_type": "Conference Papers",
+    "authors": [
+      "Runyi Yu",
+      "Yinhuai Wang",
+      "Qihan Zhao",
+      "Hok Wai Tsui",
+      "Jingbo Wang",
+      "Ping Tan",
+      "Qifeng Chen"
+    ]
+  },
+  "b75379815d": {
+    "doi": "10.1145/3721238.3730605",
+    "publisher_url": "https://doi.org/10.1145/3721238.3730605",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_222&sess=sess111",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3721238.3730605",
+    "program_type": "Conference Papers",
+    "authors": [
+      "Zhiyuan Yu",
+      "Zhe Li",
+      "Hujun Bao",
+      "Can Yang",
+      "Xiaowei Zhou"
+    ],
+    "arxiv_url": "https://arxiv.org/abs/2506.03118v1"
+  },
+  "b7c4d48d52": {
+    "doi": "10.1145/3721238.3730697",
+    "publisher_url": "https://doi.org/10.1145/3721238.3730697",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_779&sess=sess112",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3721238.3730697",
+    "program_type": "Conference Papers",
+    "authors": [
+      "Alon Feldman",
+      "Mirela Ben-Chen"
+    ]
+  },
+  "b8928333e4": {
+    "doi": "10.1145/3731187",
+    "publisher_url": "https://doi.org/10.1145/3731187",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_840&sess=sess111",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3731187",
+    "program_type": "Journal (ACM TOG)",
+    "authors": [
+      "Quentin Becker",
+      "Oliver Gross",
+      "Mark Pauly"
+    ]
+  },
+  "b89426150b": {
+    "doi": "10.1145/3721238.3730755",
+    "publisher_url": "https://doi.org/10.1145/3721238.3730755",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_1346&sess=sess146",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3721238.3730755",
+    "program_type": "Conference Papers",
+    "authors": [
+      "Qinghe Wang",
+      "Yawen Luo",
+      "Xiaoyu Shi",
+      "Xu Jia",
+      "Huchuan Lu",
+      "Tianfan Xue",
+      "Xintao Wang",
+      "Pengfei Wan",
+      "Di Zhang",
+      "Kun Gai"
+    ]
+  },
+  "b948b52a8e": {
+    "doi": "10.1145/3730899",
+    "publisher_url": "https://doi.org/10.1145/3730899",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_886&sess=sess131",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3730899",
+    "program_type": "Journal (ACM TOG)",
+    "authors": [
+      "Markus Worchel",
+      "Marc Alexa"
+    ]
+  },
+  "ba1444a454": {
+    "doi": "10.1145/3730944",
+    "publisher_url": "https://doi.org/10.1145/3730944",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_1511&sess=sess135",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3730944",
+    "program_type": "Journal (ACM TOG)",
+    "authors": [
+      "Magí Romanyà-Serrasolsas",
+      "Juan J. Casafranca",
+      "Miguel A. Otaduy"
+    ]
+  },
+  "ba9c429335": {
+    "doi": "10.1145/3721238.3730664",
+    "publisher_url": "https://doi.org/10.1145/3721238.3730664",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_578&sess=sess143",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3721238.3730664",
+    "program_type": "Conference Papers",
+    "authors": [
+      "Bowen Zheng",
+      "Ke Chen",
+      "Yuxin Yao",
+      "Zijiao Zeng",
+      "Xinwei Jiang",
+      "He Wang",
+      "Joan Lasenby",
+      "Xiaogang Jin"
+    ]
+  },
+  "bb17bfecb9": {
+    "doi": "10.1145/3730862",
+    "publisher_url": "https://doi.org/10.1145/3730862",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_564&sess=sess136",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3730862",
+    "program_type": "Journal (ACM TOG)",
+    "authors": [
+      "Filipe Nascimento",
+      "Fabricio S. Sousa",
+      "Afonso Paiva"
+    ]
+  },
+  "bb5578d50f": {
+    "doi": "10.1145/3731170",
+    "publisher_url": "https://doi.org/10.1145/3731170",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_577&sess=sess136",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3731170",
+    "program_type": "Journal (ACM TOG)",
+    "authors": [
+      "Yijie Liu",
+      "Taiyuan Zhang",
+      "Xiaoxiao Yan",
+      "Nuoming Liu",
+      "Bo Ren"
+    ]
+  },
+  "bd35b879cd": {
+    "doi": "10.1145/3721238.3730669",
+    "publisher_url": "https://doi.org/10.1145/3721238.3730669",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_595&sess=sess157",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3721238.3730669",
+    "program_type": "Conference Papers",
+    "authors": [
+      "Xiang Zhang",
+      "Yang Zhang",
+      "Lukas Mehl",
+      "Markus Gross",
+      "Christopher Schroers"
+    ]
+  },
+  "c097941436": {
+    "doi": "10.1145/3721238.3730603",
+    "publisher_url": "https://doi.org/10.1145/3721238.3730603",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_207&sess=sess113",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3721238.3730603",
+    "program_type": "Conference Papers",
+    "authors": [
+      "Naoto Shirashima",
+      "Hideki Todo",
+      "Yuki Yamaoka",
+      "Shizuo Kaji",
+      "Kunihiko Kobayashi",
+      "Haruna Shimotahira",
+      "Yonghao Yue"
+    ]
+  },
+  "c0bcb54226": {
+    "doi": "10.1145/3721238.3730748",
+    "publisher_url": "https://doi.org/10.1145/3721238.3730748",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_1267&sess=sess104",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3721238.3730748",
+    "program_type": "Conference Papers",
+    "authors": [
+      "Maximilian Kohlbrenner",
+      "Marc Alexa"
+    ]
+  },
+  "c0fc929257": {
+    "doi": "10.1145/3721238.3730629",
+    "publisher_url": "https://doi.org/10.1145/3721238.3730629",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_312&sess=sess144",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3721238.3730629",
+    "program_type": "Conference Papers",
+    "authors": [
+      "Kenneth Chen",
+      "Nathan Matsuda",
+      "Jon McElvain",
+      "Yang Zhao",
+      "Thomas Wan",
+      "Qi Sun",
+      "Alexandre Chapiro"
+    ]
+  },
+  "c240c0f7cd": {
+    "doi": "10.1145/3730930",
+    "publisher_url": "https://doi.org/10.1145/3730930",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_1237&sess=sess154",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3730930",
+    "program_type": "Journal (ACM TOG)",
+    "authors": [
+      "Jia-Peng Zhang",
+      "Cheng-Feng Pu",
+      "Meng-Hao Guo",
+      "Yan-Pei Cao",
+      "Shi-Min Hu"
+    ]
+  },
+  "c36c0d90f8": {
+    "doi": "10.1145/3731430",
+    "publisher_url": "https://doi.org/10.1145/3731430",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_1344&sess=sess119",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3731430",
+    "program_type": "Journal (ACM TOG)",
+    "authors": [
+      "Yunji Seo",
+      "Young Sun Choi",
+      "HyunSeung Son",
+      "Youngjung Uh"
+    ],
+    "arxiv_url": "https://arxiv.org/abs/2408.12894v2"
+  },
+  "c5a37b0f48": {
+    "doi": "10.1145/3721238.3730761",
+    "publisher_url": "https://doi.org/10.1145/3721238.3730761",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_1476&sess=sess102",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3721238.3730761",
+    "program_type": "Conference Papers",
+    "authors": [
+      "Marcelo Sandoval-Castañeda",
+      "Bryan Russell",
+      "Josef Sivic",
+      "Gregory Shakhnarovich",
+      "Fabian Caba Heilbron"
+    ],
+    "arxiv_url": "https://arxiv.org/abs/2509.10761v1"
+  },
+  "c5ad20deac": {
+    "doi": "10.1145/3721238.3730665",
+    "publisher_url": "https://doi.org/10.1145/3721238.3730665",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_579&sess=sess143",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3721238.3730665",
+    "program_type": "Conference Papers",
+    "authors": [
+      "Naoki Agata",
+      "Takeo Igarashi"
+    ],
+    "arxiv_url": "https://arxiv.org/abs/2505.19976v2"
+  },
+  "c5b16a74e0": {
+    "doi": "10.1145/3721238.3730646",
+    "publisher_url": "https://doi.org/10.1145/3721238.3730646",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_435&sess=sess113",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3721238.3730646",
+    "program_type": "Conference Papers",
+    "authors": [
+      "Jeffrey Liu",
+      "Daqi Lin",
+      "Markus Kettunen",
+      "Chris Wyman",
+      "Ravi Ramamoorthi"
+    ]
+  },
+  "c5c01bf8db": {
+    "doi": "10.1145/3721238.3730717",
+    "publisher_url": "https://doi.org/10.1145/3721238.3730717",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_921&sess=sess128",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3721238.3730717",
+    "program_type": "Conference Papers",
+    "authors": [
+      "Jionghao Wang",
+      "Cheng Lin",
+      "Yuan Liu",
+      "Rui Xu",
+      "Zhiyang Dou",
+      "Xiaoxiao Long",
+      "Haoxiang Guo",
+      "Taku Komura",
+      "Wenping Wang",
+      "Xin Li"
+    ],
+    "arxiv_url": "https://arxiv.org/abs/2507.18939v1"
+  },
+  "c61bd07305": {
+    "doi": "10.1145/3730923",
+    "publisher_url": "https://doi.org/10.1145/3730923",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_1124&sess=sess104",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3730923",
+    "program_type": "Journal (ACM TOG)",
+    "authors": [
+      "Zhuodong Li",
+      "Fei Hou",
+      "Wencheng Wang",
+      "Xuequan Lu",
+      "Ying He"
+    ]
+  },
+  "c7325ad9a8": {
+    "doi": "10.1145/3721238.3730718",
+    "publisher_url": "https://doi.org/10.1145/3721238.3730718",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_924&sess=sess133",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3721238.3730718",
+    "program_type": "Conference Papers",
+    "authors": [
+      "Pengfei Zhu",
+      "Jie Guo",
+      "Yifan Liu",
+      "Qi Sun",
+      "Yanxiang Wang",
+      "Keheng Xu",
+      "Ligang Liu",
+      "Yanwen Guo"
+    ]
+  },
+  "c747f75364": {
+    "doi": "10.1145/3721238.3730757",
+    "publisher_url": "https://doi.org/10.1145/3721238.3730757",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_1397&sess=sess148",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3721238.3730757",
+    "program_type": "Conference Papers",
+    "authors": [
+      "Zinuo You",
+      "Stamatios Georgoulis",
+      "Anpei Chen",
+      "Siyu Tang",
+      "Dengxin Dai"
+    ],
+    "arxiv_url": "https://arxiv.org/abs/2506.23957v2"
+  },
+  "c769be31e6": {
+    "doi": "10.1145/3721238.3730695",
+    "publisher_url": "https://doi.org/10.1145/3721238.3730695",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_768&sess=sess152",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3721238.3730695",
+    "program_type": "Conference Papers",
+    "authors": [
+      "Yen-Chi Cheng",
+      "Krishna Kumar Singh",
+      "Jae Shin Yoon",
+      "Alexander Schwing",
+      "Liang-Yan Gui",
+      "Matheus Gadelha",
+      "Paul Guerrero",
+      "Nanxuan Zhao"
+    ],
+    "arxiv_url": "https://arxiv.org/abs/2505.10566v1"
+  },
+  "c8932159ef": {
+    "doi": "10.1145/3721238.3730611",
+    "publisher_url": "https://doi.org/10.1145/3721238.3730611",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_263&sess=sess150",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3721238.3730611",
+    "program_type": "Conference Papers",
+    "authors": [
+      "Bohong Chen",
+      "Yumeng Li",
+      "Youyi Zheng",
+      "Yao-Xiang Ding",
+      "Kun Zhou"
+    ]
+  },
+  "c8935408ea": {
+    "doi": "10.1145/3731175",
+    "publisher_url": "https://doi.org/10.1145/3731175",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_635&sess=sess127",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3731175",
+    "program_type": "Journal (ACM TOG)",
+    "authors": [
+      "Haolin Lu",
+      "Delio Vicini",
+      "Wesley Chang",
+      "Tzu-Mao Li"
+    ]
+  },
+  "cbeb75426d": {
+    "doi": "10.1145/3721238.3730698",
+    "publisher_url": "https://doi.org/10.1145/3721238.3730698",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_781&sess=sess120",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3721238.3730698",
+    "program_type": "Conference Papers",
+    "authors": [
+      "Mingi Lee",
+      "Dongsu Zhang",
+      "Clément Jambon",
+      "Young Min Kim"
+    ]
+  },
+  "cc0095a9c4": {
+    "doi": "10.1145/3721238.3730737",
+    "publisher_url": "https://doi.org/10.1145/3721238.3730737",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_1111&sess=sess122",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3721238.3730737",
+    "program_type": "Conference Papers",
+    "authors": [
+      "Zhengming Yu",
+      "Tianye Li",
+      "Jingxiang Sun",
+      "Omer Shapira",
+      "Seonwook Park",
+      "Michael Stengel",
+      "Matthew Chan",
+      "Xin Li",
+      "Wenping Wang",
+      "Koki Nagano",
+      "Shalini De Mello"
+    ]
+  },
+  "ce1ec44942": {
+    "doi": "10.1145/3730887",
+    "publisher_url": "https://doi.org/10.1145/3730887",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_747&sess=sess112",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3730887",
+    "program_type": "Journal (ACM TOG)",
+    "authors": [
+      "Shibo Liu",
+      "Tielin Dai",
+      "Ligang Liu",
+      "Xiao-Ming Fu"
+    ]
+  },
+  "ce6baebab0": {
+    "doi": "10.1145/3721238.3730601",
+    "publisher_url": "https://doi.org/10.1145/3721238.3730601",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_203&sess=sess126",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3721238.3730601",
+    "program_type": "Conference Papers",
+    "authors": [
+      "Si-Tong Wei",
+      "Rui-Huan Wang",
+      "Chuan-Zhi Zhou",
+      "Baoquan Chen",
+      "Peng-Shuai Wang"
+    ]
+  },
+  "cf9fca912d": {
+    "doi": "10.1145/3721238.3730728",
+    "publisher_url": "https://doi.org/10.1145/3721238.3730728",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_1040&sess=sess133",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3721238.3730728",
+    "program_type": "Conference Papers",
+    "authors": [
+      "Rachel McDonnell",
+      "Bharat Vyas",
+      "Uros Sikimic",
+      "Pisut Wisessing"
+    ]
+  },
+  "d0105123af": {
+    "doi": "10.1145/3721238.3730696",
+    "publisher_url": "https://doi.org/10.1145/3721238.3730696",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_770&sess=sess117",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3721238.3730696",
+    "program_type": "Conference Papers",
+    "authors": [
+      "Nadav Magar",
+      "Amir Hertz",
+      "Eric Tabellion",
+      "Yael Pritch",
+      "Alex Rav-Acha",
+      "Ariel Shamir",
+      "Yedid Hoshen"
+    ],
+    "arxiv_url": "https://arxiv.org/abs/2505.09608v1"
+  },
+  "d0b9037db1": {
+    "doi": "10.1145/3730919",
+    "publisher_url": "https://doi.org/10.1145/3730919",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_1076&sess=sess102",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3730919",
+    "program_type": "Journal (ACM TOG)",
+    "authors": [
+      "Weitao You",
+      "Yinyu Lu",
+      "Zirui Ma",
+      "Nan Li",
+      "Mingxu Zhou",
+      "Xue Zhao",
+      "Pei Chen",
+      "Lingyun Sun"
+    ]
+  },
+  "d0ecb652a3": {
+    "doi": "10.1145/3721238.3730746",
+    "publisher_url": "https://doi.org/10.1145/3721238.3730746",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_1249&sess=sess123",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3721238.3730746",
+    "program_type": "Conference Papers",
+    "authors": [
+      "Nithin Raghavan",
+      "Krishna Mullia",
+      "Alexander Trevithick",
+      "Fujun Luan",
+      "Miloš Hašan",
+      "Ravi Ramamoorthi"
+    ]
+  },
+  "d14173571a": {
+    "doi": "10.1145/3730926",
+    "publisher_url": "https://doi.org/10.1145/3730926",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_1195&sess=sess152",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3730926",
+    "program_type": "Journal (ACM TOG)",
+    "authors": [
+      "Niladri Shekhar Dutt",
+      "Duygu Ceylan",
+      "Niloy J. Mitra"
+    ],
+    "arxiv_url": "https://arxiv.org/abs/2505.06176v1"
+  },
+  "d166a78d59": {
+    "doi": "10.1145/3721238.3730699",
+    "publisher_url": "https://doi.org/10.1145/3721238.3730699",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_787&sess=sess157",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3721238.3730699",
+    "program_type": "Conference Papers",
+    "authors": [
+      "Zhe Kong",
+      "Le Li",
+      "Yong Zhang",
+      "Feng Gao",
+      "Shaoshu Yang",
+      "Tao Wang",
+      "Kaihao Zhang",
+      "Zhuoliang Kang",
+      "Xiaoming Wei",
+      "Guanying Chen",
+      "Wenhan Luo"
+    ],
+    "arxiv_url": "https://arxiv.org/abs/2507.01012v1"
+  },
+  "d3d83d7f04": {
+    "doi": "10.1145/3731160",
+    "publisher_url": "https://doi.org/10.1145/3731160",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_476&sess=sess142",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3731160",
+    "program_type": "Journal (ACM TOG)",
+    "authors": [
+      "Lvmin Zhang",
+      "Chuan Yan",
+      "Yuwei Guo",
+      "Jinbo Xing",
+      "Maneesh Agrawala"
+    ]
+  },
+  "d46c1eb5b2": {
+    "doi": "10.1145/3730855",
+    "publisher_url": "https://doi.org/10.1145/3730855",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_521&sess=sess117",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3730855",
+    "program_type": "Journal (ACM TOG)",
+    "authors": [
+      "Philippe Weier",
+      "Jérémy Riviere",
+      "Ruslan Guseinov",
+      "Stephan Garbin",
+      "Philipp Slusallek",
+      "Bernd Bickel",
+      "Thabo Beeler",
+      "Delio Vicini"
+    ]
+  },
+  "d5bbd39657": {
+    "doi": "10.1145/3721238.3730756",
+    "publisher_url": "https://doi.org/10.1145/3721238.3730756",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_1381&sess=sess150",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3721238.3730756",
+    "program_type": "Conference Papers",
+    "authors": [
+      "Zhiping Qiu",
+      "Yitong Jin",
+      "Yuan Wang",
+      "Yi Shi",
+      "Chao Tan",
+      "Chongwu Wang",
+      "Xiaobing Li",
+      "Feng Yu",
+      "Tao Yu",
+      "Qionghai Dai"
+    ],
+    "arxiv_url": "https://arxiv.org/abs/2505.04203v2"
+  },
+  "d5f6042a11": {
+    "doi": "10.1145/3721238.3730738",
+    "publisher_url": "https://doi.org/10.1145/3721238.3730738",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_1125&sess=sess139",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3721238.3730738",
+    "program_type": "Conference Papers",
+    "authors": [
+      "DongHeun Han",
+      "Byungmin Kim",
+      "RoUn Lee",
+      "KyeongMin Kim",
+      "Hyoseok Hwang",
+      "HyeongYeop Kang"
+    ],
+    "arxiv_url": "https://arxiv.org/abs/2503.08061v4"
+  },
+  "d84c3d4ad1": {
+    "doi": "10.1145/3721238.3730729",
+    "publisher_url": "https://doi.org/10.1145/3721238.3730729",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_1048&sess=sess153",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3721238.3730729",
+    "program_type": "Conference Papers",
+    "authors": [
+      "Shivangi Aneja",
+      "Sebastian Weiss",
+      "Irene Baeza",
+      "Prashanth Chandran",
+      "Gaspard Zoss",
+      "Matthias Niessner",
+      "Derek Bradley"
+    ]
+  },
+  "da75021597": {
+    "doi": "10.1145/3731205",
+    "publisher_url": "https://doi.org/10.1145/3731205",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_1039&sess=sess135",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3731205",
+    "program_type": "Journal (ACM TOG)",
+    "authors": [
+      "Anka He Chen",
+      "Jerry Hsu",
+      "Ziheng Liu",
+      "Miles Macklin",
+      "Yin Yang",
+      "Cem Yuksel"
+    ]
+  },
+  "da8e7346fa": {
+    "doi": "10.1145/3721238.3730684",
+    "publisher_url": "https://doi.org/10.1145/3721238.3730684",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_687&sess=sess142",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3721238.3730684",
+    "program_type": "Conference Papers",
+    "authors": [
+      "Yuanpeng Tu",
+      "Xi Chen",
+      "Ser-Nam Lim",
+      "Hengshuang Zhao"
+    ],
+    "arxiv_url": "https://arxiv.org/abs/2501.02048v2"
+  },
+  "db22d5b4c7": {
+    "doi": "10.1145/3731206",
+    "publisher_url": "https://doi.org/10.1145/3731206",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_1047&sess=sess156",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3731206",
+    "program_type": "Journal (ACM TOG)",
+    "authors": [
+      "Xiaoyu Huang",
+      "Takara Truong",
+      "Yunbo Zhang",
+      "Fangzhou Yu",
+      "Jean Pierre Sleiman",
+      "Jessica Hodgins",
+      "Koushil Sreenath",
+      "Farbod Farshidian"
+    ],
+    "arxiv_url": "https://arxiv.org/abs/2503.11801v3"
+  },
+  "db64d6e54e": {
+    "doi": "10.1145/3730929",
+    "publisher_url": "https://doi.org/10.1145/3730929",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_1216&sess=sess153",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3730929",
+    "program_type": "Journal (ACM TOG)",
+    "authors": [
+      "Zhen Han",
+      "Mattias Teye",
+      "Derek Yadgaroff",
+      "Judith Bütepage"
+    ],
+    "arxiv_url": "https://arxiv.org/abs/2507.18352v3"
+  },
+  "dc3a40d8e1": {
+    "doi": "10.1145/3721238.3730647",
+    "publisher_url": "https://doi.org/10.1145/3721238.3730647",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_445&sess=sess141",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3721238.3730647",
+    "program_type": "Conference Papers",
+    "authors": [
+      "Yuanpeng Tu",
+      "Hao Luo",
+      "Xi Chen",
+      "Sihui Ji",
+      "Xiang Bai",
+      "Hengshuang Zhao"
+    ],
+    "arxiv_url": "https://arxiv.org/abs/2501.01427v4"
+  },
+  "dcb6c75a03": {
+    "doi": "10.1145/3721238.3730685",
+    "publisher_url": "https://doi.org/10.1145/3721238.3730685",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_698&sess=sess111",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3721238.3730685",
+    "program_type": "Conference Papers",
+    "authors": [
+      "Siyuan Shen",
+      "Tianjia Shao",
+      "Kun Zhou",
+      "Chenfanfu Jiang",
+      "Sheldon Andrews",
+      "Victor Zordan",
+      "Yin Yang"
+    ]
+  },
+  "dd1215118f": {
+    "doi": "10.1145/3721238.3730656",
+    "publisher_url": "https://doi.org/10.1145/3721238.3730656",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_504&sess=sess137",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3721238.3730656",
+    "program_type": "Conference Papers",
+    "authors": [
+      "Lucas N. Alegre",
+      "Agon Serifi",
+      "Ruben Grandia",
+      "David Müller",
+      "Espen Knoop",
+      "Moritz Bächer"
+    ],
+    "arxiv_url": "https://arxiv.org/abs/2505.23708v1"
+  },
+  "e173b2c0a8": {
+    "doi": "10.1145/3731159",
+    "publisher_url": "https://doi.org/10.1145/3731159",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_449&sess=sess118",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3731159",
+    "program_type": "Journal (ACM TOG)",
+    "authors": [
+      "Qiujie Dong",
+      "Huibiao Wen",
+      "Rui Xu",
+      "Shuangmin Chen",
+      "Jiaran Zhou",
+      "Shiqing Xin",
+      "Changhe Tu",
+      "Taku Komura",
+      "Wenping Wang"
+    ]
+  },
+  "e1da18dd38": {
+    "doi": "10.1145/3721238.3730666",
+    "publisher_url": "https://doi.org/10.1145/3721238.3730666",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_582&sess=sess117",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3721238.3730666",
+    "program_type": "Conference Papers",
+    "authors": [
+      "Chris Careaga",
+      "Yağız Aksoy"
+    ],
+    "arxiv_url": "https://arxiv.org/abs/2508.05626v1"
+  },
+  "e1f84950c6": {
+    "doi": "10.1145/3721238.3730711",
+    "publisher_url": "https://doi.org/10.1145/3721238.3730711",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_866&sess=sess150",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3721238.3730711",
+    "program_type": "Conference Papers",
+    "authors": [
+      "Sarah Taylor",
+      "Salvador Medina",
+      "Jonathan Windle",
+      "Erica Alcusa Sáez",
+      "Iain Matthews"
+    ]
+  },
+  "e20441b09a": {
+    "doi": "10.1145/3721238.3730714",
+    "publisher_url": "https://doi.org/10.1145/3721238.3730714",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_901&sess=sess131",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3721238.3730714",
+    "program_type": "Conference Papers",
+    "authors": [
+      "Jeongmin Gu",
+      "Bochang Moon"
+    ]
+  },
+  "e2c17bd01f": {
+    "doi": "10.1145/3730922",
+    "publisher_url": "https://doi.org/10.1145/3730922",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_1122&sess=sess124",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3730922",
+    "program_type": "Journal (ACM TOG)",
+    "authors": [
+      "Tao Liu",
+      "Tianyu Zhang",
+      "Yongxue Chen",
+      "Weiming Wang",
+      "Yu Jiang",
+      "Yuming Huang",
+      "Charlie C. L. Wang"
+    ]
+  },
+  "e393e3e91b": {
+    "doi": "10.1145/3730847",
+    "publisher_url": "https://doi.org/10.1145/3730847",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_468&sess=sess115",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3730847",
+    "program_type": "Journal (ACM TOG)",
+    "authors": [
+      "Wenyou Wang",
+      "Rex West",
+      "Toshiya Hachisuka"
+    ]
+  },
+  "e44083139d": {
+    "doi": "10.1145/3721238.3730723",
+    "publisher_url": "https://doi.org/10.1145/3721238.3730723",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_1010&sess=sess127",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3721238.3730723",
+    "program_type": "Conference Papers",
+    "authors": [
+      "Corentin Salaün",
+      "Martin Balint",
+      "Laurent Belcour",
+      "Eric Heitz",
+      "Gurprit Singh",
+      "Karol Myszkowski"
+    ]
+  },
+  "e47afe2a49": {
+    "doi": "10.1145/3731167",
+    "publisher_url": "https://doi.org/10.1145/3731167",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_561&sess=sess150",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3731167",
+    "program_type": "Journal (ACM TOG)",
+    "authors": [
+      "Lei Zhong",
+      "Chuan Guo",
+      "Yiming Xie",
+      "Jiawei Wang",
+      "Changjian Li"
+    ]
+  },
+  "e4c9cfc3eb": {
+    "doi": "10.1145/3721238.3730609",
+    "publisher_url": "https://doi.org/10.1145/3721238.3730609",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_251&sess=sess144",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3721238.3730609",
+    "program_type": "Conference Papers",
+    "authors": [
+      "Sophie Kergaßner",
+      "Taimoor Tariq",
+      "Piotr Didyk"
+    ],
+    "arxiv_url": "https://arxiv.org/abs/2501.18635v2"
+  },
+  "e590ea8338": {
+    "doi": "10.1145/3721238.3730722",
+    "publisher_url": "https://doi.org/10.1145/3721238.3730722",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_987&sess=sess128",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3721238.3730722",
+    "program_type": "Conference Papers",
+    "authors": [
+      "Peng Li",
+      "Suizhi Ma",
+      "Jialiang Chen",
+      "Yuan Liu",
+      "Congyi Zhang",
+      "Wei Xue",
+      "Wenhan Luo",
+      "Alla Sheffer",
+      "Wenping Wang",
+      "Yike Guo"
+    ]
+  },
+  "e5a2e0b866": {
+    "doi": "10.1145/3730886",
+    "publisher_url": "https://doi.org/10.1145/3730886",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_744&sess=sess112",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3730886",
+    "program_type": "Journal (ACM TOG)",
+    "authors": [
+      "Shibo Liu",
+      "Ligang Liu",
+      "Xiao-Ming Fu"
+    ]
+  },
+  "e618b5f348": {
+    "doi": "10.1145/3730819",
+    "publisher_url": "https://doi.org/10.1145/3730819",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_117&sess=sess127",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3730819",
+    "program_type": "Journal (ACM TOG)",
+    "authors": [
+      "Qingqin Hua",
+      "Pascal Grittmann",
+      "Philipp Slusallek"
+    ]
+  },
+  "e63225e02d": {
+    "doi": "10.1145/3731203",
+    "publisher_url": "https://doi.org/10.1145/3731203",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_1035&sess=sess135",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3731203",
+    "program_type": "Journal (ACM TOG)",
+    "authors": [
+      "Hossein Baktash",
+      "Nicholas Sharp",
+      "Qingnan Zhou",
+      "Alec Jacobson",
+      "Keenan Crane"
+    ]
+  },
+  "e6371a341b": {
+    "doi": "10.1145/3721238.3730622",
+    "publisher_url": "https://doi.org/10.1145/3721238.3730622",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_293&sess=sess114",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3721238.3730622",
+    "program_type": "Conference Papers",
+    "authors": [
+      "Dewen Guo",
+      "Zhendong Wang",
+      "Zegao Liu",
+      "Sheng Li",
+      "Guoping Wang",
+      "Yin Yang",
+      "Huamin Wang"
+    ]
+  },
+  "e6907ba9a3": {
+    "doi": "10.1145/3721238.3730652",
+    "publisher_url": "https://doi.org/10.1145/3721238.3730652",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_485&sess=sess138",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3721238.3730652",
+    "program_type": "Conference Papers",
+    "authors": [
+      "Fumiya Narita",
+      "Nimiko Ochiai",
+      "Takashi Kanai",
+      "Ryoichi Ando"
+    ]
+  },
+  "e6f62273f9": {
+    "doi": "10.1145/3721238.3730692",
+    "publisher_url": "https://doi.org/10.1145/3721238.3730692",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_754&sess=sess139",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3721238.3730692",
+    "program_type": "Conference Papers",
+    "authors": [
+      "Zhiming Hu",
+      "Daniel Haeufle",
+      "Syn Schmitt",
+      "Andreas Bulling"
+    ],
+    "arxiv_url": "https://arxiv.org/abs/2504.19828v1"
+  },
+  "ea589f7f8e": {
+    "doi": "10.1145/3721238.3730670",
+    "publisher_url": "https://doi.org/10.1145/3721238.3730670",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_599&sess=sess142",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3721238.3730670",
+    "program_type": "Conference Papers",
+    "authors": [
+      "Yuxin Zhang",
+      "Minyan Luo",
+      "Weiming Dong",
+      "Xiao Yang",
+      "Haibin Huang",
+      "Chongyang Ma",
+      "Oliver Deussen",
+      "Tong-Yee Lee",
+      "Changsheng Xu"
+    ],
+    "arxiv_url": "https://arxiv.org/abs/2501.15641v2"
+  },
+  "ec7a00a489": {
+    "doi": "10.1145/3721238.3730662",
+    "publisher_url": "https://doi.org/10.1145/3721238.3730662",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_572&sess=sess146",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3721238.3730662",
+    "program_type": "Conference Papers",
+    "authors": [
+      "Sihui Ji",
+      "Hao Luo",
+      "Xi Chen",
+      "Yuanpeng Tu",
+      "Yiyang Wang",
+      "Hengshuang Zhao"
+    ]
+  },
+  "ecb94a4ace": {
+    "doi": "10.1145/3731190",
+    "publisher_url": "https://doi.org/10.1145/3731190",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_879&sess=sess145",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3731190",
+    "program_type": "Journal (ACM TOG)",
+    "authors": [
+      "Mengdi Wang",
+      "Fan Feng",
+      "Junlin Li",
+      "Bo Zhu"
+    ]
+  },
+  "ecf5e35550": {
+    "doi": "10.1145/3731184",
+    "publisher_url": "https://doi.org/10.1145/3731184",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_730&sess=sess151",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3731184",
+    "program_type": "Journal (ACM TOG)",
+    "authors": [
+      "Tao Huang",
+      "Haoyang Shi",
+      "Mengdi Wang",
+      "Yuxing Qiu",
+      "Yin Yang",
+      "Kui Wu"
+    ]
+  },
+  "ed40bbbb22": {
+    "doi": "10.1145/3730928",
+    "publisher_url": "https://doi.org/10.1145/3730928",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_1206&sess=sess121",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3730928",
+    "program_type": "Journal (ACM TOG)",
+    "authors": [
+      "Pascal Guehl",
+      "Rémi Allègre",
+      "Guillaume Gilet",
+      "Basile Sauvage",
+      "Marie-Paule Cani",
+      "Jean-Michel Dischler"
+    ]
+  },
+  "ef06f7c11f": {
+    "doi": "10.1145/3721238.3730618",
+    "publisher_url": "https://doi.org/10.1145/3721238.3730618",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_283&sess=sess147",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3721238.3730618",
+    "program_type": "Conference Papers",
+    "authors": [
+      "Jerry Hsu",
+      "Tongtong Wang",
+      "Kui Wu",
+      "Cem Yuksel"
+    ]
+  },
+  "ef90ef2bef": {
+    "doi": "10.1145/3730858",
+    "publisher_url": "https://doi.org/10.1145/3730858",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_531&sess=sess102",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3730858",
+    "program_type": "Journal (ACM TOG)",
+    "authors": [
+      "Bo Yang",
+      "Ying Cao"
+    ]
+  },
+  "f08b733911": {
+    "doi": "10.1145/3731186",
+    "publisher_url": "https://doi.org/10.1145/3731186",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_832&sess=sess134",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3731186",
+    "program_type": "Journal (ACM TOG)",
+    "authors": [
+      "Huadong Zhang",
+      "Lizhou Cao",
+      "Chao Peng"
+    ]
+  },
+  "f0ac74bdc8": {
+    "doi": "10.1145/3731165",
+    "publisher_url": "https://doi.org/10.1145/3731165",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_548&sess=sess146",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3731165",
+    "program_type": "Journal (ACM TOG)",
+    "authors": [
+      "Ruizhi Shao",
+      "Yinghao Xu",
+      "Yujun Shen",
+      "Ceyuan Yang",
+      "Yang Zheng",
+      "Changan Chen",
+      "Yebin Liu",
+      "Gordon Wetzstein"
+    ]
+  },
+  "f122ebad74": {
+    "doi": "10.1145/3731144",
+    "publisher_url": "https://doi.org/10.1145/3731144",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_113&sess=sess127",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3731144",
+    "program_type": "Journal (ACM TOG)",
+    "authors": [
+      "Zhimin Fan",
+      "Yiming Wang",
+      "Chenxi Zhou",
+      "Ling-Qi Yan",
+      "Yanwen Guo",
+      "Jie Guo"
+    ]
+  },
+  "f12a13dcce": {
+    "doi": "10.1145/3721238.3730659",
+    "publisher_url": "https://doi.org/10.1145/3721238.3730659",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_533&sess=sess125",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3721238.3730659",
+    "program_type": "Conference Papers",
+    "authors": [
+      "Songyin Wu",
+      "Zhaoyang Lv",
+      "Yufeng Zhu",
+      "Duncan Frost",
+      "Zhengqin Li",
+      "Ling-Qi Yan",
+      "Carl Ren",
+      "Richard Newcombe",
+      "Zhao Dong"
+    ],
+    "arxiv_url": "https://arxiv.org/abs/2505.07887v2"
+  },
+  "f12c82a27f": {
+    "doi": "10.1145/3721238.3730715",
+    "publisher_url": "https://doi.org/10.1145/3721238.3730715",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_906&sess=sess158",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3721238.3730715",
+    "program_type": "Conference Papers",
+    "authors": [
+      "Rahul Mitra",
+      "Mattéo Couplet",
+      "Tongtong Wang",
+      "Megan Hoffman",
+      "Kui Wu",
+      "Edward Chien"
+    ]
+  },
+  "f22ff2ae40": {
+    "doi": "10.1145/3731196",
+    "publisher_url": "https://doi.org/10.1145/3731196",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_944&sess=sess121",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3731196",
+    "program_type": "Journal (ACM TOG)",
+    "authors": [
+      "Jiong Chen",
+      "Florian Schäfer",
+      "Mathieu Desbrun"
+    ]
+  },
+  "f29030419c": {
+    "doi": "10.1145/3721238.3730704",
+    "publisher_url": "https://doi.org/10.1145/3721238.3730704",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_817&sess=sess126",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3721238.3730704",
+    "program_type": "Conference Papers",
+    "authors": [
+      "Chunyi Sun",
+      "Junlin Han",
+      "Runjia Li",
+      "Weijian Deng",
+      "Dylan Campbell",
+      "Stephen Gould"
+    ]
+  },
+  "f3a2ad135f": {
+    "doi": "10.1145/3731210",
+    "publisher_url": "https://doi.org/10.1145/3731210",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_1183&sess=sess103",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3731210",
+    "program_type": "Journal (ACM TOG)",
+    "authors": [
+      "Kaizhi Yang",
+      "Liu Dai",
+      "Isabella Liu",
+      "Xiaoshuai Zhang",
+      "Xiaoyan Sun",
+      "Xuejin Chen",
+      "Zexiang Xu",
+      "Hao Su"
+    ]
+  },
+  "f4e2e5e96c": {
+    "doi": "10.1145/3721238.3730730",
+    "publisher_url": "https://doi.org/10.1145/3721238.3730730",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_1058&sess=sess143",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3721238.3730730",
+    "program_type": "Conference Papers",
+    "authors": [
+      "Alvin Shi",
+      "Haomiao Wu",
+      "Theodore Kim"
+    ]
+  },
+  "f507c1075e": {
+    "doi": "10.1145/3731211",
+    "publisher_url": "https://doi.org/10.1145/3731211",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_1203&sess=sess110",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3731211",
+    "program_type": "Journal (ACM TOG)",
+    "authors": [
+      "Chengan He",
+      "Junxuan Li",
+      "Tobias Kirschstein",
+      "Artem Sevastopolsky",
+      "Shunsuke Saito",
+      "Qingyang Tan",
+      "Javier Romero",
+      "Chen Cao",
+      "Holly Rushmeier",
+      "Giljoo Nam"
+    ],
+    "arxiv_url": "https://arxiv.org/abs/2506.20875v1"
+  },
+  "f6fb968f07": {
+    "doi": "10.1145/3721238.3730689",
+    "publisher_url": "https://doi.org/10.1145/3721238.3730689",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_722&sess=sess113",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3721238.3730689",
+    "program_type": "Conference Papers",
+    "authors": [
+      "Kei Iwasaki",
+      "Yoshinori Dobashi"
+    ]
+  },
+  "f6fcec154a": {
+    "doi": "10.1145/3721238.3730632",
+    "publisher_url": "https://doi.org/10.1145/3721238.3730632",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_355&sess=sess114",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3721238.3730632",
+    "program_type": "Conference Papers",
+    "authors": [
+      "Yuki Tatsukawa",
+      "Anran Qi",
+      "I-Chao Shen",
+      "Takeo Igarashi"
+    ]
+  },
+  "f7a0f56dd8": {
+    "doi": "10.1145/3721238.3730758",
+    "publisher_url": "https://doi.org/10.1145/3721238.3730758",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_1413&sess=sess115",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3721238.3730758",
+    "program_type": "Conference Papers",
+    "authors": [
+      "Zhi Zhou",
+      "Chao Li",
+      "Zhenyuan Zhang",
+      "Mingcong Tang",
+      "Zibin Li",
+      "Shuhang Luan",
+      "Zhangjin Huang"
+    ]
+  },
+  "f86926e064": {
+    "doi": "10.1145/3721238.3730591",
+    "publisher_url": "https://doi.org/10.1145/3721238.3730591",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_128&sess=sess118",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3721238.3730591",
+    "program_type": "Conference Papers",
+    "authors": [
+      "Jiabao Brad Wang",
+      "Amir Vaxman"
+    ],
+    "arxiv_url": "https://arxiv.org/abs/2506.00222v1"
+  },
+  "f96b3fbd9b": {
+    "doi": "10.1145/3730821",
+    "publisher_url": "https://doi.org/10.1145/3730821",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_126&sess=sess127",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3730821",
+    "program_type": "Journal (ACM TOG)",
+    "authors": [
+      "Nicolas Bonneel",
+      "David Coeurjolly",
+      "Jean-Claude Iehl",
+      "Victor Ostromoukhov"
+    ]
+  },
+  "f98e60ff30": {
+    "doi": "10.1145/3721238.3730759",
+    "publisher_url": "https://doi.org/10.1145/3721238.3730759",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_1431&sess=sess124",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3721238.3730759",
+    "program_type": "Conference Papers",
+    "authors": [
+      "Maxine Perroni-Scharf",
+      "Zachary Ferguson",
+      "Thomas Butruille",
+      "Carlos Portela",
+      "Mina Konaković Luković"
+    ],
+    "arxiv_url": "https://arxiv.org/abs/2405.19507v2"
+  },
+  "fa0ae82628": {
+    "doi": "10.1145/3721238.3730649",
+    "publisher_url": "https://doi.org/10.1145/3721238.3730649",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_457&sess=sess124",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3721238.3730649",
+    "program_type": "Conference Papers",
+    "authors": [
+      "Aviv Segall",
+      "Jing Ren",
+      "Martin Schwarz",
+      "Olga Sorkine-Hornung"
+    ]
+  },
+  "fa7d53eb1c": {
+    "doi": "10.1145/3730933",
+    "publisher_url": "https://doi.org/10.1145/3730933",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_1261&sess=sess158",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3730933",
+    "program_type": "Journal (ACM TOG)",
+    "authors": [
+      "Michele Vidulis",
+      "Klara Mundilova",
+      "Quentin Becker",
+      "Florin Isvoranu",
+      "Mark Pauly"
+    ]
+  },
+  "faaa6f2738": {
+    "doi": "10.1145/3721238.3730639",
+    "publisher_url": "https://doi.org/10.1145/3721238.3730639",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_387&sess=sess137",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3721238.3730639",
+    "program_type": "Conference Papers",
+    "authors": [
+      "Mingfeng Tang",
+      "Ningna Wang",
+      "Ziyuan Xie",
+      "Jianwei Hu",
+      "Ke Xie",
+      "Xiaohu Guo",
+      "Hui Huang"
+    ]
+  },
+  "fac9e3af77": {
+    "doi": "10.1145/3730836",
+    "publisher_url": "https://doi.org/10.1145/3730836",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_329&sess=sess158",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3730836",
+    "program_type": "Journal (ACM TOG)",
+    "authors": [
+      "Hao Xu",
+      "Yinqiao Wang",
+      "Niloy J. Mitra",
+      "Shuaicheng Liu",
+      "Pheng-Ann Heng",
+      "Chi-Wing Fu"
+    ],
+    "arxiv_url": "https://arxiv.org/abs/2505.07012v1"
+  },
+  "fcbcac2d59": {
+    "doi": "10.1145/3721238.3730607",
+    "publisher_url": "https://doi.org/10.1145/3721238.3730607",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_225&sess=sess146",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3721238.3730607",
+    "program_type": "Conference Papers",
+    "authors": [
+      "Zekai Gu",
+      "Rui Yan",
+      "Jiahao Lu",
+      "Peng Li",
+      "Zhiyang Dou",
+      "Chenyang Si",
+      "Zhen Dong",
+      "Qifeng Liu",
+      "Cheng Lin",
+      "Ziwei Liu",
+      "Wenping Wang",
+      "Yuan Liu"
+    ]
+  },
+  "fcec974d70": {
+    "doi": "10.1145/3731176",
+    "publisher_url": "https://doi.org/10.1145/3731176",
+    "schedule_url": "https://s2025.conference-schedule.org/presentation/?id=papers_656&sess=sess118",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3731176",
+    "program_type": "Journal (ACM TOG)",
+    "authors": [
+      "Etienne Corman",
+      "Keenan Crane"
+    ]
+  }
+}

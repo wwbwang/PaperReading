@@ -1,0 +1,152 @@
+{
+  "40123": {
+    "schedule_url": "https://icml.cc/virtual/2025/poster/40123",
+    "publisher_url": "https://proceedings.mlr.press/v267/jeffares25a.html",
+    "pdf_url": "https://raw.githubusercontent.com/mlresearch/v267/main/assets/jeffares25a/jeffares25a.pdf",
+    "forum_id": "cw7MYyDL33",
+    "title": "Position: Not All Explanations for Deep Learning Phenomena Are Equally Valuable",
+    "program_type": "Position Paper Track"
+  },
+  "46710": {
+    "schedule_url": "https://icml.cc/virtual/2025/poster/46710",
+    "publisher_url": "https://jmlr.org/papers/v25/23-0350.html",
+    "pdf_url": "https://jmlr.org/papers/volume25/23-0350/23-0350.pdf",
+    "status": "Journal Presentation",
+    "program_type": "JMLR 期刊论文 · ICML 受邀展示",
+    "authors": [
+      "Cameron Jakub",
+      "Mihai Nica"
+    ]
+  },
+  "46711": {
+    "schedule_url": "https://icml.cc/virtual/2025/poster/46711",
+    "publisher_url": "https://jmlr.org/papers/v25/24-0040.html",
+    "pdf_url": "https://jmlr.org/papers/volume25/24-0040/24-0040.pdf",
+    "status": "Journal Presentation",
+    "program_type": "JMLR 期刊论文 · ICML 受邀展示",
+    "authors": [
+      "Chunlok Lo",
+      "Kevin Roice",
+      "Parham Mohammad Panahi",
+      "Scott M. Jordan",
+      "Adam White",
+      "Gabor Mihucz",
+      "Farzane Aminmansour",
+      "Martha White"
+    ]
+  },
+  "46712": {
+    "schedule_url": "https://icml.cc/virtual/2025/poster/46712",
+    "publisher_url": "https://jmlr.org/papers/v25/23-0183.html",
+    "pdf_url": "https://jmlr.org/papers/volume25/23-0183/23-0183.pdf",
+    "status": "Journal Presentation",
+    "program_type": "JMLR 期刊论文 · ICML 受邀展示",
+    "authors": [
+      "Andrew Patterson",
+      "Samuel Neumann",
+      "Martha White",
+      "Adam White"
+    ]
+  },
+  "46713": {
+    "schedule_url": "https://icml.cc/virtual/2025/poster/46713",
+    "publisher_url": "https://jmlr.org/papers/v25/23-0547.html",
+    "pdf_url": "https://jmlr.org/papers/volume25/23-0547/23-0547.pdf",
+    "status": "Journal Presentation",
+    "program_type": "JMLR 期刊论文 · ICML 受邀展示",
+    "authors": [
+      "Hengrui Luo",
+      "Jeremy E. Purvis",
+      "Didong Li"
+    ]
+  },
+  "46714": {
+    "schedule_url": "https://icml.cc/virtual/2025/poster/46714",
+    "publisher_url": "https://jmlr.org/papers/v25/23-1040.html",
+    "pdf_url": "https://jmlr.org/papers/volume25/23-1040/23-1040.pdf",
+    "status": "Journal Presentation",
+    "program_type": "JMLR 期刊论文 · ICML 受邀展示",
+    "authors": [
+      "Constantin Philippenko",
+      "Aymeric Dieuleveut"
+    ]
+  },
+  "46715": {
+    "schedule_url": "https://icml.cc/virtual/2025/poster/46715",
+    "publisher_url": "https://jmlr.org/papers/v25/22-0950.html",
+    "pdf_url": "https://jmlr.org/papers/volume25/22-0950/22-0950.pdf",
+    "status": "Journal Presentation",
+    "program_type": "JMLR 期刊论文 · ICML 受邀展示",
+    "authors": [
+      "Chen Liu",
+      "Zhichao Huang",
+      "Mathieu Salzmann",
+      "Tong Zhang",
+      "Sabine Süsstrunk"
+    ]
+  },
+  "46716": {
+    "schedule_url": "https://icml.cc/virtual/2025/poster/46716",
+    "publisher_url": "https://jmlr.org/papers/v25/23-0154.html",
+    "pdf_url": "https://jmlr.org/papers/volume25/23-0154/23-0154.pdf",
+    "status": "Journal Presentation",
+    "program_type": "JMLR 期刊论文 · ICML 受邀展示",
+    "authors": [
+      "Mark Rowland",
+      "Rémi Munos",
+      "Mohammad Gheshlaghi Azar",
+      "Yunhao Tang",
+      "Georg Ostrovski",
+      "Anna Harutyunyan",
+      "Karl Tuyls",
+      "Marc G. Bellemare",
+      "Will Dabney"
+    ]
+  },
+  "46717": {
+    "schedule_url": "https://icml.cc/virtual/2025/poster/46717",
+    "publisher_url": "https://jmlr.org/papers/v25/23-0096.html",
+    "pdf_url": "https://jmlr.org/papers/volume25/23-0096/23-0096.pdf",
+    "status": "Journal Presentation",
+    "program_type": "JMLR 期刊论文 · ICML 受邀展示",
+    "authors": [
+      "Amir R. Asadi"
+    ]
+  },
+  "23iGt7BBtl": {
+    "schedule_url": "https://icml.cc/virtual/2025/poster/46607",
+    "publisher_url": "https://openreview.net/forum?id=23iGt7BBtl",
+    "forum_id": "23iGt7BBtl",
+    "pdf_url": "https://openreview.net/pdf?id=23iGt7BBtl",
+    "status": "Retracted Acceptance",
+    "verification_urls": [
+      "https://openreview.net/forum?id=23iGt7BBtl&noteId=pum01ocKso",
+      "https://proceedings.mlr.press/v267/"
+    ],
+    "verification_note": "2025-07-14，ICML 程序主席公开批准作者撤稿，最终投稿状态为 Retracted_Acceptance。"
+  },
+  "TyArXyYnvz": {
+    "schedule_url": "https://icml.cc/virtual/2025/poster/45149",
+    "publisher_url": "https://openreview.net/forum?id=TyArXyYnvz",
+    "forum_id": "TyArXyYnvz",
+    "pdf_url": "https://openreview.net/pdf?id=TyArXyYnvz",
+    "status": "Retracted Acceptance",
+    "verification_urls": [
+      "https://openreview.net/forum?id=TyArXyYnvz&noteId=yVVPr227eM",
+      "https://proceedings.mlr.press/v267/"
+    ],
+    "verification_note": "2025-07-14，ICML 程序主席公开批准作者撤稿，最终投稿状态为 Retracted_Acceptance。"
+  },
+  "WISfJyOA6M": {
+    "schedule_url": "https://icml.cc/virtual/2025/poster/45023",
+    "publisher_url": "https://openreview.net/forum?id=WISfJyOA6M",
+    "forum_id": "WISfJyOA6M",
+    "pdf_url": "https://openreview.net/pdf?id=WISfJyOA6M",
+    "status": "Retracted Acceptance",
+    "verification_urls": [
+      "https://openreview.net/forum?id=WISfJyOA6M&noteId=JCeKjgjwDr",
+      "https://proceedings.mlr.press/v267/"
+    ],
+    "verification_note": "2025-07-28，ICML 程序主席公开批准作者撤稿，最终投稿状态为 Retracted_Acceptance。"
+  }
+}

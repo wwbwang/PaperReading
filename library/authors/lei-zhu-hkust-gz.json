@@ -1,0 +1,884 @@
+{
+  "retrieved_at": "2026-11-24T11:37:50.654296+00:00",
+  "sources": [
+    {
+      "url": "https://sites.google.com/site/indexlzhu/publication-list",
+      "retrieved_at": "2026-11-24T11:33:58.236664+00:00",
+      "sha256": "224509c7af1e752d6cb826c07168e5a5a529ba5a85eb243db8b5398a4fa14081",
+      "bytes": 523843
+    },
+    {
+      "url": "https://owen718.github.io/pubs/",
+      "retrieved_at": "2026-11-24T11:33:55.517325+00:00",
+      "sha256": "5114dec15fe8ec3e72a4e3da746d336fc7848f0afc4998bb9da8409eae0e4df5",
+      "bytes": 20768
+    }
+  ],
+  "publications": [
+    {
+      "title": "Rare Disease Diagnosis Agent with Decoupled Workflows and Knowledge-Driven Self-Evaluation",
+      "venue": "To appear in NeurIPS, 2026.",
+      "url": "https://sites.google.com/site/indexlzhu/publication-list"
+    },
+    {
+      "title": "Static-to-Dynamic: Generating Videos with Matte Labels from Images for Video Matting",
+      "venue": "To appear in NeurIPS, 2026.",
+      "url": "https://sites.google.com/site/indexlzhu/publication-list"
+    },
+    {
+      "title": "ROAD: Rule-Grounded Context-Aware Open-World Driver Anomaly Detection",
+      "venue": "To appear in NeurIPS, 2026.",
+      "url": "https://sites.google.com/site/indexlzhu/publication-list"
+    },
+    {
+      "title": "UltraDiff: Transferring High-Fidelity Priors to Compressed Latent Spaces for High-resolution Image Generation",
+      "venue": "To appear in NeurIPS, 2026. (Spotlight)",
+      "url": "https://sites.google.com/site/indexlzhu/publication-list"
+    },
+    {
+      "title": "LucidNFT: A Consistency-Aware Reward Model and Multi-Reward Reinforcement Learning for Real-World Super-Resolution",
+      "venue": "To appear in NeurIPS, 2026.",
+      "url": "https://sites.google.com/site/indexlzhu/publication-list"
+    },
+    {
+      "title": "GenEvolve: Self-Evolving Image Generation Agents via Tool-Orchestrated Visual Experience Distillation",
+      "venue": "To appear in NeurIPS, 2026.",
+      "url": "https://sites.google.com/site/indexlzhu/publication-list"
+    },
+    {
+      "title": "Unified Forensic Preference Learning for Generalizable Synthetic Image Detection",
+      "venue": "To appear in NeurIPS, 2026. (Spotlight)",
+      "url": "https://sites.google.com/site/indexlzhu/publication-list"
+    },
+    {
+      "title": "Long-Form Interleaved Visual Story Generation with Context-Curated Unified Models",
+      "venue": "To appear in SIGGRAPH ASIA, 2026.",
+      "url": "https://sites.google.com/site/indexlzhu/publication-list"
+    },
+    {
+      "title": "ClinHallu: A Benchmark for Diagnosing Stage-Wise Hallucinations in Medical MLLM Reasoning",
+      "venue": "To appear in EMNLP, 2026.",
+      "url": "https://sites.google.com/site/indexlzhu/publication-list"
+    },
+    {
+      "title": "Kiroshi: An Agentic Perception System for High-Accuracy Image Parsing",
+      "venue": "In ECCV, pp. 182–200, 2026.",
+      "url": "https://sites.google.com/site/indexlzhu/publication-list"
+    },
+    {
+      "title": "Unfold The World: Factorize 4D Properties in Reinforcing Spatial Understanding",
+      "venue": "In ECCV, pp. 605–622, 2026.",
+      "url": "https://sites.google.com/site/indexlzhu/publication-list"
+    },
+    {
+      "title": "MissLDM: A Missing-aware Latent Diffusion Model for Accelerated Multi-Contrast MRI with Incomplete Modalities",
+      "venue": "In ACM MM, pp. 13272-13281, 2026.",
+      "url": "https://sites.google.com/site/indexlzhu/publication-list"
+    },
+    {
+      "title": "Learning to Falsify: Hierarchical Multiple Instance Learning for High Resolution AI-Generated Image Detection",
+      "venue": "In ACM MM, pp. 409 - 418, 2026.",
+      "url": "https://sites.google.com/site/indexlzhu/publication-list"
+    },
+    {
+      "title": "SegDINO: Introducing Multi-Scale Structure into DINO for Efficient Medical Image Segmentation",
+      "venue": "In MICCAI, pp. 514-524, 2026. (Provisional Accept)",
+      "url": "https://sites.google.com/site/indexlzhu/publication-list"
+    },
+    {
+      "title": "EchoPilot: Training-Free Ultrasound Video Segmentation via Scale-Space Semantic Prompting and Reliability-Gated Memory",
+      "venue": "In MICCAI, pp. 157-167, 2026. (Provisional Accept)",
+      "url": "https://sites.google.com/site/indexlzhu/publication-list"
+    },
+    {
+      "title": "VigilSAM3: Reinforcement-Optimized Memory Gating for Ultra-Long Surgical Video Segmentation",
+      "venue": "In MICCAI, pp. 659-669, 2026.",
+      "url": "https://sites.google.com/site/indexlzhu/publication-list"
+    },
+    {
+      "title": "Exploring Efficient Weakly Supervised Ultrasound Video Object Segmentation with VLM-Guided Structure Advantage Learning",
+      "venue": "In MICCAI, pp. 174-184, 2026.",
+      "url": "https://sites.google.com/site/indexlzhu/publication-list"
+    },
+    {
+      "title": "Discriminative Synergistic Temporal Diffusion for Ultrasound Video Thyroid Nodule Segmentation",
+      "venue": "In MICCAI, pp. 112-122, 2026.",
+      "url": "https://sites.google.com/site/indexlzhu/publication-list"
+    },
+    {
+      "title": "RAPO: Risk-aware Anatomical Prior Optimization via Reinforcement Learning for CAC Detection in Rheumatoid Arthritis",
+      "venue": "In MICCAI, pp. 554-564, 2026.",
+      "url": "https://sites.google.com/site/indexlzhu/publication-list"
+    },
+    {
+      "title": "MoSE: Mixture-of-Scale-Experts for Medical Image Restoration",
+      "venue": "In MICCAI, pp. 306-316, 2026.",
+      "url": "https://sites.google.com/site/indexlzhu/publication-list"
+    },
+    {
+      "title": "S2DLight: Single Step Diffusion Network via Degradation-Aware Adaptation for Surgical Endoscopic Image Low-Light Enhancement",
+      "venue": "In MICCAI, pp. 444-454, 2026.",
+      "url": "https://sites.google.com/site/indexlzhu/publication-list"
+    },
+    {
+      "title": "Toward Thyroid Cancer BRAF V600E Mutation Prediction via Multimodal Large Language Model: Dataset and Model Development",
+      "venue": "In MICCAI, pp. 343-352, 2026.",
+      "url": "https://sites.google.com/site/indexlzhu/publication-list"
+    },
+    {
+      "title": "Recover Semantics First, Generate Better: Improved Latent Modeling for 3D MRI Reconstruction and Cross-Contrast Synthesis",
+      "venue": "In MICCAI, pp. 418-428, 2026.",
+      "url": "https://sites.google.com/site/indexlzhu/publication-list"
+    },
+    {
+      "title": "MVDA-Net: Multi-View Dual-Alignment Network for 3D Carotid Artery Segmentation",
+      "venue": "In MICCAI, pp. 418-428, 2026.",
+      "url": "https://sites.google.com/site/indexlzhu/publication-list"
+    },
+    {
+      "title": "UltraFlux: Data-Model Co-Design for High-quality Native 4K Text-to-Image Generation across Diverse Aspect Ratios",
+      "venue": "In CVPR, pp. 22070-22079, 2026. (Highlight)",
+      "url": "https://sites.google.com/site/indexlzhu/publication-list"
+    },
+    {
+      "title": "PosterOmni: Generalized Artistic Poster Creation via Task Distillation and Unified Reward Feedback",
+      "venue": "In CVPR, pp. 5978-5987, 2026.",
+      "url": "https://sites.google.com/site/indexlzhu/publication-list"
+    },
+    {
+      "title": "PosterReward: Unlocking Accurate Evaluation for Typographic Image Generation",
+      "venue": "In CVPR, pp. 7762-7772, 2026.",
+      "url": "https://sites.google.com/site/indexlzhu/publication-list"
+    },
+    {
+      "title": "Intelligent Photo Retouching with Language Model-Based Artist Agents",
+      "venue": "In CVPR Findings, pp. 1240- 1251, 2026.",
+      "url": "https://sites.google.com/site/indexlzhu/publication-list"
+    },
+    {
+      "title": "LucidFlux: Caption-Free Universal Image Restoration via a Large-Scale Diffusion Transformer",
+      "venue": "In ICLR, 2026.",
+      "url": "https://sites.google.com/site/indexlzhu/publication-list"
+    },
+    {
+      "title": "PosterCraft:Rethinking High-Quality Aesthetic Poster Generation in a Unified Framework",
+      "venue": "In ICLR, 2026.",
+      "url": "https://sites.google.com/site/indexlzhu/publication-list"
+    },
+    {
+      "title": "Hermes: An Evidence-Driven Agentic Framework for Trustworthy and Explainable AI-Generated Video Detection",
+      "venue": "In ICML, 2026.",
+      "url": "https://sites.google.com/site/indexlzhu/publication-list"
+    },
+    {
+      "title": "Synergistic Forgery-aware Discriminative Contrastive Learning for Universal AI-generated Image Detection",
+      "venue": "In AAAI, pp. 6405-6414, 2026. (Oral)",
+      "url": "https://sites.google.com/site/indexlzhu/publication-list"
+    },
+    {
+      "title": "Toward Real-World High-Precision Matting and Segmentation",
+      "venue": "In AAAI, pp. 13611-13619, 2026.",
+      "url": "https://sites.google.com/site/indexlzhu/publication-list"
+    },
+    {
+      "title": "S2-UniSeg: Fast Universal Agglomerative Pooling for Scalable Segment Anything without Supervision",
+      "venue": "In AAAI, pp. 11250-11258, 2026. (Oral)",
+      "url": "https://sites.google.com/site/indexlzhu/publication-list"
+    },
+    {
+      "title": "Ligs-Mamba: A Synergistic Mamba Network for Video Breast Cooper’s Ligament Segmentation",
+      "venue": "To appear in npj Digital Surgery, 2026.",
+      "url": "https://sites.google.com/site/indexlzhu/publication-list"
+    },
+    {
+      "title": "Real-Time Anatomy Recognition in Laparoscopic Liver Resection Using Video Segmentation AI Model",
+      "venue": "npj Digital Medicine, 2026.",
+      "url": "https://sites.google.com/site/indexlzhu/publication-list"
+    },
+    {
+      "title": "S2DRain: Single-Step Diffusion Network via Degradation-Aware Adaptation for Image Deraining",
+      "venue": "To appear in ACM TOMM, 2026.",
+      "url": "https://sites.google.com/site/indexlzhu/publication-list"
+    },
+    {
+      "title": "Standing on the Giants: Informative Messenger Prompts with Self-adapter for Image Restoration",
+      "venue": "IEEE TCSVT, Vol. 36, No.7, pp.10302-10318, 2026.",
+      "url": "https://sites.google.com/site/indexlzhu/publication-list"
+    },
+    {
+      "title": "Density-Aware Video Desnowing with Robust Alignment on a Large-Scale Dataset",
+      "venue": "IEEE TMM, Vol. 28, pp.8124 - 8136, 2026.",
+      "url": "https://sites.google.com/site/indexlzhu/publication-list"
+    },
+    {
+      "title": "Temporal Prompt Learning with Depth Memory for Video Mirror Detection",
+      "venue": "IEEE TMM, Vol. 28, pp.715-725, 2026.",
+      "url": "https://sites.google.com/site/indexlzhu/publication-list"
+    },
+    {
+      "title": "Addressing Client Drift in Federated Learning via Class Prototype Similarity Distillation and Adaptive Mask",
+      "venue": "IEEE Transactions on Cybernetics (IEEE Tcyb), Vol. 56, No. 4, pp.1995 - 2008, 2026.",
+      "url": "https://sites.google.com/site/indexlzhu/publication-list"
+    },
+    {
+      "title": "LCM-Net: LLM-driven Cross-Modality MoE Feature Fusion Network for Cancer Survival Analysis",
+      "venue": "IEEE TMI, Vol. 46, No. 5, pp.2505 - 2517, 2026.",
+      "url": "https://sites.google.com/site/indexlzhu/publication-list"
+    },
+    {
+      "title": "Video Shadow Detection with Intra-and Inter-video Cooperation",
+      "venue": "IJCV, 134(4), 166, 2026.",
+      "url": "https://sites.google.com/site/indexlzhu/publication-list"
+    },
+    {
+      "title": "SegMamba-V2: Long-range Sequential ModelingMamba For General 3D Medical Image",
+      "venue": "IEEE TMI, Vol. 45, No. 1, pp.4 - 15, 2026.",
+      "url": "https://sites.google.com/site/indexlzhu/publication-list"
+    },
+    {
+      "title": "VQ-Seg: Vector-Quantized Token Perturbation for Semi-Supervised Medical Image Segmentation",
+      "venue": "In NeurIPS, 2025.",
+      "url": "https://sites.google.com/site/indexlzhu/publication-list"
+    },
+    {
+      "title": "CoC: Chain-of-Cancer based on Cross-Modal Autoregressive Traction for Survival Prediction",
+      "venue": "In MICCAI, pp. 85-94, 2025.",
+      "url": "https://sites.google.com/site/indexlzhu/publication-list"
+    },
+    {
+      "title": "Surgical-MambaLLM: Mamba2-enhanced Multimodal Large Language Model for VQLA in Robotic Surgery",
+      "venue": "In MICCAI, pp. 573-583, 2025.",
+      "url": "https://sites.google.com/site/indexlzhu/publication-list"
+    },
+    {
+      "title": "Toward Medical Deepfake Detection: A Comprehensive Dataset and Novel Method",
+      "venue": "In MICCAI, pp. 626-637, 2025. (Oral)",
+      "url": "https://sites.google.com/site/indexlzhu/publication-list"
+    },
+    {
+      "title": "HybridMamba: A Dual-domain Mamba for 3D Medical Image Segmentation",
+      "venue": "In MICCAI, pp. 279-289, 2025. (Oral)",
+      "url": "https://sites.google.com/site/indexlzhu/publication-list"
+    },
+    {
+      "title": "FSA-Net:Fractal-driven Synergistic Anatomy-aware Network for Segmenting White Line of Toldt in Laparoscopic Images",
+      "venue": "In MICCAI, pp. 289-299, 2025.",
+      "url": "https://sites.google.com/site/indexlzhu/publication-list"
+    },
+    {
+      "title": "Temporal Model-Based Federated Active Medical Image Classification",
+      "venue": "In MICCAI, pp. 604-614, 2025.",
+      "url": "https://sites.google.com/site/indexlzhu/publication-list"
+    },
+    {
+      "title": "HRVVS: A High-resolution Video Vasculature Segmentation Network via Hierarchical Autoregressive Residual Priors",
+      "venue": "In MICCAI, pp. 266-276, 2025.",
+      "url": "https://sites.google.com/site/indexlzhu/publication-list"
+    },
+    {
+      "title": "Source-Free Active Domain Adaptation for Efficient Medical Video Polyp Segmentation",
+      "venue": "In MICCAI, pp. 499-509, 2025.",
+      "url": "https://sites.google.com/site/indexlzhu/publication-list"
+    },
+    {
+      "title": "MedGround-R1: Advancing Medical Image Grounding via Spatial-Semantic Rewarded Group Relative Policy Optimization",
+      "venue": "In MICCAI, pp. 391-401, 2025. (Spotlight; Best paper shortlist)",
+      "url": "https://sites.google.com/site/indexlzhu/publication-list"
+    },
+    {
+      "title": "Time-Lapse Video-Based Embryo Grading via Complementary Spatial-Temporal Pattern Mining",
+      "venue": "In MICCAI, pp. 594-604, 2025.",
+      "url": "https://sites.google.com/site/indexlzhu/publication-list"
+    },
+    {
+      "title": "Farther Than Mirror: Explore Pattern-Compensated Depth of Mirror with Temporal Changes for Video Mirror Detection",
+      "venue": "In ACM MM, pp. 7434-7443, 2025.",
+      "url": "https://sites.google.com/site/indexlzhu/publication-list"
+    },
+    {
+      "title": "Turbo2K: Towards Ultra-Efficient and High-Quality 2K Video Synthesis",
+      "venue": "In IEEE/CVF ICCV, pp. 18155-18165, 2025.",
+      "url": "https://sites.google.com/site/indexlzhu/publication-list"
+    },
+    {
+      "title": "GenHaze: Pioneering Controllable One-Step Realistic Haze Generation for Real-World Dehazing",
+      "venue": "In IEEE/CVF ICCV, pp. 9194-9205, 2025.",
+      "url": "https://sites.google.com/site/indexlzhu/publication-list"
+    },
+    {
+      "title": "Medical World Model",
+      "venue": "In IEEE/CVF ICCV, pp. 8319-8329, 2025. [Code]",
+      "url": "https://sites.google.com/site/indexlzhu/publication-list"
+    },
+    {
+      "title": "Toward Fair and Accurate Cross-Domain Medical Image Segmentation: A VLM-Driven Active Domain Adaptation Paradigm",
+      "venue": "In IEEE/CVF ICCV, pp. 24102-24112, 2025.",
+      "url": "https://sites.google.com/site/indexlzhu/publication-list"
+    },
+    {
+      "title": "GlassWizard: Harvesting Diffusion Priors for Glass Surface Detection",
+      "venue": "In IEEE/CVF ICCV, pp. 17848-17858, 2025.",
+      "url": "https://sites.google.com/site/indexlzhu/publication-list"
+    },
+    {
+      "title": "SnowMaster: Comprehensive Real-world Image Desnowing via MLLM with Multi-Model Feedback Optimization",
+      "venue": "In IEEE/CVF CVPR, pp. 4302-4312, 2025.",
+      "url": "https://sites.google.com/site/indexlzhu/publication-list"
+    },
+    {
+      "title": "Detect Any Mirrors: Boosting Learning Reliability on Large-Scale Unlabeled Data with an Iterative Data Engine",
+      "venue": "In IEEE/CVF CVPR, pp. 25476-25486, 2025.",
+      "url": "https://sites.google.com/site/indexlzhu/publication-list"
+    },
+    {
+      "title": "A Simple Data Augmentation for Feature Distribution Skewed Federated Learning",
+      "venue": "In IEEE/CVF CVPR, pp. 25749-25758, 2025.",
+      "url": "https://sites.google.com/site/indexlzhu/publication-list"
+    },
+    {
+      "title": "POSTA: A Go-to Framework for Customized Artistic Poster Generation",
+      "venue": "In IEEE/CVF CVPR, pp. 28694-28704, 2025.",
+      "url": "https://sites.google.com/site/indexlzhu/publication-list"
+    },
+    {
+      "title": "RoGSplat: Learning Robust Generalizable Human Gaussian Splatting from Sparse Multi-View Images",
+      "venue": "In IEEE/CVF CVPR, pp.5980-5990, 2025.",
+      "url": "https://sites.google.com/site/indexlzhu/publication-list"
+    },
+    {
+      "title": "Federated Residual Low-Rank Adaptation of Large Language Models",
+      "venue": "In ICLR, 2025.",
+      "url": "https://sites.google.com/site/indexlzhu/publication-list"
+    },
+    {
+      "title": "On the Importance of Language-driven Representation Learning for Heterogeneous Federated Learning",
+      "venue": "In ICLR, 2025.",
+      "url": "https://sites.google.com/site/indexlzhu/publication-list"
+    },
+    {
+      "title": "Meissonic: Revitalizing Masked Generative Transformers for Efficient High-Resolution Text-to-Image Synthesis",
+      "venue": "In ICLR, 2025.",
+      "url": "https://sites.google.com/site/indexlzhu/publication-list"
+    },
+    {
+      "title": "PromptHaze: Prompting Real-world Dehazing via Depth Anything Model",
+      "venue": "In AAAI, pp. 9454-9462, 2025.",
+      "url": "https://sites.google.com/site/indexlzhu/publication-list"
+    },
+    {
+      "title": "Residual Diffusion Deblurring Model for Single Image Defocus Deblurring",
+      "venue": "In AAAI, pp. 2960-2968, 2025.",
+      "url": "https://sites.google.com/site/indexlzhu/publication-list"
+    },
+    {
+      "title": "Towards Realistic Semi-supervised Medical Image Classification",
+      "venue": "In AAAI, pp. 4968-4976, 2025.",
+      "url": "https://sites.google.com/site/indexlzhu/publication-list"
+    },
+    {
+      "title": "AGLLDiff: Guiding Diffusion Models Towards Unsupervised Training-free Real-world Low-light Image Enhancement",
+      "venue": "In AAAI, pp. 5307-5315, 2025.",
+      "url": "https://sites.google.com/site/indexlzhu/publication-list"
+    },
+    {
+      "title": "A Diffusion Embedded Network for Robust 3D Medical Image Segmentation",
+      "venue": "Medical Image Analysis, 103654, 2025.",
+      "url": "https://sites.google.com/site/indexlzhu/publication-list"
+    },
+    {
+      "title": "Serp-Mamba: Advancing High-Resolution Retinal Vessel Segmentation with Selective State-Space Model",
+      "venue": "IEEE TMI, Vol. 44, No. 12, pp. 4811-4825, 2025. [Code]",
+      "url": "https://sites.google.com/site/indexlzhu/publication-list"
+    },
+    {
+      "title": "DiffMIC-v2: Medical Image Classification via Improved Diffusion Network",
+      "venue": "IEEE TMI, Vol. 44, No. 5, pp.2244 - 2255, 2025. [Code]",
+      "url": "https://sites.google.com/site/indexlzhu/publication-list"
+    },
+    {
+      "title": "Vivim: a Video Vision Mamba for Medical Video Segmentation",
+      "venue": "IEEE TCSVT, Vol. 35, No. 10, pp.10293-10304, 2025. [Code]",
+      "url": "https://sites.google.com/site/indexlzhu/publication-list"
+    },
+    {
+      "title": "Enhancing Visual Reasoning with LLM-Powered Knowledge Graphs for Visual Question Localized-Answering in Robotic Surgery",
+      "venue": "IEEE JBHI, Vol.29, No. 12, pp.9027-9040, 2025.",
+      "url": "https://sites.google.com/site/indexlzhu/publication-list"
+    },
+    {
+      "title": "Federated Pseudo Modality Generation for Incomplete Multi-Modal MRI Reconstruction",
+      "venue": "IEEE JBHI, Vol. 29, No.8, pp. 5849-5861, 2025.",
+      "url": "https://sites.google.com/site/indexlzhu/publication-list"
+    },
+    {
+      "title": "Cascaded Inner-Outer Clip Retformer for Ultrasound Video Object Segmentation",
+      "venue": "IEEE Journal of Biomedical and Health Informatics (IEEE JBHI), Vol. 29, No.12, pp. 8876-8889, 2025.",
+      "url": "https://sites.google.com/site/indexlzhu/publication-list"
+    },
+    {
+      "title": "Unifying Physically-Informed Weather Priors in a Single Model for Image Restoration Across Multiple Adverse Weather Conditions",
+      "venue": "IEEE TCSVT, Vol. 35, No. 10, pp.9575-9591, 2025.",
+      "url": "https://sites.google.com/site/indexlzhu/publication-list"
+    },
+    {
+      "title": "Revisiting Medical Image Retrieval via Knowledge Consolidation",
+      "venue": "Medical Image Analysis,102: 103553, 2025.",
+      "url": "https://sites.google.com/site/indexlzhu/publication-list"
+    },
+    {
+      "title": "Modality-aware Distillation Network for Microvascular Invasion Prediction of Hepatocellar Carcinoma from MRI Images",
+      "venue": "IEEE Transactions on Biomedical Engineering (IEEE TBME), Vol. 72, No. 6, pp.1825 - 1836, 2025.",
+      "url": "https://sites.google.com/site/indexlzhu/publication-list"
+    },
+    {
+      "title": "Norest-Net: Normal Estimation Neural Networks for 3D Noisy Point Cloud",
+      "venue": "IEEE Transactions on Neural Networks and Learning Systems (IEEE TNNLS), Vol. 36, No. 2, pp.2246-2258, 2025.",
+      "url": "https://sites.google.com/site/indexlzhu/publication-list"
+    },
+    {
+      "title": "S2P-Matching: Self-supervised Patch-based Matching Using Transformer for Capsule Endoscopic Images",
+      "venue": "IEEE Transactions on Biomedical Engineering (IEEE TBME), Vol. 72, No. 2, pp.540 - 551, 2025.",
+      "url": "https://sites.google.com/site/indexlzhu/publication-list"
+    },
+    {
+      "title": "Where Do We Stand with Implicit Neural Representations? A Technical and Performance Survey",
+      "venue": "To appear in Transactions on Machine Learning Research, 2025.",
+      "url": "https://sites.google.com/site/indexlzhu/publication-list"
+    },
+    {
+      "title": "Triplane-Smoothed Video Dehazing with CLIP-Enhanced Generalization",
+      "venue": "International Journal of Computer Vision (IJCV), Vol.133, pp. 475–488, 2025.",
+      "url": "https://sites.google.com/site/indexlzhu/publication-list"
+    },
+    {
+      "title": "RestoreAgent: Autonomous Image Restoration Agent via Multimodal Large Language Models",
+      "venue": "In NeurIPS, pp.110643-110666, 2024. [Code]",
+      "url": "https://sites.google.com/site/indexlzhu/publication-list"
+    },
+    {
+      "title": "UltraPixel: Advancing Ultra-High-Resolution Image Synthesis to New Peaks",
+      "venue": "In NeurIPS, pp.111131-111171, 2024. [Code]",
+      "url": "https://sites.google.com/site/indexlzhu/publication-list"
+    },
+    {
+      "title": "Learning Diffusion Texture Priors for Image Restoration",
+      "venue": "In CVPR, pp. 2524-2534, 2024. (Highlight)",
+      "url": "https://sites.google.com/site/indexlzhu/publication-list"
+    },
+    {
+      "title": "Genuine Knowledge from Practice: Diffusion Test-Time Adaptation for Video Adverse Weather Removal",
+      "venue": "In CVPR, pp. 25606-25616, 2024. [Code]",
+      "url": "https://sites.google.com/site/indexlzhu/publication-list"
+    },
+    {
+      "title": "Low-Res Leads the Way: Improving Generalization for Super-Resolution by Self-Supervised Learning",
+      "venue": "In CVPR, pp. 25857-25867, 2024.",
+      "url": "https://sites.google.com/site/indexlzhu/publication-list"
+    },
+    {
+      "title": "Teaching Tailored to Talent: Adverse Weather Restoration via Prompt Pool and Depth-Anything Constraint",
+      "venue": "In ECCV, pp. 95-115, 2024.",
+      "url": "https://sites.google.com/site/indexlzhu/publication-list"
+    },
+    {
+      "title": "Semi-Supervised Video Desnowing Network via Temporal Decoupling Experts and Distribution-Driven Contrastive Regularization",
+      "venue": "In ECCV, pp 70–89, 2024.",
+      "url": "https://sites.google.com/site/indexlzhu/publication-list"
+    },
+    {
+      "title": "Two-Stage Video Shadow Detection via Temporal-Spatial Adaption",
+      "venue": "In ECCV, pp 196–214, 2024.",
+      "url": "https://sites.google.com/site/indexlzhu/publication-list"
+    },
+    {
+      "title": "OpenIn-s3D: Snap and Lookup for 3D Open-vocabulary Instance Segmentation",
+      "venue": "In ECCV, pp 169–185, 2024.",
+      "url": "https://sites.google.com/site/indexlzhu/publication-list"
+    },
+    {
+      "title": "SegMamba: Long-range Sequential Modeling Mamba For 3D Medical Image Segmentation",
+      "venue": "In MICCAI, pp. 578-588, 2024. (Early accept) (Spotlight) [Code]",
+      "url": "https://sites.google.com/site/indexlzhu/publication-list"
+    },
+    {
+      "title": "LGRNet: Local-Global Reciprocal Network for Uterine Fibroid Segmentation in Ultrasound Videos",
+      "venue": "In MICCAI, pp. 667-677, 2024. (Early accept)",
+      "url": "https://sites.google.com/site/indexlzhu/publication-list"
+    },
+    {
+      "title": "Diff-VPS: Video Polyp Segmentation via a Multi-task Diffusion Network with Adversarial Temporal Reasoning",
+      "venue": "In MICCAI, pp. 165-175, 2024. (Early accept)",
+      "url": "https://sites.google.com/site/indexlzhu/publication-list"
+    },
+    {
+      "title": "Advancing UWF-SLO Vessel Segmentation with Source-Free Active Domain Adaptation and a Novel Multi-Center Dataset",
+      "venue": "In MICCAI, pp. 75-85, 2024. (Early accept)",
+      "url": "https://sites.google.com/site/indexlzhu/publication-list"
+    },
+    {
+      "title": "Cross-conditioned Diffusion Model for Medical Image to Image Translation",
+      "venue": "In MICCAI, pp. 201-211, 2024.",
+      "url": "https://sites.google.com/site/indexlzhu/publication-list"
+    },
+    {
+      "title": "A New Perspective to Boost Performance Fairness For Medical Federated Learning",
+      "venue": "In MICCAI, pp. 13-23, 2024.",
+      "url": "https://sites.google.com/site/indexlzhu/publication-list"
+    },
+    {
+      "title": "RainMamba: Enhanced Locality Learning with State Space Models for Video Deraining",
+      "venue": "In ACM MM, pp. 7881-7890, 2024. (Oral; Top 3.97%)",
+      "url": "https://sites.google.com/site/indexlzhu/publication-list"
+    },
+    {
+      "title": "Timeline and Boundary Guided Diffusion Network for Video Shadow Detection",
+      "venue": "In ACM MM, pp. 166-175, 2024. (Oral; Top 3.97%)",
+      "url": "https://sites.google.com/site/indexlzhu/publication-list"
+    },
+    {
+      "title": "Language-Driven Interactive Shadow Detection",
+      "venue": "In ACM MM, pp. 5527-5536, 2024.",
+      "url": "https://sites.google.com/site/indexlzhu/publication-list"
+    },
+    {
+      "title": "MCGMapper: Light-Weight Incremental Structure from Motion and Visual Localization With Planar Markers and Camera Groups",
+      "venue": "In IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS), pp. 7885-7892, 2024. (Oral)",
+      "url": "https://sites.google.com/site/indexlzhu/publication-list"
+    },
+    {
+      "title": "Dragtraffic: A Non-Expert Interactive and Point-Based Controllable Traffic Scene Generation Framework",
+      "venue": "In IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS), pp. 7885-7892, 2024. (Oral)",
+      "url": "https://sites.google.com/site/indexlzhu/publication-list"
+    },
+    {
+      "title": "ViDSOD-100: A New Dataset and A Baseline Model for RGB-D Video Salient Object Detection",
+      "venue": "International Journal of Computer Vision (IJCV), Vol.132, pp. 5173–5191, 2024",
+      "url": "https://sites.google.com/site/indexlzhu/publication-list"
+    },
+    {
+      "title": "Towards High-Resolution Specular Highlight Detection",
+      "venue": "International Journal of Computer Vision (IJCV), Vol. 132, pp. 95–117, 2024.",
+      "url": "https://sites.google.com/site/indexlzhu/publication-list"
+    },
+    {
+      "title": "Video-Instrument Synergistic Network for Referring Video Object Segmentation in Surgical Videos",
+      "venue": "IEEE Transactions on Medical Imaging (IEEE TMI), Vol. 43, No. 12, pp. 4457-4469, 2024.",
+      "url": "https://sites.google.com/site/indexlzhu/publication-list"
+    },
+    {
+      "title": "DSMT-Net: Dual Self-supervised Multi-operator Transformation for Multi-source Endoscopic Ultrasound Diagnosis",
+      "venue": "IEEE Transactions on Medical Imaging (IEEE TMI), Vol. 43, No. 1, pp. 64-75, 2024.",
+      "url": "https://sites.google.com/site/indexlzhu/publication-list"
+    },
+    {
+      "title": "Hybrid Masked Image Modeling for 3D Medical Image Segmentation",
+      "venue": "IEEE Journal of Biomedical and Health Informatics (IEEE JBHI), Vol. 28, No. 4, pp.2115-2125, 2024.",
+      "url": "https://sites.google.com/site/indexlzhu/publication-list"
+    },
+    {
+      "title": "Cross-Modal Vertical Federated Learning for MRI Reconstruction",
+      "venue": "IEEE Journal of Biomedical and Health Informatics (IEEE JBHI), Vol. 28, No. 11, pp.6384-6394, 2024.",
+      "url": "https://sites.google.com/site/indexlzhu/publication-list"
+    },
+    {
+      "title": "Learning Motion-guided Multi-scale Memory Features for Video Shadow Detection",
+      "venue": "IEEE Transactions on Circuits and Systems for Video Technology (IEEE TCSVT), Vol. 34, No. 12, pp.12288-12300, 2024.",
+      "url": "https://sites.google.com/site/indexlzhu/publication-list"
+    },
+    {
+      "title": "Learning Physical-Spatio-Temporal Features for Video Shadow Removal",
+      "venue": "IEEE Transactions on Circuits and Systems for Video Technology (IEEE TCSVT), Vol. 34, No. 7, pp.5830-5842, 2024.",
+      "url": "https://sites.google.com/site/indexlzhu/publication-list"
+    },
+    {
+      "title": "Overcoming Modality Bias in Question-Driven Sign Language Video Translation",
+      "venue": "IEEE Transactions on Circuits and Systems for Video Technology (IEEE TCSVT), Vol. 34, No. 11, pp.11724-11738, 2024.",
+      "url": "https://sites.google.com/site/indexlzhu/publication-list"
+    },
+    {
+      "title": "Self-mining the Confident Prototypes for Source-Free Unsupervised Domain Adaptation in Image Segmentation",
+      "venue": "IEEE Transactions on Multimedia (IEEE TMM), Vol. 26, pp. 7709-7720, 2024.",
+      "url": "https://sites.google.com/site/indexlzhu/publication-list"
+    },
+    {
+      "title": "Unsupervised Fusion Feature Matching for Data Bias in Uncertainty Active Learning",
+      "venue": "IEEE Transactions on Neural Networks and Learning Systems (IEEE TNNLS), Vol. 35, No.4, pp. 5749-5763, 2024.",
+      "url": "https://sites.google.com/site/indexlzhu/publication-list"
+    },
+    {
+      "title": "Non-Invasive to Invasive: Enhancing Fundus Fluorescein Angiography Synthesis from Color Fundus Photographs with a New Dataset and a Baseline Network",
+      "venue": "1st International Workshop on Multimedia Computing for Health and Medicine, pp. 7-15, ACM MM, 2024. (Best Paper Award)",
+      "url": "https://sites.google.com/site/indexlzhu/publication-list"
+    },
+    {
+      "title": "Video Adverse-Weather-Component Suppression Network via Weather Messenger and Adversarial Backpropagation",
+      "venue": "In ICCV, pp. 13200-13210, 2023. [Code]",
+      "url": "https://sites.google.com/site/indexlzhu/publication-list"
+    },
+    {
+      "title": "Snow Removal in Video: A New Dataset and A Novel Method",
+      "venue": "In ICCV, pp. 13211-13222, 2023. [Code]",
+      "url": "https://sites.google.com/site/indexlzhu/publication-list"
+    },
+    {
+      "title": "Sparse Sampling Transformer with Uncertainty-Driven Ranking for Unified Removal of Raindrops and Rain Streaks",
+      "venue": "In ICCV, pp. 13106-13117, 2023. [Code]",
+      "url": "https://sites.google.com/site/indexlzhu/publication-list"
+    },
+    {
+      "title": "Towards High-quality Specular Highlight Removal by Leveraging Large-scale Synthetic Data",
+      "venue": "In ICCV, pp. 12857-12865, 2023.",
+      "url": "https://sites.google.com/site/indexlzhu/publication-list"
+    },
+    {
+      "title": "Masked Image Pre-training for Generalizable Image Denoising",
+      "venue": "In CVPR, pp. 1692-1703, 2023. [Code]",
+      "url": "https://sites.google.com/site/indexlzhu/publication-list"
+    },
+    {
+      "title": "Video Dehazing via a Multi-Range Temporal Alignment Network with Physical Prior",
+      "venue": "In CVPR, pp. 18053-18062, 2023. [Code]",
+      "url": "https://sites.google.com/site/indexlzhu/publication-list"
+    },
+    {
+      "title": "SCOTCH and SODA: A Transformer Video Shadow Detection Framework",
+      "venue": "In CVPR, pp. 10449-10458, 2023. [Code]",
+      "url": "https://sites.google.com/site/indexlzhu/publication-list"
+    },
+    {
+      "title": "Mask-Guided Progressive Network for Joint Raindrop and Rain Streak Removal in Videos",
+      "venue": "In ACM MM, Pages 7216–7225, 2023.",
+      "url": "https://sites.google.com/site/indexlzhu/publication-list"
+    },
+    {
+      "title": "Uncertainty-Driven Dynamic Degradation Perceiving and Background Modeling for Efficient Single Image Desnowing",
+      "venue": "In ACM MM, Pages 4269–4280, 2023.",
+      "url": "https://sites.google.com/site/indexlzhu/publication-list"
+    },
+    {
+      "title": "DiffMIC: Dual-Guidance Diffusion Network for Medical Image Classification",
+      "venue": "In MICCAI, pp. 95-105, 2023. (Early accept)",
+      "url": "https://sites.google.com/site/indexlzhu/publication-list"
+    },
+    {
+      "title": "Shifting More Attention to Breast Lesion Segmentation in Ultrasound Videos",
+      "venue": "In MICCAI, pp. 497-507, 2023. (Oral)",
+      "url": "https://sites.google.com/site/indexlzhu/publication-list"
+    },
+    {
+      "title": "Dynamic Interactive Relation Capturing via Scene Graph Learning for Robotic Surgical Report Generation",
+      "venue": "In IEEE International Conference on Robotics and Automation (IEEE ICRA), pp. 2702-2709, 2023.",
+      "url": "https://sites.google.com/site/indexlzhu/publication-list"
+    },
+    {
+      "title": "S3Net: Self-supervised Self-ensembling Network for Semi-supervised RGB-D Salient Object Detection",
+      "venue": "IEEE Transactions on Multimedia (IEEE TMM), Vol. 25, pp. 677 – 689, 2023.",
+      "url": "https://sites.google.com/site/indexlzhu/publication-list"
+    },
+    {
+      "title": "Deep Texture-Aware Features for Camouflaged Object Detection",
+      "venue": "IEEE Transactions on Circuits and Systems for Video Technology (IEEE TCSVT), Vol. 33, No. 3, pp. 1157-1167, 2023.",
+      "url": "https://sites.google.com/site/indexlzhu/publication-list"
+    },
+    {
+      "title": "Learning to Remove Shadows from a Single Image",
+      "venue": "International Journal of Computer Vision (IJCV), 131, pp. 2471–2488, 2023.",
+      "url": "https://sites.google.com/site/indexlzhu/publication-list"
+    },
+    {
+      "title": "MNGNAS: Distilling Adaptive Combination of Multiple Searched Networks for One-Shot Neural Architecture Search",
+      "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence (IEEE TPAMI), Volume 45, Issue 11, pp. 13489-13508, 2023.",
+      "url": "https://sites.google.com/site/indexlzhu/publication-list"
+    },
+    {
+      "title": "Multi-modal Learning for Predicting Genotypes of Glioma",
+      "venue": "IEEE Transactions on Medical Imaging (IEEE TMI), Vol. 42, No. 11, pp. 3167-3178, 2023.",
+      "url": "https://sites.google.com/site/indexlzhu/publication-list"
+    },
+    {
+      "title": "Fine-grained and Multi-class Classification for Alzheimer's Disease with Wavelet Convolution Unit Network",
+      "venue": "IEEE Transactions on Biomedical Engineering (IEEE TBME), Vol. 70, No. 9, pp. 2592-2603, 2023.",
+      "url": "https://sites.google.com/site/indexlzhu/publication-list"
+    },
+    {
+      "title": "Uncertainty-aware Multi-dimensional Mutual Learning for Brain and Brain Tumor Segmentation",
+      "venue": "IEEE Journal of Biomedical and Health Informatics (IEEE JBHI), Vol. 27, No. 9, pp.4362-4372, 2023.",
+      "url": "https://sites.google.com/site/indexlzhu/publication-list"
+    },
+    {
+      "title": "Dual Multi-scale Mean Teacher Network for Semi-supervised Infection Segmentation in Chest CT Volume for COVID-19",
+      "venue": "IEEE Transactions on Cybernetics (IEEE TCyb), Vol. 35, No. 10, pp. 6363–6375, 2023. [Code]",
+      "url": "https://sites.google.com/site/indexlzhu/publication-list"
+    },
+    {
+      "title": "Rethinking Video Rain Streak Removal: A New Synthesis Model and A Deraining Network with Video Rain Prior",
+      "venue": "In ECCV, pp. 565-582, 2022. [Poster] [Code]",
+      "url": "https://sites.google.com/site/indexlzhu/publication-list"
+    },
+    {
+      "title": "Phase-based Memory Network for Video Dehazing",
+      "venue": "In ACM MM, pp. 5427-5435, 2022.",
+      "url": "https://sites.google.com/site/indexlzhu/publication-list"
+    },
+    {
+      "title": "Video Instance Lane Detection via Deep Temporal and Geometry Consistency Constraints",
+      "venue": "In ACM MM, pp. 2324-2332, 2022.",
+      "url": "https://sites.google.com/site/indexlzhu/publication-list"
+    },
+    {
+      "title": "ICBNet: Iterative Context-Boundary Feedback Network for Polyp Segmentation",
+      "venue": "In IEEE BIBM, pp. 1297-1304, 2022.",
+      "url": "https://sites.google.com/site/indexlzhu/publication-list"
+    },
+    {
+      "title": "A New Dataset and A Baseline Model for Breast Lesion Detection in Ultrasound Videos",
+      "venue": "In MICCAI, pp.614–623, 2022. [Code] [Dataset]",
+      "url": "https://sites.google.com/site/indexlzhu/publication-list"
+    },
+    {
+      "title": "Rethinking Breast Lesion Segmentation in Ultrasound: A New Video Dataset and A Baseline Network",
+      "venue": "In MICCAI, pp. 391–400, 2022.",
+      "url": "https://sites.google.com/site/indexlzhu/publication-list"
+    },
+    {
+      "title": "NestedFormer: Nested Modality-Aware Transformer for Brain Tumor Segmentation",
+      "venue": "In MICCAI, pp. 140–150, 2022. [Code]",
+      "url": "https://sites.google.com/site/indexlzhu/publication-list"
+    },
+    {
+      "title": "Joint Prediction of Meningioma Grade and Brain Invasion via Task-Aware Contrastive Learning",
+      "venue": "In MICCAI, pp.355--365, 2022. [Code]",
+      "url": "https://sites.google.com/site/indexlzhu/publication-list"
+    },
+    {
+      "title": "Reinforcement Learning Driven Intra-modal and Inter-modal Representation Learning for 3D Medical Image Classification",
+      "venue": "In MICCAI, pp.604--613, 2022.",
+      "url": "https://sites.google.com/site/indexlzhu/publication-list"
+    },
+    {
+      "title": "RSCFed: Random Sampling Consensus Federated Semi-supervised Learning",
+      "venue": "In CVPR, pp. 10154-10163, 2022.",
+      "url": "https://sites.google.com/site/indexlzhu/publication-list"
+    },
+    {
+      "title": "Boosting RGB-D Saliency Detection by Leveraging Unlabeled RGB Images",
+      "venue": "IEEE Transactions on Image Processing (IEEE TIP), Vol.31, pp. 1107 - 1119, 2022. [Code]",
+      "url": "https://sites.google.com/site/indexlzhu/publication-list"
+    },
+    {
+      "title": "Mixed-weight Neural Bagging for Detecting m$^{6}$A Modifications in SARS-CoV-2 RNA Sequencing",
+      "venue": "IEEE Transactions on Biomedical Engineering (IEEE TBME), Vol. 69, No.8, pp. 2557-2568, 2022.",
+      "url": "https://sites.google.com/site/indexlzhu/publication-list"
+    },
+    {
+      "title": "A Blind Color Separation Model for Faithful Palette-based Image Recoloring",
+      "venue": "IEEE Transactions on Multimedia (IEEE TMM), Vol. 24, pp. 1545–1557, 2022.",
+      "url": "https://sites.google.com/site/indexlzhu/publication-list"
+    },
+    {
+      "title": "Fast Camouflaged Object Detection via Edge-based Reversible Recalibration Network",
+      "venue": "Pattern Recognition (PR), Vol. 123, 108414, 2022. [Code]",
+      "url": "https://sites.google.com/site/indexlzhu/publication-list"
+    },
+    {
+      "title": "Multi-View Fusion for Sign Language Recognition through Knowledge Transfer Learning",
+      "venue": "ACM SIGGRAPH VRCAI, Article No.: 1, pp. 1-9, 2022. [Best Paper Award]",
+      "url": "https://sites.google.com/site/indexlzhu/publication-list"
+    },
+    {
+      "title": "3DCMM: 3D Comprehensive Morphable Models for Accurate Head Completion",
+      "venue": "ACM SIGGRAPH VRCAI, Article No.: 13, pp. 1–8, 2022. [Best Presentation Award]",
+      "url": "https://sites.google.com/site/indexlzhu/publication-list"
+    },
+    {
+      "title": "From Synthetic to Real: Image Dehazing Collaborating with Unlabeled Real Data",
+      "venue": "In ACM MM, pp. 50-58, 2021. [GitHub] (Oral)",
+      "url": "https://sites.google.com/site/indexlzhu/publication-list"
+    },
+    {
+      "title": "Boundary-aware Transformers for Skin Lesion Segmentation",
+      "venue": "In MICCAI, pp. 206-216, 2021. [GitHub]",
+      "url": "https://sites.google.com/site/indexlzhu/publication-list"
+    },
+    {
+      "title": "Global Guidance Network for Breast Lesion Segmentation in Ultrasound Images",
+      "venue": "Medical Image Analysis (Media), Vol.70, 101989, 2021. [GitHub]",
+      "url": "https://sites.google.com/site/indexlzhu/publication-list"
+    },
+    {
+      "title": "Single-Image Real-Time Rain Removal Based on Depth-Guided Non-Local Features",
+      "venue": "IEEE Transactions on Image Processing (IEEE TIP), Vol. 30, pp. 1759 - 1770, 2021. [GitHub]",
+      "url": "https://sites.google.com/site/indexlzhu/publication-list"
+    },
+    {
+      "title": "DNF-Net: a Deep Normal Filtering Network for Mesh Denoising",
+      "venue": "IEEE Transactions on Visualization and Computer Graphics (IEEE TVCG), Vol. 27, No.10, pp.4060-4072, 2021.",
+      "url": "https://sites.google.com/site/indexlzhu/publication-list"
+    },
+    {
+      "title": "Deep Sub-region Network for Salient Object Detection",
+      "venue": "IEEE Transactions on Circuits and Systems for Video Technology (IEEE TCSVT), Vol. 31, No. 2, pp. 728-741, 2021. [GitHub]",
+      "url": "https://sites.google.com/site/indexlzhu/publication-list"
+    },
+    {
+      "title": "SAC-Net: Spatial Attenuation Context for Salient Object Detection",
+      "venue": "IEEE Transactions on Circuits and Systems for Video Technology (IEEE TCSVT), Vol. 31, No. 3, pp. 1079-1090, 2021. [GitHub]",
+      "url": "https://sites.google.com/site/indexlzhu/publication-list"
+    },
+    {
+      "title": "Learning Gated Non-local Residual for Single-image Rain Streak Removal",
+      "venue": "IEEE Transactions on Circuits and Systems for Video Technology (IEEE TCSVT), Vol. 31, No. 6, pp. 2147–2159, 2021.",
+      "url": "https://sites.google.com/site/indexlzhu/publication-list"
+    },
+    {
+      "title": "A Second-order Subregion Pooling Network for Breast Ultrasound Lesion Segmentation",
+      "venue": "In MICCAI, pp. 160–170, 2020.",
+      "url": "https://sites.google.com/site/indexlzhu/publication-list"
+    },
+    {
+      "title": "Shape Mask Generator: Learning to Refine Shape Priors for Segmenting Overlapping Cervical Cytoplasms",
+      "venue": "In MICCAI, pp. 639–649, 2020.",
+      "url": "https://sites.google.com/site/indexlzhu/publication-list"
+    },
+    {
+      "title": "Learning to Detect Specular Highlights from Real-world Images",
+      "venue": "In ACM Multimedia ( ACM MM ), pp. 1873–1881, 2020.",
+      "url": "https://sites.google.com/site/indexlzhu/publication-list"
+    },
+    {
+      "title": "Enhancing Underexposed Photos using Perceptually Bidirection Similarity",
+      "venue": "IEEE Transactions on Multimedia (IEEE TMM), Vol. 23, pp. 189–202, 2020.",
+      "url": "https://sites.google.com/site/indexlzhu/publication-list"
+    },
+    {
+      "title": "$\\Psi$-Net: Stacking Densely Convolutional LSTMs for Sub-cortical Brain Structure Segmentation",
+      "venue": "IEEE Transactions on Medical Imaging (IEEE TMI), Vol. 39, No. 9, pp. 2806–2817, 2020. [GitHub]",
+      "url": "https://sites.google.com/site/indexlzhu/publication-list"
+    },
+    {
+      "title": "Cross-disease Attention Network for Joint Diabetic Retinopathy and Diabetic Macular Edema Grading",
+      "venue": "IEEE Transactions on Medical Imaging (IEEE TMI), Vol. 39, No. 5, pp. 1483–1493, 2020.",
+      "url": "https://sites.google.com/site/indexlzhu/publication-list"
+    },
+    {
+      "title": "Saliency-aware Texture Smoothing",
+      "venue": "IEEE Transactions on Visualization and Computer Graphics (IEEE TVCG), Vol. 26, No. 7, pp. 2471–2484, 2020.",
+      "url": "https://sites.google.com/site/indexlzhu/publication-list"
+    },
+    {
+      "title": "Aggregating Attentional Dilated Features for Salient Object Detection",
+      "venue": "Vol. 30, No. 10, pp. 3358–3371, 2020. [GitHub]",
+      "url": "https://sites.google.com/site/indexlzhu/publication-list"
+    },
+    {
+      "title": "Direction-aware Spatial Context Features for Shadow Detection and Removal",
+      "venue": "Vol. 42, No. 11, pp. 2795–2808, 2020. [GitHub]",
+      "url": "https://sites.google.com/site/indexlzhu/publication-list"
+    },
+    {
+      "title": "Deep Multi-Model Fusion for Single-Image Dehazing",
+      "venue": "In ICCV, pp. 2453–2462, 2019.",
+      "url": "https://sites.google.com/site/indexlzhu/publication-list"
+    }
+  ]
+}

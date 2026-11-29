@@ -1,0 +1,63 @@
+{
+  "verified_at": "2026-11-26",
+  "policies": {
+    "open_discussion": "公开审稿。逐篇是否有正文以官方 note 或可追溯归档为准。",
+    "accepted_and_opt_in": "录取论文公开审稿，拒稿作者可选择公开。是否已取得逐篇正文另行统计。",
+    "not_released": "本届官方明确说明审稿意见和作者回复不会向公众发布。",
+    "confidential_process": "官方规定审稿流程保密。尚未核实决定后由会议或出版方统一公开评审。",
+    "author_disclosure": "审稿流程保密，收到评审的作者可以匿名披露；未找到会议统一公开的逐篇名单。",
+    "release_unconfirmed": "公开资料介绍了论文或评审流程，尚未核实面向公众的逐篇审稿正文来源。",
+    "no_snapshot": "该届本地尚无论文记录。"
+  },
+  "editions": {
+    "aaai/2025": ["confidential_process", "https://aaai.org/wp-content/uploads/2024/11/Publications_Ethics_and_Malpractice_Statement-July-2024_v3.pdf"],
+    "aaai/2026": ["confidential_process", "https://aaai.org/wp-content/uploads/2024/11/Publications_Ethics_and_Malpractice_Statement-July-2024_v3.pdf"],
+    "accv/2026": ["confidential_process", "https://accv2026.org/submissions/author-guidelines/"],
+    "acmmm/2025": ["release_unconfirmed", "https://acmmm2025.org/call-for-papers/"],
+    "acmmm/2026": ["release_unconfirmed", "https://2026.acmmm.org/site/review-process-guidelines.html"],
+    "aim/2025": ["release_unconfirmed", "https://www.cvlai.net/aim/2025/"],
+    "bmvc/2025": ["not_released", "https://bmvc2025.bmva.org/authors/author-guidelines/"],
+    "bmvc/2026": ["not_released", "https://bmvc2026.bmva.org/authors/author-guidelines/"],
+    "cvpr/2025": ["not_released", "https://cvpr.thecvf.com/Conferences/2025/AuthorGuidelines"],
+    "cvpr/2026": ["not_released", "https://cvpr.thecvf.com/Conferences/2026/AuthorGuidelines"],
+    "eccv/2026": ["not_released", "https://eccv.ecva.net/Conferences/2026/SubmissionPolicies"],
+    "icassp/2026": ["release_unconfirmed", "https://2026.ieeeicassp.org/camera-ready-instructions/"],
+    "iccv/2025": ["not_released", "https://iccv.thecvf.com/Conferences/2025/AuthorGuidelines"],
+    "icip/2026": ["release_unconfirmed", "https://2026.ieeeicip.org/editorial-policies/"],
+    "iclr/2025": ["open_discussion", "https://iclr.cc/Conferences/2025/CallForPapers"],
+    "iclr/2026": ["open_discussion", "https://iclr.cc/Conferences/2026/AuthorGuide"],
+    "iclr/2027": ["open_discussion", "https://iclr.cc/Conferences/2027/ReviewerGuidelines"],
+    "icml/2025": ["accepted_and_opt_in", "https://icml.cc/Conferences/2025/PeerReviewFAQ"],
+    "icml/2026": ["accepted_and_opt_in", "https://icml.cc/Conferences/2026/PeerReviewFAQ"],
+    "ijcai/2025": ["release_unconfirmed", "https://2025.ijcai.org/reviewers-faq/"],
+    "ijcai/2026": ["author_disclosure", "https://2026.ijcai.org/principles-of-peer-review-and-recognition/"],
+    "neurips/2025": ["accepted_and_opt_in", "https://neurips.cc/Conferences/2025/CallForPapers"],
+    "neurips/2026": ["accepted_and_opt_in", "https://neurips.cc/Conferences/2026/MainTrackHandbook"],
+    "ntire/2025": ["release_unconfirmed", "https://www.cvlai.net/ntire/2025/"],
+    "ntire/2026": ["release_unconfirmed", "https://www.cvlai.net/ntire/2026/"],
+    "siggraph/2025": ["release_unconfirmed", "https://s2025.siggraph.org/anonymity-policy/"],
+    "siggraph/2026": ["confidential_process", "https://s2026.siggraph.org/technical-papers-reviewer-instructions-ethics/"],
+    "wacv/2025": ["release_unconfirmed", "https://wacv2025.thecvf.com/wp-content/uploads/2025/02/WACV-2025-Program.pdf"],
+    "wacv/2026": ["not_released", "https://wacv.thecvf.com/Conferences/2026/AuthorReviewerGuides"],
+    "wacv/2027": ["not_released", "https://wacv.thecvf.com/Conferences/2027/AuthorGuides"]
+  },
+  "tracks": {
+    "neurips/2025": {
+      "Creative AI Track": ["release_unconfirmed", "https://neurips.cc/Conferences/2025/CallForCreativeAI"]
+    },
+    "neurips/2026": {
+      "Evaluations and Datasets Track": ["accepted_and_opt_in", "https://neurips.cc/Conferences/2026/EvaluationsDatasetsReviewerGuidelines"],
+      "Position Paper Track": ["release_unconfirmed", "https://neurips.cc/Conferences/2026/CallForPositionPapers"],
+      "Creative AI Track": ["release_unconfirmed", "https://neurips.cc/Conferences/2026/CallForCreativeAI"]
+    }
+  },
+  "publishers": {
+    "pr": ["confidential_process", "https://www.elsevier.com/about/policies-and-standards/publishing-ethics"],
+    "ijcv": ["release_unconfirmed", "https://link.springer.com/journal/11263"],
+    "tci": ["release_unconfirmed", "https://journals.ieeeauthorcenter.ieee.org/submit-your-article-for-peer-review/about-the-peer-review-process/"],
+    "tmm": ["release_unconfirmed", "https://journals.ieeeauthorcenter.ieee.org/submit-your-article-for-peer-review/about-the-peer-review-process/"],
+    "tip": ["release_unconfirmed", "https://journals.ieeeauthorcenter.ieee.org/submit-your-article-for-peer-review/about-the-peer-review-process/"],
+    "tcsvt": ["release_unconfirmed", "https://journals.ieeeauthorcenter.ieee.org/submit-your-article-for-peer-review/about-the-peer-review-process/"],
+    "tpami": ["release_unconfirmed", "https://journals.ieeeauthorcenter.ieee.org/submit-your-article-for-peer-review/about-the-peer-review-process/"]
+  }
+}

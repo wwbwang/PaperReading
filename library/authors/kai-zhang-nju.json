@@ -1,0 +1,83 @@
+{
+  "retrieved_at": "2026-11-29T05:54:11.531019+00:00",
+  "sources": [
+    {
+      "url": "https://njusz.nju.edu.cn/4e/74/c53016a675444/page.htm",
+      "retrieved_at": "2026-11-29T05:54:11.531019+00:00"
+    },
+    {
+      "url": "https://cszn.github.io/",
+      "retrieved_at": "2026-11-29T05:54:11.531019+00:00",
+      "sha256": "62f62ded7affe976e3a834d2b11ae384e7600fff707ddffc1e7b481dee0b810a"
+    },
+    {
+      "url": "https://pub.orcid.org/v3.0/0000-0002-6319-3722/works",
+      "retrieved_at": "2026-11-29T05:54:11.531019+00:00",
+      "sha256": "5aabe8b62084f864d4b32df458cf8785a4085b5d832cdfc4de28547956921516"
+    },
+    {
+      "url": "https://openaccess.thecvf.com/content/ICCV2025/html/Huang_Reverse_Convolution_and_Its_Applications_to_Image_Restoration_ICCV_2025_paper.html",
+      "retrieved_at": "2026-11-29T05:54:11.531019+00:00"
+    },
+    {
+      "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Wang_Retrieve-to-Restore_Efficient_All-in-One_Image_Restoration_with_a_Retrieval-Based_Degradation_Bank_CVPR_2026_paper.html",
+      "retrieved_at": "2026-11-29T05:54:11.531019+00:00"
+    },
+    {
+      "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Zheng_DVAR_Dynamic_Visual_Autoregressive_Modeling_for_Image_Super-Resolution_CVPR_2026_paper.html",
+      "retrieved_at": "2026-11-29T05:54:11.531019+00:00"
+    }
+  ],
+  "publications": [
+    {
+      "title": "Reverse Convolution and Its Applications to Image Restoration",
+      "venue": "ICCV 2025",
+      "url": "https://openaccess.thecvf.com/content/ICCV2025/html/Huang_Reverse_Convolution_and_Its_Applications_to_Image_Restoration_ICCV_2025_paper.html"
+    },
+    {
+      "title": "Retrieve-to-Restore: Efficient All-in-One Image Restoration with a Retrieval-Based Degradation Bank",
+      "venue": "CVPR 2026",
+      "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Wang_Retrieve-to-Restore_Efficient_All-in-One_Image_Restoration_with_a_Retrieval-Based_Degradation_Bank_CVPR_2026_paper.html"
+    },
+    {
+      "title": "DVAR: Dynamic Visual Autoregressive Modeling for Image Super-Resolution",
+      "venue": "CVPR 2026",
+      "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Zheng_DVAR_Dynamic_Visual_Autoregressive_Modeling_for_Image_Super-Resolution_CVPR_2026_paper.html"
+    },
+    {
+      "title": "ColorFM: An Optimization-to-Learning Framework for Color Transfer via Flow Matching",
+      "venue": "ECCV 2026",
+      "url": "https://cszn.github.io/"
+    },
+    {
+      "title": "Revisiting Multi-Illuminant White Balance: A Simpler and Better Baseline",
+      "venue": "Proceedings of the 34th ACM International Conference on Multimedia 2026",
+      "url": "https://doi.org/10.1145/3767308.3834984"
+    },
+    {
+      "title": "STFNet: Scalable Blind RAW Video Demosaicing and Denoising via Stable Time-Travel Fusion",
+      "venue": "Proceedings of the 34th ACM International Conference on Multimedia 2026",
+      "url": "https://doi.org/10.1145/3767308.3835511"
+    },
+    {
+      "title": "AddSR: Accelerating diffusion-based blind super-resolution with adversarial diffusion distillation",
+      "venue": "Pattern Recognition 2026",
+      "url": "https://doi.org/10.1016/j.patcog.2025.113012"
+    },
+    {
+      "title": "IHMambaSR: An importance-guided hierarchical mamba with dynamic prompt for single image super-resolution",
+      "venue": "Pattern Recognition 2026",
+      "url": "https://doi.org/10.1016/j.patcog.2026.113057"
+    },
+    {
+      "title": "Survey on Deep Face Restoration: From Non-blind to Blind and Beyond",
+      "venue": "ACM Computing Surveys 2026",
+      "url": "https://doi.org/10.1145/3778162"
+    },
+    {
+      "title": "Adversarial Score Distillation for Stable One-Step Diffusion in Real-World Image Super-Resolution",
+      "venue": "Lecture Notes in Computer Science 2026",
+      "url": "https://doi.org/10.1007/978-3-032-37196-6_20"
+    }
+  ]
+}

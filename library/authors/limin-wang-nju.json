@@ -1,0 +1,462 @@
+{
+  "retrieved_at": "2026-11-29T06:41:32.888615+00:00",
+  "sources": [
+    {
+      "url": "https://cs.nju.edu.cn/2f/cc/c2639a274380/page.htm",
+      "retrieved_at": "2026-11-29T06:41:32.888615+00:00",
+      "sha256": "431c088eb7e89775568b5a25f61360cfdfbe853e6b96ff44ba486878f5309d67"
+    },
+    {
+      "url": "https://wanglimin.github.io/publication.html",
+      "retrieved_at": "2026-11-29T06:41:32.888615+00:00",
+      "sha256": "8caaac4ced3ffa18ff13ccfeda54e23968fad18dc81509ee38596d55f8c27f5c"
+    },
+    {
+      "url": "https://api.openalex.org/works?filter=author.orcid:0000-0002-3674-7718,from_publication_date:2025-01-01&select=id,title,doi,primary_location,publication_year,type,authorships&per_page=100",
+      "retrieved_at": "2026-11-29T06:41:32.888615+00:00",
+      "sha256": "c6c7bfb03a05d5d41fe9d1b427cd59acedfdb87fbb55f70144c7f2da8989cb62"
+    },
+    {
+      "url": "https://api.openalex.org/works?filter=author.orcid%3A0000-0002-3674-7718%2Cfrom_publication_date%3A2025-01-01&select=id%2Ctitle%2Cdoi%2Cprimary_location%2Cpublication_year%2Ctype%2Cauthorships&per_page=100&page=2",
+      "retrieved_at": "2026-11-29T06:41:32.888615+00:00",
+      "sha256": "d6c3a92a0a11d86c4fae8ae959dde8c566ab3b2c7df5d8e0c2ba5ff331bc4d5f"
+    }
+  ],
+  "publications": [
+    {
+      "title": "SparseBEV: A Fully Sparse Framework for Multi view 3D Object Detection",
+      "venue": "in IEEE Transactions on Pattern Analysis and Machine Intelligence ( TPAMI ), Volume 48, Issue 8, Pages 9748 - 9764, 2026.",
+      "url": "https://ieeexplore.ieee.org/document/11460277"
+    },
+    {
+      "title": "Spatiotemporal Predictive Pre-training for Robotic Motor Control",
+      "venue": "in International Journal of Computer Vision ( IJCV ), Volume 134, Article 354, 2026.",
+      "url": "https://link.springer.com/article/10.1007/s11263-026-02948-3"
+    },
+    {
+      "title": "Temporal2Seq: A Unified Framework for Temporal Video Understanding Tasks",
+      "venue": "in Computer Vision and Image Understanding ( CVIU ), Volume 268, 2026.",
+      "url": "https://www.sciencedirect.com/science/article/pii/S1077314226001372"
+    },
+    {
+      "title": "SpikeTAD: Spiking Neural Networks for End-to-End Temporal Action Detection",
+      "venue": "in Pattern Recognition ( PR ), Volume 179, 2026.",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0031320326006370"
+    },
+    {
+      "title": "Motion-Aware Generative Frame Interpolation",
+      "venue": "in Science China Information Sciences ( SCIS ), Volume 69, Issue 5, 2026.",
+      "url": "https://www.sciengine.com/SCIS/doi/10.1007/s11432-025-4920-3"
+    },
+    {
+      "title": "CompViT: Real-Time Compressed Video Action Recognition with Asymmetric Transformer Networks",
+      "venue": "in International Journal of Computer Vision ( IJCV ), Volume 134, Article 189, 2026.",
+      "url": "https://link.springer.com/article/10.1007/s11263-026-02787-2"
+    },
+    {
+      "title": "GLAD: Generative Language-Assisted Visual Tracking for Low-Semantic Templates",
+      "venue": "in International Journal of Computer Vision ( IJCV ), Volume 134, Article 121, 2026.",
+      "url": "https://link.springer.com/article/10.1007/s11263-026-02774-7"
+    },
+    {
+      "title": "Video Mamba Suite: State Space Model as a Versatile Alternative for Video Understanding",
+      "venue": "in International Journal of Computer Vision ( IJCV ), Volume 134, Article 20, 2026.",
+      "url": "https://link.springer.com/article/10.1007/s11263-025-02597-y"
+    },
+    {
+      "title": "VBench++: Comprehensive and Versatile Benchmark Suite for Video Generative Models",
+      "venue": "in IEEE Transactions on Pattern Analysis and Machine Intelligence ( TPAMI ), Volume 48, Issue 3, Pages 3268 - 3285, 2026.",
+      "url": "https://ieeexplore.ieee.org/document/11250949"
+    },
+    {
+      "title": "MolRL: Self-supervised molecular image representation learning via graph structure bootstrapping",
+      "venue": "in Pattern Recognition ( PR ), Volume 172, 2026.",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0031320325014360"
+    },
+    {
+      "title": "Guiding Audio-Visual Question Answering with Collective Question Reasoning",
+      "venue": "in International Journal of Computer Vision ( IJCV ), Volume 133, Issue 10, Pages 6912 - 6929, 2025.",
+      "url": "https://link.springer.com/article/10.1007/s11263-025-02510-7"
+    },
+    {
+      "title": "VideoChat: chat-centric video understanding",
+      "venue": "in Science China Information Sciences ( SCIS ), Volume 68, Issue 10, Article 200102, 2025.",
+      "url": "https://www.sciengine.com/SCIS/doi/10.1007/s11432-024-4321-9"
+    },
+    {
+      "title": "CycleACR: Cycle Modeling of Actor-Context Relations for Video Action Detection",
+      "venue": "in IEEE Transactions on Pattern Analysis and Machine Intelligence ( TPAMI ), Volume 47, Issue 11, Pages 10588 - 10603, 2025.",
+      "url": "https://ieeexplore.ieee.org/document/11109060"
+    },
+    {
+      "title": "Deep Equilibrium Object Detection and Segmentation",
+      "venue": "in IEEE Transactions on Pattern Analysis and Machine Intelligence ( TPAMI ), Volume 47, Issue 11, Pages 10094 - 10111, 2025.",
+      "url": "https://ieeexplore.ieee.org/document/11108714"
+    },
+    {
+      "title": "JointFormer: A Unified Framework with Joint Modeling for Video Object Segmentation",
+      "venue": "in IEEE Transactions on Pattern Analysis and Machine Intelligence ( TPAMI ), Volume 47, Issue 7, Pages 6039-6054, 2025.",
+      "url": "https://ieeexplore.ieee.org/document/10949703"
+    },
+    {
+      "title": "PDPP: Projected Diffusion for Procedure Planning in Instructional Videos",
+      "venue": "in IEEE Transactions on Pattern Analysis and Machine Intelligence ( TPAMI ), Volume 47, Issue 3, Pages 2107-2124, 2025.",
+      "url": "https://wanglimin.github.io/publication.html"
+    },
+    {
+      "title": "Progressive Visual Prompt Learning with Contrastive Feature Re-formation",
+      "venue": "in International Journal of Computer Vision ( IJCV ), Volume 133, Issue 2, Pages 511-526, 2025.",
+      "url": "https://wanglimin.github.io/publication.html"
+    },
+    {
+      "title": "Hydra-X: Native Unified Multimodal Models with Holistic Visual Tokenizers",
+      "venue": "in Fortieth Conference on Neural Information Processing Systems ( NeurIPS ), 2026",
+      "url": "https://wanglimin.github.io/publication.html"
+    },
+    {
+      "title": "SoccerNarrate: Event-Grounded Streaming Soccer Commentary with Macro-Window Preference Alignment",
+      "venue": "in Fortieth Conference on Neural Information Processing Systems ( NeurIPS ), 2026",
+      "url": "https://wanglimin.github.io/publication.html"
+    },
+    {
+      "title": "PercepCap: Video Captioner with Structured Spatio-Temporal Perception",
+      "venue": "in Fortieth Conference on Neural Information Processing Systems ( NeurIPS ), 2026",
+      "url": "https://wanglimin.github.io/publication.html"
+    },
+    {
+      "title": "StreamOV: Streaming Omni-Video Understanding via Evidence-Guided Memory and Response Triggering",
+      "venue": "in Fortieth Conference on Neural Information Processing Systems ( NeurIPS ), 2026",
+      "url": "https://wanglimin.github.io/publication.html"
+    },
+    {
+      "title": "S2T-RLHF: Hierarchical Credit Assignment for Stable Preference-Based RLHF",
+      "venue": "in Fortieth Conference on Neural Information Processing Systems ( NeurIPS ), 2026",
+      "url": "https://wanglimin.github.io/publication.html"
+    },
+    {
+      "title": "MIMFlow: Integrating Masked Image Modeling with Normalizing Flows for End-to-End Image Generation",
+      "venue": "in European Conference on Computer Vision ( ECCV ), 2026 ( long oral presentation )",
+      "url": "https://wanglimin.github.io/publication.html"
+    },
+    {
+      "title": "UniDDT: Unifying Multimodal Understanding and Generation with Decoupled Diffusion Transformer",
+      "venue": "in European Conference on Computer Vision ( ECCV ), 2026 ( spotlight presentation )",
+      "url": "https://wanglimin.github.io/publication.html"
+    },
+    {
+      "title": "History-Aware Transformation of ReID Features for Multiple Object Tracking",
+      "venue": "in European Conference on Computer Vision ( ECCV ), 2026",
+      "url": "https://wanglimin.github.io/publication.html"
+    },
+    {
+      "title": "Video-o3: Native Interleaved Clue Seeking for Long Video Multi-Hop Reasoning",
+      "venue": "in the Forty-Third International Conference on Machine Learning ( ICML ), 2026",
+      "url": "https://wanglimin.github.io/publication.html"
+    },
+    {
+      "title": "FreeRet: MLLMs as Training-Free Retrievers",
+      "venue": "in the Forty-Third International Conference on Machine Learning ( ICML ), 2026",
+      "url": "https://wanglimin.github.io/publication.html"
+    },
+    {
+      "title": "Explainable Forensics of Manipulated Segments in Untrimmed Long Videos",
+      "venue": "in the Forty-Third International Conference on Machine Learning ( ICML ), 2026",
+      "url": "https://wanglimin.github.io/publication.html"
+    },
+    {
+      "title": "VideoRealBench: A Chain-of-Thought Realism Evaluation Benchmark for Generated Human-Centric Videos",
+      "venue": "in IEEE Conference on Computer Vision and Pattern Recognition ( CVPR ), 2026",
+      "url": "https://wanglimin.github.io/publication.html"
+    },
+    {
+      "title": "VMonarch: Efficient Video Diffusion Transformers with Structured Attention",
+      "venue": "in IEEE Conference on Computer Vision and Pattern Recognition ( CVPR ), 2026 ( highlight presentation )",
+      "url": "https://wanglimin.github.io/publication.html"
+    },
+    {
+      "title": "DDT: Decoupled Diffusion Transformer",
+      "venue": "in IEEE Conference on Computer Vision and Pattern Recognition ( CVPR ), 2026",
+      "url": "https://wanglimin.github.io/publication.html"
+    },
+    {
+      "title": "CoMo: Learning Continuous Latent Motion from Internet Videos for Scalable Robot Learning",
+      "venue": "in IEEE Conference on Computer Vision and Pattern Recognition ( CVPR ), 2026",
+      "url": "https://wanglimin.github.io/publication.html"
+    },
+    {
+      "title": "UniAVGen: Unified Audio and Video Generation with Asymmetric Cross-Modal Interactions",
+      "venue": "in IEEE Conference on Computer Vision and Pattern Recognition ( CVPR ), 2026",
+      "url": "https://wanglimin.github.io/publication.html"
+    },
+    {
+      "title": "TimeLens: Rethinking Video Temporal Grounding with Multimodal LLMs",
+      "venue": "in IEEE Conference on Computer Vision and Pattern Recognition ( CVPR ), 2026",
+      "url": "https://wanglimin.github.io/publication.html"
+    },
+    {
+      "title": "TempR1: Improving Temporal Understanding of MLLMs via Temporal-Aware Multi-Task Reinforcement Learning",
+      "venue": "in IEEE Conference on Computer Vision and Pattern Recognition ( CVPR ), 2026",
+      "url": "https://wanglimin.github.io/publication.html"
+    },
+    {
+      "title": "InternVideo-Next: Towards World-Understanding Video Models",
+      "venue": "in IEEE Conference on Computer Vision and Pattern Recognition ( CVPR ), 2026",
+      "url": "https://wanglimin.github.io/publication.html"
+    },
+    {
+      "title": "Balancing the Experts: Unlocking LoRA-MoE for GRPO via Mechanism-Aware Rewards",
+      "venue": "in The Fourteenth International Conference on Learning Representations ( ICLR ), 2026",
+      "url": "https://wanglimin.github.io/publication.html"
+    },
+    {
+      "title": "Arbitrary Generative Video Interpolation",
+      "venue": "in The Fourteenth International Conference on Learning Representations ( ICLR ), 2026",
+      "url": "https://wanglimin.github.io/publication.html"
+    },
+    {
+      "title": "CaReBench: A Fine-grained Benchmark for Video Captioning and Retrieval",
+      "venue": "in The Fourteenth International Conference on Learning Representations ( ICLR ), 2026",
+      "url": "https://wanglimin.github.io/publication.html"
+    },
+    {
+      "title": "RIVER: Real-time Video Interaction Benchmark",
+      "venue": "in The Fourteenth International Conference on Learning Representations ( ICLR ), 2026",
+      "url": "https://wanglimin.github.io/publication.html"
+    },
+    {
+      "title": "VideoChat-Flash: Hierarchical Compression for Long-Context Video Modeling",
+      "venue": "in The Fourteenth International Conference on Learning Representations ( ICLR ), 2026",
+      "url": "https://wanglimin.github.io/publication.html"
+    },
+    {
+      "title": "PixNerd: Pixel Neural Field Diffusion",
+      "venue": "in The Fourteenth International Conference on Learning Representations ( ICLR ), 2026",
+      "url": "https://wanglimin.github.io/publication.html"
+    },
+    {
+      "title": "UniFlow: A Unified Pixel Flow Tokenizer for Visual Understanding and Generation",
+      "venue": "in The Fourteenth International Conference on Learning Representations ( ICLR ), 2026",
+      "url": "https://wanglimin.github.io/publication.html"
+    },
+    {
+      "title": "ExpVid: A Benchmark for Experiment Video Understanding & Reasoning",
+      "venue": "in The Fourteenth International Conference on Learning Representations ( ICLR ), 2026",
+      "url": "https://wanglimin.github.io/publication.html"
+    },
+    {
+      "title": "StreamForest: Efficient Online Video Understanding with Persistent Event Memory",
+      "venue": "in Thirty-ninth Conference on Neural Information Processing Systems ( NeurIPS ), 2025 ( spotlight presentation )",
+      "url": "https://wanglimin.github.io/publication.html"
+    },
+    {
+      "title": "LongVPO: From Anchored Cues to Self-Reasoning for Long-Form Video Preference Optimization",
+      "venue": "in Thirty-ninth Conference on Neural Information Processing Systems ( NeurIPS ), 2025",
+      "url": "https://wanglimin.github.io/publication.html"
+    },
+    {
+      "title": "MotionRAG: Motion Retrieval-Augmented Image-to-Video Generation",
+      "venue": "in Thirty-ninth Conference on Neural Information Processing Systems ( NeurIPS ), 2025",
+      "url": "https://wanglimin.github.io/publication.html"
+    },
+    {
+      "title": "VideoChat-R1.5: Visual Test-Time Scaling to Reinforce Multimodal Reasoning by Iterative Perception",
+      "venue": "in Thirty-ninth Conference on Neural Information Processing Systems ( NeurIPS ), 2025",
+      "url": "https://wanglimin.github.io/publication.html"
+    },
+    {
+      "title": "Eagle 2.5: Boosting Long-Context Post-Training for Frontier Vision-Language Models",
+      "venue": "in Thirty-ninth Conference on Neural Information Processing Systems ( NeurIPS ), 2025",
+      "url": "https://wanglimin.github.io/publication.html"
+    },
+    {
+      "title": "MUVR: A Multi-Modal Untrimmed Video Retrieval Benchmark with Multi-Level Visual Correspondence",
+      "venue": "in Thirty-ninth Conference on Neural Information Processing Systems ( NeurIPS ), 2025",
+      "url": "https://wanglimin.github.io/publication.html"
+    },
+    {
+      "title": "VRBench: A Benchmark for Multi-Step Reasoning in Long Narrative Videos",
+      "venue": "in International Conference on Computer Vision ( ICCV ), 2025",
+      "url": "https://wanglimin.github.io/publication.html"
+    },
+    {
+      "title": "Make Your Training Flexible: Towards Deployment-Efficient Video Models",
+      "venue": "in International Conference on Computer Vision ( ICCV ), 2025",
+      "url": "https://wanglimin.github.io/publication.html"
+    },
+    {
+      "title": "Scalable Image Tokenization with Index Backpropagation Quantization",
+      "venue": "in International Conference on Computer Vision ( ICCV ), 2025",
+      "url": "https://wanglimin.github.io/publication.html"
+    },
+    {
+      "title": "p-MoD: Building Mixture-of-Depths MLLMs via Progressive Ratio Decay",
+      "venue": "in International Conference on Computer Vision ( ICCV ), 2025",
+      "url": "https://wanglimin.github.io/publication.html"
+    },
+    {
+      "title": "MobileViCLIP: An Efficient Video-Text Model for Mobile Devices",
+      "venue": "in International Conference on Computer Vision ( ICCV ), 2025",
+      "url": "https://wanglimin.github.io/publication.html"
+    },
+    {
+      "title": "Differentiable Solver Search for Fast Diffusion Sampling",
+      "venue": "in the Forty-Second International Conference on Machine Learning ( ICML ), 2025",
+      "url": "https://wanglimin.github.io/publication.html"
+    },
+    {
+      "title": "Stochastic Layer-Wise Shufﬂe for Improving Vision Mamba Training",
+      "venue": "in the Forty-Second International Conference on Machine Learning ( ICML ), 2025",
+      "url": "https://wanglimin.github.io/publication.html"
+    },
+    {
+      "title": "Tra-MoE: Learning Trajectory Prediction Model from Multiple Domains for Adaptive Policy Conditioning",
+      "venue": "in IEEE Conference on Computer Vision and Pattern Recognition ( CVPR ), 2025",
+      "url": "https://wanglimin.github.io/publication.html"
+    },
+    {
+      "title": "Contextual AD Narration with Interleaved Multimodal Sequence",
+      "venue": "in IEEE Conference on Computer Vision and Pattern Recognition ( CVPR ), 2025",
+      "url": "https://wanglimin.github.io/publication.html"
+    },
+    {
+      "title": "LeviTor: 3D Trajectory Oriented Image-to-Video Synthesis",
+      "venue": "in IEEE Conference on Computer Vision and Pattern Recognition ( CVPR ), 2025 ( highlight presentation )",
+      "url": "https://wanglimin.github.io/publication.html"
+    },
+    {
+      "title": "Online Video Understanding: OVBench and VideoChat-Online",
+      "venue": "in IEEE Conference on Computer Vision and Pattern Recognition ( CVPR ), 2025",
+      "url": "https://wanglimin.github.io/publication.html"
+    },
+    {
+      "title": "Multiple Object Tracking as ID Prediction",
+      "venue": "in IEEE Conference on Computer Vision and Pattern Recognition ( CVPR ), 2025",
+      "url": "https://wanglimin.github.io/publication.html"
+    },
+    {
+      "title": "Task Preference Optimization: Improving Multimodal Large Language Models Performance with Vision Task Alignment",
+      "venue": "in IEEE Conference on Computer Vision and Pattern Recognition ( CVPR ), 2025",
+      "url": "https://wanglimin.github.io/publication.html"
+    },
+    {
+      "title": "TimeSuite: Improving MLLMs for Long Video Understanding via Grounded Tuning",
+      "venue": "in The Thirteenth International Conference on Learning Representations ( ICLR ), 2025",
+      "url": "https://wanglimin.github.io/publication.html"
+    },
+    {
+      "title": "CG-Bench: Clue-grounded Question Answering Benchmark for Long Video Understanding",
+      "venue": "in The Thirteenth International Conference on Learning Representations ( ICLR ), 2025",
+      "url": "https://wanglimin.github.io/publication.html"
+    },
+    {
+      "title": "Modeling Fine-Grained Hand-Object Dynamics for Egocentric Video Representation Learning",
+      "venue": "in The Thirteenth International Conference on Learning Representations ( ICLR ), 2025",
+      "url": "https://wanglimin.github.io/publication.html"
+    },
+    {
+      "title": "Bootstrapping Language-Guided Navigation Learning with Self-Refining Data Flywheel",
+      "venue": "in The Thirteenth International Conference on Learning Representations ( ICLR ), 2025",
+      "url": "https://wanglimin.github.io/publication.html"
+    },
+    {
+      "title": "SPA: 3D Spatial-Awareness Enables Effective Embodied Representation",
+      "venue": "in The Thirteenth International Conference on Learning Representations ( ICLR ), 2025",
+      "url": "https://wanglimin.github.io/publication.html"
+    },
+    {
+      "title": "OmniCorpus: A Unified Multimodal Corpus of 10 Billion-Level Images Interleaved with Text",
+      "venue": "in The Thirteenth International Conference on Learning Representations ( ICLR ), 2025",
+      "url": "https://wanglimin.github.io/publication.html"
+    },
+    {
+      "title": "Transferring Foundation Models for Generalizable Robotic Manipulation ( Oral presentation )",
+      "venue": "in IEEE Winter Conference on Applications of Computer Vision ( WACV ), 2025",
+      "url": "https://wanglimin.github.io/publication.html"
+    },
+    {
+      "title": "Transferring Foundation Models for Generalizable Robotic Manipulation",
+      "venue": "IEEE Winter Conference on Applications of Computer Vision 2025",
+      "url": "https://doi.org/10.1109/wacv61041.2025.00201"
+    },
+    {
+      "title": "Vinci: A Real-time Smart Assistant Based on Egocentric Vision-language Model for Portable Devices",
+      "venue": "Proceedings of the ACM on Interactive Mobile Wearable and Ubiquitous Technologies 2025",
+      "url": "https://doi.org/10.1145/3749513"
+    },
+    {
+      "title": "LvBench: A Benchmark for Long-form Video Understanding with Versatile Multi-modal Question Answering",
+      "venue": "International Journal of Computer Vision 2025",
+      "url": "https://doi.org/10.1007/s11263-025-02555-8"
+    },
+    {
+      "title": "Task Preference Optimization: Improving Multimodal Large Language Models with Vision Task Alignment",
+      "venue": "IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings 2025",
+      "url": "https://doi.org/10.1109/cvpr52734.2025.02781"
+    },
+    {
+      "title": "VideoCap-R1: Enhancing multimodal large language models for detailed video captioning via structured thinking",
+      "venue": "Computer Vision and Image Understanding 2026",
+      "url": "https://doi.org/10.1016/j.cviu.2026.104905"
+    },
+    {
+      "title": "RIVER: A Real-Time Interaction Benchmark for Video LLMs",
+      "venue": "International Conference on Learning Representations 2026",
+      "url": "https://doi.org/10.48550/arxiv.2603.03985"
+    },
+    {
+      "title": "Efficient Test-Time Prompt Tuning for Vision-Language Models",
+      "venue": "International Journal of Computer Vision 2026",
+      "url": "https://doi.org/10.1007/s11263-026-03019-3"
+    },
+    {
+      "title": "The Second Visual Object Tracking Segmentation VOTS2024 Challenge Results",
+      "venue": "Lecture notes in computer science 2025",
+      "url": "https://doi.org/10.1007/978-3-031-91767-7_24"
+    },
+    {
+      "title": "VideoChat-A1: Thinking with Long Videos by Chain-of-Shot Reasoning",
+      "venue": "Proceedings of the AAAI Conference on Artificial Intelligence 2026",
+      "url": "https://doi.org/10.1609/aaai.v40i13.38018"
+    },
+    {
+      "title": "VideoTG-R1: Boosting Video Temporal Grounding via Curriculum Reinforcement Learning on Reflected Boundary Annotations",
+      "venue": "International Conference on Multimedia Retrieval 2026",
+      "url": "https://doi.org/10.1145/3805622.3810709"
+    },
+    {
+      "title": "Weakly Supervised Temporal Sentence Grounding via Positive Sample Mining",
+      "venue": "IEEE Transactions on Circuits and Systems for Video Technology 2025",
+      "url": "https://doi.org/10.1109/tcsvt.2025.3562249"
+    },
+    {
+      "title": "Flowing Backwards: Improving Normalizing Flows via Reverse Representation Alignment",
+      "venue": "Proceedings of the AAAI Conference on Artificial Intelligence 2026",
+      "url": "https://doi.org/10.1609/aaai.v40i4.37300"
+    },
+    {
+      "title": "Evolaris: A Roadmap to Self-evolving Software Intelligence Management",
+      "venue": "Lecture notes in computer science 2025",
+      "url": "https://doi.org/10.1007/978-3-032-00828-2_32"
+    },
+    {
+      "title": "Aligning video regions with action descriptions for open-vocabulary spatio-temporal action detection",
+      "venue": "Computer Vision and Image Understanding 2026",
+      "url": "https://doi.org/10.1016/j.cviu.2026.104825"
+    },
+    {
+      "title": "Towards Robust Temporal Action Detection: Benchmark and A Strong Baseline",
+      "venue": "International Journal of Computer Vision 2026",
+      "url": "https://doi.org/10.1007/s11263-026-02956-3"
+    },
+    {
+      "title": "TARP: Text-Augmented Re-centered Projection for few-shot CLIP adaptation",
+      "venue": "Computer Vision and Image Understanding 2026",
+      "url": "https://doi.org/10.1016/j.cviu.2026.104973"
+    },
+    {
+      "title": "E$$^2$$MA-VFI: Enhancing Video Frame Interpolation with Inter-Frame Attention",
+      "venue": "International Journal of Computer Vision 2026",
+      "url": "https://doi.org/10.1007/s11263-026-03101-w"
+    }
+  ]
+}

@@ -2,27 +2,39 @@
   "cvpr/2025": {
     "accepted": 2878,
     "submitted": 13008,
-    "scope": "CVPR 2025 主会有效投稿，按组委会手册的录取决定统计",
-    "verified_at": "2026-11-18",
+    "scope": "CVPR 2025 主会录取决定按组委会手册统计。CVF 公开论文集和官方日程各列出 2,871 篇",
+    "verified_at": "2026-11-27",
     "sources": [
       {
         "label": "组委会主会手册，第 3 页",
         "url": "https://media.eventhosts.cc/Conferences/CVPR2025/CVPR_main_conf_2025.pdf#page=3"
+      },
+      {
+        "label": "CVF 主会公开论文集",
+        "url": "https://openaccess.thecvf.com/CVPR2025?day=all"
+      },
+      {
+        "label": "官方主会日程",
+        "url": "https://cvpr.thecvf.com/Conferences/2025/AcceptedPapers"
       }
     ]
   },
   "cvpr/2026": {
-    "accepted": 4072,
+    "accepted": 4089,
     "submitted": 16092,
-    "scope": "CVPR 2026 主会有效投稿，按程序主席手册的录取统计",
-    "verified_at": "2026-11-18",
+    "scope": "CVPR 2026 程序主席报告评审录取 4,089 篇，同页另列 4,072 篇获邀展示海报。本地 4,068 篇包括 CVF 公开论文集的 4,042 篇和另 26 篇官方日程记录",
+    "verified_at": "2026-11-27",
     "sources": [
       {
-        "label": "组委会主会手册：4,072 篇录取",
-        "url": "https://media.eventhosts.cc/Conferences/CVPR2026/CVPR_main_conf_2026_15.pdf"
+        "label": "主会手册第 3 页：评审录取及海报邀请篇数",
+        "url": "https://media.eventhosts.cc/Conferences/CVPR2026/CVPR_main_conf_2026_15.pdf#page=3"
       },
       {
-        "label": "闭幕通稿另报 4,089 项获准展示，主页使用主会手册口径",
+        "label": "CVF 主会公开论文集",
+        "url": "https://openaccess.thecvf.com/CVPR2026?day=all"
+      },
+      {
+        "label": "闭幕通稿：16,092 篇投稿、4,089 项获准展示",
         "url": "https://cvpr.thecvf.com/Conferences/2026/News/Closing"
       }
     ]
@@ -30,8 +42,9 @@
   "neurips/2025": {
     "accepted": 5290,
     "submitted": 21575,
+    "excluded_program_types": ["Datasets and Benchmarks Track", "Position Paper Track", "Creative AI Track"],
     "scope": "NeurIPS 2025 主赛道有效投稿，不含其他赛道",
-    "verified_at": "2026-11-18",
+    "verified_at": "2026-11-26",
     "sources": [
       {
         "label": "程序主席审稿回顾",
@@ -46,8 +59,10 @@
   "neurips/2026": {
     "accepted": 7900,
     "submitted": 30709,
-    "scope": "NeurIPS 2026 主赛道提交 PDF 的有效投稿，使用程序委员会通知口径",
-    "verified_at": "2026-11-18",
+    "participant_reported_submissions": true,
+    "excluded_program_types": ["Evaluations and Datasets Track", "Position Paper Track", "Creative AI Track"],
+    "scope": "首页采用主赛道录取与有效投稿数，来源为 RIKEN 与 UNSW 公告。11 月 29 日核对的官方结构化日程按论坛编号去重后列出 7,894 篇主赛道论文，另有 2 篇从官方单篇海报页核实。评估与数据集赛道据参会机构及论文作者公告录取 971 篇、有效投稿 3,757 篇，本地已有 970 条日程记录，另保留 2 条历史记录，当前状态待核实。两位不同论文的作者均报告立场论文赛道录取率为 22.9%。本地收录该赛道 137 条日程记录，最终录取数与总投稿数仍待核实",
+    "verified_at": "2026-11-28",
     "sources": [
       {
         "label": "RIKEN AIP 录取公告",
@@ -56,14 +71,44 @@
       {
         "label": "UNSW 录取公告",
         "url": "https://www.unsw.edu.au/news/2026/11/cse-researchers-present-46-papers-at-neurips-2026"
+      },
+      {
+        "label": "NeurIPS 官方口头报告与海报日程数据",
+        "url": "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json"
+      },
+      {
+        "label": "Fed-AGA 官方海报页 · S1108",
+        "url": "https://neurips.cc/virtual/2026/poster/155141"
+      },
+      {
+        "label": "RAM-Net 官方海报页 · S4225",
+        "url": "https://neurips.cc/virtual/2026/poster/152777"
+      },
+      {
+        "label": "香港中文大学（深圳）公布的评估与数据集赛道统计",
+        "url": "https://sds.cuhk.edu.cn/article/2480"
+      },
+      {
+        "label": "评估与数据集赛道论文作者公布的录取与投稿数",
+        "url": "https://www.linkedin.com/posts/por-lip-yee-4690b611_neurips2026-artificialintelligence-machinelearning-activity-7509088753362190336-haqc"
+      },
+      {
+        "label": "立场论文赛道作者 Yuheng Bu 报告的录取率",
+        "url": "https://buyuheng.github.io/"
+      },
+      {
+        "label": "立场论文赛道作者 Shiqiang Wang 报告的录取率",
+        "url": "https://shiqiang.wang/"
       }
     ]
   },
   "icml/2025": {
+    "excluded_program_types": ["Position Paper", "Position Paper Track"],
     "accepted": 3260,
     "submitted": 12107,
-    "scope": "ICML 2025 主会投稿，不含 Position Papers 和 Workshops",
-    "verified_at": "2026-11-17",
+    "participant_reported_submissions": true,
+    "scope": "ICML 2025 主会录取数来自官方 Fact Sheet，投稿数来自 RIKEN 公告，统计范围为主会常规论文。本地另外收录立场论文、选择公开的拒稿和受邀期刊展示",
+    "verified_at": "2026-11-27",
     "sources": [
       {
         "label": "ICML 官方 Fact Sheet：主会录取 3,260 篇，录取率约 27%",
@@ -73,14 +118,13 @@
         "label": "RIKEN AIP 公告：3,260 篇录取 / 12,107 篇投稿",
         "url": "https://aip.riken.jp/news/icml2025/?lang=en"
       }
-    ],
-    "local_snapshot_note": "2026-11-16 镜像共 3,431 条记录，其中 3,269 条为录取状态、162 条为拒稿状态；不是全部投稿，录取状态数量也与会议公布的主会录取数不同。不得以该列表长度计算官方录取率。"
+    ]
   },
   "icml/2026": {
     "accepted": 6552,
     "submitted": 24661,
-    "scope": "ICML 2026 主会，采用开幕式公布的投稿及录取数字，含被撤回和桌拒的投稿",
-    "verified_at": "2026-11-18",
+    "scope": "ICML 2026 官方 Fact Sheet 和开幕报告公布主会总投稿 24,661 篇，含 4,257 篇撤稿、939 篇桌拒，最终录取 6,552 篇。PMLR 第 306 卷也收录 6,552 篇，目录包括立场论文。本地另保留 2 篇只见于官方海报日程的论文",
+    "verified_at": "2026-11-28",
     "sources": [
       {
         "label": "官方 Fact Sheet",
@@ -93,6 +137,14 @@
       {
         "label": "UCL 公告转述较早的评审阶段数据，口径与开幕统计不同",
         "url": "https://www.ucl.ac.uk/engineering/news/papers-accepted-icml-2026"
+      },
+      {
+        "label": "正式论文集 PMLR 306（含 Position Paper Track）",
+        "url": "https://proceedings.mlr.press/v306/"
+      },
+      {
+        "label": "ICML 官方展示日程",
+        "url": "https://icml.cc/Downloads/2026"
       }
     ]
   },
@@ -126,10 +178,14 @@
   },
   "siggraph/2025": {
     "accepted": 306,
-    "submitted": null,
-    "scope": "SIGGRAPH 2025 Technical Papers 两轨有条件录取，按名单唯一论文编号计数",
-    "verified_at": "2026-11-18",
+    "submitted": 972,
+    "scope": "SIGGRAPH 2025 Technical Papers 两轨合计投稿 972 篇、录取 306 篇，采用技术论文主席在闭幕后公布的数字",
+    "verified_at": "2026-11-26",
     "sources": [
+      {
+        "label": "技术论文主席 Hao Zhang 会后统计（2025 年 8 月 15 日）",
+        "url": "https://www.cs.sfu.ca/~haoz/"
+      },
       {
         "label": "官方有条件录取名单",
         "url": "https://s2025.siggraph.org/wp-content/uploads/2025/03/SIGGRAPH-2025-TECHNICAL-PAPERS-CONDITIONALLY-ACCEPTED-PAPERS.pdf"
@@ -142,10 +198,22 @@
   },
   "siggraph/2026": {
     "accepted": 327,
-    "submitted": null,
-    "scope": "SIGGRAPH 2026 Technical Papers 两轨有条件录取，按名单唯一论文编号计数",
-    "verified_at": "2026-11-18",
+    "submitted": 1177,
+    "scope": "SIGGRAPH 2026 Technical Papers 共收到 1,177 篇完整投稿，其中 216 篇只投期刊轨、961 篇同时接受两轨评审。录取的 327 篇中，132 篇发表于 TOG，195 篇发表于会议论文集",
+    "verified_at": "2026-11-26",
     "sources": [
+      {
+        "label": "技术论文主席 Mirela Ben-Chen 在 TOG 45(4) 发表的编者按",
+        "url": "https://doi.org/10.1145/3815597"
+      },
+      {
+        "label": "ACM 会议论文集",
+        "url": "https://doi.org/10.1145/3799902"
+      },
+      {
+        "label": "ACM Transactions on Graphics 45(4)",
+        "url": "https://dl.acm.org/toc/tog/2026/45/4"
+      },
       {
         "label": "官方有条件录取名单",
         "url": "https://s2026.siggraph.org/wp-content/uploads/2026/03/SIGGRAPH-2026-TECHNICAL-PAPERS-CONDITIONALLY-ACCEPTED-PAPERS.pdf"
@@ -159,28 +227,40 @@
   "iccv/2025": {
     "accepted": 2701,
     "submitted": 11239,
-    "scope": "ICCV 2025 主会有效投稿，按程序主席手册统计",
-    "verified_at": "2026-11-18",
+    "scope": "ICCV 2025 主会按程序主席手册统计。CVF 论文集收录 2,701 篇，另有 1 条未核实的镜像记录单列",
+    "verified_at": "2026-11-27",
     "sources": [
       {
         "label": "组委会主会手册，第 3 页",
         "url": "https://media.eventhosts.cc/Conferences/ICCV2025/iccv25_main_program.pdf#page=3"
+      },
+      {
+        "label": "CVF 主会公开论文集",
+        "url": "https://openaccess.thecvf.com/ICCV2025?day=all"
       }
     ]
   },
   "eccv/2026": {
     "accepted": 2834,
     "submitted": 10473,
-    "scope": "ECCV 2026 主会，录取数按官方名单中的唯一论文链接计数",
-    "verified_at": "2026-11-18",
+    "scope": "ECCV 2026 正式论文集公布主会从 10,473 篇投稿中录取 2,834 篇，与官方录取名单一致。已核对 Springer 78 卷正式论文集，本地另收录 1 篇仅见于论文集的论文",
+    "verified_at": "2026-11-27",
     "sources": [
       {
         "label": "ECVA 官方录取名单",
         "url": "https://eccv.ecva.net/Conferences/2026/AcceptedPapers"
       },
       {
+        "label": "Springer 正式论文集：录取数与总投稿数",
+        "url": "https://link.springer.com/book/10.1007/978-3-032-37383-0"
+      },
+      {
         "label": "参与组织会议的 KTH：10,473 篇投稿",
         "url": "https://www.kth.se/en/eecs/nyheter/kth-played-a-key-role-in-bringing-eccv-back-to-sweden-after-32-years-1.1496376"
+      },
+      {
+        "label": "ECCV 官方公布的 Springer 78 卷论文集",
+        "url": "https://eccv.ecva.net/Conferences/2026"
       }
     ]
   },
@@ -203,8 +283,9 @@
   "aaai/2026": {
     "accepted": 4167,
     "submitted": 23680,
-    "scope": "AAAI 2026 主技术赛道有效投稿",
-    "verified_at": "2026-11-18",
+    "participant_reported_submissions": true,
+    "scope": "AAAI 2026 主技术赛道的有效投稿数和录取数来自参会机构公告。程序主席开幕报告另列摘要注册 30,948 篇",
+    "verified_at": "2026-11-27",
     "sources": [
       {
         "label": "北京航空航天大学参会实验室公告",
@@ -215,17 +296,29 @@
         "url": "https://iml.dfki.de/news/two-iml-contributions-to-aaai-2026/"
       },
       {
+        "label": "AAAI 程序主席开幕报告：摘要注册数与主赛道录取率",
+        "url": "https://aaai.org/wp-content/uploads/2026/01/AAAI-26-Opening-Ceremony.pdf"
+      },
+      {
         "label": "AAAI 审稿进度说明区分初始投稿与合规送审",
         "url": "https://aaai.org/conference/aaai/aaai-26/review-process-update/"
       }
     ]
   },
   "ijcai/2025": {
-    "accepted": 1021,
-    "submitted": null,
-    "scope": "IJCAI 2025 官方主赛道公开录取名单，合并蒙特利尔和广州后按唯一论文编号统计",
-    "verified_at": "2026-11-18",
+    "accepted": 1023,
+    "submitted": 5806,
+    "scope": "IJCAI 2025 程序主席开幕式报告的主赛道入选论文与全文投稿。蒙特利尔和广州公开名单合计 1,021 篇，正式论文集收录主赛道 1,014 篇。",
+    "verified_at": "2026-11-27",
     "sources": [
+      {
+        "label": "程序主席开幕式报告「Papers」原始幻灯片",
+        "url": "https://slideslive-slides.b-cdn.net/39045207/slides/original/pSh9ynrJht7Yfyjd.png?class=432"
+      },
+      {
+        "label": "IJCAI 官方开幕式录像",
+        "url": "https://2025.ijcai.org/video-recording/?id=1"
+      },
       {
         "label": "蒙特利尔主赛道官方录取名单：265 篇",
         "url": "https://2025.ijcai.org/montreal-main-track-accepted-papers/"
@@ -233,58 +326,114 @@
       {
         "label": "广州主赛道官方录取名单：756 篇",
         "url": "https://2025.ijcai.org/guangzhou-main-track-accepted-papers/"
+      },
+      {
+        "label": "IJCAI 2025 正式论文集",
+        "url": "https://ijcai.org/proceedings/2025/"
       }
     ]
   },
   "ijcai/2026": {
-    "accepted": 694,
-    "submitted": null,
-    "scope": "IJCAI–ECAI 2026 官方主赛道最终公开录取名单",
-    "verified_at": "2026-11-18",
+    "accepted": 713,
+    "submitted": 5233,
+    "submitted_label": "有效投稿",
+    "scope": "IJCAI–ECAI 2026 主赛道开幕式公布的录取统计。公开名单和正式论文集各列出主赛道 694 篇。大会新闻稿另公布跨赛道录取 858 篇、全文投稿 6,342 篇。",
+    "verified_at": "2026-11-27",
     "sources": [
+      {
+        "label": "主赛道论文作者 Zhong Chen 公开出版记录",
+        "url": "https://pursuerchen.github.io/"
+      },
+      {
+        "label": "大会开幕式录像",
+        "url": "https://2026.ijcai.org/video-recording/?id=1"
+      },
       {
         "label": "IJCAI–ECAI 官方录取名单：主赛道 694 篇",
         "url": "https://2026.ijcai.org/accepted-papers/?ijtrack=main-track"
+      },
+      {
+        "label": "IJCAI 2026 正式论文集",
+        "url": "https://ijcai.org/proceedings/2026/"
+      },
+      {
+        "label": "大会新闻稿的跨赛道统计",
+        "url": "https://2026.ijcai.org/press/"
       }
     ]
   },
   "acmmm/2025": {
     "accepted": 1250,
     "submitted": 5330,
-    "scope": "ACM MM 2025 主赛道收到的投稿，使用参会单位公布的主赛道统计",
-    "verified_at": "2026-11-18",
+    "submitted_label": "送审",
+    "scope": "ACM MM 2025 主赛道进入评审的投稿，按 ACM Multimedia 官方历史统计",
+    "verified_at": "2026-11-27",
     "sources": [
       {
-        "label": "山东大学参会报告",
-        "url": "https://view.sdu.edu.cn/info/1021/207528.htm"
-      },
+        "label": "ACM Multimedia 官方历年主赛道统计",
+        "url": "https://acmmm.org/"
+      }
+    ]
+  },
+  "acmmm/2026": {
+    "accepted": 1703,
+    "submitted": 7103,
+    "submitted_label": "送审",
+    "scope": "ACM MM 2026 主赛道进入评审的投稿，按 ACM Multimedia 官方历史统计",
+    "verified_at": "2026-11-27",
+    "sources": [
       {
-        "label": "中国石油大学参会报告另有有效投稿口径，未混用",
-        "url": "https://auto.upc.edu.cn/2025/1107/c22126a475913/pagem.htm"
+        "label": "ACM Multimedia 官方历年主赛道统计",
+        "url": "https://acmmm.org/"
       }
     ]
   },
   "wacv/2025": {
     "accepted": 930,
     "submitted": 2458,
-    "scope": "WACV 2025 主会两轮合计，按组委会手册统计",
-    "verified_at": "2026-11-18",
+    "scope": "WACV 2025 主会两轮录取决定按组委会手册统计。CVF 公开论文集收录 929 篇",
+    "verified_at": "2026-11-27",
     "sources": [
       {
         "label": "官方议程手册",
         "url": "https://wacv2025.thecvf.com/wp-content/uploads/2025/02/WACV-2025-Program.pdf"
+      },
+      {
+        "label": "CVF 主会公开论文集",
+        "url": "https://openaccess.thecvf.com/WACV2025?day=all"
       }
     ]
   },
   "wacv/2026": {
     "accepted": 832,
     "submitted": 2550,
-    "scope": "WACV 2026 主会两轮合计，按组委会手册统计",
-    "verified_at": "2026-11-18",
+    "scope": "WACV 2026 主会两轮录取决定按组委会手册统计。CVF 公开论文集收录 831 篇",
+    "verified_at": "2026-11-27",
     "sources": [
       {
         "label": "官方议程手册",
         "url": "https://media.eventhosts.cc/Conferences/WACV2026/wacv_2026_program_v18_Digital.pdf"
+      },
+      {
+        "label": "CVF 主会公开论文集",
+        "url": "https://openaccess.thecvf.com/WACV2026?day=all"
+      }
+    ]
+  },
+  "wacv/2027": {
+    "accepted": null,
+    "submitted": null,
+    "acceptance_list_count": 1069,
+    "scope": "11 月 29 日的官方主会录取名单和虚拟会场均列出 1,069 篇。本地另保留曾列于名单的 6 条记录，其当前录取状态与展示场次待核实。",
+    "verified_at": "2026-11-29",
+    "sources": [
+      {
+        "label": "WACV 2027 官方主会录取名单",
+        "url": "https://wacv.thecvf.com/Conferences/2027/AcceptedPapers"
+      },
+      {
+        "label": "官方虚拟会场论文目录",
+        "url": "https://wacv.thecvf.com/static/virtual/data/wacv-2027-orals-posters.json"
       }
     ]
   },
@@ -303,52 +452,202 @@
   "bmvc/2026": {
     "accepted": 406,
     "submitted": 1448,
-    "scope": "BMVC 2026 主会，采用官方录取页明示的总数",
-    "verified_at": "2026-11-18",
+    "scope": "BMVC 2026 主会官方公布 406 篇录取、1,448 篇投稿。逐篇公开录取名单与论文集均列出相同的 405 个论文编号",
+    "verified_at": "2026-11-27",
     "sources": [
       {
         "label": "BMVA 官方录取名单与统计",
         "url": "https://bmvc2026.bmva.org/programme/accepted_papers/"
+      },
+      {
+        "label": "BMVA 正式论文集",
+        "url": "https://bmvc2026.bmva.org/proceedings/"
       }
     ]
   },
   "accv/2026": {
-    "accepted": 373,
+    "accepted": 378,
     "submitted": null,
-    "scope": "ACCV 2026 主会，按暂定官方日程中的唯一论文编号计数，口头报告与海报不重复计入",
-    "verified_at": "2026-11-18",
+    "scope": "ACCV 2026 主会官方录取名单列出 378 个唯一论文编号，其中 373 篇与暂定日程对应，另 5 篇的展示场次待核实。会议方预计 CVF 开放论文集于 12 月 14–18 日会期前后公开",
+    "verified_at": "2026-11-29",
     "sources": [
       {
-        "label": "官方主会议程及完整录取名单",
+        "label": "官方主会录取名单",
+        "url": "https://accv2026.org/accepted-papers/"
+      },
+      {
+        "label": "官方主会议程",
         "url": "https://accv2026.org/conference-program/"
+      },
+      {
+        "label": "官方论文集发布说明",
+        "url": "https://accv2026.org/submissions/author-guidelines/"
+      }
+    ]
+  },
+  "icip/2025": {
+    "accepted": 412,
+    "submitted": 1040,
+    "scope": "ICIP 2025 普通论文赛道（Regular Papers）。数字来自 IEEE 论文集前言的公开核对记录，并与论文作者的公开履历交叉核对。开幕式页面另报告投稿超过 1,100 篇。5 月公开名单含其他赛道、期刊展示和一条占位记录",
+    "verified_at": "2026-11-27",
+    "sources": [
+      {
+        "label": "IEEE 论文集前言（第 2 页）",
+        "url": "https://doi.org/10.1109/ICIP55913.2025.11084753"
+      },
+      {
+        "label": "论文集前言的公开核对记录（普通论文赛道）",
+        "url": "https://github.com/ccfddl/ccf-deadlines/pull/2542"
+      },
+      {
+        "label": "加州大学默塞德分校论文作者公开履历",
+        "url": "https://faculty.ucmerced.edu/mcarreira-perpinan/cv.pdf"
+      },
+      {
+        "label": "IEEE Signal Processing Society 开幕式记录",
+        "url": "https://rc.signalprocessingsociety.org/conferences/icip-2025/sps_con_ici_open_091525"
+      },
+      {
+        "label": "ICIP 2025 官方录取表",
+        "url": "https://cmsworkshops.com/ICIP2025/papers/accepted_papers.php"
+      }
+    ]
+  },
+  "icip/2026": {
+    "accepted": null,
+    "submitted": null,
+    "acceptance_list_count": 649,
+    "scope": "公开名单涵盖已提交终稿并移交版权的常规及特别场次论文。IEEE 在 Crossref 登记的论文已逐 DOI 核对，均有站内摘要。整体录取数待核实",
+    "verified_at": "2026-11-29",
+    "sources": [
+      {
+        "label": "IEEE ICIP 录取名单发布公告及统计口径",
+        "url": "https://2026.ieeeicip.org/2026/06/08/accepted-regular-and-special-session-papers-announced-ieee-icip-2026/"
+      },
+      {
+        "label": "IEEE ICIP 官方常规及特别场次论文录取名单",
+        "url": "https://2026.ieeeicip.org/list-of-accepted-regular-and-special-session-papers/"
+      },
+      {
+        "label": "IEEE ICIP 官方逐日日程",
+        "url": "https://2026.ieeeicip.org/ieee-icip-2026-daily-program/"
+      },
+      {
+        "label": "IEEE 在 Crossref 登记的 ICIP 2026 论文集",
+        "url": "https://api.crossref.org/works?filter=prefix%3A10.1109%2Ccontainer-title%3A2026+IEEE+International+Conference+on+Image+Processing+%28ICIP%29%2Ctype%3Aproceedings-article&rows=1000&select=DOI%2Ctitle%2Ccontainer-title"
+      }
+    ]
+  },
+  "icassp/2025": {
+    "accepted": 3145,
+    "submitted": 6947,
+    "participant_reported_submissions": true,
+    "scope": "ICASSP 2025 海得拉巴大会的投稿与录取数，两家参会发文团队的会后报告数字一致。论文库另按 IEEE 出版 DOI 收录 3,306 篇文章，暂无法逐篇对应到会后报告的录取统计。",
+    "verified_at": "2026-11-27",
+    "sources": [
+      {
+        "label": "富士通研究所论文作者参会报告",
+        "url": "https://blog.fltech.dev/entry/2025/05/13/icassp2025-blog-post-ja"
+      },
+      {
+        "label": "AI Shift 论文作者参会报告",
+        "url": "https://www.ai-shift.co.jp/techblog/5728"
+      },
+      {
+        "label": "IEEE ICASSP 2025 论文集",
+        "url": "https://ieeexplore.ieee.org/xpl/conhome/10887540/proceeding"
       }
     ]
   },
   "icassp/2026": {
-    "accepted": 4589,
+    "accepted": 4750,
     "submitted": null,
-    "scope": "ICASSP 2026 投稿系统公开录取名单，按唯一论文编号计数",
-    "verified_at": "2026-11-18",
+    "acceptance_list_count": 4589,
+    "approximate_counts": {
+      "accepted": 4800,
+      "submitted": 11200
+    },
+    "submitted_label": "常规投稿",
+    "scope": "大会当地会务承办方报告委员会录取 4,750 篇。IEEE SPS 采访组委会时给出的数值为录取约 4,800 篇、常规投稿近 11,200 篇。公开录取名单另列 4,589 个唯一编号，含已发表期刊论文的会议展示。",
+    "verified_at": "2026-11-28",
     "sources": [
+      {
+        "label": "当地会务承办方 Grupo RiC 的会后报告",
+        "url": "https://www.youtube.com/watch?v=K2qfb_JVn7w"
+      },
       {
         "label": "大会投稿系统公开录取名单",
         "url": "https://cmsworkshops.com/ICASSP2026/papers/accepted_papers.php"
       },
       {
-        "label": "IEEE SPS 组委会访谈给出约 11,200 篇常规投稿，未公布精确分母",
+        "label": "官方日程中的期刊论文展示示例",
+        "url": "https://www.cmsworkshops.com/ICASSP2026/view_paper.php?PaperNum=18898&bare=1"
+      },
+      {
+        "label": "对应的 IEEE 期刊出版记录",
+        "url": "https://ieeexplore.ieee.org/abstract/document/11217411"
+      },
+      {
+        "label": "IEEE SPS 组委会访谈公布录取与常规投稿约数",
         "url": "https://signalprocessingsociety.org/index.php/our-story/news-updates/2026/06/meet-icassp-2026-organizers-ana-isabel-perez-neira-and-xavier-mestre"
       }
     ]
   },
-  "icip/2025": {
-    "accepted": 492,
+  "aim/2025": {
+    "accepted": null,
     "submitted": null,
-    "scope": "ICIP 2025，按会议投稿系统公开录取名单的论文编号计数",
-    "verified_at": "2026-11-18",
+    "proceedings_count": 23,
+    "scope": "CVF 正式论文集收录 23 篇，另有 4 条联合挑战报告仅见于官方日程。ICCV 工作坊手册另报告 32 篇论文，未说明这一数字是否为最终录取数",
+    "verified_at": "2026-11-28",
     "sources": [
       {
-        "label": "会议投稿系统公开录取名单",
-        "url": "https://cmsworkshops.com/ICIP2025/papers/accepted_papers.php"
+        "label": "CVF 正式论文集",
+        "url": "https://openaccess.thecvf.com/ICCV2025_workshops/AIM"
+      },
+      {
+        "label": "ICCV 2025 工作坊官方手册",
+        "url": "https://media.eventhosts.cc/Conferences/ICCV2025/iccv25_workshops_tutorials.pdf"
+      },
+      {
+        "label": "AIM 官方日程",
+        "url": "https://www.cvlai.net/aim/2025/"
+      }
+    ]
+  },
+  "ntire/2026": {
+    "accepted": null,
+    "submitted": null,
+    "proceedings_count": 106,
+    "scope": "CVF 正式论文集收录 106 篇。本地还收录官方日程中的 7 条仅有海报展示信息的记录。工作坊最终录取数仍待核实",
+    "verified_at": "2026-11-28",
+    "sources": [
+      {
+        "label": "CVF 正式论文集",
+        "url": "https://openaccess.thecvf.com/CVPR2026_workshops/NTIRE"
+      },
+      {
+        "label": "NTIRE 官方日程",
+        "url": "https://www.cvlai.net/ntire/2026/"
+      }
+    ]
+  },
+  "ntire/2025": {
+    "accepted": 69,
+    "submitted": null,
+    "scope": "CVPR 2025 Workshop 手册公布 NTIRE 录取 69 篇。CVF 公开论文集收录 68 篇，本地另收录 1 条仅见官方海报日程的记录",
+    "verified_at": "2026-11-27",
+    "sources": [
+      {
+        "label": "CVPR 2025 Workshop 官方手册，第 16 页",
+        "url": "https://media.eventhosts.cc/Conferences/CVPR2025/CVPR_Workshops_Tutorials_2025.pdf#page=16"
+      },
+      {
+        "label": "CVF 正式论文集",
+        "url": "https://openaccess.thecvf.com/CVPR2025_workshops/NTIRE"
+      },
+      {
+        "label": "NTIRE 官方日程",
+        "url": "https://cvlai.net/ntire/2025/#schedule"
       }
     ]
   }

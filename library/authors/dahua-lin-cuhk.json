@@ -1,0 +1,577 @@
+{
+  "retrieved_at": "2026-11-29T06:41:32.888615+00:00",
+  "sources": [
+    {
+      "url": "https://research.cuhk.edu.hk/en/persons/dahua-lin/",
+      "retrieved_at": "2026-11-29T06:41:32.888615+00:00",
+      "sha256": "c76401f275686e55682f73cfab4cbd583acc3b35ef68b28707e3bd62bd32f528"
+    },
+    {
+      "url": "https://openaccess.thecvf.com/CVPR2025?day=all",
+      "retrieved_at": "2026-11-29T06:41:32.888615+00:00",
+      "sha256": "2f08dc191b870530993ba6a5a79e8c8ae812f158b6a30b21a96f3b190af96bfa"
+    },
+    {
+      "url": "https://openaccess.thecvf.com/CVPR2026?day=all",
+      "retrieved_at": "2026-11-29T06:41:32.888615+00:00",
+      "sha256": "8af49e25ae802a5150596890723adbca037730365503682aa4cb1b3735ab6c74"
+    },
+    {
+      "url": "https://openaccess.thecvf.com/ICCV2025?day=all",
+      "retrieved_at": "2026-11-29T06:41:32.888615+00:00",
+      "sha256": "e684fe760c417a35c2f1e9a5acb3015a192fce10e566086e2d4bf7f78cbb97fe"
+    },
+    {
+      "url": "https://api.openalex.org/works?filter=author.orcid:0000-0002-8865-7896,from_publication_date:2025-01-01&select=id,title,doi,primary_location,publication_year,type,authorships&per_page=100",
+      "retrieved_at": "2026-11-29T06:41:32.888615+00:00",
+      "sha256": "14f6ad9003f731fcf4a54a5bc8731479c710065b1c3bbcd30ca47b166cab547b"
+    },
+    {
+      "url": "https://api.openalex.org/works?filter=author.orcid%3A0000-0002-8865-7896%2Cfrom_publication_date%3A2025-01-01&select=id%2Ctitle%2Cdoi%2Cprimary_location%2Cpublication_year%2Ctype%2Cauthorships&per_page=100&page=2",
+      "retrieved_at": "2026-11-29T06:41:32.888615+00:00",
+      "sha256": "555b77211e13dbd81462de9843fbb87582d5c52f1c4d332a4128e0a82e426b19"
+    },
+    {
+      "url": "https://api.crossref.org/works?filter=orcid:0000-0002-8865-7896,from-pub-date:2025-01-01&rows=200",
+      "retrieved_at": "2026-11-29T06:41:32.888615+00:00",
+      "sha256": "1dcc01e8be98fb386e7760464458a805e13eb25e1504a05704bd8cfc8e7ed95b"
+    }
+  ],
+  "publications": [
+    {
+      "title": "Beyond Fixed: Training-Free Variable-Length Denoising for Diffusion Large Language Models",
+      "venue": "The Fourteenth International Conference on Learning Representations (ICLR 2026). · Apr 2026",
+      "url": "https://research.cuhk.edu.hk/en/publications/beyond-fixed-training-free-variable-length-denoising-for-diffusio/"
+    },
+    {
+      "title": "Creation-Mmbench: Assessing Context-Aware Creative Intelligence in Mllms",
+      "venue": "2025 IEEE/CVF International Conference on Computer Vision (ICCV). · 29 Apr 2026",
+      "url": "https://research.cuhk.edu.hk/en/publications/creation-mmbench-assessing-context-aware-creative-intelligence-in/"
+    },
+    {
+      "title": "GenDoP: Auto-regressive Camera Trajectory Generation as a Director of Photography",
+      "venue": "Proceedings - 2025 IEEE/CVF International Conference on Computer Vision, ICCV 2025. · Apr 2026",
+      "url": "https://research.cuhk.edu.hk/en/publications/gendop-auto-regressive-camera-trajectory-generation-as-a-director/"
+    },
+    {
+      "title": "MMSI-Bench: A Benchmark for Multi-Image Spatial Intelligence",
+      "venue": "International Conference on Learning Representations 2026 (ICLR 2026). · Jun 2026",
+      "url": "https://research.cuhk.edu.hk/en/publications/mmsi-bench-a-benchmark-for-multi-image-spatial-intelligence/"
+    },
+    {
+      "title": "3DTopia-XL: Scaling High-quality 3D Asset Generation via Primitive Diffusion",
+      "venue": "CVPR 2025",
+      "url": "https://openaccess.thecvf.com/content/CVPR2025/html/Chen_3DTopia-XL_Scaling_High-quality_3D_Asset_Generation_via_Primitive_Diffusion_CVPR_2025_paper.html"
+    },
+    {
+      "title": "Dispider: Enabling Video LLMs with Active Real-Time Interaction via Disentangled Perception, Decision, and Reaction",
+      "venue": "CVPR 2025",
+      "url": "https://openaccess.thecvf.com/content/CVPR2025/html/Qian_Dispider_Enabling_Video_LLMs_with_Active_Real-Time_Interaction_via_Disentangled_CVPR_2025_paper.html"
+    },
+    {
+      "title": "ByTheWay: Boost Your Text-to-Video Generation Model to Higher Quality in a Training-free Way",
+      "venue": "CVPR 2025",
+      "url": "https://openaccess.thecvf.com/content/CVPR2025/html/Bu_ByTheWay_Boost_Your_Text-to-Video_Generation_Model_to_Higher_Quality_in_CVPR_2025_paper.html"
+    },
+    {
+      "title": "Conical Visual Concentration for Efficient Large Vision-Language Models",
+      "venue": "CVPR 2025",
+      "url": "https://openaccess.thecvf.com/content/CVPR2025/html/Xing_Conical_Visual_Concentration_for_Efficient_Large_Vision-Language_Models_CVPR_2025_paper.html"
+    },
+    {
+      "title": "Horizon-GS: Unified 3D Gaussian Splatting for Large-Scale Aerial-to-Ground Scenes",
+      "venue": "CVPR 2025",
+      "url": "https://openaccess.thecvf.com/content/CVPR2025/html/Jiang_Horizon-GS_Unified_3D_Gaussian_Splatting_for_Large-Scale_Aerial-to-Ground_Scenes_CVPR_2025_paper.html"
+    },
+    {
+      "title": "Keyframe-Guided Creative Video Inpainting",
+      "venue": "CVPR 2025",
+      "url": "https://openaccess.thecvf.com/content/CVPR2025/html/Guo_Keyframe-Guided_Creative_Video_Inpainting_CVPR_2025_paper.html"
+    },
+    {
+      "title": "Scaling Spatial Intelligence with Multimodal Foundation Models",
+      "venue": "CVPR 2026",
+      "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Cai_Scaling_Spatial_Intelligence_with_Multimodal_Foundation_Models_CVPR_2026_paper.html"
+    },
+    {
+      "title": "Think Visually, Reason Textually: Vision-Language Synergy in Abstract Reasoning",
+      "venue": "CVPR 2026",
+      "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_Think_Visually_Reason_Textually_Vision-Language_Synergy_in_Abstract_Reasoning_CVPR_2026_paper.html"
+    },
+    {
+      "title": "ARM-Thinker: Reinforcing Multimodal Generative Reward Models with Agentic Tool Use and Visual Reasoning",
+      "venue": "CVPR 2026",
+      "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Ding_ARM-Thinker_Reinforcing_Multimodal_Generative_Reward_Models_with_Agentic_Tool_Use_CVPR_2026_paper.html"
+    },
+    {
+      "title": "ELV-Halluc: Benchmarking Semantic Aggregation Hallucinations in Video Understanding",
+      "venue": "CVPR 2026",
+      "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Lu_ELV-Halluc_Benchmarking_Semantic_Aggregation_Hallucinations_in_Video_Understanding_CVPR_2026_paper.html"
+    },
+    {
+      "title": "Phased DMD: Few-step Distribution Matching Distillation via Score Matching within Subintervals",
+      "venue": "CVPR 2026",
+      "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Fan_Phased_DMD_Few-step_Distribution_Matching_Distillation_via_Score_Matching_within_CVPR_2026_paper.html"
+    },
+    {
+      "title": "Gallant: Voxel Grid-based Humanoid Locomotion and Local-navigation across 3-D Constrained Terrains",
+      "venue": "CVPR 2026",
+      "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Ben_Gallant_Voxel_Grid-based_Humanoid_Locomotion_and_Local-navigation_across_3-D_Constrained_CVPR_2026_paper.html"
+    },
+    {
+      "title": "ConsistCompose: Unified Multimodal Layout Control for Image Composition",
+      "venue": "CVPR 2026",
+      "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Shi_ConsistCompose_Unified_Multimodal_Layout_Control_for_Image_Composition_CVPR_2026_paper.html"
+    },
+    {
+      "title": "Plenoptic Video Generation",
+      "venue": "CVPR 2026",
+      "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Fu_Plenoptic_Video_Generation_CVPR_2026_paper.html"
+    },
+    {
+      "title": "Spatial-SSRL: Enhancing Spatial Understanding via Self-Supervised Reinforcement Learning",
+      "venue": "CVPR 2026",
+      "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Liu_Spatial-SSRL_Enhancing_Spatial_Understanding_via_Self-Supervised_Reinforcement_Learning_CVPR_2026_paper.html"
+    },
+    {
+      "title": "MM-IFEngine: Towards Multimodal Instruction Following",
+      "venue": "ICCV 2025",
+      "url": "https://openaccess.thecvf.com/content/ICCV2025/html/Ding_MM-IFEngine_Towards_Multimodal_Instruction_Following_ICCV_2025_paper.html"
+    },
+    {
+      "title": "Visual-RFT: Visual Reinforcement Fine-Tuning",
+      "venue": "ICCV 2025",
+      "url": "https://openaccess.thecvf.com/content/ICCV2025/html/Liu_Visual-RFT_Visual_Reinforcement_Fine-Tuning_ICCV_2025_paper.html"
+    },
+    {
+      "title": "Long Context Tuning for Video Generation",
+      "venue": "ICCV 2025",
+      "url": "https://openaccess.thecvf.com/content/ICCV2025/html/Guo_Long_Context_Tuning_for_Video_Generation_ICCV_2025_paper.html"
+    },
+    {
+      "title": "Multi-identity Human Image Animation with Structural Video Diffusion",
+      "venue": "ICCV 2025",
+      "url": "https://openaccess.thecvf.com/content/ICCV2025/html/Wang_Multi-identity_Human_Image_Animation_with_Structural_Video_Diffusion_ICCV_2025_paper.html"
+    },
+    {
+      "title": "Bootstrap3D: Improving Multi-view Diffusion Model with Synthetic Data",
+      "venue": "ICCV 2025",
+      "url": "https://openaccess.thecvf.com/content/ICCV2025/html/Sun_Bootstrap3D_Improving_Multi-view_Diffusion_Model_with_Synthetic_Data_ICCV_2025_paper.html"
+    },
+    {
+      "title": "LEGION: Learning to Ground and Explain for Synthetic Image Detection",
+      "venue": "ICCV 2025",
+      "url": "https://openaccess.thecvf.com/content/ICCV2025/html/Kang_LEGION_Learning_to_Ground_and_Explain_for_Synthetic_Image_Detection_ICCV_2025_paper.html"
+    },
+    {
+      "title": "X-Prompt: Generalizable Auto-Regressive Visual Learning with In-Context Prompting",
+      "venue": "ICCV 2025",
+      "url": "https://openaccess.thecvf.com/content/ICCV2025/html/Sun_X-Prompt_Generalizable_Auto-Regressive_Visual_Learning_with_In-Context_Prompting_ICCV_2025_paper.html"
+    },
+    {
+      "title": "SAM2Long: Enhancing SAM 2 for Long Video Segmentation with a Training-Free Memory Tree",
+      "venue": "ICCV 2025",
+      "url": "https://openaccess.thecvf.com/content/ICCV2025/html/Ding_SAM2Long_Enhancing_SAM_2_for_Long_Video_Segmentation_with_a_ICCV_2025_paper.html"
+    },
+    {
+      "title": "VFlowOpt: A Token Pruning Framework for LMMs with Visual Information Flow-Guided Optimization",
+      "venue": "ICCV 2025",
+      "url": "https://openaccess.thecvf.com/content/ICCV2025/html/Yang_VFlowOpt_A_Token_Pruning_Framework_for_LMMs_with_Visual_Information_ICCV_2025_paper.html"
+    },
+    {
+      "title": "VBench++: Comprehensive and Versatile Benchmark Suite for Video Generative Models",
+      "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence 2025",
+      "url": "https://doi.org/10.1109/tpami.2025.3633890"
+    },
+    {
+      "title": "AnySplat: Feed-forward 3D Gaussian Splatting from Unconstrained Views",
+      "venue": "ACM Transactions on Graphics 2025",
+      "url": "https://doi.org/10.1145/3763326"
+    },
+    {
+      "title": "Predictive Inverse Dynamics Models are Scalable Learners for Robotic Manipulation",
+      "venue": "International Conference on Learning Representations 2025",
+      "url": "https://doi.org/10.48550/arxiv.2412.15109"
+    },
+    {
+      "title": "HOMIE: Humanoid Loco-Manipulation with Isomorphic Exoskeleton Cockpit",
+      "venue": "Robotics: Science and Systems 2025",
+      "url": "https://doi.org/10.15607/rss.2025.xxi.070"
+    },
+    {
+      "title": "MinerU2.5: A Decoupled Vision-Language Model for Efficient High-Resolution Document Parsing",
+      "venue": "Proceedings of the conference - Association for Computational Linguistics. Meeting 2026",
+      "url": "https://doi.org/10.18653/v1/2026.acl-industry.3"
+    },
+    {
+      "title": "Video World Models with Long-term Spatial Memory",
+      "venue": "neural information processing systems 2025",
+      "url": "https://doi.org/10.52202/085713-1651"
+    },
+    {
+      "title": "SIM-CoT: Supervised Implicit Chain-of-Thought",
+      "venue": "International Conference on Learning Representations 2026",
+      "url": "https://doi.org/10.48550/arxiv.2509.20317"
+    },
+    {
+      "title": "Novel Demonstration Generation with Gaussian Splatting Enables Robust One-Shot Manipulation",
+      "venue": "Robotics: Science and Systems 2025",
+      "url": "https://doi.org/10.15607/rss.2025.xxi.146"
+    },
+    {
+      "title": "VideoRoPE: What Makes for Good Video Rotary Position Embedding?",
+      "venue": "International Conference on Machine Learning 2025",
+      "url": "https://doi.org/10.48550/arxiv.2502.05173"
+    },
+    {
+      "title": "Efficient training of large language models on distributed infrastructures: a survey",
+      "venue": "Vicinagearth. 2026",
+      "url": "https://doi.org/10.1007/s44336-026-00038-z"
+    },
+    {
+      "title": "LOKI: A Comprehensive Synthetic Data Detection Benchmark using Large Multimodal Models",
+      "venue": "International Conference on Learning Representations 2025",
+      "url": "https://doi.org/10.48550/arxiv.2410.09732"
+    },
+    {
+      "title": "LayerPano3D: Layered 3D Panorama for Hyper-Immersive Scene Generation",
+      "venue": "ACM SIGGRAPH Conference (SIGGRAPH) 2025",
+      "url": "https://doi.org/10.1145/3721238.3730643"
+    },
+    {
+      "title": "OmniCorpus: A Unified Multimodal Corpus of 10 Billion-Level Images Interleaved with Text",
+      "venue": "International Conference on Learning Representations 2025",
+      "url": "https://doi.org/10.48550/arxiv.2406.08418"
+    },
+    {
+      "title": "VLM-Grounder: A VLM Agent for Zero-Shot 3D Visual Grounding",
+      "venue": "Conference on Robot Learning 2025",
+      "url": "https://doi.org/10.48550/arxiv.2410.13860"
+    },
+    {
+      "title": "SongComposer: A Large Language Model for Lyric and Melody Generation in Song Composition",
+      "venue": "Proceedings of the conference - Association for Computational Linguistics. Meeting 2025",
+      "url": "https://doi.org/10.18653/v1/2025.acl-long.352"
+    },
+    {
+      "title": "3DTrajMaster: Mastering 3D Trajectory for Multi-Entity Motion in Video Generation",
+      "venue": "International Conference on Learning Representations 2025",
+      "url": "https://doi.org/10.48550/arxiv.2412.07759"
+    },
+    {
+      "title": "UrBench: A Comprehensive Benchmark for Evaluating Large Multimodal Models in Multi-View Urban Scenarios",
+      "venue": "Proceedings of the AAAI Conference on Artificial Intelligence 2025",
+      "url": "https://doi.org/10.1609/aaai.v39i10.33163"
+    },
+    {
+      "title": "End-to-End Training for Autoregressive Video Diffusion via Self-resampling",
+      "venue": "Lecture notes in computer science 2026",
+      "url": "https://doi.org/10.1007/978-3-032-37574-2_18"
+    },
+    {
+      "title": "SongGen: A Single Stage Auto-regressive Transformer for Text-to-Song Generation",
+      "venue": "International Conference on Machine Learning 2025",
+      "url": "https://doi.org/10.48550/arxiv.2502.13128"
+    },
+    {
+      "title": "MIA-DPO: Multi-Image Augmented Direct Preference Optimization For Large Vision-Language Models",
+      "venue": "International Conference on Learning Representations 2025",
+      "url": "https://doi.org/10.48550/arxiv.2410.17637"
+    },
+    {
+      "title": "Utilize the Flow Before Stepping into the Same River Twice: Certainty Represented Knowledge Flow for Refusal-Aware Instruction Tuning",
+      "venue": "Proceedings of the AAAI Conference on Artificial Intelligence 2025",
+      "url": "https://doi.org/10.1609/aaai.v39i24.34812"
+    },
+    {
+      "title": "MxMoE: Mixed-precision Quantization for MoE with Accuracy and Performance Co-Design",
+      "venue": "International Conference on Machine Learning 2025",
+      "url": "https://doi.org/10.48550/arxiv.2505.05799"
+    },
+    {
+      "title": "A survey of low-bit large language models: Basics, systems, and algorithms",
+      "venue": "Neural Networks 2025",
+      "url": "https://doi.org/10.1016/j.neunet.2025.107856"
+    },
+    {
+      "title": "GRAIT: Gradient-Driven Refusal-Aware Instruction Tuning for Effective Hallucination Mitigation",
+      "venue": "Findings of the Association for Computational Linguistics: NAACL 2025",
+      "url": "https://doi.org/10.18653/v1/2025.findings-naacl.223"
+    },
+    {
+      "title": "Learning Video Generation for Robotic Manipulation with Collaborative Trajectory Control",
+      "venue": "International Conference on Learning Representations 2026",
+      "url": "https://doi.org/10.48550/arxiv.2506.01943"
+    },
+    {
+      "title": "A Very Big Video Reasoning Suite",
+      "venue": "International Conference on Machine Learning 2026",
+      "url": "https://doi.org/10.48550/arxiv.2602.20159"
+    },
+    {
+      "title": "What are the Essential Factors in Crafting Effective Long Context Multi-Hop Instruction Datasets? Insights and Best Practices",
+      "venue": "Proceedings of the conference - Association for Computational Linguistics. Meeting 2025",
+      "url": "https://doi.org/10.18653/v1/2025.acl-long.1316"
+    },
+    {
+      "title": "Imagine360: Immersive 360 Video Generation from Perspective Anchor",
+      "venue": "neural information processing systems 2025",
+      "url": "https://doi.org/10.52202/085713-4671"
+    },
+    {
+      "title": "Learning H-Infinity Locomotion Control",
+      "venue": "Conference on Robot Learning 2025",
+      "url": "https://doi.org/10.48550/arxiv.2404.14405"
+    },
+    {
+      "title": "CrossViewDiff: A cross-view diffusion model for satellite-to-street view synthesis",
+      "venue": "Pattern Recognition 2026",
+      "url": "https://doi.org/10.1016/j.patcog.2026.114735"
+    },
+    {
+      "title": "InternLM-XComposer2.5-Reward: A Simple Yet Effective Multi-Modal Reward Model",
+      "venue": "Findings of the Association for Computational Linguistics: ACL (Findings of ACL) 2025",
+      "url": "https://doi.org/10.18653/v1/2025.findings-acl.340"
+    },
+    {
+      "title": "Mask-DPO: Generalizable Fine-grained Factuality Alignment of LLMs",
+      "venue": "International Conference on Learning Representations 2025",
+      "url": "https://doi.org/10.48550/arxiv.2503.02846"
+    },
+    {
+      "title": "HiFlow: Training-free High-Resolution Image Generation with Flow-Aligned Guidance",
+      "venue": "neural information processing systems 2025",
+      "url": "https://doi.org/10.52202/085713-4831"
+    },
+    {
+      "title": "SwinTextSpotter v2: Towards Better Synergy for Scene Text Spotting",
+      "venue": "International Journal of Computer Vision 2025",
+      "url": "https://doi.org/10.1007/s11263-025-02428-0"
+    },
+    {
+      "title": "PointLLM-V2: Empowering Large Language Models to Better Understand Point Clouds",
+      "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence 2025",
+      "url": "https://doi.org/10.1109/tpami.2025.3590784"
+    },
+    {
+      "title": "Advancing Complex Video Object Segmentation via Progressive Concept Construction",
+      "venue": "International Conference on Learning Representations 2026",
+      "url": "https://doi.org/10.48550/arxiv.2507.15852"
+    },
+    {
+      "title": "RoboInter: A Holistic Intermediate Representation Suite Towards Robotic Manipulation",
+      "venue": "International Conference on Learning Representations 2026",
+      "url": "https://doi.org/10.48550/arxiv.2602.09973"
+    },
+    {
+      "title": "Towards Efficient and Robust Manipulation via Multi-Frame Vision-Language-Action Modeling",
+      "venue": "Proceedings of the AAAI Conference on Artificial Intelligence 2026",
+      "url": "https://doi.org/10.1609/aaai.v40i22.38903"
+    },
+    {
+      "title": "Demystifying Video Reasoning",
+      "venue": "Lecture notes in computer science 2026",
+      "url": "https://doi.org/10.1007/978-3-032-37086-0_17"
+    },
+    {
+      "title": "RAR: Retrieving and Ranking Augmented MLLMs for Visual Recognition",
+      "venue": "IEEE Transactions on Image Processing 2026",
+      "url": "https://doi.org/10.1109/tip.2025.3644175"
+    },
+    {
+      "title": "Training Language Models to Critique With Multi-agent Feedback",
+      "venue": "Findings of the Association for Computational Linguistics: EMNLP (Findings of EMNLP) 2025",
+      "url": "https://doi.org/10.18653/v1/2025.findings-emnlp.78"
+    },
+    {
+      "title": "InterActHuman: Multi-Concept Human Animation with Layout-Aligned Audio Conditions",
+      "venue": "International Conference on Learning Representations 2026",
+      "url": "https://doi.org/10.48550/arxiv.2506.09984"
+    },
+    {
+      "title": "IDArb: Intrinsic Decomposition for Arbitrary Number of Input Views and Illuminations",
+      "venue": "International Conference on Learning Representations 2025",
+      "url": "https://doi.org/10.48550/arxiv.2412.12083"
+    },
+    {
+      "title": "ScaleCap: Inference-Time Scalable Image Captioning via Dual-Modality Debiasing",
+      "venue": "International Conference on Learning Representations 2026",
+      "url": "https://doi.org/10.48550/arxiv.2506.19848"
+    },
+    {
+      "title": "Virtualized 3D Gaussians: Flexible Cluster-based Level-of-Detail System for Real-Time Rendering of Composed Scenes",
+      "venue": "ACM SIGGRAPH Conference (SIGGRAPH) 2025",
+      "url": "https://doi.org/10.1145/3721238.3730602"
+    },
+    {
+      "title": "Robo3R: Enhancing Robotic Manipulation with Accurate Feed-Forward 3D Reconstruction",
+      "venue": "Robotics: Science and Systems 2026",
+      "url": "https://doi.org/10.15607/rss.2026.xxii.056"
+    },
+    {
+      "title": "Proc-Gs: Procedural Building Generation for City Assembly with 3D Gaussians",
+      "venue": "IEEE/CVF Conference on Computer Vision and Pattern Recognition Workshops (CVPRW) 2025",
+      "url": "https://doi.org/10.1109/cvprw67362.2025.00188"
+    },
+    {
+      "title": "MathSmith: Towards Extremely Hard Mathematical Reasoning by Forging Synthetic Problems with a Reinforced Policy",
+      "venue": "Proceedings of the AAAI Conference on Artificial Intelligence 2026",
+      "url": "https://doi.org/10.1609/aaai.v40i41.40760"
+    },
+    {
+      "title": "Semi-off-Policy Reinforcement Learning for Vision-Language Slow-Thinking Reasoning",
+      "venue": "neural information processing systems 2025",
+      "url": "https://doi.org/10.52202/085713-4169"
+    },
+    {
+      "title": "SS4D: Native 4D Generative Model via Structured Spacetime Latents",
+      "venue": "ACM Transactions on Graphics 2025",
+      "url": "https://doi.org/10.1145/3763302"
+    },
+    {
+      "title": "Visual Self-Refine: A Pixel-Guided Paradigm for Accurate Chart Parsing",
+      "venue": "International Conference on Learning Representations 2026",
+      "url": "https://doi.org/10.48550/arxiv.2602.16455"
+    },
+    {
+      "title": "SGMD: Score Gradient Matching Distillation for Few-Step Video Diffusion Distillation",
+      "venue": "International Conference on Machine Learning 2026",
+      "url": "https://doi.org/10.48550/arxiv.2605.30116"
+    },
+    {
+      "title": "Timely Machine: Awareness of Time Makes Test-Time Scaling Agentic",
+      "venue": "Proceedings of the conference - Association for Computational Linguistics. Meeting 2026",
+      "url": "https://doi.org/10.18653/v1/2026.acl-long.211"
+    },
+    {
+      "title": "Hi3DEval: Advancing 3D Generation Evaluation with Hierarchical Validity",
+      "venue": "neural information processing systems 2025",
+      "url": "https://doi.org/10.52202/085713-1564"
+    },
+    {
+      "title": "GPT4Point++: Advancing Unified Point-Language Understanding and Generation",
+      "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence 2025",
+      "url": "https://doi.org/10.1109/tpami.2025.3597938"
+    },
+    {
+      "title": "UltraDexGrasp: Learning Universal Dexterous Grasping for Bimanual Robots with Synthetic Data",
+      "venue": "Proceedings - IEEE International Conference on Robotics and Automation/Proceedings 2026",
+      "url": "https://doi.org/10.1109/icra57385.2026.11697560"
+    },
+    {
+      "title": "Beyond Mode Collapse: Distribution Matching for Diverse Reasoning",
+      "venue": "International Conference on Machine Learning 2026",
+      "url": "https://doi.org/10.48550/arxiv.2605.19461"
+    },
+    {
+      "title": "CameraAnything: Refilming Videos with Arbitrary Camera Control",
+      "venue": "Lecture notes in computer science 2026",
+      "url": "https://doi.org/10.1007/978-3-032-37450-9_4"
+    },
+    {
+      "title": "GetMesh: A Controllable Model for High-Quality Mesh Generation and Manipulation",
+      "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence 2025",
+      "url": "https://doi.org/10.1109/tpami.2025.3594478"
+    },
+    {
+      "title": "daDPO: Distribution-Aware DPO for Distilling Conversational Abilities",
+      "venue": "Findings of the Association for Computational Linguistics: ACL (Findings of ACL) 2025",
+      "url": "https://doi.org/10.18653/v1/2025.findings-acl.796"
+    },
+    {
+      "title": "More Data or Better Data? A Critical Analysis of Data Selection and Synthesis for Mathematical Reasoning",
+      "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP) 2025",
+      "url": "https://doi.org/10.18653/v1/2025.emnlp-industry.43"
+    },
+    {
+      "title": "The Imitation Game: Turing Machine Imitator is Length Generalizable Reasoner",
+      "venue": "International Conference on Learning Representations 2026",
+      "url": "https://doi.org/10.48550/arxiv.2507.13332"
+    },
+    {
+      "title": "Achieving Olympiad-Level Geometry Large Language Model Agent via Complexity Boosting Reinforcement Learning",
+      "venue": "International Conference on Learning Representations 2026",
+      "url": "https://doi.org/10.48550/arxiv.2512.10534"
+    },
+    {
+      "title": "Consultant Decoding: Yet Another Synergistic Mechanism",
+      "venue": "Findings of the Association for Computational Linguistics: ACL (Findings of ACL) 2025",
+      "url": "https://doi.org/10.18653/v1/2025.findings-acl.797"
+    },
+    {
+      "title": "Tropical: Enhancing SLO Attainment in Disaggregated LLM Serving via SLO-Aware Multiplexing",
+      "venue": "ACM/IEEE Design Automation Conference (DAC) 2025",
+      "url": "https://doi.org/10.1109/dac63849.2025.11132617"
+    },
+    {
+      "title": "From Sparse to Dense: Multi-view GRPO for Flow Models via Augmented Condition Space",
+      "venue": "Lecture notes in computer science 2026",
+      "url": "https://doi.org/10.1007/978-3-032-37029-7_23"
+    },
+    {
+      "title": "NanoCP: Taming Load Imbalance in Data-Expert Parallel Decoding under Variable-Length Workloads",
+      "venue": "International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS) 2027",
+      "url": "https://doi.org/10.1145/3845814.3850079"
+    },
+    {
+      "title": "Mixing Expert Knowledge: Bring Human Thoughts Back To the Game of Go",
+      "venue": "neural information processing systems 2025",
+      "url": "https://doi.org/10.52202/085713-3164"
+    },
+    {
+      "title": "EAG-PT: Emission-Aware Gaussians and Path Tracing for Diffuse Indoor Scene Reconstruction and Editing",
+      "venue": "ACM SIGGRAPH Conference (SIGGRAPH) 2026",
+      "url": "https://doi.org/10.1145/3799902.3811054"
+    },
+    {
+      "title": "ThoughtFold: Folding Reasoning Chains via Introspective Preference Learning",
+      "venue": "International Conference on Machine Learning 2026",
+      "url": "https://doi.org/10.48550/arxiv.2606.03503"
+    },
+    {
+      "title": "Hierachical Balance Packing: Towards Efficient Supervised Fine-tuning for Long-Context LLM",
+      "venue": "neural information processing systems 2025",
+      "url": "https://doi.org/10.52202/085713-1517"
+    },
+    {
+      "title": "OmniBal: Towards Fast Instruction-Tuning for Vision-Language Models via Omniverse Computation Balance",
+      "venue": "International Conference on Machine Learning 2025",
+      "url": "https://doi.org/10.48550/arxiv.2407.20761"
+    },
+    {
+      "title": "Trustworthy Dataset Proof: Certifying the Authentic Use of Dataset in Training Models for Enhanced Trust",
+      "venue": "IEEE Transactions on Information Forensics and Security 2026",
+      "url": "https://doi.org/10.1109/tifs.2026.3657891"
+    },
+    {
+      "title": "OpenHuEval: Evaluating Large Language Model on Hungarian Specifics",
+      "venue": "Findings of the Association for Computational Linguistics: ACL (Findings of ACL) 2025",
+      "url": "https://doi.org/10.18653/v1/2025.findings-acl.390"
+    },
+    {
+      "title": "ReSURE: Regularizing Supervision Unreliability for Multi-turn Dialogue Fine-tuning",
+      "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP) 2025",
+      "url": "https://doi.org/10.18653/v1/2025.emnlp-main.959"
+    },
+    {
+      "title": "Tracing the Roots: A Multi-Agent Framework for Uncovering Data Lineage in Post-Training LLMs",
+      "venue": "Proceedings of the conference - Association for Computational Linguistics. Meeting 2026",
+      "url": "https://doi.org/10.18653/v1/2026.acl-long.435"
+    },
+    {
+      "title": "Revisiting InternVL: A Systematic Technical Framework for Building Powerful Open-Source Vision-Language Models",
+      "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence 2026",
+      "url": "https://doi.org/10.1109/tpami.2026.3702168"
+    },
+    {
+      "title": "Half-S: Halving the Scale for Near-Lossless 4-Bit LLM Training",
+      "venue": "Findings of the Association for Computational Linguistics: ACL (Findings of ACL) 2026",
+      "url": "https://doi.org/10.18653/v1/2026.findings-acl.241"
+    },
+    {
+      "title": "ResiHP: Taming LLM Training Failures with Dynamic Hybrid Parallelism",
+      "venue": "ACM International Symposium on High-Performance Parallel and Distributed Computing (HPDC) 2026",
+      "url": "https://doi.org/10.1145/3806645.3807815"
+    }
+  ]
+}

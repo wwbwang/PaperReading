@@ -1,0 +1,20 @@
+{
+  "venue": "neurips",
+  "year": 2025,
+  "archive_url": "https://huggingface.co/datasets/ulab-ai/ResearchArcade-openreview-reviews/tree/179a53618432789fc26d235fa85cd69a889f5934",
+  "archive_date": "2026-03-11",
+  "sources": [
+    {
+      "paper_id": "FSf9h6t152",
+      "export_url": "https://datasets-server.huggingface.co/filter?dataset=ulab-ai%2FResearchArcade-openreview-reviews&config=default&split=train&where=%22replyto_openreview_id%22%3D%27FSf9h6t152%27&length=20",
+      "sha256": "e8792c82c3c45d3be28e36117d3a7f4aa24f5b572e2146dc5fd4f1dca17ee205",
+      "review_notes": 5
+    },
+    {
+      "paper_id": "uih8cWS3JF",
+      "export_url": "https://datasets-server.huggingface.co/filter?dataset=ulab-ai%2FResearchArcade-openreview-reviews&config=default&split=train&where=%22replyto_openreview_id%22%3D%27uih8cWS3JF%27&length=20",
+      "sha256": "b8af573cdd756c23e931416bcea66db0c2e514b1c1013b00f34cd97a6802e611",
+      "review_notes": 4
+    }
+  ]
+}

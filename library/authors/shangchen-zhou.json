@@ -1,0 +1,126 @@
+{
+  "retrieved_at": "2026-11-29T06:28:24.766734+00:00",
+  "sources": [
+    {
+      "url": "https://profiles.imperial.ac.uk/s.zhou1/about",
+      "retrieved_at": "2026-11-29T06:28:24.766734+00:00"
+    },
+    {
+      "url": "https://shangchenzhou.com/assets/publications.json?ver=20261014",
+      "retrieved_at": "2026-11-29T06:28:24.766734+00:00",
+      "sha256": "d979c1a7dcae5ce6df441583ad994ada46c87550112b763395e66465ece105cd"
+    },
+    {
+      "url": "https://openaccess.thecvf.com/CVPR2025?day=all",
+      "retrieved_at": "2026-11-29T06:28:24.766734+00:00",
+      "sha256": "2f08dc191b870530993ba6a5a79e8c8ae812f158b6a30b21a96f3b190af96bfa"
+    },
+    {
+      "url": "https://openaccess.thecvf.com/CVPR2026?day=all",
+      "retrieved_at": "2026-11-29T06:28:24.766734+00:00",
+      "sha256": "8af49e25ae802a5150596890723adbca037730365503682aa4cb1b3735ab6c74"
+    },
+    {
+      "url": "https://openaccess.thecvf.com/ICCV2025?day=all",
+      "retrieved_at": "2026-11-29T06:28:24.766734+00:00",
+      "sha256": "e684fe760c417a35c2f1e9a5acb3015a192fce10e566086e2d4bf7f78cbb97fe"
+    }
+  ],
+  "publications": [
+    {
+      "title": "MatAnyone 2: Scaling Video Matting via a Learned Quality Evaluator",
+      "venue": "CVPR 2026",
+      "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Yang_MatAnyone_2_Scaling_Video_Matting_via_a_Learned_Quality_Evaluator_CVPR_2026_paper.html"
+    },
+    {
+      "title": "MatAnyone: Stable Video Matting with Consistent Memory Propagation",
+      "venue": "CVPR 2025",
+      "url": "https://openaccess.thecvf.com/content/CVPR2025/html/Yang_MatAnyone_Stable_Video_Matting_with_Consistent_Memory_Propagation_CVPR_2025_paper.html"
+    },
+    {
+      "title": "ObjectClear: Precise Object and Effect Removal with Adaptive Target-Aware Attention",
+      "venue": "IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR) 2026",
+      "url": "https://zjx0101.github.io/projects/ObjectClear/"
+    },
+    {
+      "title": "4RC: 4D Reconstruction via Conditional Querying Anytime and Anywhere",
+      "venue": "International Conference on Machine Learning (ICML) 2026",
+      "url": "https://yihangluo.com/projects/4RC/"
+    },
+    {
+      "title": "RawGen: Linear Image Generation by Synthesizing Exposure Brackets",
+      "venue": "IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR) 2026",
+      "url": "https://ykdai.github.io/projects/raw_gen"
+    },
+    {
+      "title": "STream3R: Scalable Sequential 3D Reconstruction with Causal Transformer",
+      "venue": "International Conference on Learning Representations (ICLR) 2026",
+      "url": "https://nirvanalan.github.io/projects/stream3r/"
+    },
+    {
+      "title": "SeedVR2: One-Step Video Restoration via Diffusion Adversarial Post-Training",
+      "venue": "International Conference on Learning Representations (ICLR) 2026",
+      "url": "https://iceclear.github.io/projects/seedvr2/"
+    },
+    {
+      "title": "Zoom-IQA: Image Quality Assessment with Reliable Region-Aware Reasoning",
+      "venue": "European Conference on Computer Vision (ECCV) 2026",
+      "url": "https://ethanliang99.github.io/ZOOMIQA-Projectpage/"
+    },
+    {
+      "title": "B ok eh Diffusion: Defocus Blur Control in Text-to-Image Diffusion Models",
+      "venue": "ACM SIGGRAPH Asia 2025",
+      "url": "https://atfortes.github.io/projects/bokeh-diffusion/"
+    },
+    {
+      "title": "Trans-Adapter: A Plug-and-Play Framework for Transparent Image Inpainting",
+      "venue": "ICCV 2025",
+      "url": "https://openaccess.thecvf.com/content/ICCV2025/html/Dai_Trans-Adapter_A_Plug-and-Play_Framework_for_Transparent_Image_Inpainting_ICCV_2025_paper.html"
+    },
+    {
+      "title": "Paint Bucket Colorization Using Anime Character Color Design Sheets",
+      "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence (TPAMI) 2026",
+      "url": "https://ykdai.github.io/projects/InclusionMatching"
+    },
+    {
+      "title": "ObjCtrl-2.5D: Training-free Object Control with Camera Poses",
+      "venue": "International Journal of Computer Vision (IJCV) 2026",
+      "url": "https://wzhouxiff.github.io/projects/ObjCtrl-2.5D/"
+    },
+    {
+      "title": "3DEnhancer: Consistent Multi-View Diffusion for 3D Enhancement",
+      "venue": "CVPR 2025",
+      "url": "https://openaccess.thecvf.com/content/CVPR2025/html/Luo_3DEnhancer_Consistent_Multi-View_Diffusion_for_3D_Enhancement_CVPR_2025_paper.html"
+    },
+    {
+      "title": "SAR3D: Autoregressive 3D Object Generation and Understanding via Multi-scale 3D VQVAE",
+      "venue": "CVPR 2025",
+      "url": "https://openaccess.thecvf.com/content/CVPR2025/html/Chen_SAR3D_Autoregressive_3D_Object_Generation_and_Understanding_via_Multi-scale_3D_CVPR_2025_paper.html"
+    },
+    {
+      "title": "GaussianAnything: Interactive Point Cloud Latent Diffusion for 3D Generation",
+      "venue": "International Conference on Learning Representations (ICLR) 2025",
+      "url": "https://nirvanalan.github.io/projects/GA/"
+    },
+    {
+      "title": "LN3Diff++: Scalable Latent Neural Fields Diffusion for Speedy 3D Generation",
+      "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence (TPAMI) 2025",
+      "url": "https://nirvanalan.github.io/projects/ln3diff"
+    },
+    {
+      "title": "Control Color: Multimodal Diffusion-based Interactive Image Colorization",
+      "venue": "International Journal of Computer Vision (IJCV) 2025",
+      "url": "https://zhexinliang.github.io/Control_Color"
+    },
+    {
+      "title": "Linear Image Generation by Synthesizing Exposure Brackets",
+      "venue": "CVPR 2026",
+      "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Dai_Linear_Image_Generation_by_Synthesizing_Exposure_Brackets_CVPR_2026_paper.html"
+    },
+    {
+      "title": "Precise Object and Effect Removal with Adaptive Target-Aware Attention",
+      "venue": "CVPR 2026",
+      "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Zhao_Precise_Object_and_Effect_Removal_with_Adaptive_Target-Aware_Attention_CVPR_2026_paper.html"
+    }
+  ]
+}

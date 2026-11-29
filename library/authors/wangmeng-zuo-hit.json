@@ -1,0 +1,441 @@
+{
+  "retrieved_at": "2026-11-29T06:28:24.766734+00:00",
+  "sources": [
+    {
+      "url": "https://homepage.hit.edu.cn/wangmengzuo?lang=zh",
+      "retrieved_at": "2026-11-29T06:28:24.766734+00:00"
+    },
+    {
+      "url": "https://pub.orcid.org/v3.0/0000-0002-3330-783X/works",
+      "retrieved_at": "2026-11-29T06:28:24.766734+00:00",
+      "sha256": "3fa8df2e2be7c3f8b372cbd3864a5fde6945b09c0ed8fac4b28d01f54f60eab4"
+    },
+    {
+      "url": "https://api.crossref.org/works?filter=orcid:0000-0002-3330-783X,from-pub-date:2025-01-01&rows=200",
+      "retrieved_at": "2026-11-29T06:28:24.766734+00:00",
+      "sha256": "9a2975fc1299ff2f51485a14585343e266b99a2a0e3b7f836c969e6e49802efd"
+    },
+    {
+      "url": "https://openaccess.thecvf.com/CVPR2025?day=all",
+      "retrieved_at": "2026-11-29T06:28:24.766734+00:00",
+      "sha256": "2f08dc191b870530993ba6a5a79e8c8ae812f158b6a30b21a96f3b190af96bfa"
+    },
+    {
+      "url": "https://openaccess.thecvf.com/CVPR2026?day=all",
+      "retrieved_at": "2026-11-29T06:28:24.766734+00:00",
+      "sha256": "8af49e25ae802a5150596890723adbca037730365503682aa4cb1b3735ab6c74"
+    },
+    {
+      "url": "https://openaccess.thecvf.com/ICCV2025?day=all",
+      "retrieved_at": "2026-11-29T06:28:24.766734+00:00",
+      "sha256": "e684fe760c417a35c2f1e9a5acb3015a192fce10e566086e2d4bf7f78cbb97fe"
+    },
+    {
+      "url": "https://openaccess.thecvf.com/CVPR2025_workshops/NTIRE",
+      "retrieved_at": "2026-11-29T06:28:24.766734+00:00",
+      "sha256": "10ea60a5947b990624c9d790b91c26974fae51089bb9c90849cba219ea45a29f"
+    },
+    {
+      "url": "https://openaccess.thecvf.com/WACV2026?day=all",
+      "retrieved_at": "2026-11-29T06:28:24.766734+00:00",
+      "sha256": "22e2224e5b3f95073fbf4750d0bfae10a2fcbb7a80a34b81dc3db1f3263730d2"
+    }
+  ],
+  "publications": [
+    {
+      "title": "Denoised Semantic Features for Local Consistent No-Reference Image Quality Assessment",
+      "venue": "IEEE Transactions on Multimedia 2026",
+      "url": "https://doi.org/10.1109/tmm.2025.3632644"
+    },
+    {
+      "title": "Degradation-Guided cross-consistent deep unfolding network for video restoration under diverse weathers",
+      "venue": "Neural Networks 2025",
+      "url": "https://doi.org/10.1016/j.neunet.2025.107700"
+    },
+    {
+      "title": "Addressing Client Drift in Federated Learning via Class-Prototype Similarity Distillation and Adaptive Mask",
+      "venue": "IEEE Transactions on Cybernetics 2026",
+      "url": "https://doi.org/10.1109/tcyb.2025.3632546"
+    },
+    {
+      "title": "Improving Transferability of Adversarial Examples via Bayesian Attacks",
+      "venue": "IEEE Transactions on Circuits and Systems for Video Technology 2026",
+      "url": "https://doi.org/10.1109/tcsvt.2025.3609284"
+    },
+    {
+      "title": "Medical Referring Image Segmentation: Addressing Multi-Lesion Reference and Annotation Uncertainty via Vision-Language Fusion",
+      "venue": "Lecture Notes in Computer Science 2026",
+      "url": "https://doi.org/10.1007/978-3-032-09513-8_36"
+    },
+    {
+      "title": "Enhanced Generative Structure Prior for Chinese Text Image Super-Resolution",
+      "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence 2025",
+      "url": "https://doi.org/10.1109/tpami.2025.3596329"
+    },
+    {
+      "title": "Joint Cloud-Resilient Super-Resolution and Restoration Using AlphaEarth Foundation Embeddings",
+      "venue": "IEEE Access 2026",
+      "url": "https://doi.org/10.1109/access.2026.3727904"
+    },
+    {
+      "title": "Automatic Label Assignment for Object Detection",
+      "venue": "IEEE Transactions on Circuits and Systems for Video Technology 2025",
+      "url": "https://doi.org/10.1109/tcsvt.2025.3578021"
+    },
+    {
+      "title": "Task Memory Sinkhorn Neuralization under varying measure distributions",
+      "venue": "Pattern Recognition 2026",
+      "url": "https://doi.org/10.1016/j.patcog.2026.114028"
+    },
+    {
+      "title": "Downsampling Shuffle Transformer for Underwater Image Enhancement",
+      "venue": "IEEE Signal Processing Letters 2026",
+      "url": "https://doi.org/10.1109/lsp.2026.3690576"
+    },
+    {
+      "title": "AnE: Pushing the Reasoning Frontier of Multimodal LLMs via Anchor Evolution",
+      "venue": "Lecture Notes in Computer Science 2026",
+      "url": "https://doi.org/10.1007/978-3-032-37383-0_24"
+    },
+    {
+      "title": "I2V-Adapter: Fast adapting image pre-trained models for video correspondence",
+      "venue": "Pattern Recognition 2026",
+      "url": "https://doi.org/10.1016/j.patcog.2026.113228"
+    },
+    {
+      "title": "Language Supervised Multi-Camera Multi-Object Tracking",
+      "venue": "IEEE Transactions on Image Processing 2026",
+      "url": "https://doi.org/10.1109/tip.2026.3699088"
+    },
+    {
+      "title": "Motion-Aware Adaptive Pixel Pruning for Efficient Local Motion Deblurring",
+      "venue": "Proceedings of the 33rd ACM International Conference on Multimedia 2025",
+      "url": "https://doi.org/10.1145/3746027.3755062"
+    },
+    {
+      "title": "Spatial restoration guided by amplitude-phase interaction for flare removal",
+      "venue": "Journal of Electronic Imaging 2025",
+      "url": "https://doi.org/10.1117/1.jei.34.3.033053"
+    },
+    {
+      "title": "Voyager: Long-Range and World-Consistent Video Diffusion for Explorable 3D Scene Generation",
+      "venue": "ACM Transactions on Graphics 2025",
+      "url": "https://doi.org/10.1145/3763330"
+    },
+    {
+      "title": "Task-Uncertainty-Aware Video Restoration for Time-Varying Unknown Degradations",
+      "venue": "IEEE Transactions on Multimedia 2026",
+      "url": "https://doi.org/10.1109/tmm.2026.3733009"
+    },
+    {
+      "title": "A Swiss Army Knife for Tracking by Natural Language Specification",
+      "venue": "IEEE Transactions on Image Processing 2025",
+      "url": "https://doi.org/10.1109/tip.2025.3553290"
+    },
+    {
+      "title": "Segmenting Objectiveness and Task-awareness Unknown Region for Autonomous Driving",
+      "venue": "Proceedings of the 33rd ACM International Conference on Multimedia 2025",
+      "url": "https://doi.org/10.1145/3746027.3755178"
+    },
+    {
+      "title": "Anchoring on Reality: Breaking the Pseudo-target Ceiling in Makeup Transfer",
+      "venue": "Lecture Notes in Computer Science 2026",
+      "url": "https://doi.org/10.1007/978-3-032-37026-6_14"
+    },
+    {
+      "title": "WPD: Weather prompt driven zero-shot adverse condition depth estimation",
+      "venue": "Pattern Recognition 2026",
+      "url": "https://doi.org/10.1016/j.patcog.2025.112963"
+    },
+    {
+      "title": "A Cross-Modal Network for Facial Expression Recognition",
+      "venue": "IEEE Transactions on Image Processing 2026",
+      "url": "https://doi.org/10.1109/tip.2026.3688163"
+    },
+    {
+      "title": "GLaVE-Cap: Global-Local Aligned Video Captioning with Vision Expert Integration",
+      "venue": "IEEE Transactions on Circuits and Systems for Video Technology 2026",
+      "url": "https://doi.org/10.1109/tcsvt.2026.3745318"
+    },
+    {
+      "title": "IMWA: Iterative Model Weight Averaging benefits class-imbalanced learning",
+      "venue": "Pattern Recognition 2025",
+      "url": "https://doi.org/10.1016/j.patcog.2024.111293"
+    },
+    {
+      "title": "Global and Local Visual–Textual Alignment for Open Vocabulary Object Detection",
+      "venue": "IEEE Transactions on Image Processing 2026",
+      "url": "https://doi.org/10.1109/tip.2026.3700933"
+    },
+    {
+      "title": "Robust Neural Depth Prediction From Uncalibrated Small Motion Clip",
+      "venue": "IEEE Transactions on Image Processing 2026",
+      "url": "https://doi.org/10.1109/tip.2026.3724722"
+    },
+    {
+      "title": "SceneDreamer360: Text-Driven 3D-Consistent Scene Generation With Panoramic Gaussian Splatting",
+      "venue": "IEEE Transactions on Multimedia 2026",
+      "url": "https://doi.org/10.1109/tmm.2026.3716035"
+    },
+    {
+      "title": "Diffusion Models in Low-Level Vision: A Survey",
+      "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence 2025",
+      "url": "https://doi.org/10.1109/tpami.2025.3545047"
+    },
+    {
+      "title": "Beyond Common Sense: Grounding Logical Anomaly Detection in Inspection Criteria",
+      "venue": "Lecture Notes in Computer Science 2026",
+      "url": "https://doi.org/10.1007/978-3-032-37032-7_26"
+    },
+    {
+      "title": "Multi-Timescale Motion-Decoupled Spiking Transformer for Audio-Visual Zero-Shot Learning",
+      "venue": "IEEE Transactions on Circuits and Systems for Video Technology 2025",
+      "url": "https://doi.org/10.1109/tcsvt.2025.3574499"
+    },
+    {
+      "title": "Aggregating nearest sharp features via hybrid transformers for video deblurring",
+      "venue": "Information Sciences 2025",
+      "url": "https://doi.org/10.1016/j.ins.2024.121689"
+    },
+    {
+      "title": "Don’t Let Your Robot Be Harmful: Responsible Robotic Manipulation via Safety-As-Policy",
+      "venue": "IEEE Robotics and Automation Letters 2025",
+      "url": "https://doi.org/10.1109/lra.2025.3623027"
+    },
+    {
+      "title": "Revising Representation and Target Deviations for Accurate Human Pose Estimation",
+      "venue": "IEEE Transactions on Neural Networks and Learning Systems 2025",
+      "url": "https://doi.org/10.1109/tnnls.2025.3569464"
+    },
+    {
+      "title": "Learning physical-aware diffusion priors for zero-shot restoration of scattering-affected images",
+      "venue": "Pattern Recognition 2025",
+      "url": "https://doi.org/10.1016/j.patcog.2025.111473"
+    },
+    {
+      "title": "Parameter-efficient multimodal adaptation for adverse condition depth estimation",
+      "venue": "Expert Systems with Applications 2026",
+      "url": "https://doi.org/10.1016/j.eswa.2025.130600"
+    },
+    {
+      "title": "Unprejudiced Training Auxiliary Tasks Makes Primary Better: A Multitask Learning Perspective",
+      "venue": "IEEE Transactions on Neural Networks and Learning Systems 2025",
+      "url": "https://doi.org/10.1109/tnnls.2024.3462788"
+    },
+    {
+      "title": "NIR-Assisted Image Denoising: A Selective Fusion Approach and a Real-World Benchmark Dataset",
+      "venue": "IEEE Transactions on Multimedia 2025",
+      "url": "https://doi.org/10.1109/tmm.2024.3521833"
+    },
+    {
+      "title": "No-Reference Stereoscopic Omnidirectional Image Quality Assessment via a Binocular Viewport Hypergraph Convolutional Network",
+      "venue": "IEEE Transactions on Circuits and Systems for Video Technology 2025",
+      "url": "https://doi.org/10.1109/tcsvt.2025.3538511"
+    },
+    {
+      "title": "LNeRV: Disentangled Latent Representation for Semantic-Aware Video Dynamics Modeling",
+      "venue": "IEEE Transactions on Circuits and Systems for Video Technology 2026",
+      "url": "https://doi.org/10.1109/tcsvt.2026.3698339"
+    },
+    {
+      "title": "Tri-Domain Filtering Transformer for CT Metal Artifact Reduction",
+      "venue": "IEEE Transactions on Radiation and Plasma Medical Sciences 2026",
+      "url": "https://doi.org/10.1109/trpms.2025.3643857"
+    },
+    {
+      "title": "AnimateAnywhere: Rouse the Background in Human Image Animation",
+      "venue": "IEEE Transactions on Multimedia 2026",
+      "url": "https://doi.org/10.1109/tmm.2026.3729111"
+    },
+    {
+      "title": "A Perception CNN for Facial Expression Recognition",
+      "venue": "IEEE Transactions on Image Processing 2025",
+      "url": "https://doi.org/10.1109/tip.2025.3637715"
+    },
+    {
+      "title": "Generalize LMMs to Versatile Visual Modalities via Fabricated Modality Synthesis",
+      "venue": "Lecture Notes in Computer Science 2026",
+      "url": "https://doi.org/10.1007/978-3-032-37135-5_7"
+    },
+    {
+      "title": "WS-SAM: Generalizing SAM to Weakly Supervised Object Detection With Category Label",
+      "venue": "IEEE Transactions on Image Processing 2025",
+      "url": "https://doi.org/10.1109/tip.2025.3581729"
+    },
+    {
+      "title": "Self-Supervised Learning for Real-World Super-Resolution From Dual and Multiple Zoomed Observations",
+      "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence 2025",
+      "url": "https://doi.org/10.1109/tpami.2024.3379736"
+    },
+    {
+      "title": "ProGBA: Prompt Guided Bayesian Augmentation for Zero-Shot Domain Adaptation",
+      "venue": "Lecture Notes in Computer Science 2025",
+      "url": "https://doi.org/10.1007/978-3-031-91767-7_17"
+    },
+    {
+      "title": "Enhancing No-Reference Audio-Visual Quality Assessment via Joint Cross-Attention Fusion",
+      "venue": "IEEE Signal Processing Letters 2025",
+      "url": "https://doi.org/10.1109/lsp.2024.3522855"
+    },
+    {
+      "title": "Vision–Language Collaborative Representation Learning for Action Quality Assessment",
+      "venue": "IEEE Transactions on Image Processing 2026",
+      "url": "https://doi.org/10.1109/tip.2026.3683256"
+    },
+    {
+      "title": "FILP-3D: Enhancing 3D few-shot class-incremental learning with pre-trained vision-language models",
+      "venue": "Pattern Recognition 2025",
+      "url": "https://doi.org/10.1016/j.patcog.2025.111558"
+    },
+    {
+      "title": "Spatial-Temporal Saliency Guided Unbiased Contrastive Learning for Video Scene Graph Generation",
+      "venue": "IEEE Transactions on Multimedia 2025",
+      "url": "https://doi.org/10.1109/tmm.2025.3557688"
+    },
+    {
+      "title": "Latent Code Augmentation Based on Stable Diffusion for Data-Free Substitute Attacks",
+      "venue": "IEEE Transactions on Neural Networks and Learning Systems 2025",
+      "url": "https://doi.org/10.1109/tnnls.2025.3526338"
+    },
+    {
+      "title": "Language-Guided Graph Representation Learning for Video Summarization",
+      "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence 2026",
+      "url": "https://doi.org/10.1109/tpami.2025.3633657"
+    },
+    {
+      "title": "Relationship Quantification of Image Degradations",
+      "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence 2025",
+      "url": "https://doi.org/10.1109/tpami.2025.3568690"
+    },
+    {
+      "title": "Text to Image for Multi-Label Image Recognition With Joint Prompt-Adapter Learning",
+      "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence 2025",
+      "url": "https://doi.org/10.1109/tpami.2025.3573852"
+    },
+    {
+      "title": "GradingBench: Evaluating End-to-End Compositional Reasoning of MLLMs for Automated Exam Grading",
+      "venue": "Lecture Notes in Computer Science 2026",
+      "url": "https://doi.org/10.1007/978-3-032-37467-7_12"
+    },
+    {
+      "title": "GLOG: Graph-based Component Relationship Modeling for Few-shot Logical Anomaly Detection",
+      "venue": "Proceedings of the 34th ACM International Conference on Multimedia 2026",
+      "url": "https://doi.org/10.1145/3767308.3836478"
+    },
+    {
+      "title": "UniM$$^2$$AE: Multi-modal Masked Autoencoders with Unified 3D Representation for 3D Perception in Autonomous Driving",
+      "venue": "book-chapter 2025",
+      "url": "https://doi.org/10.1007/978-3-031-72670-5_17"
+    },
+    {
+      "title": "Generative Inbetweening through Frame-wise Conditions-Driven Video Generation",
+      "venue": "CVPR 2025",
+      "url": "https://openaccess.thecvf.com/content/CVPR2025/html/Zhu_Generative_Inbetweening_through_Frame-wise_Conditions-Driven_Video_Generation_CVPR_2025_paper.html"
+    },
+    {
+      "title": "MC^2: Multi-concept Guidance for Customized Multi-concept Generation",
+      "venue": "CVPR 2025",
+      "url": "https://openaccess.thecvf.com/content/CVPR2025/html/Jiang_MC2_Multi-concept_Guidance_for_Customized__Multi-concept_Generation_CVPR_2025_paper.html"
+    },
+    {
+      "title": "ACE: Anti-Editing Concept Erasure in Text-to-Image Models",
+      "venue": "CVPR 2025",
+      "url": "https://openaccess.thecvf.com/content/CVPR2025/html/Wang_ACE_Anti-Editing_Concept_Erasure_in_Text-to-Image_Models_CVPR_2025_paper.html"
+    },
+    {
+      "title": "CASP: Consistency-aware Audio-induced Saliency Prediction Model for Omnidirectional Video",
+      "venue": "CVPR 2025",
+      "url": "https://openaccess.thecvf.com/content/CVPR2025/html/Wan_CASP_Consistency-aware_Audio-induced_Saliency_Prediction_Model_for_Omnidirectional_Video_CVPR_2025_paper.html"
+    },
+    {
+      "title": "S2Gaussian: Sparse-View Super-Resolution 3D Gaussian Splatting",
+      "venue": "CVPR 2025",
+      "url": "https://openaccess.thecvf.com/content/CVPR2025/html/Wan_S2Gaussian_Sparse-View_Super-Resolution_3D_Gaussian_Splatting_CVPR_2025_paper.html"
+    },
+    {
+      "title": "ArtHOI: Taming Foundation Models for Monocular 4D Reconstruction of Hand-Articulated-Object Interactions",
+      "venue": "CVPR 2026",
+      "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Wang_ArtHOI_Taming_Foundation_Models_for_Monocular_4D_Reconstruction_of_Hand-Articulated-Object_CVPR_2026_paper.html"
+    },
+    {
+      "title": "HP-Edit: A Human-Preference Post-Training Framework for Image Editing",
+      "venue": "CVPR 2026",
+      "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Li_HP-Edit_A_Human-Preference_Post-Training_Framework_for_Image_Editing_CVPR_2026_paper.html"
+    },
+    {
+      "title": "CGL: Advancing Continual GUI Learning via Reinforcement Fine-Tuning",
+      "venue": "CVPR 2026",
+      "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Yao_CGL_Advancing_Continual_GUI_Learning_via_Reinforcement_Fine-Tuning_CVPR_2026_paper.html"
+    },
+    {
+      "title": "Premier: Personalized Preference Modulation with Learnable User Embedding in Text-to-Image Generation",
+      "venue": "CVPR 2026",
+      "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Wang_Premier_Personalized_Preference_Modulation_with_Learnable_User_Embedding_in_Text-to-Image_CVPR_2026_paper.html"
+    },
+    {
+      "title": "Cluster-Wise Spatio-Temporal Masking for Efficient Video-Language Pretraining",
+      "venue": "CVPR 2026",
+      "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Zhuang_Cluster-Wise_Spatio-Temporal_Masking_for_Efficient_Video-Language_Pretraining_CVPR_2026_paper.html"
+    },
+    {
+      "title": "CREval: An Automated Interpretable Evaluation for Creative Image Manipulation under Complex Instructions",
+      "venue": "CVPR 2026",
+      "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Wang_CREval_An_Automated_Interpretable_Evaluation_for_Creative_Image_Manipulation_under_CVPR_2026_paper.html"
+    },
+    {
+      "title": "S$^2$AM3D: Scale-controllable Part Segmentation of 3D Point Clouds",
+      "venue": "CVPR 2026",
+      "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Su_S2AM3D_Scale-controllable_Part_Segmentation_of_3D_Point_Clouds_CVPR_2026_paper.html"
+    },
+    {
+      "title": "Mind the Generative Details: Direct Localized Detail Preference Optimization for Video Diffusion Models",
+      "venue": "CVPR 2026",
+      "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Huang_Mind_the_Generative_Details_Direct_Localized_Detail_Preference_Optimization_for_CVPR_2026_paper.html"
+    },
+    {
+      "title": "SelfHVD: Self-Supervised Handheld Video Deblurring",
+      "venue": "CVPR 2026",
+      "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Xu_SelfHVD_Self-Supervised_Handheld_Video_Deblurring_CVPR_2026_paper.html"
+    },
+    {
+      "title": "Integrating Visual Interpretation and Linguistic Reasoning for Geometric Problem Solving",
+      "venue": "ICCV 2025",
+      "url": "https://openaccess.thecvf.com/content/ICCV2025/html/Guo_Integrating_Visual_Interpretation_and_Linguistic_Reasoning_for_Geometric_Problem_Solving_ICCV_2025_paper.html"
+    },
+    {
+      "title": "ReMP-AD: Retrieval-enhanced Multi-modal Prompt Fusion for Few-Shot Industrial Visual Anomaly Detection",
+      "venue": "ICCV 2025",
+      "url": "https://openaccess.thecvf.com/content/ICCV2025/html/Ma_ReMP-AD_Retrieval-enhanced_Multi-modal_Prompt_Fusion_for_Few-Shot_Industrial_Visual_Anomaly_ICCV_2025_paper.html"
+    },
+    {
+      "title": "Rethinking Cross-Modal Interaction in Multimodal Diffusion Transformers",
+      "venue": "ICCV 2025",
+      "url": "https://openaccess.thecvf.com/content/ICCV2025/html/Lv_Rethinking_Cross-Modal_Interaction_in_Multimodal_Diffusion_Transformers_ICCV_2025_paper.html"
+    },
+    {
+      "title": "Triad: Empowering LMM-based Anomaly Detection with Expert-guided Region-of-Interest Tokenizer and Manufacturing Process",
+      "venue": "ICCV 2025",
+      "url": "https://openaccess.thecvf.com/content/ICCV2025/html/Li_Triad_Empowering_LMM-based_Anomaly_Detection_with_Expert-guided_Region-of-Interest_Tokenizer_and_ICCV_2025_paper.html"
+    },
+    {
+      "title": "FramePainter: Endowing Interactive Image Editing with Video Diffusion Priors",
+      "venue": "ICCV 2025",
+      "url": "https://openaccess.thecvf.com/content/ICCV2025/html/Zhang_FramePainter_Endowing_Interactive_Image_Editing_with_Video_Diffusion_Priors_ICCV_2025_paper.html"
+    },
+    {
+      "title": "QR-LoRA: Efficient and Disentangled Fine-tuning via QR Decomposition for Customized Generation",
+      "venue": "ICCV 2025",
+      "url": "https://openaccess.thecvf.com/content/ICCV2025/html/Yang_QR-LoRA_Efficient_and_Disentangled_Fine-tuning_via_QR_Decomposition_for_Customized_ICCV_2025_paper.html"
+    },
+    {
+      "title": "NTIRE 2025 Challenge on Real-World Face Restoration: Methods and Results",
+      "venue": "NTIRE 2025",
+      "url": "https://openaccess.thecvf.com/content/CVPR2025W/NTIRE/html/Chen_NTIRE_2025_Challenge_on_Real-World_Face_Restoration_Methods_and_Results_CVPRW_2025_paper.html"
+    },
+    {
+      "title": "VitaGlyph: Vitalizing Artistic Typography with Flexible Dual-branch Diffusion Models",
+      "venue": "WACV 2026",
+      "url": "https://openaccess.thecvf.com/content/WACV2026/html/Feng_VitaGlyph_Vitalizing_Artistic_Typography_with_Flexible_Dual-branch_Diffusion_Models_WACV_2026_paper.html"
+    }
+  ]
+}

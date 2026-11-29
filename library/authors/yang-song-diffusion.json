@@ -1,0 +1,32 @@
+{
+  "retrieved_at": "2026-11-28",
+  "sources": [
+    {"url": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/7e9c2053258b1bdd32ff2654802cd594-Abstract-Conference.html", "retrieved_at": "2026-11-28"},
+    {"url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Zhang_Improving_Diffusion_Inverse_Problem_Solving_with_Decoupled_Noise_Annealing_CVPR_2025_paper.pdf", "retrieved_at": "2026-11-28"},
+    {"url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/d5bda93cd36f470fc9b175bbcd9cddab-Paper-Conference.pdf", "retrieved_at": "2026-11-28"},
+    {"url": "https://media.eventhosts.cc/Conferences/CVPR2026/CVPR_main_conf_2026_15.pdf", "retrieved_at": "2026-11-28"},
+    {"url": "https://openaccess.thecvf.com/content/CVPR2026/supplemental/Zhang_SpeeDiff_Scalable_Pixel-Anchored_CVPR_2026_supplemental.pdf", "retrieved_at": "2026-11-28"}
+  ],
+  "publications": [
+    {
+      "title": "Simplifying, Stabilizing and Scaling Continuous-time Consistency Models",
+      "venue": "ICLR 2025",
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/7e9c2053258b1bdd32ff2654802cd594-Abstract-Conference.html"
+    },
+    {
+      "title": "Improving Diffusion Inverse Problem Solving with Decoupled Noise Annealing",
+      "venue": "CVPR 2025",
+      "url": "https://openaccess.thecvf.com/content/CVPR2025/html/Zhang_Improving_Diffusion_Inverse_Problem_Solving_with_Decoupled_Noise_Annealing_CVPR_2025_paper.html"
+    },
+    {
+      "title": "Split Gibbs Discrete Diffusion Posterior Sampling",
+      "venue": "NeurIPS 2025",
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/d5bda93cd36f470fc9b175bbcd9cddab-Abstract-Conference.html"
+    },
+    {
+      "title": "SpeeDiff: Scalable Pixel-Anchored End-to-End Latent Diffusion Model",
+      "venue": "CVPR 2026",
+      "url": "https://media.eventhosts.cc/Conferences/CVPR2026/CVPR_main_conf_2026_15.pdf"
+    }
+  ]
+}

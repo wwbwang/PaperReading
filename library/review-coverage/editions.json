@@ -1,0 +1,1388 @@
+{
+  "checked_at": "2026-11-29",
+  "measure": "按届次及论文 ID 计数。会议审稿覆盖数使用可追溯的公开评审段落。受邀期刊展示与 MLRC 复现展示另计。",
+  "totals": {
+    "papers": 154511,
+    "with_text": 96232,
+    "checked_empty": 2481,
+    "without_verified_result": 55374,
+    "review_notes": 338290,
+    "journal_presentations": 408,
+    "reproduction_presentations": 16
+  },
+  "by_policy": {
+    "confidential_process": {
+      "papers": 13251,
+      "with_text": 0,
+      "checked_empty": 0,
+      "without_verified_result": 13251,
+      "review_notes": 0
+    },
+    "no_snapshot": {
+      "papers": 0,
+      "with_text": 0,
+      "checked_empty": 0,
+      "without_verified_result": 0,
+      "review_notes": 0
+    },
+    "release_unconfirmed": {
+      "papers": 25092,
+      "with_text": 0,
+      "checked_empty": 0,
+      "without_verified_result": 24888,
+      "review_notes": 0,
+      "journal_presentations": 204
+    },
+    "not_released": {
+      "papers": 15063,
+      "with_text": 0,
+      "checked_empty": 0,
+      "without_verified_result": 15063,
+      "review_notes": 0
+    },
+    "open_discussion": {
+      "papers": 74275,
+      "with_text": 71794,
+      "checked_empty": 2481,
+      "without_verified_result": 0,
+      "review_notes": 248996
+    },
+    "accepted_and_opt_in": {
+      "papers": 25856,
+      "with_text": 24438,
+      "checked_empty": 0,
+      "without_verified_result": 1198,
+      "review_notes": 89294,
+      "journal_presentations": 204,
+      "reproduction_presentations": 16
+    },
+    "author_disclosure": {
+      "papers": 974,
+      "with_text": 0,
+      "checked_empty": 0,
+      "without_verified_result": 974,
+      "review_notes": 0
+    }
+  },
+  "editions": [
+    {
+      "venue": "aaai",
+      "year": 2025,
+      "snapshot": "available",
+      "policy": {
+        "code": "confidential_process",
+        "label": "官方规定审稿流程保密。尚未核实决定后由会议或出版方统一公开评审。",
+        "url": "https://aaai.org/wp-content/uploads/2024/11/Publications_Ethics_and_Malpractice_Statement-July-2024_v3.pdf"
+      },
+      "papers": 3486,
+      "with_text": 0,
+      "checked_empty": 0,
+      "without_verified_result": 3486,
+      "review_notes": 0,
+      "publisher_metadata": {
+        "examined_local_dois": 3486,
+        "article_review_links": {}
+      }
+    },
+    {
+      "venue": "aaai",
+      "year": 2026,
+      "snapshot": "available",
+      "policy": {
+        "code": "confidential_process",
+        "label": "官方规定审稿流程保密。尚未核实决定后由会议或出版方统一公开评审。",
+        "url": "https://aaai.org/wp-content/uploads/2024/11/Publications_Ethics_and_Malpractice_Statement-July-2024_v3.pdf"
+      },
+      "papers": 4920,
+      "with_text": 0,
+      "checked_empty": 0,
+      "without_verified_result": 4920,
+      "review_notes": 0,
+      "publisher_metadata": {
+        "examined_local_dois": 4920,
+        "article_review_links": {}
+      }
+    },
+    {
+      "venue": "aaai",
+      "year": 2027,
+      "snapshot": "unavailable",
+      "policy": {
+        "code": "no_snapshot",
+        "label": "该届本地尚无论文记录。",
+        "url": "https://ojs.aaai.org/index.php/AAAI"
+      },
+      "papers": 0,
+      "with_text": 0,
+      "checked_empty": 0,
+      "without_verified_result": 0,
+      "review_notes": 0
+    },
+    {
+      "venue": "accv",
+      "year": 2025,
+      "snapshot": "not_held",
+      "policy": {
+        "code": "no_snapshot",
+        "label": "该届本地尚无论文记录。",
+        "url": "https://accv2026.org/"
+      },
+      "papers": 0,
+      "with_text": 0,
+      "checked_empty": 0,
+      "without_verified_result": 0,
+      "review_notes": 0
+    },
+    {
+      "venue": "accv",
+      "year": 2026,
+      "snapshot": "available",
+      "policy": {
+        "code": "confidential_process",
+        "label": "官方规定审稿流程保密。尚未核实决定后由会议或出版方统一公开评审。",
+        "url": "https://accv2026.org/submissions/author-guidelines/"
+      },
+      "papers": 378,
+      "with_text": 0,
+      "checked_empty": 0,
+      "without_verified_result": 378,
+      "review_notes": 0
+    },
+    {
+      "venue": "accv",
+      "year": 2027,
+      "snapshot": "not_held",
+      "policy": {
+        "code": "no_snapshot",
+        "label": "该届本地尚无论文记录。",
+        "url": "https://accv2026.org/"
+      },
+      "papers": 0,
+      "with_text": 0,
+      "checked_empty": 0,
+      "without_verified_result": 0,
+      "review_notes": 0
+    },
+    {
+      "venue": "acmmm",
+      "year": 2025,
+      "snapshot": "available",
+      "policy": {
+        "code": "release_unconfirmed",
+        "label": "公开资料介绍了论文或评审流程，尚未核实面向公众的逐篇审稿正文来源。",
+        "url": "https://acmmm2025.org/call-for-papers/"
+      },
+      "papers": 1519,
+      "with_text": 0,
+      "checked_empty": 0,
+      "without_verified_result": 1519,
+      "review_notes": 0,
+      "publisher_metadata": {
+        "examined_local_dois": 1519,
+        "article_review_links": {}
+      }
+    },
+    {
+      "venue": "acmmm",
+      "year": 2026,
+      "snapshot": "available",
+      "policy": {
+        "code": "release_unconfirmed",
+        "label": "公开资料介绍了论文或评审流程，尚未核实面向公众的逐篇审稿正文来源。",
+        "url": "https://2026.acmmm.org/site/review-process-guidelines.html"
+      },
+      "papers": 1974,
+      "with_text": 0,
+      "checked_empty": 0,
+      "without_verified_result": 1974,
+      "review_notes": 0,
+      "publisher_metadata": {
+        "examined_local_dois": 1918,
+        "article_review_links": {}
+      }
+    },
+    {
+      "venue": "acmmm",
+      "year": 2027,
+      "snapshot": "unavailable",
+      "policy": {
+        "code": "no_snapshot",
+        "label": "该届本地尚无论文记录。",
+        "url": "https://www.acmmm.org/"
+      },
+      "papers": 0,
+      "with_text": 0,
+      "checked_empty": 0,
+      "without_verified_result": 0,
+      "review_notes": 0
+    },
+    {
+      "venue": "aim",
+      "year": 2025,
+      "snapshot": "available",
+      "policy": {
+        "code": "release_unconfirmed",
+        "label": "公开资料介绍了论文或评审流程，尚未核实面向公众的逐篇审稿正文来源。",
+        "url": "https://www.cvlai.net/aim/2025/"
+      },
+      "papers": 27,
+      "with_text": 0,
+      "checked_empty": 0,
+      "without_verified_result": 27,
+      "review_notes": 0
+    },
+    {
+      "venue": "aim",
+      "year": 2026,
+      "snapshot": "unavailable",
+      "policy": {
+        "code": "no_snapshot",
+        "label": "该届本地尚无论文记录。",
+        "url": "https://www.cvlai.net/aim/2025/"
+      },
+      "papers": 0,
+      "with_text": 0,
+      "checked_empty": 0,
+      "without_verified_result": 0,
+      "review_notes": 0
+    },
+    {
+      "venue": "aim",
+      "year": 2027,
+      "snapshot": "unavailable",
+      "policy": {
+        "code": "no_snapshot",
+        "label": "该届本地尚无论文记录。",
+        "url": "https://www.cvlai.net/aim/2025/"
+      },
+      "papers": 0,
+      "with_text": 0,
+      "checked_empty": 0,
+      "without_verified_result": 0,
+      "review_notes": 0
+    },
+    {
+      "venue": "bmvc",
+      "year": 2025,
+      "snapshot": "available",
+      "policy": {
+        "code": "not_released",
+        "label": "本届官方明确说明审稿意见和作者回复不会向公众发布。",
+        "url": "https://bmvc2025.bmva.org/authors/author-guidelines/"
+      },
+      "papers": 276,
+      "with_text": 0,
+      "checked_empty": 0,
+      "without_verified_result": 276,
+      "review_notes": 0
+    },
+    {
+      "venue": "bmvc",
+      "year": 2026,
+      "snapshot": "available",
+      "policy": {
+        "code": "not_released",
+        "label": "本届官方明确说明审稿意见和作者回复不会向公众发布。",
+        "url": "https://bmvc2026.bmva.org/authors/author-guidelines/"
+      },
+      "papers": 405,
+      "with_text": 0,
+      "checked_empty": 0,
+      "without_verified_result": 405,
+      "review_notes": 0,
+      "publisher_metadata": {
+        "examined_local_dois": 0,
+        "article_review_links": {}
+      }
+    },
+    {
+      "venue": "bmvc",
+      "year": 2027,
+      "snapshot": "unavailable",
+      "policy": {
+        "code": "no_snapshot",
+        "label": "该届本地尚无论文记录。",
+        "url": "https://www.bmva.org/bmvc"
+      },
+      "papers": 0,
+      "with_text": 0,
+      "checked_empty": 0,
+      "without_verified_result": 0,
+      "review_notes": 0
+    },
+    {
+      "venue": "cvpr",
+      "year": 2025,
+      "snapshot": "available",
+      "policy": {
+        "code": "not_released",
+        "label": "本届官方明确说明审稿意见和作者回复不会向公众发布。",
+        "url": "https://cvpr.thecvf.com/Conferences/2025/AuthorGuidelines"
+      },
+      "papers": 2871,
+      "with_text": 0,
+      "checked_empty": 0,
+      "without_verified_result": 2871,
+      "review_notes": 0,
+      "publisher_metadata": {
+        "examined_local_dois": 0,
+        "article_review_links": {}
+      }
+    },
+    {
+      "venue": "cvpr",
+      "year": 2026,
+      "snapshot": "available",
+      "policy": {
+        "code": "not_released",
+        "label": "本届官方明确说明审稿意见和作者回复不会向公众发布。",
+        "url": "https://cvpr.thecvf.com/Conferences/2026/AuthorGuidelines"
+      },
+      "papers": 4068,
+      "with_text": 0,
+      "checked_empty": 0,
+      "without_verified_result": 4068,
+      "review_notes": 0
+    },
+    {
+      "venue": "cvpr",
+      "year": 2027,
+      "snapshot": "unavailable",
+      "policy": {
+        "code": "no_snapshot",
+        "label": "该届本地尚无论文记录。",
+        "url": "https://cvpr.thecvf.com/"
+      },
+      "papers": 0,
+      "with_text": 0,
+      "checked_empty": 0,
+      "without_verified_result": 0,
+      "review_notes": 0
+    },
+    {
+      "venue": "eccv",
+      "year": 2025,
+      "snapshot": "not_held",
+      "policy": {
+        "code": "no_snapshot",
+        "label": "该届本地尚无论文记录。",
+        "url": "https://www.ecva.net/papers.php"
+      },
+      "papers": 0,
+      "with_text": 0,
+      "checked_empty": 0,
+      "without_verified_result": 0,
+      "review_notes": 0
+    },
+    {
+      "venue": "eccv",
+      "year": 2026,
+      "snapshot": "available",
+      "policy": {
+        "code": "not_released",
+        "label": "本届官方明确说明审稿意见和作者回复不会向公众发布。",
+        "url": "https://eccv.ecva.net/Conferences/2026/SubmissionPolicies"
+      },
+      "papers": 2835,
+      "with_text": 0,
+      "checked_empty": 0,
+      "without_verified_result": 2835,
+      "review_notes": 0,
+      "publisher_metadata": {
+        "examined_local_dois": 0,
+        "article_review_links": {}
+      }
+    },
+    {
+      "venue": "eccv",
+      "year": 2027,
+      "snapshot": "not_held",
+      "policy": {
+        "code": "no_snapshot",
+        "label": "该届本地尚无论文记录。",
+        "url": "https://www.ecva.net/papers.php"
+      },
+      "papers": 0,
+      "with_text": 0,
+      "checked_empty": 0,
+      "without_verified_result": 0,
+      "review_notes": 0
+    },
+    {
+      "venue": "icassp",
+      "year": 2025,
+      "snapshot": "available",
+      "policy": {
+        "code": "release_unconfirmed",
+        "label": "公开资料介绍了论文或评审流程，尚未核实面向公众的逐篇审稿正文来源。",
+        "url": "https://www.ieeeicassp.org/"
+      },
+      "papers": 3421,
+      "with_text": 0,
+      "checked_empty": 0,
+      "without_verified_result": 3421,
+      "review_notes": 0,
+      "publisher_metadata": {
+        "examined_local_dois": 2868,
+        "article_review_links": {}
+      }
+    },
+    {
+      "venue": "icassp",
+      "year": 2026,
+      "snapshot": "available",
+      "policy": {
+        "code": "release_unconfirmed",
+        "label": "公开资料介绍了论文或评审流程，尚未核实面向公众的逐篇审稿正文来源。",
+        "url": "https://2026.ieeeicassp.org/camera-ready-instructions/"
+      },
+      "papers": 4731,
+      "with_text": 0,
+      "checked_empty": 0,
+      "without_verified_result": 4584,
+      "review_notes": 0,
+      "journal_presentations": 147,
+      "publisher_metadata": {
+        "examined_local_dois": 3134,
+        "article_review_links": {}
+      }
+    },
+    {
+      "venue": "icassp",
+      "year": 2027,
+      "snapshot": "unavailable",
+      "policy": {
+        "code": "no_snapshot",
+        "label": "该届本地尚无论文记录。",
+        "url": "https://www.ieeeicassp.org/"
+      },
+      "papers": 0,
+      "with_text": 0,
+      "checked_empty": 0,
+      "without_verified_result": 0,
+      "review_notes": 0
+    },
+    {
+      "venue": "iccv",
+      "year": 2025,
+      "snapshot": "available",
+      "policy": {
+        "code": "not_released",
+        "label": "本届官方明确说明审稿意见和作者回复不会向公众发布。",
+        "url": "https://iccv.thecvf.com/Conferences/2025/AuthorGuidelines"
+      },
+      "papers": 2702,
+      "with_text": 0,
+      "checked_empty": 0,
+      "without_verified_result": 2702,
+      "review_notes": 0
+    },
+    {
+      "venue": "iccv",
+      "year": 2026,
+      "snapshot": "not_held",
+      "policy": {
+        "code": "no_snapshot",
+        "label": "该届本地尚无论文记录。",
+        "url": "https://iccv.thecvf.com/"
+      },
+      "papers": 0,
+      "with_text": 0,
+      "checked_empty": 0,
+      "without_verified_result": 0,
+      "review_notes": 0
+    },
+    {
+      "venue": "iccv",
+      "year": 2027,
+      "snapshot": "unavailable",
+      "policy": {
+        "code": "no_snapshot",
+        "label": "该届本地尚无论文记录。",
+        "url": "https://iccv.thecvf.com/"
+      },
+      "papers": 0,
+      "with_text": 0,
+      "checked_empty": 0,
+      "without_verified_result": 0,
+      "review_notes": 0
+    },
+    {
+      "venue": "icip",
+      "year": 2025,
+      "snapshot": "available",
+      "policy": {
+        "code": "release_unconfirmed",
+        "label": "公开资料介绍了论文或评审流程，尚未核实面向公众的逐篇审稿正文来源。",
+        "url": "https://www.ieeeicip.org/"
+      },
+      "papers": 511,
+      "with_text": 0,
+      "checked_empty": 0,
+      "without_verified_result": 484,
+      "review_notes": 0,
+      "journal_presentations": 27,
+      "publisher_metadata": {
+        "examined_local_dois": 483,
+        "article_review_links": {}
+      }
+    },
+    {
+      "venue": "icip",
+      "year": 2026,
+      "snapshot": "available",
+      "policy": {
+        "code": "release_unconfirmed",
+        "label": "公开资料介绍了论文或评审流程，尚未核实面向公众的逐篇审稿正文来源。",
+        "url": "https://2026.ieeeicip.org/editorial-policies/"
+      },
+      "papers": 741,
+      "with_text": 0,
+      "checked_empty": 0,
+      "without_verified_result": 711,
+      "review_notes": 0,
+      "journal_presentations": 30,
+      "publisher_metadata": {
+        "examined_local_dois": 635,
+        "article_review_links": {}
+      }
+    },
+    {
+      "venue": "icip",
+      "year": 2027,
+      "snapshot": "unavailable",
+      "policy": {
+        "code": "no_snapshot",
+        "label": "该届本地尚无论文记录。",
+        "url": "https://www.ieeeicip.org/"
+      },
+      "papers": 0,
+      "with_text": 0,
+      "checked_empty": 0,
+      "without_verified_result": 0,
+      "review_notes": 0
+    },
+    {
+      "venue": "iclr",
+      "year": 2025,
+      "snapshot": "available",
+      "policy": {
+        "code": "open_discussion",
+        "label": "公开审稿。逐篇是否有正文以官方 note 或可追溯归档为准。",
+        "url": "https://iclr.cc/Conferences/2025/CallForPapers"
+      },
+      "latest_text_cache_date": "2026-05-08",
+      "papers": 11672,
+      "with_text": 11520,
+      "checked_empty": 152,
+      "without_verified_result": 0,
+      "review_notes": 46748
+    },
+    {
+      "venue": "iclr",
+      "year": 2026,
+      "snapshot": "existing",
+      "policy": {
+        "code": "open_discussion",
+        "label": "公开审稿。逐篇是否有正文以官方 note 或可追溯归档为准。",
+        "url": "https://iclr.cc/Conferences/2026/AuthorGuide"
+      },
+      "latest_text_cache_date": "2026-11-16",
+      "papers": 19814,
+      "with_text": 19474,
+      "checked_empty": 340,
+      "without_verified_result": 0,
+      "review_notes": 75859
+    },
+    {
+      "venue": "iclr",
+      "year": 2027,
+      "snapshot": "existing",
+      "policy": {
+        "code": "open_discussion",
+        "label": "公开审稿。逐篇是否有正文以官方 note 或可追溯归档为准。",
+        "url": "https://iclr.cc/Conferences/2027/ReviewerGuidelines"
+      },
+      "latest_text_cache_date": "2026-11-15",
+      "papers": 42789,
+      "with_text": 40800,
+      "checked_empty": 1989,
+      "without_verified_result": 0,
+      "review_notes": 126389
+    },
+    {
+      "venue": "icml",
+      "year": 2025,
+      "snapshot": "available",
+      "policy": {
+        "code": "accepted_and_opt_in",
+        "label": "录取论文公开审稿，拒稿作者可选择公开。是否已取得逐篇正文另行统计。",
+        "url": "https://icml.cc/Conferences/2025/PeerReviewFAQ"
+      },
+      "latest_text_cache_date": "2026-08-10",
+      "papers": 3526,
+      "with_text": 3518,
+      "checked_empty": 0,
+      "without_verified_result": 0,
+      "review_notes": 13471,
+      "journal_presentations": 8
+    },
+    {
+      "venue": "icml",
+      "year": 2026,
+      "snapshot": "available",
+      "policy": {
+        "code": "accepted_and_opt_in",
+        "label": "录取论文公开审稿，拒稿作者可选择公开。是否已取得逐篇正文另行统计。",
+        "url": "https://icml.cc/Conferences/2026/PeerReviewFAQ"
+      },
+      "latest_text_cache_date": "2026-11-10",
+      "papers": 6870,
+      "with_text": 6796,
+      "checked_empty": 0,
+      "without_verified_result": 0,
+      "review_notes": 26125,
+      "journal_presentations": 74,
+      "publisher_metadata": {
+        "examined_local_dois": 0,
+        "article_review_links": {}
+      }
+    },
+    {
+      "venue": "icml",
+      "year": 2027,
+      "snapshot": "unavailable",
+      "policy": {
+        "code": "no_snapshot",
+        "label": "该届本地尚无论文记录。",
+        "url": "https://icml.cc/"
+      },
+      "papers": 0,
+      "with_text": 0,
+      "checked_empty": 0,
+      "without_verified_result": 0,
+      "review_notes": 0
+    },
+    {
+      "venue": "ijcai",
+      "year": 2025,
+      "snapshot": "available",
+      "policy": {
+        "code": "release_unconfirmed",
+        "label": "公开资料介绍了论文或评审流程，尚未核实面向公众的逐篇审稿正文来源。",
+        "url": "https://2025.ijcai.org/reviewers-faq/"
+      },
+      "papers": 1280,
+      "with_text": 0,
+      "checked_empty": 0,
+      "without_verified_result": 1280,
+      "review_notes": 0,
+      "publisher_metadata": {
+        "examined_local_dois": 0,
+        "article_review_links": {}
+      }
+    },
+    {
+      "venue": "ijcai",
+      "year": 2026,
+      "snapshot": "available",
+      "policy": {
+        "code": "author_disclosure",
+        "label": "审稿流程保密，收到评审的作者可以匿名披露；未找到会议统一公开的逐篇名单。",
+        "url": "https://2026.ijcai.org/principles-of-peer-review-and-recognition/"
+      },
+      "papers": 974,
+      "with_text": 0,
+      "checked_empty": 0,
+      "without_verified_result": 974,
+      "review_notes": 0,
+      "publisher_metadata": {
+        "examined_local_dois": 0,
+        "article_review_links": {}
+      }
+    },
+    {
+      "venue": "ijcai",
+      "year": 2027,
+      "snapshot": "unavailable",
+      "policy": {
+        "code": "no_snapshot",
+        "label": "该届本地尚无论文记录。",
+        "url": "https://www.ijcai.org/proceedings/"
+      },
+      "papers": 0,
+      "with_text": 0,
+      "checked_empty": 0,
+      "without_verified_result": 0,
+      "review_notes": 0
+    },
+    {
+      "venue": "ijcv",
+      "year": 2025,
+      "snapshot": "available",
+      "policy": {
+        "code": "release_unconfirmed",
+        "label": "公开资料介绍了论文或评审流程，尚未核实面向公众的逐篇审稿正文来源。",
+        "url": "https://link.springer.com/journal/11263"
+      },
+      "papers": 284,
+      "with_text": 0,
+      "checked_empty": 0,
+      "without_verified_result": 284,
+      "review_notes": 0,
+      "publisher_metadata": {
+        "examined_local_dois": 284,
+        "article_review_links": {}
+      }
+    },
+    {
+      "venue": "ijcv",
+      "year": 2026,
+      "snapshot": "available",
+      "policy": {
+        "code": "release_unconfirmed",
+        "label": "公开资料介绍了论文或评审流程，尚未核实面向公众的逐篇审稿正文来源。",
+        "url": "https://link.springer.com/journal/11263"
+      },
+      "papers": 500,
+      "with_text": 0,
+      "checked_empty": 0,
+      "without_verified_result": 500,
+      "review_notes": 0,
+      "publisher_metadata": {
+        "examined_local_dois": 500,
+        "article_review_links": {}
+      }
+    },
+    {
+      "venue": "ijcv",
+      "year": 2027,
+      "snapshot": "unavailable",
+      "policy": {
+        "code": "no_snapshot",
+        "label": "该届本地尚无论文记录。",
+        "url": "https://link.springer.com/journal/11263"
+      },
+      "papers": 0,
+      "with_text": 0,
+      "checked_empty": 0,
+      "without_verified_result": 0,
+      "review_notes": 0
+    },
+    {
+      "venue": "neurips",
+      "year": 2025,
+      "snapshot": "available",
+      "policy": {
+        "code": "accepted_and_opt_in",
+        "label": "录取论文公开审稿，拒稿作者可选择公开。是否已取得逐篇正文另行统计。",
+        "url": "https://neurips.cc/Conferences/2025/CallForPapers",
+        "tracks": {
+          "Creative AI Track": {
+            "code": "release_unconfirmed",
+            "label": "公开资料介绍了论文或评审流程，尚未核实面向公众的逐篇审稿正文来源。",
+            "url": "https://neurips.cc/Conferences/2025/CallForCreativeAI"
+          }
+        }
+      },
+      "tracks": [
+        {
+          "label": "Main Conference Track",
+          "papers": 5542,
+          "with_text": 5542,
+          "checked_empty": 0,
+          "without_verified_result": 0,
+          "review_notes": 22378
+        },
+        {
+          "label": "Datasets and Benchmarks Track",
+          "papers": 591,
+          "with_text": 591,
+          "checked_empty": 0,
+          "without_verified_result": 0,
+          "review_notes": 2328
+        },
+        {
+          "label": "Position Paper Track",
+          "papers": 95,
+          "with_text": 95,
+          "checked_empty": 0,
+          "without_verified_result": 0,
+          "review_notes": 286
+        },
+        {
+          "label": "Creative AI Track",
+          "papers": 64,
+          "with_text": 0,
+          "checked_empty": 0,
+          "without_verified_result": 64,
+          "review_notes": 0
+        }
+      ],
+      "latest_text_cache_date": "2026-08-10",
+      "papers": 6326,
+      "with_text": 6228,
+      "checked_empty": 0,
+      "without_verified_result": 64,
+      "review_notes": 24992,
+      "journal_presentations": 34,
+      "publisher_metadata": {
+        "examined_local_dois": 0,
+        "article_review_links": {}
+      }
+    },
+    {
+      "venue": "neurips",
+      "year": 2026,
+      "snapshot": "available",
+      "policy": {
+        "code": "accepted_and_opt_in",
+        "label": "录取论文公开审稿，拒稿作者可选择公开。是否已取得逐篇正文另行统计。",
+        "url": "https://neurips.cc/Conferences/2026/MainTrackHandbook",
+        "tracks": {
+          "Evaluations and Datasets Track": {
+            "code": "accepted_and_opt_in",
+            "label": "录取论文公开审稿，拒稿作者可选择公开。是否已取得逐篇正文另行统计。",
+            "url": "https://neurips.cc/Conferences/2026/EvaluationsDatasetsReviewerGuidelines"
+          },
+          "Position Paper Track": {
+            "code": "release_unconfirmed",
+            "label": "公开资料介绍了论文或评审流程，尚未核实面向公众的逐篇审稿正文来源。",
+            "url": "https://neurips.cc/Conferences/2026/CallForPositionPapers"
+          },
+          "Creative AI Track": {
+            "code": "release_unconfirmed",
+            "label": "公开资料介绍了论文或评审流程，尚未核实面向公众的逐篇审稿正文来源。",
+            "url": "https://neurips.cc/Conferences/2026/CallForCreativeAI"
+          }
+        }
+      },
+      "tracks": [
+        {
+          "label": "Main Conference Track",
+          "papers": 7897,
+          "with_text": 7896,
+          "checked_empty": 0,
+          "without_verified_result": 1,
+          "review_notes": 24706
+        },
+        {
+          "label": "Evaluations and Datasets Track",
+          "papers": 972,
+          "with_text": 0,
+          "checked_empty": 0,
+          "without_verified_result": 972,
+          "review_notes": 0
+        },
+        {
+          "label": "Position Paper Track",
+          "papers": 137,
+          "with_text": 0,
+          "checked_empty": 0,
+          "without_verified_result": 137,
+          "review_notes": 0
+        },
+        {
+          "label": "Creative AI Track",
+          "papers": 24,
+          "with_text": 0,
+          "checked_empty": 0,
+          "without_verified_result": 24,
+          "review_notes": 0
+        }
+      ],
+      "latest_text_cache_date": "2026-11-25",
+      "papers": 9134,
+      "with_text": 7896,
+      "checked_empty": 0,
+      "without_verified_result": 1134,
+      "review_notes": 24706,
+      "journal_presentations": 88,
+      "reproduction_presentations": 16,
+      "publisher_metadata": {
+        "examined_local_dois": 0,
+        "article_review_links": {}
+      }
+    },
+    {
+      "venue": "neurips",
+      "year": 2027,
+      "snapshot": "unavailable",
+      "policy": {
+        "code": "no_snapshot",
+        "label": "该届本地尚无论文记录。",
+        "url": "https://neurips.cc/"
+      },
+      "papers": 0,
+      "with_text": 0,
+      "checked_empty": 0,
+      "without_verified_result": 0,
+      "review_notes": 0
+    },
+    {
+      "venue": "ntire",
+      "year": 2025,
+      "snapshot": "available",
+      "policy": {
+        "code": "release_unconfirmed",
+        "label": "公开资料介绍了论文或评审流程，尚未核实面向公众的逐篇审稿正文来源。",
+        "url": "https://www.cvlai.net/ntire/2025/"
+      },
+      "papers": 69,
+      "with_text": 0,
+      "checked_empty": 0,
+      "without_verified_result": 69,
+      "review_notes": 0
+    },
+    {
+      "venue": "ntire",
+      "year": 2026,
+      "snapshot": "available",
+      "policy": {
+        "code": "release_unconfirmed",
+        "label": "公开资料介绍了论文或评审流程，尚未核实面向公众的逐篇审稿正文来源。",
+        "url": "https://www.cvlai.net/ntire/2026/"
+      },
+      "papers": 113,
+      "with_text": 0,
+      "checked_empty": 0,
+      "without_verified_result": 113,
+      "review_notes": 0
+    },
+    {
+      "venue": "ntire",
+      "year": 2027,
+      "snapshot": "unavailable",
+      "policy": {
+        "code": "no_snapshot",
+        "label": "该届本地尚无论文记录。",
+        "url": "https://www.cvlai.net/ntire/2026/"
+      },
+      "papers": 0,
+      "with_text": 0,
+      "checked_empty": 0,
+      "without_verified_result": 0,
+      "review_notes": 0
+    },
+    {
+      "venue": "pr",
+      "year": 2025,
+      "snapshot": "available",
+      "policy": {
+        "code": "confidential_process",
+        "label": "官方规定审稿流程保密。尚未核实决定后由会议或出版方统一公开评审。",
+        "url": "https://www.elsevier.com/about/policies-and-standards/publishing-ethics"
+      },
+      "papers": 888,
+      "with_text": 0,
+      "checked_empty": 0,
+      "without_verified_result": 888,
+      "review_notes": 0,
+      "publisher_metadata": {
+        "examined_local_dois": 888,
+        "article_review_links": {}
+      }
+    },
+    {
+      "venue": "pr",
+      "year": 2026,
+      "snapshot": "available",
+      "policy": {
+        "code": "confidential_process",
+        "label": "官方规定审稿流程保密。尚未核实决定后由会议或出版方统一公开评审。",
+        "url": "https://www.elsevier.com/about/policies-and-standards/publishing-ethics"
+      },
+      "papers": 2580,
+      "with_text": 0,
+      "checked_empty": 0,
+      "without_verified_result": 2580,
+      "review_notes": 0,
+      "publisher_metadata": {
+        "examined_local_dois": 2580,
+        "article_review_links": {}
+      }
+    },
+    {
+      "venue": "pr",
+      "year": 2027,
+      "snapshot": "available",
+      "policy": {
+        "code": "confidential_process",
+        "label": "官方规定审稿流程保密。尚未核实决定后由会议或出版方统一公开评审。",
+        "url": "https://www.elsevier.com/about/policies-and-standards/publishing-ethics"
+      },
+      "papers": 672,
+      "with_text": 0,
+      "checked_empty": 0,
+      "without_verified_result": 672,
+      "review_notes": 0,
+      "publisher_metadata": {
+        "examined_local_dois": 672,
+        "article_review_links": {}
+      }
+    },
+    {
+      "venue": "siggraph",
+      "year": 2025,
+      "snapshot": "available",
+      "policy": {
+        "code": "release_unconfirmed",
+        "label": "公开资料介绍了论文或评审流程，尚未核实面向公众的逐篇审稿正文来源。",
+        "url": "https://s2025.siggraph.org/anonymity-policy/"
+      },
+      "papers": 306,
+      "with_text": 0,
+      "checked_empty": 0,
+      "without_verified_result": 306,
+      "review_notes": 0,
+      "publisher_metadata": {
+        "examined_local_dois": 0,
+        "article_review_links": {}
+      }
+    },
+    {
+      "venue": "siggraph",
+      "year": 2026,
+      "snapshot": "available",
+      "policy": {
+        "code": "confidential_process",
+        "label": "官方规定审稿流程保密。尚未核实决定后由会议或出版方统一公开评审。",
+        "url": "https://s2026.siggraph.org/technical-papers-reviewer-instructions-ethics/"
+      },
+      "papers": 327,
+      "with_text": 0,
+      "checked_empty": 0,
+      "without_verified_result": 327,
+      "review_notes": 0,
+      "publisher_metadata": {
+        "examined_local_dois": 0,
+        "article_review_links": {}
+      }
+    },
+    {
+      "venue": "siggraph",
+      "year": 2027,
+      "snapshot": "unavailable",
+      "policy": {
+        "code": "no_snapshot",
+        "label": "该届本地尚无论文记录。",
+        "url": "https://www.siggraph.org/"
+      },
+      "papers": 0,
+      "with_text": 0,
+      "checked_empty": 0,
+      "without_verified_result": 0,
+      "review_notes": 0
+    },
+    {
+      "venue": "tci",
+      "year": 2025,
+      "snapshot": "available",
+      "policy": {
+        "code": "release_unconfirmed",
+        "label": "公开资料介绍了论文或评审流程，尚未核实面向公众的逐篇审稿正文来源。",
+        "url": "https://journals.ieeeauthorcenter.ieee.org/submit-your-article-for-peer-review/about-the-peer-review-process/"
+      },
+      "papers": 128,
+      "with_text": 0,
+      "checked_empty": 0,
+      "without_verified_result": 128,
+      "review_notes": 0,
+      "publisher_metadata": {
+        "examined_local_dois": 128,
+        "article_review_links": {}
+      }
+    },
+    {
+      "venue": "tci",
+      "year": 2026,
+      "snapshot": "available",
+      "policy": {
+        "code": "release_unconfirmed",
+        "label": "公开资料介绍了论文或评审流程，尚未核实面向公众的逐篇审稿正文来源。",
+        "url": "https://journals.ieeeauthorcenter.ieee.org/submit-your-article-for-peer-review/about-the-peer-review-process/"
+      },
+      "papers": 146,
+      "with_text": 0,
+      "checked_empty": 0,
+      "without_verified_result": 146,
+      "review_notes": 0,
+      "publisher_metadata": {
+        "examined_local_dois": 146,
+        "article_review_links": {}
+      }
+    },
+    {
+      "venue": "tci",
+      "year": 2027,
+      "snapshot": "unavailable",
+      "policy": {
+        "code": "no_snapshot",
+        "label": "该届本地尚无论文记录。",
+        "url": "https://signalprocessingsociety.org/publications-resources/ieee-transactions-computational-imaging"
+      },
+      "papers": 0,
+      "with_text": 0,
+      "checked_empty": 0,
+      "without_verified_result": 0,
+      "review_notes": 0
+    },
+    {
+      "venue": "tcsvt",
+      "year": 2025,
+      "snapshot": "available",
+      "policy": {
+        "code": "release_unconfirmed",
+        "label": "公开资料介绍了论文或评审流程，尚未核实面向公众的逐篇审稿正文来源。",
+        "url": "https://journals.ieeeauthorcenter.ieee.org/submit-your-article-for-peer-review/about-the-peer-review-process/"
+      },
+      "papers": 936,
+      "with_text": 0,
+      "checked_empty": 0,
+      "without_verified_result": 936,
+      "review_notes": 0,
+      "publisher_metadata": {
+        "examined_local_dois": 936,
+        "article_review_links": {}
+      }
+    },
+    {
+      "venue": "tcsvt",
+      "year": 2026,
+      "snapshot": "available",
+      "policy": {
+        "code": "release_unconfirmed",
+        "label": "公开资料介绍了论文或评审流程，尚未核实面向公众的逐篇审稿正文来源。",
+        "url": "https://journals.ieeeauthorcenter.ieee.org/submit-your-article-for-peer-review/about-the-peer-review-process/"
+      },
+      "papers": 1624,
+      "with_text": 0,
+      "checked_empty": 0,
+      "without_verified_result": 1624,
+      "review_notes": 0,
+      "publisher_metadata": {
+        "examined_local_dois": 1624,
+        "article_review_links": {}
+      }
+    },
+    {
+      "venue": "tcsvt",
+      "year": 2027,
+      "snapshot": "unavailable",
+      "policy": {
+        "code": "no_snapshot",
+        "label": "该届本地尚无论文记录。",
+        "url": "https://ieee-cas.org/publication/tcsvt"
+      },
+      "papers": 0,
+      "with_text": 0,
+      "checked_empty": 0,
+      "without_verified_result": 0,
+      "review_notes": 0
+    },
+    {
+      "venue": "tip",
+      "year": 2025,
+      "snapshot": "available",
+      "policy": {
+        "code": "release_unconfirmed",
+        "label": "公开资料介绍了论文或评审流程，尚未核实面向公众的逐篇审稿正文来源。",
+        "url": "https://journals.ieeeauthorcenter.ieee.org/submit-your-article-for-peer-review/about-the-peer-review-process/"
+      },
+      "papers": 622,
+      "with_text": 0,
+      "checked_empty": 0,
+      "without_verified_result": 622,
+      "review_notes": 0,
+      "publisher_metadata": {
+        "examined_local_dois": 622,
+        "article_review_links": {}
+      }
+    },
+    {
+      "venue": "tip",
+      "year": 2026,
+      "snapshot": "available",
+      "policy": {
+        "code": "release_unconfirmed",
+        "label": "公开资料介绍了论文或评审流程，尚未核实面向公众的逐篇审稿正文来源。",
+        "url": "https://journals.ieeeauthorcenter.ieee.org/submit-your-article-for-peer-review/about-the-peer-review-process/"
+      },
+      "papers": 834,
+      "with_text": 0,
+      "checked_empty": 0,
+      "without_verified_result": 834,
+      "review_notes": 0,
+      "publisher_metadata": {
+        "examined_local_dois": 834,
+        "article_review_links": {}
+      }
+    },
+    {
+      "venue": "tip",
+      "year": 2027,
+      "snapshot": "unavailable",
+      "policy": {
+        "code": "no_snapshot",
+        "label": "该届本地尚无论文记录。",
+        "url": "https://signalprocessingsociety.org/publications-resources/ieee-transactions-image-processing"
+      },
+      "papers": 0,
+      "with_text": 0,
+      "checked_empty": 0,
+      "without_verified_result": 0,
+      "review_notes": 0
+    },
+    {
+      "venue": "tmm",
+      "year": 2025,
+      "snapshot": "available",
+      "policy": {
+        "code": "release_unconfirmed",
+        "label": "公开资料介绍了论文或评审流程，尚未核实面向公众的逐篇审稿正文来源。",
+        "url": "https://journals.ieeeauthorcenter.ieee.org/submit-your-article-for-peer-review/about-the-peer-review-process/"
+      },
+      "papers": 756,
+      "with_text": 0,
+      "checked_empty": 0,
+      "without_verified_result": 756,
+      "review_notes": 0,
+      "publisher_metadata": {
+        "examined_local_dois": 756,
+        "article_review_links": {}
+      }
+    },
+    {
+      "venue": "tmm",
+      "year": 2026,
+      "snapshot": "available",
+      "policy": {
+        "code": "release_unconfirmed",
+        "label": "公开资料介绍了论文或评审流程，尚未核实面向公众的逐篇审稿正文来源。",
+        "url": "https://journals.ieeeauthorcenter.ieee.org/submit-your-article-for-peer-review/about-the-peer-review-process/"
+      },
+      "papers": 1564,
+      "with_text": 0,
+      "checked_empty": 0,
+      "without_verified_result": 1564,
+      "review_notes": 0,
+      "publisher_metadata": {
+        "examined_local_dois": 1564,
+        "article_review_links": {}
+      }
+    },
+    {
+      "venue": "tmm",
+      "year": 2027,
+      "snapshot": "unavailable",
+      "policy": {
+        "code": "no_snapshot",
+        "label": "该届本地尚无论文记录。",
+        "url": "https://signalprocessingsociety.org/publications-resources/ieee-transactions-multimedia"
+      },
+      "papers": 0,
+      "with_text": 0,
+      "checked_empty": 0,
+      "without_verified_result": 0,
+      "review_notes": 0
+    },
+    {
+      "venue": "tpami",
+      "year": 2025,
+      "snapshot": "available",
+      "policy": {
+        "code": "release_unconfirmed",
+        "label": "公开资料介绍了论文或评审流程，尚未核实面向公众的逐篇审稿正文来源。",
+        "url": "https://journals.ieeeauthorcenter.ieee.org/submit-your-article-for-peer-review/about-the-peer-review-process/"
+      },
+      "papers": 821,
+      "with_text": 0,
+      "checked_empty": 0,
+      "without_verified_result": 821,
+      "review_notes": 0,
+      "publisher_metadata": {
+        "examined_local_dois": 821,
+        "article_review_links": {}
+      }
+    },
+    {
+      "venue": "tpami",
+      "year": 2026,
+      "snapshot": "available",
+      "policy": {
+        "code": "release_unconfirmed",
+        "label": "公开资料介绍了论文或评审流程，尚未核实面向公众的逐篇审稿正文来源。",
+        "url": "https://journals.ieeeauthorcenter.ieee.org/submit-your-article-for-peer-review/about-the-peer-review-process/"
+      },
+      "papers": 1256,
+      "with_text": 0,
+      "checked_empty": 0,
+      "without_verified_result": 1256,
+      "review_notes": 0,
+      "publisher_metadata": {
+        "examined_local_dois": 1256,
+        "article_review_links": {}
+      }
+    },
+    {
+      "venue": "tpami",
+      "year": 2027,
+      "snapshot": "unavailable",
+      "policy": {
+        "code": "no_snapshot",
+        "label": "该届本地尚无论文记录。",
+        "url": "https://www.computer.org/csdl/journal/tp"
+      },
+      "papers": 0,
+      "with_text": 0,
+      "checked_empty": 0,
+      "without_verified_result": 0,
+      "review_notes": 0
+    },
+    {
+      "venue": "wacv",
+      "year": 2025,
+      "snapshot": "available",
+      "policy": {
+        "code": "release_unconfirmed",
+        "label": "公开资料介绍了论文或评审流程，尚未核实面向公众的逐篇审稿正文来源。",
+        "url": "https://wacv2025.thecvf.com/wp-content/uploads/2025/02/WACV-2025-Program.pdf"
+      },
+      "papers": 929,
+      "with_text": 0,
+      "checked_empty": 0,
+      "without_verified_result": 929,
+      "review_notes": 0
+    },
+    {
+      "venue": "wacv",
+      "year": 2026,
+      "snapshot": "available",
+      "policy": {
+        "code": "not_released",
+        "label": "本届官方明确说明审稿意见和作者回复不会向公众发布。",
+        "url": "https://wacv.thecvf.com/Conferences/2026/AuthorReviewerGuides"
+      },
+      "papers": 831,
+      "with_text": 0,
+      "checked_empty": 0,
+      "without_verified_result": 831,
+      "review_notes": 0
+    },
+    {
+      "venue": "wacv",
+      "year": 2027,
+      "snapshot": "available",
+      "policy": {
+        "code": "not_released",
+        "label": "本届官方明确说明审稿意见和作者回复不会向公众发布。",
+        "url": "https://wacv.thecvf.com/Conferences/2027/AuthorGuides"
+      },
+      "papers": 1075,
+      "with_text": 0,
+      "checked_empty": 0,
+      "without_verified_result": 1075,
+      "review_notes": 0
+    }
+  ]
+}

@@ -1,0 +1,1492 @@
+{
+  "0049d8a570ba510a3b6ef996": {
+    "doi": "10.1016/j.patcog.2025.112743",
+    "source_url": "https://openalex.org/W4416397928",
+    "arxiv_url": "https://arxiv.org/abs/2601.01005v1"
+  },
+  "008bac4067ad774ce85f6633": {
+    "doi": "10.1016/j.patcog.2026.114079",
+    "source_url": "https://openalex.org/W4417353151",
+    "arxiv_url": "https://arxiv.org/abs/2506.10601v2"
+  },
+  "017a125ccaa200d56b1db0a6": {
+    "doi": "10.1016/j.patcog.2026.113647",
+    "source_url": "https://openalex.org/W4417290316",
+    "arxiv_url": "https://arxiv.org/abs/2512.09315v1"
+  },
+  "054d7c6f41e5d55d7985193c": {
+    "doi": "10.1016/j.patcog.2026.113343",
+    "source_url": "https://openalex.org/W7133199485",
+    "arxiv_url": "https://arxiv.org/abs/2506.07576v2"
+  },
+  "072374af434668ee9d75b99c": {
+    "doi": "10.1016/j.patcog.2025.112442",
+    "source_url": "https://openalex.org/W4414267224",
+    "arxiv_url": "https://arxiv.org/abs/2407.04958v2"
+  },
+  "08aa53c080c1377ebd441aac": {
+    "doi": "10.1016/j.patcog.2025.112971",
+    "source_url": "https://openalex.org/W7117368274",
+    "arxiv_url": "https://arxiv.org/abs/2509.11096v1"
+  },
+  "097ce2816676d35a3edf4716": {
+    "doi": "10.1016/j.patcog.2025.112998",
+    "source_url": "https://openalex.org/W7117358125",
+    "arxiv_url": "https://arxiv.org/abs/2506.08020v1"
+  },
+  "0a896c076bdaf442b1b12afe": {
+    "doi": "10.1016/j.patcog.2025.112746",
+    "source_url": "https://openalex.org/W4416713589",
+    "arxiv_url": "https://arxiv.org/abs/2402.06165v9"
+  },
+  "10f98a4b9a20eb03e87415b2": {
+    "doi": "10.1016/j.patcog.2026.113898",
+    "source_url": "https://openalex.org/W4415087751",
+    "arxiv_url": "https://arxiv.org/abs/2509.11058v2"
+  },
+  "1114227463315d93a9861ee2": {
+    "doi": "10.1016/j.patcog.2026.114573",
+    "source_url": "https://openalex.org/W7171769758",
+    "arxiv_url": "https://arxiv.org/abs/2506.22078v4"
+  },
+  "12ca0c3deff2fda12b49ff89": {
+    "doi": "10.1016/j.patcog.2026.113624",
+    "source_url": "https://openalex.org/W7149642561",
+    "arxiv_url": "https://arxiv.org/abs/2412.20718v2"
+  },
+  "131e9abe53dbddb7f0b6ff00": {
+    "doi": "10.1016/j.patcog.2025.112645",
+    "source_url": "https://openalex.org/W4415746376",
+    "arxiv_url": "https://arxiv.org/abs/2510.18705v2"
+  },
+  "13b314a0991404be3d089def": {
+    "doi": "10.1016/j.patcog.2026.114172",
+    "source_url": "https://openalex.org/W4403617268",
+    "arxiv_url": "https://arxiv.org/abs/2409.04982v2"
+  },
+  "1504b5fd9c49e4b67544fb64": {
+    "doi": "10.1016/j.patcog.2026.113217",
+    "source_url": "https://openalex.org/W7128053685",
+    "arxiv_url": "https://arxiv.org/abs/2508.09116v1"
+  },
+  "1527a15dd68ab58a9f33e820": {
+    "doi": "10.1016/j.patcog.2026.114536",
+    "source_url": "https://openalex.org/W4399115643",
+    "arxiv_url": "https://arxiv.org/abs/2405.16440v2"
+  },
+  "175822b1b1b8d4c896887a2c": {
+    "doi": "10.1016/j.patcog.2025.112829",
+    "source_url": "https://openalex.org/W4405255375",
+    "arxiv_url": "https://arxiv.org/abs/2412.07335v2"
+  },
+  "1833efbdc5c55593b58cc3a9": {
+    "doi": "10.1016/j.patcog.2025.112687",
+    "source_url": "https://openalex.org/W4415845572",
+    "arxiv_url": "https://arxiv.org/abs/2510.27255v2"
+  },
+  "1879c4964441570a09e642a1": {
+    "doi": "10.1016/j.patcog.2025.112089",
+    "source_url": "https://openalex.org/W4412489934",
+    "arxiv_url": "https://arxiv.org/abs/2309.16924v4"
+  },
+  "18d75488b501504bc2547769": {
+    "doi": "10.1016/j.patcog.2025.112411",
+    "source_url": "https://openalex.org/W4414216870",
+    "arxiv_url": "https://arxiv.org/abs/2504.08616v2"
+  },
+  "19031ad41acd8cead2895223": {
+    "doi": "10.1016/j.patcog.2026.114342",
+    "source_url": "https://openalex.org/W4405255047",
+    "arxiv_url": "https://arxiv.org/abs/2412.07041v4"
+  },
+  "1b03d02ccd12911bce1b32bf": {
+    "doi": "10.1016/j.patcog.2026.114337",
+    "source_url": "https://openalex.org/W4400373877",
+    "arxiv_url": "https://arxiv.org/abs/2407.01842v1"
+  },
+  "1b0feb926e153f3366d769de": {
+    "doi": "10.1016/j.patcog.2026.114421",
+    "source_url": "https://openalex.org/W4406231264",
+    "arxiv_url": "https://arxiv.org/abs/2501.04329v1"
+  },
+  "1b1bc15d2152f25de0675c01": {
+    "doi": "10.1016/j.patcog.2026.113365",
+    "source_url": "https://openalex.org/W4415157806",
+    "arxiv_url": "https://arxiv.org/abs/2504.09587v4"
+  },
+  "1bb3cbad84a17c21086bea3d": {
+    "doi": "10.1016/j.patcog.2026.113367",
+    "source_url": "https://openalex.org/W7131187617",
+    "arxiv_url": "https://arxiv.org/abs/2512.06447v1"
+  },
+  "1d18fab3f5059369e1135218": {
+    "doi": "10.1016/j.patcog.2026.113432",
+    "source_url": "https://openalex.org/W4404569519",
+    "arxiv_url": "https://arxiv.org/abs/2411.10077v3"
+  },
+  "1d6258472c5e59b1b80172c2": {
+    "doi": "10.1016/j.patcog.2025.112980",
+    "source_url": "https://openalex.org/W7117232515",
+    "arxiv_url": "https://arxiv.org/abs/2412.03722v1"
+  },
+  "1e23c8ebc33ff5d12cde6fc0": {
+    "doi": "10.1016/j.patcog.2025.112770",
+    "source_url": "https://openalex.org/W4416428130",
+    "arxiv_url": "https://arxiv.org/abs/2404.17381v1"
+  },
+  "1e6c49868bdb3fe83d150a0b": {
+    "doi": "10.1016/j.patcog.2025.112502",
+    "source_url": "https://openalex.org/W4414606808",
+    "arxiv_url": "https://arxiv.org/abs/2409.00447v1"
+  },
+  "1ef645d6628fd86eaf034393": {
+    "doi": "10.1016/j.patcog.2025.112916",
+    "source_url": "https://openalex.org/W4417436668",
+    "arxiv_url": "https://arxiv.org/abs/2404.19382v1"
+  },
+  "215b66a3aa16ed60bfbd4013": {
+    "doi": "10.1016/j.patcog.2026.113935",
+    "source_url": "https://openalex.org/W7160345512",
+    "arxiv_url": "https://arxiv.org/abs/2607.08076v1"
+  },
+  "23f5e2a222c124ea17b5cfb9": {
+    "doi": "10.1016/j.patcog.2025.112886",
+    "source_url": "https://openalex.org/W4417214339",
+    "arxiv_url": "https://arxiv.org/abs/2506.01366v1"
+  },
+  "24410a961e865d4940c21bbd": {
+    "doi": "10.1016/j.patcog.2025.112117",
+    "source_url": "https://openalex.org/W4412459198",
+    "arxiv_url": "https://arxiv.org/abs/2507.13779v1"
+  },
+  "25246a0bf68eb369143754f6": {
+    "doi": "10.1016/j.patcog.2025.112410",
+    "source_url": "https://openalex.org/W4414158088",
+    "arxiv_url": "https://arxiv.org/abs/2407.16935v1"
+  },
+  "27ba7130477ee4a4abc47730": {
+    "doi": "10.1016/j.patcog.2025.112701",
+    "source_url": "https://openalex.org/W4416525476",
+    "arxiv_url": "https://arxiv.org/abs/2503.19308v1"
+  },
+  "2833d08d0e73e33ced06c0d0": {
+    "doi": "10.1016/j.patcog.2026.113716",
+    "source_url": "https://openalex.org/W7154701038",
+    "arxiv_url": "https://arxiv.org/abs/2512.15528v1"
+  },
+  "290ebceb9c098f40f319e129": {
+    "doi": "10.1016/j.patcog.2026.114450",
+    "source_url": "https://openalex.org/W4399251556",
+    "arxiv_url": "https://arxiv.org/abs/2405.19429v1"
+  },
+  "29ab1d3c168d94db690a4ca2": {
+    "doi": "10.1016/j.patcog.2026.113093",
+    "source_url": "https://openalex.org/W7125391608",
+    "arxiv_url": "https://arxiv.org/abs/2401.15636v3"
+  },
+  "29c2fa59e6fd1f84bb5bfd6b": {
+    "doi": "10.1016/j.patcog.2026.113755",
+    "source_url": "https://openalex.org/W4417409909",
+    "arxiv_url": "https://arxiv.org/abs/2509.03170v1"
+  },
+  "2a186ff0ddf5507feeb7c83e": {
+    "doi": "10.1016/j.patcog.2025.112357",
+    "source_url": "https://openalex.org/W4413746853",
+    "arxiv_url": "https://arxiv.org/abs/2312.11323v1"
+  },
+  "2b3ac37dfe56a1595e063b32": {
+    "doi": "10.1016/j.patcog.2025.111862",
+    "source_url": "https://openalex.org/W4410910937",
+    "arxiv_url": "https://arxiv.org/abs/2509.23010v1"
+  },
+  "2b827fc96ec43d8991f38e43": {
+    "doi": "10.1016/j.patcog.2025.112600",
+    "source_url": "https://openalex.org/W4415185455",
+    "arxiv_url": "https://arxiv.org/abs/2408.15026v3"
+  },
+  "2c4422ac57d1dc6abc5e3557": {
+    "doi": "10.1016/j.patcog.2025.112236",
+    "source_url": "https://openalex.org/W4413052798",
+    "arxiv_url": "https://arxiv.org/abs/2407.03463v2"
+  },
+  "2cf8cf1c62a232f693935dc3": {
+    "doi": "10.1016/j.patcog.2025.112780",
+    "source_url": "https://openalex.org/W4416580034",
+    "arxiv_url": "https://arxiv.org/abs/2305.13625v4"
+  },
+  "2d72e3fb819b07b91ed34811": {
+    "doi": "10.1016/j.patcog.2026.114376",
+    "source_url": "https://openalex.org/W4404987434",
+    "arxiv_url": "https://arxiv.org/abs/2411.14833v4"
+  },
+  "2f260845825cecf30743079b": {
+    "doi": "10.1016/j.patcog.2025.112630",
+    "source_url": "https://openalex.org/W4415459936",
+    "arxiv_url": "https://arxiv.org/abs/2511.03367v1"
+  },
+  "2f7b80185cea77abf5d942ca": {
+    "doi": "10.1016/j.patcog.2026.114081",
+    "source_url": "https://openalex.org/W7162810830",
+    "arxiv_url": "https://arxiv.org/abs/2606.08780v1"
+  },
+  "2fddee4709af583c2d04a672": {
+    "doi": "10.1016/j.patcog.2026.113788",
+    "source_url": "https://openalex.org/W4415251419",
+    "arxiv_url": "https://arxiv.org/abs/2509.18919v2"
+  },
+  "3056e1ecd10e00dfd8e55d3e": {
+    "doi": "10.1016/j.patcog.2025.112536",
+    "pdf_url": "https://www.sciencedirect.com/science/article/pii/S0031320325011999/pdf",
+    "source_url": "https://openalex.org/W4415640990"
+  },
+  "3408ecb0a077f7f470b84713": {
+    "doi": "10.1016/j.patcog.2026.115299",
+    "source_url": "https://openalex.org/W7167228403",
+    "arxiv_url": "https://arxiv.org/abs/2607.01535v2"
+  },
+  "36677dee3661594565bf75fa": {
+    "doi": "10.1016/j.patcog.2025.112924",
+    "source_url": "https://openalex.org/W4417487939",
+    "arxiv_url": "https://arxiv.org/abs/2511.13115v2"
+  },
+  "3708b51787d70a3d808f35e4": {
+    "doi": "10.1016/j.patcog.2025.112596",
+    "source_url": "https://openalex.org/W4415340655",
+    "arxiv_url": "https://arxiv.org/abs/2510.09867v1"
+  },
+  "390c4098666ed11124ff8a23": {
+    "doi": "10.1016/j.patcog.2025.112096",
+    "source_url": "https://openalex.org/W4412483444",
+    "arxiv_url": "https://arxiv.org/abs/2303.11675v3"
+  },
+  "39104b38a7aac3e8703aac47": {
+    "doi": "10.1016/j.patcog.2026.113306",
+    "source_url": "https://openalex.org/W7128953758",
+    "arxiv_url": "https://arxiv.org/abs/2601.16773v1"
+  },
+  "396b996e3213b4fcd26a9586": {
+    "doi": "10.1016/j.patcog.2026.113402",
+    "source_url": "https://openalex.org/W4417070582",
+    "arxiv_url": "https://arxiv.org/abs/2509.08625v5"
+  },
+  "39b09d4c9aa90bd2ce98c5ec": {
+    "doi": "10.1016/j.patcog.2025.112943",
+    "source_url": "https://openalex.org/W4417476705",
+    "arxiv_url": "https://arxiv.org/abs/2407.19820v1"
+  },
+  "39bcb811e3b5fae310171179": {
+    "doi": "10.1016/j.patcog.2025.112516",
+    "source_url": "https://openalex.org/W4404391396",
+    "arxiv_url": "https://arxiv.org/abs/2411.06799v1"
+  },
+  "3a7f6540bcbdab5cbaae31cd": {
+    "doi": "10.1016/j.patcog.2026.114009",
+    "source_url": "https://openalex.org/W7162121309",
+    "arxiv_url": "https://arxiv.org/abs/2511.20190v1"
+  },
+  "3a967aacca8003f100479dab": {
+    "doi": "10.1016/j.patcog.2025.112602",
+    "source_url": "https://openalex.org/W4415220772",
+    "arxiv_url": "https://arxiv.org/abs/2506.07364v1"
+  },
+  "3ac9c4290057b25c005a3c93": {
+    "doi": "10.1016/j.patcog.2025.112507",
+    "source_url": "https://openalex.org/W4415037203",
+    "arxiv_url": "https://arxiv.org/abs/2505.21309v1"
+  },
+  "3d47cfbfe392580566f11787": {
+    "doi": "10.1016/j.patcog.2026.114140",
+    "source_url": "https://openalex.org/W7163352033",
+    "arxiv_url": "https://arxiv.org/abs/2205.02071v7"
+  },
+  "3d985c9462c91d34240a1b80": {
+    "doi": "10.1016/j.patcog.2026.113585",
+    "source_url": "https://openalex.org/W7140300786",
+    "arxiv_url": "https://arxiv.org/abs/2407.14136v2"
+  },
+  "3e423be217d9c4fff79869f0": {
+    "doi": "10.1016/j.patcog.2025.112903",
+    "source_url": "https://openalex.org/W4417397872",
+    "arxiv_url": "https://arxiv.org/abs/2411.10036v2"
+  },
+  "3ec780fd183f49137aae7f9a": {
+    "doi": "10.1016/j.patcog.2026.113354",
+    "source_url": "https://openalex.org/W7134121548",
+    "arxiv_url": "https://arxiv.org/abs/2511.00540v2"
+  },
+  "408d6ad76ab37ce8b8850c19": {
+    "doi": "10.1016/j.patcog.2026.113968",
+    "source_url": "https://openalex.org/W4415194319",
+    "arxiv_url": "https://arxiv.org/abs/2508.06943v2"
+  },
+  "40be134594838a513d1be9bc": {
+    "doi": "10.1016/j.patcog.2026.114292",
+    "source_url": "https://openalex.org/W4414755009",
+    "arxiv_url": "https://arxiv.org/abs/2507.11106v1"
+  },
+  "432e1f6e43997722b6301c84": {
+    "doi": "10.1016/j.patcog.2025.112111",
+    "source_url": "https://openalex.org/W4412421537",
+    "arxiv_url": "https://arxiv.org/abs/2405.06948v1"
+  },
+  "460ea083e107feb749e93d23": {
+    "doi": "10.1016/j.patcog.2026.114038",
+    "source_url": "https://openalex.org/W4416255687",
+    "arxiv_url": "https://arxiv.org/abs/2509.14060v1"
+  },
+  "463ea6f20279fe04851be12f": {
+    "doi": "10.1016/j.patcog.2026.113045",
+    "source_url": "https://openalex.org/W7118083477",
+    "arxiv_url": "https://arxiv.org/abs/2602.21712v1"
+  },
+  "4749bc4d0635b8bf4704b202": {
+    "doi": "10.1016/j.patcog.2025.111948",
+    "source_url": "https://openalex.org/W4411307597",
+    "arxiv_url": "https://arxiv.org/abs/2506.14667v2"
+  },
+  "4807c5671c62c79de5e9a1e1": {
+    "doi": "10.1016/j.patcog.2025.112346",
+    "source_url": "https://openalex.org/W4414341624",
+    "arxiv_url": "https://arxiv.org/abs/2501.18859v1"
+  },
+  "48099b910416ffdc888ced5d": {
+    "doi": "10.1016/j.patcog.2026.114351",
+    "source_url": "https://openalex.org/W7167352020",
+    "arxiv_url": "https://arxiv.org/abs/2601.17040v1"
+  },
+  "482b8a0ecb947efeee13f8d4": {
+    "doi": "10.1016/j.patcog.2026.113900",
+    "source_url": "https://openalex.org/W7160834124",
+    "arxiv_url": "https://arxiv.org/abs/2504.13462v1"
+  },
+  "4839db980ce28b814006c080": {
+    "doi": "10.1016/j.patcog.2025.112239",
+    "source_url": "https://openalex.org/W4413244763",
+    "arxiv_url": "https://arxiv.org/abs/2407.10099v2"
+  },
+  "4878e79db54cb784e58f6d7d": {
+    "doi": "10.1016/j.patcog.2026.113872",
+    "source_url": "https://openalex.org/W4417095375",
+    "arxiv_url": "https://arxiv.org/abs/2506.16082v1"
+  },
+  "49293bd6a03606e0e6d82e47": {
+    "doi": "10.1016/j.patcog.2025.112546",
+    "source_url": "https://openalex.org/W4404574082",
+    "arxiv_url": "https://arxiv.org/abs/2411.12604v2"
+  },
+  "49a523dad7ad92356fd9ab33": {
+    "doi": "10.1016/j.patcog.2026.113329",
+    "source_url": "https://openalex.org/W7129517330",
+    "arxiv_url": "https://arxiv.org/abs/2208.08233v4"
+  },
+  "4c38cff4eb705c923c917233": {
+    "doi": "10.1016/j.patcog.2026.114156",
+    "source_url": "https://openalex.org/W7164667945",
+    "arxiv_url": "https://arxiv.org/abs/2602.03913v2"
+  },
+  "4f99c37c1c88fff4715ca9e8": {
+    "doi": "10.1016/j.patcog.2025.112412",
+    "source_url": "https://openalex.org/W4414057484",
+    "arxiv_url": "https://arxiv.org/abs/2504.01632v3"
+  },
+  "5215b7bf3d3958d1ebc7402b": {
+    "doi": "10.1016/j.patcog.2026.113733",
+    "source_url": "https://openalex.org/W7154854670",
+    "arxiv_url": "https://arxiv.org/abs/2603.07889v1"
+  },
+  "52a926d6d77f535ed5c2c8dd": {
+    "doi": "10.1016/j.patcog.2026.113578",
+    "source_url": "https://openalex.org/W7140108492",
+    "arxiv_url": "https://arxiv.org/abs/2502.12600v3"
+  },
+  "5333970d618beed69389296e": {
+    "doi": "10.1016/j.patcog.2025.112053",
+    "source_url": "https://openalex.org/W4412031338",
+    "arxiv_url": "https://arxiv.org/abs/2605.24971v1"
+  },
+  "55cef4ae13a9163d35bec90a": {
+    "doi": "10.1016/j.patcog.2025.112921",
+    "source_url": "https://openalex.org/W7116715834",
+    "arxiv_url": "https://arxiv.org/abs/2505.09354v1"
+  },
+  "56584a7e1964cf8d9f08c3f2": {
+    "doi": "10.1016/j.patcog.2026.113467",
+    "source_url": "https://openalex.org/W7135398045",
+    "arxiv_url": "https://arxiv.org/abs/2501.09352v1"
+  },
+  "576cc1cccc48776f2a29a6ac": {
+    "doi": "10.1016/j.patcog.2026.114344",
+    "source_url": "https://openalex.org/W7166193351",
+    "arxiv_url": "https://arxiv.org/abs/2609.37400v1"
+  },
+  "579ff04849cec11a54223f9c": {
+    "doi": "10.1016/j.patcog.2025.111889",
+    "source_url": "https://openalex.org/W4411348932",
+    "arxiv_url": "https://arxiv.org/abs/2209.06418v2"
+  },
+  "586299dd0bf81d60b4bc4471": {
+    "doi": "10.1016/j.patcog.2026.114108",
+    "source_url": "https://openalex.org/W7162812541",
+    "arxiv_url": "https://arxiv.org/abs/2511.10055v2"
+  },
+  "5992e92925021f0e067065cf": {
+    "doi": "10.1016/j.patcog.2026.113049",
+    "source_url": "https://openalex.org/W4417077592",
+    "arxiv_url": "https://arxiv.org/abs/2509.14817v1"
+  },
+  "5a9e043d6d340356a9c376aa": {
+    "doi": "10.1016/j.patcog.2026.113440",
+    "source_url": "https://openalex.org/W4417354699",
+    "arxiv_url": "https://arxiv.org/abs/2506.10689v2"
+  },
+  "5aa3ed13f386a4d5372d53ed": {
+    "doi": "10.1016/j.patcog.2025.111932",
+    "source_url": "https://openalex.org/W4412489929",
+    "arxiv_url": "https://arxiv.org/abs/2501.08443v3"
+  },
+  "5c3d345d8a02625a85a1d37c": {
+    "doi": "10.1016/j.patcog.2025.112363",
+    "source_url": "https://openalex.org/W4413814949",
+    "arxiv_url": "https://arxiv.org/abs/2501.02180v2"
+  },
+  "5d68a1435ac5746e6c573ce6": {
+    "doi": "10.1016/j.patcog.2025.112917",
+    "source_url": "https://openalex.org/W4417443140",
+    "arxiv_url": "https://arxiv.org/abs/2506.13445v1"
+  },
+  "5dbd06cef2afcd3aea8e97cf": {
+    "doi": "10.1016/j.patcog.2026.114549",
+    "source_url": "https://openalex.org/W7172203492",
+    "arxiv_url": "https://arxiv.org/abs/2509.16609v2"
+  },
+  "5ec11c6a8c0a9be770e83d6f": {
+    "doi": "10.1016/j.patcog.2026.113399",
+    "source_url": "https://openalex.org/W7133226594",
+    "arxiv_url": "https://arxiv.org/abs/2503.04592v1"
+  },
+  "5f37d55b0aac45922cc9dbf2": {
+    "doi": "10.1016/j.patcog.2026.113600",
+    "source_url": "https://openalex.org/W4318751656",
+    "arxiv_url": "https://arxiv.org/abs/2301.12230v2"
+  },
+  "5ff6fffbf4701514d29b2757": {
+    "doi": "10.1016/j.patcog.2025.112970",
+    "source_url": "https://openalex.org/W7117165691",
+    "arxiv_url": "https://arxiv.org/abs/2504.11264v2"
+  },
+  "60249a860d6d02f774c4f412": {
+    "doi": "10.1016/j.patcog.2025.112091",
+    "source_url": "https://openalex.org/W4412076942",
+    "arxiv_url": "https://arxiv.org/abs/2503.23772v2"
+  },
+  "60af24702ac1a9aa355f2bc6": {
+    "doi": "10.1016/j.patcog.2025.112356",
+    "source_url": "https://openalex.org/W4413840453",
+    "arxiv_url": "https://arxiv.org/abs/2312.01640v2"
+  },
+  "64c72aae3697b9f70594b316": {
+    "doi": "10.1016/j.patcog.2026.113793",
+    "source_url": "https://openalex.org/W7160915993",
+    "arxiv_url": "https://arxiv.org/abs/2604.10210v1"
+  },
+  "64c81943a574f95920ea047f": {
+    "doi": "10.1016/j.patcog.2025.112807",
+    "source_url": "https://openalex.org/W4417104357",
+    "arxiv_url": "https://arxiv.org/abs/2404.17230v6"
+  },
+  "64f1818d792cd923dfb792f0": {
+    "doi": "10.1016/j.patcog.2025.112584",
+    "source_url": "https://openalex.org/W4415140521",
+    "arxiv_url": "https://arxiv.org/abs/2503.23647v2"
+  },
+  "6561a3c9f179d079ffd1aa88": {
+    "doi": "10.1016/j.patcog.2026.114039",
+    "source_url": "https://openalex.org/W7162300644",
+    "arxiv_url": "https://arxiv.org/abs/2608.05016v1"
+  },
+  "6755decb10209845e1ea17e9": {
+    "doi": "10.1016/j.patcog.2025.112454",
+    "source_url": "https://openalex.org/W4407764946",
+    "arxiv_url": "https://arxiv.org/abs/2502.13698v3"
+  },
+  "6b13e96e5ecc37f2d83f2f18": {
+    "doi": "10.1016/j.patcog.2025.112865",
+    "source_url": "https://openalex.org/W4417107500",
+    "arxiv_url": "https://arxiv.org/abs/2506.06634v1"
+  },
+  "6c5a55d473ac487d5f86b10b": {
+    "doi": "10.1016/j.patcog.2026.114020",
+    "source_url": "https://openalex.org/W7162210761",
+    "arxiv_url": "https://arxiv.org/abs/2601.19750v2"
+  },
+  "6cfbdda4688c5e230c1e7a18": {
+    "doi": "10.1016/j.patcog.2026.113817",
+    "source_url": "https://openalex.org/W7155611667",
+    "arxiv_url": "https://arxiv.org/abs/2602.06353v1"
+  },
+  "6d2a26b386edbdd9d8646f2b": {
+    "doi": "10.1016/j.patcog.2025.112294",
+    "source_url": "https://openalex.org/W4413150565",
+    "arxiv_url": "https://arxiv.org/abs/2409.07483v1"
+  },
+  "6d8072e4ee76339d32a8cd3b": {
+    "doi": "10.1016/j.patcog.2025.112173",
+    "source_url": "https://openalex.org/W4413015422",
+    "arxiv_url": "https://arxiv.org/abs/2310.07379v1"
+  },
+  "6f6c9e1f40991fcf5315be06": {
+    "doi": "10.1016/j.patcog.2026.113639",
+    "source_url": "https://openalex.org/W4415070277",
+    "arxiv_url": "https://arxiv.org/abs/2506.11989v3"
+  },
+  "6f9c9ecd7e26d003db75132f": {
+    "doi": "10.1016/j.patcog.2026.113603",
+    "source_url": "https://openalex.org/W7140134699",
+    "arxiv_url": "https://arxiv.org/abs/2503.13874v1"
+  },
+  "6fe50d997750447f272ad301": {
+    "doi": "10.1016/j.patcog.2025.112275",
+    "source_url": "https://openalex.org/W4413177594",
+    "arxiv_url": "https://arxiv.org/abs/2408.03001v3"
+  },
+  "7017e7e1a928c4f596c3fd1b": {
+    "doi": "10.1016/j.patcog.2025.112215",
+    "source_url": "https://openalex.org/W4412710936",
+    "arxiv_url": "https://arxiv.org/abs/2409.10775v1"
+  },
+  "71662bdfdcb80e2d823470b8": {
+    "doi": "10.1016/j.patcog.2026.114052",
+    "source_url": "https://openalex.org/W7162337556",
+    "arxiv_url": "https://arxiv.org/abs/2601.07163v2"
+  },
+  "734258ba9be97118f42b8123": {
+    "doi": "10.1016/j.patcog.2026.113406",
+    "source_url": "https://openalex.org/W7132835299",
+    "arxiv_url": "https://arxiv.org/abs/2504.14919v1"
+  },
+  "74efdbb6fecc35f35f33d235": {
+    "doi": "10.1016/j.patcog.2025.112811",
+    "source_url": "https://openalex.org/W4417246868",
+    "arxiv_url": "https://arxiv.org/abs/2506.14698v1"
+  },
+  "755b9dfd7964235fb654aa46": {
+    "doi": "10.1016/j.patcog.2025.112094",
+    "source_url": "https://openalex.org/W4412456681",
+    "arxiv_url": "https://arxiv.org/abs/2412.04217v1"
+  },
+  "75f988dd7f52768a6bb1c30e": {
+    "doi": "10.1016/j.patcog.2025.112530",
+    "source_url": "https://openalex.org/W4414926860",
+    "arxiv_url": "https://arxiv.org/abs/2411.03624v1"
+  },
+  "77d01b4a97d1b5f559ef22c7": {
+    "doi": "10.1016/j.patcog.2025.112710",
+    "source_url": "https://openalex.org/W4416016666",
+    "arxiv_url": "https://arxiv.org/abs/2511.01240v1"
+  },
+  "790d4baaa891e3db03a6ddff": {
+    "doi": "10.1016/j.patcog.2025.112405",
+    "source_url": "https://openalex.org/W4417093400",
+    "arxiv_url": "https://arxiv.org/abs/2505.10876v2"
+  },
+  "7d4655aa99f71b11feab0f58": {
+    "doi": "10.1016/j.patcog.2026.113373",
+    "source_url": "https://openalex.org/W4415979374",
+    "arxiv_url": "https://arxiv.org/abs/2504.03349v2"
+  },
+  "7d66b86c91c16d17af1c7de1": {
+    "doi": "10.1016/j.patcog.2026.114309",
+    "source_url": "https://openalex.org/W4417174435",
+    "arxiv_url": "https://arxiv.org/abs/2510.04628v3"
+  },
+  "7d9c830722438a8969695488": {
+    "doi": "10.1016/j.patcog.2025.112042",
+    "source_url": "https://openalex.org/W4412048682",
+    "arxiv_url": "https://arxiv.org/abs/2504.17457v2"
+  },
+  "7dd7edeaf9bdaaa1f9019f9f": {
+    "doi": "10.1016/j.patcog.2025.112108",
+    "source_url": "https://openalex.org/W4282005357",
+    "arxiv_url": "https://arxiv.org/abs/2205.15298v4"
+  },
+  "81d1ef1ea3bdb689a5a3daeb": {
+    "doi": "10.1016/j.patcog.2026.113725",
+    "source_url": "https://openalex.org/W4417466894",
+    "arxiv_url": "https://arxiv.org/abs/2512.14150v3"
+  },
+  "81f67313915205cc8e1f460c": {
+    "doi": "10.1016/j.patcog.2026.113508",
+    "source_url": "https://openalex.org/W7140311160",
+    "arxiv_url": "https://arxiv.org/abs/2508.20594v1"
+  },
+  "82f462b361f578ee3fce1451": {
+    "doi": "10.1016/j.patcog.2025.111997",
+    "source_url": "https://openalex.org/W4411593206",
+    "arxiv_url": "https://arxiv.org/abs/2501.06818v1"
+  },
+  "851dbb1d48a63fbcdc07aa68": {
+    "doi": "10.1016/j.patcog.2025.112086",
+    "source_url": "https://openalex.org/W4412459106",
+    "arxiv_url": "https://arxiv.org/abs/2504.13407v1"
+  },
+  "8556c1f5b0de4d9eca66acf1": {
+    "doi": "10.1016/j.patcog.2026.113610",
+    "source_url": "https://openalex.org/W7140302688",
+    "arxiv_url": "https://arxiv.org/abs/2607.06185v1"
+  },
+  "856cc3231cf121ca23beb3a5": {
+    "doi": "10.1016/j.patcog.2025.113011",
+    "source_url": "https://openalex.org/W7117378319",
+    "arxiv_url": "https://arxiv.org/abs/2501.19145v1"
+  },
+  "8a8da2e42d995f1408ad389c": {
+    "doi": "10.1016/j.patcog.2026.114509",
+    "source_url": "https://openalex.org/W4381714564",
+    "arxiv_url": "https://arxiv.org/abs/2306.12243v3"
+  },
+  "8bee2798be0d8b21fbf3561e": {
+    "doi": "10.1016/j.patcog.2026.113134",
+    "source_url": "https://openalex.org/W7125189902",
+    "arxiv_url": "https://arxiv.org/abs/2402.01950v2"
+  },
+  "8c1b745e0b3e2e48940f1057": {
+    "doi": "10.1016/j.patcog.2026.114656",
+    "source_url": "https://openalex.org/W4415274526",
+    "arxiv_url": "https://arxiv.org/abs/2510.13065v3"
+  },
+  "8cde92e9565d5d8c8e7ac9db": {
+    "doi": "10.1016/j.patcog.2025.113012",
+    "source_url": "https://openalex.org/W7117867152",
+    "arxiv_url": "https://arxiv.org/abs/2404.01717v4"
+  },
+  "8ed66e3da1bb5cdd24a94151": {
+    "doi": "10.1016/j.patcog.2026.113682",
+    "source_url": "https://openalex.org/W7159689059",
+    "arxiv_url": "https://arxiv.org/abs/2508.03913v1"
+  },
+  "9021dc3ab88d3ec5bf2de4a6": {
+    "doi": "10.1016/j.patcog.2025.111999",
+    "source_url": "https://openalex.org/W4411532284",
+    "arxiv_url": "https://arxiv.org/abs/2409.15548v4"
+  },
+  "9069c472ed049c954f1fa19d": {
+    "doi": "10.1016/j.patcog.2026.114289",
+    "source_url": "https://openalex.org/W7165532210",
+    "arxiv_url": "https://arxiv.org/abs/2605.05913v1"
+  },
+  "90a5eb9ceee3aeb45a0489c4": {
+    "doi": "10.1016/j.patcog.2026.113532",
+    "source_url": "https://openalex.org/W7139071663",
+    "arxiv_url": "https://arxiv.org/abs/2506.23972v2"
+  },
+  "9251ffa8b48587d291f6dc84": {
+    "doi": "10.1016/j.patcog.2026.113598",
+    "source_url": "https://openalex.org/W4414987639",
+    "arxiv_url": "https://arxiv.org/abs/2506.17892v3"
+  },
+  "93b6d3f5c66be4bb1bd101ab": {
+    "doi": "10.1016/j.patcog.2026.114636",
+    "source_url": "https://openalex.org/W7151097525",
+    "arxiv_url": "https://arxiv.org/abs/2408.11411v2"
+  },
+  "947790ddae787fd6b37bb344": {
+    "doi": "10.1016/j.patcog.2026.113531",
+    "source_url": "https://openalex.org/W7139992641",
+    "arxiv_url": "https://arxiv.org/abs/2403.13238v3"
+  },
+  "949b7137ee7feb372f9cdbcb": {
+    "doi": "10.1016/j.patcog.2025.112883",
+    "source_url": "https://openalex.org/W4417397854",
+    "arxiv_url": "https://arxiv.org/abs/2511.13735v1"
+  },
+  "94faf2f045cbe52face61e0d": {
+    "doi": "10.1016/j.patcog.2026.113042",
+    "source_url": "https://openalex.org/W4400333180",
+    "arxiv_url": "https://arxiv.org/abs/2407.00949v2"
+  },
+  "9504fe3432893bb6f0251b41": {
+    "doi": "10.1016/j.patcog.2026.113552",
+    "source_url": "https://openalex.org/W4404391029",
+    "arxiv_url": "https://arxiv.org/abs/2411.06197v3"
+  },
+  "95f94501c24f3053daf5434a": {
+    "doi": "10.1016/j.patcog.2025.111924",
+    "source_url": "https://openalex.org/W4411349163",
+    "arxiv_url": "https://arxiv.org/abs/2506.05044v1"
+  },
+  "99c2638b6662c90d3ed28d3c": {
+    "doi": "10.1016/j.patcog.2026.113046",
+    "source_url": "https://openalex.org/W7118130739",
+    "arxiv_url": "https://arxiv.org/abs/2601.09812v1"
+  },
+  "99cfe7f340e8deb020c0c704": {
+    "doi": "10.1016/j.patcog.2026.113708",
+    "source_url": "https://openalex.org/W7154111741",
+    "arxiv_url": "https://arxiv.org/abs/2508.04071v1"
+  },
+  "9a005c03105b7bbd0a9092ea": {
+    "doi": "10.1016/j.patcog.2025.112896",
+    "source_url": "https://openalex.org/W4417165910",
+    "arxiv_url": "https://arxiv.org/abs/2512.24620v1"
+  },
+  "9b696826a106ceeeca76d715": {
+    "doi": "10.1016/j.patcog.2026.114063",
+    "source_url": "https://openalex.org/W4416587598",
+    "arxiv_url": "https://arxiv.org/abs/2606.01380v2"
+  },
+  "9c2fa174e0b57f5b40da01cd": {
+    "doi": "10.1016/j.patcog.2026.114555",
+    "source_url": "https://openalex.org/W7201997142",
+    "arxiv_url": "https://arxiv.org/abs/2509.13083v2"
+  },
+  "9f75eec788a481664d387fe4": {
+    "doi": "10.1016/j.patcog.2026.113720",
+    "source_url": "https://openalex.org/W7154534283",
+    "arxiv_url": "https://arxiv.org/abs/2603.19565v1"
+  },
+  "a04165048f7257f9eb5067ea": {
+    "doi": "10.1016/j.patcog.2026.113208",
+    "source_url": "https://openalex.org/W4362707005",
+    "arxiv_url": "https://arxiv.org/abs/2304.03198v7"
+  },
+  "a17cdc90e0472597e8817711": {
+    "doi": "10.1016/j.patcog.2025.112372",
+    "source_url": "https://openalex.org/W4413848666",
+    "arxiv_url": "https://arxiv.org/abs/2409.15841v1"
+  },
+  "a189192c5c844e1e467b7128": {
+    "doi": "10.1016/j.patcog.2025.112663",
+    "source_url": "https://openalex.org/W4415930410",
+    "arxiv_url": "https://arxiv.org/abs/2504.01719v2"
+  },
+  "a270aa0d2dff290baf986a26": {
+    "doi": "10.1016/j.patcog.2025.112591",
+    "source_url": "https://openalex.org/W4415083358",
+    "arxiv_url": "https://arxiv.org/abs/2510.10534v2"
+  },
+  "a517d22a9ac353efe75f0105": {
+    "doi": "10.1016/j.patcog.2026.114522",
+    "source_url": "https://openalex.org/W4417487716",
+    "arxiv_url": "https://arxiv.org/abs/2509.13795v2"
+  },
+  "a631cb25e38ca6cc432653c3": {
+    "doi": "10.1016/j.patcog.2026.113148",
+    "source_url": "https://openalex.org/W4400434561",
+    "arxiv_url": "https://arxiv.org/abs/2407.04249v2"
+  },
+  "a6d20a204937878c40a9914d": {
+    "doi": "10.1016/j.patcog.2026.114027",
+    "source_url": "https://openalex.org/W4366732706",
+    "arxiv_url": "https://arxiv.org/abs/2304.09995v3"
+  },
+  "a713e13175ff7066ed84147e": {
+    "doi": "10.1016/j.patcog.2026.113450",
+    "source_url": "https://openalex.org/W7136058190",
+    "arxiv_url": "https://arxiv.org/abs/2412.13815v1"
+  },
+  "a9ff13c18c811b357c4b5164": {
+    "doi": "10.1016/j.patcog.2025.112441",
+    "source_url": "https://openalex.org/W4414786532",
+    "arxiv_url": "https://arxiv.org/abs/2505.23412v2"
+  },
+  "aa455a92d30b65045e072162": {
+    "doi": "10.1016/j.patcog.2026.114210",
+    "source_url": "https://openalex.org/W4414760747",
+    "arxiv_url": "https://arxiv.org/abs/2509.04824v1"
+  },
+  "aae7c55be7771ef7a50d33b8": {
+    "doi": "10.1016/j.patcog.2026.113824",
+    "source_url": "https://openalex.org/W4415057312",
+    "arxiv_url": "https://arxiv.org/abs/2509.06904v3"
+  },
+  "ab24498fe47a08e822aad76a": {
+    "doi": "10.1016/j.patcog.2026.114000",
+    "source_url": "https://openalex.org/W4365474995",
+    "arxiv_url": "https://arxiv.org/abs/2304.06021v1"
+  },
+  "abd72ff462c2b2b14fd1f829": {
+    "doi": "10.1016/j.patcog.2025.112595",
+    "source_url": "https://openalex.org/W4415081806",
+    "arxiv_url": "https://arxiv.org/abs/2505.00627v1"
+  },
+  "ae9afd3e231d41a5ba8a91a0": {
+    "doi": "10.1016/j.patcog.2026.113449",
+    "source_url": "https://openalex.org/W7135085960",
+    "arxiv_url": "https://arxiv.org/abs/2509.01487v2"
+  },
+  "aecdcc86edab988de6f8cad8": {
+    "doi": "10.1016/j.patcog.2025.112119",
+    "source_url": "https://openalex.org/W4412421545",
+    "arxiv_url": "https://arxiv.org/abs/2204.01298v2"
+  },
+  "af745538619daa9a2298371e": {
+    "doi": "10.1016/j.patcog.2026.114391",
+    "source_url": "https://openalex.org/W7167242383",
+    "arxiv_url": "https://arxiv.org/abs/2607.10544v1"
+  },
+  "afb6dabe88a1dfa3d7c27fcf": {
+    "doi": "10.1016/j.patcog.2025.112481",
+    "source_url": "https://openalex.org/W4414540732",
+    "arxiv_url": "https://arxiv.org/abs/2404.13992v2"
+  },
+  "b02bc69a98b07b30e77907da": {
+    "doi": "10.1016/j.patcog.2026.114183",
+    "source_url": "https://openalex.org/W4416371390",
+    "arxiv_url": "https://arxiv.org/abs/2510.03228v1"
+  },
+  "b0878052566a09adec08cbec": {
+    "doi": "10.1016/j.patcog.2025.112021",
+    "source_url": "https://openalex.org/W4411730688",
+    "arxiv_url": "https://arxiv.org/abs/2410.17338v2"
+  },
+  "b0bfae009c3c7976dcfe1a84": {
+    "doi": "10.1016/j.patcog.2025.112312",
+    "source_url": "https://openalex.org/W4413325114",
+    "arxiv_url": "https://arxiv.org/abs/2405.07800v3"
+  },
+  "b12eac0c97e0cf04dafa2f9f": {
+    "doi": "10.1016/j.patcog.2026.113580",
+    "source_url": "https://openalex.org/W7142009169",
+    "arxiv_url": "https://arxiv.org/abs/2407.03389v6"
+  },
+  "b1d799e4dade1e1ee1ff3f01": {
+    "doi": "10.1016/j.patcog.2026.113352",
+    "source_url": "https://openalex.org/W7131392282",
+    "arxiv_url": "https://arxiv.org/abs/2511.08651v1"
+  },
+  "b25345e055a806f8cbd9ca6a": {
+    "doi": "10.1016/j.patcog.2026.114406",
+    "source_url": "https://openalex.org/W4416025472",
+    "arxiv_url": "https://arxiv.org/abs/2511.04275v2"
+  },
+  "b3fa1ba74446640282ca87db": {
+    "doi": "10.1016/j.patcog.2026.113177",
+    "source_url": "https://openalex.org/W7127985694",
+    "arxiv_url": "https://arxiv.org/abs/2506.03213v2"
+  },
+  "b4a2360dfee3cdf0efe925bb": {
+    "doi": "10.1016/j.patcog.2026.113545",
+    "source_url": "https://openalex.org/W7138917890",
+    "arxiv_url": "https://arxiv.org/abs/2601.12765v1"
+  },
+  "b4c4e799d92363842af5a25c": {
+    "doi": "10.1016/j.patcog.2025.111923",
+    "source_url": "https://openalex.org/W4411275868",
+    "arxiv_url": "https://arxiv.org/abs/2502.16493v1"
+  },
+  "b5e906420fac439ecc023ab2": {
+    "doi": "10.1016/j.patcog.2025.112273",
+    "source_url": "https://openalex.org/W4413162775",
+    "arxiv_url": "https://arxiv.org/abs/2412.13697v3"
+  },
+  "b7c4d9afd0fd235d60060925": {
+    "doi": "10.1016/j.patcog.2026.113597",
+    "source_url": "https://openalex.org/W4400377809",
+    "arxiv_url": "https://arxiv.org/abs/2407.01967v2"
+  },
+  "b8bd42bb70db6550b879252d": {
+    "doi": "10.1016/j.patcog.2025.112892",
+    "source_url": "https://openalex.org/W4417176333",
+    "arxiv_url": "https://arxiv.org/abs/2410.02394v1"
+  },
+  "ba163fb063d7f85980d77c27": {
+    "doi": "10.1016/j.patcog.2026.113084",
+    "source_url": "https://openalex.org/W7124240252",
+    "arxiv_url": "https://arxiv.org/abs/2310.13027v2"
+  },
+  "bc19e5883515b7c759c25402": {
+    "doi": "10.1016/j.patcog.2026.114265",
+    "source_url": "https://openalex.org/W7166535226",
+    "arxiv_url": "https://arxiv.org/abs/2404.03210v1"
+  },
+  "bd949cad2c6bb00c57e70a71": {
+    "doi": "10.1016/j.patcog.2026.114402",
+    "source_url": "https://openalex.org/W4405418863",
+    "arxiv_url": "https://arxiv.org/abs/2408.11758v2"
+  },
+  "be66729439c05a5a3b82a5e7": {
+    "doi": "10.1016/j.patcog.2025.112097",
+    "source_url": "https://openalex.org/W4412968741",
+    "arxiv_url": "https://arxiv.org/abs/2507.14932v1"
+  },
+  "bf0b3aee8f7721210eed2855": {
+    "doi": "10.1016/j.patcog.2025.112017",
+    "source_url": "https://openalex.org/W4411872692",
+    "arxiv_url": "https://arxiv.org/abs/2406.13272v2"
+  },
+  "bfa561c864854f296050b8e6": {
+    "doi": "10.1016/j.patcog.2025.112424",
+    "source_url": "https://openalex.org/W4414043638",
+    "arxiv_url": "https://arxiv.org/abs/2504.00624v1"
+  },
+  "c01b8b43028b94b3306d32ed": {
+    "doi": "10.1016/j.patcog.2025.112719",
+    "source_url": "https://openalex.org/W4416509836",
+    "arxiv_url": "https://arxiv.org/abs/2407.07026v2"
+  },
+  "c083db07d010a10abb56ccc6": {
+    "doi": "10.1016/j.patcog.2026.114340",
+    "source_url": "https://openalex.org/W4416600575",
+    "arxiv_url": "https://arxiv.org/abs/2505.22461v2"
+  },
+  "c1a5087fb79c2cf147319f19": {
+    "doi": "10.1016/j.patcog.2026.113257",
+    "source_url": "https://openalex.org/W7128425198",
+    "arxiv_url": "https://arxiv.org/abs/2512.03745v2"
+  },
+  "c215a6baab66b1cac0db84fb": {
+    "doi": "10.1016/j.patcog.2026.113950",
+    "source_url": "https://openalex.org/W7161031302",
+    "arxiv_url": "https://arxiv.org/abs/2512.05683v2"
+  },
+  "c2a662efd38fd103ebb47609": {
+    "doi": "10.1016/j.patcog.2025.112219",
+    "source_url": "https://openalex.org/W4412702865",
+    "arxiv_url": "https://arxiv.org/abs/2309.01778v3"
+  },
+  "c3253933d210e8209ca746b5": {
+    "doi": "10.1016/j.patcog.2026.113512",
+    "source_url": "https://openalex.org/W4407423565",
+    "arxiv_url": "https://arxiv.org/abs/2502.06915v2"
+  },
+  "c35099348883f5f92c1059a7": {
+    "doi": "10.1016/j.patcog.2026.113427",
+    "source_url": "https://openalex.org/W4407185085",
+    "arxiv_url": "https://arxiv.org/abs/2502.01949v2"
+  },
+  "c3f900a86fdce81fb850ace3": {
+    "doi": "10.1016/j.patcog.2026.113850",
+    "source_url": "https://openalex.org/W7160450304",
+    "arxiv_url": "https://arxiv.org/abs/2410.05557v4"
+  },
+  "c59f1b3618d3d93d6cfe4304": {
+    "doi": "10.1016/j.patcog.2025.112425",
+    "source_url": "https://openalex.org/W4414048253",
+    "arxiv_url": "https://arxiv.org/abs/2509.04023v1"
+  },
+  "c5f0f18e767f4a1934d6571e": {
+    "doi": "10.1016/j.patcog.2026.114600",
+    "source_url": "https://openalex.org/W7152985401",
+    "arxiv_url": "https://arxiv.org/abs/2605.01916v1"
+  },
+  "c644cebcfeed13e32850a8cb": {
+    "doi": "10.1016/j.patcog.2025.112733",
+    "source_url": "https://openalex.org/W4416768312",
+    "arxiv_url": "https://arxiv.org/abs/2207.05456v1"
+  },
+  "c785fbfe969d0c931c30b80c": {
+    "doi": "10.1016/j.patcog.2026.113860",
+    "source_url": "https://openalex.org/W4415151881",
+    "arxiv_url": "https://arxiv.org/abs/2504.06521v2"
+  },
+  "c84b7fa9b67688c4c8c7bcf2": {
+    "doi": "10.1016/j.patcog.2026.113272",
+    "source_url": "https://openalex.org/W7130856825",
+    "arxiv_url": "https://arxiv.org/abs/2506.16056v1"
+  },
+  "c97d5d933b0e7e5bac96f7cb": {
+    "doi": "10.1016/j.patcog.2026.113313",
+    "source_url": "https://openalex.org/W7129075387",
+    "arxiv_url": "https://arxiv.org/abs/2507.06618v2"
+  },
+  "ca167fff1257a42a6105086e": {
+    "doi": "10.1016/j.patcog.2026.113547",
+    "source_url": "https://openalex.org/W7138928519",
+    "arxiv_url": "https://arxiv.org/abs/2509.07385v1"
+  },
+  "ca925dbf03ec7671a86e7f6b": {
+    "doi": "10.1016/j.patcog.2025.112586",
+    "source_url": "https://openalex.org/W4415220521",
+    "arxiv_url": "https://arxiv.org/abs/2312.08631v1"
+  },
+  "cc167e1a812dc551807f8ed6": {
+    "doi": "10.1016/j.patcog.2025.111929",
+    "source_url": "https://openalex.org/W4411405311",
+    "arxiv_url": "https://arxiv.org/abs/2412.17302v1"
+  },
+  "cd509c6e88d8c6b776409dac": {
+    "doi": "10.1016/j.patcog.2026.113041",
+    "source_url": "https://openalex.org/W7119520354",
+    "arxiv_url": "https://arxiv.org/abs/2601.00617v1"
+  },
+  "ce43bec9e13ca0189d10b51c": {
+    "doi": "10.1016/j.patcog.2026.113517",
+    "source_url": "https://openalex.org/W7140030504",
+    "arxiv_url": "https://arxiv.org/abs/2603.18462v1"
+  },
+  "cf0959774d20166421693957": {
+    "doi": "10.1016/j.patcog.2025.112799",
+    "source_url": "https://openalex.org/W4417176565",
+    "arxiv_url": "https://arxiv.org/abs/2411.16196v2"
+  },
+  "cf216e830e22642e90653ec6": {
+    "doi": "10.1016/j.patcog.2025.112888",
+    "source_url": "https://openalex.org/W4417258655",
+    "arxiv_url": "https://arxiv.org/abs/2504.10105v1"
+  },
+  "cf53eca3c480578c01d08fef": {
+    "doi": "10.1016/j.patcog.2025.112558",
+    "source_url": "https://openalex.org/W4415313161",
+    "arxiv_url": "https://arxiv.org/abs/2405.15151v2"
+  },
+  "cfce92cbca2dd73080b45c8a": {
+    "doi": "10.1016/j.patcog.2025.112651",
+    "source_url": "https://openalex.org/W4415551539",
+    "arxiv_url": "https://arxiv.org/abs/2510.27236v1"
+  },
+  "cfdbcc00b686e4565e6da2a5": {
+    "doi": "10.1016/j.patcog.2025.112549",
+    "source_url": "https://openalex.org/W4415020037",
+    "arxiv_url": "https://arxiv.org/abs/2504.14467v2"
+  },
+  "d1e88d93c3492c1ec4f7989b": {
+    "doi": "10.1016/j.patcog.2026.113616",
+    "source_url": "https://openalex.org/W7141601389",
+    "arxiv_url": "https://arxiv.org/abs/2506.10564v2"
+  },
+  "d28a7e439655018ac3b0e24c": {
+    "doi": "10.1016/j.patcog.2025.112461",
+    "source_url": "https://openalex.org/W4414501647",
+    "arxiv_url": "https://arxiv.org/abs/2502.08675v2"
+  },
+  "d2c923d514bd4a8a5961a96b": {
+    "doi": "10.1016/j.patcog.2026.113511",
+    "source_url": "https://openalex.org/W7138092165",
+    "arxiv_url": "https://arxiv.org/abs/2507.10195v2"
+  },
+  "d36c678632ff1bd81188a94b": {
+    "doi": "10.1016/j.patcog.2025.112225",
+    "source_url": "https://openalex.org/W4412979462",
+    "arxiv_url": "https://arxiv.org/abs/2408.15548v1"
+  },
+  "d4df021913676f7e948c966a": {
+    "doi": "10.1016/j.patcog.2025.112503",
+    "source_url": "https://openalex.org/W4309427365",
+    "arxiv_url": "https://arxiv.org/abs/2111.05978v4"
+  },
+  "d6afc9578842c617898b4247": {
+    "doi": "10.1016/j.patcog.2026.113640",
+    "source_url": "https://openalex.org/W7143456267",
+    "arxiv_url": "https://arxiv.org/abs/2604.09018v1"
+  },
+  "d7e47aee4eac4f247eb1c27d": {
+    "doi": "10.1016/j.patcog.2025.112010",
+    "source_url": "https://openalex.org/W4411554026",
+    "arxiv_url": "https://arxiv.org/abs/2407.15424v2"
+  },
+  "d981fc709c4e61733b9655b6": {
+    "doi": "10.1016/j.patcog.2025.112519",
+    "source_url": "https://openalex.org/W4414786103",
+    "arxiv_url": "https://arxiv.org/abs/2410.21952v2"
+  },
+  "dd679f7f376cef6f83305751": {
+    "doi": "10.1016/j.patcog.2025.112491",
+    "source_url": "https://openalex.org/W4414653829",
+    "arxiv_url": "https://arxiv.org/abs/2501.12706v3"
+  },
+  "dda94a73246202e396b9d742": {
+    "doi": "10.1016/j.patcog.2026.113933",
+    "source_url": "https://openalex.org/W4405469753",
+    "arxiv_url": "https://arxiv.org/abs/2412.11149v2"
+  },
+  "de098b108a5ac0a882e5043d": {
+    "doi": "10.1016/j.patcog.2025.112973",
+    "source_url": "https://openalex.org/W7117260899",
+    "arxiv_url": "https://arxiv.org/abs/2504.18127v2"
+  },
+  "e0fa38942b30162ace51a7f9": {
+    "doi": "10.1016/j.patcog.2025.112333",
+    "source_url": "https://openalex.org/W4413840511",
+    "arxiv_url": "https://arxiv.org/abs/2502.16545v1"
+  },
+  "e1899df7f7260edc6c0535e3": {
+    "doi": "10.1016/j.patcog.2026.113672",
+    "source_url": "https://openalex.org/W7148432965",
+    "arxiv_url": "https://arxiv.org/abs/2606.12033v1"
+  },
+  "e193e20fb5ac0d5b501be381": {
+    "doi": "10.1016/j.patcog.2026.113304",
+    "source_url": "https://openalex.org/W7130923709",
+    "arxiv_url": "https://arxiv.org/abs/2502.07812v1"
+  },
+  "e6807eee85dbd756c9ee6361": {
+    "doi": "10.1016/j.patcog.2025.112300",
+    "source_url": "https://openalex.org/W4413440000",
+    "arxiv_url": "https://arxiv.org/abs/2506.16307v1"
+  },
+  "e76e1e1af41d09bd3981fe58": {
+    "doi": "10.1016/j.patcog.2026.114250",
+    "source_url": "https://openalex.org/W4417349451",
+    "arxiv_url": "https://arxiv.org/abs/2506.10207v2"
+  },
+  "e902e4731def4ba7f71f294b": {
+    "doi": "10.1016/j.patcog.2025.111964",
+    "source_url": "https://openalex.org/W4411371988",
+    "arxiv_url": "https://arxiv.org/abs/2311.15171v1"
+  },
+  "eb58b64c8dc45c4fe184e6b5": {
+    "doi": "10.1016/j.patcog.2025.112460",
+    "source_url": "https://openalex.org/W4414501519",
+    "arxiv_url": "https://arxiv.org/abs/2505.02586v3"
+  },
+  "ed4d5de2c9fa9b9293b89a91": {
+    "doi": "10.1016/j.patcog.2026.113973",
+    "source_url": "https://openalex.org/W7162209217",
+    "arxiv_url": "https://arxiv.org/abs/2403.02566v2"
+  },
+  "ee7202333a5fd70bbc382f5f": {
+    "doi": "10.1016/j.patcog.2026.114550",
+    "source_url": "https://openalex.org/W7172300318",
+    "arxiv_url": "https://arxiv.org/abs/2606.24214v1"
+  },
+  "ef51a05bb509382186048e51": {
+    "doi": "10.1016/j.patcog.2025.112170",
+    "source_url": "https://openalex.org/W4412530017",
+    "arxiv_url": "https://arxiv.org/abs/2405.07046v3"
+  },
+  "ef60f46cddd9e6d5f2e73327": {
+    "doi": "10.1016/j.patcog.2026.113999",
+    "source_url": "https://openalex.org/W4417220500",
+    "arxiv_url": "https://arxiv.org/abs/2510.19215v1"
+  },
+  "f04f3797c9ba7707464cde5b": {
+    "doi": "10.1016/j.patcog.2026.114297",
+    "source_url": "https://openalex.org/W7165567598",
+    "arxiv_url": "https://arxiv.org/abs/2606.18644v1"
+  },
+  "f2945879394eef785f8c965d": {
+    "doi": "10.1016/j.patcog.2026.113783",
+    "source_url": "https://openalex.org/W7154942540",
+    "arxiv_url": "https://arxiv.org/abs/2604.08877v1"
+  },
+  "f3707933d5c2a2d487fded26": {
+    "doi": "10.1016/j.patcog.2025.112792",
+    "source_url": "https://openalex.org/W4416703234",
+    "arxiv_url": "https://arxiv.org/abs/2509.12763v1"
+  },
+  "f3e4e887670bbc52cefc337c": {
+    "doi": "10.1016/j.patcog.2025.112926",
+    "source_url": "https://openalex.org/W4417443148",
+    "arxiv_url": "https://arxiv.org/abs/2505.04058v3"
+  },
+  "f55c471294690d606616ec05": {
+    "doi": "10.1016/j.patcog.2025.112342",
+    "source_url": "https://openalex.org/W4413491475",
+    "arxiv_url": "https://arxiv.org/abs/2409.14336v2"
+  },
+  "f59f545a6358bd1940d0ba93": {
+    "doi": "10.1016/j.patcog.2026.114542",
+    "source_url": "https://openalex.org/W7201869218",
+    "arxiv_url": "https://arxiv.org/abs/2602.06994v1"
+  },
+  "f622128ad7dcd3da1a7a2a38": {
+    "doi": "10.1016/j.patcog.2026.113316",
+    "source_url": "https://openalex.org/W7131783941",
+    "arxiv_url": "https://arxiv.org/abs/2510.26464v1"
+  },
+  "f681dce2b5f15d7803d36cc3": {
+    "doi": "10.1016/j.patcog.2026.113797",
+    "source_url": "https://openalex.org/W7155890292",
+    "arxiv_url": "https://arxiv.org/abs/2604.26999v1"
+  },
+  "f6c6acfb739b2f7bf94ca82e": {
+    "doi": "10.1016/j.patcog.2025.112798",
+    "source_url": "https://openalex.org/W4416812911",
+    "arxiv_url": "https://arxiv.org/abs/2402.18698v2"
+  },
+  "f85ddee616f71d8425c11968": {
+    "doi": "10.1016/j.patcog.2025.112486",
+    "source_url": "https://openalex.org/W4414481586",
+    "arxiv_url": "https://arxiv.org/abs/2602.05426v1"
+  },
+  "f9185671a7039e9122f08a4d": {
+    "doi": "10.1016/j.patcog.2025.112376",
+    "source_url": "https://openalex.org/W4413884000",
+    "arxiv_url": "https://arxiv.org/abs/2311.13172v2"
+  },
+  "fa53fc167bff040fde7b8632": {
+    "doi": "10.1016/j.patcog.2025.112753",
+    "source_url": "https://openalex.org/W4416579369",
+    "arxiv_url": "https://arxiv.org/abs/2509.19664v1"
+  },
+  "fa6593c1cc86b0c6fe0b2499": {
+    "doi": "10.1016/j.patcog.2026.113561",
+    "source_url": "https://openalex.org/W4415087183",
+    "arxiv_url": "https://arxiv.org/abs/2509.10853v2"
+  },
+  "fbc06bca5eb60a6ce61a4f87": {
+    "doi": "10.1016/j.patcog.2026.113115",
+    "source_url": "https://openalex.org/W7124758415",
+    "arxiv_url": "https://arxiv.org/abs/2510.24366v2"
+  },
+  "fbccca317d3122b93c281705": {
+    "doi": "10.1016/j.patcog.2026.113644",
+    "source_url": "https://openalex.org/W7143694318",
+    "arxiv_url": "https://arxiv.org/abs/2606.19718v1"
+  },
+  "fce9734a8305ff50423a47a4": {
+    "doi": "10.1016/j.patcog.2026.114189",
+    "source_url": "https://openalex.org/W4416255666",
+    "arxiv_url": "https://arxiv.org/abs/2509.14036v1"
+  },
+  "fe8ac39e320fed1ed4a00a96": {
+    "doi": "10.1016/j.patcog.2026.113074",
+    "source_url": "https://openalex.org/W7121178965",
+    "arxiv_url": "https://arxiv.org/abs/2411.12586v3"
+  },
+  "ff05991724b3c48bb2a1a077": {
+    "doi": "10.1016/j.patcog.2025.112402",
+    "source_url": "https://openalex.org/W4414030952",
+    "arxiv_url": "https://arxiv.org/abs/2509.05352v1"
+  },
+  "ff7c4bb371d7f54c1bca9388": {
+    "doi": "10.1016/j.patcog.2025.112073",
+    "source_url": "https://openalex.org/W4412421602",
+    "arxiv_url": "https://arxiv.org/abs/2412.14630v1"
+  },
+  "1dc5cb17f4dfb9773cf36353": {
+    "doi": "10.1016/j.patcog.2026.114546",
+    "source_url": "https://openalex.org/W7172349028",
+    "arxiv_url": "https://arxiv.org/abs/2508.12271v1",
+    "arxiv_title": "SNNSIR: A fully Spiking Neural Network for Stereo Image Restoration",
+    "arxiv_author_roster_hash": "7ec9e9406138295a79dafe6bb7a3d43d6c7d69ca17e7ff48f8d78cc6d6a6ec8b",
+    "arxiv_preprint_title": "SNNSIR: A Simple Spiking Neural Network for Stereo Image Restoration",
+    "arxiv_verification": "完整署名、题名改动和两版摘要",
+    "arxiv_abstract_shared_four_word_sequences": 247
+  },
+  "b5a3cf49434fc80e1a1d6089": {
+    "doi": "10.1016/j.patcog.2025.112290",
+    "source_url": "https://openalex.org/W4413297187",
+    "arxiv_url": "https://arxiv.org/abs/2211.11514v1",
+    "arxiv_title": "Source-free domain adaptation using prompt learning for medical image segmentation",
+    "arxiv_author_roster_hash": "483ee931548635775472ba0d71c2f3cdce9212e4dc0e182e4282c508b029ddb7",
+    "arxiv_preprint_title": "ProSFDA: Prompt Learning based Source-free Domain Adaptation for Medical Image Segmentation",
+    "arxiv_verification": "完整署名、题名改动和两版摘要",
+    "arxiv_abstract_shared_four_word_sequences": 254
+  },
+  "1a982db33e7360196d4d16e0": {
+    "doi": "10.1016/j.patcog.2025.112330",
+    "source_url": "https://openalex.org/W4413506311",
+    "arxiv_url": "https://arxiv.org/abs/2407.04407v1",
+    "arxiv_title": "Reliable classification through rank-based conformal prediction sets",
+    "arxiv_author_roster_hash": "168fcf788adeb1bbe5dba48cdc5bbcbd3edca07baa4f3f86e222389c204d34af",
+    "arxiv_preprint_title": "Trustworthy Classification through Rank-Based Conformal Prediction Sets",
+    "arxiv_verification": "完整署名、题名改动和两版摘要",
+    "arxiv_abstract_shared_four_word_sequences": 151
+  },
+  "9440643b8496cb44959d1f79": {
+    "doi": "10.1016/j.patcog.2025.112332",
+    "source_url": "https://openalex.org/W4413759308",
+    "arxiv_url": "https://arxiv.org/abs/2501.04861v2",
+    "arxiv_title": "LayerMix: Enhanced Data Augmentation for Robust Deep Learning",
+    "arxiv_author_roster_hash": "3aa01b687f96eeb3434d7dd89525a20233b107bfd9a2c19c1856517ce3c1d281",
+    "arxiv_preprint_title": "LayerMix: Enhanced Data Augmentation through Fractal Integration for Robust Deep Learning",
+    "arxiv_verification": "完整署名、题名改动和两版摘要",
+    "arxiv_abstract_shared_four_word_sequences": 176
+  },
+  "275368a6d1106f16c04e06f7": {
+    "doi": "10.1016/j.patcog.2025.111869",
+    "source_url": "https://openalex.org/W4411627493",
+    "arxiv_url": "https://arxiv.org/abs/2611.30358v1",
+    "arxiv_title": "Boosting zero-shot learning through neuro-symbolic integration",
+    "arxiv_author_roster_hash": "0a1ee1aacb85353be5f8972d6d8efdb92a7ecb9399db6387f422c5c44c5f1f9d",
+    "arxiv_preprint_title": "Boosting zero-shot learning through neuro-symbolic integration",
+    "arxiv_verification": "arXiv 登记的出版 DOI 和完整署名"
+  },
+  "c5f720d1c067b35f1cc669b3": {
+    "doi": "10.1016/j.patcog.2025.112027",
+    "source_url": "https://openalex.org/W4411872106",
+    "arxiv_url": "https://arxiv.org/abs/2412.02292v1",
+    "arxiv_title": "Deep matrix factorization with adaptive weights for multi-view clustering",
+    "arxiv_author_roster_hash": "4d220e2d288776095dd6400cbec7736586a7f6067ee01d5ddee6080f1b7ca9a1",
+    "arxiv_preprint_title": "Deep Matrix Factorization with Adaptive Weights for Multi-View Clustering",
+    "arxiv_verification": "题名和完整署名"
+  },
+  "781ec51650142b23572ca1ad": {
+    "doi": "10.1016/j.patcog.2025.112107",
+    "source_url": "https://openalex.org/W4412085197",
+    "arxiv_url": "https://arxiv.org/abs/2507.16851v1",
+    "arxiv_title": "Coarse-to-fine crack cue for robust crack detection",
+    "arxiv_author_roster_hash": "caebe22111b06919d631e035e0630d4f2b82f5d1ccf373d1d8afe033bf227168",
+    "arxiv_preprint_title": "Coarse-to-fine crack cue for robust crack detection",
+    "arxiv_verification": "题名和完整署名"
+  },
+  "f977bc5d0c252e54bd6d9054": {
+    "doi": "10.1016/j.patcog.2025.112153",
+    "source_url": "https://openalex.org/W4412495754",
+    "arxiv_url": "https://arxiv.org/abs/2502.12418v1",
+    "arxiv_title": "Boosting illuminant estimation in deep color constancy through brightness robustness enhancement",
+    "arxiv_author_roster_hash": "38b62e69fc78b82fea1078dd05f32826703c09aede31dc177e2265880e4dec29",
+    "arxiv_preprint_title": "Boosting Illuminant Estimation in Deep Color Constancy through Enhancing Brightness Robustness",
+    "arxiv_verification": "完整署名、题名改动和两版摘要",
+    "arxiv_abstract_shared_four_word_sequences": 257
+  },
+  "ce4b391bb29e9e09a2f3c9cf": {
+    "doi": "10.1016/j.patcog.2025.112204",
+    "source_url": "https://openalex.org/W4413271283",
+    "arxiv_url": "https://arxiv.org/abs/2411.06406v2",
+    "arxiv_title": "Locally adaptive one-class classifier fusion with dynamic ℓp-Norm constraints for robust anomaly detection",
+    "arxiv_author_roster_hash": "3fe1f4438fd34279dded3721e8d617b7b4af1542b4be58b57e62a8ba881a5875",
+    "arxiv_preprint_title": "Locally Adaptive One-Class Classifier Fusion with Dynamic $\\ell$p-Norm Constraints for Robust Anomaly Detection",
+    "arxiv_verification": "完整署名、题名改动和两版摘要",
+    "arxiv_abstract_shared_four_word_sequences": 62
+  },
+  "ba15ea1bd3439028d31ca97c": {
+    "doi": "10.1016/j.patcog.2025.112224",
+    "source_url": "https://openalex.org/W4412710539",
+    "arxiv_url": "https://arxiv.org/abs/2501.08816v2",
+    "arxiv_title": "IDEA: Image description enhanced CLIP-adapter for image classification",
+    "arxiv_author_roster_hash": "4e81fbbb76c2b5b51bc86a38b424d7cbed311482cde24351cd958de38a9dd8cb",
+    "arxiv_preprint_title": "IDEA: Image Description Enhanced CLIP-Adapter",
+    "arxiv_verification": "完整署名、题名改动和两版摘要",
+    "arxiv_abstract_shared_four_word_sequences": 205
+  },
+  "1ffd41ee00f5060e666a4293": {
+    "doi": "10.1016/j.patcog.2026.113573",
+    "source_url": "https://openalex.org/W7141085146",
+    "arxiv_url": "https://arxiv.org/abs/2505.19895v1",
+    "arxiv_title": "UDAN-CLIP: Diffusion attention network with contrastive language-image joint learning for underwater image enhancement",
+    "arxiv_author_roster_hash": "11edef662d7f90aeda13e2c211a0b5361e4e8c2aba358b881235754fecd1a9a3",
+    "arxiv_preprint_title": "Underwater Diffusion Attention Network with Contrastive Language-Image Joint Learning for Underwater Image Enhancement",
+    "arxiv_verification": "完整署名、题名改动和两版摘要",
+    "arxiv_abstract_shared_four_word_sequences": 216
+  },
+  "72a23d5380fdd909c65202fc": {
+    "doi": "10.1016/j.patcog.2025.111792",
+    "source_url": "https://openalex.org/W4410883789",
+    "arxiv_url": "https://arxiv.org/abs/2505.07336v1",
+    "arxiv_title": "SAEN-BGS: Energy-efficient spiking autoencoder network for background subtraction",
+    "arxiv_author_roster_hash": "b4090496ccc376d4e6685b8cfb616a8d087537585443f449746d433df24fd658",
+    "arxiv_preprint_title": "SAEN-BGS: Energy-Efficient Spiking AutoEncoder Network for Background Subtraction",
+    "arxiv_verification": "题名和完整署名（姓名空格或重音差异）"
+  },
+  "cfd4745f491f48d15dafe519": {
+    "doi": "10.1016/j.patcog.2025.111877",
+    "source_url": "https://openalex.org/W4411011476",
+    "arxiv_url": "https://arxiv.org/abs/2211.13859v2",
+    "arxiv_title": "Dual Assignment of labels for end-to-end fully convolutional object detection",
+    "arxiv_author_roster_hash": "6eb613599ebc685c046a5ede81b9b3eab330de3791c503f7a979b04c34bc9e37",
+    "arxiv_preprint_title": "DATE: Dual Assignment for End-to-End Fully Convolutional Object Detection",
+    "arxiv_verification": "完整署名、题名改动和两版摘要",
+    "arxiv_abstract_shared_four_word_sequences": 148
+  },
+  "4adc3864c1ab08bcb03594aa": {
+    "doi": "10.1016/j.patcog.2025.111894",
+    "source_url": "https://openalex.org/W4411080207",
+    "arxiv_url": "https://arxiv.org/abs/2407.07289v1",
+    "arxiv_title": "Deformable Feature Alignment and Refinement for moving infrared small target detection",
+    "arxiv_author_roster_hash": "a4193d7480da2e11473c613bf915cac0811b3423b6033870b0f4db7afd2959f1",
+    "arxiv_preprint_title": "Deformable Feature Alignment and Refinement for Moving Infrared Dim-small Target Detection",
+    "arxiv_verification": "完整署名、题名改动和两版摘要",
+    "arxiv_abstract_shared_four_word_sequences": 208
+  },
+  "45d0e8053cf3974d8c3859e3": {
+    "doi": "10.1016/j.patcog.2025.111781",
+    "source_url": "https://openalex.org/W4411149047",
+    "arxiv_url": "https://arxiv.org/abs/2312.14834v1",
+    "arxiv_title": "Prototype-guided text-based person search on rich Chinese descriptions",
+    "arxiv_author_roster_hash": "30e230fc4a23f01f9affedc22ab4fbf0cb9f633a312315964c9cf9802aa434c1",
+    "arxiv_preprint_title": "Prototype-Guided Text-based Person Search based on Rich Chinese Descriptions",
+    "arxiv_verification": "完整署名、题名改动和两版摘要",
+    "arxiv_abstract_shared_four_word_sequences": 220
+  },
+  "7c1a71093f08d74c9e88368c": {
+    "doi": "10.1016/j.patcog.2025.111943",
+    "source_url": "https://openalex.org/W4411177876",
+    "arxiv_url": "https://arxiv.org/abs/2402.15894v2",
+    "arxiv_title": "Multi-graph Graph matching for coronary artery semantic labeling in invasive coronary angiograms",
+    "arxiv_author_roster_hash": "390596148324ca1988269e1c21ceaf12719d42913e7c29e728eb3398672298a8",
+    "arxiv_preprint_title": "Multi-graph Graph Matching for Coronary Artery Semantic Labeling",
+    "arxiv_verification": "完整署名、题名改动和两版摘要",
+    "arxiv_abstract_shared_four_word_sequences": 194
+  },
+  "a86652c3c480eec7b8f10033": {
+    "doi": "10.1016/j.patcog.2026.114003",
+    "source_url": "https://openalex.org/W7162215774",
+    "arxiv_url": "https://arxiv.org/abs/2508.12250v2",
+    "arxiv_title": "A benchmark for robust salient object detection in adverse weather conditions",
+    "arxiv_author_roster_hash": "500b2e62e4a6e252179a76b94aa5e3955fdde7e511f039261fcb92f95eaa3ed8",
+    "arxiv_preprint_title": "WXSOD: A Benchmark for Robust Salient Object Detection in Adverse Weather Conditions",
+    "arxiv_verification": "完整署名、题名改动和两版摘要",
+    "arxiv_abstract_shared_four_word_sequences": 211
+  },
+  "b3f8f12c34ab85b97b79fa13": {
+    "doi": "10.1016/j.patcog.2026.114185",
+    "source_url": "https://openalex.org/W7164074517",
+    "arxiv_url": "https://arxiv.org/abs/2508.17254v2",
+    "arxiv_title": "A biological vision inspired framework for machine perception of illusory contours",
+    "arxiv_author_roster_hash": "dfe6d16dc8d65ec422102f2635b915ae4a19685eff4474234bd6d5d4517387e2",
+    "arxiv_preprint_title": "A biological vision inspired framework for machine perception of abutting grating illusory contours",
+    "arxiv_verification": "完整署名、题名改动和两版摘要",
+    "arxiv_abstract_shared_four_word_sequences": 208
+  },
+  "cd051bdc50ce19355f12247b": {
+    "doi": "10.1016/j.patcog.2026.114334",
+    "source_url": "https://openalex.org/W7166094724",
+    "arxiv_url": "https://arxiv.org/abs/2504.08272v2",
+    "arxiv_title": "Palmprint de-identification via diffusion model for high-quality and diverse synthesis",
+    "arxiv_author_roster_hash": "d91721e3e0e757f165a26e34e3a165762633298527c412d11c59c7f5050d0b08",
+    "arxiv_preprint_title": "Palmprint De-Identification Using Diffusion Model for High-Quality and Diverse Synthesis",
+    "arxiv_verification": "完整署名、题名改动和两版摘要",
+    "arxiv_abstract_shared_four_word_sequences": 197
+  },
+  "0da1746379cfaf2487cb8a88": {
+    "doi": "10.1016/j.patcog.2026.113717",
+    "source_url": "https://openalex.org/W7154457424",
+    "arxiv_url": "https://arxiv.org/abs/2412.05679v2",
+    "arxiv_title": "RSUniVLM: A unified vision-language model for remote sensing via Granularity-oriented MoE",
+    "arxiv_author_roster_hash": "9f95aaeeacbfc8a41c1fe15c05f5d42bc9c8f0216fea3fb60c6a45c9d16944f7",
+    "arxiv_preprint_title": "RSUniVLM: A Unified Vision Language Model for Remote Sensing via Granularity-oriented Mixture of Experts",
+    "arxiv_verification": "完整署名、题名改动和两版摘要",
+    "arxiv_abstract_shared_four_word_sequences": 191
+  },
+  "8925f52729fb540668a73065": {
+    "doi": "10.1016/j.patcog.2025.112986",
+    "source_url": "https://openalex.org/W7117166416",
+    "arxiv_url": "https://arxiv.org/abs/2403.01209v1",
+    "arxiv_title": "Image-free multi-label image recognition via LLM-powered hierarchical prompt tuning",
+    "arxiv_author_roster_hash": "c1dbce7d1f2d7c679305053afb2e2b4c5423ff2b2f6f3f25a65a74eb660a8398",
+    "arxiv_preprint_title": "Data-free Multi-label Image Recognition via LLM-powered Prompt Tuning",
+    "arxiv_verification": "完整署名、题名改动和两版摘要",
+    "arxiv_abstract_shared_four_word_sequences": 196
+  },
+  "79093bade636d90c98671360": {
+    "doi": "10.1016/j.patcog.2025.112972",
+    "source_url": "https://openalex.org/W7117254898",
+    "arxiv_url": "https://arxiv.org/abs/2501.16147v1",
+    "arxiv_title": "Scalable portrait matte creation with layer diffusion and connectivity priors",
+    "arxiv_author_roster_hash": "6d3f1b3ae5a9b026d50c00b66a14417e486d5fe4ec4357d2590b5530f46e51d1",
+    "arxiv_preprint_title": "Efficient Portrait Matte Creation With Layer Diffusion and Connectivity Priors",
+    "arxiv_verification": "完整署名、题名改动和两版摘要",
+    "arxiv_abstract_shared_four_word_sequences": 223
+  },
+  "b713b5737e349d9e0d4dee12": {
+    "doi": "10.1016/j.patcog.2025.112984",
+    "source_url": "https://openalex.org/W7117358700",
+    "arxiv_url": "https://arxiv.org/abs/2311.08835v4",
+    "arxiv_title": "Correlation-guided calibration of query dependency for video temporal grounding",
+    "arxiv_author_roster_hash": "498f9667486c8c08df4fb4c6e85c7bc747ce6ca1f140f2151291f098c9ddfeaf",
+    "arxiv_preprint_title": "Correlation-Guided Query-Dependency Calibration for Video Temporal Grounding",
+    "arxiv_verification": "完整署名、题名改动和两版摘要",
+    "arxiv_abstract_shared_four_word_sequences": 210
+  },
+  "2346dd4983a59bf4a271bfdb": {
+    "doi": "10.1016/j.patcog.2026.113191",
+    "source_url": "https://openalex.org/W7126118939",
+    "arxiv_url": "https://arxiv.org/abs/2505.13212v3",
+    "arxiv_title": "Semantic change detection of roads and bridges: A fine-grained dataset and multimodal frequency-driven detector",
+    "arxiv_author_roster_hash": "84e1782357d845ebdfe8ace24daed7bea878543de63b8813a561bd3f26f616e2",
+    "arxiv_preprint_title": "Semantic Change Detection of Roads and Bridges: A Fine-grained Dataset and Multimodal Frequency-driven Detector",
+    "arxiv_verification": "题名和完整署名（姓名空格或重音差异）"
+  },
+  "93cf39073883309c4bd5c456": {
+    "doi": "10.1016/j.patcog.2026.113219",
+    "source_url": "https://openalex.org/W7128591235",
+    "arxiv_url": "https://arxiv.org/abs/2205.11568v3",
+    "arxiv_title": "Quasi black-box variational inference for Bayesian learning",
+    "arxiv_author_roster_hash": "a2dd800938351f560d6b456e18857d22d228e8e8d0c4ee05e0233b5f79e79529",
+    "arxiv_preprint_title": "Quasi Black-Box Variational Inference with Natural Gradients for Bayesian Learning",
+    "arxiv_verification": "完整署名、题名改动和两版摘要",
+    "arxiv_abstract_shared_four_word_sequences": 138
+  }
+}

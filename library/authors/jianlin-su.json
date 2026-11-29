@@ -1,0 +1,19 @@
+{
+  "retrieved_at": "2026-11-28",
+  "sources": [
+    {"url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/19eae75beed66321d62272e794a9c2ac-Abstract-Conference.html", "retrieved_at": "2026-11-28"},
+    {"url": "https://proceedings.mlr.press/v267/ning25c.html", "retrieved_at": "2026-11-28"}
+  ],
+  "publications": [
+    {
+      "title": "MoBA: Mixture of Block Attention for Long-Context LLMs",
+      "venue": "NeurIPS 2025",
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/19eae75beed66321d62272e794a9c2ac-Abstract-Conference.html"
+    },
+    {
+      "title": "DCTdiff: Intriguing Properties of Image Generative Modeling in the DCT Space",
+      "venue": "ICML 2025",
+      "url": "https://proceedings.mlr.press/v267/ning25c.html"
+    }
+  ]
+}

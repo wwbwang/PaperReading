@@ -1,0 +1,576 @@
+{
+  "retrieved_at": "2026-11-29T06:28:24.766734+00:00",
+  "sources": [
+    {
+      "url": "https://www.informatik.uni-wuerzburg.de/computervision/",
+      "retrieved_at": "2026-11-29T06:28:24.766734+00:00"
+    },
+    {
+      "url": "https://pub.orcid.org/v3.0/0000-0002-1478-0402/works",
+      "retrieved_at": "2026-11-29T06:28:24.766734+00:00",
+      "sha256": "f3f2e1ee3678d442d6dd388dd35d1702802c51f69b670d2a14beb3f0db5c940e"
+    },
+    {
+      "url": "https://api.crossref.org/works?filter=orcid:0000-0002-1478-0402,from-pub-date:2025-01-01&rows=250",
+      "retrieved_at": "2026-11-29T06:28:24.766734+00:00",
+      "sha256": "e8aa21cec5489a7ecbc8c016c0288bb2a9a7632e5f9015e2401a0502321a9cb0"
+    },
+    {
+      "url": "https://openaccess.thecvf.com/CVPR2025?day=all",
+      "retrieved_at": "2026-11-29T06:28:24.766734+00:00",
+      "sha256": "2f08dc191b870530993ba6a5a79e8c8ae812f158b6a30b21a96f3b190af96bfa"
+    },
+    {
+      "url": "https://openaccess.thecvf.com/CVPR2026?day=all",
+      "retrieved_at": "2026-11-29T06:28:24.766734+00:00",
+      "sha256": "8af49e25ae802a5150596890723adbca037730365503682aa4cb1b3735ab6c74"
+    },
+    {
+      "url": "https://openaccess.thecvf.com/ICCV2025?day=all",
+      "retrieved_at": "2026-11-29T06:28:24.766734+00:00",
+      "sha256": "e684fe760c417a35c2f1e9a5acb3015a192fce10e566086e2d4bf7f78cbb97fe"
+    },
+    {
+      "url": "https://openaccess.thecvf.com/CVPR2025_workshops/NTIRE",
+      "retrieved_at": "2026-11-29T06:28:24.766734+00:00",
+      "sha256": "10ea60a5947b990624c9d790b91c26974fae51089bb9c90849cba219ea45a29f"
+    },
+    {
+      "url": "https://openaccess.thecvf.com/CVPR2026_workshops/NTIRE",
+      "retrieved_at": "2026-11-29T06:28:24.766734+00:00",
+      "sha256": "b3d937f2d917e9f06f6d6e27aedc953ef7c0dcb70b36bffe1f57f8c260e4613d"
+    },
+    {
+      "url": "https://openaccess.thecvf.com/WACV2026?day=all",
+      "retrieved_at": "2026-11-29T06:28:24.766734+00:00",
+      "sha256": "22e2224e5b3f95073fbf4750d0bfae10a2fcbb7a80a34b81dc3db1f3263730d2"
+    }
+  ],
+  "publications": [
+    {
+      "title": "P$$^4$$: Place with Purpose – Pose and Prompt-Guided Human Synthesis in Real Scenes",
+      "venue": "Lecture Notes in Computer Science 2026",
+      "url": "https://doi.org/10.1007/978-3-032-31583-0_32"
+    },
+    {
+      "title": "Applying artificial intelligence to assess the impact of orthognathic treatment on gender-affirming facial features",
+      "venue": "European Journal of Orthodontics 2026",
+      "url": "https://doi.org/10.1093/ejo/cjag039"
+    },
+    {
+      "title": "Calibration-Free Raw Image Denoising via Fine-Grained Noise Estimation",
+      "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence 2025",
+      "url": "https://doi.org/10.1109/tpami.2025.3550264"
+    },
+    {
+      "title": "When super-resolution meets camouflaged object detection: A comparison study",
+      "venue": "Computer Vision and Image Understanding 2025",
+      "url": "https://doi.org/10.1016/j.cviu.2025.104321"
+    },
+    {
+      "title": "Compressed Depth Map Super-Resolution and Restoration: AIM 2024 Challenge Results",
+      "venue": "Lecture Notes in Computer Science 2025",
+      "url": "https://doi.org/10.1007/978-3-031-91856-8_17"
+    },
+    {
+      "title": "Unsupervised Anomaly Segmentation at High Resolution with Patch-Divide-and-Conquer and Self-ensembling",
+      "venue": "Lecture Notes in Computer Science 2025",
+      "url": "https://doi.org/10.1007/978-3-031-91856-8_4"
+    },
+    {
+      "title": "Empowering Image Restoration: A Multi-Attention Approach",
+      "venue": "Expert Systems with Applications 2026",
+      "url": "https://doi.org/10.1016/j.eswa.2025.129065"
+    },
+    {
+      "title": "AIM 2024 Challenge on Video Super-Resolution Quality Assessment: Methods and Results",
+      "venue": "Lecture Notes in Computer Science 2025",
+      "url": "https://doi.org/10.1007/978-3-031-91856-8_10"
+    },
+    {
+      "title": "AIM 2024 Challenge on Efficient Video Super-Resolution for AV1 Compressed Content",
+      "venue": "Lecture Notes in Computer Science 2025",
+      "url": "https://doi.org/10.1007/978-3-031-91856-8_18"
+    },
+    {
+      "title": "Editorial for Special Issue on Multimodal Learning, Temporal Modeling, and Foundation Models for Video Understanding",
+      "venue": "Machine Intelligence Research 2026",
+      "url": "https://doi.org/10.1007/s11633-026-1696-z"
+    },
+    {
+      "title": "Glass Surface Detection Grounded in 3D Visual Geometry",
+      "venue": "Proceedings of the 34th ACM International Conference on Multimedia 2026",
+      "url": "https://doi.org/10.1145/3767308.3836145"
+    },
+    {
+      "title": "InkTree: A Unified Representation of Structured Online Ink",
+      "venue": "Lecture Notes in Computer Science 2026",
+      "url": "https://doi.org/10.1007/978-3-032-36023-6_21"
+    },
+    {
+      "title": "A hybrid Mamba–Transformer model for image restoration",
+      "venue": "Engineering Applications of Artificial Intelligence 2026",
+      "url": "https://doi.org/10.1016/j.engappai.2026.116091"
+    },
+    {
+      "title": "3D Anomaly Detection for Sensor-Based Industrial Inspection: A Critical Survey of Methods, Benchmarks, and Deployment Constraints",
+      "venue": "Sensors 2026",
+      "url": "https://doi.org/10.3390/s26216717"
+    },
+    {
+      "title": "TASOD: A Data Collection for Tiny and Small Object Detection",
+      "venue": "Lecture Notes in Computer Science 2025",
+      "url": "https://doi.org/10.1007/978-3-031-91856-8_14"
+    },
+    {
+      "title": "Experts-Guided Unbalanced Optimal Transport for ISP Learning from Unpaired and/or Paired Data",
+      "venue": "Lecture Notes in Computer Science 2026",
+      "url": "https://doi.org/10.1007/978-3-032-37592-6_1"
+    },
+    {
+      "title": "Understanding the Performance of Deep Computer Vision Models: A Symbolic Regression Approach to Accuracy and Latency Prediction",
+      "venue": "Sensors 2026",
+      "url": "https://doi.org/10.3390/s26134093"
+    },
+    {
+      "title": "Higher Fidelity Perceptual Image and Video Compression with a Latent Conditioned Residual Denoising Diffusion Model",
+      "venue": "Lecture Notes in Computer Science 2025",
+      "url": "https://doi.org/10.1007/978-3-031-91838-4_12"
+    },
+    {
+      "title": "AIM 2024 Challenge on UHD Blind Photo Quality Assessment",
+      "venue": "Lecture Notes in Computer Science 2025",
+      "url": "https://doi.org/10.1007/978-3-031-91856-8_16"
+    },
+    {
+      "title": "Spec-ViT: A Vision Transformer With Wavelet for Anti-Aliasing and Denoising in Medical Image Classification",
+      "venue": "IEEE Journal of Biomedical and Health Informatics 2026",
+      "url": "https://doi.org/10.1109/jbhi.2025.3640432"
+    },
+    {
+      "title": "Evaluating Feedback by Iterative Repair of Multi-step Solution Documents",
+      "venue": "Lecture Notes in Computer Science 2026",
+      "url": "https://doi.org/10.1007/978-3-032-36033-5_19"
+    },
+    {
+      "title": "InstructIR: High-Quality Image Restoration Following Human Instructions",
+      "venue": "book-chapter 2025",
+      "url": "https://doi.org/10.1007/978-3-031-72764-1_1"
+    },
+    {
+      "title": "Rawformer: Unpaired Raw-to-Raw Translation for Learnable Camera ISPs",
+      "venue": "book-chapter 2025",
+      "url": "https://doi.org/10.1007/978-3-031-72764-1_14"
+    },
+    {
+      "title": "Towards Image Ambient Lighting Normalization",
+      "venue": "book-chapter 2025",
+      "url": "https://doi.org/10.1007/978-3-031-72897-6_22"
+    },
+    {
+      "title": "Complexity Experts are Task-Discriminative Learners for Any Image Restoration",
+      "venue": "CVPR 2025",
+      "url": "https://openaccess.thecvf.com/content/CVPR2025/html/Zamfir_Complexity_Experts_are_Task-Discriminative_Learners_for_Any_Image_Restoration_CVPR_2025_paper.html"
+    },
+    {
+      "title": "RipVIS: Rip Currents Video Instance Segmentation Benchmark for Beach Monitoring and Safety",
+      "venue": "CVPR 2025",
+      "url": "https://openaccess.thecvf.com/content/CVPR2025/html/Dumitriu_RipVIS_Rip_Currents_Video_Instance_Segmentation_Benchmark_for_Beach_Monitoring_CVPR_2025_paper.html"
+    },
+    {
+      "title": "ReCap: Better Gaussian Relighting with Cross-Environment Captures",
+      "venue": "CVPR 2025",
+      "url": "https://openaccess.thecvf.com/content/CVPR2025/html/Li_ReCap_Better_Gaussian_Relighting_with_Cross-Environment_Captures_CVPR_2025_paper.html"
+    },
+    {
+      "title": "Restore, Assess, Repeat: A Unified Framework for Iterative Image Restoration",
+      "venue": "CVPR 2026",
+      "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Chen_Restore_Assess_Repeat_A_Unified_Framework_for_Iterative_Image_Restoration_CVPR_2026_paper.html"
+    },
+    {
+      "title": "Language-Free Generative Editing from One Visual Example",
+      "venue": "CVPR 2026",
+      "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Elezabi_Language-Free_Generative_Editing_from_One_Visual_Example_CVPR_2026_paper.html"
+    },
+    {
+      "title": "What You Have is What You Track: Adaptive and Robust Multimodal Tracking",
+      "venue": "ICCV 2025",
+      "url": "https://openaccess.thecvf.com/content/ICCV2025/html/Tan_What_You_Have_is_What_You_Track_Adaptive_and_Robust_ICCV_2025_paper.html"
+    },
+    {
+      "title": "XTrack: Multimodal Training Boosts RGB-X Video Object Trackers",
+      "venue": "ICCV 2025",
+      "url": "https://openaccess.thecvf.com/content/ICCV2025/html/Tan_XTrack_Multimodal_Training_Boosts_RGB-X_Video_Object_Trackers_ICCV_2025_paper.html"
+    },
+    {
+      "title": "MIORe & VAR-MIORe: Benchmarks to Push the Boundaries of Restoration",
+      "venue": "ICCV 2025",
+      "url": "https://openaccess.thecvf.com/content/ICCV2025/html/Ciubotariu_MIORe__VAR-MIORe_Benchmarks_to_Push_the_Boundaries_of_Restoration_ICCV_2025_paper.html"
+    },
+    {
+      "title": "Color Matching Using Hypernetwork-Based Kolmogorov-Arnold Networks",
+      "venue": "ICCV 2025",
+      "url": "https://openaccess.thecvf.com/content/ICCV2025/html/Nikonorov_Color_Matching_Using_Hypernetwork-Based_Kolmogorov-Arnold_Networks_ICCV_2025_paper.html"
+    },
+    {
+      "title": "Bokehlicious: Photorealistic Bokeh Rendering with Controllable Apertures",
+      "venue": "ICCV 2025",
+      "url": "https://openaccess.thecvf.com/content/ICCV2025/html/Seizinger_Bokehlicious_Photorealistic_Bokeh_Rendering_with_Controllable_Apertures_ICCV_2025_paper.html"
+    },
+    {
+      "title": "PixTalk: Controlling Photorealistic Image Processing and Editing with Language",
+      "venue": "ICCV 2025",
+      "url": "https://openaccess.thecvf.com/content/ICCV2025/html/Conde_PixTalk_Controlling_Photorealistic_Image_Processing_and_Editing_with_Language_ICCV_2025_paper.html"
+    },
+    {
+      "title": "After the Party: Navigating the Mapping From Color to Ambient Lighting",
+      "venue": "ICCV 2025",
+      "url": "https://openaccess.thecvf.com/content/ICCV2025/html/Vasluianu_After_the_Party_Navigating_the_Mapping_From_Color_to_Ambient_ICCV_2025_paper.html"
+    },
+    {
+      "title": "RAW Image Reconstruction from RGB on Smartphones. NTIRE 2025 Challenge Report",
+      "venue": "NTIRE 2025",
+      "url": "https://openaccess.thecvf.com/content/CVPR2025W/NTIRE/html/Conde_RAW_Image_Reconstruction_from_RGB_on_Smartphones._NTIRE_2025_Challenge_CVPRW_2025_paper.html"
+    },
+    {
+      "title": "NTIRE 2025 Challenge on Short-form UGC Video Quality Assessment and Enhancement: KwaiSR Dataset and Study",
+      "venue": "NTIRE 2025",
+      "url": "https://openaccess.thecvf.com/content/CVPR2025W/NTIRE/html/Li_NTIRE_2025_Challenge_on_Short-form_UGC_Video_Quality_Assessment_and_CVPRW_2025_paper.html"
+    },
+    {
+      "title": "A Simple Combination of Diffusion Models for Better Quality Trade-Offs in Image Denoising",
+      "venue": "NTIRE 2025",
+      "url": "https://openaccess.thecvf.com/content/CVPR2025W/NTIRE/html/Dornbusch_A_Simple_Combination_of_Diffusion_Models_for_Better_Quality_Trade-Offs_CVPRW_2025_paper.html"
+    },
+    {
+      "title": "NTIRE 2025 Challenge on Efficient Burst HDR and Restoration: Datasets, Methods, and Results",
+      "venue": "NTIRE 2025",
+      "url": "https://openaccess.thecvf.com/content/CVPR2025W/NTIRE/html/Lee_NTIRE_2025_Challenge_on_Efficient_Burst_HDR_and_Restoration_Datasets_CVPRW_2025_paper.html"
+    },
+    {
+      "title": "NTIRE 2025 Challenge on HR Depth from Images of Specular and Transparent Surfaces",
+      "venue": "NTIRE 2025",
+      "url": "https://openaccess.thecvf.com/content/CVPR2025W/NTIRE/html/Ramirez_NTIRE_2025_Challenge_on_HR_Depth_from_Images_of_Specular_CVPRW_2025_paper.html"
+    },
+    {
+      "title": "NTIRE 2025 Challenge on Cross-Domain Few-Shot Object Detection: Methods and Results",
+      "venue": "NTIRE 2025",
+      "url": "https://openaccess.thecvf.com/content/CVPR2025W/NTIRE/html/Fu_NTIRE_2025_Challenge_on_Cross-Domain_Few-Shot_Object_Detection_Methods_and_CVPRW_2025_paper.html"
+    },
+    {
+      "title": "NTIRE 2025 challenge on Text to Image Generation Model Quality Assessment",
+      "venue": "NTIRE 2025",
+      "url": "https://openaccess.thecvf.com/content/CVPR2025W/NTIRE/html/Han_NTIRE_2025_challenge_on_Text_to_Image_Generation_Model_Quality_CVPRW_2025_paper.html"
+    },
+    {
+      "title": "NTIRE 2025 Challenge on Light Field Image Super-Resolution: Methods and Results",
+      "venue": "NTIRE 2025",
+      "url": "https://openaccess.thecvf.com/content/CVPR2025W/NTIRE/html/Wang_NTIRE_2025_Challenge_on_Light_Field_Image_Super-Resolution_Methods_and_CVPRW_2025_paper.html"
+    },
+    {
+      "title": "NTIRE 2025 Ambient Lighting Normalization Challenge Report",
+      "venue": "NTIRE 2025",
+      "url": "https://openaccess.thecvf.com/content/CVPR2025W/NTIRE/html/Vasluianu_NTIRE_2025_Ambient_Lighting_Normalization_Challenge_Report_CVPRW_2025_paper.html"
+    },
+    {
+      "title": "NTIRE 2025 Challenge on Video Quality Enhancement for Video Conferencing: Datasets, Methods and Results",
+      "venue": "NTIRE 2025",
+      "url": "https://openaccess.thecvf.com/content/CVPR2025W/NTIRE/html/Jain_NTIRE_2025_Challenge_on_Video_Quality_Enhancement_for_Video_Conferencing_CVPRW_2025_paper.html"
+    },
+    {
+      "title": "NTIRE 2025 Challenge on UGC Video Enhancement: Methods and Results",
+      "venue": "NTIRE 2025",
+      "url": "https://openaccess.thecvf.com/content/CVPR2025W/NTIRE/html/Safonov_NTIRE_2025_Challenge_on_UGC_Video_Enhancement_Methods_and_Results_CVPRW_2025_paper.html"
+    },
+    {
+      "title": "NTIRE 2025 Challenge on Short-form UGC Video Quality Assessment and Enhancement: Methods and Results",
+      "venue": "NTIRE 2025",
+      "url": "https://openaccess.thecvf.com/content/CVPR2025W/NTIRE/html/A_Li_NTIRE_2025_Challenge_on_Short-form_UGC_Video_Quality_Assessment_and_CVPRW_2025_paper.html"
+    },
+    {
+      "title": "NTIRE 2025 the 2nd Restore Any Image Model (RAIM) in the Wild Challenge",
+      "venue": "NTIRE 2025",
+      "url": "https://openaccess.thecvf.com/content/CVPR2025W/NTIRE/html/Liang_NTIRE_2025_the_2nd_Restore_Any_Image_Model_RAIM_in_CVPRW_2025_paper.html"
+    },
+    {
+      "title": "The Tenth NTIRE 2025 Image Denoising Challenge Report",
+      "venue": "NTIRE 2025",
+      "url": "https://openaccess.thecvf.com/content/CVPR2025W/NTIRE/html/Sun_The_Tenth_NTIRE_2025_Image_Denoising_Challenge_Report_CVPRW_2025_paper.html"
+    },
+    {
+      "title": "NTIRE 2025 XGC Quality Assessment Challenge: Methods and Results",
+      "venue": "NTIRE 2025",
+      "url": "https://openaccess.thecvf.com/content/CVPR2025W/NTIRE/html/Liu_NTIRE_2025_XGC_Quality_Assessment_Challenge_Methods_and_Results_CVPRW_2025_paper.html"
+    },
+    {
+      "title": "NTIRE 2025 Challenge on Event-Based Image Deblurring: Methods and Results",
+      "venue": "NTIRE 2025",
+      "url": "https://openaccess.thecvf.com/content/CVPR2025W/NTIRE/html/Sun_NTIRE_2025_Challenge_on_Event-Based_Image_Deblurring_Methods_and_Results_CVPRW_2025_paper.html"
+    },
+    {
+      "title": "NTIRE 2025 Challenge on Day and Night Raindrop Removal for Dual-Focused Images: Methods and Results",
+      "venue": "NTIRE 2025",
+      "url": "https://openaccess.thecvf.com/content/CVPR2025W/NTIRE/html/Li_NTIRE_2025_Challenge_on_Day_and_Night_Raindrop_Removal_for_CVPRW_2025_paper.html"
+    },
+    {
+      "title": "DataFormer: Differential Additive Transformer for Lightweight Semantic Segmentation",
+      "venue": "NTIRE 2025",
+      "url": "https://openaccess.thecvf.com/content/CVPR2025W/NTIRE/html/Abid_DataFormer_Differential_Additive_Transformer_for_Lightweight_Semantic_Segmentation_CVPRW_2025_paper.html"
+    },
+    {
+      "title": "The Tenth NTIRE 2025 Efficient Super-Resolution Challenge Report",
+      "venue": "NTIRE 2025",
+      "url": "https://openaccess.thecvf.com/content/CVPR2025W/NTIRE/html/Ren_The_Tenth_NTIRE_2025_Efficient_Super-Resolution_Challenge_Report_CVPRW_2025_paper.html"
+    },
+    {
+      "title": "NTIRE 2025 Challenge on Image Super-Resolution (x4): Methods and Results",
+      "venue": "NTIRE 2025",
+      "url": "https://openaccess.thecvf.com/content/CVPR2025W/NTIRE/html/Chen_NTIRE_2025_Challenge_on_Image_Super-Resolution_x4_Methods_and_Results_CVPRW_2025_paper.html"
+    },
+    {
+      "title": "NTIRE 2025 Challenge on Low Light Image Enhancement: Methods and Results",
+      "venue": "NTIRE 2025",
+      "url": "https://openaccess.thecvf.com/content/CVPR2025W/NTIRE/html/Liu_NTIRE_2025_Challenge_on_Low_Light_Image_Enhancement_Methods_and_CVPRW_2025_paper.html"
+    },
+    {
+      "title": "KernFusNet: Implicit Kernel Modulation and Fusion for Blind Super-resolution",
+      "venue": "NTIRE 2025",
+      "url": "https://openaccess.thecvf.com/content/CVPR2025W/NTIRE/html/Mehta_KernFusNet_Implicit_Kernel_Modulation_and_Fusion_for_Blind_Super-resolution_CVPRW_2025_paper.html"
+    },
+    {
+      "title": "NTIRE 2025 Image Shadow Removal Challenge Report",
+      "venue": "NTIRE 2025",
+      "url": "https://openaccess.thecvf.com/content/CVPR2025W/NTIRE/html/Vasluianu_NTIRE_2025_Image_Shadow_Removal_Challenge_Report_CVPRW_2025_paper.html"
+    },
+    {
+      "title": "NTIRE 2025 Challenge on Night Photography Rendering",
+      "venue": "NTIRE 2025",
+      "url": "https://openaccess.thecvf.com/content/CVPR2025W/NTIRE/html/Ershov_NTIRE_2025_Challenge_on_Night_Photography_Rendering_CVPRW_2025_paper.html"
+    },
+    {
+      "title": "NTIRE 2025 Challenge on RAW Image Restoration and Super-Resolution",
+      "venue": "NTIRE 2025",
+      "url": "https://openaccess.thecvf.com/content/CVPR2025W/NTIRE/html/Conde_NTIRE_2025_Challenge_on_RAW_Image_Restoration_and_Super-Resolution_CVPRW_2025_paper.html"
+    },
+    {
+      "title": "NTIRE 2025 Challenge on Real-World Face Restoration: Methods and Results",
+      "venue": "NTIRE 2025",
+      "url": "https://openaccess.thecvf.com/content/CVPR2025W/NTIRE/html/Chen_NTIRE_2025_Challenge_on_Real-World_Face_Restoration_Methods_and_Results_CVPRW_2025_paper.html"
+    },
+    {
+      "title": "NTIRE 2025 Challenge on Single Image Reflection Removal in the Wild: Datasets, Methods and Results",
+      "venue": "NTIRE 2025",
+      "url": "https://openaccess.thecvf.com/content/CVPR2025W/NTIRE/html/Yang_NTIRE_2025_Challenge_on_Single_Image_Reflection_Removal_in_the_CVPRW_2025_paper.html"
+    },
+    {
+      "title": "NTIRE 2026 The 3rd Restore Any Image Model (RAIM) Challenge: Professional Image Quality Assessment (Track 1)",
+      "venue": "NTIRE 2026",
+      "url": "https://openaccess.thecvf.com/content/CVPR2026W/NTIRE/html/Qin_NTIRE_2026_The_3rd_Restore_Any_Image_Model_RAIM_Challenge_CVPRW_2026_paper.html"
+    },
+    {
+      "title": "NTIRE 2026 3D Restoration and Reconstruction in Adverse Conditions: RealX3D Challenge Results",
+      "venue": "NTIRE 2026",
+      "url": "https://openaccess.thecvf.com/content/CVPR2026W/NTIRE/html/Liu_NTIRE_2026_3D_Restoration_and_Reconstruction_in_Adverse_Conditions_RealX3D_CVPRW_2026_paper.html"
+    },
+    {
+      "title": "Robust Deepfake Detection, NTIRE 2026 Challenge: Report",
+      "venue": "NTIRE 2026",
+      "url": "https://openaccess.thecvf.com/content/CVPR2026W/NTIRE/html/Hopf_Robust_Deepfake_Detection_NTIRE_2026_Challenge_Report_CVPRW_2026_paper.html"
+    },
+    {
+      "title": "NTIRE 2026 Challenge on Robust AI-Generated Image Detection in the Wild",
+      "venue": "NTIRE 2026",
+      "url": "https://openaccess.thecvf.com/content/CVPR2026W/NTIRE/html/Gushchin_NTIRE_2026_Challenge_on_Robust_AI-Generated_Image_Detection_in_the_CVPRW_2026_paper.html"
+    },
+    {
+      "title": "FraIR: Fourier Recomposition Adapter for Image Restoration",
+      "venue": "NTIRE 2026",
+      "url": "https://openaccess.thecvf.com/content/CVPR2026W/NTIRE/html/Korkmaz_FraIR_Fourier_Recomposition_Adapter_for_Image_Restoration_CVPRW_2026_paper.html"
+    },
+    {
+      "title": "NT-HAZE: A Benchmark Dataset for Realistic Night-time Image Dehazing",
+      "venue": "NTIRE 2026",
+      "url": "https://openaccess.thecvf.com/content/CVPR2026W/NTIRE/html/Ancuti_NT-HAZE_A_Benchmark_Dataset_for_Realistic_Night-time_Image_Dehazing_CVPRW_2026_paper.html"
+    },
+    {
+      "title": "Low Light Image Enhancement Challenge at NTIRE 2026",
+      "venue": "NTIRE 2026",
+      "url": "https://openaccess.thecvf.com/content/CVPR2026W/NTIRE/html/Ciubotariu_Low_Light_Image_Enhancement_Challenge_at_NTIRE_2026_CVPRW_2026_paper.html"
+    },
+    {
+      "title": "The Second Challenge on Real-World Face Restoration at NTIRE 2026: Methods and Results",
+      "venue": "NTIRE 2026",
+      "url": "https://openaccess.thecvf.com/content/CVPR2026W/NTIRE/html/Wang_The_Second_Challenge_on_Real-World_Face_Restoration_at_NTIRE_2026_CVPRW_2026_paper.html"
+    },
+    {
+      "title": "The Second Challenge on Cross-Domain Few-Shot Object Detection at NTIRE 2026: Methods and Results",
+      "venue": "NTIRE 2026",
+      "url": "https://openaccess.thecvf.com/content/CVPR2026W/NTIRE/html/Qiu_The_Second_Challenge_on_Cross-Domain_Few-Shot_Object_Detection_at_NTIRE_CVPRW_2026_paper.html"
+    },
+    {
+      "title": "NTIRE 2026 Challenge on End-to-End Financial Receipt Restoration and Reasoning from Degraded Images: Datasets, Methods and Results",
+      "venue": "NTIRE 2026",
+      "url": "https://openaccess.thecvf.com/content/CVPR2026W/NTIRE/html/Guan_NTIRE_2026_Challenge_on_End-to-End_Financial_Receipt_Restoration_and_Reasoning_CVPRW_2026_paper.html"
+    },
+    {
+      "title": "The Second Challenge on Event-Based Image Deblurring at NTIRE 2026: Methods and Results",
+      "venue": "NTIRE 2026",
+      "url": "https://openaccess.thecvf.com/content/CVPR2026W/NTIRE/html/Sun_The_Second_Challenge_on_Event-Based_Image_Deblurring_at_NTIRE_2026_CVPRW_2026_paper.html"
+    },
+    {
+      "title": "NTIRE 2026 Challenge on Efficient Burst HDR and Restoration: Datasets, Methods, and Results",
+      "venue": "NTIRE 2026",
+      "url": "https://openaccess.thecvf.com/content/CVPR2026W/NTIRE/html/Park_NTIRE_2026_Challenge_on_Efficient_Burst_HDR_and_Restoration_Datasets_CVPRW_2026_paper.html"
+    },
+    {
+      "title": "NTIRE 2026 Challenge Report on Anomaly Detection of Face Enhancement for UGC Images",
+      "venue": "NTIRE 2026",
+      "url": "https://openaccess.thecvf.com/content/CVPR2026W/NTIRE/html/Zhong_NTIRE_2026_Challenge_Report_on_Anomaly_Detection_of_Face_Enhancement_CVPRW_2026_paper.html"
+    },
+    {
+      "title": "NTIRE 2026 Challenge on 3D Content Super-Resolution: Methods and Results",
+      "venue": "NTIRE 2026",
+      "url": "https://openaccess.thecvf.com/content/CVPR2026W/NTIRE/html/Wang_NTIRE_2026_Challenge_on_3D_Content_Super-Resolution_Methods_and_Results_CVPRW_2026_paper.html"
+    },
+    {
+      "title": "Winner of CVPR2026 NTIRE Challenge on Image Shadow Removal: Semantic and Geometric Guidance for Shadow Removal via Cascaded Refinement",
+      "venue": "NTIRE 2026",
+      "url": "https://openaccess.thecvf.com/content/CVPR2026W/NTIRE/html/Beltrame_Winner_of_CVPR2026_NTIRE_Challenge_on_Image_Shadow_Removal_Semantic_CVPRW_2026_paper.html"
+    },
+    {
+      "title": "DiTVR: Zero-Shot Diffusion Transformer for Video Restoration",
+      "venue": "NTIRE 2026",
+      "url": "https://openaccess.thecvf.com/content/CVPR2026W/NTIRE/html/Gao_DiTVR_Zero-Shot_Diffusion_Transformer_for_Video_Restoration_CVPRW_2026_paper.html"
+    },
+    {
+      "title": "The First Challenge on Mobile Real-World Image Super-Resolution at NTIRE 2026: Benchmark Results and Method Overview",
+      "venue": "NTIRE 2026",
+      "url": "https://openaccess.thecvf.com/content/CVPR2026W/NTIRE/html/Li_The_First_Challenge_on_Mobile_Real-World_Image_Super-Resolution_at_NTIRE_CVPRW_2026_paper.html"
+    },
+    {
+      "title": "NTIRE 2026 Challenge on Efficient Low Light Image Enhancement: Methods and Results",
+      "venue": "NTIRE 2026",
+      "url": "https://openaccess.thecvf.com/content/CVPR2026W/NTIRE/html/Yan_NTIRE_2026_Challenge_on_Efficient_Low_Light_Image_Enhancement_Methods_CVPRW_2026_paper.html"
+    },
+    {
+      "title": "NTIRE 2026 The Second Challenge on Day and Night Raindrop Removal for Dual-Focused Images: Methods and Results",
+      "venue": "NTIRE 2026",
+      "url": "https://openaccess.thecvf.com/content/CVPR2026W/NTIRE/html/Li_NTIRE_2026_The_Second_Challenge_on_Day_and_Night_Raindrop_CVPRW_2026_paper.html"
+    },
+    {
+      "title": "NTIRE 2026 Challenge on Light Field Image Super-Resolution: Methods and Results",
+      "venue": "NTIRE 2026",
+      "url": "https://openaccess.thecvf.com/content/CVPR2026W/NTIRE/html/Wang_NTIRE_2026_Challenge_on_Light_Field_Image_Super-Resolution_Methods_and_CVPRW_2026_paper.html"
+    },
+    {
+      "title": "Photography Retouching Transfer, NTIRE 2026 Challenge: Report",
+      "venue": "NTIRE 2026",
+      "url": "https://openaccess.thecvf.com/content/CVPR2026W/NTIRE/html/Elezabi_Photography_Retouching_Transfer_NTIRE_2026_Challenge_Report_CVPRW_2026_paper.html"
+    },
+    {
+      "title": "The Eleventh NTIRE 2026 Efficient Super-Resolution Challenge Report",
+      "venue": "NTIRE 2026",
+      "url": "https://openaccess.thecvf.com/content/CVPR2026W/NTIRE/html/Ren_The_Eleventh_NTIRE_2026_Efficient_Super-Resolution_Challenge_Report_CVPRW_2026_paper.html"
+    },
+    {
+      "title": "The First Challenge on Remote Sensing Infrared Image Super-Resolution at NTIRE 2026: Benchmark Results and Method Overview",
+      "venue": "NTIRE 2026",
+      "url": "https://openaccess.thecvf.com/content/CVPR2026W/NTIRE/html/Liu_The_First_Challenge_on_Remote_Sensing_Infrared_Image_Super-Resolution_at_CVPRW_2026_paper.html"
+    },
+    {
+      "title": "NTIRE 2026 The 3rd Restore Any Image Model (RAIM) Challenge: Multi-Exposure Image Fusion in Dynamic Scenes (Track2)",
+      "venue": "NTIRE 2026",
+      "url": "https://openaccess.thecvf.com/content/CVPR2026W/NTIRE/html/Qu_NTIRE_2026_The_3rd_Restore_Any_Image_Model_RAIM_Challenge_CVPRW_2026_paper.html"
+    },
+    {
+      "title": "NTIRE 2026 Challenge on Single Image Reflection Removal in the Wild: Datasets, Results, and Methods",
+      "venue": "NTIRE 2026",
+      "url": "https://openaccess.thecvf.com/content/CVPR2026W/NTIRE/html/Cai_NTIRE_2026_Challenge_on_Single_Image_Reflection_Removal_in_the_CVPRW_2026_paper.html"
+    },
+    {
+      "title": "NTIRE 2026 Rip Current Detection and Segmentation (RipDetSeg) Challenge Report",
+      "venue": "NTIRE 2026",
+      "url": "https://openaccess.thecvf.com/content/CVPR2026W/NTIRE/html/Dumitriu_NTIRE_2026_Rip_Current_Detection_and_Segmentation_RipDetSeg_Challenge_Report_CVPRW_2026_paper.html"
+    },
+    {
+      "title": "The First Controllable Bokeh Rendering Challenge at NTIRE 2026",
+      "venue": "NTIRE 2026",
+      "url": "https://openaccess.thecvf.com/content/CVPR2026W/NTIRE/html/Seizinger_The_First_Controllable_Bokeh_Rendering_Challenge_at_NTIRE_2026_CVPRW_2026_paper.html"
+    },
+    {
+      "title": "NTIRE 2026 The 3rd Restore Any Image Model (RAIM) Challenge: AI Flash Portrait (Track 3)",
+      "venue": "NTIRE 2026",
+      "url": "https://openaccess.thecvf.com/content/CVPR2026W/NTIRE/html/Guan_NTIRE_2026_The_3rd_Restore_Any_Image_Model_RAIM_Challenge_CVPRW_2026_paper.html"
+    },
+    {
+      "title": "High FPS Video Frame Interpolation Challenge at NTIRE 2026",
+      "venue": "NTIRE 2026",
+      "url": "https://openaccess.thecvf.com/content/CVPR2026W/NTIRE/html/Ciubotariu_High_FPS_Video_Frame_Interpolation_Challenge_at_NTIRE_2026_CVPRW_2026_paper.html"
+    },
+    {
+      "title": "Advances in Single-Image Shadow Removal: Results from the NTIRE 2026 Challenge",
+      "venue": "NTIRE 2026",
+      "url": "https://openaccess.thecvf.com/content/CVPR2026W/NTIRE/html/Vasluianu_Advances_in_Single-Image_Shadow_Removal_Results_from_the_NTIRE_2026_CVPRW_2026_paper.html"
+    },
+    {
+      "title": "NTIRE 2026 Challenge on Learned Smartphone ISP with Unpaired Data: Methods and Results",
+      "venue": "NTIRE 2026",
+      "url": "https://openaccess.thecvf.com/content/CVPR2026W/NTIRE/html/Perevozchikov_NTIRE_2026_Challenge_on_Learned_Smartphone_ISP_with_Unpaired_Data_CVPRW_2026_paper.html"
+    },
+    {
+      "title": "NTIRE 2026 Challenge on Short-form UGC Video Restoration in the Wild with Generative Models: Datasets, Methods and Results",
+      "venue": "NTIRE 2026",
+      "url": "https://openaccess.thecvf.com/content/CVPR2026W/NTIRE/html/Li_NTIRE_2026_Challenge_on_Short-form_UGC_Video_Restoration_in_the_CVPRW_2026_paper.html"
+    },
+    {
+      "title": "Learning-Based Ambient Lighting Normalization: NTIRE 2026 Challenge Results and Findings",
+      "venue": "NTIRE 2026",
+      "url": "https://openaccess.thecvf.com/content/CVPR2026W/NTIRE/html/Vasluianu_Learning-Based_Ambient_Lighting_Normalization_NTIRE_2026_Challenge_Results_and_Findings_CVPRW_2026_paper.html"
+    },
+    {
+      "title": "NTIRE 2026 X-AIGC Quality Assessment Challenge: Methods and Results",
+      "venue": "NTIRE 2026",
+      "url": "https://openaccess.thecvf.com/content/CVPR2026W/NTIRE/html/Liu_NTIRE_2026_X-AIGC_Quality_Assessment_Challenge_Methods_and_Results_CVPRW_2026_paper.html"
+    },
+    {
+      "title": "NTIRE 2026 The First Challenge on Blind Computational Aberration Correction: Methods and Results",
+      "venue": "NTIRE 2026",
+      "url": "https://openaccess.thecvf.com/content/CVPR2026W/NTIRE/html/Sun_NTIRE_2026_The_First_Challenge_on_Blind_Computational_Aberration_Correction_CVPRW_2026_paper.html"
+    },
+    {
+      "title": "NTIRE 2026 Challenge on Bitstream-Corrupted Video Restoration: Methods and Results",
+      "venue": "NTIRE 2026",
+      "url": "https://openaccess.thecvf.com/content/CVPR2026W/NTIRE/html/Zou_NTIRE_2026_Challenge_on_Bitstream-Corrupted_Video_Restoration_Methods_and_Results_CVPRW_2026_paper.html"
+    },
+    {
+      "title": "NTIRE 2026 Challenge on High-Resolution Depth of non-Lambertian Surfaces",
+      "venue": "NTIRE 2026",
+      "url": "https://openaccess.thecvf.com/content/CVPR2026W/NTIRE/html/Ramirez_NTIRE_2026_Challenge_on_High-Resolution_Depth_of_non-Lambertian_Surfaces_CVPRW_2026_paper.html"
+    },
+    {
+      "title": "NTIRE 2026 Challenge on Video Saliency Prediction: Methods and Results",
+      "venue": "NTIRE 2026",
+      "url": "https://openaccess.thecvf.com/content/CVPR2026W/NTIRE/html/Moskalenko_NTIRE_2026_Challenge_on_Video_Saliency_Prediction_Methods_and_Results_CVPRW_2026_paper.html"
+    },
+    {
+      "title": "NTIRE 2026 Nighttime Image Dehazing Challenge Report",
+      "venue": "NTIRE 2026",
+      "url": "https://openaccess.thecvf.com/content/CVPR2026W/NTIRE/html/Ancuti_NTIRE_2026_Nighttime_Image_Dehazing_Challenge_Report_CVPRW_2026_paper.html"
+    },
+    {
+      "title": "The Fourth Challenge on Image Super-Resolution (x4) at NTIRE 2026: Benchmark Results and Method Overview",
+      "venue": "NTIRE 2026",
+      "url": "https://openaccess.thecvf.com/content/CVPR2026W/NTIRE/html/Chen_The_Fourth_Challenge_on_Image_Super-Resolution_x4_at_NTIRE_2026_CVPRW_2026_paper.html"
+    },
+    {
+      "title": "INRetouch: Context Aware Implicit Neural Representation for Photography Retouching",
+      "venue": "WACV 2026",
+      "url": "https://openaccess.thecvf.com/content/WACV2026/html/Elezabi_INRetouch_Context_Aware_Implicit_Neural_Representation_for_Photography_Retouching_WACV_2026_paper.html"
+    },
+    {
+      "title": "Illuminating Darkness: Learning to Enhance Low-light Images In-the-Wild",
+      "venue": "WACV 2026",
+      "url": "https://openaccess.thecvf.com/content/WACV2026/html/Sharif_Illuminating_Darkness_Learning_to_Enhance_Low-light_Images_In-the-Wild_WACV_2026_paper.html"
+    }
+  ]
+}

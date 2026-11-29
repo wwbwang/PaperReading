@@ -1,0 +1,618 @@
+{
+  "09133ee9096db84b466df91e": {
+    "arxiv_author_roster_hash": "ea3bdea2107040a697e0f91a3b1490168eeba5ee203bec2c5a1d93095fe9ee97",
+    "arxiv_preprint_title": "ConFusion: Continuous Fusion Space Learning for Fine-Grained Controllable Infrared and Visible Image Fusion",
+    "arxiv_title": "ConFusion: Continuous Fusion Space Learning for Fine-Grained Controllable Infrared and Visible Image Fusion",
+    "arxiv_url": "https://arxiv.org/abs/2607.23600v1",
+    "arxiv_verification": "题名和完整署名",
+    "doi": "10.1145/3767308.3836300"
+  },
+  "0bd050c3882c3343a7b4cab0": {
+    "arxiv_author_roster_hash": "75706114249ea432502890e3c3f92ebce2120de4133f7963f7d7ace058552141",
+    "arxiv_preprint_title": "Agentic Tool-Augmented Reasoning for Explainable Image Forgery Detection",
+    "arxiv_title": "Agentic Tool-Augmented Reasoning for Explainable Image Forgery Detection",
+    "arxiv_url": "https://arxiv.org/abs/2609.39066v1",
+    "arxiv_verification": "题名和完整署名",
+    "doi": "10.1145/3767308.3836203"
+  },
+  "0c16157bf0f94992417b027d": {
+    "arxiv_author_roster_hash": "345075af126093dac31d0a88ab0ba51e4bb1b372ed286efc875ac1d7fe494b38",
+    "arxiv_preprint_title": "ACA-GS: Adaptive-Capacity Anchored Gaussian Splatting for Compact Dynamic Radiance Fields",
+    "arxiv_title": "ACA-GS: Adaptive-Capacity Anchored Gaussian Splatting for Compact Dynamic Radiance Fields",
+    "arxiv_url": "https://arxiv.org/abs/2608.04581v1",
+    "arxiv_verification": "题名和完整署名",
+    "doi": "10.1145/3767308.3836536"
+  },
+  "152d56c654fc87d01602ab35": {
+    "arxiv_author_roster_hash": "253567440c9125067e1561a8fe255fc8eb22285aed6ee9b207f87ce82dbf7508",
+    "arxiv_preprint_title": "LaP-Forensics: Latent-Pixel Consistency Guided Multimodal Reasoning for Deepfake Detection",
+    "arxiv_title": "LaP-Forensics: Latent-Pixel Consistency Guided Multimodal Reasoning for Deepfake Detection",
+    "arxiv_url": "https://arxiv.org/abs/2607.25962v2",
+    "arxiv_verification": "题名和完整署名",
+    "doi": "10.1145/3767308.3836367"
+  },
+  "160a565e6daf569a8e38221a": {
+    "arxiv_author_roster_hash": "24aeb0e286b0a986e73cf9c76540eb8685c3dd85267bc5c2a277aeb092601693",
+    "arxiv_preprint_title": "GeoHand: Unlocking Prior Geometry Knowledge for Monocular 3D Hand Reconstruction",
+    "arxiv_title": "GeoHand: Unlocking Prior Geometry Knowledge for Monocular 3D Hand Reconstruction",
+    "arxiv_url": "https://arxiv.org/abs/2605.17354v1",
+    "arxiv_verification": "题名和完整署名",
+    "doi": "10.1145/3767308.3836207"
+  },
+  "17be5fb2433efeaf341ea9f7": {
+    "arxiv_author_roster_hash": "4153c2a04bdfa6874cf49fd8ee68958ba3c451090e8638a626b7accf74b80f70",
+    "arxiv_preprint_title": "PURE: Refining Feed-forward 3D Reconstruction with Unlabeled Post-training",
+    "arxiv_title": "PURE: Refining Feed-forward 3D Reconstruction with Unlabeled Post-training",
+    "arxiv_url": "https://arxiv.org/abs/2610.14698v2",
+    "arxiv_verification": "题名和完整署名",
+    "doi": "10.1145/3767308.3836296"
+  },
+  "1837a29e47aea131cf3cb952": {
+    "arxiv_author_roster_hash": "6a845c9205c1d05f94377493dc8469f078ca7097b5e3f3cece89290bd909b0a1",
+    "arxiv_preprint_title": "GVC-RT: Towards Real-Time Generative Video Compression at Ultra-Low Bitrates",
+    "arxiv_title": "GVC-RT: Towards Real-Time Generative Video Compression at Ultra-Low Bitrates",
+    "arxiv_url": "https://arxiv.org/abs/2608.04891v1",
+    "arxiv_verification": "题名和完整署名",
+    "doi": "10.1145/3767308.3836357"
+  },
+  "1963ec3fb7113dea069ba8a1": {
+    "arxiv_author_roster_hash": "6cc5b43c64e54d803d7d5be087dae496a22544cb2f71fe3538154cf6157639f2",
+    "arxiv_preprint_title": "Probe and Skip: Self-Predictive Token Skipping for Efficient Long-Context LLM Inference",
+    "arxiv_title": "Probe and Skip: Self-Predictive Token Skipping for Efficient Long-Context LLM Inference",
+    "arxiv_url": "https://arxiv.org/abs/2601.13155v3",
+    "arxiv_verification": "题名和完整署名",
+    "doi": "10.1145/3767308.3836526"
+  },
+  "24929bbdb7a6555bf17267d7": {
+    "arxiv_author_roster_hash": "f613bb216ad674cea85a0ccf909ddbcd29c4148ecf363e8eb760b0e912f7682d",
+    "arxiv_preprint_title": "ContractSkill: Repairable Contract-Based Skills for Multimodal Web Agents",
+    "arxiv_title": "ContractSkill: Repairable Contract-Based Skills for Multimodal Web Agents",
+    "arxiv_url": "https://arxiv.org/abs/2603.20340v3",
+    "arxiv_verification": "题名和完整署名",
+    "doi": "10.1145/3767308.3836465"
+  },
+  "27810f7a2834b39e58aba076": {
+    "arxiv_author_roster_hash": "fc2405935d5e49ee19a86e61c836369de3aa437ba71fd6cf7af2d1638c53c73e",
+    "arxiv_preprint_title": "M$^3$Prune: Hierarchical Collaborative Pruning for Efficient Multi-Modal Multi-Agent Retrieval-Augmented Generation",
+    "arxiv_title": "M\n                    3\n                    Prune: Hierarchical Collaborative Pruning for Efficient Multi-Modal Multi-Agent Retrieval-Augmented Generation",
+    "arxiv_url": "https://arxiv.org/abs/2608.05967v1",
+    "arxiv_verification": "题名和完整署名",
+    "doi": "10.1145/3767308.3836330"
+  },
+  "2b9c2ef48096ccce67b4244d": {
+    "arxiv_author_roster_hash": "841ce3bcd4e399b477d71c2c7e7503aaf9203fd96f2e0a681e3df4b103fbdd9e",
+    "arxiv_preprint_title": "HiPAD: A Unified Gait, Audio-Visual, and Personality Fusion Network for Depression Detection, with a Hierarchical Personality Ablation and the Calibration Limits of Domain-Adapted LLMs",
+    "arxiv_title": "HiPAD: A Unified Gait, Audio-Visual, and Personality Fusion Network for Depression Detection, with a Hierarchical Personality Ablation and the Calibration Limits of Domain-Adapted LLMs",
+    "arxiv_url": "https://arxiv.org/abs/2610.14961v1",
+    "arxiv_verification": "题名和完整署名",
+    "doi": "10.1145/3767308.3836618"
+  },
+  "2c845a4a7cf9af03bd0cf25b": {
+    "arxiv_author_roster_hash": "8c44af0707fa57e67d622ae52244cf2be80983751719d320b1a6c3ae37910fc8",
+    "arxiv_preprint_title": "Beyond Localization: A Comprehensive Benchmark of Perspective-Conditioned Spatial Reasoning in MLLMs from Omnidirectional Images",
+    "arxiv_title": "Beyond Localization: A Comprehensive Benchmark of Perspective-Conditioned Spatial Reasoning in MLLMs from Omnidirectional Images",
+    "arxiv_url": "https://arxiv.org/abs/2605.12413v5",
+    "arxiv_verification": "题名和完整署名（姓名空格差异）",
+    "doi": "10.1145/3767308.3836277"
+  },
+  "30651e51023a06cd501a3d97": {
+    "arxiv_author_roster_hash": "a8d23f9857daf96f302f1f42f135edecde982e35649fe420d21c37a6ce776e6f",
+    "arxiv_preprint_title": "PEST: Parameter Efficient Steering of Blackbox VLMs via Agentic Few-shot Alignment for Hateful Meme Moderation",
+    "arxiv_title": "PEST: Parameter Efficient Steering of Blackbox VLMs via Agentic Few-shot Alignment for Hateful Meme Moderation",
+    "arxiv_url": "https://arxiv.org/abs/2601.04692v2",
+    "arxiv_verification": "题名和完整署名",
+    "doi": "10.1145/3767308.3836309"
+  },
+  "33d2f2c56fa009a00e02f93d": {
+    "arxiv_author_roster_hash": "3e827e68603d855a7f1754b54b67158754679b167194cc4f7849ab8df3aa46da",
+    "arxiv_preprint_title": "DVAR: Adversarial Multi-Agent Debate for Video Authenticity Detection",
+    "arxiv_title": "DVAR: Adversarial Multi-Agent Debate for Video Authenticity Detection",
+    "arxiv_url": "https://arxiv.org/abs/2604.16987v2",
+    "arxiv_verification": "题名和完整署名",
+    "doi": "10.1145/3767308.3836490"
+  },
+  "349c5c1e3301cbc0f94d718a": {
+    "arxiv_author_roster_hash": "db30bada0ba368981412ad7829e39652a6563d2e55af3b81b38d084458e334da",
+    "arxiv_preprint_title": "AdoDAS: A Privacy-Preserving Multimodal Challenge for Adolescent Depression, Anxiety, and Stress Assessment",
+    "arxiv_title": "AdoDAS: A Privacy-Preserving Multimodal Challenge for Adolescent Depression, Anxiety, and Stress Assessment",
+    "arxiv_url": "https://arxiv.org/abs/2609.07038v1",
+    "arxiv_verification": "题名和完整署名",
+    "doi": "10.1145/3767308.3836620"
+  },
+  "34f600c3662f06850f24ea8e": {
+    "arxiv_author_roster_hash": "62049c846c9c67787da649ae5ac13b5d472c2f8603cbec68c0800cc6a6734491",
+    "arxiv_preprint_title": "Do Protective Perturbations Really Protect Portrait Privacy under Real-world Image Transformations?",
+    "arxiv_title": "Do Protective Perturbations Really Protect Portrait Privacy under Real-world Image Transformations?",
+    "arxiv_url": "https://arxiv.org/abs/2604.23688v2",
+    "arxiv_verification": "题名和完整署名（姓名空格差异）",
+    "doi": "10.1145/3767308.3836342"
+  },
+  "4b5f3b8baa09eafaabae9668": {
+    "arxiv_author_roster_hash": "eee4add50e8d1b51e11a2b865ff4ee6928d05dc6b9b22ea9c843b4e25c5e23c0",
+    "arxiv_preprint_title": "MASCOT: Model-Aware Submodular Coverage for Composite-Attribute Text-to-Image Retrieval",
+    "arxiv_title": "MASCOT: Model-Aware Submodular Coverage for Composite-Attribute Text-to-Image Retrieval",
+    "arxiv_url": "https://arxiv.org/abs/2608.12532v1",
+    "arxiv_verification": "题名和完整署名",
+    "doi": "10.1145/3767308.3836500"
+  },
+  "50b9e11264d8ee8625d43a77": {
+    "arxiv_author_roster_hash": "2c196c61ed34dad6d213ae0ac3627d3cdaa0d247c79200550cab0977805a3ec4",
+    "arxiv_preprint_title": "ST-BiBench: Benchmarking Multi-Stream Multimodal Coordination in Bimanual Embodied Tasks for MLLMs",
+    "arxiv_title": "ST-BiBench: Benchmarking Multi-Stream Multimodal Coordination in Bimanual Embodied Tasks for MLLMs",
+    "arxiv_url": "https://arxiv.org/abs/2602.08392v2",
+    "arxiv_verification": "题名和完整署名",
+    "doi": "10.1145/3767308.3836297"
+  },
+  "51ebc4906e43d5731d8a0289": {
+    "arxiv_author_roster_hash": "90bef5c93dda62815fd1bee4c28bc714b3d2abf9e3aa88d35a3c4dd3d8f888db",
+    "arxiv_preprint_title": "Novel Claim or D\\'ej\\`a Vu? Rethinking \"Contamination-Free'' Dynamic Evaluation for Multimodal Automated Fact-Checking",
+    "arxiv_title": "Novel Claim or Déjà Vu? Rethinking 'Contamination-Free' Dynamic Evaluation for Multimodal Automated Fact-Checking",
+    "arxiv_url": "https://arxiv.org/abs/2607.23514v1",
+    "arxiv_verification": "arXiv 登记的出版 DOI 和完整署名",
+    "doi": "10.1145/3767308.3836298"
+  },
+  "523be34d00d5e71254027e8c": {
+    "arxiv_author_roster_hash": "dc40f7b931e215898fd3e2fe041dd60931f37565d9970f61c5e755f79d73e8ef",
+    "arxiv_preprint_title": "MemGUI-Bench: Benchmarking Memory of Mobile GUI Agents in Dynamic Environments",
+    "arxiv_title": "MemGUI-Bench: Benchmarking Memory of Mobile GUI Agents in Dynamic Environments",
+    "arxiv_url": "https://arxiv.org/abs/2602.06075v3",
+    "arxiv_verification": "题名和完整署名",
+    "doi": "10.1145/3767308.3836285"
+  },
+  "53d6475c0d07f92ec8d2d5b9": {
+    "arxiv_author_roster_hash": "d6403ef3d7be6d52b2d53d7c2e4ec6ac235bc9027d9e40890c5ea5aa07aced5c",
+    "arxiv_preprint_title": "ProFocus: Interpreting Affective Experience in Artistic Images with Progressive Visual Focusing",
+    "arxiv_title": "ProFocus: Interpreting Affective Experience in Artistic Images with Progressive Visual Focusing",
+    "arxiv_url": "https://arxiv.org/abs/2608.13974v1",
+    "arxiv_verification": "题名和完整署名",
+    "doi": "10.1145/3767308.3836458"
+  },
+  "54c1606043e5ad2901919a6c": {
+    "arxiv_author_roster_hash": "0221693757f154987786e2615fb059763a328ba1f8e27a674e7a0b8ebcb3987c",
+    "arxiv_preprint_title": "SynerGest: Temporal-Spatial Synergistic Gesture Generation for Dyadic Conversations",
+    "arxiv_title": "SynerGest: Temporal-Spatial Synergistic Gesture Generation for Dyadic Conversations",
+    "arxiv_url": "https://arxiv.org/abs/2610.24031v1",
+    "arxiv_verification": "题名和完整署名",
+    "doi": "10.1145/3767308.3836287"
+  },
+  "66894ca5230f702fd0720a53": {
+    "arxiv_author_roster_hash": "b7d661a1125de27b75c78973e49949ea7d4cc5be6d85720622760467c17ddd01",
+    "arxiv_preprint_title": "CODE: Cross-Modal Calibration and Dynamic Suppression for Open World Object Detection",
+    "arxiv_title": "CODE: Cross-Modal Calibration and Dynamic Suppression for Open World Object Detection",
+    "arxiv_url": "https://arxiv.org/abs/2608.27214v1",
+    "arxiv_verification": "题名和完整署名",
+    "doi": "10.1145/3767308.3836545"
+  },
+  "669b6ae34c716a0a89421ee1": {
+    "arxiv_author_roster_hash": "b9daa4668d90de57ac557e61d692662f0c4753debbd54978e9832bf13b45c332",
+    "arxiv_preprint_title": "AlignFace: Human-Aligned Face Similarity Metric with Interpretable Concept Relations",
+    "arxiv_title": "AlignFace: Human-Aligned Face Similarity Metric with Interpretable Concept Relations",
+    "arxiv_url": "https://arxiv.org/abs/2608.14130v1",
+    "arxiv_verification": "题名和完整署名",
+    "doi": "10.1145/3767308.3836354"
+  },
+  "684fa7b7031e8e051052c398": {
+    "arxiv_author_roster_hash": "629b287dcb65cd8b0e72a386c4e3ff37773e47db966825fe0023bfff01b46c09",
+    "arxiv_preprint_title": "When Modalities Remember: Continual Learning for Multimodal Knowledge Graphs",
+    "arxiv_title": "When Modalities Remember: Continual Learning for Multimodal Knowledge Graphs",
+    "arxiv_url": "https://arxiv.org/abs/2604.02778v2",
+    "arxiv_verification": "题名和完整署名",
+    "doi": "10.1145/3767308.3836401"
+  },
+  "6b8272942b78ccc36ca9b50e": {
+    "arxiv_author_roster_hash": "c12e725aeeb68e989e9ace722a36f5bb4032fa42e430e80c42f5299bdeb0aabb",
+    "arxiv_preprint_title": "FreeLit: Paired-Free Indoor Relighting via Physics-Guided Diffusion",
+    "arxiv_title": "FreeLit: Paired-Free Indoor Relighting via Physics-Guided Diffusion",
+    "arxiv_url": "https://arxiv.org/abs/2607.13656v2",
+    "arxiv_verification": "题名和完整署名",
+    "doi": "10.1145/3767308.3836356"
+  },
+  "6b9414cf05b594256403a6a7": {
+    "arxiv_author_roster_hash": "69d8442ef7ec332eeb8df8c1c71f166caa5c411da30f95199bb642822c096b91",
+    "arxiv_preprint_title": "HiCo-GS: Hierarchical Context Aggregation and Geometric Consistency for Octree Gaussian Splatting",
+    "arxiv_title": "HiCo-GS: Hierarchical Context Aggregation and Geometric Consistency for Octree Gaussian Splatting",
+    "arxiv_url": "https://arxiv.org/abs/2608.14136v1",
+    "arxiv_verification": "题名和完整署名",
+    "doi": "10.1145/3767308.3836546"
+  },
+  "6d4b0521fd528dcdf0dc889a": {
+    "arxiv_author_roster_hash": "c5d93c3cd7801cd2d20994cb4ebbbdefc845d126d5797d130c81425c5995a791",
+    "arxiv_preprint_title": "A Unified Framework for Trajectory Prediction with Explicit Planning and Reaction Decomposition",
+    "arxiv_title": "A Unified Framework for Trajectory Prediction with Explicit Planning and Reaction Decomposition",
+    "arxiv_url": "https://arxiv.org/abs/2608.05673v1",
+    "arxiv_verification": "题名和完整署名",
+    "doi": "10.1145/3767308.3836412"
+  },
+  "7181f88a5445181930d6a285": {
+    "arxiv_author_roster_hash": "46a0e98228d8942eb54865cdefb3c182700e093aa9e6bd0091dcf55fb78b69b6",
+    "arxiv_preprint_title": "Beyond Modality Harmony: Orthogonal Purification and Topology-Guided MoE for Conflict-Aware Multimodal Recommendation",
+    "arxiv_title": "Beyond Modality Harmony: Orthogonal Purification and Topology-Guided MoE for Conflict-Aware Multimodal Recommendation",
+    "arxiv_url": "https://arxiv.org/abs/2609.02152v1",
+    "arxiv_verification": "题名和完整署名",
+    "doi": "10.1145/3767308.3836499"
+  },
+  "737ce3022e99406c6139b89b": {
+    "arxiv_author_roster_hash": "725f223d291570b6f08d2f44625c71f74869e67c0c84a2dd1878c59bd2a3e745",
+    "arxiv_preprint_title": "Prototype Matters: Modality-unified Prototype Self-distillation for Unsupervised Visible-infrared Person Re-identification",
+    "arxiv_title": "Prototype Matters: Modality-unified Prototype Self-distillation for Unsupervised Visible-infrared Person Re-identification",
+    "arxiv_url": "https://arxiv.org/abs/2609.11514v1",
+    "arxiv_verification": "题名和完整署名",
+    "doi": "10.1145/3767308.3836534"
+  },
+  "76aaccee272b61e694b01221": {
+    "arxiv_author_roster_hash": "4b02f884a3901bc4fd8bba0299b398c0004feb13c47e388f7632c140b91d95ce",
+    "arxiv_preprint_title": "ID-VTG: Image-Disambiguated Video Temporal Grounding",
+    "arxiv_title": "ID-VTG: Image-Disambiguated Video Temporal Grounding",
+    "arxiv_url": "https://arxiv.org/abs/2608.20127v1",
+    "arxiv_verification": "题名和完整署名",
+    "doi": "10.1145/3767308.3836517"
+  },
+  "786550493fd494e6ad4cd992": {
+    "arxiv_author_roster_hash": "2f4baf6be1697bf36cf204858a7c1cf40c4d14367ca0c624eb3480a6ae6e8c93",
+    "arxiv_preprint_title": "CharTool: Tool-Integrated Visual Reasoning for Chart Understanding",
+    "arxiv_title": "CharTool: Tool-Integrated Visual Reasoning for Chart Understanding",
+    "arxiv_url": "https://arxiv.org/abs/2604.02794v2",
+    "arxiv_verification": "题名和完整署名",
+    "doi": "10.1145/3767308.3836527"
+  },
+  "7a53548fc484d8b1ce07e7ba": {
+    "arxiv_author_roster_hash": "2ae17ab2b59c7555c1b4f9ffa05b066907e8161ed3222147d000866c66ad73da",
+    "arxiv_preprint_title": "MultiMoQ: Multi-Access Media-Over-QUIC for Robust Immersive Video Streaming",
+    "arxiv_title": "MultiMoQ: Multi-Access Media-Over-QUIC for Robust Immersive Video Streaming",
+    "arxiv_url": "https://arxiv.org/abs/2608.06102v1",
+    "arxiv_verification": "题名和完整署名",
+    "doi": "10.1145/3767308.3836452"
+  },
+  "7e92eb0c8b958763569a1374": {
+    "arxiv_author_roster_hash": "1866ad4ab74ead83c75e553fd69fb0dbb5b79cffa9fd0b607ced7bef9668c80b",
+    "arxiv_preprint_title": "Efficient Chain-of-Modality Reasoning via Progressive Compression for Spoken Language Models",
+    "arxiv_title": "Efficient Chain-of-Modality Reasoning via Progressive Compression for Spoken Language Models",
+    "arxiv_url": "https://arxiv.org/abs/2607.19932v2",
+    "arxiv_verification": "题名和完整署名",
+    "doi": "10.1145/3767308.3836229"
+  },
+  "7ff9ce4a59fe42d8a826db07": {
+    "arxiv_author_roster_hash": "3044dbb1324756273c4a4c6b10ae708d4df8d1655b07a077d5de2e79171a081f",
+    "arxiv_preprint_title": "VGGT-Align: Bridging Local Reconstruction and Global Consistency for Long-Sequence 3D Reconstruction",
+    "arxiv_title": "VGGT-Align: Bridging Local Reconstruction and Global Consistency for Long-Sequence 3D Reconstruction",
+    "arxiv_url": "https://arxiv.org/abs/2608.15260v1",
+    "arxiv_verification": "题名和完整署名",
+    "doi": "10.1145/3767308.3836543"
+  },
+  "833a8e3636ab6fdd9ca13ba6": {
+    "arxiv_author_roster_hash": "ef90b3b0129c7cb11c993e3ecb1db55706499d1b566c0645488d0cf1cae14775",
+    "arxiv_preprint_title": "Beyond Static Cues: Unified Dynamic Detection of MLLM Backdoors via Dual-Flow Trajectory Analysis",
+    "arxiv_title": "Beyond Static Cues: Unified Dynamic Detection of MLLM Backdoors via Dual-Flow Trajectory Analysis",
+    "arxiv_url": "https://arxiv.org/abs/2610.20319v1",
+    "arxiv_verification": "题名和完整署名",
+    "doi": "10.1145/3767308.3836209"
+  },
+  "869208fa5ea2c84b7b35e311": {
+    "arxiv_author_roster_hash": "12f2d34d6c2a23e674217b300603716150e251171254a8e43d9dea35b8c08f17",
+    "arxiv_preprint_title": "IterCAD: Iterative Program Repair for CAD Code Generation from Orthographic Views",
+    "arxiv_title": "IterCAD: Iterative Program Repair for CAD Code Generation from Orthographic Views",
+    "arxiv_url": "https://arxiv.org/abs/2608.24020v2",
+    "arxiv_verification": "题名和完整署名",
+    "doi": "10.1145/3767308.3836503"
+  },
+  "8df281f14565a13758f16ef0": {
+    "arxiv_author_roster_hash": "e2d9c68db91527c463066c9787ae0efd64fb01f13c096f2a9161ae6b877b23fd",
+    "arxiv_preprint_title": "LaDA-Band: Language Diffusion Models for Vocal-to-Accompaniment Generation",
+    "arxiv_title": "LaDA-Band: Language Diffusion Models for Vocal-to-Accompaniment Generation",
+    "arxiv_url": "https://arxiv.org/abs/2604.11052v2",
+    "arxiv_verification": "题名和完整署名",
+    "doi": "10.1145/3767308.3836200"
+  },
+  "8e61d313b4c6458b6be1e66b": {
+    "arxiv_author_roster_hash": "0af462234c7ce238076abf304fbd4a7450ebcd47e6d489860d6d99d1e38b85bb",
+    "arxiv_preprint_title": "Are Independently Estimated View Uncertainties Comparable? Unified Routing for Trusted Multi-View Classification",
+    "arxiv_title": "Are Independently Estimated View Uncertainties Comparable? Unified Routing for Trusted Multi-View Classification",
+    "arxiv_url": "https://arxiv.org/abs/2604.09288v2",
+    "arxiv_verification": "题名和完整署名",
+    "doi": "10.1145/3767308.3836405"
+  },
+  "8f5a01fb0e1f4683542eb9cb": {
+    "arxiv_author_roster_hash": "ab993bdd6625f04f19cdc791da33b65991ca71d7d16858295bb6ca962a0cd6d1",
+    "arxiv_preprint_title": "VARPose: Flexible 2D Pose Densification via Visual Autoregressive Modeling for Enhanced 3D Lifting",
+    "arxiv_title": "VARPose: Flexible 2D Pose Densification via Visual Autoregressive Modeling for Enhanced 3D Lifting",
+    "arxiv_url": "https://arxiv.org/abs/2608.02214v1",
+    "arxiv_verification": "题名和完整署名",
+    "doi": "10.1145/3767308.3836455"
+  },
+  "9144604df660e13c9954e987": {
+    "arxiv_author_roster_hash": "5585b48b7930184e75ac0fb55c288d23744d08efff39e7d5a3e7b7776c961376",
+    "arxiv_preprint_title": "OpenDepth: Repurposing Image Editing Priors for Robust Open-World Monocular Depth Estimation",
+    "arxiv_title": "OpenDepth: Repurposing Image Editing Priors for Robust Open-World Monocular Depth Estimation",
+    "arxiv_url": "https://arxiv.org/abs/2610.17610v2",
+    "arxiv_verification": "题名和完整署名",
+    "doi": "10.1145/3767308.3836413"
+  },
+  "9185512e2a4b08b2d228a477": {
+    "arxiv_author_roster_hash": "6780f78ccb45ac830183a8e3d240c918c68d429814233b6ef29ac9cb7a12d9bd",
+    "arxiv_preprint_title": "ForceU-VLA: A Force-Aware Vision-Language-Action Model for Embodied Ultrasound Scanning",
+    "arxiv_title": "ForceU-VLA: A Force-Aware Vision–Language–Action Model for Embodied Ultrasound Scanning",
+    "arxiv_url": "https://arxiv.org/abs/2608.15009v1",
+    "arxiv_verification": "题名和完整署名",
+    "doi": "10.1145/3767308.3836346"
+  },
+  "95120b4d43e084ba6b4976fa": {
+    "arxiv_author_roster_hash": "451b44635633c3cc9a97e7b7433aadd893e7724b92f24209d62e6ff688d81e89",
+    "arxiv_preprint_title": "HydraPrompt: An Adaptive and Asymmetric Framework of Vision-Language Models for Synthetic Image Detection",
+    "arxiv_title": "HydraPrompt: An Adaptive and Asymmetric Framework of Vision-Language Models for Synthetic Image Detection",
+    "arxiv_url": "https://arxiv.org/abs/2605.26421v1",
+    "arxiv_verification": "题名和完整署名（姓名空格差异）",
+    "doi": "10.1145/3767308.3836508"
+  },
+  "982c51fc3a289a525cf88a3a": {
+    "arxiv_author_roster_hash": "da0aecc6e14863631bc25c2dcd0631d9ffdd0a8641dcc73b6085ca43c796e87a",
+    "arxiv_preprint_title": "Beyond Metadata: CAPRA for Hidden Subgroup Analysis under Missing Metadata in Medical Imaging",
+    "arxiv_title": "Beyond Metadata: CAPRA for Hidden Subgroup Analysis under Missing Metadata in Medical Imaging",
+    "arxiv_url": "https://arxiv.org/abs/2607.09102v1",
+    "arxiv_verification": "题名和完整署名",
+    "doi": "10.1145/3767308.3836496"
+  },
+  "98a88962edde9087cf5c0a98": {
+    "arxiv_author_roster_hash": "2ba65250aa3285f32f8b9afabc3ce5d278f8d33d9b065d8d0b9104db865f51fb",
+    "arxiv_preprint_title": "MIND: Multimodal Intent-Driven Network via Diffusion Transformers for Medical Image Fusion",
+    "arxiv_title": "MIND: Multimodal Intent-Driven Network via Diffusion Transformers for Medical Image Fusion",
+    "arxiv_url": "https://arxiv.org/abs/2607.28565v1",
+    "arxiv_verification": "题名和完整署名",
+    "doi": "10.1145/3767308.3836491"
+  },
+  "9c6680dadf036dfb7da13b85": {
+    "arxiv_author_roster_hash": "a952762afe9ad04fc900e541a046424b0ec0a343c6d2abddf325ee17f6ba4e2f",
+    "arxiv_preprint_title": "Learning What Not to Learn: Adversarial Disentangled Prompt Tuning for Robust Vision-Language Models",
+    "arxiv_title": "Learning What Not to Learn: Adversarial Disentangled Prompt Tuning for Robust Vision-Language Models",
+    "arxiv_url": "https://arxiv.org/abs/2608.17306v1",
+    "arxiv_verification": "题名和完整署名",
+    "doi": "10.1145/3767308.3836532"
+  },
+  "9cd3f91079a3e064173d7331": {
+    "arxiv_author_roster_hash": "89778c607f16df95bd2237ad379928e99fefddb841af1e1264650a7ad71864a0",
+    "arxiv_preprint_title": "TactiDex: A Real-World Tactile-Guided Benchmark for Human-Like Dexterous Manipulation",
+    "arxiv_title": "TactiDex: A Real-World Tactile-Guided Benchmark for Human-Like Dexterous Manipulation",
+    "arxiv_url": "https://arxiv.org/abs/2607.09190v1",
+    "arxiv_verification": "题名和完整署名",
+    "doi": "10.1145/3767308.3836369"
+  },
+  "a00197dca1420d46ba4e3aaf": {
+    "arxiv_author_roster_hash": "cea52c8a6e1c27a3cb66598791da71c3a2e8b30a5de654d309941e6ec96ea27d",
+    "arxiv_preprint_title": "COMET: Contrastive Motion-Enhanced Temporal Reasoning for Video Multimodal Large Language Models",
+    "arxiv_title": "COMET: Contrastive Motion-Enhanced Temporal Reasoning for Video Multimodal Large Language Models",
+    "arxiv_url": "https://arxiv.org/abs/2608.21030v1",
+    "arxiv_verification": "题名和完整署名",
+    "doi": "10.1145/3767308.3836495"
+  },
+  "a04753ab0ffd7e52a7ee35c3": {
+    "arxiv_author_roster_hash": "dcb237bc55385c726fd0bc744eb1eb5dff33bc53d614568c3ee2ea30e836269a",
+    "arxiv_preprint_title": "SatFusion: A Unified Framework for Enhancing Remote Sensing Images via Multi-Frame and Multi-Source Images Fusion",
+    "arxiv_title": "SatFusion: A Unified Framework for Enhancing Remote Sensing Images via Multi-Frame and Multi-Source Images Fusion",
+    "arxiv_url": "https://arxiv.org/abs/2510.07905v4",
+    "arxiv_verification": "题名和完整署名",
+    "doi": "10.1145/3767308.3836355"
+  },
+  "a0d6763a5fa6bfea79fdafd7": {
+    "arxiv_author_roster_hash": "76017424f87a926e4f5b22ffc72de6061d6ba58b782af3998272a6ecfdb621c6",
+    "arxiv_preprint_title": "TestHallVQA: Exploring LVLMs' Document-Level Reasoning under Redundant Contexts from Scientific Exams",
+    "arxiv_title": "TestHallVQA: Exploring LVLMs' Document-Level Reasoning under Redundant Contexts from Scientific Exams",
+    "arxiv_url": "https://arxiv.org/abs/2609.13158v1",
+    "arxiv_verification": "题名和完整署名",
+    "doi": "10.1145/3767308.3836521"
+  },
+  "a12ca25215220891bf6d4a21": {
+    "arxiv_author_roster_hash": "35907370da535c226df06ab418abe5d80fa44d15402556ba030d07468480fd21",
+    "arxiv_preprint_title": "TC-MAF: Train-Calibrated Bounded Multi-Evidence Fusion for Multimodal Industrial Anomaly Detection",
+    "arxiv_title": "TC-MAF: Train-Calibrated Bounded Multi-Evidence Fusion for Multimodal Industrial Anomaly Detection",
+    "arxiv_url": "https://arxiv.org/abs/2607.11170v1",
+    "arxiv_verification": "题名和完整署名",
+    "doi": "10.1145/3767308.3836351"
+  },
+  "a558d6314a92aaf3ab10c62f": {
+    "arxiv_author_roster_hash": "5c1136149ef0709e74c482f210898930fe6c4992975f1fa8882f8e6710579639",
+    "arxiv_preprint_title": "RAVA: Retrieval-Augmented Viewpoint Alignment for Subject-Driven Image Generation",
+    "arxiv_title": "RAVA: Retrieval-Augmented Viewpoint Alignment for Subject-Driven Image Generation",
+    "arxiv_url": "https://arxiv.org/abs/2606.17619v1",
+    "arxiv_verification": "题名和完整署名",
+    "doi": "10.1145/3767308.3836275"
+  },
+  "a996e9b2fee45087aadc7b5e": {
+    "arxiv_author_roster_hash": "bbce9787e1b51d1ad8cf396c76141df8cdbd83ce1ffd1fd847e250a96e743296",
+    "arxiv_preprint_title": "Let Prompts Bridge Defense Knowledge: Transferable Graph Purification via Vulnerability-Aware GPL",
+    "arxiv_title": "Let Prompts Bridge Defense Knowledge: Transferable Graph Purification via Vulnerability-Aware GPL",
+    "arxiv_url": "https://arxiv.org/abs/2608.29054v1",
+    "arxiv_verification": "题名和完整署名",
+    "doi": "10.1145/3767308.3836513"
+  },
+  "ac02834da62b57b7595d8e59": {
+    "arxiv_author_roster_hash": "886ac1d4df004d1194923cf866d72882a0ea99517abdba89610abed512c4fab6",
+    "arxiv_preprint_title": "Disentangling Semantic Attention from Structural Bias in the Attention Manifold",
+    "arxiv_title": "Disentangling Semantic Attention from Structural Bias in the Attention Manifold",
+    "arxiv_url": "https://arxiv.org/abs/2607.24017v1",
+    "arxiv_verification": "题名和完整署名",
+    "doi": "10.1145/3767308.3836288"
+  },
+  "ae8b78d258d77d9a75c17df3": {
+    "arxiv_author_roster_hash": "720e1fc83de6786a9694c34e991c6eb3ddb41ff26cc67a48391249b3bf390bae",
+    "arxiv_preprint_title": "From Cheap Fakes to Pure Synthesis: Addressing the New Era of T2V Fake News Videos",
+    "arxiv_title": "From Cheap Fakes to Pure Synthesis: Addressing the New Era of T2V Fake News Videos",
+    "arxiv_url": "https://arxiv.org/abs/2608.06732v1",
+    "arxiv_verification": "题名和完整署名",
+    "doi": "10.1145/3767308.3836334"
+  },
+  "b15298185e377b3b579ecad9": {
+    "arxiv_author_roster_hash": "b3805f45ff73a747f1e783db92694d93a5b5e0dcc2986ea6913fb059121d7872",
+    "arxiv_preprint_title": "HFS: Holistic Query-Aware Frame Selection for Efficient Video Understanding",
+    "arxiv_title": "HFS: Holistic Query-Aware Frame Selection for Efficient Video Understanding",
+    "arxiv_url": "https://arxiv.org/abs/2512.11534v3",
+    "arxiv_verification": "题名和完整署名",
+    "doi": "10.1145/3767308.3836416"
+  },
+  "b1fe62c30c3b64f18efdd455": {
+    "arxiv_author_roster_hash": "e7162444f1d78d78227ef9595a6f3aaebaf16584916f4341612b829fa3017ef8",
+    "arxiv_preprint_title": "Perturb, Aggregate then Reconstruct: Consensus Aggregation and Fourier-Attended Multi-Decoders for Reconstruction-based Multi-View Anomaly Detection",
+    "arxiv_title": "Perturb, Aggregate then Reconstruct: Consensus Aggregation and Fourier-Attended Multi-Decoders for Reconstruction-based Multi-View Anomaly Detection",
+    "arxiv_url": "https://arxiv.org/abs/2611.12477v1",
+    "arxiv_verification": "题名和完整署名",
+    "doi": "10.1145/3767308.3836311"
+  },
+  "b6738aec75df9d80c4596a53": {
+    "arxiv_author_roster_hash": "4712cf42c8429d369c36191e5eebcf5b5db2b685153df05b031092db5267ea3c",
+    "arxiv_preprint_title": "Visual Graph Reasoning via Knowledge Compilation",
+    "arxiv_title": "Visual Graph Reasoning via Knowledge Compilation",
+    "arxiv_url": "https://arxiv.org/abs/2609.22327v1",
+    "arxiv_verification": "题名和完整署名",
+    "doi": "10.1145/3767308.3836514"
+  },
+  "b97ebbdbbfad85a8c51112d6": {
+    "arxiv_author_roster_hash": "f8fabe06c71d72da608941df29ce1316a498ea43d1b6e4e1f0af1bf4ddd4380c",
+    "arxiv_preprint_title": "ParaJSCC: A Parameterized Framework for Reusable Multimodal Joint Source-Channel Coding",
+    "arxiv_title": "ParaJSCC: A Parameterized Framework for Reusable Multimodal Joint Source–Channel Coding",
+    "arxiv_url": "https://arxiv.org/abs/2608.15066v1",
+    "arxiv_verification": "题名和完整署名",
+    "doi": "10.1145/3767308.3836537"
+  },
+  "bd563a68be2fd431e38326ee": {
+    "arxiv_author_roster_hash": "b91e0ad07cd0f5bdf2dc3b04d900d2a98d2d9c4bf457b11fff25aee1fbccf033",
+    "arxiv_preprint_title": "RiSE-Drive: Risk-Sensitive Long-Horizon Candidate Evaluation for End-to-End Autonomous Driving",
+    "arxiv_title": "RiSE-Drive: Risk-Sensitive Long-Horizon Candidate Evaluation for End-to-End Autonomous Driving",
+    "arxiv_url": "https://arxiv.org/abs/2611.13790v1",
+    "arxiv_verification": "题名和完整署名",
+    "doi": "10.1145/3767308.3836337"
+  },
+  "bfb93e1da2f19fa53923380b": {
+    "arxiv_author_roster_hash": "175dba28e1758019b154742642e24760d54b71a5923f7b1f1078c3c0e6df25db",
+    "arxiv_preprint_title": "SHARP: Spectrum-aware Highly-dynamic Adaptation for Resolution Promotion in Remote Sensing Synthesis",
+    "arxiv_title": "SHARP: Spectrum-aware Highly-dynamic Adaptation for Resolution Promotion in Remote Sensing Synthesis",
+    "arxiv_url": "https://arxiv.org/abs/2603.21783v4",
+    "arxiv_verification": "题名和完整署名",
+    "doi": "10.1145/3767308.3836460"
+  },
+  "c82a58bf226b15c051efa72c": {
+    "arxiv_author_roster_hash": "e7313b20585fe696da74f01dfa3fa8e2c1c66d6f76031f24258d9a4892630076",
+    "arxiv_preprint_title": "PWLR: Pairwise Witness Local Rejection for Boundary-Aware Out-of-Distribution Detection",
+    "arxiv_title": "PWLR: Pairwise Witness Local Rejection for Boundary-Aware Out-of-Distribution Detection",
+    "arxiv_url": "https://arxiv.org/abs/2608.15802v1",
+    "arxiv_verification": "题名和完整署名",
+    "doi": "10.1145/3767308.3836282"
+  },
+  "c9cfd044bc77e6b8567f2476": {
+    "arxiv_author_roster_hash": "fa4d11116f3ef6a075704b93347bd05f5cce699472424e8de379a047c28f48a7",
+    "arxiv_preprint_title": "Beyond Visual Similarity: Entity-Aligned Retrieval for Knowledge-Based Visual Question Answering",
+    "arxiv_title": "Beyond Visual Similarity: Entity-Aligned Retrieval for Knowledge-Based Visual Question Answering",
+    "arxiv_url": "https://arxiv.org/abs/2608.21450v1",
+    "arxiv_verification": "题名和完整署名",
+    "doi": "10.1145/3767308.3836227"
+  },
+  "d1549e1ff69799ee2990d642": {
+    "arxiv_author_roster_hash": "657ed1c7190cf052da224616e24ed2acb8577d4d3e49882031ada0e0ea97b5c2",
+    "arxiv_preprint_title": "Differential Mental Disorder Detection with Psychology-Inspired Multimodal Stimuli",
+    "arxiv_title": "Differential Mental Disorder Detection with Psychology-Inspired Multimodal Stimuli",
+    "arxiv_url": "https://arxiv.org/abs/2604.02798v1",
+    "arxiv_verification": "题名和完整署名",
+    "doi": "10.1145/3767308.3836529"
+  },
+  "d19714213f1309d280171ff5": {
+    "arxiv_author_roster_hash": "011cf4d1560d4dfc5fd96da5dea60f9e16bc533d436a7918b228e15bac5af191",
+    "arxiv_preprint_title": "Local Epistemic Uncertainty Guided Active Sampling for Plug-and-play Diffusive Image Restoration",
+    "arxiv_title": "Local Epistemic Uncertainty Guided Active Sampling for Plug-and-play Diffusive Image Restoration",
+    "arxiv_url": "https://arxiv.org/abs/2608.06981v5",
+    "arxiv_verification": "题名和完整署名",
+    "doi": "10.1145/3767308.3836344"
+  },
+  "d441ccd8a6682b49f0508549": {
+    "arxiv_author_roster_hash": "9457931f6c672300cd46a9a941a35033d41495f2fcdfefc5f7d0598251423ff8",
+    "arxiv_preprint_title": "Bridging VLMs and Embodied Intelligence with Deliberate Practice Policy Optimization",
+    "arxiv_title": "Bridging VLMs and Embodied Intelligence with Deliberate Practice Policy Optimization",
+    "arxiv_url": "https://arxiv.org/abs/2511.16602v1",
+    "arxiv_verification": "题名和完整署名",
+    "doi": "10.1145/3767308.3836541"
+  },
+  "d5ab615524faed6b2b3f243d": {
+    "arxiv_author_roster_hash": "282e779f93d8d72deb5fb4f4431d289786337883f7db2c6d609d3e4da440b98e",
+    "arxiv_preprint_title": "MINT-Bench: A Comprehensive Multilingual Benchmark for Instruction-Following Text-to-Speech",
+    "arxiv_title": "MINT-Bench: A Comprehensive Multilingual Benchmark for Instruction-Following Text-to-Speech",
+    "arxiv_url": "https://arxiv.org/abs/2604.17958v3",
+    "arxiv_verification": "题名和完整署名",
+    "doi": "10.1145/3767308.3836420"
+  },
+  "d8d7654b57c218ce1ed0beb1": {
+    "arxiv_author_roster_hash": "69917aa07420c92e2e91aa59022e2df444a429366b730d862274514ba0a2074a",
+    "arxiv_preprint_title": "FSDBN: Foreground-Aware EEG-Visual Alignment via Dynamic Brain Networks",
+    "arxiv_title": "FSDBN: Foreground-Aware EEG–Visual Alignment via Dynamic Brain Networks",
+    "arxiv_url": "https://arxiv.org/abs/2607.18344v2",
+    "arxiv_verification": "题名和完整署名",
+    "doi": "10.1145/3767308.3836498"
+  },
+  "da82976d81f32b034c9068f2": {
+    "arxiv_author_roster_hash": "e3a477a8423e82ee3be7fd962f33acda366afc85789aa1c50266fd6054438bb8",
+    "arxiv_preprint_title": "Quality-Aware Robust Multi-View Clustering for Heterogeneous Observation Noise",
+    "arxiv_title": "Quality-Aware Robust Multi-View Clustering for Heterogeneous Observation Noise",
+    "arxiv_url": "https://arxiv.org/abs/2602.22568v2",
+    "arxiv_verification": "题名和完整署名",
+    "doi": "10.1145/3767308.3836525"
+  },
+  "db7421e2d3367120868cc34f": {
+    "arxiv_author_roster_hash": "3f03110abcc5d4c99a3346ccf697a5e50c3735c741e546face2e990bf8cae126",
+    "arxiv_preprint_title": "Every Packet Counts: Dispersing Information for Loss-Resilient Learned Image Compression",
+    "arxiv_title": "Every Packet Counts: Dispersing Information for Loss-Resilient Learned Image Compression",
+    "arxiv_url": "https://arxiv.org/abs/2608.11096v1",
+    "arxiv_verification": "题名和完整署名",
+    "doi": "10.1145/3767308.3836205"
+  },
+  "dc2a70973f433d731492241c": {
+    "arxiv_author_roster_hash": "1970877ecb19f9788b92abef8aea9a1fd7cd2752077f86251e9450ea7e4e3c10",
+    "arxiv_preprint_title": "Learning to Falsify: Hierarchical Multiple Instance Learning for High Resolution AI-Generated Image Detection",
+    "arxiv_title": "Learning to Falsify: Hierarchical Multiple Instance Learning for High Resolution AI-Generated Image Detection",
+    "arxiv_url": "https://arxiv.org/abs/2611.04529v1",
+    "arxiv_verification": "题名和完整署名",
+    "doi": "10.1145/3767308.3836365"
+  },
+  "de847df964210df129a94223": {
+    "arxiv_author_roster_hash": "950b9d170d371902ba4f22bcdd92efa9712b06d9f3fed3bea2a9e6fd36665e6f",
+    "arxiv_preprint_title": "Rule-Compliant Visual Spatial Planning for Multimodal Large Language Models",
+    "arxiv_title": "Rule-Compliant Visual Spatial Planning for Multimodal Large Language Models",
+    "arxiv_url": "https://arxiv.org/abs/2608.20237v1",
+    "arxiv_verification": "题名和完整署名",
+    "doi": "10.1145/3767308.3836415"
+  },
+  "e3fac3a1537ecd951baf8bb8": {
+    "arxiv_author_roster_hash": "a58dc3b178f878e154709d9e8e55583e7384d53f0b394c38728338f910e308db",
+    "arxiv_preprint_title": "AMR: Adaptive Modality Routing for Multimodal Polyglot Speaker Identification",
+    "arxiv_title": "AMR: Adaptive Modality Routing for Multimodal Polyglot Speaker Identification",
+    "arxiv_url": "https://arxiv.org/abs/2606.29335v1",
+    "arxiv_verification": "题名和完整署名",
+    "doi": "10.1145/3767308.3836615"
+  },
+  "e4875cb428ba19f24eae9ef4": {
+    "arxiv_author_roster_hash": "73a96855f0b8ebfb325479e82f2f2a28b3dceb5e75f5b7db7bb44cccae785719",
+    "arxiv_preprint_title": "Child-Oriented AIGC Video Risk Reviewing: A Benchmark and Knowledge-Supported Iterative Reasoning Framework",
+    "arxiv_title": "Child-Oriented AIGC Video Risk Reviewing: A Benchmark and Knowledge-Supported Iterative Reasoning Framework",
+    "arxiv_url": "https://arxiv.org/abs/2607.22715v1",
+    "arxiv_verification": "题名和完整署名",
+    "doi": "10.1145/3767308.3836353"
+  },
+  "e5e2be207c9e19b2e35291c8": {
+    "arxiv_author_roster_hash": "008cb05a98cd35c812273094871475071ccc1fc2c6b712c4dc41b816e9b9cc92",
+    "arxiv_preprint_title": "RADIANT: Redundancy-Aware Information Allocation for Universal Multi-Modal Fusion",
+    "arxiv_title": "RADIANT: Redundancy-Aware Information Allocation for Universal Multi-Modal Fusion",
+    "arxiv_url": "https://arxiv.org/abs/2611.16382v1",
+    "arxiv_verification": "题名和完整署名",
+    "doi": "10.1145/3767308.3836335"
+  },
+  "f4abd9d17e9f488dcf617f16": {
+    "arxiv_author_roster_hash": "ed7f8b150d0845a6415892d1e17e2a77c967a51e683b9857c7352e02308d90ac",
+    "arxiv_preprint_title": "SSL-R1: Self-Supervised Visual Reinforcement Post-Training for Multimodal Large Language Models",
+    "arxiv_title": "SSL-R1: Self-Supervised Visual Reinforcement Post-Training for Multimodal Large Language Models",
+    "arxiv_url": "https://arxiv.org/abs/2604.20705v1",
+    "arxiv_verification": "题名和完整署名",
+    "doi": "10.1145/3767308.3836276"
+  },
+  "fa2678265e18fa1498b15b8b": {
+    "arxiv_author_roster_hash": "e216ff948708e601f81f56c833202adab20578b40f12a5dc6cb0d7015db0bbd9",
+    "arxiv_preprint_title": "MSBraM: A Multi-scale Self-supervised Brain Foundation Model for Hierarchical EEG Dynamics Learning",
+    "arxiv_title": "MSBraM: A Multi-scale Self-supervised Brain Foundation Model for Hierarchical EEG Dynamics Learning",
+    "arxiv_url": "https://arxiv.org/abs/2607.21402v1",
+    "arxiv_verification": "题名和完整署名",
+    "doi": "10.1145/3767308.3836280"
+  }
+}

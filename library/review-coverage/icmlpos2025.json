@@ -1,0 +1,17 @@
+{
+  "source": "https://huggingface.co/datasets/latkes/ai-research-index-iclr-openreview/blob/4c9e09931a7814d7500630ffd064b74f1c01bcf3/raw/icmlpos2025.jsonl",
+  "archive_sha256": "60689fe45be419f1539a8d94f62a7cbcb1e7eaaa2f2530720b4264effac1ae73",
+  "archive_date": "2026-08-10T14:12:22+00:00",
+  "venue": "icml",
+  "year": 2025,
+  "track": "Position_Paper_Track",
+  "decisions": {
+    "Accepted": 73,
+    "Reject": 23
+  },
+  "indexed_rejects": 23,
+  "forums_with_text": 96,
+  "review_notes": 369,
+  "scored_forums": 96,
+  "scored_notes": 369
+}

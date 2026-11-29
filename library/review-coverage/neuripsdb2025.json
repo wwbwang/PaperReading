@@ -1,0 +1,17 @@
+{
+  "source": "https://huggingface.co/datasets/latkes/ai-research-index-iclr-openreview/blob/4c9e09931a7814d7500630ffd064b74f1c01bcf3/raw/neuripsdb2025.jsonl",
+  "archive_sha256": "3d04c514c6e4010c4f415ffbb2b983ffa1bf6bf1d33d5b83d27441f36e6d6e16",
+  "archive_date": "2026-08-10T14:12:29+00:00",
+  "venue": "neurips",
+  "year": 2025,
+  "track": "Datasets_and_Benchmarks_Track",
+  "decisions": {
+    "Accepted": 497,
+    "Reject": 94
+  },
+  "indexed_rejects": 94,
+  "forums_with_text": 591,
+  "review_notes": 2328,
+  "scored_forums": 591,
+  "scored_notes": 2328
+}
