@@ -717,5 +717,35 @@
     "arxiv_preprint_title": "Implicit Image-to-Image Schrodinger Bridge for Image Restoration",
     "arxiv_verification": "完整署名、题名改动和两版摘要",
     "arxiv_abstract_shared_four_word_sequences": 181
+  },
+  "00de7142346a7b7f60d0e84c": {
+    "related_source": {
+      "title": "Motion-guided semantic alignment for line art animation colorization",
+      "original_url": "https://doi.org/10.1016/j.patcog.2024.111055",
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4774826",
+      "label": "SSRN 作者稿（含摘要）",
+      "evidence_url": "https://api.crossref.org/works/10.2139/ssrn.4774826",
+      "verified_at": "2026-11-29"
+    }
+  },
+  "013237cd4c2fca4dc0b87f53": {
+    "related_source": {
+      "title": "PIM-Net: Progressive Inconsistency Mining Network for image manipulation localization",
+      "original_url": "https://doi.org/10.1016/j.patcog.2024.111136",
+      "url": "https://github.com/ningnbai/PIM-Net",
+      "label": "作者代码",
+      "evidence_url": "https://www.sciencedirect.com/science/article/pii/S0031320324008872",
+      "verified_at": "2026-11-29"
+    }
+  },
+  "02f5e83bd3bac6857dbb7cba": {
+    "related_source": {
+      "title": "STARNet: Low-light video enhancement using spatio-temporal consistency aggregation",
+      "original_url": "https://doi.org/10.1016/j.patcog.2024.111180",
+      "url": "https://github.com/Jeff-Wu97/STARNet-Low-light_Video_Enhancement",
+      "label": "作者代码",
+      "evidence_url": "https://doi.org/10.1016/j.patcog.2024.111180",
+      "verified_at": "2026-11-29"
+    }
   }
 }

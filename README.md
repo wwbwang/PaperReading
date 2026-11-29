@@ -338,6 +338,8 @@ Pattern Recognition 2026 从智利安第斯大学机构库补入 1 篇摘要，�
 
 11 月 29 日复查 Pattern Recognition 三年的缺摘要 DOI。OpenAlex 和 OpenAIRE 未补入新文本。另核对 3 篇 arXiv 作者稿并单独展示摘要，正式署名继续采用出版记录。2025 年两篇论文补充作者公开 PDF 或大学机构摘要入口。逐篇核验见本地 `library/raw/pr-linked-version-audit.jsonl`。[DMIO 作者稿](https://arxiv.org/abs/2404.09051v1) · [标签分布学习作者版本说明](https://chuyi.org/) · [UIC 作者公开 PDF](https://www.cs.uic.edu/~tangw/files/2025_PR_ZhimingZou.pdf) · [石溪大学机构存档](https://researchconnect.stonybrook.edu/en/publications/a-novel-6dof-pose-estimation-method-using-transformer-fusion/)
 
+Pattern Recognition 2025–2027 有 6 篇新增正式关键词，来自出版方、机构知识库或 NASA SciX 的同 DOI 记录。原词及来源保存在 `library/keywords/pr-*.jsonl`。动画线稿着色论文另提供同题同署名的 SSRN 作者稿入口。STARNet、PIM-Net 和 STCO 的作者代码单独标注。[SSRN 作者稿](https://doi.org/10.2139/ssrn.4774826) · [SciX 出版记录](https://scixplorer.org/abs/2025PatRe.16711745H/abstract)
+
 Pattern Recognition 的已核实记录在论文详情和单篇阅读页提供独立的 arXiv 入口。候选先由 OpenAlex 的出版 DOI 和题名关联，再用固定的 arXiv 元数据核对版本。arXiv 未登记出版 DOI 时要求题名与完整作者名单均匹配。出版方的开放 PDF 另按 Crossref 登记的文章编号核对。逐篇链接记录在 `library/paper-links/pr-*.json`，原始 OpenAlex 响应位于 `library/raw/pr-openalex/`。[arXiv 元数据版本 313](https://www.kaggle.com/datasets/Cornell-University/arxiv/versions/313)
 
 TPAMI、IJCV、TIP、TMM、TCSVT 和 TCI 的 2025–2026 年论文已补入 2,247 个 arXiv 阅读入口。运行 `python -m scripts.sync_journal_arxiv_links --venues tpami ijcv tip tmm tcsvt tci --years 2025 2026` 可复查。先按正式出版 DOI 从 OpenAlex 取候选，再以 arXiv 版本元数据核对。arXiv 未登记出版 DOI 时要求同题、完整作者匹配且发表信息无冲突。链接固定至已核实的版本，证据保存在 `library/paper-links/`。同步时给 `python scripts/sync_library.py --apply-local` 和 `python scripts/build_library.py` 传相同的会议或期刊及年份参数。论文正式作者仍采用出版记录。[OpenAlex 字段说明](https://help.openalex.org/data/works/attributes/) · [arXiv API](https://info.arxiv.org/help/api/user-manual.html)
