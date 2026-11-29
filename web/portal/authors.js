@@ -6,7 +6,7 @@ import { copyText } from "/author-assets/copy-text.mjs";
 const $ = selector => document.querySelector(selector);
 const authorButtons = new Map();
 let data, author, state, reading, filtered = [], limit = 30;
-let drag = null, suppressClick = false;
+let drag = null, dragFrame = 0, suppressClick = false;
 const normalize = value => value.normalize("NFKC").toLocaleLowerCase().replace(/[^\p{L}\p{N}]/gu, "");
 function storageStatus() { $("#storage-status").textContent = state.available && reading.available ? "" : "浏览器存储不可用，本次已读与关注更改仅在当前页面有效。"; }
 function followButton() {
@@ -55,7 +55,8 @@ function buildAuthorList() {
     button.addEventListener("pointerdown", event => {
       if (event.button !== 0 || drag) return;
       suppressClick = false;
-      drag = { id: item.id, pointerId: event.pointerId, row, button, x: event.clientX, y: event.clientY };
+      drag = { id: item.id, pointerId: event.pointerId, row, button, x: event.clientX, y: event.clientY,
+        scrollY: window.scrollY, pageHeight: document.scrollingElement.scrollHeight };
     });
     row.append(button);
     authorButtons.set(item.id, { row, button, status });
@@ -66,9 +67,28 @@ function buildAuthorList() {
 function authorRowAt(event) {
   return document.elementFromPoint(event.clientX, event.clientY)?.closest("#author-list > li");
 }
+function positionDraggedAuthor() {
+  const { row, button, clientX, clientY, x, y, scrollY } = drag;
+  drag.paintedScrollY = window.scrollY;
+  button.style.transform = `translate(${clientX - x}px, ${clientY - y + drag.paintedScrollY - scrollY}px)`;
+  $("#author-list .drop-target")?.classList.remove("drop-target");
+  const target = authorRowAt(drag);
+  if (target && target !== row) target.classList.add("drop-target");
+}
+function scrollAuthorDrag() {
+  const edge = 80;
+  const y = drag.clientY;
+  const distance = Math.max(0, y - window.innerHeight + edge) - Math.max(0, edge - y);
+  const bottom = Math.max(0, drag.pageHeight - window.innerHeight);
+  if (distance) window.scrollTo({ top: Math.min(bottom, Math.max(0, window.scrollY + distance / 4)), behavior: "instant" });
+  if (drag.paintedScrollY !== window.scrollY) positionDraggedAuthor();
+  dragFrame = requestAnimationFrame(scrollAuthorDrag);
+}
 function endDrag(event) {
   if (!drag || (event.type !== "blur" && drag.pointerId !== event.pointerId)) return;
   const { id, row, button, active } = drag;
+  cancelAnimationFrame(dragFrame);
+  dragFrame = 0;
   drag = null;
   button.style.transform = "";
   row.classList.remove("dragging");
@@ -201,17 +221,15 @@ async function init() {
   });
   document.addEventListener("pointermove", event => {
     if (drag?.pointerId !== event.pointerId) return;
-    const x = event.clientX - drag.x;
-    const y = event.clientY - drag.y;
+    drag.clientX = event.clientX;
+    drag.clientY = event.clientY;
     if (!drag.active) {
-      if (Math.hypot(x, y) < 6) return;
+      if (Math.hypot(drag.clientX - drag.x, drag.clientY - drag.y) < 6) return;
       drag.active = true;
       drag.row.classList.add("dragging");
+      dragFrame = requestAnimationFrame(scrollAuthorDrag);
     }
-    drag.button.style.transform = `translate(${x}px, ${y}px)`;
-    $("#author-list .drop-target")?.classList.remove("drop-target");
-    const target = authorRowAt(event);
-    if (target && target !== drag.row) target.classList.add("drop-target");
+    positionDraggedAuthor();
   });
   document.addEventListener("pointerup", endDrag);
   document.addEventListener("pointercancel", endDrag);
