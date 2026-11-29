@@ -30,6 +30,7 @@ from scripts.paper_keywords import keyword_search_text
 from scripts.paper_links import valid_forum, verified_links
 from scripts.paper_topics import prepare_snapshot_ranking
 from scripts.search_index import MIN_INDEXED_PAPERS, prepare_search_index
+from scripts.snapshot_chunks import reuse_latest_chunks
 from scripts.build_iclr_web import compress, installed_builder, snapshot as iclr_snapshot, ARTIFACT_IDS
 from scripts.author_tracking import build_tracking
 from scripts.review_coverage import review_policy
@@ -508,6 +509,7 @@ def build_one(venue, year, project=None, builder=None):
                 if len(data["queries"]["papers"]["rows"]) >= MIN_INDEXED_PAPERS:
                     prepare_search_index(assets / "_search.sqlite3")
                 compress(assets)
+                reuse_latest_chunks(assets, destination.parent)
                 assets.rename(destination)
             else:
                 compress(destination)
