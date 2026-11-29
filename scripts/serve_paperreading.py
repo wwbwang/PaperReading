@@ -405,6 +405,14 @@ class DashboardHandler(SimpleHTTPRequestHandler):
                 self.end_headers()
                 return None
             path = path / "index.html"
+        dashboard = edition and path.name == "index.html" and valid_dataset(*edition.groups())
+        if dashboard:
+            online = path.with_name("_dashboard.html")
+            try:
+                if online.stat().st_mtime_ns >= path.stat().st_mtime_ns:
+                    path = online
+            except FileNotFoundError:
+                pass
         try:
             source_stat = path.stat()
         except FileNotFoundError:
@@ -439,7 +447,7 @@ class DashboardHandler(SimpleHTTPRequestHandler):
         self.send_header("ETag", etag)
         self.send_header("Vary", "Accept-Encoding")
         self.send_header("Cache-Control", "public, max-age=31536000, immutable" if immutable else "no-cache")
-        if edition and path.name == "index.html" and valid_dataset(*edition.groups()):
+        if dashboard:
             version = (source_stat.st_ino, source_stat.st_mtime_ns, source_stat.st_size)
             try:
                 snapshot = dashboard_snapshot_name(path, version)

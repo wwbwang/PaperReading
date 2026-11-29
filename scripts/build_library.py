@@ -384,6 +384,39 @@ def dashboard_bootstrap(directory):
     return match[1].decode("ascii") if match else None
 
 
+def prepare_dashboard_delivery(folder, dist):
+    """Give the local server a cacheable version of the verified dashboard."""
+    path = folder / "index.html"
+    online = folder / "_dashboard.html"
+    if online.is_file() and online.stat().st_mtime_ns >= path.stat().st_mtime_ns:
+        compress(online)
+        return
+    original = path.read_text()
+    scripts = list(re.finditer(r"<script>(.*?)</script>", original, re.S))
+    runtime = re.search(r'<meta name="data-app-runtime-sha256" content="([a-f0-9]{64})">', original)
+    if (len(scripts) != 2 or not runtime or "<head>" not in original or 'content="deferred-content-v1"' not in original
+            or hashlib.sha256(scripts[0][1].encode()).hexdigest() != runtime[1]):
+        return
+
+    assets = dist / "dashboard-assets"
+    assets.mkdir(exist_ok=True)
+    tags = []
+    for script in scripts:
+        source = script[1]
+        digest = hashlib.sha256(source.encode())
+        name = f"{digest.hexdigest()}.js"
+        asset = assets / name
+        if not asset.is_file():
+            publish_html(asset, source)
+        compress(asset, brotli=True)
+        integrity = base64.b64encode(digest.digest()).decode("ascii")
+        tags.append(f'<script defer src="/dashboard-assets/{name}" integrity="sha256-{integrity}"></script>')
+    page = re.sub(r"<script>.*?</script>", "", original, flags=re.S)
+    page = page.replace("<head>", "<head>\n" + "\n".join(tags), 1)
+    publish_html(online, page)
+    compress(online)
+
+
 def intact_build(dist, target, fingerprint):
     try:
         stamp = json.loads((target / "authored-build.json").read_text())
@@ -628,6 +661,7 @@ def portal():
             folder = WEB / "dist" / venue / str(year)
             if not folder.exists():
                 continue
+            prepare_dashboard_delivery(folder, WEB / "dist")
             build = json.loads((folder / "data-app-build.json").read_text())
             data = json.loads((folder / build["snapshot"]["path"]).read_text())
             meta, rows = data["iclr"], data["queries"]["papers"]["rows"]

@@ -182,14 +182,14 @@ fs.writeFileSync(1, brotliCompressSync(input, { params: {
 """
 
 
-def compress(directory):
+def compress(directory, *, brotli=False):
     for path in directory.rglob("*") if directory.is_dir() else [directory]:
         if path.suffix not in (".json", ".html", ".js", ".mjs", ".css"):
             continue
         with path.open("rb") as source:
             source_stat = os.fstat(source.fileno())
             encodings = [".gz"]
-            if source_stat.st_size >= 65536 and (path.suffix == ".html" or path.name.startswith("snapshot.")):
+            if source_stat.st_size >= 65536 and (brotli or path.suffix == ".html" or path.name.startswith("snapshot.")):
                 encodings.append(".br")
             for suffix in encodings:
                 compressed = path.with_name(path.name + suffix)

@@ -1,4 +1,5 @@
 """Check HTTP caching, year isolation and exact literal abstract search."""
+import base64
 import gzip
 import hashlib
 import importlib.util
@@ -19,6 +20,7 @@ from urllib.request import ProxyHandler, Request, build_opener
 
 from scripts.review_text import write_review_rows
 from scripts.search_index import prepare_search_index
+from scripts.build_library import prepare_dashboard_delivery
 
 ROOT = Path(__file__).resolve().parents[1]
 spec = importlib.util.spec_from_file_location("paper_server", ROOT / "scripts/serve_paperreading.py")
@@ -353,6 +355,41 @@ class ServerTests(unittest.TestCase):
                 self.assertEqual(response.headers["Link"], expected if name.startswith("snapshot.") else None)
         with self.client.open(self.base + "/") as response:
             self.assertIsNone(response.headers["Link"])
+
+    def test_dashboard_shares_verified_scripts_and_preserves_original_page(self):
+        year = 2025
+        folder = self.directory / f"iccv/{year}"
+        folder.mkdir(parents=True)
+        runtime, content = "globalThis.app = {};", "globalThis.app.started = true;"
+        runtime_hash = hashlib.sha256(runtime.encode()).hexdigest()
+        snapshot = f"snapshot.{self.revision}.json"
+        original = (f'<head><meta name="data-app-runtime-sha256" content="{runtime_hash}">'
+                    '<meta name="data-app-bootstrap" content="deferred-content-v1">'
+                    f'<meta name="data-app-local-snapshot" content="{snapshot}"></head>'
+                    f'<script>{runtime}</script><script>{content}</script>')
+        index = folder / "index.html"
+        index.write_text(original)
+        prepare_dashboard_delivery(folder, self.directory)
+        self.assertEqual(index.read_text(), original)
+        root = self.base + f"/iccv/{year}/"
+        with self.client.open(Request(root, headers={"Accept-Encoding": "gzip"})) as response:
+            page = gzip.decompress(response.read()).decode()
+            self.assertIn(f"/iccv/{year}/{snapshot}", response.headers["Link"])
+        for source in (runtime, content):
+            digest = hashlib.sha256(source.encode())
+            url = f"/dashboard-assets/{digest.hexdigest()}.js"
+            integrity = base64.b64encode(digest.digest()).decode()
+            self.assertIn(f'<script defer src="{url}" integrity="sha256-{integrity}">', page)
+            with self.client.open(self.base + url) as response:
+                self.assertEqual(response.read().decode(), source)
+                self.assertIn("immutable", response.headers["Cache-Control"])
+        with self.assertRaises(HTTPError) as blocked:
+            self.client.open(root + "_dashboard.html")
+        self.assertEqual(blocked.exception.code, 404)
+        newest = (folder / "_dashboard.html").stat().st_mtime_ns + 1_000_000
+        os.utime(index, ns=(newest, newest))
+        with self.client.open(root) as response:
+            self.assertEqual(response.read().decode(), original)
 
     def test_author_search_matches_one_author_and_intersects_other_queries(self):
         for authors, query, keywords, expected in [
