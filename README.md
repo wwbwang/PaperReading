@@ -362,9 +362,11 @@ CVPR 2025 和 WACV 2025 的本地记录按正式论文页 URL 与 CVF 主会论�
 
 CVPR 2025 和 2026 的主会六场海报分别核对 2,871 篇和 4,068 篇，均可按 Poster 筛选。2026 年有 42 个日程题名与出版题名不同，按完整署名或官方海报页面的 CVF 论文链接核对。列表显示出版题名，搜索也匹配这 42 个日程题名。逐篇对应关系保存在 `library/cvpr/2026/program-titles.jsonl`。Findings 单独举办，海报计数采用主会日程口径。[CVPR 2025 官方日程](https://cvpr.thecvf.com/Conferences/2025/AcceptedPapers) · [CVPR 2026 官方日程](https://cvpr.thecvf.com/Conferences/2026/Schedule?type=Poster)
 
+CVPR 2026 另收录 CVF Findings 独立论文集的 941 篇，均有官方摘要、作者、论文页和 PDF 链接，可按 Findings 状态筛选。主会录取统计采用组委会公布的 4,089／16,092。RVLF 在 CVF 目录中的论文页返回 404，本站已按官方页面的题名、完整署名和页码关联至可用版本，PDF 沿用目录中可用的链接。[Findings 官方目录](https://openaccess.thecvf.com/CVPR2026_findings?day=all) · [RVLF 正式论文页](https://openaccess.thecvf.com/content/CVPR2026F/html/Rao_FVLF_A_Reinforcing_Vision-Language_Framework_for_Gloss-Free_Sign_Language_Translation_CVPRF_2026_paper.html)
+
 WACV 2025 的五场海报与 929 篇 CVF 正式论文逐篇核对，包含现场和线上展示。海报标签按论文 ID 去重，口头报告可以同时标为 Oral 和 Poster。程序册第五场第 152 号的 CRAFT 副标题与署名冲突，以完整署名对应的 CVF 正式论文为准。[官方程序册](https://wacv2025.thecvf.com/wp-content/uploads/2025/02/WACV-2025-Program.pdf) · [第 152 号对应论文](https://openaccess.thecvf.com/content/WACV2025/html/Karunanayake_CRAFT_Class_Ranking_Aware_Fine-Tuning_for_Enhanced_Out-of-Distribution_Detection_WACV_2025_paper.html)
 
-CVPR 2026 计算报告奖项已核实 15 篇主会论文。5 篇获 CVPR Compute Gold Star，11 篇获 CVPR Compute Transparency Champion，1 篇获 Efficient CVPR Badge，部分论文同时获得两个奖项。逐篇按 CVF 主会论文集及作者或机构公告关联。列表和单篇阅读页的奖项标签可打开证据，奖项筛选附官方评奖规则。完整逐篇获奖名单仍待核实。作者标注为 Findings 的获奖论文单独对待。[CVPR 评奖规则](https://cvpr.thecvf.com/Conferences/2026/ComputeReporting) · [逐篇证据](library/presentations/vision.json)
+CVPR 2026 计算报告奖项已核实 20 篇主会论文。5 篇获 CVPR Compute Gold Star，16 篇获 CVPR Compute Transparency Champion，1 篇获 Efficient CVPR Badge，部分论文同时获得两个奖项。逐篇按 CVF 主会论文集及作者或机构公告关联。列表和单篇阅读页的奖项标签可打开证据，奖项筛选附官方评奖规则。完整逐篇获奖名单仍待核实。作者标注为 Findings 的获奖论文单独对待。[CVPR 评奖规则](https://cvpr.thecvf.com/Conferences/2026/ComputeReporting) · [逐篇证据](library/presentations/vision.json)
 
 CVPR 2025、CVPR 2026、ICCV 2025 和 ECCV 2026 分别补入 2,114、2,753、1,951 和 1,473 个 arXiv 链接。由公开 arXiv 快照按题名和完整作者名单匹配，排除出版 DOI 或会议信息冲突、以及无法确认唯一匹配的候选。逐篇链接及匹配字段保存在 `library/paper-links/`。11 月 29 日复查，CVPR 2026 的 26 条官方日程记录所链接的 CVF 论文页均返回 404。其中 19 篇已有 arXiv 入口，新增的 3 篇按日程编号、署名和摘要核实。[arXiv 元数据版本 313](https://www.kaggle.com/datasets/Cornell-University/arxiv/versions/313) · [CVPR 2026 论文集](https://openaccess.thecvf.com/CVPR2026?day=all)
 
@@ -380,7 +382,7 @@ NeurIPS 2026 的 137 篇立场论文中，46 篇已关联 arXiv 版本。按题�
 
 NeurIPS 2026 的 5 篇受邀 Annals of Statistics 论文增设 arXiv 入口。按正式记录的题名和完整署名核对 arXiv 版本，详情页同时保留期刊 DOI 入口。主赛道有 1 篇论文的镜像展示标签由 Spotlight 更正为 Oral。[官方期刊展示名单](https://blog.neurips.cc/2026/10/15/announcing-the-neurips-2026-journal-track/) · [官方口头报告页](https://neurips.cc/virtual/2026/poster/155443) · [逐篇核对记录](library/paper-links/neurips-2026.json)
 
-ICCV 2025 的 2,701 篇主会正式论文已与 CVF 论文集逐篇核对。另有 1 条镜像记录单独标注。NeurIPS 2025、2026 的研究赛道按官方日程链接、题名及 OpenReview 论坛 ID 核对 PDF 入口。[ICCV 2025 论文集](https://openaccess.thecvf.com/ICCV2025?day=all) · [NeurIPS 2025 日程数据](https://neurips.cc/static/virtual/data/neurips-2025-orals-posters.json) · [NeurIPS 2026 日程数据](https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json)
+ICCV 2025 的 2,701 篇主会正式论文已与 CVF 论文集逐篇核对。另有 1 条镜像记录和 Findings 工作坊论文集的 31 篇正式论文单列，后者可按 Findings 状态筛选。NeurIPS 2025、2026 的研究赛道按官方日程链接、题名及 OpenReview 论坛 ID 核对 PDF 入口。[ICCV 2025 主会论文集](https://openaccess.thecvf.com/ICCV2025?day=all) · [ICCV 2025 Findings 工作坊论文集](https://openaccess.thecvf.com/ICCV2025_workshops/Findings) · [NeurIPS 2025 日程数据](https://neurips.cc/static/virtual/data/neurips-2025-orals-posters.json) · [NeurIPS 2026 日程数据](https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json)
 
 ECCV 2026 的 2,834 条官方录取记录已与 Springer 78 卷正式论文集逐篇关联，另补收 1 篇只见于出版目录的论文。详情并列提供正式章节与现有会议 PDF 链接，正式出版时修订的题名可用于搜索。一篇论文的章节页只提供摘要首句，详情采用会议日程的完整摘要。逐篇关联保存在 `library/paper-links/eccv-2026.json`，新增论文保存在 `library/publications/eccv-2026.jsonl`。首页按官方录取名单显示 2,834 / 10,473。[ECCV 官方录取名单](https://eccv.ecva.net/Conferences/2026/AcceptedPapers) · [ECCV 官方论文集目录](https://eccv.ecva.net/Conferences/2026)
 

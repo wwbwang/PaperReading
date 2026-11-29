@@ -2,10 +2,10 @@
   "checked_at": "2026-11-29",
   "measure": "按届次及论文 ID 计数。会议审稿覆盖数使用可追溯的公开评审段落。受邀期刊展示、MLRC 复现展示与仅日程收录的演示另计。",
   "totals": {
-    "papers": 154515,
+    "papers": 155487,
     "with_text": 96232,
     "checked_empty": 2481,
-    "without_verified_result": 55376,
+    "without_verified_result": 56348,
     "review_notes": 338290,
     "journal_presentations": 408,
     "demo_presentations": 2,
@@ -36,10 +36,10 @@
       "demo_presentations": 2
     },
     "not_released": {
-      "papers": 15063,
+      "papers": 16035,
       "with_text": 0,
       "checked_empty": 0,
-      "without_verified_result": 15063,
+      "without_verified_result": 16035,
       "review_notes": 0
     },
     "open_discussion": {
@@ -340,10 +340,10 @@
         "label": "本届官方明确说明审稿意见和作者回复不会向公众发布。",
         "url": "https://cvpr.thecvf.com/Conferences/2026/AuthorGuidelines"
       },
-      "papers": 4068,
+      "papers": 5009,
       "with_text": 0,
       "checked_empty": 0,
-      "without_verified_result": 4068,
+      "without_verified_result": 5009,
       "review_notes": 0
     },
     {
@@ -473,10 +473,10 @@
         "label": "本届官方明确说明审稿意见和作者回复不会向公众发布。",
         "url": "https://iccv.thecvf.com/Conferences/2025/AuthorGuidelines"
       },
-      "papers": 2702,
+      "papers": 2733,
       "with_text": 0,
       "checked_empty": 0,
-      "without_verified_result": 2702,
+      "without_verified_result": 2733,
       "review_notes": 0
     },
     {

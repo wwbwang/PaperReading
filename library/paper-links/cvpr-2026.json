@@ -8704,6 +8704,11 @@
     "arxiv_title": "PAI-Bench: A Comprehensive Benchmark For Physical AI",
     "arxiv_author_roster_hash": "9e3bc26f1ea649045731fee93c4535bfe887bd1e2d3f67ac11dc5f67aa081634"
   },
+  "a294270cfb4a7af85b066a65": {
+    "schedule_url": "https://openaccess.thecvf.com/content/CVPR2026F/html/Rao_RVLF_A_Reinforcing_Vision-Language_Framework_for_Gloss-Free_Sign_Language_Translation_CVPRF_2026_paper.html",
+    "publisher_url": "https://openaccess.thecvf.com/content/CVPR2026F/html/Rao_FVLF_A_Reinforcing_Vision-Language_Framework_for_Gloss-Free_Sign_Language_Translation_CVPRF_2026_paper.html",
+    "pdf_url": "https://openaccess.thecvf.com/content/CVPR2026F/papers/Rao_RVLF_A_Reinforcing_Vision-Language_Framework_for_Gloss-Free_Sign_Language_Translation_CVPRF_2026_paper.pdf"
+  },
   "a2acae2a812237d1a7fcfb29": {
     "arxiv_url": "https://arxiv.org/abs/2604.08546v1",
     "arxiv_title": "When Numbers Speak: Aligning Textual Numerals and Visual Instances in Text-to-Video Diffusion Models",

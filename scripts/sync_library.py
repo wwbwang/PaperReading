@@ -37,6 +37,10 @@ from scripts.sync_iclr import numeric
 
 DATA = ROOT / "library"
 CVF_MIRROR_EDITIONS = {("cvpr", 2025), ("iccv", 2025), ("wacv", 2025)}
+CVF_FINDINGS = {
+    ("cvpr", 2026): ("/CVPR2026_findings?day=all", "/content/CVPR2026F/html/", "Findings"),
+    ("iccv", 2025): ("/ICCV2025_workshops/Findings", "/content/ICCV2025W/Findings/html/", "Findings Workshop"),
+}
 MIRROR_INDEX_URL = "https://api.github.com/repos/papercopilot/paperlists/git/trees/main?recursive=1"
 _crossref_lock = threading.Lock()
 _crossref_next = 0
@@ -389,7 +393,7 @@ def audit_cvf_mirror(cache, venue, year, papers, *, cached_only=False):
         return 0, {}
     published = cvf_index(cache, venue, year, url)
     official = {row["paper_url"]: row for row in published}
-    local = [row["paper_url"] for row in papers if row.get("status") != "Mirror only"]
+    local = [row["paper_url"] for row in papers if row.get("status") not in {"Mirror only", "Findings"}]
     complete = set(local) == official.keys() and len(local) == len(official) == len(published)
     updated = 0
     for paper in papers:
@@ -420,9 +424,13 @@ def cvf(cache, venue, year):
         url = f"https://openaccess.thecvf.com/CVPR{year}_workshops/NTIRE"
     else:
         url = f"https://openaccess.thecvf.com/{venue.upper()}{year}?day=all"
-    rows = cvf_index(cache, venue, year, url)
+    return cvf_abstracts(cache, venue, year, cvf_index(cache, venue, year, url))
 
+
+def cvf_abstracts(cache, venue, year, rows, *, cached_only=False):
     def abstract(paper):
+        if cached_only and not cache.has(paper["paper_url"]):
+            return paper
         try:
             page = cache.get(paper["paper_url"]).decode()
             found = re.search(r'<div id="abstract"[^>]*>(.*?)</div>', page, re.S)
@@ -438,6 +446,45 @@ def cvf(cache, venue, year):
             if i % 250 == 0:
                 print(f"{venue} {year}: abstracts {i}/{len(rows)}", flush=True)
     return result
+
+
+def merge_cvf_findings(cache, venue, year, papers, previous, *, cached_only=False):
+    index, prefix, track = CVF_FINDINGS[venue, year]
+    origin = "https://openaccess.thecvf.com"
+    findings = cvf_index(cache, venue, year, origin + index)
+    repair_mirror_links(venue, year, findings)
+    urls = {paper["paper_url"] for paper in findings}
+    ids = {paper["id"] for paper in findings}
+    if (len(urls) != len(findings) or any(not url.startswith(origin + prefix) for url in urls)
+            or any(url not in urls and paper["id"] not in ids for url, paper in previous.items()
+                   if paper.get("status") == "Findings")):
+        raise ValueError("Unexpected or incomplete CVF Findings index")
+    findings = cvf_abstracts(cache, venue, year, findings, cached_only=cached_only)
+    positions = {paper["paper_url"]: index for index, paper in enumerate(papers)}
+    saved_positions = {paper["id"]: index for index, paper in enumerate(papers)}
+    previous_ids = {paper["id"]: paper for paper in previous.values()}
+    changed = False
+    for paper in findings:
+        url = paper["paper_url"]
+        position = positions.get(url, saved_positions.get(paper["id"]))
+        current = papers[position] if position is not None else None
+        prior = previous.get(url) or previous_ids.get(paper["id"], {})
+        saved = current or prior
+        updated = {**paper, **saved, "status": "Findings", "program_type": track,
+                   "source": "CVF 官方 Findings 论文集"}
+        for field in ("title", "authors", "paper_url", "pdf_url", "abstract"):
+            if paper[field]:
+                updated[field] = paper[field]
+        if not updated["abstract"] and prior.get("abstract"):
+            updated["abstract"] = prior["abstract"]
+        if updated["abstract"]:
+            updated.pop("abstract_error", None)
+        if current is None:
+            papers.append(updated)
+        elif current != updated:
+            papers[position] = updated
+        changed |= current != updated
+    return changed, len(findings)
 
 
 def retain_cvf_program_ids(rows, supplement):
@@ -1275,6 +1322,7 @@ def sync_one(venue, year, tree, refresh=False, refresh_sources=False):
     preprint_dir = abstract_path.parent / "author-preprints"
     exclusions = publication_exclusions(venue, year, DATA)
     check_cvf = (venue, year) in CVF_MIRROR_EDITIONS
+    findings_edition = CVF_FINDINGS.get((venue, year))
     if not refresh and previous and (previous.get("status") == "available" or supplement.is_file()):
         check_cvf = check_cvf and previous.get("source_label", "").startswith("Paper Copilot 公开镜像")
         has_preprints = (preprint_dir / f"{venue}-{year}.jsonl").is_file() or previous.get("preprint_abstract_count")
@@ -1282,14 +1330,18 @@ def sync_one(venue, year, tree, refresh=False, refresh_sources=False):
         has_ratings = (DATA / "ratings" / f"{venue}-{year}.jsonl").is_file()
         has_keywords = keyword_path.is_file() or previous.get("keyword_supplement")
         has_program_titles = (directory / "program-titles.jsonl").is_file()
+        has_findings = findings_edition and not refresh_sources and cache.has("https://openaccess.thecvf.com" + findings_edition[0])
         if (supplement.is_file() or publications.is_file() or abstract_path.is_file() or has_keywords
-                or has_preprints or has_external or has_ratings or has_program_titles or exclusions or check_cvf
+                or has_preprints or has_external or has_ratings or has_program_titles or exclusions or check_cvf or has_findings
                 or venue == "acmmm" or venue in ISSNS or verified_links(venue, year)):
             path = directory / "papers.jsonl"
             raw = path.read_bytes() if previous.get("paper_count") else b""
             if previous.get("sha256") and hashlib.sha256(raw).hexdigest() != previous["sha256"]:
                 raise ValueError("Normalized paper snapshot checksum mismatch")
             papers = [json.loads(line) for line in raw.splitlines()]
+            findings_changes, findings_count = (merge_cvf_findings(
+                cache, venue, year, papers, {paper["paper_url"]: paper for paper in papers}, cached_only=True)
+                if has_findings else (False, 0))
             math_title_changes = sum(map(normalize_mathml_title, papers)) if venue in ISSNS else 0
             program_changes = (0 if venue == "accv" and previous.get("official_coverage_verified")
                                else merge_program_papers(venue, year, papers))
@@ -1308,12 +1360,17 @@ def sync_one(venue, year, tree, refresh=False, refresh_sources=False):
             title_changes = apply_program_titles(directory, papers)
             keyword_changes = apply_manuscript_keywords(papers, keyword_path) if has_keywords else 0
             cvf_changes, coverage = audit_cvf_mirror(cache, venue, year, papers, cached_only=True) if check_cvf else (0, {})
+            if has_findings:
+                coverage["findings_count"] = findings_count
             if coverage or pdf_changes:
                 coverage["sources"] = list({source["url"]: source for source in
                                             [*previous.get("sources", ()), *cache.sources]}.values())
+                if has_findings:
+                    coverage["sources"].sort(key=lambda source: source["url"])
             changed = (program_changes or publication_changes or submission_changes or abstract_changes or preprint_changes
                        or external_changes or score_changes or link_changes or title_changes or keyword_changes or excluded
-                       or cvf_changes or pdf_changes or publisher_abstracts or publication_notices or math_title_changes)
+                       or cvf_changes or pdf_changes or publisher_abstracts or publication_notices or math_title_changes
+                       or findings_changes)
             if changed:
                 if supplement.is_file():
                     previous.update(program_metadata(venue, year))
@@ -1394,6 +1451,22 @@ def sync_one(venue, year, tree, refresh=False, refresh_sources=False):
                     message="已缓存公开记录；字段覆盖见下方统计。" if rows else "本次尚未取得可核实的公开论文记录；不代表该年份没有论文。")
     if venue == "siggraph":
         meta["coverage_note"] = "仅收录 Technical Papers；不含独立 Posters、受邀 TOG 论文展示或 SIGGRAPH Asia。日程 Description 可能为短简介；未核实 Journal / Conference 两轨的完整覆盖，未取得公开审稿评分。"
+    if rows and findings_edition:
+        prior_findings = {}
+        if previous and previous.get("findings_count"):
+            raw = (directory / "papers.jsonl").read_bytes()
+            if hashlib.sha256(raw).hexdigest() != previous["sha256"]:
+                raise ValueError("Normalized paper snapshot checksum mismatch")
+            for line in raw.splitlines():
+                paper = json.loads(line)
+                if paper.get("status") == "Findings":
+                    prior_findings[paper["paper_url"]] = paper
+        try:
+            _, meta["findings_count"] = merge_cvf_findings(cache, venue, year, rows, prior_findings)
+        except (OSError, ValueError) as error:
+            meta["errors"].append(f"CVF Findings: {type(error).__name__}: {error}")
+            if prior_findings:
+                rows = []
     unique = {}
     if not rows and previous and previous.get("status") == "available":
         # A failed/empty refresh is not evidence that the previous papers vanished.

@@ -22,7 +22,7 @@
   "cvpr/2026": {
     "accepted": 4089,
     "submitted": 16092,
-    "scope": "CVPR 2026 程序主席报告评审录取 4,089 篇，同页另列 4,072 篇获邀展示海报。本地 4,068 篇包括 CVF 公开论文集的 4,042 篇和另 26 篇官方日程记录",
+    "scope": "CVPR 2026 程序主席报告主会评审录取 4,089 篇，同页另列 4,072 篇获邀展示海报。本地主会 4,068 篇包括 CVF 公开论文集的 4,042 篇和 26 篇官方日程记录。Findings 单列",
     "verified_at": "2026-11-27",
     "sources": [
       {
@@ -32,6 +32,10 @@
       {
         "label": "CVF 主会公开论文集",
         "url": "https://openaccess.thecvf.com/CVPR2026?day=all"
+      },
+      {
+        "label": "CVF Findings 独立论文集",
+        "url": "https://openaccess.thecvf.com/CVPR2026_findings?day=all"
       },
       {
         "label": "闭幕通稿：16,092 篇投稿、4,089 项获准展示",
@@ -227,7 +231,7 @@
   "iccv/2025": {
     "accepted": 2701,
     "submitted": 11239,
-    "scope": "ICCV 2025 主会按程序主席手册统计。CVF 论文集收录 2,701 篇，另有 1 条未核实的镜像记录单列",
+    "scope": "ICCV 2025 主会按程序主席手册统计。CVF 主会论文集收录 2,701 篇，另有 1 条未核实的镜像记录和 Findings 工作坊的 31 篇正式论文单列",
     "verified_at": "2026-11-27",
     "sources": [
       {
@@ -237,6 +241,10 @@
       {
         "label": "CVF 主会公开论文集",
         "url": "https://openaccess.thecvf.com/ICCV2025?day=all"
+      },
+      {
+        "label": "CVF Findings 工作坊公开论文集",
+        "url": "https://openaccess.thecvf.com/ICCV2025_workshops/Findings"
       }
     ]
   },

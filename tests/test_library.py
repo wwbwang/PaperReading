@@ -398,6 +398,51 @@ class LibraryTests(unittest.TestCase):
                     self.assertEqual(result["mirror-only"], extra)
                 network.assert_not_called()
 
+    def test_local_cvpr_findings_preserve_main_decisions_and_saved_abstracts(self):
+        origin = "https://openaccess.thecvf.com"
+        page = "/content/CVPR2026F/html/example.html"
+        entry = (f'<dt class="ptitle"><a href="{page}">Findings paper</a></dt>'
+                 '<dd><input name="query_author" value="Public Author"></dd>'
+                 '<dd><a href="/content/CVPR2026F/papers/example.pdf">pdf</a></dd>')
+        main = base("cvpr", 2026, "main", "Main paper", origin + "/main")
+        with tempfile.TemporaryDirectory() as temporary:
+            data = Path(temporary)
+            folder = data / "cvpr/2026"
+            cache = Cache(folder / "raw")
+            manifest = folder / "manifest.json"
+            snapshot = folder / "papers.jsonl"
+            manifest.write_text(json.dumps({"status": "available", **sync.paper_counts([main]),
+                                            "sha256": sync.write_papers(snapshot, [main])}))
+
+            def seed(url, payload):
+                path = cache.directory / hashlib.sha256(url.encode()).hexdigest()
+                path.write_bytes(payload)
+                path.with_suffix(".json").write_text(json.dumps({"url": url, "sha256": hashlib.sha256(payload).hexdigest()}))
+                return path
+
+            index_url = origin + sync.CVF_FINDINGS["cvpr", 2026][0]
+            seed(index_url, entry.encode())
+            detail = seed(origin + page, b'<div id="abstract">Official abstract</div>')
+            with patch.object(sync, "DATA", data), patch.object(sync, "build_opener") as network:
+                sync_one("cvpr", 2026, {})
+                rows = list(map(json.loads, snapshot.read_text().splitlines()))
+                findings = next(row for row in rows if row["status"] == "Findings")
+                self.assertIn(main, rows)
+                self.assertEqual(findings["program_type"], "Findings")
+                self.assertEqual(findings["authors"], ["Public Author"])
+                self.assertEqual(findings["abstract"], "Official abstract")
+                self.assertEqual(decision_counts(rows), decision_counts([main]))
+                self.assertEqual(json.loads(manifest.read_text())["findings_count"], 1)
+                initial = snapshot.read_bytes()
+                detail.unlink()
+                sync_one("cvpr", 2026, {})
+                self.assertEqual(snapshot.read_bytes(), initial)
+                seed(index_url, entry.replace("example", "other").encode())
+                with self.assertRaisesRegex(ValueError, "incomplete CVF Findings index"):
+                    sync_one("cvpr", 2026, {})
+                self.assertEqual(snapshot.read_bytes(), initial)
+                network.assert_not_called()
+
     def test_failed_or_empty_refresh_keeps_the_last_usable_snapshot(self):
         for outcome in [TimeoutError("offline"), []]:
             with self.subTest(outcome=outcome), tempfile.TemporaryDirectory() as directory:
@@ -434,6 +479,7 @@ class LibraryTests(unittest.TestCase):
             with patch.multiple(sync, ROOT=root, DATA=data), patch.object(sync.sys, "argv", args), \
                     patch.object(Cache, "json", side_effect=TimeoutError("mirror index unavailable")) as index, \
                     patch.object(sync, "cvf", return_value=[proceedings]), \
+                    patch.object(sync, "merge_cvf_findings", side_effect=TimeoutError("Findings unavailable")), \
                     patch.object(sync, "journal", return_value=([article], {})), \
                     patch.object(sync, "conference_crossref") as fallback:
                 sync.main()

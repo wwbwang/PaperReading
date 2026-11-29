@@ -40,7 +40,7 @@ ARXIV_ABSTRACT_URL = re.compile(r"https://arxiv\.org/abs/\d{4}\.\d{4,5}(?:v[1-9]
 FIELDS = ["rating", "confidence", "quality", "clarity", "soundness", "presentation", "contribution", "informativeness", "significance", "originality"]
 ACCEPTED_STATUSES = {"accepted", "accept", "published", "poster", "oral", "spotlight", "highlight", "award candidate"}
 NON_ACCEPTED_STATUSES = {"reject", "rejected", "desk reject", "withdraw", "withdrawn", "retracted acceptance"}
-NO_DECISION_STATUSES = {"journal presentation", "work-in-progress", "poster (program only)", "oral (program only)", "demo (program only)", "mirror only",
+NO_DECISION_STATUSES = {"journal presentation", "work-in-progress", "poster (program only)", "oral (program only)", "demo (program only)", "mirror only", "findings",
                         *map(str.casefold, PUBLICATION_NOTICE_STATUSES)}
 
 

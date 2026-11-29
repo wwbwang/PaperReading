@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T11:56:08.284052+00:00",
+  "generated_at": "2026-11-29T12:19:22.731859+00:00",
   "venues": 24,
   "datasets": [
     {
@@ -460,19 +460,20 @@
       "source_label": "CVF 官方公开论文集",
       "status": "available",
       "message": "已缓存公开记录；字段覆盖见下方统计。",
-      "sha256": "909373d922dcf43218dc3e2441d6411644633887c49a67ccd3bd0e942f5f8a36",
-      "paper_count": 4068,
-      "abstract_count": 4068,
-      "author_count": 4068,
+      "sha256": "1e2f8255e58a8fce7383a4a59eed23e6a4a69c353234dddfbaf14a998deab995",
+      "paper_count": 5009,
+      "abstract_count": 5009,
+      "author_count": 5009,
       "keyword_count": 0,
       "scored_count": 0,
       "program_supplement": "library/presentations/cvpr-2026-papers.jsonl",
       "preprint_abstract_count": 0,
       "external_abstract_count": 0,
       "abstract_supplement": "library/abstracts/cvpr-2026.jsonl",
+      "findings_count": 941,
       "manifest_path": "library/cvpr/2026/manifest.json",
-      "manifest_sha256": "6e89eefef156c9514133dc595312aee8f6d49f1264a81cef72a47026c0c52512",
-      "raw_response_count": 4043
+      "manifest_sha256": "15a1b0d29e1839c88285dab0c38a04cc951f92d2635538199bf6615e5728d3de",
+      "raw_response_count": 4985
     },
     {
       "venue": "cvpr",
@@ -3370,10 +3371,10 @@
       "source_label": "Paper Copilot 公开镜像 · 已核对 CVF 论文集",
       "status": "available",
       "message": "已缓存公开记录；字段覆盖见下方统计。",
-      "sha256": "1306ba7d6d451d2f931a866d9aba1f276c412bc5743ffd6b352b6f14fdf0bcd1",
-      "paper_count": 2702,
-      "abstract_count": 2701,
-      "author_count": 2701,
+      "sha256": "d1c55e1e137e27a55dae78874880e79403e44e6a63c9a386002bb8454a0844cd",
+      "paper_count": 2733,
+      "abstract_count": 2732,
+      "author_count": 2732,
       "keyword_count": 0,
       "scored_count": 0,
       "abstract_supplement": "library/abstracts/iccv-2025.jsonl",
@@ -3381,9 +3382,10 @@
       "preprint_abstract_count": 0,
       "publication_supplement": "library/publications/iccv-2025.jsonl",
       "external_abstract_count": 0,
+      "findings_count": 31,
       "manifest_path": "library/iccv/2025/manifest.json",
-      "manifest_sha256": "33e722a22f3379d4ac2234f89e73885472fde47b66bbb4d630257c9902b47977",
-      "raw_response_count": 2
+      "manifest_sha256": "b1d7cd1fa71465c0b5c7d391b11fb76bae24a452966a5f40488e75376e1739a2",
+      "raw_response_count": 34
     },
     {
       "venue": "iccv",

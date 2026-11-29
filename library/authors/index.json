@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T11:48:41.047479+00:00",
+  "updated_at": "2026-11-29T12:19:54.099934+00:00",
   "years": [
     2025,
     2026,
@@ -29,8 +29,33 @@
       "identity_note": "国科大导师主页确认董超的先进院身份；正式公开作者名单中的姓名须与团队已发表论文标题精确关联后，才计为已核实。",
       "evidence_retrieved_at": "2026-11-17T10:06:42.010186+00:00",
       "verifiedCount": 9,
-      "candidateCount": 17,
+      "candidateCount": 18,
       "papers": [
+        {
+          "key": "cvpr/2026/cba2a646886581507f45a517",
+          "id": "cba2a646886581507f45a517",
+          "title": "How far have we gone in Generative Image Restoration? A study on its capability, limitations and evaluation practices",
+          "venue": "cvpr",
+          "venueLabel": "CVPR",
+          "year": 2026,
+          "status": "Findings",
+          "authors": [
+            "Xiang Yin",
+            "Jinfan Hu",
+            "Zhiyuan You",
+            "Kainan Yan",
+            "Yu Tang",
+            "Chao Dong",
+            "Jinjin Gu"
+          ],
+          "identity": "candidate",
+          "evidence_url": "",
+          "paper_url": "https://openaccess.thecvf.com/content/CVPR2026F/html/Yin_How_far_have_we_gone_in_Generative_Image_Restoration_A_CVPRF_2026_paper.html",
+          "pdf_url": "https://openaccess.thecvf.com/content/CVPR2026F/papers/Yin_How_far_have_we_gone_in_Generative_Image_Restoration_A_CVPRF_2026_paper.pdf",
+          "rating_mean": null,
+          "rating_count": 0,
+          "first_seen": "2026-11-29T12:18:20.109196+00:00"
+        },
         {
           "key": "cvpr/2026/bd317a2cf80fddabe56d8d8b",
           "id": "bd317a2cf80fddabe56d8d8b",
@@ -861,8 +886,8 @@
           "venue": "cvpr",
           "year": 2026,
           "status": "available",
-          "papers": 4068,
-          "publicAuthorPapers": 4068
+          "papers": 5009,
+          "publicAuthorPapers": 5009
         },
         {
           "venue": "cvpr",
@@ -994,8 +1019,8 @@
           "venue": "iccv",
           "year": 2025,
           "status": "available",
-          "papers": 2702,
-          "publicAuthorPapers": 2701
+          "papers": 2733,
+          "publicAuthorPapers": 2732
         },
         {
           "venue": "eccv",
@@ -1857,8 +1882,8 @@
           "venue": "cvpr",
           "year": 2026,
           "status": "available",
-          "papers": 4068,
-          "publicAuthorPapers": 4068
+          "papers": 5009,
+          "publicAuthorPapers": 5009
         },
         {
           "venue": "cvpr",
@@ -1990,8 +2015,8 @@
           "venue": "iccv",
           "year": 2025,
           "status": "available",
-          "papers": 2702,
-          "publicAuthorPapers": 2701
+          "papers": 2733,
+          "publicAuthorPapers": 2732
         },
         {
           "venue": "eccv",
@@ -2379,7 +2404,7 @@
         "https://xpixel.group/publication.html": "xpixel"
       },
       "evidence_retrieved_at": "2026-11-18T02:38:39.883637+00:00",
-      "verifiedCount": 24,
+      "verifiedCount": 26,
       "candidateCount": 7,
       "papers": [
         {
@@ -2411,6 +2436,55 @@
           "rating_mean": null,
           "rating_count": 0,
           "first_seen": "2026-11-18T02:36:20.803235+00:00"
+        },
+        {
+          "key": "cvpr/2026/cba2a646886581507f45a517",
+          "id": "cba2a646886581507f45a517",
+          "title": "How far have we gone in Generative Image Restoration? A study on its capability, limitations and evaluation practices",
+          "venue": "cvpr",
+          "venueLabel": "CVPR",
+          "year": 2026,
+          "status": "Findings",
+          "authors": [
+            "Xiang Yin",
+            "Jinfan Hu",
+            "Zhiyuan You",
+            "Kainan Yan",
+            "Yu Tang",
+            "Chao Dong",
+            "Jinjin Gu"
+          ],
+          "identity": "verified",
+          "evidence_url": "https://vision.insait.ai/publications/how-far-have-we-gone-in-generative-image-restoration-a-study-on-its-capability-limitations-and-evalu/",
+          "paper_url": "https://openaccess.thecvf.com/content/CVPR2026F/html/Yin_How_far_have_we_gone_in_Generative_Image_Restoration_A_CVPRF_2026_paper.html",
+          "pdf_url": "https://openaccess.thecvf.com/content/CVPR2026F/papers/Yin_How_far_have_we_gone_in_Generative_Image_Restoration_A_CVPRF_2026_paper.pdf",
+          "rating_mean": null,
+          "rating_count": 0,
+          "first_seen": "2026-11-29T12:18:20.109196+00:00"
+        },
+        {
+          "key": "cvpr/2026/f91e54cada84f0b0c535f1cb",
+          "id": "f91e54cada84f0b0c535f1cb",
+          "title": "Intelligent Photo Retouching with Language Model-Based Artist Agents",
+          "venue": "cvpr",
+          "venueLabel": "CVPR",
+          "year": 2026,
+          "status": "Findings",
+          "authors": [
+            "Haoyu Chen",
+            "Keda Tao",
+            "YiZao Wang",
+            "Xinlei Wang",
+            "Lei Zhu",
+            "Jinjin Gu"
+          ],
+          "identity": "verified",
+          "evidence_url": "https://vision.insait.ai/publications/intelligent-photo-retouching-with-language-model-based-artist-agents/",
+          "paper_url": "https://openaccess.thecvf.com/content/CVPR2026F/html/Chen_Intelligent_Photo_Retouching_with_Language_Model-Based_Artist_Agents_CVPRF_2026_paper.html",
+          "pdf_url": "https://openaccess.thecvf.com/content/CVPR2026F/papers/Chen_Intelligent_Photo_Retouching_with_Language_Model-Based_Artist_Agents_CVPRF_2026_paper.pdf",
+          "rating_mean": null,
+          "rating_count": 0,
+          "first_seen": "2026-11-29T12:18:20.109196+00:00"
         },
         {
           "key": "cvpr/2026/bd317a2cf80fddabe56d8d8b",
@@ -3175,8 +3249,8 @@
           "venue": "cvpr",
           "year": 2026,
           "status": "available",
-          "papers": 4068,
-          "publicAuthorPapers": 4068
+          "papers": 5009,
+          "publicAuthorPapers": 5009
         },
         {
           "venue": "cvpr",
@@ -3308,8 +3382,8 @@
           "venue": "iccv",
           "year": 2025,
           "status": "available",
-          "papers": 2702,
-          "publicAuthorPapers": 2701
+          "papers": 2733,
+          "publicAuthorPapers": 2732
         },
         {
           "venue": "eccv",
@@ -3921,8 +3995,8 @@
           "venue": "cvpr",
           "year": 2026,
           "status": "available",
-          "papers": 4068,
-          "publicAuthorPapers": 4068
+          "papers": 5009,
+          "publicAuthorPapers": 5009
         },
         {
           "venue": "cvpr",
@@ -4054,8 +4128,8 @@
           "venue": "iccv",
           "year": 2025,
           "status": "available",
-          "papers": 2702,
-          "publicAuthorPapers": 2701
+          "papers": 2733,
+          "publicAuthorPapers": 2732
         },
         {
           "venue": "eccv",
@@ -4443,7 +4517,7 @@
         "https://xpixel.group/publication.html": "xpixel"
       },
       "evidence_retrieved_at": "2026-11-18T02:38:40.210402+00:00",
-      "verifiedCount": 16,
+      "verifiedCount": 17,
       "candidateCount": 2,
       "papers": [
         {
@@ -4494,6 +4568,31 @@
           "rating_mean": null,
           "rating_count": 0,
           "first_seen": "2026-11-18T02:36:20.803235+00:00"
+        },
+        {
+          "key": "cvpr/2026/cba2a646886581507f45a517",
+          "id": "cba2a646886581507f45a517",
+          "title": "How far have we gone in Generative Image Restoration? A study on its capability, limitations and evaluation practices",
+          "venue": "cvpr",
+          "venueLabel": "CVPR",
+          "year": 2026,
+          "status": "Findings",
+          "authors": [
+            "Xiang Yin",
+            "Jinfan Hu",
+            "Zhiyuan You",
+            "Kainan Yan",
+            "Yu Tang",
+            "Chao Dong",
+            "Jinjin Gu"
+          ],
+          "identity": "verified",
+          "evidence_url": "https://vision.insait.ai/publications/how-far-have-we-gone-in-generative-image-restoration-a-study-on-its-capability-limitations-and-evalu/",
+          "paper_url": "https://openaccess.thecvf.com/content/CVPR2026F/html/Yin_How_far_have_we_gone_in_Generative_Image_Restoration_A_CVPRF_2026_paper.html",
+          "pdf_url": "https://openaccess.thecvf.com/content/CVPR2026F/papers/Yin_How_far_have_we_gone_in_Generative_Image_Restoration_A_CVPRF_2026_paper.pdf",
+          "rating_mean": null,
+          "rating_count": 0,
+          "first_seen": "2026-11-29T12:18:20.109196+00:00"
         },
         {
           "key": "cvpr/2026/bd317a2cf80fddabe56d8d8b",
@@ -4911,8 +5010,8 @@
           "venue": "cvpr",
           "year": 2026,
           "status": "available",
-          "papers": 4068,
-          "publicAuthorPapers": 4068
+          "papers": 5009,
+          "publicAuthorPapers": 5009
         },
         {
           "venue": "cvpr",
@@ -5044,8 +5143,8 @@
           "venue": "iccv",
           "year": 2025,
           "status": "available",
-          "papers": 2702,
-          "publicAuthorPapers": 2701
+          "papers": 2733,
+          "publicAuthorPapers": 2732
         },
         {
           "venue": "eccv",
@@ -5581,8 +5680,8 @@
           "venue": "cvpr",
           "year": 2026,
           "status": "available",
-          "papers": 4068,
-          "publicAuthorPapers": 4068
+          "papers": 5009,
+          "publicAuthorPapers": 5009
         },
         {
           "venue": "cvpr",
@@ -5714,8 +5813,8 @@
           "venue": "iccv",
           "year": 2025,
           "status": "available",
-          "papers": 2702,
-          "publicAuthorPapers": 2701
+          "papers": 2733,
+          "publicAuthorPapers": 2732
         },
         {
           "venue": "eccv",
@@ -6102,9 +6201,34 @@
         "https://xpixel.group/publication.html": "xpixel"
       },
       "evidence_retrieved_at": "2026-11-18T02:38:40.422978+00:00",
-      "verifiedCount": 6,
+      "verifiedCount": 7,
       "candidateCount": 0,
       "papers": [
+        {
+          "key": "cvpr/2026/cba2a646886581507f45a517",
+          "id": "cba2a646886581507f45a517",
+          "title": "How far have we gone in Generative Image Restoration? A study on its capability, limitations and evaluation practices",
+          "venue": "cvpr",
+          "venueLabel": "CVPR",
+          "year": 2026,
+          "status": "Findings",
+          "authors": [
+            "Xiang Yin",
+            "Jinfan Hu",
+            "Zhiyuan You",
+            "Kainan Yan",
+            "Yu Tang",
+            "Chao Dong",
+            "Jinjin Gu"
+          ],
+          "identity": "verified",
+          "evidence_url": "https://vision.insait.ai/publications/how-far-have-we-gone-in-generative-image-restoration-a-study-on-its-capability-limitations-and-evalu/",
+          "paper_url": "https://openaccess.thecvf.com/content/CVPR2026F/html/Yin_How_far_have_we_gone_in_Generative_Image_Restoration_A_CVPRF_2026_paper.html",
+          "pdf_url": "https://openaccess.thecvf.com/content/CVPR2026F/papers/Yin_How_far_have_we_gone_in_Generative_Image_Restoration_A_CVPRF_2026_paper.pdf",
+          "rating_mean": null,
+          "rating_count": 0,
+          "first_seen": "2026-11-29T12:18:20.109196+00:00"
+        },
         {
           "key": "icml/2026/oyTUP62M7s",
           "id": "oyTUP62M7s",
@@ -6275,8 +6399,8 @@
           "venue": "cvpr",
           "year": 2026,
           "status": "available",
-          "papers": 4068,
-          "publicAuthorPapers": 4068
+          "papers": 5009,
+          "publicAuthorPapers": 5009
         },
         {
           "venue": "cvpr",
@@ -6408,8 +6532,8 @@
           "venue": "iccv",
           "year": 2025,
           "status": "available",
-          "papers": 2702,
-          "publicAuthorPapers": 2701
+          "papers": 2733,
+          "publicAuthorPapers": 2732
         },
         {
           "venue": "eccv",
@@ -7050,8 +7174,8 @@
           "venue": "cvpr",
           "year": 2026,
           "status": "available",
-          "papers": 4068,
-          "publicAuthorPapers": 4068
+          "papers": 5009,
+          "publicAuthorPapers": 5009
         },
         {
           "venue": "cvpr",
@@ -7183,8 +7307,8 @@
           "venue": "iccv",
           "year": 2025,
           "status": "available",
-          "papers": 2702,
-          "publicAuthorPapers": 2701
+          "papers": 2733,
+          "publicAuthorPapers": 2732
         },
         {
           "venue": "eccv",
@@ -7568,7 +7692,7 @@
       "publication_sources": {},
       "evidence_retrieved_at": "2026-11-29T07:15:44.887023+00:00",
       "verifiedCount": 31,
-      "candidateCount": 31,
+      "candidateCount": 32,
       "papers": [
         {
           "key": "cvpr/2026/5a33f8fe4d6f73302a2dfcf7",
@@ -7681,6 +7805,34 @@
           "rating_mean": null,
           "rating_count": 0,
           "first_seen": "2026-11-18T03:05:07.745498+00:00"
+        },
+        {
+          "key": "cvpr/2026/4409c34552fcca73acc1515e",
+          "id": "4409c34552fcca73acc1515e",
+          "title": "VideoCanvas: Unified Video Completion from Arbitrary Spatiotemporal Patches via In-Context Conditioning",
+          "venue": "cvpr",
+          "venueLabel": "CVPR",
+          "year": 2026,
+          "status": "Findings",
+          "authors": [
+            "Minghong Cai",
+            "Qiulin Wang",
+            "Zongli Ye",
+            "Wenze Liu",
+            "Quande Liu",
+            "Weicai Ye",
+            "Xintao Wang",
+            "Pengfei Wan",
+            "Kun Gai",
+            "Xiangyu Yue"
+          ],
+          "identity": "candidate",
+          "evidence_url": "",
+          "paper_url": "https://openaccess.thecvf.com/content/CVPR2026F/html/Cai_VideoCanvas_Unified_Video_Completion_from_Arbitrary_Spatiotemporal_Patches_via_In-Context_CVPRF_2026_paper.html",
+          "pdf_url": "https://openaccess.thecvf.com/content/CVPR2026F/papers/Cai_VideoCanvas_Unified_Video_Completion_from_Arbitrary_Spatiotemporal_Patches_via_In-Context_CVPRF_2026_paper.pdf",
+          "rating_mean": null,
+          "rating_count": 0,
+          "first_seen": "2026-11-29T12:18:20.109196+00:00"
         },
         {
           "key": "cvpr/2026/5fe0f3c3c1414be4316d8475",
@@ -9287,8 +9439,8 @@
           "venue": "cvpr",
           "year": 2026,
           "status": "available",
-          "papers": 4068,
-          "publicAuthorPapers": 4068
+          "papers": 5009,
+          "publicAuthorPapers": 5009
         },
         {
           "venue": "cvpr",
@@ -9420,8 +9572,8 @@
           "venue": "iccv",
           "year": 2025,
           "status": "available",
-          "papers": 2702,
-          "publicAuthorPapers": 2701
+          "papers": 2733,
+          "publicAuthorPapers": 2732
         },
         {
           "venue": "eccv",
@@ -10142,8 +10294,8 @@
           "venue": "cvpr",
           "year": 2026,
           "status": "available",
-          "papers": 4068,
-          "publicAuthorPapers": 4068
+          "papers": 5009,
+          "publicAuthorPapers": 5009
         },
         {
           "venue": "cvpr",
@@ -10275,8 +10427,8 @@
           "venue": "iccv",
           "year": 2025,
           "status": "available",
-          "papers": 2702,
-          "publicAuthorPapers": 2701
+          "papers": 2733,
+          "publicAuthorPapers": 2732
         },
         {
           "venue": "eccv",
@@ -12463,8 +12615,8 @@
           "venue": "cvpr",
           "year": 2026,
           "status": "available",
-          "papers": 4068,
-          "publicAuthorPapers": 4068
+          "papers": 5009,
+          "publicAuthorPapers": 5009
         },
         {
           "venue": "cvpr",
@@ -12596,8 +12748,8 @@
           "venue": "iccv",
           "year": 2025,
           "status": "available",
-          "papers": 2702,
-          "publicAuthorPapers": 2701
+          "papers": 2733,
+          "publicAuthorPapers": 2732
         },
         {
           "venue": "eccv",
@@ -12983,7 +13135,7 @@
         "https://owen718.github.io/pubs/": "tian-ye"
       },
       "evidence_retrieved_at": "2026-11-24T11:37:50.654296+00:00",
-      "verifiedCount": 40,
+      "verifiedCount": 41,
       "candidateCount": 93,
       "papers": [
         {
@@ -13247,6 +13399,30 @@
           "rating_mean": null,
           "rating_count": 0,
           "first_seen": "2026-11-24T11:41:30.588312+00:00"
+        },
+        {
+          "key": "cvpr/2026/f91e54cada84f0b0c535f1cb",
+          "id": "f91e54cada84f0b0c535f1cb",
+          "title": "Intelligent Photo Retouching with Language Model-Based Artist Agents",
+          "venue": "cvpr",
+          "venueLabel": "CVPR",
+          "year": 2026,
+          "status": "Findings",
+          "authors": [
+            "Haoyu Chen",
+            "Keda Tao",
+            "YiZao Wang",
+            "Xinlei Wang",
+            "Lei Zhu",
+            "Jinjin Gu"
+          ],
+          "identity": "verified",
+          "evidence_url": "https://sites.google.com/site/indexlzhu/publication-list",
+          "paper_url": "https://openaccess.thecvf.com/content/CVPR2026F/html/Chen_Intelligent_Photo_Retouching_with_Language_Model-Based_Artist_Agents_CVPRF_2026_paper.html",
+          "pdf_url": "https://openaccess.thecvf.com/content/CVPR2026F/papers/Chen_Intelligent_Photo_Retouching_with_Language_Model-Based_Artist_Agents_CVPRF_2026_paper.pdf",
+          "rating_mean": null,
+          "rating_count": 0,
+          "first_seen": "2026-11-29T12:18:20.109196+00:00"
         },
         {
           "key": "cvpr/2026/1977892be9e1ff3f80f09c8c",
@@ -16305,8 +16481,8 @@
           "venue": "cvpr",
           "year": 2026,
           "status": "available",
-          "papers": 4068,
-          "publicAuthorPapers": 4068
+          "papers": 5009,
+          "publicAuthorPapers": 5009
         },
         {
           "venue": "cvpr",
@@ -16438,8 +16614,8 @@
           "venue": "iccv",
           "year": 2025,
           "status": "available",
-          "papers": 2702,
-          "publicAuthorPapers": 2701
+          "papers": 2733,
+          "publicAuthorPapers": 2732
         },
         {
           "venue": "eccv",
@@ -16908,8 +17084,8 @@
           "venue": "cvpr",
           "year": 2026,
           "status": "available",
-          "papers": 4068,
-          "publicAuthorPapers": 4068
+          "papers": 5009,
+          "publicAuthorPapers": 5009
         },
         {
           "venue": "cvpr",
@@ -17041,8 +17217,8 @@
           "venue": "iccv",
           "year": 2025,
           "status": "available",
-          "papers": 2702,
-          "publicAuthorPapers": 2701
+          "papers": 2733,
+          "publicAuthorPapers": 2732
         },
         {
           "venue": "eccv",
@@ -17426,7 +17602,7 @@
       "publication_sources": {},
       "evidence_retrieved_at": "2026-11-28",
       "verifiedCount": 4,
-      "candidateCount": 66,
+      "candidateCount": 67,
       "papers": [
         {
           "key": "pr/2027/87e40e3539688ca232c8c1e5",
@@ -17646,6 +17822,29 @@
           "rating_mean": null,
           "rating_count": 0,
           "first_seen": "2026-11-28T06:37:31.282827+00:00"
+        },
+        {
+          "key": "cvpr/2026/e935562f5669aff6775eaad9",
+          "id": "e935562f5669aff6775eaad9",
+          "title": "Uncertainty-Aware Cross-Modal Opinion Interaction: A General Frameworkfor Visible-Infrared Vehicle and Person Re-Identification",
+          "venue": "cvpr",
+          "venueLabel": "CVPR",
+          "year": 2026,
+          "status": "Findings",
+          "authors": [
+            "Shihao Shan",
+            "Hongying Liu",
+            "Fanhua Shang",
+            "Qian Wang",
+            "Yang Song"
+          ],
+          "identity": "candidate",
+          "evidence_url": "",
+          "paper_url": "https://openaccess.thecvf.com/content/CVPR2026F/html/Shan_Uncertainty-Aware_Cross-Modal_Opinion_Interaction_A_General_Frameworkfor_Visible-Infrared_Vehicle_and_CVPRF_2026_paper.html",
+          "pdf_url": "https://openaccess.thecvf.com/content/CVPR2026F/papers/Shan_Uncertainty-Aware_Cross-Modal_Opinion_Interaction_A_General_Frameworkfor_Visible-Infrared_Vehicle_and_CVPRF_2026_paper.pdf",
+          "rating_mean": null,
+          "rating_count": 0,
+          "first_seen": "2026-11-29T12:18:20.109196+00:00"
         },
         {
           "key": "eccv/2026/6bf568ec0124d4b7132edf68",
@@ -19200,8 +19399,8 @@
           "venue": "cvpr",
           "year": 2026,
           "status": "available",
-          "papers": 4068,
-          "publicAuthorPapers": 4068
+          "papers": 5009,
+          "publicAuthorPapers": 5009
         },
         {
           "venue": "cvpr",
@@ -19333,8 +19532,8 @@
           "venue": "iccv",
           "year": 2025,
           "status": "available",
-          "papers": 2702,
-          "publicAuthorPapers": 2701
+          "papers": 2733,
+          "publicAuthorPapers": 2732
         },
         {
           "venue": "eccv",
@@ -19720,7 +19919,7 @@
       "publication_sources": {},
       "evidence_retrieved_at": "2026-11-29T05:54:11.531019+00:00",
       "verifiedCount": 71,
-      "candidateCount": 205,
+      "candidateCount": 206,
       "papers": [
         {
           "key": "pr/2027/53342cdc15d6985353a15f45",
@@ -20321,6 +20520,31 @@
           "rating_mean": null,
           "rating_count": 0,
           "first_seen": "2026-11-29T05:53:24.825916+00:00"
+        },
+        {
+          "key": "cvpr/2026/418da86d352fd7408db0fc29",
+          "id": "418da86d352fd7408db0fc29",
+          "title": "Euclid's Gift: Enhancing Spatial Perception and Reasoning in Vision-Language Models via Geometric Surrogate Tasks",
+          "venue": "cvpr",
+          "venueLabel": "CVPR",
+          "year": 2026,
+          "status": "Findings",
+          "authors": [
+            "Shijie Lian",
+            "Changti Wu",
+            "Laurence Tianruo Yang",
+            "Hang Yuan",
+            "Bin Yu",
+            "Lei Zhang",
+            "Kai Chen"
+          ],
+          "identity": "candidate",
+          "evidence_url": "",
+          "paper_url": "https://openaccess.thecvf.com/content/CVPR2026F/html/Lian_Euclids_Gift_Enhancing_Spatial_Perception_and_Reasoning_in_Vision-Language_Models_CVPRF_2026_paper.html",
+          "pdf_url": "https://openaccess.thecvf.com/content/CVPR2026F/papers/Lian_Euclids_Gift_Enhancing_Spatial_Perception_and_Reasoning_in_Vision-Language_Models_CVPRF_2026_paper.pdf",
+          "rating_mean": null,
+          "rating_count": 0,
+          "first_seen": "2026-11-29T12:18:20.109196+00:00"
         },
         {
           "key": "cvpr/2026/d26748209a913c6a937db2c7",
@@ -26755,8 +26979,8 @@
           "venue": "cvpr",
           "year": 2026,
           "status": "available",
-          "papers": 4068,
-          "publicAuthorPapers": 4068
+          "papers": 5009,
+          "publicAuthorPapers": 5009
         },
         {
           "venue": "cvpr",
@@ -26888,8 +27112,8 @@
           "venue": "iccv",
           "year": 2025,
           "status": "available",
-          "papers": 2702,
-          "publicAuthorPapers": 2701
+          "papers": 2733,
+          "publicAuthorPapers": 2732
         },
         {
           "venue": "eccv",
@@ -31659,8 +31883,8 @@
           "venue": "cvpr",
           "year": 2026,
           "status": "available",
-          "papers": 4068,
-          "publicAuthorPapers": 4068
+          "papers": 5009,
+          "publicAuthorPapers": 5009
         },
         {
           "venue": "cvpr",
@@ -31792,8 +32016,8 @@
           "venue": "iccv",
           "year": 2025,
           "status": "available",
-          "papers": 2702,
-          "publicAuthorPapers": 2701
+          "papers": 2733,
+          "publicAuthorPapers": 2732
         },
         {
           "venue": "eccv",
@@ -32177,7 +32401,7 @@
       "identity_verified_at": "2026-11-29",
       "publication_sources": {},
       "evidence_retrieved_at": "2026-11-29T06:08:17.535461+00:00",
-      "verifiedCount": 47,
+      "verifiedCount": 48,
       "candidateCount": 70,
       "papers": [
         {
@@ -32354,6 +32578,27 @@
           "rating_mean": null,
           "rating_count": 0,
           "first_seen": "2026-11-29T06:08:18.283107+00:00"
+        },
+        {
+          "key": "cvpr/2026/ff2332ad46f3e616e7017ef8",
+          "id": "ff2332ad46f3e616e7017ef8",
+          "title": "DenoiseGS: Gaussian Reconstruction Model for Burst Denoising",
+          "venue": "cvpr",
+          "venueLabel": "CVPR",
+          "year": 2026,
+          "status": "Findings",
+          "authors": [
+            "Yongsen Cheng",
+            "Yuanhao Cai",
+            "Yulun Zhang"
+          ],
+          "identity": "verified",
+          "evidence_url": "https://yulunzhang.com/publications/#cheng2025denoisegs",
+          "paper_url": "https://openaccess.thecvf.com/content/CVPR2026F/html/Cheng_DenoiseGS_Gaussian_Reconstruction_Model_for_Burst_Denoising_CVPRF_2026_paper.html",
+          "pdf_url": "https://openaccess.thecvf.com/content/CVPR2026F/papers/Cheng_DenoiseGS_Gaussian_Reconstruction_Model_for_Burst_Denoising_CVPRF_2026_paper.pdf",
+          "rating_mean": null,
+          "rating_count": 0,
+          "first_seen": "2026-11-29T12:18:20.109196+00:00"
         },
         {
           "key": "eccv/2026/dfb8c659a92c15ad15cdadee",
@@ -35792,8 +36037,8 @@
           "venue": "cvpr",
           "year": 2026,
           "status": "available",
-          "papers": 4068,
-          "publicAuthorPapers": 4068
+          "papers": 5009,
+          "publicAuthorPapers": 5009
         },
         {
           "venue": "cvpr",
@@ -35925,8 +36170,8 @@
           "venue": "iccv",
           "year": 2025,
           "status": "available",
-          "papers": 2702,
-          "publicAuthorPapers": 2701
+          "papers": 2733,
+          "publicAuthorPapers": 2732
         },
         {
           "venue": "eccv",
@@ -36489,8 +36734,8 @@
           "venue": "cvpr",
           "year": 2026,
           "status": "available",
-          "papers": 4068,
-          "publicAuthorPapers": 4068
+          "papers": 5009,
+          "publicAuthorPapers": 5009
         },
         {
           "venue": "cvpr",
@@ -36622,8 +36867,8 @@
           "venue": "iccv",
           "year": 2025,
           "status": "available",
-          "papers": 2702,
-          "publicAuthorPapers": 2701
+          "papers": 2733,
+          "publicAuthorPapers": 2732
         },
         {
           "venue": "eccv",
@@ -37008,7 +37253,7 @@
       "publication_sources": {},
       "evidence_retrieved_at": "2026-11-29T06:28:24.766734+00:00",
       "verifiedCount": 59,
-      "candidateCount": 36,
+      "candidateCount": 37,
       "papers": [
         {
           "key": "aaai/2026/271dd40764977dcb141a85d9",
@@ -37276,6 +37521,29 @@
           "rating_mean": null,
           "rating_count": 0,
           "first_seen": "2026-11-29T06:25:55.647941+00:00"
+        },
+        {
+          "key": "cvpr/2026/6b5092d8f5cce26aeba0912a",
+          "id": "6b5092d8f5cce26aeba0912a",
+          "title": "Learning to Wander: Improving the Global Image Geolocation Ability of LMMs via Actionable Reasoning",
+          "venue": "cvpr",
+          "venueLabel": "CVPR",
+          "year": 2026,
+          "status": "Findings",
+          "authors": [
+            "Yushuo Zheng",
+            "Huiyu Duan",
+            "Zicheng Zhang",
+            "Xiaohong Liu",
+            "Xiongkuo Min"
+          ],
+          "identity": "candidate",
+          "evidence_url": "",
+          "paper_url": "https://openaccess.thecvf.com/content/CVPR2026F/html/Zheng_Learning_to_Wander_Improving_the_Global_Image_Geolocation_Ability_of_CVPRF_2026_paper.html",
+          "pdf_url": "https://openaccess.thecvf.com/content/CVPR2026F/papers/Zheng_Learning_to_Wander_Improving_the_Global_Image_Geolocation_Ability_of_CVPRF_2026_paper.pdf",
+          "rating_mean": null,
+          "rating_count": 0,
+          "first_seen": "2026-11-29T12:18:20.109196+00:00"
         },
         {
           "key": "cvpr/2026/987b92df69661310a2b9c236",
@@ -39880,8 +40148,8 @@
           "venue": "cvpr",
           "year": 2026,
           "status": "available",
-          "papers": 4068,
-          "publicAuthorPapers": 4068
+          "papers": 5009,
+          "publicAuthorPapers": 5009
         },
         {
           "venue": "cvpr",
@@ -40013,8 +40281,8 @@
           "venue": "iccv",
           "year": 2025,
           "status": "available",
-          "papers": 2702,
-          "publicAuthorPapers": 2701
+          "papers": 2733,
+          "publicAuthorPapers": 2732
         },
         {
           "venue": "eccv",
@@ -40627,8 +40895,8 @@
           "venue": "cvpr",
           "year": 2026,
           "status": "available",
-          "papers": 4068,
-          "publicAuthorPapers": 4068
+          "papers": 5009,
+          "publicAuthorPapers": 5009
         },
         {
           "venue": "cvpr",
@@ -40760,8 +41028,8 @@
           "venue": "iccv",
           "year": 2025,
           "status": "available",
-          "papers": 2702,
-          "publicAuthorPapers": 2701
+          "papers": 2733,
+          "publicAuthorPapers": 2732
         },
         {
           "venue": "eccv",
@@ -41627,8 +41895,8 @@
           "venue": "cvpr",
           "year": 2026,
           "status": "available",
-          "papers": 4068,
-          "publicAuthorPapers": 4068
+          "papers": 5009,
+          "publicAuthorPapers": 5009
         },
         {
           "venue": "cvpr",
@@ -41760,8 +42028,8 @@
           "venue": "iccv",
           "year": 2025,
           "status": "available",
-          "papers": 2702,
-          "publicAuthorPapers": 2701
+          "papers": 2733,
+          "publicAuthorPapers": 2732
         },
         {
           "venue": "eccv",
@@ -42145,7 +42413,7 @@
       "publication_sources": {},
       "evidence_retrieved_at": "2026-11-29T06:28:24.766734+00:00",
       "verifiedCount": 63,
-      "candidateCount": 51,
+      "candidateCount": 52,
       "papers": [
         {
           "key": "pr/2027/f7b2e6754b5432c72aecbda3",
@@ -42427,6 +42695,34 @@
           "rating_mean": null,
           "rating_count": 0,
           "first_seen": "2026-11-29T06:25:55.647941+00:00"
+        },
+        {
+          "key": "cvpr/2026/5aabc91958b0f993863c8668",
+          "id": "5aabc91958b0f993863c8668",
+          "title": "LoViC: Efficient Long Video Generation with Context Compression",
+          "venue": "cvpr",
+          "venueLabel": "CVPR",
+          "year": 2026,
+          "status": "Findings",
+          "authors": [
+            "Jiaxiu Jiang",
+            "Wenbo Li",
+            "Jingjing Ren",
+            "Yuping Qiu",
+            "Renjing Pei",
+            "Fenglong Song",
+            "Yong Guo",
+            "Xiaogang Xu",
+            "Han Wu",
+            "Wangmeng Zuo"
+          ],
+          "identity": "candidate",
+          "evidence_url": "",
+          "paper_url": "https://openaccess.thecvf.com/content/CVPR2026F/html/Jiang_LoViC_Efficient_Long_Video_Generation_with_Context_Compression_CVPRF_2026_paper.html",
+          "pdf_url": "https://openaccess.thecvf.com/content/CVPR2026F/papers/Jiang_LoViC_Efficient_Long_Video_Generation_with_Context_Compression_CVPRF_2026_paper.pdf",
+          "rating_mean": null,
+          "rating_count": 0,
+          "first_seen": "2026-11-29T12:18:20.109196+00:00"
         },
         {
           "key": "cvpr/2026/659d8d5d7fc97b0bb19c2ede",
@@ -45039,8 +45335,8 @@
           "venue": "cvpr",
           "year": 2026,
           "status": "available",
-          "papers": 4068,
-          "publicAuthorPapers": 4068
+          "papers": 5009,
+          "publicAuthorPapers": 5009
         },
         {
           "venue": "cvpr",
@@ -45172,8 +45468,8 @@
           "venue": "iccv",
           "year": 2025,
           "status": "available",
-          "papers": 2702,
-          "publicAuthorPapers": 2701
+          "papers": 2733,
+          "publicAuthorPapers": 2732
         },
         {
           "venue": "eccv",
@@ -45556,7 +45852,7 @@
       "publication_sources": {},
       "evidence_retrieved_at": "2026-11-29T06:28:24.766734+00:00",
       "verifiedCount": 85,
-      "candidateCount": 40,
+      "candidateCount": 41,
       "papers": [
         {
           "key": "pr/2027/78e7867c7099a9fde5f6c067",
@@ -45674,6 +45970,26 @@
           "rating_mean": null,
           "rating_count": 0,
           "first_seen": "2026-11-29T06:25:55.647941+00:00"
+        },
+        {
+          "key": "cvpr/2026/ede6ff494b5d62c856f064a6",
+          "id": "ede6ff494b5d62c856f064a6",
+          "title": "Gazemo: Mimicking Human Saccades via Foveal-Peripheral Feature Modeling for Lightweight Semantic Segmentation",
+          "venue": "cvpr",
+          "venueLabel": "CVPR",
+          "year": 2026,
+          "status": "Findings",
+          "authors": [
+            "Mian Muhammad Naeem Abid",
+            "Radu Timofte"
+          ],
+          "identity": "candidate",
+          "evidence_url": "",
+          "paper_url": "https://openaccess.thecvf.com/content/CVPR2026F/html/Abid_Gazemo_Mimicking_Human_Saccades_via_Foveal-Peripheral_Feature_Modeling_for_Lightweight_CVPRF_2026_paper.html",
+          "pdf_url": "https://openaccess.thecvf.com/content/CVPR2026F/papers/Abid_Gazemo_Mimicking_Human_Saccades_via_Foveal-Peripheral_Feature_Modeling_for_Lightweight_CVPRF_2026_paper.pdf",
+          "rating_mean": null,
+          "rating_count": 0,
+          "first_seen": "2026-11-29T12:18:20.109196+00:00"
         },
         {
           "key": "cvpr/2026/01c54d60a2111f9c42ac6fba",
@@ -51888,8 +52204,8 @@
           "venue": "cvpr",
           "year": 2026,
           "status": "available",
-          "papers": 4068,
-          "publicAuthorPapers": 4068
+          "papers": 5009,
+          "publicAuthorPapers": 5009
         },
         {
           "venue": "cvpr",
@@ -52021,8 +52337,8 @@
           "venue": "iccv",
           "year": 2025,
           "status": "available",
-          "papers": 2702,
-          "publicAuthorPapers": 2701
+          "papers": 2733,
+          "publicAuthorPapers": 2732
         },
         {
           "venue": "eccv",
@@ -53674,8 +53990,8 @@
           "venue": "cvpr",
           "year": 2026,
           "status": "available",
-          "papers": 4068,
-          "publicAuthorPapers": 4068
+          "papers": 5009,
+          "publicAuthorPapers": 5009
         },
         {
           "venue": "cvpr",
@@ -53807,8 +54123,8 @@
           "venue": "iccv",
           "year": 2025,
           "status": "available",
-          "papers": 2702,
-          "publicAuthorPapers": 2701
+          "papers": 2733,
+          "publicAuthorPapers": 2732
         },
         {
           "venue": "eccv",
@@ -54193,7 +54509,7 @@
       "publication_sources": {},
       "evidence_retrieved_at": "2026-11-29T06:41:32.888615+00:00",
       "verifiedCount": 84,
-      "candidateCount": 36,
+      "candidateCount": 37,
       "papers": [
         {
           "key": "pr/2027/646e8307fecc019b19ebf248",
@@ -54515,6 +54831,29 @@
           "rating_mean": null,
           "rating_count": 0,
           "first_seen": "2026-11-29T06:41:38.312096+00:00"
+        },
+        {
+          "key": "cvpr/2026/031447dffaa3ea52149a4aa6",
+          "id": "031447dffaa3ea52149a4aa6",
+          "title": "TalkVerse: Democratizing Minute-Long Audio-Driven Video Generation",
+          "venue": "cvpr",
+          "venueLabel": "CVPR",
+          "year": 2026,
+          "status": "Findings",
+          "authors": [
+            "Zhenzhi Wang",
+            "Jian Wang",
+            "Ke Ma",
+            "Dahua Lin",
+            "Bing Zhou"
+          ],
+          "identity": "candidate",
+          "evidence_url": "",
+          "paper_url": "https://openaccess.thecvf.com/content/CVPR2026F/html/Wang_TalkVerse_Democratizing_Minute-Long_Audio-Driven_Video_Generation_CVPRF_2026_paper.html",
+          "pdf_url": "https://openaccess.thecvf.com/content/CVPR2026F/papers/Wang_TalkVerse_Democratizing_Minute-Long_Audio-Driven_Video_Generation_CVPRF_2026_paper.pdf",
+          "rating_mean": null,
+          "rating_count": 0,
+          "first_seen": "2026-11-29T12:18:20.109196+00:00"
         },
         {
           "key": "cvpr/2026/12a8555d2067e20139ec4189",
@@ -57636,8 +57975,8 @@
           "venue": "cvpr",
           "year": 2026,
           "status": "available",
-          "papers": 4068,
-          "publicAuthorPapers": 4068
+          "papers": 5009,
+          "publicAuthorPapers": 5009
         },
         {
           "venue": "cvpr",
@@ -57769,8 +58108,8 @@
           "venue": "iccv",
           "year": 2025,
           "status": "available",
-          "papers": 2702,
-          "publicAuthorPapers": 2701
+          "papers": 2733,
+          "publicAuthorPapers": 2732
         },
         {
           "venue": "eccv",
@@ -60604,8 +60943,8 @@
           "venue": "cvpr",
           "year": 2026,
           "status": "available",
-          "papers": 4068,
-          "publicAuthorPapers": 4068
+          "papers": 5009,
+          "publicAuthorPapers": 5009
         },
         {
           "venue": "cvpr",
@@ -60737,8 +61076,8 @@
           "venue": "iccv",
           "year": 2025,
           "status": "available",
-          "papers": 2702,
-          "publicAuthorPapers": 2701
+          "papers": 2733,
+          "publicAuthorPapers": 2732
         },
         {
           "venue": "eccv",
@@ -61574,8 +61913,8 @@
           "venue": "cvpr",
           "year": 2026,
           "status": "available",
-          "papers": 4068,
-          "publicAuthorPapers": 4068
+          "papers": 5009,
+          "publicAuthorPapers": 5009
         },
         {
           "venue": "cvpr",
@@ -61707,8 +62046,8 @@
           "venue": "iccv",
           "year": 2025,
           "status": "available",
-          "papers": 2702,
-          "publicAuthorPapers": 2701
+          "papers": 2733,
+          "publicAuthorPapers": 2732
         },
         {
           "venue": "eccv",
