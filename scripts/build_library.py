@@ -18,6 +18,7 @@ import unicodedata
 from contextlib import contextmanager
 from fractions import Fraction
 from pathlib import Path
+from urllib.parse import quote
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
@@ -192,6 +193,16 @@ def snapshot(venue, year, assets):
     arxiv_sources = arxiv_source_links(papers)
     if arxiv_sources:
         revision_inputs["arxiv_sources"] = arxiv_sources
+    related_workshops = {}
+    for paper in papers:
+        link = links.get(paper["id"], {}).get("related_workshop")
+        if link and link["title"] == paper["title"] and link["original_url"] == paper["paper_url"]:
+            related_workshops[paper["id"]] = {
+                "url": link["url"] + "#:~:text=" + quote(link["title"], safe=""),
+                "label": link["label"],
+            }
+    if related_workshops:
+        revision_inputs["related_workshops"] = related_workshops
     revision = hashlib.sha256(json.dumps(revision_inputs, sort_keys=True).encode()).hexdigest()
     assets.mkdir(parents=True)
     db = sqlite3.connect(assets / "_search.sqlite3")
@@ -234,6 +245,8 @@ def snapshot(venue, year, assets):
             detail["review_forum_id"] = review_forums[paper["id"]]
         if arxiv_url := paper.get("arxiv_url") or arxiv_sources.get(paper["id"]):
             detail["arxiv_url"] = arxiv_url
+        if workshop := related_workshops.get(paper["id"]):
+            detail["related_workshop"] = workshop
         if paper.get("title_aliases"):
             detail["title_aliases"] = paper["title_aliases"]
         reading_abstract = paper["abstract"] or paper.get("preprint_abstract", "")

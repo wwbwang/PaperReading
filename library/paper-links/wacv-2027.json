@@ -579,6 +579,16 @@
     "arxiv_title": "MOSAIC: Towards a Universal Latent Space for Computational Pathology Foundation Models",
     "arxiv_author_roster_hash": "f024c96d5cdc8cfb5d1a6a0fda7214ae92132dd026f7177d3e2455d661f6c6a8"
   },
+  "4984f48594ff7cf2b0e4e5e1": {
+    "related_workshop": {
+      "title": "Sparse Groundings: A Benchmark for Auditing Visual Representation Claims",
+      "original_url": "https://wacv.thecvf.com/virtual/2027/poster/2297",
+      "url": "https://mechinterpworkshop.com/posters/virtual/",
+      "label": "ICML 2026 Mechanistic Interpretability 工作坊海报",
+      "authors": ["Felipe Parodi", "Melanie Segado"],
+      "verified_at": "2026-11-29"
+    }
+  },
   "49dd52d794e406cf0d9492a5": {
     "arxiv_url": "https://arxiv.org/abs/2607.09164v2",
     "arxiv_title": "What Pixels Are Enough? SEAMS: Sufficiency Saliency via MSE-Preservation Soft-Masks",

@@ -65,6 +65,7 @@ export function DetailBody({ paper, metadata, detail }) {
       {detail.program_url && <a href={detail.program_url} target="_blank" rel="noopener noreferrer">官方日程 ↗</a>}
       {detail.challenge_report_url && <a href={detail.challenge_report_url} target="_blank" rel="noopener noreferrer">官方挑战报告 ↗</a>}
       {detail.arxiv_url && <a href={detail.arxiv_url} target="_blank" rel="noopener noreferrer">arXiv ↗</a>}
+      {detail.related_workshop && <a href={detail.related_workshop.url} target="_blank" rel="noopener noreferrer">{detail.related_workshop.label} ↗</a>}
       <span className="iclr-muted">{paper.id}</span>
     </div>
     {detail.program_type && <p className="iclr-paper-authors"><strong>收录类别</strong> <span>{detail.program_type}</span></p>}
