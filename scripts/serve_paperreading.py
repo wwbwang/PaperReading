@@ -342,14 +342,22 @@ class DashboardHandler(SimpleHTTPRequestHandler):
                 # Fetch the scoped fields only for an explicitly expanded parent.
                 fields = ", " + ", ".join(columns) if parent else ""
                 required_terms = extra_terms if parent else terms
+                author_only = author_terms and not (query or parent or required_terms or excluded_terms)
                 condition = "instr(search, ?) > 0" if query else "search IS NOT NULL"
+                if author_only:
+                    # Use the covering paper ID index without reading titles and abstracts.
+                    condition = "id IS NOT NULL"
                 sql = f"SELECT id{fields} FROM papers WHERE {condition}" + (" AND " + match_term) * len(required_terms)
                 arguments = ((query,) if query else ()) + tuple(term for term in required_terms for _ in columns)
                 if excluded_terms:
                     sql += " AND NOT (" + " AND ".join([match_term] * len(excluded_terms)) + ")"
                     arguments += tuple(term for term in excluded_terms for _ in columns)
                 if author_terms:
-                    sql += " AND EXISTS (SELECT 1 FROM authors WHERE authors.paper_id = papers.id" + " AND instr(authors.search, ?) > 0" * len(author_terms) + ")"
+                    matches_author = " AND ".join("instr(authors.search, ?) > 0" for _ in author_terms)
+                    if author_only:
+                        sql += f" AND id IN (SELECT paper_id FROM authors WHERE {matches_author}) ORDER BY papers.rowid"
+                    else:
+                        sql += f" AND EXISTS (SELECT 1 FROM authors WHERE authors.paper_id = papers.id AND {matches_author})"
                     arguments += tuple(author_terms)
                 ids, matches = [], {}
                 if not ((keyword_query and not terms) or (author_query and not author_terms)):
