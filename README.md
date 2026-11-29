@@ -314,6 +314,8 @@ Pattern Recognition 2026 从智利安第斯大学机构库补入 1 篇摘要，�
 
 Pattern Recognition 的已核实记录在论文详情和单篇阅读页提供独立的 arXiv 入口。候选先由 OpenAlex 的出版 DOI 和题名关联，再用固定的 arXiv 元数据核对版本。arXiv 未登记出版 DOI 时要求题名与完整作者名单均匹配。出版方的开放 PDF 另按 Crossref 登记的文章编号核对。逐篇链接记录在 `library/paper-links/pr-*.json`，原始 OpenAlex 响应位于 `library/raw/pr-openalex/`。[arXiv 元数据版本 313](https://www.kaggle.com/datasets/Cornell-University/arxiv/versions/313)
 
+TPAMI、IJCV、TIP、TMM、TCSVT 和 TCI 的 2025–2026 年论文已补入 2,247 个 arXiv 阅读入口。运行 `python -m scripts.sync_journal_arxiv_links --venues tpami ijcv tip tmm tcsvt tci --years 2025 2026` 可复查。先按正式出版 DOI 从 OpenAlex 取候选，再以 arXiv 版本元数据核对。arXiv 未登记出版 DOI 时要求同题、完整作者匹配且发表信息无冲突。链接固定至已核实的版本，证据保存在 `library/paper-links/`。同步时给 `python scripts/sync_library.py --apply-local` 和 `python scripts/build_library.py` 传相同的会议或期刊及年份参数。论文正式作者仍采用出版记录。[OpenAlex 字段说明](https://help.openalex.org/data/works/attributes/) · [arXiv API](https://info.arxiv.org/help/api/user-manual.html)
+
 IJCV 的更正通知、客座社论和编者按，以及 TPAMI 的社论，依据出版方记录显示各自的类型。详情页会注明出版页面未列摘要的记录。用 `python scripts/verify_ijcv_notices.py` 可离线复核 IJCV 的原始页面、DOI 和条目类型。
 
 BMVC 2025 的 276 篇论文使用正式论文集逐篇公开的作者名单。按主会逐日日程核对了 245 篇海报和 31 篇口头报告，并按官网标注 Best Paper、Best Poster 和 Best Presentation。[正式论文集](https://bmvc2025.bmva.org/proceedings/conference-proceedings/) · [官方日程](https://bmvc2025.bmva.org/programme/programme/) · [官网获奖名单](https://bmvc2025.bmva.org/)

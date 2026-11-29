@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T09:35:06.813297+00:00",
+  "generated_at": "2026-11-29T10:02:03.456337+00:00",
   "venues": 24,
   "datasets": [
     {
@@ -3744,7 +3744,7 @@
       "abstract_enriched_count": 7,
       "status": "available",
       "message": "已缓存公开记录；字段覆盖见下方统计。",
-      "sha256": "9e955fa89481cef85bff84a61bbc4298b4e3f4cb3fbb75f358e8369eb6ee481e",
+      "sha256": "279c7f6b2c21eab4727daf4386f4ff97a924309b09344851635ba3b2c1ef6f62",
       "paper_count": 284,
       "abstract_count": 269,
       "author_count": 283,
@@ -4040,7 +4040,7 @@
       "preprint_abstract_count": 0,
       "external_abstract_count": 0,
       "manifest_path": "library/ijcv/2025/manifest.json",
-      "manifest_sha256": "e857d9b3532c4a882f0f97b1ae36c3e5b2ffb9e47d9049d60489eb29980f1e1e",
+      "manifest_sha256": "c31a526d28ab8afec502af5f606066565bc75f4694d2c1698963f3fee54b4e54",
       "raw_response_count": 287
     },
     {
@@ -4059,7 +4059,7 @@
       "abstract_enriched_count": 15,
       "status": "available",
       "message": "已缓存公开记录；字段覆盖见下方统计。",
-      "sha256": "d09a2fc4e706e508c5a193c58a5dffd9a01b096a182c89d0e02b88640a83136a",
+      "sha256": "3720d9101e8e9ccb6c0d48f1b64082bea4eab867cafaea52be440b3a25a8b02d",
       "paper_count": 500,
       "abstract_count": 494,
       "author_count": 499,
@@ -4571,7 +4571,7 @@
       "preprint_abstract_count": 0,
       "external_abstract_count": 0,
       "manifest_path": "library/ijcv/2026/manifest.json",
-      "manifest_sha256": "b3a2870b8f409be197a873384183f88b43f82ffaf2c6e89f6174082758006053",
+      "manifest_sha256": "adf2f225b389cbe32e5b4425edaa545ff73a50d16332242d24146142dd535fad",
       "raw_response_count": 504
     },
     {
@@ -5294,7 +5294,7 @@
       "abstract_enriched_count": 119,
       "status": "available",
       "message": "已缓存公开记录；字段覆盖见下方统计。",
-      "sha256": "39ce4ffb8337999f875230e8f8b7fc31a2094d52fca0a440e7469394a2e1cc88",
+      "sha256": "05729be3ee11c53fd9f2a47021b70972e31e0077476378597e86ff0ee13c48af",
       "paper_count": 128,
       "abstract_count": 128,
       "author_count": 128,
@@ -5304,7 +5304,7 @@
       "preprint_abstract_count": 0,
       "external_abstract_count": 0,
       "manifest_path": "library/tci/2025/manifest.json",
-      "manifest_sha256": "36dcd82bac76043c45f1adf24f666fe4bf7257f46b0ced2c49712fcd10d85862",
+      "manifest_sha256": "08e8d94576aec9908e708b26593e157a24d4df6ccaf457682066fe0322c1a88b",
       "raw_response_count": 2
     },
     {
@@ -5323,7 +5323,7 @@
       "abstract_enriched_count": 122,
       "status": "available",
       "message": "已缓存公开记录；字段覆盖见下方统计。",
-      "sha256": "4dc075f5535ccfb2d99fec2778fe039b82d9635577a37732af9fa6dbe81ddb59",
+      "sha256": "68a12694dff569c0529f1856253a085b55fe3de636f74b7be1acb6bc492236e8",
       "paper_count": 146,
       "abstract_count": 146,
       "author_count": 146,
@@ -5333,7 +5333,7 @@
       "preprint_abstract_count": 0,
       "external_abstract_count": 0,
       "manifest_path": "library/tci/2026/manifest.json",
-      "manifest_sha256": "48d96c45b157bdf0243d9f03c4f9fbffccff6a0bf816e69c7fa4917f486641ba",
+      "manifest_sha256": "e85a7c33758fe1023d702d7eefab1198b599385c6f97aee2354b71fff88e197a",
       "raw_response_count": 2
     },
     {
@@ -5382,7 +5382,7 @@
       "abstract_enriched_count": 563,
       "status": "available",
       "message": "已缓存公开记录；字段覆盖见下方统计。",
-      "sha256": "158ce0c426f8db22d2b1a724b77c64f9ee8e756e06995b748a3da86409b52515",
+      "sha256": "46411562b0b84dc8ce913abc065416a164ea5f942bab00f24c185c3c7fde10e8",
       "paper_count": 936,
       "abstract_count": 935,
       "author_count": 936,
@@ -5392,7 +5392,7 @@
       "preprint_abstract_count": 0,
       "external_abstract_count": 0,
       "manifest_path": "library/tcsvt/2025/manifest.json",
-      "manifest_sha256": "7d56ab9d50ad2213ff1b3a79f289906c1264e7d00a5071f85b67474583e9b4a5",
+      "manifest_sha256": "88a2df207ba3386144e8fd0f768a33f58d4e8d172b6cdcee74dc3b0db1895767",
       "raw_response_count": 7
     },
     {
@@ -5411,7 +5411,7 @@
       "abstract_enriched_count": 1080,
       "status": "available",
       "message": "已缓存公开记录；字段覆盖见下方统计。",
-      "sha256": "0651234e262442bbd1fbb1567b5df44c7da6b43a4475ab546d355cd67f80e62d",
+      "sha256": "44a8b958133a27d01b5780d3cb908217f5f3ce9761970e4e81cbc0a0a396d45d",
       "paper_count": 1624,
       "abstract_count": 1623,
       "author_count": 1624,
@@ -5421,7 +5421,7 @@
       "preprint_abstract_count": 0,
       "external_abstract_count": 0,
       "manifest_path": "library/tcsvt/2026/manifest.json",
-      "manifest_sha256": "a79707f8771b2b15b4a527e8877019e46262446534f857888c008d78d4021966",
+      "manifest_sha256": "b187ff3d20d3a573080d9c444e4f59980c5c1bba434bef4160792a412ddf70f6",
       "raw_response_count": 9
     },
     {
@@ -5470,7 +5470,7 @@
       "abstract_enriched_count": 579,
       "status": "available",
       "message": "已缓存公开记录；字段覆盖见下方统计。",
-      "sha256": "11d27e7b6f355d8cd3caac0b9e1133f517e01da15d966fddd8b8e98ca6080758",
+      "sha256": "a2961f9faaf28d288c49d5f96173cd323cbde12ba83908024414142732c0d462",
       "paper_count": 622,
       "abstract_count": 622,
       "author_count": 622,
@@ -5478,8 +5478,9 @@
       "scored_count": 0,
       "abstract_supplement": "library/abstracts/tip-2025.jsonl",
       "preprint_abstract_count": 0,
+      "external_abstract_count": 0,
       "manifest_path": "library/tip/2025/manifest.json",
-      "manifest_sha256": "3ee8f62e7e974508140bdf0bf57e9eb672b062b2fd9e83966d9cd71a7d787278",
+      "manifest_sha256": "a7b38bdd93361e8ca7c07e7ff490b15df39dd0b13bfc8100a01c65297bd9ff5f",
       "raw_response_count": 5
     },
     {
@@ -5498,15 +5499,17 @@
       "abstract_enriched_count": 796,
       "status": "available",
       "message": "已缓存公开记录；字段覆盖见下方统计。",
-      "sha256": "f0dd010a14c30772afba54d930d586fb5bb68b6c05507c0909c7ee747962d414",
+      "sha256": "d0bc8cde81ae95afa711668c96d493f735104049d274deea89f68a38d06cb716",
       "paper_count": 834,
       "abstract_count": 834,
       "author_count": 834,
       "keyword_count": 0,
       "scored_count": 0,
       "abstract_supplement": "library/abstracts/tip-2026.jsonl",
+      "preprint_abstract_count": 0,
+      "external_abstract_count": 0,
       "manifest_path": "library/tip/2026/manifest.json",
-      "manifest_sha256": "e5fa68f23e1b0de7b5711d325ebb39f54e9534bc3986e782eeb2b01e4a4d67ce",
+      "manifest_sha256": "1141c3ee3653eb035c7a61fc1bf274742f6c43148aa0b7c6d893acfc97846867",
       "raw_response_count": 5
     },
     {
@@ -5555,7 +5558,7 @@
       "abstract_enriched_count": 536,
       "status": "available",
       "message": "已缓存公开记录；字段覆盖见下方统计。",
-      "sha256": "05d1a52cb724abd8542633cc8a05bb8062c26b5ef5121fa24e709925f50ab8a6",
+      "sha256": "8a292623fd7ee7d68ad5207d14cd34d7a3e78531c282dfc2260d200632fafcbb",
       "paper_count": 756,
       "abstract_count": 755,
       "author_count": 756,
@@ -5565,7 +5568,7 @@
       "preprint_abstract_count": 0,
       "external_abstract_count": 0,
       "manifest_path": "library/tmm/2025/manifest.json",
-      "manifest_sha256": "c1d647b62ae46b3539cde422f0cc84301955a4fe4e96f34beea5ce3ed3c38c12",
+      "manifest_sha256": "c83ed0a7ca25bb2e59f45f487f97f0c1d9001d6c2d28b20a435ca596d681e7a8",
       "raw_response_count": 5
     },
     {
@@ -5584,7 +5587,7 @@
       "abstract_enriched_count": 1331,
       "status": "available",
       "message": "已缓存公开记录；字段覆盖见下方统计。",
-      "sha256": "f3701743dd7251b39105f99f4e51c6b858b7cba2221086df010ab2265bd4d1b0",
+      "sha256": "22d40dc58fdd6d79cd530c071aa4e3c482462d6985d413582dd1af5234eb3367",
       "paper_count": 1564,
       "abstract_count": 1564,
       "author_count": 1564,
@@ -5594,7 +5597,7 @@
       "preprint_abstract_count": 0,
       "external_abstract_count": 0,
       "manifest_path": "library/tmm/2026/manifest.json",
-      "manifest_sha256": "32439328ecfa50a85a280c0c609276d4220521eabf210f8fa74cbec4fbc0afb0",
+      "manifest_sha256": "3e21ef1b65446ae42a64454fe6a265f33f20578d134770c83dff2853fa868b65",
       "raw_response_count": 9
     },
     {
@@ -5643,7 +5646,7 @@
       "abstract_enriched_count": 610,
       "status": "available",
       "message": "已缓存公开记录；字段覆盖见下方统计。",
-      "sha256": "b311f446e956dd4f0ebc769aa87b9b610a1d9cf768766f8fffd5b7cca5c8c491",
+      "sha256": "d8600de616b4891ec2b788c032ab136097282cda6790c492c6d90555227871d4",
       "paper_count": 821,
       "abstract_count": 817,
       "author_count": 821,
@@ -5653,7 +5656,7 @@
       "preprint_abstract_count": 0,
       "external_abstract_count": 0,
       "manifest_path": "library/tpami/2025/manifest.json",
-      "manifest_sha256": "16a5246970d6785c4fcdf7e15f588259752702b271f0474d9c7535904c70ae20",
+      "manifest_sha256": "134cfdf6eba557b49a9f9f62c9622b151a923b6824c38c64d77e3be4be8662bd",
       "raw_response_count": 6
     },
     {
@@ -5672,7 +5675,7 @@
       "abstract_enriched_count": 922,
       "status": "available",
       "message": "已缓存公开记录；字段覆盖见下方统计。",
-      "sha256": "3a99e89ebb880b39c9fb4bc17ce548462da42958e344b42bcf82eb141adc1eb9",
+      "sha256": "852b543ab1540f6ca09556059e5559aa5f07ed87ef38bf078290a585256774ec",
       "paper_count": 1256,
       "abstract_count": 1255,
       "author_count": 1256,
@@ -5682,7 +5685,7 @@
       "preprint_abstract_count": 0,
       "external_abstract_count": 0,
       "manifest_path": "library/tpami/2026/manifest.json",
-      "manifest_sha256": "9a6fb628adfa4cb534319593de4fb113a7e75ca7eba2920418a8a577d3a3716c",
+      "manifest_sha256": "410c15335a5561166a3590ed4a00936510b34989129c2e7b24cfe21519a12ef9",
       "raw_response_count": 7
     },
     {
