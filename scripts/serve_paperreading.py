@@ -22,7 +22,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 from scripts.daily_papers import refresh_daily_feed_periodically
 from scripts.openreview_tracks import paper_review_track
-from scripts.paper_links import publication_exclusions, valid_forum, verified_links
+from scripts.paper_links import publication_exclusions, valid_forum
 from scripts.review_text import REVIEW_VENUES, retrieve
 from scripts.review_coverage import live_coverage
 from scripts.paper_keywords import keyword_search_text
@@ -240,7 +240,8 @@ class DashboardHandler(SimpleHTTPRequestHandler):
                 index = Path(self.directory) / venue / year / "_reader.sqlite3"
                 with closing(sqlite3.connect(index.as_uri() + "?mode=ro", uri=True)) as database:
                     current_paper = database.execute("""
-                        SELECT json_extract(payload, '$.paper.program_type'), json_extract(payload, '$.paper.status')
+                        SELECT json_extract(payload, '$.paper.program_type'), json_extract(payload, '$.paper.status'),
+                               json_extract(payload, '$.detail.review_forum_id'), json_extract(payload, '$.detail.paper_url')
                         FROM papers WHERE id = ?
                     """, (paper_id,)).fetchone()
                 exists = current_paper is not None
@@ -252,15 +253,19 @@ class DashboardHandler(SimpleHTTPRequestHandler):
             self.send_error(404, "Unknown paper in this year")
             return
         forum_id = paper_id
-        if venue in REVIEW_VENUES and not valid_forum(paper_id):
-            forum_id = verified_links(venue, year).get(paper_id, {}).get("forum_id", paper_id)
+        if venue in REVIEW_VENUES:
+            track, status, published_forum, published_url = current_paper
+            if valid_forum(published_forum):
+                forum_id = published_forum
+            elif paper_id.isdigit() and (match := re.fullmatch(r"https://openreview\.net/forum\?id=([A-Za-z0-9_-]{10})",
+                                                             published_url or "")) and valid_forum(match[1]):
+                forum_id = match[1]
         if venue not in REVIEW_VENUES or (venue != "iclr" and not valid_forum(forum_id)):
             self.json_response({"status": "empty", "paper_id": paper_id, "reviews": [],
                                 "message": "该本地来源尚未提供公开审稿正文，请通过论文原始页面核实。"})
             return
         options = {}
         if (venue, year) == ("neurips", "2026"):
-            track, status = current_paper
             options["allow_neurips_archive"] = (
                 paper_review_track(venue, int(year), {"program_type": track, "status": status}) == "Conference"
             )

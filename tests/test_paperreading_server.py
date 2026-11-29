@@ -114,24 +114,37 @@ class ServerTests(unittest.TestCase):
             self.assertEqual(json.load(response)["status"], "empty")
 
     def test_review_route_uses_verified_forum_for_proceedings_record(self):
-        paper_id, forum_id = "0a7420ed5f888b5fe4396289", "YUoJWG0duI"
+        entries = {
+            "0a7420ed5f888b5fe4396289": ({"review_forum_id": "NewForum01"}, "NewForum01"),
+            "40123": ({"paper_url": "https://openreview.net/forum?id=cw7MYyDL33"}, "cw7MYyDL33"),
+            "LegacyId01": ({"review_forum_id": "NewForum02"}, "NewForum02"),
+            "40124": ({"paper_url": "https://example.org/forum?id=NewForum03"}, None),
+        }
         folder = self.directory / "data/neurips/2025" / self.revision
         folder.mkdir(parents=True, exist_ok=True)
         with closing(sqlite3.connect(folder / "_search.sqlite3")) as database, database:
             database.execute("CREATE TABLE papers (id TEXT PRIMARY KEY)")
-            database.execute("INSERT INTO papers VALUES (?)", (paper_id,))
+            database.executemany("INSERT INTO papers VALUES (?)", [(key,) for key in entries])
         reader = self.directory / "neurips/2025"
         reader.mkdir(parents=True, exist_ok=True)
         with closing(sqlite3.connect(reader / "_reader.sqlite3")) as database, database:
             database.execute("CREATE TABLE papers (id TEXT PRIMARY KEY, payload TEXT)")
-            database.execute("INSERT INTO papers VALUES (?, '{}')", (paper_id,))
-        url = self.base + "/api/reviews?" + urlencode({"conference": "neurips", "year": 2025,
-                                                      "revision": self.revision, "paper_id": paper_id})
-        result = {"status": "available", "paper_id": forum_id, "reviews": []}
-        with patch.object(module, "retrieve", return_value=(result, 200)) as fetch:
-            with self.client.open(url) as response:
-                self.assertEqual(json.load(response), {**result, "paper_id": paper_id, "forum_id": forum_id})
-        fetch.assert_called_once_with(2025, forum_id, venue="neurips", refresh=False, revalidate=True)
+            database.executemany("INSERT INTO papers VALUES (?, ?)", [
+                (key, json.dumps({"detail": detail})) for key, (detail, _) in entries.items()
+            ])
+        for paper_id, (_, forum_id) in entries.items():
+            url = self.base + "/api/reviews?" + urlencode({"conference": "neurips", "year": 2025,
+                                                          "revision": self.revision, "paper_id": paper_id})
+            result = {"status": "available", "paper_id": forum_id, "reviews": []}
+            with self.subTest(paper_id=paper_id), patch.object(module, "retrieve", return_value=(result, 200)) as fetch:
+                with self.client.open(url) as response:
+                    payload = json.load(response)
+                if forum_id:
+                    self.assertEqual(payload, {**result, "paper_id": paper_id, "forum_id": forum_id})
+                    fetch.assert_called_once_with(2025, forum_id, venue="neurips", refresh=False, revalidate=True)
+                else:
+                    self.assertEqual(payload["status"], "empty")
+                    fetch.assert_not_called()
 
     def test_keyword_partial_search_and_combined_filters(self):
         for year in [2026, 2027]:
