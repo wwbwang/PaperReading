@@ -231,6 +231,8 @@ python scripts/backup_papers.py restore .runtime/review-backups/paper-snapshots.
 
 恢复后的文件按原路径放进对应版本的仓库，即可用现有构建命令重建。公开审稿正文使用上面的独立备份。
 
+2026-11-29 在独立临时目录完成恢复演练，校验了 217 个论文快照与来源文件，以及 213 个审稿备份文件。审稿备份包含 7 个 SQLite 数据库和 98,714 条缓存记录，其中含已核对但无公开正文的记录。
+
 ## 抓取、更新与运行
 
 抓取和服务脚本使用 Python 3.10+ 标准库；网站构建使用已安装的 Data 仪表盘组件及 Node.js 24。首次构建单篇阅读器时会按 `tools/reader/package-lock.json` 安装依赖，也可先运行 `npm ci --prefix tools/reader`。以下命令在项目根目录执行。抓取器默认年份为 **2027**；网站构建默认同时生成 **2026 和 2027**。
@@ -391,6 +393,8 @@ ICIP 2025 的 28 场官方海报日程共 338 条展示记录，均可在「奖�
 ICIP 2026 的公开录取名单涵盖已完成终稿提交并移交 IEEE 版权的 649 篇常规及特别场次论文。整体录取数和总投稿数待核实。常规及特别场次标注 119 篇 Oral、515 篇 Poster、49 篇 Spotlight 和 18 篇 Top 3%。18 篇 Top 3% 同时标有 Spotlight，另有 15 篇的展示场次待核实。录取名单补入的 14 篇中，有 1 篇提供经同题及作者核对的预印本摘要。[名单发布公告](https://2026.ieeeicip.org/2026/06/08/accepted-regular-and-special-session-papers-announced-ieee-icip-2026/) · [官方逐日日程](https://2026.ieeeicip.org/ieee-icip-2026-daily-program/)
 
 ICIP 2026 的最佳学生论文和最佳产业论文各核实 1 篇，另有 2 篇最佳产业论文奖入围。按大会公告及作者或机构资料对应 IEEE 正式出版记录，标签可打开逐篇来源。参会机构 KDDI 报告约 650 篇获录取，首页沿用 649 篇公开录取名单口径，详情列出两者。总投稿数待核实。[大会获奖公告的公开转发](https://fr.linkedin.com/in/prashant-ghimire-8579b6188) · [产业奖获奖作者](https://sf219.github.io/) · [KDDI 参会报告](https://www.kddi-research.jp/topics/2026/091801.html) · [三菱电机作者公告](https://vincentcorlay1.wordpress.com/)
+
+ICIP 2026 详情另列正式论文集的 635 篇，本地 DOI 集合与 IEEE 在 Crossref 登记的会议论文集一致。公开录取名单中仍有 14 篇未关联该论文集的 DOI。[IEEE 论文集登记记录](https://api.crossref.org/works?filter=prefix%3A10.1109%2Ccontainer-title%3A2026+IEEE+International+Conference+on+Image+Processing+%28ICIP%29%2Ctype%3Aproceedings-article&rows=1000&select=DOI%2Ctitle)
 
 ICIP 2026 的 Show & Tell 最佳演示（4518）和两项入围（4513、4526）已按奖项赞助方公告与官方日程核对。4518 和 4513 补入演示记录，署名取官方日程中相互关联的同题报告。4526 沿用关联海报 4380 的书签。演示标签区分获奖和入围，两条新增演示单独统计。[官方日程](https://2026.ieeeicip.org/ieee-icip-2026-daily-program/) · [奖项赞助方公告](https://th.linkedin.com/company/merl)
 

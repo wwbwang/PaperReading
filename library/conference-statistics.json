@@ -521,7 +521,8 @@
     "accepted": null,
     "submitted": null,
     "acceptance_list_count": 649,
-    "scope": "公开名单涵盖已提交终稿并移交版权的 649 篇常规及特别场次论文。参会机构 KDDI 总合研究所报告当届约有 650 篇录取。精确录取总数及总投稿数待核实",
+    "proceedings_count": 635,
+    "scope": "公开名单以完成终稿提交及版权移交为准。已关联的出版 DOI 与 IEEE 在 Crossref 登记的会议论文集逐条一致。参会机构 KDDI 总合研究所报告当届约有 650 篇录取，精确录取总数待核实",
     "verified_at": "2026-11-29",
     "sources": [
       {
