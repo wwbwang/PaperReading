@@ -834,5 +834,25 @@
       "url": "https://www.ee.nthu.edu.tw/cwlin/pub.htm",
       "verified_at": "2026-12-01"
     }
+  },
+  "6G8H4k0EUn": {
+    "related_source": {
+      "title": "GARF-IR: Guided Adaptive Residual-Frequency Calibration for All-in-One Image Restoration",
+      "original_url": "https://openreview.net/forum?id=6G8H4k0EUn",
+      "url": "https://www.linkedin.com/posts/muhammad-ali-iqbal-phd-b32a55121_accv2026-computervision-artificialintelligence-activity-7508910956970668032-eKNC",
+      "label": "作者研究介绍",
+      "evidence_url": "https://accv2026.org/conference-program/#:~:text=P3%2D58",
+      "verified_at": "2026-12-01"
+    }
+  },
+  "rabQNHDjzr": {
+    "related_source": {
+      "title": "Motion-Aware Temporal Alignment for Event-Based Deblurring",
+      "original_url": "https://openreview.net/forum?id=rabQNHDjzr",
+      "url": "https://sites.google.com/view/lliger9/publication",
+      "label": "作者实验室论文目录",
+      "evidence_url": "https://sites.google.com/view/lliger9/publication",
+      "verified_at": "2026-12-01"
+    }
   }
 }
