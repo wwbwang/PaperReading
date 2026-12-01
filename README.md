@@ -402,6 +402,8 @@ ICCV 2025 的 2,701 篇主会正式论文已与 CVF 论文集逐篇核对。另�
 
 ECCV 2026 的 2,834 条官方录取记录已与 Springer 78 卷正式论文集逐篇关联，另补收 1 篇只见于出版目录的论文。详情并列提供正式章节与现有会议 PDF 链接，正式出版时修订的题名可用于搜索。一篇论文的章节页只提供摘要首句，详情采用会议日程的完整摘要。逐篇关联保存在 `library/paper-links/eccv-2026.json`，新增论文保存在 `library/publications/eccv-2026.jsonl`。首页按官方录取名单显示 2,834 / 10,473。[ECCV 官方录取名单](https://eccv.ecva.net/Conferences/2026/AcceptedPapers) · [ECCV 官方论文集目录](https://eccv.ecva.net/Conferences/2026)
 
+12 月 1 日为 ECCV 2026 补入 2 个固定 arXiv 版本和 6 个作者资源入口。SpaMEM 的数据集 v1.0 明确引用 Springer 章节 DOI。URHead 的 arXiv 作者名单采用 Ju Hong Yoon，Springer 名单采用 Ju Yoon。按题名、其余署名及摘要核对，作者栏保留出版署名。[SpaMEM 数据集 v1.0](https://huggingface.co/datasets/mill-ct-liao/SpaMEM/tree/v1.0) · [URHead 作者项目页](https://lseonghak.github.io/website/project/urhead/)
+
 ECCV 2026 的 2,834 篇海报按官方展示编号与录取名单逐篇对应。ACCV 2026 的暂定日程列出三场海报，共 373 篇，含 36 篇口头报告。两届可在「奖项与展示」中筛选 Poster。[ECCV 官方日程数据](https://eccv.ecva.net/static/virtual/data/eccv-2026-orals-posters.json) · [ACCV 官方日程](https://accv2026.org/conference-program/)
 
 IJCAI 的关键词取自官方论文详情的 Keywords 字段，保留完整的分级名称，供关键词搜索和词云共用。
