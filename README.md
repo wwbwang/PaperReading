@@ -340,6 +340,8 @@ arXiv 元数据刷新会重新核对自动按题名和作者匹配的记录。�
 
 从作者 PDF 提取摘要需要 Poppler 的 `pdftotext`。缺少该工具时，多来源批处理会继续核对其他来源，并报告 PDF 步骤未执行。
 
+自动补查读取目录记录的快照路径，并跳过已核实的勘误、撤除通知、社论和编者按。2026 年 12 月 1 日核对时，47 条此类记录没有摘要。其余仍没有站内摘要、作者预印本摘要或外部摘要入口的记录有 251 条，其中 ACCV 2026 有 222 条，ICIP 2026 有 16 条。
+
 期刊详情中的 OpenAlex 摘要附该论文的索引记录。早期快照已记录 OpenAlex 来源但缺少逐篇链接时，由本地出版 DOI 生成入口。摘要文本仍取自本地快照。[OpenAlex DOI 查询说明](https://help.openalex.org/data/works/dois/)
 
 Pattern Recognition 2025 和 2026 分别补入 2 条和 5 条 Figshare 公开存档摘要。按出版记录核对题名与完整署名，使用存档记录的 DOI 或 PDF 首页核对稿件。原始元数据和核对记录保存在 `library/raw/pr-figshare-abstracts.jsonl`。
@@ -418,7 +420,7 @@ NeurIPS 2026 的官方日程未列出作者关键词。已核对 7,896 条记录
 
 ICIP 2025 的 28 场官方海报日程共 338 条展示记录，均可在「奖项与展示」中筛选 Poster。其中新补入的 18 条为 IEEE 期刊论文的会议展示，已核对日程题名、作者与出版 DOI，并补入逐篇摘要和官方日程链接。期刊展示独立于主会常规论文录取统计。[ICIP 2025 技术日程](https://cmsworkshops.com/ICIP2025/technical_program.php)
 
-ICIP 2026 的公开录取名单涵盖已完成终稿提交并移交 IEEE 版权的 649 篇常规及特别场次论文。整体录取数和总投稿数待核实。常规及特别场次标注 119 篇 Oral、515 篇 Poster、49 篇 Spotlight 和 18 篇 Top 3%。18 篇 Top 3% 同时标有 Spotlight，另有 15 篇的展示场次待核实。录取名单补入的 14 篇中，有 1 篇提供经同题及作者核对的预印本摘要。[名单发布公告](https://2026.ieeeicip.org/2026/06/08/accepted-regular-and-special-session-papers-announced-ieee-icip-2026/) · [官方逐日日程](https://2026.ieeeicip.org/ieee-icip-2026-daily-program/)
+ICIP 2026 的公开录取名单涵盖已完成终稿提交并移交 IEEE 版权的 649 篇常规及特别场次论文。整体录取数和总投稿数待核实。常规及特别场次标注 119 篇 Oral、515 篇 Poster、49 篇 Spotlight 和 18 篇 Top 3%。18 篇 Top 3% 同时标有 Spotlight，另有 15 篇的展示场次待核实。录取名单补入的 14 篇中，已有 2 篇提供经同题及作者核对的稿件摘要。SCONE 的摘要和三个关键词来自作者公开 PDF，代码入口也已收录。作者和录取状态沿用会议名单，展示场次与出版 DOI 仍待核实。[名单发布公告](https://2026.ieeeicip.org/2026/06/08/accepted-regular-and-special-session-papers-announced-ieee-icip-2026/) · [官方逐日日程](https://2026.ieeeicip.org/ieee-icip-2026-daily-program/) · [SCONE 作者仓库](https://github.com/azureecho111/SCONE)
 
 ICIP 2026 的最佳学生论文和最佳产业论文各核实 1 篇，另有 2 篇最佳产业论文奖入围。按大会公告及作者或机构资料对应 IEEE 正式出版记录，标签可打开逐篇来源。参会机构 KDDI 报告约 650 篇获录取，首页沿用 649 篇公开录取名单口径，详情列出两者。总投稿数待核实。[大会获奖公告的公开转发](https://fr.linkedin.com/in/prashant-ghimire-8579b6188) · [产业奖获奖作者](https://sf219.github.io/) · [KDDI 参会报告](https://www.kddi-research.jp/topics/2026/091801.html) · [三菱电机作者公告](https://vincentcorlay1.wordpress.com/)
 

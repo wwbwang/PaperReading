@@ -749,5 +749,17 @@
       "label": "Show & Tell 官方演示日程",
       "verified_at": "2026-11-29"
     }
+  },
+  "icip-2026-accept-a08205a8194e5c10": {
+    "related_source": {
+      "title": "SCONE: Sketch-Guided Spatial Gating for Multi-Object 3D Scene Reconstruction",
+      "original_url": "https://2026.ieeeicip.org/list-of-accepted-regular-and-special-session-papers/#:~:text=SCONE%3A%20Sketch-Guided%20Spatial%20Gating%20for%20Multi-Object%203D%20Scene%20Reconstruction",
+      "url": "https://github.com/azureecho111/SCONE",
+      "label": "作者代码",
+      "verified_at": "2026-12-01",
+      "verification_url": "https://azureecho111.github.io/",
+      "manuscript_url": "https://raw.githubusercontent.com/azureecho111/SCONE/160c2a6962a646f029211aae0d2f7263d3e251ca/scone.pdf",
+      "manuscript_sha256": "9b2b0a7d4ac8170c78202f0956837d1989eba05e2c75b467ce32611fcc1a82c0"
+    }
   }
 }
