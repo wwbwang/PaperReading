@@ -879,5 +879,32 @@
       "verified_at": "2026-12-01",
       "verification_note": "工作坊日程题名为 Operation，作者机构目录写作 Operations，报告人与其余题名字段一致。"
     }
+  },
+  "icip-2026-hydro-3956": {
+    "related_source": {
+      "title": "Monitoring Algae Blooms in Lough Neagh, United Kingdom using SENTINEL-1 statistical modelling and Sentinel-2 multimodal fusion",
+      "original_url": "https://hydroimaging.github.io/#schedule:~:text=Paper%203956",
+      "url": "https://eprints.ncl.ac.uk/312762",
+      "label": "作者机构论文记录",
+      "evidence_url": "https://hydroimaging.github.io/#schedule:~:text=Paper%203956",
+      "verified_at": "2026-12-01",
+      "verification_note": "纽卡斯尔大学记录列出相同题名及全部九位作者，并标注 ICIP 2026 Workshops。该记录未公开全文。"
+    }
+  },
+  "icip-2026-hydro-4140": {
+    "arxiv_url": "https://arxiv.org/abs/2606.10174v3",
+    "arxiv_title": "A Large Scale Open-Source Image and Video Dataset for Robust Wildfire Detection and Classification",
+    "arxiv_author_roster_hash": "d50b61897bfa4b72ec88747dce1cd6d6fec22b04607625908905fa7304774b53",
+    "evidence_url": "https://hydroimaging.github.io/#schedule:~:text=Paper%204140",
+    "verified_at": "2026-12-01",
+    "verification_note": "官方题名和作者名单与固定版作者稿匹配。作者稿姓名写法差异已逐一核对。"
+  },
+  "icip-2026-hydro-4258": {
+    "arxiv_url": "https://arxiv.org/abs/2611.10992v1",
+    "arxiv_title": "HYDRO-DATASET: A MULTI-MODAL OPEN-SOURCE PIPELINE FOR NORDIC HYDROLOGICAL RESEARCH AND FOUNDATION MODEL BENCHMARKING",
+    "arxiv_author_roster_hash": "34c31983f5ea84ce92469646eb599c536926bc4e2766108b7b81d8948acfe644",
+    "evidence_url": "https://hydroimaging.github.io/#schedule:~:text=Paper%204258",
+    "verified_at": "2026-12-01",
+    "verification_note": "官方题名和作者名单与固定版作者稿匹配。作者稿姓名写法差异已逐一核对。"
   }
 }
