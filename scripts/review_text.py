@@ -313,6 +313,7 @@ def retrieve(year, paper_id, root=ROOT, *, refresh=False, input_path=None, venue
                     raise BrowserVerificationRequired()
                 opener = build_opener(ProxyHandler({}))
                 track_prefixes = tuple(f"{REVIEW_VENUES[venue]}/{year}/{track}/" for track in review_tracks(venue, year))
+                count, seen = None, set()
                 while True:
                     url = "https://api2.openreview.net/notes?" + urlencode({"forum": paper_id, "limit": 1000, "offset": offset, "count": "true"})
                     request = Request(url, headers={"User-Agent": "PaperReading-public-reviews/1.0", "Accept": "application/json"})
@@ -321,10 +322,20 @@ def retrieve(year, paper_id, root=ROOT, *, refresh=False, input_path=None, venue
                         if "text/html" in response.headers.get("Content-Type", "") and (b"cf-turnstile" in payload or b"Verifying your browser" in payload):
                             raise BrowserVerificationRequired()
                         page = json.loads(payload)
+                    reported = page.get("count") if isinstance(page, dict) else None
+                    batch = page.get("notes") if isinstance(page, dict) else None
+                    if (type(reported) is not int or reported < 0 or not isinstance(batch, list)
+                            or (count is not None and reported != count) or offset + len(batch) > reported):
+                        raise ValueError("Inconsistent review pagination")
+                    ids = {n["id"] for n in batch if isinstance(n, dict) and isinstance(n.get("id"), str) and n["id"]}
+                    if len(ids) != len(batch) or seen.intersection(ids):
+                        raise ValueError("Missing or duplicate note ID in review pagination")
+                    count = reported
+                    seen.update(ids)
                     pages.append(page)
-                    notes.extend(page["notes"])
-                    offset += len(page["notes"])
-                    if offset >= page["count"]:
+                    notes.extend(batch)
+                    offset += len(batch)
+                    if offset == count:
                         public_submission = any(
                             n.get("id") == n.get("forum") == paper_id and not n.get("ddate")
                             and not n.get("nonreaders") and "everyone" in n.get("readers", [])
@@ -334,7 +345,7 @@ def retrieve(year, paper_id, root=ROOT, *, refresh=False, input_path=None, venue
                         if not public_submission and not public_notes(notes, year, paper_id, venue):
                             raise ValueError("Public forum not present in response")
                         break
-                    if not page["notes"]:
+                    if not batch:
                         raise ValueError("Review pagination ended early")
         except (HTTPError, URLError, TimeoutError, BrowserVerificationRequired, ValueError, KeyError) as error:
             if input_path is not None:

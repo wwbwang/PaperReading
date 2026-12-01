@@ -332,6 +332,24 @@ class ReviewTextTests(unittest.TestCase):
             self.assertEqual(opener.return_value.open.call_count, 1)
             self.browser_mock.assert_not_called()
 
+    def test_inconsistent_http_pages_keep_cached_reviews(self):
+        original = review_text.store_review_batch(
+            2027, [{"id": "paper-a", "notes": [note()]}], self.root,
+            retrieved_at="2020-01-01T00:00:00+00:00")[0]
+        for count, identity in ((1, "second"), (2, "first"), (3, "second")):
+            with self.subTest(count=count, identity=identity), patch.object(review_text, "build_opener") as opener:
+                pages = [{"count": 2, "notes": [note(id="first")]},
+                         {"count": count, "notes": [note(id=identity)]}]
+                responses = [io.BytesIO(json.dumps(page).encode()) for page in pages]
+                for response in responses:
+                    response.headers = {"Content-Type": "application/json"}
+                opener.return_value.open.side_effect = responses
+                result, status = review_text.retrieve(
+                    2027, "paper-a", self.root, refresh=True, public_http_only=True)
+                self.assertEqual((status, result["stale"]), (200, True))
+                self.assertEqual(result["reviews"], original["reviews"])
+                self.assertEqual(review_text.cached_review(2027, "paper-a", self.root)[0], original)
+
     def test_failed_refresh_keeps_previous_public_text_and_timestamp(self):
         path = self.root / "export.json"
         path.write_text(json.dumps({"notes": [note()]}))

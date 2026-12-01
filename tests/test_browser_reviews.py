@@ -48,6 +48,17 @@ class BrowserReviewTests(unittest.IsolatedAsyncioTestCase):
             with self.assertRaises(browser.BrowserReviewError):
                 await browser.collect(2027, "paper")
 
+    async def test_changing_totals_and_repeated_public_notes_abort_pagination(self):
+        first = {"status": "ok", "notes": [{"id": "first"}], "received": 1, "count": 2}
+        for count, identity in ((1, "second"), (2, "first"), (3, "second")):
+            second = {**first, "count": count, "notes": [{"id": identity}]}
+            with self.subTest(count=count, identity=identity), \
+                    patch.object(browser, "task_target", AsyncMock(return_value="forum")), \
+                    patch.object(browser, "fetch_page", AsyncMock(side_effect=[first, second])):
+                with self.assertRaises(browser.BrowserReviewError) as caught:
+                    await browser.collect(2027, "paper")
+                self.assertEqual(caught.exception.status, "invalid_response")
+
     async def test_absent_forum_is_distinct_from_public_forum_without_replies(self):
         with patch.object(browser.browser_session, "command", AsyncMock(return_value=self.targets)), \
                 patch.object(browser, "fetch_page", AsyncMock()) as fetch:

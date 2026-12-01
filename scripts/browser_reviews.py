@@ -125,13 +125,19 @@ def check_status(page):
 
 async def collect(year, paper_id, venue="iclr"):
     target = await task_target(year, paper_id, venue)
-    pages, offset = [], 0
+    pages, offset, count, seen = [], 0, None, set()
     for _ in range(100):
         page = await fetch_page(target, year, paper_id, offset, venue)
         check_status(page)
+        ids = {note["id"] for note in page["notes"] if isinstance(note.get("id"), str) and note["id"]}
+        if ((count is not None and page["count"] != count) or offset + page["received"] > page["count"]
+                or len(ids) != len(page["notes"]) or seen.intersection(ids)):
+            break
+        count = page["count"]
+        seen.update(ids)
         pages.append(page)
         offset += page["received"]
-        if offset >= page["count"]:
+        if offset == count:
             if not any(p.get("visible") or p["notes"] for p in pages):
                 raise BrowserReviewError("unavailable", "尚未核实此论文的公开论坛记录。")
             return pages
