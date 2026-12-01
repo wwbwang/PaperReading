@@ -117,9 +117,15 @@ def refresh_profiles(directory, *, author_ids=None, refresh=True):
                 publications.setdefault(title_key(entry["title"]), entry)
         if not publications:
             raise ValueError(f'No publication evidence for {profile["id"]}; retaining the previous snapshot')
-        write_json(directory / f'{profile["id"]}.json', {
+        path = directory / f'{profile["id"]}.json'
+        previous = json.loads(path.read_text()) if path.is_file() else {}
+        for entry in previous.get("publications", []):
+            if entry.get("verification_urls"):
+                publications[title_key(entry["title"])] = entry
+        write_json(path, {
             "retrieved_at": datetime.now(timezone.utc).isoformat(),
-            "sources": sources, "publications": list(publications.values())})
+            "sources": sources, "publications": list(publications.values()),
+            **({"excluded_records": previous["excluded_records"]} if "excluded_records" in previous else {})})
 
 
 def classify(paper, profile, evidence):
@@ -142,7 +148,7 @@ def build_tracking(dist, datasets, directory=None):
     previous = json.loads(output.read_text()) if output.exists() else {"authors": []}
     old = {a["id"]: a for a in previous["authors"]}
     updated = datetime.now(timezone.utc).isoformat()
-    result, evidence, first_seen, owners = {}, {}, {}, {}
+    result, evidence, exclusions, first_seen, owners = {}, {}, {}, {}, {}
     coverage = []
     for profile in profiles:
         profile_id = profile["id"]
@@ -151,6 +157,8 @@ def build_tracking(dist, datasets, directory=None):
         except FileNotFoundError:
             bibliography = {"retrieved_at": None, "publications": []}
         evidence[profile_id] = {title_key(p["title"]): p for p in bibliography["publications"]}
+        exclusions[profile_id] = {entry["key"]: title_key(entry["title"])
+                                  for entry in bibliography.get("excluded_records", [])}
         first_seen[profile_id] = {p["key"]: p["first_seen"] for p in old.get(profile_id, {}).get("papers", [])}
         result[profile_id] = {**profile, "evidence_retrieved_at": bibliography["retrieved_at"],
                               "verifiedCount": 0, "candidateCount": 0, "papers": [], "coverage": coverage}
@@ -179,12 +187,14 @@ def build_tracking(dist, datasets, directory=None):
                 chunks[chunk] = json.loads((folder / f"{chunk}.json").read_text())
             detail = chunks[chunk][row["id"]]
             arxiv_url = safe_url(detail.get("arxiv_url"))
+            key = f'{venue}/{year}/{row["id"]}'
             for profile_id in candidates[row["id"]]:
+                if key in exclusions[profile_id] and exclusions[profile_id][key] == title_key(row["title"]):
+                    continue
                 profile = result[profile_id]
                 state, evidence_url = classify({**row, **detail}, profile, evidence[profile_id])
                 if state is None:
                     continue
-                key = f'{venue}/{year}/{row["id"]}'
                 profile["papers"].append({"key": key, "id": row["id"], "title": row["title"], "venue": venue,
                     "venueLabel": VENUES[venue][0], "year": year, "status": row["status"],
                     "authors": public_author_names(detail.get("authors")), "identity": state,

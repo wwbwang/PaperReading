@@ -3,6 +3,7 @@ import sqlite3
 import tempfile
 import unittest
 from pathlib import Path
+from unittest.mock import patch
 
 from scripts.author_tracking import build_tracking, classify, parse_profile_publications, parse_publications, refresh_profiles, title_key
 
@@ -41,6 +42,23 @@ class AuthorTrackingTests(unittest.TestCase):
             bibliography.write_text(records)
             refresh_profiles(directory)
             self.assertEqual(bibliography.read_text(), records)
+
+    def test_refresh_keeps_manual_identity_evidence_and_exclusions(self):
+        manual = {**self.publication, "verification_urls": ["https://publisher.org/paper"]}
+        excluded = [{"key": "cvpr/2025/namesake", "title": "Other Title"}]
+        with tempfile.TemporaryDirectory() as root:
+            directory = Path(root)
+            profile = {**self.profile, "publications_url": "https://example.org/publications"}
+            (directory / "watchlist.json").write_text(json.dumps({"authors": [profile]}))
+            bibliography = directory / "dong.json"
+            bibliography.write_text(json.dumps({"publications": [manual], "excluded_records": excluded}))
+            with patch("scripts.author_tracking.Cache") as cache:
+                cache.return_value.get.return_value = b"<h4>New Work</h4><h5>Chao Dong</h5><h5>CVPR 2026</h5>"
+                cache.return_value.sources = [{"url": profile["publications_url"]}]
+                refresh_profiles(directory)
+            updated = json.loads(bibliography.read_text())
+            self.assertEqual(updated["publications"][1], manual)
+            self.assertEqual(updated["excluded_records"], excluded)
 
     def test_insait_catalog_requires_a_named_author_and_published_venue(self):
         def row(venue, authors):
@@ -98,6 +116,14 @@ class AuthorTrackingTests(unittest.TestCase):
             self.assertIsNone(unverified["evidence_retrieved_at"])
             self.assertEqual((unverified["verifiedCount"], unverified["candidateCount"]), (0, 2))
             self.assertEqual({p["key"]: p["first_seen"] for p in unverified["papers"]}, first_seen)
+            (directory / "dong.json").write_text(json.dumps({
+                "retrieved_at": "2026-11-17", "publications": [self.publication],
+                "excluded_records": [{"key": "cvpr/2025/namesake", "title": "Other Title"},
+                                     {"key": "cvpr/2025/public", "title": "An Old Title"}],
+            }))
+            corrected = build_tracking(dist, [(meta, rows)], directory)["authors"][0]
+            self.assertEqual((corrected["verifiedCount"], corrected["candidateCount"]), (1, 0))
+            self.assertEqual(corrected["papers"][0]["id"], "public")
 
 
 if __name__ == "__main__":
