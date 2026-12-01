@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T09:50:34.160503+00:00",
+  "generated_at": "2026-12-01T10:05:37.085418+00:00",
   "venues": 24,
   "datasets": [
     {
@@ -4853,12 +4853,12 @@
       "label": "Pattern Recognition",
       "kind": "journal",
       "homepage": "https://www.sciencedirect.com/journal/pattern-recognition",
-      "retrieved_at": "2026-12-01T09:49:10.684846+00:00",
+      "retrieved_at": "2026-12-01T10:05:31.970053+00:00",
       "errors": [],
       "official_coverage_verified": false,
       "review_policy": "仅展示来源提供的公开评分和正文；缺失不计为零分。",
       "api_reported_count": 684,
-      "abstract_enrichment_error": "<urlopen error [Errno -3] Temporary failure in name resolution>",
+      "abstract_enrichment_error": null,
       "source_label": "Crossref 出版机构元数据；OpenAlex 摘要（按已发表 DOI 精确关联）",
       "abstract_enriched_count": 0,
       "status": "available",
@@ -4879,8 +4879,8 @@
         "https://api.openalex.org/works?filter=primary_location.source.issn%3A0031-3203%2Cpublication_year%3A2027&per-page=200&page=1&select=doi%2Cabstract_inverted_index%2Cprimary_location"
       ],
       "manifest_path": "library/pr/2027/manifest.json",
-      "manifest_sha256": "c13ed15f24f2c54f27359df136f4c70667d4ca26478618e8452afb672fdfb19a",
-      "raw_response_count": 1
+      "manifest_sha256": "864fa5eb61a093fd2572da054c44b8000fd2552f39c2e5e284a899d241d11473",
+      "raw_response_count": 2
     },
     {
       "venue": "siggraph",
