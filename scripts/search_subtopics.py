@@ -43,6 +43,9 @@ def direction_pattern(parent):
 
 
 PATTERNS = {p["medium"]: direction_pattern(p) for p in PARENTS}
+TASK_STARTS = sorted({task.split()[0] for task in ENGLISH_TASKS} | {"low", "enhancement"})
+STARTS = {p["medium"]: re.compile(r"\b(?:" + p["medium"] + r"s?|" + "|".join(TASK_STARTS)
+                                + r")\b|" + p["chinese"]) for p in PARENTS}
 
 
 def expand_parent(query):
@@ -76,7 +79,10 @@ def matched_direction(parent, fields):
                                      or "low light" in field or "low illumination" in field))
                 or (chinese in field and any(task in field for task in CHINESE_TASKS))):
             continue
-        match = pattern.search(field)
-        if match:
-            return chinese + CHILDREN[int(match.lastgroup[1:])][0]
+        # The full pattern only starts at a medium or the first word of a task.
+        # Trying those positions avoids backtracking at every word in a long abstract.
+        for start in STARTS[medium].finditer(field):
+            match = pattern.match(field, start.start())
+            if match:
+                return chinese + CHILDREN[int(match.lastgroup[1:])][0]
     return None

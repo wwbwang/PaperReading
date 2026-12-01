@@ -38,7 +38,8 @@ class PaperReadingTests(unittest.TestCase):
         assets.mkdir(parents=True)
         cls.search_database = assets / "_search.sqlite3"
         with closing(sqlite3.connect(cls.search_database)) as db:
-            db.execute("CREATE TABLE papers(id TEXT, search TEXT, keyword_search TEXT, title_search TEXT, abstract_search TEXT)")
+            db.execute("CREATE TABLE papers(id TEXT PRIMARY KEY, search TEXT NOT NULL, keyword_search TEXT NOT NULL, "
+                       "title_search TEXT NOT NULL, abstract_search TEXT NOT NULL)")
             db.executemany("INSERT INTO papers VALUES (?,?,?,?,?)", [
                 ("literal", "", "video restoration", "diffusion", ""),
                 ("vsr", "", "", "video super resolution with diffusion", ""),
@@ -100,6 +101,22 @@ class PaperReadingTests(unittest.TestCase):
                     with patch("scripts.search_index.has_search_index", return_value=False):
                         self.assertEqual(result, self.search(query, subtopics="1", keyword_scope=scope))
         self.assertEqual(self.search("diffusion restoration video", subtopics="1", exclude="super resolution")["ids"], ["literal"])
+
+    def test_exclusion_only_keeps_scope_and_snapshot_order_with_an_index(self):
+        if not prepare_search_index(self.search_database):
+            self.skipTest("SQLite trigram index unavailable")
+        for scope, terms, removed in (
+            ("all", "video diffusion", {"literal", "vsr"}),
+            ("keywords", "super resolution", {"unrelated"}),
+            ("title", "super resolution", {"vsr", "degraded"}),
+            ("abstract", "video", {"noise", "low-light-reverse"}),
+            ("all", "图像", {"cn-image", "cn-literal"}),
+        ):
+            with self.subTest(scope=scope, terms=terms):
+                actual = self.search("", exclude=terms, keyword_scope=scope)
+                with patch("scripts.search_index.has_search_index", return_value=False):
+                    self.assertEqual(actual, self.search("", exclude=terms, keyword_scope=scope))
+                self.assertEqual(actual["ids"], [id for id in self.search("")["ids"] if id not in removed])
 
     def test_reader_serves_only_the_requested_record_and_preserves_the_old_link(self):
         url = self.url + "/iclr/2027/?paper=xyz"

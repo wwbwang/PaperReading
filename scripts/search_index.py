@@ -62,3 +62,17 @@ def search_rows(database, sql, arguments, terms, *, alternatives=()):
         except sqlite3.Error:
             pass
     return database.execute(sql, arguments)
+
+
+def exclude_rows(database, predicate, arguments, terms):
+    """Use the ID index for the complement when there are no positive search conditions."""
+    if candidate_query(terms) and has_search_index(database) and database.execute("""
+        SELECT count(*) FROM pragma_table_info('papers')
+        WHERE name IN ('search', 'keyword_search', 'title_search', 'abstract_search') AND "notnull"
+    """).fetchone() == (4,):
+        excluded = {rowid for rowid, in search_rows(
+            database, "SELECT rowid FROM papers WHERE " + predicate, arguments, terms)}
+        # This covering scan avoids reading each paper's abstract. Keep the usual row order.
+        return [(paper_id,) for rowid, paper_id in sorted(database.execute(
+            "SELECT rowid, id FROM papers ORDER BY id")) if rowid not in excluded]
+    return database.execute("SELECT id FROM papers WHERE search IS NOT NULL AND NOT (" + predicate + ")", arguments)

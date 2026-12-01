@@ -28,7 +28,7 @@ from scripts.review_coverage import live_coverage
 from scripts.paper_keywords import keyword_search_text
 from scripts.paper_topics import summarize_topics, topic_index, topic_key
 from scripts.snapshot_abstracts import archived_abstracts
-from scripts.search_index import search_rows
+from scripts.search_index import exclude_rows, search_rows
 from scripts.search_subtopics import expand_parent, expansion_candidates, matched_direction, matches_parent
 from scripts.browser_viewer import proxy_browser
 from scripts.paper_venues import valid_dataset
@@ -349,8 +349,9 @@ class DashboardHandler(SimpleHTTPRequestHandler):
                     condition = "id IS NOT NULL"
                 sql = f"SELECT id{fields} FROM papers WHERE {condition}" + (" AND " + match_term) * len(required_terms)
                 arguments = ((query,) if query else ()) + tuple(term for term in required_terms for _ in columns)
-                if excluded_terms:
-                    sql += " AND NOT (" + " AND ".join([match_term] * len(excluded_terms)) + ")"
+                excluded_predicate = " AND ".join([match_term] * len(excluded_terms))
+                if excluded_predicate:
+                    sql += " AND NOT (" + excluded_predicate + ")"
                     arguments += tuple(term for term in excluded_terms for _ in columns)
                 if author_terms:
                     matches_author = " AND ".join("instr(authors.search, ?) > 0" for _ in author_terms)
@@ -362,7 +363,11 @@ class DashboardHandler(SimpleHTTPRequestHandler):
                 ids, matches = [], {}
                 if not ((keyword_query and not terms) or (author_query and not author_terms)):
                     alternatives = expansion_candidates(parent) if parent else ()
-                    for paper_id, *fields in search_rows(database, sql, arguments, (query, *required_terms), alternatives=alternatives):
+                    if excluded_predicate and not (query or parent or required_terms or author_terms):
+                        rows = exclude_rows(database, excluded_predicate, arguments, excluded_terms)
+                    else:
+                        rows = search_rows(database, sql, arguments, (query, *required_terms), alternatives=alternatives)
+                    for paper_id, *fields in rows:
                         if parent and not matches_parent(parent, fields):
                             direction = matched_direction(parent, fields)
                             if not direction:
