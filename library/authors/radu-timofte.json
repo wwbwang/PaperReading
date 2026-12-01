@@ -571,6 +571,242 @@
       "title": "Illuminating Darkness: Learning to Enhance Low-light Images In-the-Wild",
       "venue": "WACV 2026",
       "url": "https://openaccess.thecvf.com/content/WACV2026/html/Sharif_Illuminating_Darkness_Learning_to_Enhance_Low-light_Images_In-the-Wild_WACV_2026_paper.html"
+    },
+    {
+      "title": "LAFR: Efficient Diffusion-based Blind Face Restoration via Latent Codebook Alignment Adapter",
+      "venue": "BMVC 2026",
+      "url": "https://www.bmva-archive.org.uk/bmvc/2026/assets/papers/00320.pdf#page=1",
+      "verified_at": "2026-12-01",
+      "verification_urls": [
+        "https://www.bmva-archive.org.uk/bmvc/2026/assets/papers/00320.pdf#page=1",
+        "https://bmvc2026.bmva.org/proceedings/papers/paper_00320/",
+        "https://www.informatik.uni-wuerzburg.de/computervision/"
+      ],
+      "verification_note": "官方论文首页列明署名和维尔茨堡大学的实验室或校方邮箱。"
+    },
+    {
+      "title": "Vision Model Inference on Mobile Devices: A Large-Scale Delegate-Aware Benchmark Beyond FLOPs",
+      "venue": "BMVC 2026",
+      "url": "https://www.bmva-archive.org.uk/bmvc/2026/assets/papers/00247.pdf#page=1",
+      "verified_at": "2026-12-01",
+      "verification_urls": [
+        "https://www.bmva-archive.org.uk/bmvc/2026/assets/papers/00247.pdf#page=1",
+        "https://bmvc2026.bmva.org/proceedings/papers/paper_00247/",
+        "https://www.informatik.uni-wuerzburg.de/computervision/"
+      ],
+      "verification_note": "官方论文首页列明署名和维尔茨堡大学的实验室或校方邮箱。"
+    },
+    {
+      "title": "Gazemo: Mimicking Human Saccades via Foveal-Peripheral Feature Modeling for Lightweight Semantic Segmentation",
+      "venue": "CVPR 2026",
+      "url": "https://openaccess.thecvf.com/content/CVPR2026F/papers/Abid_Gazemo_Mimicking_Human_Saccades_via_Foveal-Peripheral_Feature_Modeling_for_Lightweight_CVPRF_2026_paper.pdf#page=1",
+      "verified_at": "2026-12-01",
+      "verification_urls": [
+        "https://openaccess.thecvf.com/content/CVPR2026F/papers/Abid_Gazemo_Mimicking_Human_Saccades_via_Foveal-Peripheral_Feature_Modeling_for_Lightweight_CVPRF_2026_paper.pdf#page=1",
+        "https://openaccess.thecvf.com/content/CVPR2026F/html/Abid_Gazemo_Mimicking_Human_Saccades_via_Foveal-Peripheral_Feature_Modeling_for_Lightweight_CVPRF_2026_paper.html",
+        "https://www.informatik.uni-wuerzburg.de/computervision/"
+      ],
+      "verification_note": "官方论文首页列明署名和维尔茨堡大学的实验室或校方邮箱。"
+    },
+    {
+      "title": "TRaM-VSR: Importance-Aware Token Routing and Merging for One-Step Diffusion Video Super-Resolution",
+      "venue": "ECCV 2026",
+      "url": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/1923.pdf#page=1",
+      "verified_at": "2026-12-01",
+      "verification_urls": [
+        "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/1923.pdf#page=1",
+        "https://link.springer.com/chapter/10.1007/978-3-032-37035-8_3",
+        "https://www.informatik.uni-wuerzburg.de/computervision/"
+      ],
+      "verification_note": "官方论文首页列明署名和维尔茨堡大学的实验室或校方邮箱。"
+    },
+    {
+      "title": "AIM 2025 Challenge on High FPS Motion Deblurring: Methods and Results",
+      "venue": "AIM 2025",
+      "url": "https://openaccess.thecvf.com/content/ICCV2025W/AIM/papers/Ciubotariu_AIM_2025_Challenge_on_High_FPS_Motion_Deblurring_Methods_and_ICCVW_2025_paper.pdf#page=1",
+      "verified_at": "2026-12-01",
+      "verification_urls": [
+        "https://openaccess.thecvf.com/content/ICCV2025W/AIM/papers/Ciubotariu_AIM_2025_Challenge_on_High_FPS_Motion_Deblurring_Methods_and_ICCVW_2025_paper.pdf#page=1",
+        "https://www.cvlai.net/aim/2025/#schedule",
+        "https://www.informatik.uni-wuerzburg.de/computervision/"
+      ],
+      "verification_note": "CVF 正式论文署名与官方工作坊日程或论文中的维尔茨堡大学机构信息一致。"
+    },
+    {
+      "title": "AIM 2025 challenge on Inverse Tone Mapping Report: Methods and Results",
+      "venue": "AIM 2025",
+      "url": "https://openaccess.thecvf.com/content/ICCV2025W/AIM/papers/Wang_AIM_2025_challenge_on_Inverse_Tone_Mapping_Report_Methods_and_ICCVW_2025_paper.pdf#page=1",
+      "verified_at": "2026-12-01",
+      "verification_urls": [
+        "https://openaccess.thecvf.com/content/ICCV2025W/AIM/papers/Wang_AIM_2025_challenge_on_Inverse_Tone_Mapping_Report_Methods_and_ICCVW_2025_paper.pdf#page=1",
+        "https://www.cvlai.net/aim/2025/#schedule",
+        "https://www.informatik.uni-wuerzburg.de/computervision/"
+      ],
+      "verification_note": "CVF 正式论文署名与官方工作坊日程或论文中的维尔茨堡大学机构信息一致。"
+    },
+    {
+      "title": "AIM 2025 Challenge on Real-World RAW Image Denoising",
+      "venue": "AIM 2025",
+      "url": "https://openaccess.thecvf.com/content/ICCV2025W/AIM/papers/Li_AIM_2025_Challenge_on_Real-World_RAW_Image_Denoising_ICCVW_2025_paper.pdf#page=1",
+      "verified_at": "2026-12-01",
+      "verification_urls": [
+        "https://openaccess.thecvf.com/content/ICCV2025W/AIM/papers/Li_AIM_2025_Challenge_on_Real-World_RAW_Image_Denoising_ICCVW_2025_paper.pdf#page=1",
+        "https://www.cvlai.net/aim/2025/#schedule",
+        "https://www.informatik.uni-wuerzburg.de/computervision/"
+      ],
+      "verification_note": "CVF 正式论文署名与官方工作坊日程或论文中的维尔茨堡大学机构信息一致。"
+    },
+    {
+      "title": "AIM 2025 Challenge on Robust Offline Video Super-Resolution: Dataset, Methods and Results",
+      "venue": "AIM 2025",
+      "url": "https://openaccess.thecvf.com/content/ICCV2025W/AIM/papers/Karetin_AIM_2025_Challenge_on_Robust_Offline_Video_Super-Resolution_Dataset_Methods_ICCVW_2025_paper.pdf#page=1",
+      "verified_at": "2026-12-01",
+      "verification_urls": [
+        "https://openaccess.thecvf.com/content/ICCV2025W/AIM/papers/Karetin_AIM_2025_Challenge_on_Robust_Offline_Video_Super-Resolution_Dataset_Methods_ICCVW_2025_paper.pdf#page=1",
+        "https://www.cvlai.net/aim/2025/#schedule",
+        "https://www.informatik.uni-wuerzburg.de/computervision/"
+      ],
+      "verification_note": "CVF 正式论文署名与官方工作坊日程或论文中的维尔茨堡大学机构信息一致。"
+    },
+    {
+      "title": "AIM 2025 Challenge on Screen-Content Video Quality Assessment: Methods and Results",
+      "venue": "AIM 2025",
+      "url": "https://openaccess.thecvf.com/content/ICCV2025W/AIM/papers/Safonov_AIM_2025_Challenge_on_Screen-Content_Video_Quality_Assessment_Methods_and_ICCVW_2025_paper.pdf#page=1",
+      "verified_at": "2026-12-01",
+      "verification_urls": [
+        "https://openaccess.thecvf.com/content/ICCV2025W/AIM/papers/Safonov_AIM_2025_Challenge_on_Screen-Content_Video_Quality_Assessment_Methods_and_ICCVW_2025_paper.pdf#page=1",
+        "https://www.cvlai.net/aim/2025/#schedule",
+        "https://www.informatik.uni-wuerzburg.de/computervision/"
+      ],
+      "verification_note": "CVF 正式论文署名与官方工作坊日程或论文中的维尔茨堡大学机构信息一致。"
+    },
+    {
+      "title": "AIM 2025 Low-light RAW Video Denoising Challenge: Dataset, Methods and Results",
+      "venue": "AIM 2025",
+      "url": "https://openaccess.thecvf.com/content/ICCV2025W/AIM/papers/Yakovenko_AIM_2025_Low-light_RAW_Video_Denoising_Challenge_Dataset_Methods_and_ICCVW_2025_paper.pdf#page=1",
+      "verified_at": "2026-12-01",
+      "verification_urls": [
+        "https://openaccess.thecvf.com/content/ICCV2025W/AIM/papers/Yakovenko_AIM_2025_Low-light_RAW_Video_Denoising_Challenge_Dataset_Methods_and_ICCVW_2025_paper.pdf#page=1",
+        "https://www.cvlai.net/aim/2025/#schedule",
+        "https://www.informatik.uni-wuerzburg.de/computervision/"
+      ],
+      "verification_note": "CVF 正式论文署名与官方工作坊日程或论文中的维尔茨堡大学机构信息一致。"
+    },
+    {
+      "title": "AIM 2025 Rip Current Segmentation (RipSeg) Challenge Report",
+      "venue": "AIM 2025",
+      "url": "https://openaccess.thecvf.com/content/ICCV2025W/AIM/papers/Dumitriu_AIM_2025_Rip_Current_Segmentation_RipSeg_Challenge_Report_ICCVW_2025_paper.pdf#page=1",
+      "verified_at": "2026-12-01",
+      "verification_urls": [
+        "https://openaccess.thecvf.com/content/ICCV2025W/AIM/papers/Dumitriu_AIM_2025_Rip_Current_Segmentation_RipSeg_Challenge_Report_ICCVW_2025_paper.pdf#page=1",
+        "https://www.cvlai.net/aim/2025/#schedule",
+        "https://www.informatik.uni-wuerzburg.de/computervision/"
+      ],
+      "verification_note": "CVF 正式论文署名与官方工作坊日程或论文中的维尔茨堡大学机构信息一致。"
+    },
+    {
+      "title": "Diffusion-based Compression Quality Tradeoffs without Retraining",
+      "venue": "AIM 2025",
+      "url": "https://openaccess.thecvf.com/content/ICCV2025W/AIM/papers/Brenig_Diffusion-based_Compression_Quality_Tradeoffs_without_Retraining_ICCVW_2025_paper.pdf#page=1",
+      "verified_at": "2026-12-01",
+      "verification_urls": [
+        "https://openaccess.thecvf.com/content/ICCV2025W/AIM/papers/Brenig_Diffusion-based_Compression_Quality_Tradeoffs_without_Retraining_ICCVW_2025_paper.pdf#page=1",
+        "https://www.cvlai.net/aim/2025/#schedule",
+        "https://www.informatik.uni-wuerzburg.de/computervision/"
+      ],
+      "verification_note": "CVF 正式论文署名与官方工作坊日程或论文中的维尔茨堡大学机构信息一致。"
+    },
+    {
+      "title": "Efficient Perceptual Image Super Resolution: AIM 2025 Study and Benchmark",
+      "venue": "AIM 2025",
+      "url": "https://openaccess.thecvf.com/content/ICCV2025W/AIM/papers/Longarela_Efficient_Perceptual_Image_Super_Resolution_AIM_2025_Study_and_Benchmark_ICCVW_2025_paper.pdf#page=1",
+      "verified_at": "2026-12-01",
+      "verification_urls": [
+        "https://openaccess.thecvf.com/content/ICCV2025W/AIM/papers/Longarela_Efficient_Perceptual_Image_Super_Resolution_AIM_2025_Study_and_Benchmark_ICCVW_2025_paper.pdf#page=1",
+        "https://www.cvlai.net/aim/2025/#schedule",
+        "https://www.informatik.uni-wuerzburg.de/computervision/"
+      ],
+      "verification_note": "CVF 正式论文署名与官方工作坊日程或论文中的维尔茨堡大学机构信息一致。"
+    },
+    {
+      "title": "Efficient Real-World Deblurring using Single Images: AIM 2025 Challenge Report",
+      "venue": "AIM 2025",
+      "url": "https://openaccess.thecvf.com/content/ICCV2025W/AIM/papers/Feijoo_Efficient_Real-World_Deblurring_using_Single_Images_AIM_2025_Challenge_Report_ICCVW_2025_paper.pdf#page=1",
+      "verified_at": "2026-12-01",
+      "verification_urls": [
+        "https://openaccess.thecvf.com/content/ICCV2025W/AIM/papers/Feijoo_Efficient_Real-World_Deblurring_using_Single_Images_AIM_2025_Challenge_Report_ICCVW_2025_paper.pdf#page=1",
+        "https://www.cvlai.net/aim/2025/#schedule",
+        "https://www.informatik.uni-wuerzburg.de/computervision/"
+      ],
+      "verification_note": "CVF 正式论文署名与官方工作坊日程或论文中的维尔茨堡大学机构信息一致。"
+    },
+    {
+      "title": "Optuna vs Code Llama: Are LLMs a New Paradigm for Hyperparameter Tuning?",
+      "venue": "AIM 2025",
+      "url": "https://openaccess.thecvf.com/content/ICCV2025W/AIM/papers/Kochnev_Optuna_vs_Code_Llama_Are_LLMs_a_New_Paradigm_for_ICCVW_2025_paper.pdf#page=1",
+      "verified_at": "2026-12-01",
+      "verification_urls": [
+        "https://openaccess.thecvf.com/content/ICCV2025W/AIM/papers/Kochnev_Optuna_vs_Code_Llama_Are_LLMs_a_New_Paradigm_for_ICCVW_2025_paper.pdf#page=1",
+        "https://www.cvlai.net/aim/2025/#schedule",
+        "https://www.informatik.uni-wuerzburg.de/computervision/"
+      ],
+      "verification_note": "CVF 正式论文署名与官方工作坊日程或论文中的维尔茨堡大学机构信息一致。"
+    },
+    {
+      "title": "Practical Manipulation Model for Robust Deepfake Detection",
+      "venue": "AIM 2025",
+      "url": "https://openaccess.thecvf.com/content/ICCV2025W/AIM/papers/Hopf_Practical_Manipulation_Model_for_Robust_Deepfake_Detection_ICCVW_2025_paper.pdf#page=1",
+      "verified_at": "2026-12-01",
+      "verification_urls": [
+        "https://openaccess.thecvf.com/content/ICCV2025W/AIM/papers/Hopf_Practical_Manipulation_Model_for_Robust_Deepfake_Detection_ICCVW_2025_paper.pdf#page=1",
+        "https://www.cvlai.net/aim/2025/#schedule",
+        "https://www.informatik.uni-wuerzburg.de/computervision/"
+      ],
+      "verification_note": "CVF 正式论文署名与官方工作坊日程或论文中的维尔茨堡大学机构信息一致。"
+    },
+    {
+      "title": "4K Image Super-Resolution on Mobile NPUs: Mobile AI & AIM 2025 Challenge Report",
+      "venue": "AIM 2025 官方日程",
+      "url": "https://cvlai.net/aim/2025/#schedule:~:text=Paper%20ID%20AIM%2050",
+      "verified_at": "2026-12-01",
+      "verification_urls": [
+        "https://cvlai.net/aim/2025/#schedule:~:text=Paper%20ID%20AIM%2050",
+        "https://www.informatik.uni-wuerzburg.de/computervision/"
+      ],
+      "verification_note": "官方日程按报告编号列出完整题名、作者和维尔茨堡大学署名。该条目按日程报告收录。"
+    },
+    {
+      "title": "Efficient Image Denoising on Smartphone GPUs: Mobile AI & AIM 2025 Challenge Report",
+      "venue": "AIM 2025 官方日程",
+      "url": "https://cvlai.net/aim/2025/#schedule:~:text=Paper%20ID%20AIM%2051",
+      "verified_at": "2026-12-01",
+      "verification_urls": [
+        "https://cvlai.net/aim/2025/#schedule:~:text=Paper%20ID%20AIM%2051",
+        "https://www.informatik.uni-wuerzburg.de/computervision/"
+      ],
+      "verification_note": "官方日程按报告编号列出完整题名、作者和维尔茨堡大学署名。该条目按日程报告收录。"
+    },
+    {
+      "title": "Efficient Learned Smartphone ISP on Mobile GPUs: Mobile AI & AIM 2025 Challenge Report",
+      "venue": "AIM 2025 官方日程",
+      "url": "https://cvlai.net/aim/2025/#schedule:~:text=Paper%20ID%20AIM%2054",
+      "verified_at": "2026-12-01",
+      "verification_urls": [
+        "https://cvlai.net/aim/2025/#schedule:~:text=Paper%20ID%20AIM%2054",
+        "https://www.informatik.uni-wuerzburg.de/computervision/"
+      ],
+      "verification_note": "官方日程按报告编号列出完整题名、作者和维尔茨堡大学署名。该条目按日程报告收录。"
+    },
+    {
+      "title": "Adapting Stable Diffusion for On-Device Inference: Mobile AI & AIM 2025 Challenge Report",
+      "venue": "AIM 2025 官方日程",
+      "url": "https://cvlai.net/aim/2025/#schedule:~:text=Paper%20ID%20AIM%2056",
+      "verified_at": "2026-12-01",
+      "verification_urls": [
+        "https://cvlai.net/aim/2025/#schedule:~:text=Paper%20ID%20AIM%2056",
+        "https://www.informatik.uni-wuerzburg.de/computervision/"
+      ],
+      "verification_note": "官方日程按报告编号列出完整题名、作者和维尔茨堡大学署名。该条目按日程报告收录。"
     }
   ]
 }
