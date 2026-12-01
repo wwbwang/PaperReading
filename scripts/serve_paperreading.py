@@ -25,7 +25,7 @@ from scripts.openreview_tracks import paper_review_track
 from scripts.paper_links import publication_exclusions, valid_forum
 from scripts.review_text import REVIEW_VENUES, retrieve
 from scripts.review_coverage import live_coverage
-from scripts.paper_keywords import keyword_search_text
+from scripts.paper_keywords import author_search_text, keyword_search_text
 from scripts.paper_topics import summarize_topics, topic_index, topic_key
 from scripts.snapshot_abstracts import archived_abstracts
 from scripts.search_index import exclude_rows, search_rows
@@ -322,7 +322,7 @@ class DashboardHandler(SimpleHTTPRequestHandler):
         parent, extra_terms = expand_parent(keyword_query) if values.get("subtopics") == "1" else (None, [])
         excluded_terms = list(dict.fromkeys(keyword_search_text(values.get("exclude", "")).split()))
         author_query = values.get("authors", "").strip()
-        author_terms = list(dict.fromkeys(keyword_search_text(author_query).split()))
+        author_terms = list(dict.fromkeys(author_search_text(author_query).split()))
         query = values["q"].strip().lower()
         try:
             with closing(sqlite3.connect(path.as_uri() + "?mode=ro", uri=True)) as database:
@@ -355,6 +355,15 @@ class DashboardHandler(SimpleHTTPRequestHandler):
                     arguments += tuple(term for term in excluded_terms for _ in columns)
                 if author_terms:
                     matches_author = " AND ".join("instr(authors.search, ?) > 0" for _ in author_terms)
+                    if any(re.search(r"[a-z]", term) for term in author_terms):
+                        # Keep the existing index path for ASCII names and fold only when needed.
+                        def matches_folded_author(name):
+                            folded = author_search_text(name)
+                            return all(term in folded for term in author_terms)
+
+                        database.create_function("matches_folded_author", 1, matches_folded_author, deterministic=True)
+                        matches_author = (f"(({matches_author}) OR (length(CAST(authors.search AS BLOB)) > "
+                                          "length(authors.search) AND matches_folded_author(authors.name)))")
                     if author_only:
                         sql += f" AND id IN (SELECT paper_id FROM authors WHERE {matches_author}) ORDER BY papers.rowid"
                     else:

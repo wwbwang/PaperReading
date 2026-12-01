@@ -7,11 +7,23 @@ import unicodedata
 
 AUTHOR_ENTITY = re.compile(r"&(?:amp;)*(#(?:[0-9]+|[xX][0-9a-fA-F]+);|[A-Za-z][A-Za-z0-9]*;)")
 AUTHOR_FIELD_SEPARATOR = re.compile(AUTHOR_ENTITY.pattern + r"|;")
+LATIN_NAME_LETTERS = str.maketrans({"ł": "l", "ø": "o", "đ": "d", "ð": "d", "þ": "th",
+                                   "æ": "ae", "œ": "oe", "ı": "i", "ħ": "h"})
 
 
 def keyword_search_text(value):
     text = unicodedata.normalize("NFKC", value or "").casefold()
     return re.sub(r"[\W_]+", " ", text).strip()
+
+
+def author_search_text(value):
+    text = unicodedata.normalize("NFKC", value or "").casefold()
+    if not text.isascii():
+        # Fold accents on Latin letters while retaining names in other scripts.
+        text = "".join(unicodedata.normalize("NFD", ch)[0]
+                       if unicodedata.name(ch, "").startswith("LATIN ") else ch
+                       for ch in text).translate(LATIN_NAME_LETTERS)
+    return keyword_search_text(text)
 
 
 def apply_manuscript_keywords(papers, path):
