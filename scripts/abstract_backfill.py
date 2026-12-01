@@ -20,11 +20,13 @@ if __package__:
     from .abstract_preprints import collect_linked_api, collect_preprints
     from .abstract_programs import accv_proceedings_pdf, collect_accv_proceedings, collect_ieee_abstracts, collect_programs
     from .abstract_repositories import archive_abstracts, deposit_links, repository_abstracts
+    from .publication_notices import PUBLICATION_NOTICE_STATUSES
     from .raw_sources import source_bytes
 else:
     from abstract_preprints import collect_linked_api, collect_preprints
     from abstract_programs import accv_proceedings_pdf, collect_accv_proceedings, collect_ieee_abstracts, collect_programs
     from abstract_repositories import archive_abstracts, deposit_links, repository_abstracts
+    from publication_notices import PUBLICATION_NOTICE_STATUSES
     from raw_sources import source_bytes
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -111,8 +113,11 @@ def load_targets(editions=None):
         if not meta.get('paper_count') or meta['abstract_count'] == meta['paper_count']:
             continue
         key = (meta['venue'], meta['year'])
-        path = LIBRARY / key[0] / str(key[1]) / 'papers.jsonl'
-        targets[key] = [r for r in read_entries(path) if not r.get('abstract')]
+        folder = LIBRARY.parent / meta['local_path'] if meta.get('local_path') else LIBRARY / key[0] / str(key[1])
+        pending = [row for row in read_entries(folder / 'papers.jsonl')
+                   if not row.get('abstract') and row.get('status') not in PUBLICATION_NOTICE_STATUSES]
+        if pending:
+            targets[key] = pending
     return targets
 
 

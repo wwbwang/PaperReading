@@ -30,6 +30,22 @@ class AbstractBackfillTests(unittest.TestCase):
             self.assertEqual(load_targets(['accv/2026']), {('accv', 2026): [{'id': 'missing'}]})
             read.assert_called_once_with(self.directory / 'accv/2026/papers.jsonl')
 
+    def test_backfill_uses_snapshot_path_and_skips_verified_publication_notices(self):
+        library = self.directory / 'library'
+        library.mkdir()
+        catalog = [
+            dict(venue='iclr', year=2026, local_path='iclr2026', paper_count=2, abstract_count=0),
+            dict(venue='ijcv', year=2026, paper_count=1, abstract_count=0),
+        ]
+        (library / 'catalog.json').write_text(json.dumps({'datasets': catalog}))
+        missing = {'id': 'missing', 'status': 'Poster'}
+        with patch('scripts.abstract_backfill.LIBRARY', library), patch(
+            'scripts.abstract_backfill.read_entries',
+            side_effect=[[missing, {'status': 'Correction Notice'}], [{'status': 'Guest Editorial'}]],
+        ) as read:
+            self.assertEqual(load_targets(), {('iclr', 2026): [missing]})
+            self.assertEqual(read.call_args_list[0].args, (self.directory / 'iclr2026/papers.jsonl',))
+
     def test_fill_only_matching_paper_and_preserve_existing_abstract(self):
         entry = self.sample()
         rows = [dict(id='a', title='Example', abstract=''), dict(id='a', title='Another work', abstract=''),

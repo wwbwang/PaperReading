@@ -3,6 +3,7 @@ import re
 from urllib.parse import urlsplit
 
 from scripts.abstract_backfill import read_entries, title_key
+from scripts.publication_notices import PUBLICATION_NOTICE_STATUSES, PUBLISHER_NOTICE_TYPES, publication_notice_status
 
 
 READING_HOSTS = {
@@ -24,31 +25,6 @@ PR_PUBLICATION = re.compile(r"10\.1016/j\.patcog\.\d{4}\.\d+")
 PR_PRIMARY_URL = re.compile(r"https://linkinghub\.elsevier\.com/retrieve/pii/(S00313203[0-9]{7}[0-9X])")
 PR_ABSTRACT_PREFIX = "https://www.sciencedirect.com/science/article/abs/pii/S00313203"
 PR_NOTICE = re.compile(r"^\s*(?:corrigendum|erratum|retraction|expression of concern|editorial)\b", re.I)
-
-PR_NOTICE_STATUSES = {
-    "corrigendum to ": "Correction Notice",
-    "erratum to ": "Correction Notice",
-    "removal notice to ": "Removal Notice",
-    "removed:": "Publication Removed",
-}
-PUBLISHER_NOTICE_TYPES = {
-    "Correction": "Correction Notice",
-    "Guest Editorial": "Guest Editorial",
-    "Editor's Note": "Editor's Note",
-    "Editorial": "Editorial",
-}
-PUBLICATION_NOTICE_STATUSES = {*PR_NOTICE_STATUSES.values(), *PUBLISHER_NOTICE_TYPES.values()}
-
-
-def publication_notice_status(venue, title):
-    """Recognize the notice titles used by each publisher."""
-    title = title.strip().casefold()
-    if venue == "tcsvt":
-        return "Correction Notice" if title.startswith("corrections to ") else ""
-    if venue != "pr":
-        return ""
-    return next((status for prefix, status in PR_NOTICE_STATUSES.items() if title.startswith(prefix)), "")
-
 
 def apply_publication_notices(venue, papers, *, year=None, directory=None):
     verified = {}
