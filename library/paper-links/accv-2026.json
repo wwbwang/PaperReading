@@ -577,6 +577,19 @@
     "arxiv_title": "NBAvatar: Neural Billboards Avatars with Realistic Hand-Face Interaction",
     "arxiv_author_roster_hash": "9fbdb3fea884b7096eeab69aee972566f9497607100edb4f32d510c580f2e0e6"
   },
+  "fME9Cabcf0": {
+    "arxiv_url": "https://arxiv.org/abs/2611.38109v1",
+    "arxiv_title": "TopoDiSE: Topology-Preserving Representations for Corneal IVCM Diagnosis",
+    "arxiv_author_roster_hash": "d31bd8cc00ddd0e0c143308cfad6dbe3ecd1e381cfda814a0983467f35da3e1e",
+    "related_source": {
+      "label": "作者代码仓库",
+      "title": "TopoDiSE: Topology-Preserving Representations for Corneal IVCM Diagnosis",
+      "url": "https://github.com/wanxueyao/topodise",
+      "evidence_url": "https://arxiv.org/abs/2611.38109v1",
+      "original_url": "https://openreview.net/forum?id=fME9Cabcf0",
+      "verified_at": "2026-12-01"
+    }
+  },
   "hQ3SsXtzkc": {
     "arxiv_url": "https://arxiv.org/abs/2611.02995v1",
     "arxiv_title": "ILLRAW: Illumination-Aware RAW Object Detection",
@@ -677,6 +690,11 @@
     "arxiv_url": "https://arxiv.org/abs/2607.09086v2",
     "arxiv_title": "Subtoken Vision Transformer for Fine-grained Recognition",
     "arxiv_author_roster_hash": "3a791b53aa6694681fec6b1c03a708069da9206ce4bdf24a1a12558615dfa60c"
+  },
+  "p1jU27FOVE": {
+    "arxiv_url": "https://arxiv.org/abs/2611.41838v1",
+    "arxiv_title": "Direction-Aware Kinematics-Conditioned Graph Hypernetwork for Human Trajectory Prediction",
+    "arxiv_author_roster_hash": "6706e2b98415bb74cd7d8ff68639fa679932223f55a05b5ccf447739046d5456"
   },
   "p1zJDwQ7km": {
     "arxiv_url": "https://arxiv.org/abs/2609.33288v1",
