@@ -41,7 +41,7 @@ ARXIV_ABSTRACT_URL = re.compile(r"https://arxiv\.org/abs/\d{4}\.\d{4,5}(?:v[1-9]
 FIELDS = ["rating", "confidence", "quality", "clarity", "soundness", "presentation", "contribution", "informativeness", "significance", "originality"]
 ACCEPTED_STATUSES = {"accepted", "accept", "published", "poster", "oral", "spotlight", "highlight", "award candidate"}
 NON_ACCEPTED_STATUSES = {"reject", "rejected", "desk reject", "withdraw", "withdrawn", "retracted acceptance"}
-NO_DECISION_STATUSES = {"journal presentation", "work-in-progress", "poster (program only)", "oral (program only)", "demo (program only)", "mirror only", "findings",
+NO_DECISION_STATUSES = {"journal presentation", "work-in-progress", "mirror only", "findings",
                         *map(str.casefold, PUBLICATION_NOTICE_STATUSES)}
 
 
@@ -50,7 +50,7 @@ def decision_counts(rows, statistics=None):
     statuses = [str(row.get("status") or "").strip().casefold() for row in rows
                 if row.get("program_type") not in excluded_tracks]
     # Program-only appearances and publication notices do not establish a paper decision.
-    statuses = [status for status in statuses if status not in NO_DECISION_STATUSES]
+    statuses = [status for status in statuses if status not in NO_DECISION_STATUSES and not status.endswith(" (program only)")]
     accepted = sum(status in ACCEPTED_STATUSES for status in statuses)
     counts = {"acceptedPaperCount": accepted,
               "pendingDecisionCount": sum(status not in ACCEPTED_STATUSES | NON_ACCEPTED_STATUSES for status in statuses),

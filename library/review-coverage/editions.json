@@ -2,10 +2,10 @@
   "checked_at": "2026-12-01",
   "measure": "按届次及论文 ID 计数。会议审稿覆盖数使用可追溯的公开评审段落。受邀期刊展示、MLRC 复现展示与仅日程收录的演示另计。",
   "totals": {
-    "papers": 155488,
+    "papers": 155490,
     "with_text": 96232,
     "checked_empty": 2481,
-    "without_verified_result": 56349,
+    "without_verified_result": 56351,
     "review_notes": 338291,
     "journal_presentations": 408,
     "demo_presentations": 2,
@@ -27,10 +27,10 @@
       "review_notes": 0
     },
     "release_unconfirmed": {
-      "papers": 25096,
+      "papers": 25098,
       "with_text": 0,
       "checked_empty": 0,
-      "without_verified_result": 24890,
+      "without_verified_result": 24892,
       "review_notes": 0,
       "journal_presentations": 204,
       "demo_presentations": 2
@@ -438,10 +438,10 @@
         "label": "公开资料介绍了论文或评审流程，尚未核实面向公众的逐篇审稿正文来源。",
         "url": "https://2026.ieeeicassp.org/camera-ready-instructions/"
       },
-      "papers": 4731,
+      "papers": 4733,
       "with_text": 0,
       "checked_empty": 0,
-      "without_verified_result": 4584,
+      "without_verified_result": 4586,
       "review_notes": 0,
       "journal_presentations": 147,
       "publisher_metadata": {

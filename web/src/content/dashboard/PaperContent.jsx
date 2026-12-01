@@ -15,7 +15,7 @@ export function missingAbstractNotice(metadata, paper) {
   if (paper.status === "Publication Removed") return "出版方已撤下此文。";
   if (paper.status === "Correction Notice" || paper.status === "Removal Notice") return "通知内容见出版方原始页面。";
   if (isICIPAcceptanceRecord(metadata, paper)) return "官方录取名单提供题名和作者，尚未取得公开摘要。";
-  if (paper.status === "Poster (program only)" || paper.status === "Oral (program only)") {
+  if (paper.status.endsWith(" (program only)")) {
     return "这项工作收录自官方日程，尚未取得公开摘要。";
   }
 }

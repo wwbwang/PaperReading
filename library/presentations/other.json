@@ -5351,9 +5351,10 @@
       "Poster": "https://cmsworkshops.com/ICASSP2026/technical_program.php",
       "Challenge Winner": "https://fchest.github.io/icassp-aad/",
       "Runner-Up": "https://fchest.github.io/icassp-aad/",
-      "Challenge Third Place": "https://fchest.github.io/icassp-aad/"
+      "Challenge Third Place": "https://fchest.github.io/icassp-aad/",
+      "Satellite Workshop": "https://2026.ieeeicassp.org/satellite-workshops/"
     },
-    "note": "官方日程有 148 个口头场次、385 个海报场次，共 880 条 Oral 和 3,788 个海报展位。两个展位对应同一篇正式出版论文，按论文去重后可筛选 3,787 篇 Poster。其中 870 条 Oral 和 3,647 条 Poster 已关联 IEEE 会议论文集，147 条已核实为期刊论文展示，3 条仅按官方日程收录。期刊展示和仅见于日程的记录不计入会议论文集数。 另按 EEG-AAD 官方榜单及对应论文、作者项目资料核实 4 篇报告的挑战赛名次。",
+    "note": "官方日程有 148 个口头场次、385 个海报场次，共 880 条 Oral 和 3,788 个海报展位。两个展位对应同一篇正式出版论文，按论文去重后可筛选 3,787 篇 Poster。其中 870 条 Oral 和 3,647 条 Poster 已关联 IEEE 会议论文集，147 条已核实为期刊论文展示，3 条仅按官方日程收录。期刊展示和仅见于日程的记录不计入会议论文集数。 另按 EEG-AAD 官方榜单及对应论文、作者项目资料核实 4 篇报告的挑战赛名次。 卫星工作坊另有 66 条展示，64 篇已对应 IEEE 正式论文集，2 条仅有官方日程。",
     "groupIds": {
       "Oral": [
         "003452e1ec268449a32b9229",
@@ -10180,7 +10181,8 @@
     "sources": [
       "https://cmsworkshops.com/ICASSP2026/technical_program.php",
       "https://2026.ieeeicassp.org/publishing-and-paper-presentation-options/",
-      "https://fchest.github.io/icassp-aad/"
+      "https://fchest.github.io/icassp-aad/",
+      "https://2026.ieeeicassp.org/satellite-workshops/"
     ],
     "groupEvidence": {
       "Challenge Winner": {
@@ -10193,7 +10195,80 @@
       "Challenge Third Place": {
         "14eff3b5e53ce01b3bb59bac": "https://fchest.github.io/icassp-aad/#:~:text=Track%202%3A%20Cross-session",
         "icassp-2026-program-19006": "https://fchest.github.io/icassp-aad/#:~:text=Invincible"
+      },
+      "Satellite Workshop": {
+        "02d849f618496b36126cf9ac": "https://cmsworkshops.com/ICASSP2026/view_paper.php?PaperNum=18791",
+        "041c25ed3ed0fb7b84252bff": "https://cmsworkshops.com/ICASSP2026/view_paper.php?PaperNum=18816",
+        "07b55a486905e6b20964bc70": "https://cmsworkshops.com/ICASSP2026/view_paper.php?PaperNum=18853",
+        "0d6a735be5f76e7f428ec401": "https://cmsworkshops.com/ICASSP2026/view_paper.php?PaperNum=18810",
+        "0d92da7789053fc26106ff16": "https://cmsworkshops.com/ICASSP2026/view_paper.php?PaperNum=18805",
+        "10271a8bb4aec17a4fecda76": "https://cmsworkshops.com/ICASSP2026/view_paper.php?PaperNum=18779",
+        "11f98d0f2659e7c4646fad34": "https://cmsworkshops.com/ICASSP2026/view_paper.php?PaperNum=18822",
+        "127e0ab967dd30af08ccb515": "https://cmsworkshops.com/ICASSP2026/view_paper.php?PaperNum=18795",
+        "129be8d8f66d9428e1d19207": "https://cmsworkshops.com/ICASSP2026/view_paper.php?PaperNum=18745",
+        "13a262468f66f1fe16fd9679": "https://cmsworkshops.com/ICASSP2026/view_paper.php?PaperNum=18849",
+        "1897493b1d61ccb7aebfb332": "https://cmsworkshops.com/ICASSP2026/view_paper.php?PaperNum=18852",
+        "1c3f09d9513743a7eee7195d": "https://cmsworkshops.com/ICASSP2026/view_paper.php?PaperNum=18843",
+        "1d5294f215341fcc7ab80848": "https://cmsworkshops.com/ICASSP2026/view_paper.php?PaperNum=18742",
+        "226191df00d2eed3b7b5da1a": "https://cmsworkshops.com/ICASSP2026/view_paper.php?PaperNum=18812",
+        "23390080409c4964a1b1e7d3": "https://cmsworkshops.com/ICASSP2026/view_paper.php?PaperNum=18792",
+        "28432b8682a01590fa710cc4": "https://cmsworkshops.com/ICASSP2026/view_paper.php?PaperNum=18747",
+        "2c1c4770dcf8ad53e35d6641": "https://cmsworkshops.com/ICASSP2026/view_paper.php?PaperNum=18758",
+        "2da4968e3c387b292f47f820": "https://cmsworkshops.com/ICASSP2026/view_paper.php?PaperNum=18785",
+        "310559a538bc29116f214285": "https://cmsworkshops.com/ICASSP2026/view_paper.php?PaperNum=18766",
+        "39243404e45c4e7501e3134e": "https://cmsworkshops.com/ICASSP2026/view_paper.php?PaperNum=18714",
+        "3a561cc07d5a539a5694d24e": "https://cmsworkshops.com/ICASSP2026/view_paper.php?PaperNum=18814",
+        "48830108d2c2231c38014c75": "https://cmsworkshops.com/ICASSP2026/view_paper.php?PaperNum=18859",
+        "577a06eb23f4f6f7db46c4ca": "https://cmsworkshops.com/ICASSP2026/view_paper.php?PaperNum=18802",
+        "5c9cbfbf71e3ab0ff2edec90": "https://cmsworkshops.com/ICASSP2026/view_paper.php?PaperNum=18780",
+        "6442a3d60c70829e986d8864": "https://cmsworkshops.com/ICASSP2026/view_paper.php?PaperNum=18841",
+        "6c4c4debe77140f5cb1a454c": "https://cmsworkshops.com/ICASSP2026/view_paper.php?PaperNum=18830",
+        "77aaa03ed974546ca63c9838": "https://cmsworkshops.com/ICASSP2026/view_paper.php?PaperNum=18799",
+        "86c70c3c6c869a5d42bd3f0a": "https://cmsworkshops.com/ICASSP2026/view_paper.php?PaperNum=18844",
+        "8d475d6b86cf4458e31e3df4": "https://cmsworkshops.com/ICASSP2026/view_paper.php?PaperNum=18772",
+        "8e0c08ba798720efb49ba61d": "https://cmsworkshops.com/ICASSP2026/view_paper.php?PaperNum=18847",
+        "8f687b5567b95518546d7c6b": "https://cmsworkshops.com/ICASSP2026/view_paper.php?PaperNum=18789",
+        "8fe595cd9c781df98f4a9ef2": "https://cmsworkshops.com/ICASSP2026/view_paper.php?PaperNum=18748",
+        "92a8b305c19bc92e6858a0f7": "https://cmsworkshops.com/ICASSP2026/view_paper.php?PaperNum=18807",
+        "a3b6a5ec9bbc46f52a3d5df8": "https://cmsworkshops.com/ICASSP2026/view_paper.php?PaperNum=18796",
+        "a5160b3c05ed401a6ca23c34": "https://cmsworkshops.com/ICASSP2026/view_paper.php?PaperNum=18784",
+        "a9e2a32ea74abf70061bf51e": "https://cmsworkshops.com/ICASSP2026/view_paper.php?PaperNum=18787",
+        "ae838cbb8fd17445a20e4810": "https://cmsworkshops.com/ICASSP2026/view_paper.php?PaperNum=18801",
+        "b1f1fdaf638f2a59456b1d05": "https://cmsworkshops.com/ICASSP2026/view_paper.php?PaperNum=18825",
+        "b282b999efee6a5c5f36731a": "https://cmsworkshops.com/ICASSP2026/view_paper.php?PaperNum=18793",
+        "b4b5d6dc41c3f3af25d8855c": "https://cmsworkshops.com/ICASSP2026/view_paper.php?PaperNum=18777",
+        "b580c37fe7e54f90170ccb4a": "https://cmsworkshops.com/ICASSP2026/view_paper.php?PaperNum=18851",
+        "b8f4c084aa9f4a078724b4da": "https://cmsworkshops.com/ICASSP2026/view_paper.php?PaperNum=18794",
+        "bc26e3becb1fa0aee09e273b": "https://cmsworkshops.com/ICASSP2026/view_paper.php?PaperNum=18854",
+        "c4af70389f0d52caf0559c04": "https://cmsworkshops.com/ICASSP2026/view_paper.php?PaperNum=18740",
+        "c7e35014d72a65ac12793f5f": "https://cmsworkshops.com/ICASSP2026/view_paper.php?PaperNum=18848",
+        "ccc810e3ba5436b003edbcfa": "https://cmsworkshops.com/ICASSP2026/view_paper.php?PaperNum=18759",
+        "cf8b7b682ce6e400d62b8f2f": "https://cmsworkshops.com/ICASSP2026/view_paper.php?PaperNum=18842",
+        "d50ca8967307438e95c7299f": "https://cmsworkshops.com/ICASSP2026/view_paper.php?PaperNum=18786",
+        "d74f09e60d1ed3bb69651d86": "https://cmsworkshops.com/ICASSP2026/view_paper.php?PaperNum=18788",
+        "e029398e51c1eeab96566989": "https://cmsworkshops.com/ICASSP2026/view_paper.php?PaperNum=18775",
+        "e056d368aae69f2268cfa1c7": "https://cmsworkshops.com/ICASSP2026/view_paper.php?PaperNum=18770",
+        "e1cf1ba4757d19169474b270": "https://cmsworkshops.com/ICASSP2026/view_paper.php?PaperNum=18827",
+        "e4db43177946ce0747f98db4": "https://cmsworkshops.com/ICASSP2026/view_paper.php?PaperNum=18757",
+        "e7d295f518e26ee557658cc0": "https://cmsworkshops.com/ICASSP2026/view_paper.php?PaperNum=18815",
+        "ea63a22634136bd5c7ee917f": "https://cmsworkshops.com/ICASSP2026/view_paper.php?PaperNum=18743",
+        "ecfcbdad43dfdab785521065": "https://cmsworkshops.com/ICASSP2026/view_paper.php?PaperNum=18753",
+        "ed87e7dc4295f3c16bf14b39": "https://cmsworkshops.com/ICASSP2026/view_paper.php?PaperNum=18776",
+        "edfd4a91f77f8c00315f2df5": "https://cmsworkshops.com/ICASSP2026/view_paper.php?PaperNum=18820",
+        "ee56f75c49eaf6bb3d0394df": "https://cmsworkshops.com/ICASSP2026/view_paper.php?PaperNum=18778",
+        "f43d336acad08e0baf8d3693": "https://cmsworkshops.com/ICASSP2026/view_paper.php?PaperNum=18800",
+        "f96fd4034f1a9f256e38da36": "https://cmsworkshops.com/ICASSP2026/view_paper.php?PaperNum=18768",
+        "fa860fe819982c283fae3718": "https://cmsworkshops.com/ICASSP2026/view_paper.php?PaperNum=18761",
+        "fa9b6ed5cc15b01bfe13b383": "https://cmsworkshops.com/ICASSP2026/view_paper.php?PaperNum=18818",
+        "fd05cce76198893a83660170": "https://cmsworkshops.com/ICASSP2026/view_paper.php?PaperNum=18771",
+        "icassp-2026-program-18763": "https://cmsworkshops.com/ICASSP2026/view_paper.php?PaperNum=18763",
+        "icassp-2026-program-18819": "https://cmsworkshops.com/ICASSP2026/view_paper.php?PaperNum=18819"
       }
+    },
+    "officialCounts": {
+      "Oral": 880,
+      "Poster": 3787,
+      "Satellite Workshop": 66
     }
   },
   "icassp/2027": {

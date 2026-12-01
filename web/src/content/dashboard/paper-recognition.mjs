@@ -10,7 +10,7 @@ const AWARDS = [
   "CVPR Compute Gold Star", "CVPR Compute Transparency Champion", "Efficient CVPR Badge",
 ];
 const PRESENTATIONS = ["Oral", "Oral (SIGGRAPH Asia)", "Spotlight", "Highlight", "Poster", "Journal Presentation"];
-const TRACKS = ["Creative AI Track"];
+const TRACKS = ["Creative AI Track", "Satellite Workshop"];
 const GROUPS = [...AWARDS, ...PRESENTATIONS, ...TRACKS];
 // These groups require an explicit list of papers.
 const auditedOnly = new Set(["Poster", "Journal Presentation", ...TRACKS]);
