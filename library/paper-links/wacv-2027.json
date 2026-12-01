@@ -17,7 +17,15 @@
   "00e8e315d8e9ca75fe93764a": {
     "arxiv_url": "https://arxiv.org/abs/2610.25369v2",
     "arxiv_title": "Painting Change Map as guidance for generating painting processes",
-    "arxiv_author_roster_hash": "25c0d668b2764ae8a95558d0fab640bf0573d60c50c4f1641940f70543827a42"
+    "arxiv_author_roster_hash": "25c0d668b2764ae8a95558d0fab640bf0573d60c50c4f1641940f70543827a42",
+    "related_source": {
+      "evidence_url": "https://wacv.thecvf.com/static/virtual/data/wacv-2027-orals-posters.json",
+      "label": "官方日程所列代码仓库",
+      "original_url": "https://wacv.thecvf.com/virtual/2027/poster/1674",
+      "title": "Painting Change Map as guidance for generating painting processes",
+      "url": "https://github.com/Markus-Pobitzer/painting-change-map",
+      "verified_at": "2026-12-01"
+    }
   },
   "01dc555b59d3f9d8502eaa9b": {
     "arxiv_url": "https://arxiv.org/abs/2606.17296v1",
@@ -77,12 +85,30 @@
   "0959ec1a268eb26ffd0de3de": {
     "arxiv_url": "https://arxiv.org/abs/2610.38007v2",
     "arxiv_title": "Frequency-Adaptive Gaussian Grids for Efficient Image Representation",
-    "arxiv_author_roster_hash": "a3c47052fff3416b96ee7b162f02084241ef9a462cadc7264f1f899d606ca539"
+    "arxiv_author_roster_hash": "a3c47052fff3416b96ee7b162f02084241ef9a462cadc7264f1f899d606ca539",
+    "related_source": {
+      "evidence_url": "https://wacv.thecvf.com/static/virtual/data/wacv-2027-orals-posters.json",
+      "label": "官方日程所列项目页",
+      "original_url": "https://wacv.thecvf.com/virtual/2027/poster/1681",
+      "title": "Frequency-Adaptive Gaussian Grids for Efficient Image Representation",
+      "url": "https://evdkv.github.io/projects/gaussian-grids/index.html",
+      "verified_at": "2026-12-01"
+    }
   },
   "0976462d36ad618bcaabd1d3": {
     "arxiv_url": "https://arxiv.org/abs/2505.21698v3",
     "arxiv_title": "Adapting Foundation Vision-Language Models to Medical Diagnosis via Query-Driven Expert Bridging",
     "arxiv_author_roster_hash": "e4d5505635f67067693be393374e306846b893c492dde048e77c2c19e34e690f"
+  },
+  "09ae15fc7d79d171001bf2cb": {
+    "related_source": {
+      "evidence_url": "https://wacv.thecvf.com/static/virtual/data/wacv-2027-orals-posters.json",
+      "label": "官方日程所列项目页",
+      "original_url": "https://wacv.thecvf.com/virtual/2027/poster/2315",
+      "title": "Multi-Object Vector Sketch Animation via Occlusion Resolution and Motion Planning Choreography",
+      "url": "https://actrinh.github.io/OmniScribble/",
+      "verified_at": "2026-12-01"
+    }
   },
   "0a54171df7cc1d3081a6c6e0": {
     "arxiv_url": "https://arxiv.org/abs/2606.01612v1",
@@ -224,6 +250,26 @@
     "arxiv_title": "Explicit Frictional Contact Modeling in Neural Garment Simulation",
     "arxiv_author_roster_hash": "dfe17f6f95f6a9960ca364cdd8a4d6cb9f1523dae917ac41663f8aa44865ab48"
   },
+  "17e144ddf8b75f3d3f66dc5f": {
+    "related_source": {
+      "evidence_url": "https://wacv.thecvf.com/static/virtual/data/wacv-2027-orals-posters.json",
+      "label": "官方日程所列项目页",
+      "original_url": "https://wacv.thecvf.com/virtual/2027/poster/2076",
+      "title": "Recovering Diversity in Distilled Diffusion Models via Low-Rank Policy-Optimized Merging",
+      "url": "https://seohoiki3215.github.io/DiffMerge_project_page/",
+      "verified_at": "2026-12-01"
+    }
+  },
+  "18349343dd325bfcb6768f18": {
+    "related_source": {
+      "evidence_url": "https://wacv.thecvf.com/static/virtual/data/wacv-2027-orals-posters.json",
+      "label": "官方日程所列项目页",
+      "original_url": "https://wacv.thecvf.com/virtual/2027/poster/1813",
+      "title": "AssemblyHands-X: Modeling Hand, Body, and Visual Context for Understanding Bimanual Human Activities",
+      "url": "https://tatsubanno.github.io/assemblyhands-x/",
+      "verified_at": "2026-12-01"
+    }
+  },
   "184426cdec448209ed8e102d": {
     "arxiv_url": "https://arxiv.org/abs/2607.10575v2",
     "arxiv_title": "Why Domain Matters: Domain-Aware Benchmarking of Underwater Object Detection and Annotation Quality",
@@ -244,6 +290,16 @@
     "arxiv_title": "From Next Day Wildfire to Next Days Wildfire: A New Multi-Continent Dataset of Active-Fire Spread for Sequence-to-Sequence Forecasting",
     "arxiv_author_roster_hash": "cc45226f7947ac2b02dcfcf13b359b5fdee7f4ffb049957504bf4237593478db"
   },
+  "1b26f77f4c2ea297b1ba78a3": {
+    "related_source": {
+      "evidence_url": "https://wacv.thecvf.com/static/virtual/data/wacv-2027-orals-posters.json",
+      "label": "官方日程所列代码仓库",
+      "original_url": "https://wacv.thecvf.com/virtual/2027/poster/2498",
+      "title": "Stable-Regime Segmentation of Competitive Dyadic Fencing Interactions",
+      "url": "https://github.com/uranitonium/relis",
+      "verified_at": "2026-12-01"
+    }
+  },
   "1b3bed53149ad7808ee84c14": {
     "arxiv_url": "https://arxiv.org/abs/2609.15320v1",
     "arxiv_title": "Hypergraph-Regularized Gramian Volumes for Multimodal Retrieval",
@@ -253,6 +309,16 @@
     "arxiv_url": "https://arxiv.org/abs/2609.02018v1",
     "arxiv_title": "Source-Free Class Relearning: Diagnosing Forgetting in Class Unlearning",
     "arxiv_author_roster_hash": "b831be72fbba81887885014380db5940f4f92f5d94be8c5b7b102491999a360e"
+  },
+  "1bf314af9c1dadfd6bd5eb1d": {
+    "related_source": {
+      "evidence_url": "https://wacv.thecvf.com/static/virtual/data/wacv-2027-orals-posters.json",
+      "label": "官方日程所列项目页",
+      "original_url": "https://wacv.thecvf.com/virtual/2027/poster/1771",
+      "title": "GimbalBlur: IMU-Paired Multi-Device Deblurring Benchmark in the Wild",
+      "url": "https://akionu.github.io/GimbalBlur/",
+      "verified_at": "2026-12-01"
+    }
   },
   "1c2ca8aeb26998980c5163b1": {
     "arxiv_url": "https://arxiv.org/abs/2611.07811v1",
@@ -339,6 +405,16 @@
     "arxiv_title": "CRAD: Class-wise Reliability-Aware Distillation for Decentralized Heterogeneous Federated Learning",
     "arxiv_author_roster_hash": "7eca93370c2437154c899436d49839fed7c94e00d99e97d3711c6d5281ad31c5"
   },
+  "28135b94d6cc7b3eba8954c9": {
+    "related_source": {
+      "evidence_url": "https://wacv.thecvf.com/static/virtual/data/wacv-2027-orals-posters.json",
+      "label": "官方日程所列项目页",
+      "original_url": "https://wacv.thecvf.com/virtual/2027/poster/2316",
+      "title": "SketchBloom: Training-Free Vector Sketch Outpainting with Stroke-Level Style Control",
+      "url": "https://khangcntn123.github.io/SketchBloom/",
+      "verified_at": "2026-12-01"
+    }
+  },
   "28af6fa9277318f0f2a4149d": {
     "arxiv_url": "https://arxiv.org/abs/2610.32517v1",
     "arxiv_title": "VERA-Hand: A Verified Multidimensional Benchmark for 2D Hand Pose Estimation in Third-Person Dynamic Gesture Videos",
@@ -362,7 +438,15 @@
   "2ba8386ad0ac8384bc8b2074": {
     "arxiv_url": "https://arxiv.org/abs/2609.34895v3",
     "arxiv_title": "LVMT: Video Mask Transformer for Long-term Video Segmentation",
-    "arxiv_author_roster_hash": "f05cd4c09a1752be8e863fa4357cd876f8bfe5b527a9374b6b033c6f8b689275"
+    "arxiv_author_roster_hash": "f05cd4c09a1752be8e863fa4357cd876f8bfe5b527a9374b6b033c6f8b689275",
+    "related_source": {
+      "evidence_url": "https://wacv.thecvf.com/static/virtual/data/wacv-2027-orals-posters.json",
+      "label": "官方日程所列项目页",
+      "original_url": "https://wacv.thecvf.com/virtual/2027/poster/1799",
+      "title": "LVMT: Video Mask Transformer for Long-term Video Segmentation",
+      "url": "https://tue-mps.github.io/lvmt/",
+      "verified_at": "2026-12-01"
+    }
   },
   "2bcf54c27cca956ec1eb6e8f": {
     "arxiv_url": "https://arxiv.org/abs/2610.34403v1",
@@ -492,7 +576,15 @@
   "3c08e4c067ab820f57751fc5": {
     "arxiv_url": "https://arxiv.org/abs/2510.15520v2",
     "arxiv_title": "Discovering Intersectional Bias via Directional Alignment in Face Recognition Embeddings",
-    "arxiv_author_roster_hash": "fcb320a17bcd6a7274b8e4fd55f9d680f4107c7f3c48c1e1bff24ef417cc091c"
+    "arxiv_author_roster_hash": "fcb320a17bcd6a7274b8e4fd55f9d680f4107c7f3c48c1e1bff24ef417cc091c",
+    "related_source": {
+      "evidence_url": "https://wacv.thecvf.com/static/virtual/data/wacv-2027-orals-posters.json",
+      "label": "官方日程所列代码仓库",
+      "original_url": "https://wacv.thecvf.com/virtual/2027/poster/1798",
+      "title": "Discovering Intersectional Bias via Directional Alignment in Face Recognition Embeddings",
+      "url": "https://github.com/ignacioserna/LatentAlign",
+      "verified_at": "2026-12-01"
+    }
   },
   "3cfc34161d755fc66059c852": {
     "arxiv_url": "https://arxiv.org/abs/2611.23600v1",
@@ -552,7 +644,15 @@
   "41b6fb571987eba40da8a56c": {
     "arxiv_url": "https://arxiv.org/abs/2611.02581v1",
     "arxiv_title": "SMILE: A Structured Multi-Agent Clinical Reasoning for Liver Ultrasound Understanding",
-    "arxiv_author_roster_hash": "f9b76f618d829da92bb7b3461df93e0f85c9134c4f861df880e633c8eac4633d"
+    "arxiv_author_roster_hash": "f9b76f618d829da92bb7b3461df93e0f85c9134c4f861df880e633c8eac4633d",
+    "related_source": {
+      "evidence_url": "https://wacv.thecvf.com/static/virtual/data/wacv-2027-orals-posters.json",
+      "label": "官方日程所列项目页",
+      "original_url": "https://wacv.thecvf.com/virtual/2027/poster/2211",
+      "title": "SMILE: A Structured Multi-Agent Clinical Reasoning for Liver Ultrasound Understanding",
+      "url": "https://cmme-lab.github.io/SMILE",
+      "verified_at": "2026-12-01"
+    }
   },
   "4432079d3114ad29cc8d1635": {
     "arxiv_url": "https://arxiv.org/abs/2603.12421v2",
@@ -572,7 +672,15 @@
   "46dae97391f22cdacaab0486": {
     "arxiv_url": "https://arxiv.org/abs/2611.06258v1",
     "arxiv_title": "CrossPressor: Scalable Cross-View Fusion for Feed-Forward 3D Gaussian Splatting",
-    "arxiv_author_roster_hash": "f043c8ecc1f9beada65f69b6c6c10187baf085536e35b89d6f5336e658a3dc47"
+    "arxiv_author_roster_hash": "f043c8ecc1f9beada65f69b6c6c10187baf085536e35b89d6f5336e658a3dc47",
+    "related_source": {
+      "evidence_url": "https://wacv.thecvf.com/static/virtual/data/wacv-2027-orals-posters.json",
+      "label": "官方日程所列项目页",
+      "original_url": "https://wacv.thecvf.com/virtual/2027/poster/1974",
+      "title": "CrossPressor: Scalable Cross-View Fusion for Feed-Forward 3D Gaussian Splatting",
+      "url": "https://yuhsihu.github.io/CrossPressor/",
+      "verified_at": "2026-12-01"
+    }
   },
   "47cbd367fc17406217c81b70": {
     "arxiv_url": "https://arxiv.org/abs/2610.33059v1",
@@ -581,11 +689,14 @@
   },
   "4984f48594ff7cf2b0e4e5e1": {
     "related_source": {
-      "title": "Sparse Groundings: A Benchmark for Auditing Visual Representation Claims",
-      "original_url": "https://wacv.thecvf.com/virtual/2027/poster/2297",
-      "url": "https://mechinterpworkshop.com/posters/virtual/#:~:text=Sparse%20Groundings",
+      "authors": [
+        "Felipe Parodi",
+        "Melanie Segado"
+      ],
       "label": "ICML 2026 Mechanistic Interpretability 工作坊海报",
-      "authors": ["Felipe Parodi", "Melanie Segado"],
+      "original_url": "https://wacv.thecvf.com/virtual/2027/poster/2297",
+      "title": "Sparse Groundings: A Benchmark for Auditing Visual Representation Claims",
+      "url": "https://mechinterpworkshop.com/posters/virtual/#:~:text=Sparse%20Groundings",
       "verified_at": "2026-11-29"
     }
   },
@@ -597,7 +708,15 @@
   "4a139add81a04555d4106bc1": {
     "arxiv_url": "https://arxiv.org/abs/2610.27298v1",
     "arxiv_title": "Generalizing Multimodal Foundational Models in Context-Driven Class Incremental Learning",
-    "arxiv_author_roster_hash": "6fd55193e4f02fc2a98f0f414d786fadc55d1ad6ab767a5c54e492fbecc268dd"
+    "arxiv_author_roster_hash": "6fd55193e4f02fc2a98f0f414d786fadc55d1ad6ab767a5c54e492fbecc268dd",
+    "related_source": {
+      "evidence_url": "https://wacv.thecvf.com/static/virtual/data/wacv-2027-orals-posters.json",
+      "label": "官方日程所列代码仓库",
+      "original_url": "https://wacv.thecvf.com/virtual/2027/poster/1772",
+      "title": "Generalizing Multimodal Foundational Models in Context-Driven Class Incremental Learning",
+      "url": "https://github.com/avigupta2798/MFM-CIL",
+      "verified_at": "2026-12-01"
+    }
   },
   "4afe023bd1911577eaa3b9ad": {
     "arxiv_url": "https://arxiv.org/abs/2508.11870v2",
@@ -642,7 +761,15 @@
   "51a5565698a5453d92f04d41": {
     "arxiv_url": "https://arxiv.org/abs/2611.03098v1",
     "arxiv_title": "Ray-SCR: Generalizing Scene Coordinate Regression Across Camera Models",
-    "arxiv_author_roster_hash": "114c340879fdf49a843d066ef7f78a1b5d9aaf55a52869b75ead9b9639164e12"
+    "arxiv_author_roster_hash": "114c340879fdf49a843d066ef7f78a1b5d9aaf55a52869b75ead9b9639164e12",
+    "related_source": {
+      "evidence_url": "https://wacv.thecvf.com/static/virtual/data/wacv-2027-orals-posters.json",
+      "label": "官方日程所列项目页",
+      "original_url": "https://wacv.thecvf.com/virtual/2027/poster/2362",
+      "title": "Ray-SCR: Generalizing Scene Coordinate Regression Across Camera Models",
+      "url": "https://jaeminch0.github.io/ray-scr-generalizing-scene-coordinate-regression-across-camera-models/",
+      "verified_at": "2026-12-01"
+    }
   },
   "51dd83ec78b1b6b5ec57a067": {
     "arxiv_url": "https://arxiv.org/abs/2610.32566v1",
@@ -697,12 +824,37 @@
   "58a71f20a2239fa16352fc45": {
     "arxiv_url": "https://arxiv.org/abs/2606.25732v2",
     "arxiv_title": "Efficient Real-World Dehazing via Physics-Inspired Global-Local Decoupling",
-    "arxiv_author_roster_hash": "9a257be33a1bd83fcbc7da1286edf6bf433bffcd674efd583b590e1f7a96a65c"
+    "arxiv_author_roster_hash": "9a257be33a1bd83fcbc7da1286edf6bf433bffcd674efd583b590e1f7a96a65c",
+    "related_source": {
+      "evidence_url": "https://wacv.thecvf.com/static/virtual/data/wacv-2027-orals-posters.json",
+      "label": "官方日程所列代码仓库",
+      "original_url": "https://wacv.thecvf.com/virtual/2027/poster/2294",
+      "title": "Efficient Real-World Dehazing via Physics-Inspired Global-Local Decoupling",
+      "url": "https://github.com/sc-30-bit/PGL-Net",
+      "verified_at": "2026-12-01"
+    }
   },
   "594c9636d69c1bdc75453d51": {
     "arxiv_url": "https://arxiv.org/abs/2611.16162v1",
     "arxiv_title": "GOOSELoc: A Multimodal Benchmark for Ground-to-Aerial Localization in Unstructured Off-Road Terrain",
     "arxiv_author_roster_hash": "5bfd5c92e8370611adcd45332759f0587870ef8b6c57042fb912f7501e8e7044"
+  },
+  "5a3a8965dcc0128367fb6a0d": {
+    "related_source": {
+      "evidence_url": "https://wacv.thecvf.com/static/virtual/data/wacv-2027-orals-posters.json",
+      "label": "官方日程所列代码仓库",
+      "official_program_author_variant": [
+        "Kyle Stein",
+        "Andrew Arash Mahyari",
+        "Guillermo Francia",
+        "Eman El-Sheikh",
+        "Jiangpeng He"
+      ],
+      "original_url": "https://wacv.thecvf.com/virtual/2027/poster/1984",
+      "title": "LSA-PAST: Layer-Specific Adaptation and Prototype Transport for Compositional Incremental Learning",
+      "url": "https://github.com/kylesteinuwf/Layer-Specific-Adaptation-with-Primitive-Guided-Stabilization",
+      "verified_at": "2026-12-01"
+    }
   },
   "5acd96d74007a0d0e761a65f": {
     "arxiv_url": "https://arxiv.org/abs/2509.24980v4",
@@ -742,7 +894,15 @@
   "6138a58eac0cde4cae81b4f4": {
     "arxiv_url": "https://arxiv.org/abs/2607.21628v3",
     "arxiv_title": "Wavelet Phase Diffusion for Structurally and Semantically Consistent Sim-to-Real Translation",
-    "arxiv_author_roster_hash": "68bcba4ee9138a0ceb67743c9f556e9f0ad72301d4e13779eb2db32bd62a74fb"
+    "arxiv_author_roster_hash": "68bcba4ee9138a0ceb67743c9f556e9f0ad72301d4e13779eb2db32bd62a74fb",
+    "related_source": {
+      "evidence_url": "https://wacv.thecvf.com/static/virtual/data/wacv-2027-orals-posters.json",
+      "label": "官方日程所列项目页",
+      "original_url": "https://wacv.thecvf.com/virtual/2027/poster/1746",
+      "title": "Wavelet Phase Diffusion for Structurally and Semantically Consistent Sim-to-Real Translation",
+      "url": "https://wavelet-phase-diffusion.kaiwenwang.cv/",
+      "verified_at": "2026-12-01"
+    }
   },
   "62129c4836627ecafaf9ae16": {
     "arxiv_url": "https://arxiv.org/abs/2603.24257v2",
@@ -767,7 +927,15 @@
   "63d62fef721dba9c319ea768": {
     "arxiv_url": "https://arxiv.org/abs/2610.34850v1",
     "arxiv_title": "Recovering Black-Box Point Cloud Models from Pose Shifts via Derivative-Free Optimization",
-    "arxiv_author_roster_hash": "8013cf9544cc0e55650ec7abe4b5c3a9c5989c9a25e6fd4019c6bbff543d1d12"
+    "arxiv_author_roster_hash": "8013cf9544cc0e55650ec7abe4b5c3a9c5989c9a25e6fd4019c6bbff543d1d12",
+    "related_source": {
+      "evidence_url": "https://wacv.thecvf.com/static/virtual/data/wacv-2027-orals-posters.json",
+      "label": "官方日程所列项目页",
+      "original_url": "https://wacv.thecvf.com/virtual/2027/poster/1698",
+      "title": "Recovering Black-Box Point Cloud Models from Pose Shifts via Derivative-Free Optimization",
+      "url": "https://shpark97.github.io/CanDO/",
+      "verified_at": "2026-12-01"
+    }
   },
   "64b553301f88dcc79067a2b7": {
     "arxiv_url": "https://arxiv.org/abs/2505.20858v3",
@@ -778,6 +946,21 @@
     "arxiv_url": "https://arxiv.org/abs/2610.35076v1",
     "arxiv_title": "Blendshape Generation for Models with Disconnected Parts: Adding ARKit/MediaPipe Blendshapes to Anime-Style Character Models",
     "arxiv_author_roster_hash": "3149e62e5bc4423fcf85bdb6df615309e2daf1872c038763ec128b094ed7542a"
+  },
+  "658ae8b073eb2b4cb6ede4bc": {
+    "arxiv_author_roster_hash": "5bfef98e8b3922a8f9ec1e330abaef71a43a1c109ef300aa51b545829950ff5b",
+    "arxiv_evidence": "题名一致，Praneetsai Vasu Iddamsetty 对应名单的 Praneetsai V Iddamsetty，其余三位作者一致；arXiv 确认 WACV 2027 并链接官方日程所列项目。",
+    "arxiv_source_url": "https://pervasiveautonomylab.github.io/personadrive-landpage/",
+    "arxiv_title": "PersonaDrive: Human-Style Retrieval-Augmented VLA Agents for Closed-Loop Driving Simulation",
+    "arxiv_url": "https://arxiv.org/abs/2606.12616v2",
+    "related_source": {
+      "evidence_url": "https://wacv.thecvf.com/static/virtual/data/wacv-2027-orals-posters.json",
+      "label": "官方日程所列项目页",
+      "original_url": "https://wacv.thecvf.com/virtual/2027/poster/2224",
+      "title": "PersonaDrive: Human-Style Retrieval-Augmented VLA Agents for Closed-Loop Driving Simulation",
+      "url": "https://pervasiveautonomylab.github.io/personadrive-landpage/",
+      "verified_at": "2026-12-01"
+    }
   },
   "66c94350c3adc6be7a55d7cf": {
     "arxiv_url": "https://arxiv.org/abs/2611.15760v1",
@@ -909,6 +1092,21 @@
     "arxiv_title": "LC-Flow: Learning Local Continuous Optical Flow and Confidence from Events",
     "arxiv_author_roster_hash": "15eac49efec11cfcf45246bbd7d1e39a607e39ce68a34e8028f31187c39c6646"
   },
+  "7676e6adf6ce6bf8c01ab0f3": {
+    "arxiv_author_roster_hash": "a109fb96d721783bb5eda2c933e5efe830b4270e1acf4897505d28cc40c1405c",
+    "arxiv_evidence": "官方结构化日程已改用与 arXiv 一致的 Multi-offset 题名，四位作者一致，官方日程所列仓库链接该版本。",
+    "arxiv_source_url": "https://github.com/suho-han/tmal",
+    "arxiv_title": "TMAL: Topology-preserving Multi-offset Affinity Learning for Curvilinear Structure Segmentation",
+    "arxiv_url": "https://arxiv.org/abs/2611.13511v1",
+    "related_source": {
+      "evidence_url": "https://wacv.thecvf.com/static/virtual/data/wacv-2027-orals-posters.json",
+      "label": "官方日程所列代码仓库",
+      "original_url": "https://wacv.thecvf.com/virtual/2027/poster/1837",
+      "title": "TMAL: Topology-preserving Multi-offset Affinity Learning for Curvilinear Structure Segmentation",
+      "url": "https://github.com/suho-han/tmal",
+      "verified_at": "2026-12-01"
+    }
+  },
   "770804b491fa302a3f574ae4": {
     "arxiv_url": "https://arxiv.org/abs/2611.05192v1",
     "arxiv_title": "From Natural Images to Medical Scans: Transferability of Diffusion Models for Medical Image Generation",
@@ -966,13 +1164,20 @@
   },
   "7f01340276e85ba2cc81cebf": {
     "related_source": {
-      "title": "Mitigating Shape-based Information Leakage in Point Cloud via Differentiable Center Learning",
-      "original_url": "https://wacv.thecvf.com/virtual/2027/poster/2639",
-      "url": "https://arxiv.org/abs/2402.02088v4",
-      "label": "arXiv 作者稿（题名和署名有变化）",
-      "source_title": "Mitigating Prior Shape Bias in Point Clouds via Differentiable Center Learning",
-      "authors": ["Zhe Li", "Xiying Wang", "Jinglin Zhao", "Zheng Wang", "Debin Liu", "Laurence T. Yang"],
+      "authors": [
+        "Zhe Li",
+        "Xiying Wang",
+        "Jinglin Zhao",
+        "Zheng Wang",
+        "Debin Liu",
+        "Laurence T. Yang"
+      ],
       "evidence_url": "https://gentlefress.github.io/publications/",
+      "label": "arXiv 作者稿（题名和署名有变化）",
+      "original_url": "https://wacv.thecvf.com/virtual/2027/poster/2639",
+      "source_title": "Mitigating Prior Shape Bias in Point Clouds via Differentiable Center Learning",
+      "title": "Mitigating Shape-based Information Leakage in Point Cloud via Differentiable Center Learning",
+      "url": "https://arxiv.org/abs/2402.02088v4",
       "verified_at": "2026-11-29"
     }
   },
@@ -994,7 +1199,15 @@
   "813b4e30d755ff36078b0ab6": {
     "arxiv_url": "https://arxiv.org/abs/2511.12708v3",
     "arxiv_title": "FSDAM: Few-Shot Driving Attention Modeling via Vision-Language Coupling",
-    "arxiv_author_roster_hash": "f52f358576ceb0802481c887c3b800e842a0b402d8e0507b2c3351bb6e253f12"
+    "arxiv_author_roster_hash": "f52f358576ceb0802481c887c3b800e842a0b402d8e0507b2c3351bb6e253f12",
+    "related_source": {
+      "evidence_url": "https://wacv.thecvf.com/static/virtual/data/wacv-2027-orals-posters.json",
+      "label": "官方日程所列项目页",
+      "original_url": "https://wacv.thecvf.com/virtual/2027/poster/1760",
+      "title": "FSDAM: Few-Shot Driving Attention Modeling via Vision-Language Coupling",
+      "url": "https://fsdam-vlc.github.io/",
+      "verified_at": "2026-12-01"
+    }
   },
   "819115ffd6bc65e6710c15b3": {
     "arxiv_url": "https://arxiv.org/abs/2610.38482v1",
@@ -1014,7 +1227,15 @@
   "83ebe1656566f29a4f3ae7ad": {
     "arxiv_url": "https://arxiv.org/abs/2611.03033v1",
     "arxiv_title": "GPU-Native Real-Time Textured Mesh Reconstruction with Seam-Aware Multi-View Radiometric Correction",
-    "arxiv_author_roster_hash": "2822a58e9ca1d36ded0c807eefb64dec4f49cf6ebee7d4d4f3dbd8637600d903"
+    "arxiv_author_roster_hash": "2822a58e9ca1d36ded0c807eefb64dec4f49cf6ebee7d4d4f3dbd8637600d903",
+    "related_source": {
+      "evidence_url": "https://wacv.thecvf.com/static/virtual/data/wacv-2027-orals-posters.json",
+      "label": "官方日程所列项目页",
+      "original_url": "https://wacv.thecvf.com/virtual/2027/poster/1676",
+      "title": "GPU-Native Real-Time Textured Mesh Reconstruction with Seam-Aware Multi-View Radiometric Correction",
+      "url": "https://unclearness.github.io/grtmesh/",
+      "verified_at": "2026-12-01"
+    }
   },
   "84463152f09c7899c80f260a": {
     "arxiv_url": "https://arxiv.org/abs/2610.41642v1",
@@ -1041,6 +1262,31 @@
     "arxiv_title": "All-For-One: Distilling Visual Foundation Models to a Fast, Memory-Efficient Visuomotor Policy",
     "arxiv_author_roster_hash": "85a8541a3eab320b000248220a10fb8bbf49a781c6daa2ffa4cf0cafe9fec5f0"
   },
+  "875b87b0d9b911f8dbe88d2a": {
+    "related_source": {
+      "evidence_url": "https://wacv.thecvf.com/static/virtual/data/wacv-2027-orals-posters.json",
+      "label": "官方日程所列代码仓库",
+      "original_url": "https://wacv.thecvf.com/virtual/2027/poster/1855",
+      "title": "CellUDA: Unsupervised Domain Adaptation for Cell Classification in Histopathology",
+      "url": "https://github.com/hp10086/CellUDA",
+      "verified_at": "2026-12-01"
+    }
+  },
+  "877f1bba99d52bbf228c9e33": {
+    "arxiv_author_roster_hash": "91c2b7a6e614687fa9b3f8367ceed1758f7de7ce13fc75b5a96f25bd70901eca",
+    "arxiv_evidence": "题名的 ≠ 在 arXiv 写作 LaTeX，完整署名一致，arXiv 与官方日程指向同一项目。",
+    "arxiv_source_url": "https://github.com/Ricky-S/futuresurf",
+    "arxiv_title": "Future Rendering ≠ Future Surface: A Benchmark and Dataset for Dynamic Surface Reconstruction Beyond the Observed Window",
+    "arxiv_url": "https://arxiv.org/abs/2607.21471v1",
+    "related_source": {
+      "evidence_url": "https://wacv.thecvf.com/static/virtual/data/wacv-2027-orals-posters.json",
+      "label": "官方日程所列代码仓库",
+      "original_url": "https://wacv.thecvf.com/virtual/2027/poster/2512",
+      "title": "Future Rendering ≠ Future Surface: A Benchmark and Dataset for Dynamic Surface Reconstruction Beyond the Observed Window",
+      "url": "https://github.com/Ricky-S/futuresurf",
+      "verified_at": "2026-12-01"
+    }
+  },
   "88fb36e719329bc03b7431f8": {
     "arxiv_url": "https://arxiv.org/abs/2607.00774v2",
     "arxiv_title": "Soft Mixture-of-Recursions: Going Deeper with Recursive Vision Transformers",
@@ -1054,7 +1300,15 @@
   "8bd8217dde0a7ce988dcda0d": {
     "arxiv_url": "https://arxiv.org/abs/2610.39584v1",
     "arxiv_title": "DOSE: Dominance-Guided Ordinal Severity Estimation from Sparse Relative Annotations",
-    "arxiv_author_roster_hash": "3265b17417960c7810740d70735df6358f572115d5f90b4499ab85ebd33dbb0c"
+    "arxiv_author_roster_hash": "3265b17417960c7810740d70735df6358f572115d5f90b4499ab85ebd33dbb0c",
+    "related_source": {
+      "evidence_url": "https://wacv.thecvf.com/static/virtual/data/wacv-2027-orals-posters.json",
+      "label": "官方日程所列项目页",
+      "original_url": "https://wacv.thecvf.com/virtual/2027/poster/2124",
+      "title": "DOSE: Dominance-Guided Ordinal Severity Estimation from Sparse Relative Annotations",
+      "url": "https://tushirsahu.github.io/DOSE/",
+      "verified_at": "2026-12-01"
+    }
   },
   "8c404e3af29a9f7ea1b1f447": {
     "arxiv_url": "https://arxiv.org/abs/2610.28289v1",
@@ -1125,6 +1379,21 @@
     "arxiv_url": "https://arxiv.org/abs/2606.14703v1",
     "arxiv_title": "Gaze Heads: How VLMs Look at What They Describe",
     "arxiv_author_roster_hash": "ff28d4a7785fe8d986941f08d4e6a00b0811cc4c11defd5ee3e1a21a750c43a2"
+  },
+  "948136e2042d69aae9d7124b": {
+    "arxiv_author_roster_hash": "2fd060012fd9560665068c07639f0705f431cf042e13a810ee6b89be024d9c9f",
+    "arxiv_evidence": "题名一致。作者项目页和 arXiv 均将 Farhan Ishmam 写作 Md Farhan Ishmam，并公开注明 WACV 2027 主会。",
+    "arxiv_source_url": "https://farhanishraq17.github.io/Viscurate-Website/",
+    "arxiv_title": "VisCurate: Evaluating Behavioral Equivalence of Visual Skills",
+    "arxiv_url": "https://arxiv.org/abs/2610.30405v2",
+    "related_source": {
+      "evidence_url": "https://wacv.thecvf.com/static/virtual/data/wacv-2027-orals-posters.json",
+      "label": "官方日程所列项目页",
+      "original_url": "https://wacv.thecvf.com/virtual/2027/poster/2652",
+      "title": "VisCurate: Evaluating Behavioral Equivalence of Visual Skills",
+      "url": "https://farhanishraq17.github.io/Viscurate-Website/",
+      "verified_at": "2026-12-01"
+    }
   },
   "949ed69094ca80d8014d7d5b": {
     "arxiv_url": "https://arxiv.org/abs/2603.06570v2",
@@ -1229,12 +1498,28 @@
   "a8e2e983b2b21bbc09850db5": {
     "arxiv_url": "https://arxiv.org/abs/2608.12035v3",
     "arxiv_title": "How Far from Clinical Deployment? Evaluating the Complete Unsupervised Domain Adaptation Pipeline in Medical Imaging",
-    "arxiv_author_roster_hash": "68a47dcc118609aa7f8e234bb2b984ad48a09a1e1c0150aa5e1952b8279a394b"
+    "arxiv_author_roster_hash": "68a47dcc118609aa7f8e234bb2b984ad48a09a1e1c0150aa5e1952b8279a394b",
+    "related_source": {
+      "evidence_url": "https://wacv.thecvf.com/static/virtual/data/wacv-2027-orals-posters.json",
+      "label": "官方日程所列项目页",
+      "original_url": "https://wacv.thecvf.com/virtual/2027/poster/1660",
+      "title": "How Far from Clinical Deployment? Evaluating the Complete Unsupervised Domain Adaptation Pipeline in Medical Imaging",
+      "url": "https://xiongyiheng.github.io/complete-uda-pipeline-site/",
+      "verified_at": "2026-12-01"
+    }
   },
   "a8f52b5ebf75c52ff47db031": {
     "arxiv_url": "https://arxiv.org/abs/2609.31651v1",
     "arxiv_title": "PalmLeaf-VQA: A Multi-Script Visual Question Answering Benchmark for Historical Palm-Leaf Manuscript Understanding Across Diverse Regions",
-    "arxiv_author_roster_hash": "9b034efba15624cdd2e66f1232a1e358c0a0bb017bea31cba3fbc805f88b27ba"
+    "arxiv_author_roster_hash": "9b034efba15624cdd2e66f1232a1e358c0a0bb017bea31cba3fbc805f88b27ba",
+    "related_source": {
+      "evidence_url": "https://wacv.thecvf.com/static/virtual/data/wacv-2027-orals-posters.json",
+      "label": "官方日程所列项目页",
+      "original_url": "https://wacv.thecvf.com/virtual/2027/poster/1747",
+      "title": "PalmLeaf-VQA: A Multi-Script Visual Question Answering Benchmark for Historical Palm-Leaf Manuscript Understanding Across Diverse Regions",
+      "url": "https://back-kh.github.io/palmleaf-vqa",
+      "verified_at": "2026-12-01"
+    }
   },
   "a911f44ef008c0bac66593cd": {
     "arxiv_url": "https://arxiv.org/abs/2606.24874v1",
@@ -1289,12 +1574,35 @@
   "b2be92f4d730b9fdcd3a371b": {
     "arxiv_url": "https://arxiv.org/abs/2610.28195v3",
     "arxiv_title": "Attractive Faces Skew Text-to-Image Reward Models and Leaderboards",
-    "arxiv_author_roster_hash": "0da9a87ef37dd84bf8a5c6463dfb365369fb500851b24b91c4109ff3a1ba9d10"
+    "arxiv_author_roster_hash": "0da9a87ef37dd84bf8a5c6463dfb365369fb500851b24b91c4109ff3a1ba9d10",
+    "related_source": {
+      "evidence_url": "https://wacv.thecvf.com/static/virtual/data/wacv-2027-orals-posters.json",
+      "label": "官方日程所列项目页",
+      "original_url": "https://wacv.thecvf.com/virtual/2027/poster/2023",
+      "title": "Attractive Faces Skew Text-to-Image Reward Models and Leaderboards",
+      "url": "https://harveymannering.github.io/AttractiveFaces/",
+      "verified_at": "2026-12-01"
+    }
   },
   "b402eee6ad0fc5c0200918c9": {
     "arxiv_url": "https://arxiv.org/abs/2512.05391v4",
     "arxiv_title": "LoC-Path: Learning to Compress for Pathology Multimodal Large Language Models",
     "arxiv_author_roster_hash": "da4ae8d0bd34f64cc96fdc327da26ce071fd0f46f70010500d926304d738291f"
+  },
+  "b4862480b8cde05deec4bedd": {
+    "arxiv_author_roster_hash": "140101f5c313be2d168ac1e8de56cf38961a3cdca949f0298942e5ced8fa68a2",
+    "arxiv_evidence": "题名副标题有变化，完整署名、ImageTime 方法名及官方日程所列项目相同。项目页明示该作者稿为全文。",
+    "arxiv_source_url": "https://gintmr.github.io/ImagineTime/",
+    "arxiv_title": "Can Image Models Imagine Time? ImageTime: A Novel Benchmark for Observable World-State Consistency",
+    "arxiv_url": "https://arxiv.org/abs/2606.10620v1",
+    "related_source": {
+      "evidence_url": "https://wacv.thecvf.com/static/virtual/data/wacv-2027-orals-posters.json",
+      "label": "官方日程所列项目页",
+      "original_url": "https://wacv.thecvf.com/virtual/2027/poster/2041",
+      "title": "Can Image Models Imagine Time? ImageTime: A Novel Benchmark for Observable World-State Consistency",
+      "url": "https://gintmr.github.io/ImagineTime/",
+      "verified_at": "2026-12-01"
+    }
   },
   "b4e71179e311766946824f1a": {
     "arxiv_url": "https://arxiv.org/abs/2610.39201v1",
@@ -1304,7 +1612,15 @@
   "b62f9a171635f431d720c43e": {
     "arxiv_url": "https://arxiv.org/abs/2610.32612v1",
     "arxiv_title": "DriveOSS: Dataset and Benchmark for 3D Anomaly Segmentation and Open-set Semantic Segmentation in Autonomous Driving",
-    "arxiv_author_roster_hash": "a361286767da9aa711d07d1e5e8beb2dd349a8c0c1032d5a88c0c7f6dada4318"
+    "arxiv_author_roster_hash": "a361286767da9aa711d07d1e5e8beb2dd349a8c0c1032d5a88c0c7f6dada4318",
+    "related_source": {
+      "evidence_url": "https://wacv.thecvf.com/static/virtual/data/wacv-2027-orals-posters.json",
+      "label": "官方日程所列项目页",
+      "original_url": "https://wacv.thecvf.com/virtual/2027/poster/2197",
+      "title": "DriveOSS: Dataset and Benchmark for 3D Anomaly Segmentation and Open-set Semantic Segmentation in Autonomous Driving",
+      "url": "https://bhanderisavan.github.io/publications/2027/driveoss/",
+      "verified_at": "2026-12-01"
+    }
   },
   "b66d018778e30990044698fb": {
     "arxiv_url": "https://arxiv.org/abs/2611.07502v2",
@@ -1341,6 +1657,16 @@
     "arxiv_title": "SurgTransfer: Multi-Step Latent Action Modeling for Action Transfer in Surgical World Model",
     "arxiv_author_roster_hash": "01af3a746622c0cbc11e512d085c9d7ad4640111774c28fb311c579fd7060a0f"
   },
+  "b8ecfd688ef623fb92cc865a": {
+    "related_source": {
+      "evidence_url": "https://wacv.thecvf.com/static/virtual/data/wacv-2027-orals-posters.json",
+      "label": "官方日程所列项目页",
+      "original_url": "https://wacv.thecvf.com/virtual/2027/poster/2408",
+      "title": "CSLR-XL: Scaling Continuous Sign Language Recognition with Synthetic Pretraining",
+      "url": "https://cogvis-cvssp.github.io/papers/cslrxl/",
+      "verified_at": "2026-12-01"
+    }
+  },
   "b9628e4cb2a9dcd59314a97e": {
     "arxiv_url": "https://arxiv.org/abs/2605.24420v2",
     "arxiv_title": "Batch Normalization Amplifies Memorization and Privacy Risks",
@@ -1374,7 +1700,30 @@
   "c058442827786536a8bc99bd": {
     "arxiv_url": "https://arxiv.org/abs/2610.34149v1",
     "arxiv_title": "Humans in Space: Can MLLMs Construct Human-Centric Spatial Understanding via Active Exocentric Exploration?",
-    "arxiv_author_roster_hash": "baf9be85bd31abe42f1c45e63feed58e8a6b138775476af9e5ad6ff9ede9b718"
+    "arxiv_author_roster_hash": "baf9be85bd31abe42f1c45e63feed58e8a6b138775476af9e5ad6ff9ede9b718",
+    "related_source": {
+      "evidence_url": "https://wacv.thecvf.com/static/virtual/data/wacv-2027-orals-posters.json",
+      "label": "官方日程所列项目页",
+      "original_url": "https://wacv.thecvf.com/virtual/2027/poster/1910",
+      "title": "Humans in Space: Can MLLMs Construct Human-Centric Spatial Understanding via Active Exocentric Exploration?",
+      "url": "https://gtc-gh.github.io/SATE-Bench/",
+      "verified_at": "2026-12-01"
+    }
+  },
+  "c0b80acfc6e4ae9747073cb1": {
+    "arxiv_author_roster_hash": "612b28abb9500fe43732e94405265c4296517b3e5723da07cddd078a3dc875d4",
+    "arxiv_evidence": "题名一致，Intaek Shin 对应名单的 In Taek Shin。作者稿注明 WACV 2027，官方日程所列仓库也直接链接到作者稿。",
+    "arxiv_source_url": "https://github.com/sejong-rcv/ST-Pruner",
+    "arxiv_title": "Don’t Ask the LLM: Visual Token Pruning with Spectral Structure and Semantic Relevance",
+    "arxiv_url": "https://arxiv.org/abs/2610.38303v1",
+    "related_source": {
+      "evidence_url": "https://wacv.thecvf.com/static/virtual/data/wacv-2027-orals-posters.json",
+      "label": "官方日程所列代码仓库",
+      "original_url": "https://wacv.thecvf.com/virtual/2027/poster/1825",
+      "title": "Don’t Ask the LLM: Visual Token Pruning with Spectral Structure and Semantic Relevance",
+      "url": "https://github.com/sejong-rcv/ST-Pruner",
+      "verified_at": "2026-12-01"
+    }
   },
   "c0ef021cac37b79b7cbf8ad0": {
     "arxiv_url": "https://arxiv.org/abs/2601.02126v3",
@@ -1390,6 +1739,21 @@
     "arxiv_url": "https://arxiv.org/abs/2604.22507v2",
     "arxiv_title": "Railway Artificial Intelligence Learning Benchmark (RAIL-BENCH): A Benchmark Suite for Perception in the Railway Domain",
     "arxiv_author_roster_hash": "65ff2ef6f779e182cd3f3852a8f9413e6588b80b9539170a475488e57ea54f26"
+  },
+  "c2e43cae95e0cfb8d32f5b6c": {
+    "arxiv_author_roster_hash": "02446cd6cc44e04f4ef34ca288282f125e7d8463720c3f70af1d699d5608458a",
+    "arxiv_evidence": "题名一致，四位作者姓名一致，Hai Nguyen-Truong 对应名单的 Nguyen Hai。官方日程所列项目页使用与 arXiv 相同的全部署名，正文内容与会议摘要相符。",
+    "arxiv_source_url": "https://tuananh1007.github.io/Cross4D-JEPA/",
+    "arxiv_title": "Cross4D-JEPA: Dense Cross-modal Correspondence Distillation for 4D Point Cloud Representation Learning",
+    "arxiv_url": "https://arxiv.org/abs/2607.00514v1",
+    "related_source": {
+      "evidence_url": "https://wacv.thecvf.com/static/virtual/data/wacv-2027-orals-posters.json",
+      "label": "官方日程所列项目页",
+      "original_url": "https://wacv.thecvf.com/virtual/2027/poster/1781",
+      "title": "Cross4D-JEPA: Dense Cross-modal Correspondence Distillation for 4D Point Cloud Representation Learning",
+      "url": "https://tuananh1007.github.io/Cross4D-JEPA/",
+      "verified_at": "2026-12-01"
+    }
   },
   "c2f2c3f365ac354c9411c3a0": {
     "arxiv_url": "https://arxiv.org/abs/2511.20565v2",
@@ -1435,6 +1799,16 @@
     "arxiv_url": "https://arxiv.org/abs/2609.08108v1",
     "arxiv_title": "SynthGait-19K: A Physically Grounded Synthetic Video Dataset for Gait Parameter Estimation",
     "arxiv_author_roster_hash": "e447fe24ad1f21fa50d7ec408066a2be6c6178983a2f9d9710702525c7859860"
+  },
+  "c71b38ca6916aafe9ccf9195": {
+    "related_source": {
+      "evidence_url": "https://wacv.thecvf.com/static/virtual/data/wacv-2027-orals-posters.json",
+      "label": "官方日程所列项目页",
+      "original_url": "https://wacv.thecvf.com/virtual/2027/poster/2532",
+      "title": "StablePrivacy: Zero-Shot Full-Body Video Anonymization Using Diffusion Models For Downstream Data Utility",
+      "url": "https://rohit901.github.io/stable-privacy/",
+      "verified_at": "2026-12-01"
+    }
   },
   "c84717c28b9e977ce2e8b418": {
     "arxiv_url": "https://arxiv.org/abs/2603.29943v2",
@@ -1484,12 +1858,28 @@
   "d3380431e165f2286960cc73": {
     "arxiv_url": "https://arxiv.org/abs/2610.33478v2",
     "arxiv_title": "MarineLife-16K: An Attribute-Rich Video-Text Dataset for Motion-Aware Marine Video Understanding",
-    "arxiv_author_roster_hash": "58d4cccaef4cd52e6719e01cc86fd6d22cd2b82392769c42f4ec633401bfbc87"
+    "arxiv_author_roster_hash": "58d4cccaef4cd52e6719e01cc86fd6d22cd2b82392769c42f4ec633401bfbc87",
+    "related_source": {
+      "evidence_url": "https://wacv.thecvf.com/static/virtual/data/wacv-2027-orals-posters.json",
+      "label": "官方日程所列项目页",
+      "original_url": "https://wacv.thecvf.com/virtual/2027/poster/1895",
+      "title": "MarineLife-16K: An Attribute-Rich Video-Text Dataset for Motion-Aware Marine Video Understanding",
+      "url": "https://marinelife-16k.hkustvgd.com",
+      "verified_at": "2026-12-01"
+    }
   },
   "d36ed066d9e52f7205568ea3": {
     "arxiv_url": "https://arxiv.org/abs/2610.36340v2",
     "arxiv_title": "CrowdCC: Jointly Benchmarking Corruption Robustness and Deployment Quantization in Crowd Counting",
-    "arxiv_author_roster_hash": "78aa2b8fe25ae57cce604becd6cfa8eb0eb3b331253a500daf7bcd5e302cab16"
+    "arxiv_author_roster_hash": "78aa2b8fe25ae57cce604becd6cfa8eb0eb3b331253a500daf7bcd5e302cab16",
+    "related_source": {
+      "evidence_url": "https://wacv.thecvf.com/static/virtual/data/wacv-2027-orals-posters.json",
+      "label": "官方日程所列项目页",
+      "original_url": "https://wacv.thecvf.com/virtual/2027/poster/2490",
+      "title": "CrowdCC: Jointly Benchmarking Corruption Robustness and Deployment Quantization in Crowd Counting",
+      "url": "https://numan947.github.io/research/crowdcc/",
+      "verified_at": "2026-12-01"
+    }
   },
   "d3a16314e6455cc953c5a100": {
     "arxiv_url": "https://arxiv.org/abs/2507.05751v4",
@@ -1536,10 +1926,33 @@
     "arxiv_title": "ArtSeek: Deep artwork understanding via multimodal in-context reasoning and late interaction retrieval",
     "arxiv_author_roster_hash": "33f21335161c9e98011eaa7338eb6d0e81b5de93105f292d313970005f532a83"
   },
+  "d761402b40062f00e38b02c5": {
+    "arxiv_author_roster_hash": "cea2d069cdc30f02f90c902622f56ed45a84359c1e3f5e67fd4b74d4f2d64fe6",
+    "arxiv_evidence": "题名与全体署名一致，作者稿明确注明 WACV 2027 并链接到官方日程所列项目。",
+    "arxiv_source_url": "https://abkeito.github.io/gush3r-page/",
+    "arxiv_title": "GUSH3R: Everyone Everywhere All at Once as Gaussians",
+    "arxiv_url": "https://arxiv.org/abs/2607.05243v2",
+    "related_source": {
+      "evidence_url": "https://wacv.thecvf.com/static/virtual/data/wacv-2027-orals-posters.json",
+      "label": "官方日程所列项目页",
+      "original_url": "https://wacv.thecvf.com/virtual/2027/poster/1812",
+      "title": "GUSH3R: Everyone Everywhere All at Once as Gaussians",
+      "url": "https://abkeito.github.io/gush3r-page/",
+      "verified_at": "2026-12-01"
+    }
+  },
   "d7aaf2a6f54db83a391039e9": {
     "arxiv_url": "https://arxiv.org/abs/2510.01767v3",
     "arxiv_title": "LoBE-GS: Load-Balanced and Efficient 3D Gaussian Splatting for Large-Scale Scene Reconstruction",
-    "arxiv_author_roster_hash": "5d4a67df5696b2c34c0d551ec2cf3f8c29746fe8fe8c747fff0c5c0dfefd6117"
+    "arxiv_author_roster_hash": "5d4a67df5696b2c34c0d551ec2cf3f8c29746fe8fe8c747fff0c5c0dfefd6117",
+    "related_source": {
+      "evidence_url": "https://wacv.thecvf.com/static/virtual/data/wacv-2027-orals-posters.json",
+      "label": "官方日程所列项目页",
+      "original_url": "https://wacv.thecvf.com/virtual/2027/poster/1902",
+      "title": "LoBE-GS: Load-Balanced and Efficient 3D Gaussian Splatting for Large-Scale Scene Reconstruction",
+      "url": "https://sunnyhong0326.github.io/lobe-gs/",
+      "verified_at": "2026-12-01"
+    }
   },
   "d8c8a56d78c76b60269ae728": {
     "arxiv_url": "https://arxiv.org/abs/2611.13890v1",
@@ -1616,6 +2029,21 @@
     "arxiv_title": "DenseTwins: Dense Modality Decoupling for Multimodal Self-Supervision",
     "arxiv_author_roster_hash": "4e5ac4f8c1c280d7d299cde21a840fb7910a1594ebea573c0c827f2a4d26d0f3"
   },
+  "e0de9aa145b656fc11d11993": {
+    "arxiv_author_roster_hash": "cf1c6b6d9fd18c5b711c45bd106e0a6036a66e64f1395e7141a5dac6aeb6b162",
+    "arxiv_evidence": "题名一致，作者项目页明确区分 WACV 正文和另一个 NeurIPS 工作坊稿。arXiv 的 Abdiaziz Muse 对应名单的 Abdiaziz Aden Muse，其余四位作者一致。",
+    "arxiv_source_url": "https://jijup.github.io/hfx3d-benchmark/",
+    "arxiv_title": "From Geometry to Function: A Multi-Task LiDAR Benchmark Dataset for Semantic and Functional Parsing of Urban Facades",
+    "arxiv_url": "https://arxiv.org/abs/2611.08645v1",
+    "related_source": {
+      "evidence_url": "https://wacv.thecvf.com/static/virtual/data/wacv-2027-orals-posters.json",
+      "label": "官方日程所列项目页",
+      "original_url": "https://wacv.thecvf.com/virtual/2027/poster/1854",
+      "title": "From Geometry to Function: A Multi-Task LiDAR Benchmark Dataset for Semantic and Functional Parsing of Urban Facades",
+      "url": "https://jijup.github.io/hfx3d-benchmark/",
+      "verified_at": "2026-12-01"
+    }
+  },
   "e1b9619ea588cacb9c908094": {
     "arxiv_url": "https://arxiv.org/abs/2610.36896v1",
     "arxiv_title": "PREEN: Exemplar-Based Color Style Transfer with Smartphone Editor Presets",
@@ -1629,7 +2057,15 @@
   "e311201c5a0bae24ed68ecec": {
     "arxiv_url": "https://arxiv.org/abs/2508.04078v1",
     "arxiv_title": "RLGS: Reinforcement Learning-Based Adaptive Hyperparameter Tuning for Gaussian Splatting",
-    "arxiv_author_roster_hash": "2fe0b4f867218a07fa949e7eb76239f3bd20c9bf86a031815aa5256eca73854f"
+    "arxiv_author_roster_hash": "2fe0b4f867218a07fa949e7eb76239f3bd20c9bf86a031815aa5256eca73854f",
+    "related_source": {
+      "evidence_url": "https://wacv.thecvf.com/static/virtual/data/wacv-2027-orals-posters.json",
+      "label": "官方日程所列项目页",
+      "original_url": "https://wacv.thecvf.com/virtual/2027/poster/2045",
+      "title": "RLGS: Reinforcement Learning-Based Adaptive Hyperparameter Tuning for Gaussian Splatting",
+      "url": "https://rl-every-gs.github.io/rlgs/",
+      "verified_at": "2026-12-01"
+    }
   },
   "e3386366f4e1622e0c9ba267": {
     "arxiv_url": "https://arxiv.org/abs/2609.14634v1",
@@ -1674,12 +2110,28 @@
   "e700ce9ce0b96639a957ead6": {
     "arxiv_url": "https://arxiv.org/abs/2609.03695v1",
     "arxiv_title": "SignSeek: Learning Transferable Representations for Sign Dictionary Retrieval",
-    "arxiv_author_roster_hash": "64c1b9d188e75071f880105658d28c8e7bb726da4ee979d68a80c4a2aa8c099c"
+    "arxiv_author_roster_hash": "64c1b9d188e75071f880105658d28c8e7bb726da4ee979d68a80c4a2aa8c099c",
+    "related_source": {
+      "evidence_url": "https://wacv.thecvf.com/static/virtual/data/wacv-2027-orals-posters.json",
+      "label": "官方日程所列项目页",
+      "original_url": "https://wacv.thecvf.com/virtual/2027/poster/2146",
+      "title": "SignSeek: Learning Transferable Representations for Sign Dictionary Retrieval",
+      "url": "https://cogvis-cvssp.github.io/papers/signseek/",
+      "verified_at": "2026-12-01"
+    }
   },
   "e7151b35847e4eb64e79ae9a": {
     "arxiv_url": "https://arxiv.org/abs/2611.09692v1",
     "arxiv_title": "PoseRieFlow: Riemannian Flow Matching for Whole-Body Text-to-Pose Generation",
-    "arxiv_author_roster_hash": "7c9292ef20c6a61a65c39007f33f4ab731965ed13bf81ed59c6c38df669c694c"
+    "arxiv_author_roster_hash": "7c9292ef20c6a61a65c39007f33f4ab731965ed13bf81ed59c6c38df669c694c",
+    "related_source": {
+      "evidence_url": "https://wacv.thecvf.com/static/virtual/data/wacv-2027-orals-posters.json",
+      "label": "官方日程所列项目页",
+      "original_url": "https://wacv.thecvf.com/virtual/2027/poster/1795",
+      "title": "PoseRieFlow: Riemannian Flow Matching for Whole-Body Text-to-Pose Generation",
+      "url": "https://cg.cs.uni-bonn.de/publications/spindler-2027-poserieflow",
+      "verified_at": "2026-12-01"
+    }
   },
   "e82e2e018496bab6cd1b9858": {
     "arxiv_url": "https://arxiv.org/abs/2607.04593v2",
@@ -1774,7 +2226,15 @@
   "f24d404dc678234e52f6431c": {
     "arxiv_url": "https://arxiv.org/abs/2508.10954v3",
     "arxiv_title": "UniPrompt-CL: Efficient Single-Inference Continual Learning for Medical Image Classification",
-    "arxiv_author_roster_hash": "4f490fcf782a3bfaed1605a8eec6ea81d1c74523ceb8844fd9a6adef845640dc"
+    "arxiv_author_roster_hash": "4f490fcf782a3bfaed1605a8eec6ea81d1c74523ceb8844fd9a6adef845640dc",
+    "related_source": {
+      "evidence_url": "https://wacv.thecvf.com/static/virtual/data/wacv-2027-orals-posters.json",
+      "label": "官方日程所列代码仓库",
+      "original_url": "https://wacv.thecvf.com/virtual/2027/poster/1774",
+      "title": "UniPrompt-CL: Efficient Single-Inference Continual Learning for Medical Image Classification",
+      "url": "https://github.com/GYUGYUT/UniPrompt-CL",
+      "verified_at": "2026-12-01"
+    }
   },
   "f34f250dc9f16015fc017148": {
     "arxiv_url": "https://arxiv.org/abs/2608.29705v1",
@@ -1785,7 +2245,15 @@
   "f4197b6d1e838c485bcd1ea0": {
     "arxiv_url": "https://arxiv.org/abs/2609.18465v2",
     "arxiv_title": "GeoCond: A Conditioning-Aware Reliability Adapter for Feed-Forward 3D Reconstruction",
-    "arxiv_author_roster_hash": "53414349f183f0ebc469cb2eaefa37787e4fd9346446cd33117b8a9e007ae8b1"
+    "arxiv_author_roster_hash": "53414349f183f0ebc469cb2eaefa37787e4fd9346446cd33117b8a9e007ae8b1",
+    "related_source": {
+      "evidence_url": "https://wacv.thecvf.com/static/virtual/data/wacv-2027-orals-posters.json",
+      "label": "官方日程所列项目页",
+      "original_url": "https://wacv.thecvf.com/virtual/2027/poster/2046",
+      "title": "GeoCond: A Conditioning-Aware Reliability Adapter for Feed-Forward 3D Reconstruction",
+      "url": "https://geocond.github.io/",
+      "verified_at": "2026-12-01"
+    }
   },
   "f4857d0d5f20f98856d56414": {
     "arxiv_url": "https://arxiv.org/abs/2607.00201v1",
@@ -1800,7 +2268,15 @@
   "f58ce3c2138e29adf3ac151b": {
     "arxiv_url": "https://arxiv.org/abs/2511.17344v4",
     "arxiv_title": "Loomis Painter: Learning Painting Processes by Reversing Image-to-Video Generation",
-    "arxiv_author_roster_hash": "0df15a5e51efa3dd9d4fcd87c9d9c29702b8de9a697acbf6c1d693d4e6fcfcd8"
+    "arxiv_author_roster_hash": "0df15a5e51efa3dd9d4fcd87c9d9c29702b8de9a697acbf6c1d693d4e6fcfcd8",
+    "related_source": {
+      "evidence_url": "https://wacv.thecvf.com/static/virtual/data/wacv-2027-orals-posters.json",
+      "label": "官方日程所列项目页",
+      "original_url": "https://wacv.thecvf.com/virtual/2027/poster/2650",
+      "title": "Loomis Painter: Learning Painting Processes by Reversing Image-to-Video Generation",
+      "url": "https://markus-pobitzer.github.io/lplp/",
+      "verified_at": "2026-12-01"
+    }
   },
   "f5a8b0a310dc17d4b2632386": {
     "arxiv_url": "https://arxiv.org/abs/2611.14856v1",
@@ -1852,6 +2328,25 @@
     "arxiv_title": "Practical High-Fidelity Novel-View Synthesis of Mounted Lepidoptera",
     "arxiv_author_roster_hash": "ee9a70eedd9ab45e419f2536a09ccaf386997688bf632b2c58d9eb421a054963"
   },
+  "f90a56fdb283e15eb2a7c022": {
+    "related_source": {
+      "evidence_url": "https://wacv.thecvf.com/static/virtual/data/wacv-2027-orals-posters.json",
+      "label": "官方日程所列代码仓库",
+      "official_program_author_variant": [
+        "Bhavik Kanekar",
+        "Dulari Gupta",
+        "Viraj Gaur",
+        "Om Das",
+        "Priscilla Joshi",
+        "Shankar P. Gorthi",
+        "Kshitij Jadhav"
+      ],
+      "original_url": "https://wacv.thecvf.com/virtual/2027/poster/2654",
+      "title": "COAST: Collateral Assessment for Strokes via Tabulation, a generic framework for collateral scoring for ischemic stroke incidents",
+      "url": "https://github.com/aidelab-iitbombay/COAST",
+      "verified_at": "2026-12-01"
+    }
+  },
   "fa285aff5380e19ecaf53dd3": {
     "arxiv_url": "https://arxiv.org/abs/2606.28780v2",
     "arxiv_title": "Multimodal Graph RAG for Long-range Visually Rich Document Understanding",
@@ -1885,7 +2380,15 @@
   "fd6d68539675090273b81fb7": {
     "arxiv_url": "https://arxiv.org/abs/2610.38259v1",
     "arxiv_title": "ETA-Motion: Efficient Topology-Agnostic Motion Diffusion via Sparse Joint Learning",
-    "arxiv_author_roster_hash": "45a88e9f9dc7a34b58edee351a27d22a6b82fb229d09f319dee6820cd7631fc4"
+    "arxiv_author_roster_hash": "45a88e9f9dc7a34b58edee351a27d22a6b82fb229d09f319dee6820cd7631fc4",
+    "related_source": {
+      "evidence_url": "https://wacv.thecvf.com/static/virtual/data/wacv-2027-orals-posters.json",
+      "label": "官方日程所列项目页",
+      "original_url": "https://wacv.thecvf.com/virtual/2027/poster/1783",
+      "title": "ETA-Motion: Efficient Topology-Agnostic Motion Diffusion via Sparse Joint Learning",
+      "url": "https://sy-hwang.github.io/eta-motion-page/",
+      "verified_at": "2026-12-01"
+    }
   },
   "fdc59e84e37912deb2144d70": {
     "arxiv_url": "https://arxiv.org/abs/2610.26255v2",
