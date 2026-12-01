@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T14:25:52.625814+00:00",
+  "generated_at": "2026-12-01T14:44:44.539158+00:00",
   "venues": 24,
   "datasets": [
     {
@@ -3446,10 +3446,10 @@
       ],
       "status": "available",
       "message": "已缓存公开记录；字段覆盖见下方统计。",
-      "sha256": "32e152911ddd1ac73ce9c6eaaff2b383b426b19401320bb74f4f8e2464f8db90",
-      "paper_count": 511,
-      "abstract_count": 510,
-      "author_count": 511,
+      "sha256": "838f87a2cc66f47dbac42b9265f949fe98c3f1489276af905aaa1f08707a3f18",
+      "paper_count": 642,
+      "abstract_count": 641,
+      "author_count": 642,
       "keyword_count": 1,
       "scored_count": 0,
       "abstract_supplement": "library/abstracts/icip-2025.jsonl",
@@ -3458,7 +3458,7 @@
       "external_abstract_count": 0,
       "keyword_supplement": "library/keywords/icip-2025.jsonl",
       "manifest_path": "library/icip/2025/manifest.json",
-      "manifest_sha256": "71469b385b7e01d6358e4eb1063627cd8e6a1eb4b9c7edc818a5af61d7d349f8",
+      "manifest_sha256": "7d02dce367e365c5a745b62dca9c19ef997d9a3fd3847f7af805e06d14772a4b",
       "raw_response_count": 2
     },
     {
@@ -3476,10 +3476,10 @@
       ],
       "status": "available",
       "message": "已缓存公开记录；字段覆盖见下方统计。",
-      "sha256": "6966e335a53e2078be835b4e0d7eb94678923b219654c24b30c841eb5615ec71",
-      "paper_count": 743,
+      "sha256": "6f40db38124a1888b084d6f0fdc01e5c09f672d58880eb7e32d9e97ad31ffda3",
+      "paper_count": 755,
       "abstract_count": 726,
-      "author_count": 743,
+      "author_count": 755,
       "keyword_count": 1,
       "scored_count": 0,
       "abstract_supplement": "library/abstracts/icip-2026.jsonl",
@@ -3489,7 +3489,7 @@
       "coverage_note": "官网录取名单含 649 篇常规及特别场次论文，含 635 篇已关联出版 DOI 的论文，另有 14 篇按录取名单收录。另单列 30 篇期刊论文展示和 62 条一页摘要。展示类型按官网逐日日程标注。",
       "keyword_supplement": "library/keywords/icip-2026.jsonl",
       "manifest_path": "library/icip/2026/manifest.json",
-      "manifest_sha256": "4be59cfb3c509878606bb797e8b93b9028c23df32d33548dbc5b1273862da057",
+      "manifest_sha256": "0cda6cf116f8e38f290f18ec0e76d3c901cd8105b267bf876b9e0ae279d738e2",
       "raw_response_count": 2
     },
     {

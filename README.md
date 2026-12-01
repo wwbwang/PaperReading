@@ -446,6 +446,10 @@ NeurIPS 2026 的官方日程未列出作者关键词。已核对 7,896 条记录
 
 ICIP 2025 的 28 场官方海报日程共 338 条展示记录，均可在「奖项与展示」中筛选 Poster。其中新补入的 18 条为 IEEE 期刊论文的会议展示，已核对日程题名、作者与出版 DOI，并补入逐篇摘要和官方日程链接。期刊展示独立于主会常规论文录取统计。[ICIP 2025 技术日程](https://cmsworkshops.com/ICIP2025/technical_program.php)
 
+ICIP 2025 另收录 IEEE ICIPW 独立论文集的 131 篇文章。IEEE 在 Crossref 登记 138 条，剔除封面、目录和作者索引等 7 条资料。摘要按出版 DOI 和题名与 OpenAlex 逐篇核对。工作坊可在「奖项与展示」中筛选，主会录取统计沿用普通论文赛道口径。[IEEE 工作坊出版登记](https://api.crossref.org/works?filter=prefix%3A10.1109%2Ccontainer-title%3A2025+IEEE+International+Conference+on+Image+Processing+Workshops+%28ICIPW%29%2Ctype%3Aproceedings-article&rows=250)
+
+ICIP 2026 另收录 HydroImaging 日程列出编号及完整署名的 12 项口头报告。工作坊页标题写有 14 篇，另 2 篇没有可逐篇核对的公开条目。已收录条目附日程入口，出版信息和摘要仍待核实。[HydroImaging 官方日程](https://hydroimaging.github.io/#schedule)
+
 ICIP 2026 的公开录取名单涵盖已完成终稿提交并移交 IEEE 版权的 649 篇常规及特别场次论文。整体录取数和总投稿数待核实。常规及特别场次标注 119 篇 Oral、515 篇 Poster、49 篇 Spotlight 和 18 篇 Top 3%。18 篇 Top 3% 同时标有 Spotlight，另有 15 篇的展示场次待核实。录取名单补入的 14 篇中，已有 2 篇提供经同题及作者核对的稿件摘要。SCONE 的摘要和三个关键词来自作者公开 PDF，代码入口也已收录。作者和录取状态沿用会议名单，展示场次与出版 DOI 仍待核实。[名单发布公告](https://2026.ieeeicip.org/2026/06/08/accepted-regular-and-special-session-papers-announced-ieee-icip-2026/) · [官方逐日日程](https://2026.ieeeicip.org/ieee-icip-2026-daily-program/) · [SCONE 作者仓库](https://github.com/azureecho111/SCONE)
 
 ICIP 2026 的最佳学生论文和最佳产业论文各核实 1 篇，另有 2 篇最佳产业论文奖入围。按大会公告及作者或机构资料对应 IEEE 正式出版记录，标签可打开逐篇来源。参会机构 KDDI 报告约 650 篇获录取，首页沿用 649 篇公开录取名单口径，详情列出两者。总投稿数待核实。[大会获奖公告的公开转发](https://fr.linkedin.com/in/prashant-ghimire-8579b6188) · [产业奖获奖作者](https://sf219.github.io/) · [KDDI 参会报告](https://www.kddi-research.jp/topics/2026/091801.html) · [三菱电机作者公告](https://vincentcorlay1.wordpress.com/)

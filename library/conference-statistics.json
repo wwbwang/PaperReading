@@ -525,7 +525,8 @@
   "icip/2025": {
     "accepted": 412,
     "submitted": 1040,
-    "scope": "ICIP 2025 普通论文赛道（Regular Papers）。数字来自 IEEE 论文集前言的公开核对记录，并与论文作者的公开履历交叉核对。开幕式页面另报告投稿超过 1,100 篇。5 月公开名单含其他赛道、期刊展示和一条占位记录",
+    "excluded_program_types": ["卫星工作坊 · 独立论文集"],
+    "scope": "ICIP 2025 普通论文赛道（Regular Papers）。数字来自 IEEE 论文集前言的公开核对记录，并与论文作者的公开履历交叉核对。开幕式页面另报告投稿超过 1,100 篇。5 月公开名单含其他赛道、期刊展示和一条占位记录。另收录 131 篇 IEEE ICIPW 独立论文集论文",
     "verified_at": "2026-11-27",
     "sources": [
       {
@@ -547,6 +548,10 @@
       {
         "label": "ICIP 2025 官方录取表",
         "url": "https://cmsworkshops.com/ICIP2025/papers/accepted_papers.php"
+      },
+      {
+        "label": "IEEE ICIPW 独立论文集",
+        "url": "https://doi.org/10.1109/ICIPW68931.2025"
       }
     ]
   },
