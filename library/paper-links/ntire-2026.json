@@ -122,8 +122,13 @@
     "schedule_url": "https://cvlai.net/ntire/2026/#schedule:~:text=%23%20195-2%3A",
     "publisher_url": "https://cvlai.net/ntire/2026/#schedule:~:text=%23%20195-2%3A",
     "pdf_url": "",
-    "authors": ["Wei Zhou", "Hongyu Huang"],
-    "verification_urls": ["https://arxiv.org/html/2605.05510v1"],
+    "authors": [
+      "Wei Zhou",
+      "Hongyu Huang"
+    ],
+    "verification_urls": [
+      "https://arxiv.org/html/2605.05510v1"
+    ],
     "verification_note": "挑战组委会报告的参考文献 [85] 与海报题名相同，附录 A 的 YuFans 队伍名单列出两位作者全名。"
   },
   "ntire-2026-poster-268-2": {
@@ -154,5 +159,54 @@
       "https://openaccess.thecvf.com/content/CVPR2026W/NTIRE/papers/Zhong_NTIRE_2026_Challenge_Report_on_Anomaly_Detection_of_Face_Enhancement_CVPRW_2026_paper.pdf#page=8"
     ],
     "verification_note": "组委会赛报第 3.4 节把 PairRPN-Judge 对应至 jinfengxiyulou 队，附录 A 列明两位队员。"
+  },
+  "ntire-2026-poster-201-1": {
+    "schedule_url": "https://cvlai.net/ntire/2026/#schedule:~:text=%23%20201-1%3A",
+    "publisher_url": "https://cvlai.net/ntire/2026/#schedule:~:text=%23%20201-1%3A",
+    "pdf_url": "https://arxiv.org/pdf/2604.03555",
+    "authors": [
+      "Fei Wu",
+      "Dagong Lu",
+      "Mufeng Yao",
+      "Xinlei Xu",
+      "Fengjun Guo"
+    ],
+    "verification_urls": [
+      "https://openaccess.thecvf.com/content/CVPR2026W/NTIRE/papers/Gushchin_NTIRE_2026_Challenge_on_Robust_AI-Generated_Image_Detection_in_the_CVPRW_2026_paper.pdf#page=6",
+      "https://openaccess.thecvf.com/content/CVPR2026W/NTIRE/papers/Gushchin_NTIRE_2026_Challenge_on_Robust_AI-Generated_Image_Detection_in_the_CVPRW_2026_paper.pdf#page=9",
+      "https://arxiv.org/abs/2604.03555"
+    ],
+    "verification_note": "CVF 官方赛报第 3.4 节描述 INTSIG 方案，第 7.5 节列明五位队员。日程海报题名及作者稿方法、完整署名均对应。"
+  },
+  "ntire-2026-poster-260-1": {
+    "schedule_url": "https://cvlai.net/ntire/2026/#schedule:~:text=%23%20260-1%3A",
+    "publisher_url": "https://cvlai.net/ntire/2026/#schedule:~:text=%23%20260-1%3A",
+    "pdf_url": "",
+    "authors": [
+      "Wei Zhou",
+      "Linfeng Li",
+      "Lingdong Kong"
+    ],
+    "verification_urls": [
+      "https://openaccess.thecvf.com/content/CVPR2026W/NTIRE/papers/Liu_The_First_Challenge_on_Remote_Sensing_Infrared_Image_Super-Resolution_at_CVPRW_2026_paper.pdf#page=6",
+      "https://openaccess.thecvf.com/content/CVPR2026W/NTIRE/supplemental/Liu_The_First_Challenge_CVPRW_2026_supplemental.pdf#page=12"
+    ],
+    "verification_note": "CVF 正式赛报第 4.3 节描述 FengFans 方案，官方补充材料第 12 页列出对应海报题名及三位成员。"
+  },
+  "ntire-2026-poster-259-2": {
+    "schedule_url": "https://cvlai.net/ntire/2026/#schedule:~:text=%23%20259-2%3A",
+    "publisher_url": "https://cvlai.net/ntire/2026/#schedule:~:text=%23%20259-2%3A",
+    "pdf_url": "https://arxiv.org/pdf/2604.11470",
+    "authors": [
+      "Yang Ji",
+      "Zonghao Chen",
+      "Zhihao Xue",
+      "Junqin Hu"
+    ],
+    "verification_urls": [
+      "https://openaccess.thecvf.com/content/CVPR2026W/NTIRE/supplemental/Chen_The_Fourth_Challenge_CVPRW_2026_supplemental.pdf#page=19",
+      "https://arxiv.org/abs/2604.11470"
+    ],
+    "verification_note": "官网海报题名与作者稿相同，CVF 官方赛报补充材料第 19 页的 AIT 队伍名单与作者稿全部四人一致。"
   }
 }

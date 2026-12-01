@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T08:39:36.473870+00:00",
+  "generated_at": "2026-12-01T08:50:47.351255+00:00",
   "venues": 24,
   "datasets": [
     {
@@ -4722,10 +4722,10 @@
       "source_label": "CVF 官方公开论文集",
       "status": "available",
       "message": "已缓存公开记录；字段覆盖见下方统计。",
-      "sha256": "11ff5c60f0f4b19afd487b9946cc3a37ac6de1349ba3ff14f6a7d970a9b79a6d",
+      "sha256": "4caedb5bc079310650ebc7d5c29313acd722bfaa35d18a42b7a5a4247c9c084b",
       "paper_count": 113,
       "abstract_count": 108,
-      "author_count": 109,
+      "author_count": 112,
       "keyword_count": 0,
       "scored_count": 0,
       "program_supplement": "library/presentations/ntire-2026-papers.jsonl",
@@ -4733,7 +4733,7 @@
       "preprint_abstract_count": 0,
       "external_abstract_count": 0,
       "manifest_path": "library/ntire/2026/manifest.json",
-      "manifest_sha256": "2ea808ffb172b93d33570d272dfa24b6f655c1b67509fc1126db5e5347bd5ce8",
+      "manifest_sha256": "cf389dee6f9e705a82cfe29a29e65a631385854f820ff4fdb5a5673f9dcba3eb",
       "raw_response_count": 107
     },
     {
