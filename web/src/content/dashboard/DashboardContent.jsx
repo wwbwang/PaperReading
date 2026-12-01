@@ -157,11 +157,13 @@ export function DashboardContent() {
   const [savedFilters, recordFilters, finishTyping] = usePaperFilterHistory(defaultTopicMode);
   const topicMode = savedFilters.topicMode ?? defaultTopicMode;
   const scales = metadata.scoreScales;
-  // A history entry can outlive the edition's submission statuses and score bins.
+  const canSearchAuthors = Boolean(metadata.authorPaperCount);
+  // Keep history intact while applying only filters supported by this snapshot.
   const filters = useMemo(() => {
     const status = statuses.includes(savedFilters.status) ? savedFilters.status : "all";
-    return { ...savedFilters, status, ...restoreScoreSelection(allRows, savedFilters, exact, scales) };
-  }, [allRows, savedFilters, statuses, exact, scales]);
+    const authorInput = canSearchAuthors ? savedFilters.authorInput : "";
+    return { ...savedFilters, status, authorInput, ...restoreScoreSelection(allRows, savedFilters, exact, scales) };
+  }, [allRows, savedFilters, statuses, exact, scales, canSearchAuthors]);
   const { input, keywordInput, excludeInput, keywordScope, authorInput, topics, listInput,
     status, recognitionLabel, selection, selectionScale, scoreScale, order, page } = filters;
   const sortedRows = useMemo(() => sortPapers(allRows, order, scales), [allRows, order, scales]);
@@ -393,8 +395,8 @@ export function DashboardContent() {
           .map(([value, text]) => <option key={value} value={value} disabled={value === "keywords" && noKeywords}>{text}</option>)}
       </select></label>
       <label className="iclr-author-filter"><span>作者搜索</span><input type="search" name="authors" maxLength={500} value={authorInput}
-        onChange={event => recordFilters({ authorInput: event.target.value }, "authorInput")} onBlur={finishTyping} disabled={!metadata.authorPaperCount} aria-describedby="author-search-availability"
-        placeholder={metadata.authorPaperCount ? "作者姓名，支持部分匹配…" : "当前快照未提供公开作者"} /></label>
+        onChange={event => recordFilters({ authorInput: event.target.value }, "authorInput")} onBlur={finishTyping} disabled={!canSearchAuthors} aria-describedby="author-search-availability"
+        placeholder={canSearchAuthors ? "作者姓名，支持部分匹配…" : "当前快照未提供公开作者"} /></label>
       <label><span>投稿状态</span><select name="paper-status" value={status} onChange={event => recordFilters({ status: event.target.value })}>
         <option value="all">全部状态</option>{statuses.map(value => <option key={value} value={value}>{STATUS_LABELS[value] || value}</option>)}
       </select></label>
@@ -407,7 +409,7 @@ export function DashboardContent() {
     {Number.isInteger(metadata.keywordPaperCount) && <p className="iclr-author-note iclr-muted">{noKeywords
       ? "本届尚无公开 Keywords。可搜索标题或摘要，也可点击词云中的主题筛选论文。"
       : `当前快照中有 ${number(metadata.keywordPaperCount)} / ${number(allRows.length)} 篇提供 Keywords。`}</p>}
-    <p id="author-search-availability" className="iclr-author-note iclr-muted">{metadata.authorPaperCount
+    <p id="author-search-availability" className="iclr-author-note iclr-muted">{canSearchAuthors
       ? `${number(metadata.authorPaperCount)} / ${number(allRows.length)} 篇有作者信息；支持姓名部分匹配，多个词需匹配同一位作者。`
       : iclr2027
         ? <>当前快照尚无会议正式作者名单。同步正式署名后即可搜索。 <a href="https://iclr.cc/Conferences/2027/AuthorGuidelines#reviewing-process" target="_blank" rel="noopener noreferrer">官方作者指南 ↗</a></>
