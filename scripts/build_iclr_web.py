@@ -49,6 +49,8 @@ def snapshot(year=2027, assets=None):
         revision_inputs["score_buckets"] = "exact"
     source_kind = manifest["provenance"]["source"]
     mirror = source_kind == "papercopilot"
+    if source_kind == "openreview":
+        revision_inputs["review_note_ids"] = True
     allow_authors = year != 2027 or source_kind == "openreview"
     if not allow_authors:
         revision_inputs["authors"] = "official-only"
@@ -112,7 +114,8 @@ def snapshot(year=2027, assets=None):
             if paper.get("title_aliases"):
                 detail["title_aliases"] = paper["title_aliases"]
             detail["reviews_json"] = json.dumps([
-                {k: r.get(k) for k in ["reviewer", *REVIEW_FIELDS]}
+                {**{k: r.get(k) for k in ["reviewer", *REVIEW_FIELDS]},
+                 **({"note_id": r["review_id"]} if source_kind == "openreview" and r.get("review_id") else {})}
                 for r in paper["reviews"]
             ], separators=(",", ":"))
             if assets is not None:

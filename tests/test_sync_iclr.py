@@ -118,7 +118,7 @@ class ScoresTest(unittest.TestCase):
         self.assertEqual(sync.normalize_official(row, PROVENANCE)[0]["authors"], [])
         self.assertEqual(sync.normalize_mirror(record(author="Alice Li;Anonymous; Bob Zhang"), PROVENANCE)[0]["authors"], ["Alice Li", "Bob Zhang"])
 
-    def test_iclr_2027_author_search_uses_official_public_authors(self):
+    def test_iclr_2027_official_dashboard_keeps_public_authors_and_review_ids(self):
         from scripts import build_iclr_web
 
         with tempfile.TemporaryDirectory() as directory:
@@ -144,11 +144,25 @@ class ScoresTest(unittest.TestCase):
                 official = {"id": paper["id"], "readers": ["everyone"], "content": {
                     "title": {"value": paper["title"]}, "authors": {"value": ["Alice Li"], "readers": ["everyone"]},
                     "venue": {"value": "ICLR 2027 Poster"}, "venueid": {"value": "ICLR.cc/2027/Conference"}}}
+                official["details"] = {"directReplies": [
+                    {"id": "public-note", "forum": paper["id"], "readers": ["everyone"],
+                     "invitations": ["ICLR.cc/2027/Conference/Submission1/-/Official_Review"],
+                     "content": {"rating": {"value": 4}}},
+                    {"id": "private-note", "forum": paper["id"], "readers": ["chairs"],
+                     "invitations": ["ICLR.cc/2027/Conference/Submission1/-/Official_Review"],
+                     "content": {"rating": {"value": 2}}},
+                ]}
                 manifest = sync.export([official], {**PROVENANCE, "source": "openreview", "official_coverage_verified": True},
                                        output, "main")
-                data = build_iclr_web.snapshot(2027)
+                assets = root / "assets"
+                data = build_iclr_web.snapshot(2027, assets)
+                row = data["queries"]["papers"]["rows"][0]
+                detail = json.loads((assets / f"{row['detail_chunk']}.json").read_text())[paper["id"]]
+                reviews = json.loads(detail["reviews_json"])
+                self.assertEqual([(r["note_id"], r["rating"], r["reviewer"]) for r in reviews],
+                                 [("public-note", 4, None)])
                 self.assertEqual(data["iclr"]["authorPaperCount"], 1)
-                self.assertEqual(data["queries"]["papers"]["rows"][0]["status"], "Poster")
+                self.assertEqual(row["status"], "Poster")
                 self.assertNotIn("Mirror reviewer aliases", " ".join(manifest["limitations"]))
                 self.assertIn("核对公开接口", data["queries"]["papers"]["source"]["evidenceFlow"][1]["detail"])
 
