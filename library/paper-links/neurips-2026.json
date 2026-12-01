@@ -3241,7 +3241,16 @@
       "https://neurips.cc/virtual/2026/loc/sydney/160685",
       "https://arxiv.org/abs/2611.26759v1",
       "https://openreview.net/forum?id=KKLTKVVHkM"
-    ]
+    ],
+    "related_source": {
+      "title": "Windchime: an Audiovisual Installation with Audio-Language Model implementations",
+      "original_url": "https://openreview.net/forum?id=KKLTKVVHkM",
+      "url": "https://grashopr-888.github.io/current-projects/projects/windchime/",
+      "label": "作者作品与现场演示",
+      "evidence_url": "https://neurips.cc/virtual/2026/loc/sydney/160685",
+      "verification_note": "作者项目页回链同一官方展示及 OpenReview 论坛。",
+      "verified_at": "2026-12-01"
+    }
   },
   "rQ2KZrjFXs": {
     "arxiv_url": "https://arxiv.org/abs/2609.27489v1",
@@ -3251,7 +3260,16 @@
       "https://neurips.cc/virtual/2026/loc/sydney/160631",
       "https://arxiv.org/abs/2609.27489v1",
       "https://openreview.net/forum?id=rQ2KZrjFXs"
-    ]
+    ],
+    "related_source": {
+      "title": "Passing: An Endless Journey through Reconstructed Spacetime with AI-Generated Sound",
+      "original_url": "https://openreview.net/forum?id=rQ2KZrjFXs",
+      "url": "https://www.sony.com/en/SonyInfo/technology/Conference/NeurIPS2026/#:~:text=Passing%3A%20An%20Endless%20Journey",
+      "label": "作者机构的展示资料",
+      "evidence_url": "https://neurips.cc/virtual/2026/loc/sydney/160631",
+      "verification_note": "Sony 会议页列出完整题名、Creative AI Session 2 和作者，并链接同一官方展示。",
+      "verified_at": "2026-12-01"
+    }
   },
   "O49HqYGb2z": {
     "arxiv_url": "https://arxiv.org/abs/2602.06078v1",
@@ -3343,6 +3361,28 @@
       "label": "官方日程所列作者稿 PDF",
       "url": "https://www.e-publications.org/ims/submission/AOS/user/submissionFile/71281?confirm=ca86d376",
       "evidence_url": "https://neurips.cc/virtual/2026/poster/156640",
+      "verified_at": "2026-12-01"
+    }
+  },
+  "gUabfXv8Me": {
+    "related_source": {
+      "title": "The Sound of Reasoning",
+      "original_url": "https://openreview.net/forum?id=gUabfXv8Me",
+      "url": "https://shanmu.zip/#sound-of-reasoning",
+      "label": "作者作品页",
+      "evidence_url": "https://shanmu.zip/#sound-of-reasoning",
+      "verification_note": "作者作品和发表记录链接同一个 OpenReview 论坛，作品时长和主体与会议记录一致。",
+      "verified_at": "2026-12-01"
+    }
+  },
+  "ntBpndB87X": {
+    "related_source": {
+      "title": "Everyone's a Director: A Trip to the Moon, recreated by 4.8 Million Votes",
+      "original_url": "https://openreview.net/forum?id=ntBpndB87X",
+      "url": "https://filmarena.ai/",
+      "label": "作品使用的投票平台",
+      "evidence_url": "https://www.linkedin.com/posts/mehul-agarwal-a274a0287_today-were-launching-filmarena-dot-ai-activity-7452818891229024256-ILuF",
+      "verification_note": "镜像摘要明确点名 FilmArena 为投票来源，平台发布公告对应摘要描述的创作模型盲选机制。",
       "verified_at": "2026-12-01"
     }
   }
