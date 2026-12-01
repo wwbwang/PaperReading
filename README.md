@@ -386,6 +386,8 @@ ACCV 2026 的官方录取名单有 378 篇，已全部收录。暂定日程列�
 
 ACCV 全量同步时同时读取录取名单和日程。日程变动会更新展示类型，已有论文 ID 继续有效。遇到名单缺失或与日程无法逐篇对应时，保留上次可用的快照。
 
+补入 GARF-IR 的作者研究介绍，以及 Motion-Aware Temporal Alignment 的作者实验室论文记录。两篇的摘要仍待正式来源。另按作者实验室目录和项目页核对 9 篇图像复原、去噪和超分论文的代码及项目链接，覆盖 CVPR、ICCV、ECCV、AAAI 和 ICLR。[ACCV 官方日程](https://accv2026.org/conference-program/) · [GARF-IR 作者介绍](https://www.linkedin.com/posts/muhammad-ali-iqbal-phd-b32a55121_accv2026-computervision-artificialintelligence-activity-7508910956970668032-eKNC) · [汉阳大学 VILAB 论文目录](https://sites.google.com/view/lliger9/publication)
+
 CVPR 2025 和 WACV 2025 的本地记录按正式论文页 URL 与 CVF 主会论文集逐篇核对，分别覆盖 2,871 和 929 篇。同步时以 CVF 索引修正 PDF 链接并保留原论文 ID。详情页同时标注组委会手册的录取决定数。[CVPR 2025 论文集](https://openaccess.thecvf.com/CVPR2025?day=all) · [WACV 2025 论文集](https://openaccess.thecvf.com/WACV2025?day=all)
 
 CVPR 2025 和 2026 的主会六场海报分别核对 2,871 篇和 4,068 篇，均可按 Poster 筛选。2026 年有 42 个日程题名与出版题名不同，按完整署名或官方海报页面的 CVF 论文链接核对。列表显示出版题名，搜索也匹配这 42 个日程题名。逐篇对应关系保存在 `library/cvpr/2026/program-titles.jsonl`。Findings 单独举办，海报计数采用主会日程口径。[CVPR 2025 官方日程](https://cvpr.thecvf.com/Conferences/2025/AcceptedPapers) · [CVPR 2026 官方日程](https://cvpr.thecvf.com/Conferences/2026/Schedule?type=Poster)

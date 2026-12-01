@@ -68,5 +68,15 @@
       "https://iclr.cc/virtual/2025/poster/28955",
       "https://proceedings.iclr.cc/paper_files/paper/2025/hash/906c860f1b7515a8ffec02dcdac74048-Abstract-Conference.html"
     ]
+  },
+  "Mn2qgIcIPS": {
+    "related_source": {
+      "title": "Continuous Exposure Learning for Low-light Image Enhancement using Neural ODEs",
+      "original_url": "https://iclr.cc/virtual/2025/poster/29919",
+      "url": "https://github.com/dgjung0220/CLODE",
+      "label": "作者代码",
+      "evidence_url": "https://sites.google.com/view/lliger9/publication",
+      "verified_at": "2026-12-01"
+    }
   }
 }

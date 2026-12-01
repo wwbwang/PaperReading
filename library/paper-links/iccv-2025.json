@@ -865,7 +865,15 @@
   "121": {
     "arxiv_url": "https://arxiv.org/abs/2509.18190v2",
     "arxiv_title": "HazeFlow: Revisit Haze Physical Model as ODE and Non-Homogeneous Haze Generation for Real-World Dehazing",
-    "arxiv_author_roster_hash": "d035fdae7e5c3481e17dc289071e0a5d54f37d8452cb3534c4ad517e736f109f"
+    "arxiv_author_roster_hash": "d035fdae7e5c3481e17dc289071e0a5d54f37d8452cb3534c4ad517e736f109f",
+    "related_source": {
+      "title": "HazeFlow: Revisit Haze Physical Model as ODE and Non-Homogeneous Haze Generation for Real-World Dehazing",
+      "original_url": "https://openaccess.thecvf.com/content/ICCV2025/html/Shin_HazeFlow_Revisit_Haze_Physical_Model_as_ODE_and_Non-Homogeneous_Haze_ICCV_2025_paper.html",
+      "url": "https://github.com/cloor/HazeFlow",
+      "label": "作者代码",
+      "evidence_url": "https://sites.google.com/view/lliger9/publication",
+      "verified_at": "2026-12-01"
+    }
   },
   "1211": {
     "arxiv_url": "https://arxiv.org/abs/2411.17489v3",
@@ -8525,7 +8533,15 @@
   "707": {
     "arxiv_url": "https://arxiv.org/abs/2508.19649v1",
     "arxiv_title": "IDF: Iterative Dynamic Filtering Networks for Generalizable Image Denoising",
-    "arxiv_author_roster_hash": "8221e90ec3696399f102d74f3cc2473cdd334a3fa2aef3f62693ce1b144d4696"
+    "arxiv_author_roster_hash": "8221e90ec3696399f102d74f3cc2473cdd334a3fa2aef3f62693ce1b144d4696",
+    "related_source": {
+      "title": "IDF: Iterative Dynamic Filtering Networks for Generalizable Image Denoising",
+      "original_url": "https://openaccess.thecvf.com/content/ICCV2025/html/Kim_IDF_Iterative_Dynamic_Filtering_Networks_for_Generalizable_Image_Denoising_ICCV_2025_paper.html",
+      "url": "https://github.com/dongjinkim9/IDF",
+      "label": "作者代码",
+      "evidence_url": "https://sites.google.com/view/lliger9/publication",
+      "verified_at": "2026-12-01"
+    }
   },
   "708": {
     "arxiv_url": "https://arxiv.org/abs/2508.05631v1",

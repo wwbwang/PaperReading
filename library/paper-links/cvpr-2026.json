@@ -2362,7 +2362,15 @@
   "2932ac9ee9e9e5555c3ff640": {
     "arxiv_url": "https://arxiv.org/abs/2604.00381v1",
     "arxiv_title": "UCMNet: Uncertainty-Aware Context Memory Network for Under-Display Camera Image Restoration",
-    "arxiv_author_roster_hash": "719a00ab4f8cc6c03bbeaff7b51d0879805525fcda11c871ac9f4b028bf5ec78"
+    "arxiv_author_roster_hash": "719a00ab4f8cc6c03bbeaff7b51d0879805525fcda11c871ac9f4b028bf5ec78",
+    "related_source": {
+      "title": "UCMNet: Uncertainty-Aware Context Memory Network for Under-Display Camera Image Restoration",
+      "original_url": "https://openaccess.thecvf.com/content/CVPR2026/html/Kim_UCMNet_Uncertainty-Aware_Context_Memory_Network_for_Under-Display_Camera_Image_Restoration_CVPR_2026_paper.html",
+      "url": "https://kdhrick2222.github.io/projects/UCMNet/",
+      "label": "作者项目页",
+      "evidence_url": "https://sites.google.com/view/lliger9/publication",
+      "verified_at": "2026-12-01"
+    }
   },
   "294a3c8f84925252ffad318b": {
     "arxiv_url": "https://arxiv.org/abs/2601.02046v3",
@@ -10500,7 +10508,15 @@
   "bf3c51e523e016d69f0c4eb3": {
     "arxiv_url": "https://arxiv.org/abs/2603.04870v2",
     "arxiv_title": "Diffusion-Based sRGB Real Noise Generation via Prompt-Driven Noise Representation Learning",
-    "arxiv_author_roster_hash": "ca0d05de10860c25393083e8a8ab44737be19cfa0d5693c5d513183d73ca8a82"
+    "arxiv_author_roster_hash": "ca0d05de10860c25393083e8a8ab44737be19cfa0d5693c5d513183d73ca8a82",
+    "related_source": {
+      "title": "Diffusion-Based sRGB Real Noise Generation via Prompt-Driven Noise Representation Learning",
+      "original_url": "https://openaccess.thecvf.com/content/CVPR2026/html/Ko_Diffusion-Based_sRGB_Real_Noise_Generation_via_Prompt-Driven_Noise_Representation_Learning_CVPR_2026_paper.html",
+      "url": "https://github.com/JK-the-Ko/PNG",
+      "label": "作者代码",
+      "evidence_url": "https://sites.google.com/view/lliger9/publication",
+      "verified_at": "2026-12-01"
+    }
   },
   "bf4a15f515098505258ba390": {
     "arxiv_url": "https://arxiv.org/abs/2603.22042v3",

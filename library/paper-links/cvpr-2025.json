@@ -10568,5 +10568,15 @@
     "arxiv_url": "https://arxiv.org/abs/2503.21555v2",
     "arxiv_title": "SyncSDE: A Probabilistic Framework for Diffusion Synchronization",
     "arxiv_author_roster_hash": "49b2784579f721b95fff99e7a75bbe2d4d3d9ce18091ac0693e69344bf8cbb4b"
+  },
+  "33508": {
+    "related_source": {
+      "title": "Exposure-slot: Exposure-centric Representations Learning with Slot-in-Slot Attention for Region-aware Exposure Correction",
+      "original_url": "https://openaccess.thecvf.com/content/CVPR2025/html/Jung_Exposure-slot_Exposure-centric_Representations_Learning_with_Slot-in-Slot_Attention_for_Region-aware_Exposure_CVPR_2025_paper.html",
+      "url": "https://github.com/kdhRick2222/Exposure-slot/",
+      "label": "作者代码",
+      "evidence_url": "https://sites.google.com/view/lliger9/publication",
+      "verified_at": "2026-12-01"
+    }
   }
 }
