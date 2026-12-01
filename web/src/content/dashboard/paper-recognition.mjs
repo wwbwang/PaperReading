@@ -1,5 +1,6 @@
 const AWARDS = [
-  "Best Paper", "Best Paper (Algorithms)", "Best Paper (Applications)", "Outstanding Paper", "Outstanding Position Paper", "Outstanding Position Paper Honorable Mention",
+  "Best Paper", "Best Paper Honorable Mention", "Best Paper (Algorithms)", "Best Paper (Applications)",
+  "Outstanding Paper", "Outstanding Position Paper", "Outstanding Position Paper Honorable Mention",
   "Best Student Paper", "Best Student Paper Honorable Mention", "Best Industry Paper", "Best Industry Paper Finalist", "Best Poster", "Best Presentation",
   "Best Work in Progress Paper",
   "Best Open Source Software", "Best Interactive Art", "Honorable Mention – Interactive Art",

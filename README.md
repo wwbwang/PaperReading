@@ -430,6 +430,8 @@ ECCV 2026 的 2,834 条官方录取记录已与 Springer 78 卷正式论文集�
 
 ECCV 2026 的 2,834 篇海报按官方展示编号与录取名单逐篇对应。ACCV 2026 的暂定日程列出三场海报，共 373 篇，含 36 篇口头报告。两届可在「奖项与展示」中筛选 Poster。[ECCV 官方日程数据](https://eccv.ecva.net/static/virtual/data/eccv-2026-orals-posters.json) · [ACCV 官方日程](https://accv2026.org/conference-program/)
 
+ECCV 2026 的 Best Paper 和 Best Paper Honorable Mention 按官方奖项页核实，分别有 1 篇和 2 篇。三篇均有逐篇获奖来源及作者资源入口。Poppy 的 arXiv v1 使用较早题名，按作者项目页的两个论文入口及完整署名对应 Springer 正式版。[ECCV 官方奖项页](https://eccv.ecva.net/virtual/2026/awards_detail) · [Poppy 作者项目页](https://irnkim.github.io/poppy/)
+
 IJCAI 的关键词取自官方论文详情的 Keywords 字段，保留完整的分级名称，供关键词搜索和词云共用。
 
 NeurIPS 2026 的官方日程未列出作者关键词。已核对 7,896 条记录的公开镜像使用 Computer Vision、Deep Learning 等研究领域标签。该届词云对缺少逐篇关键词的论文使用标题和摘要提取的主题。[官方日程](https://neurips.cc/Downloads/2026) · [公开镜像版本](https://huggingface.co/datasets/ai-conferences/NeurIPS2026/tree/a8c99e29cf57820539485e02b6e2f91127d616ed)

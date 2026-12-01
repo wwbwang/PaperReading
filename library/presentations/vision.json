@@ -9809,13 +9809,17 @@
     "officialCounts": {
       "Oral": 28,
       "Spotlight": 135,
-      "Poster": 2834
+      "Poster": 2834,
+      "Best Paper": 1,
+      "Best Paper Honorable Mention": 2
     },
     "groupSources": {
       "Oral": "https://eccv.ecva.net/virtual/2026/events/oral",
       "Spotlight": "https://eccv.ecva.net/virtual/2026/events/spotlight",
       "Poster": "https://eccv.ecva.net/Conferences/2026/AcceptedPapers",
-      "Award Candidate": "https://tho-kn.github.io/projects/LAYS/static/images/Award_Candidate.jpg"
+      "Award Candidate": "https://tho-kn.github.io/projects/LAYS/static/images/Award_Candidate.jpg",
+      "Best Paper": "https://eccv.ecva.net/virtual/2026/awards_detail",
+      "Best Paper Honorable Mention": "https://eccv.ecva.net/virtual/2026/awards_detail"
     },
     "authoritative": [
       "Oral",
@@ -12659,8 +12663,18 @@
         "fffdfec1a94d99ef0b43dcc5"
       ]
     },
-    "note": "六场海报共 2,834 篇，按官方展示编号核对。Oral、Spotlight 可同时具有 Poster 标签。另有 1 篇仅见于 Springer 论文集，暂无会议展示记录。大会公布投影片列出 10 篇奖项候选，已按题名和署名逐篇对应 Springer 正式论文集。",
+    "groupEvidence": {
+      "Best Paper": {
+        "d050a5204629edf9694b68c4": "https://eccv.ecva.net/virtual/2026/awards_detail#:~:text=Heat%20Kernel%20Textures"
+      },
+      "Best Paper Honorable Mention": {
+        "2ffa7841eaa06320af9ef6ca": "https://eccv.ecva.net/virtual/2026/awards_detail#:~:text=Poppy",
+        "8af642f9ee2984705d499898": "https://eccv.ecva.net/virtual/2026/awards_detail#:~:text=LSRM"
+      }
+    },
+    "note": "六场海报共 2,834 篇，按官方展示编号核对。Oral、Spotlight 可同时具有 Poster 标签。另有 1 篇仅见于 Springer 论文集，暂无会议展示记录。大会投影片公布了 10 篇奖项候选，官方奖项页公布了 1 篇最佳论文和 2 篇最佳论文荣誉提名，均已按题名和署名逐篇对应 Springer 正式论文集。",
     "sources": [
+      "https://eccv.ecva.net/virtual/2026/awards_detail",
       "https://bsky.app/profile/eccv.bsky.social/post/3mv5nc3ds7c27",
       "https://tho-kn.github.io/projects/LAYS/static/images/Award_Candidate.jpg",
       "https://github.com/Robbyant/lingbot-map",

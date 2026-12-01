@@ -377,16 +377,6 @@
       "Best Student Paper Honorable Mention": ["RayZer: A Self-supervised Large View Synthesis Model"]
     }
   },
-  "eccv/2026": {
-    "source": "https://eccv.ecva.net/Conferences/2026/AcceptedPapers",
-    "groups": {
-      "Best Paper": ["Heat Kernel Textures -- the Geodesic Gaussians That Do Not Splat"],
-      "Honorable Mention": [
-        "LSRM: High-Fidelity Object-Centric Reconstruction via Scaled Context Windows",
-        "Poppy: Polarization-Based Plug-and-Play Guidance for Enhancing Surface Normal Estimation"
-      ]
-    }
-  },
   "aaai/2025": {
     "source": "https://aaai.org/about-aaai/aaai-awards/aaai-conference-paper-awards-and-recognition/",
     "groups": {
