@@ -824,5 +824,15 @@
       "verified_at": "2026-12-01",
       "verification_url": "https://accv2026.org/conference-program/"
     }
+  },
+  "OH6Ui8SSbf": {
+    "related_source": {
+      "evidence_url": "https://accv2026.org/conference-program/",
+      "label": "作者所在大学的论文目录",
+      "original_url": "https://openreview.net/forum?id=OH6Ui8SSbf",
+      "title": "Robust Novel View Synthesis of Athletes from Monocular Videos under Low-Resolution and Fast Motion",
+      "url": "https://www.ee.nthu.edu.tw/cwlin/pub.htm",
+      "verified_at": "2026-12-01"
+    }
   }
 }

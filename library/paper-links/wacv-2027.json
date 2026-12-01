@@ -52,6 +52,11 @@
     "arxiv_title": "Scalable Neural Video Representation Compression",
     "arxiv_author_roster_hash": "ac0f476115bd8201366a8643014ecb4782c456174ddb963376b30e570a811a27"
   },
+  "041253dc34b75fda478ee282": {
+    "arxiv_url": "https://arxiv.org/abs/2611.40440v1",
+    "arxiv_title": "CITE: Complementary and Irreplaceable Temporal Evidence for Keyframe Selection",
+    "arxiv_author_roster_hash": "8d6232b77fee03a18f200f2980a01c8a8081b65ed873574f78c00e228c071ee8"
+  },
   "048c3bb449b02cc782f9ed8b": {
     "arxiv_url": "https://arxiv.org/abs/2609.16946v2",
     "arxiv_title": "High-Fidelity Video Quality Assessment with VQA-Specific Saliency",
@@ -275,6 +280,11 @@
     "arxiv_title": "Why Domain Matters: Domain-Aware Benchmarking of Underwater Object Detection and Annotation Quality",
     "arxiv_author_roster_hash": "ef3a887766d185c793602e3a7c1cfa8d62fbe78d4108433dfd802584c1ce7e8e"
   },
+  "18ef15afd2f948f304b4e96f": {
+    "arxiv_url": "https://arxiv.org/abs/2611.36409v1",
+    "arxiv_title": "Task-Aware Reasoning for Unified Multi-Task Visual Grounding",
+    "arxiv_author_roster_hash": "6327b9c7437a650fcd82338c6b97359e5a955075126fef43d6be2aa1857296b4"
+  },
   "19648847071df64ce5b4aee9": {
     "arxiv_url": "https://arxiv.org/abs/2610.41080v1",
     "arxiv_title": "Grounding Image Composition with Label-Conditioned Visual Evidence",
@@ -463,6 +473,11 @@
     "arxiv_title": "Neural Implicit Energy Optimization for LiDAR Mapping",
     "arxiv_author_roster_hash": "9bb5a9b6e6134ab040e6e35716c4ab31a3a67813a90e45d52d7e9dbbe0a093b2"
   },
+  "2c0610be7a1ba0963e1bd131": {
+    "arxiv_url": "https://arxiv.org/abs/2611.27854v1",
+    "arxiv_title": "DGC-Net: A Depth-Geometric Conditioning Network for Projection-Supervised OCTA Segmentation",
+    "arxiv_author_roster_hash": "55504eeb39d0de781bcb033f42ec61cb7679e60d6d25275bd6e225286af690ef"
+  },
   "2c4311e4cb8ee63955b3d32f": {
     "arxiv_url": "https://arxiv.org/abs/2611.18324v1",
     "arxiv_title": "Unlocking Cross-Attention in Label-Scarce Regimes: A Weakly Supervised Approach for Video Semantic Segmentation",
@@ -518,6 +533,11 @@
     "arxiv_title": "Improving Diffusion-Based Augmentation for Data-Scarce Image Classification via Mask-Guided Reference Attention and Repulsive Noise Optimization",
     "arxiv_author_roster_hash": "216e78fcd3ab37b3f1490a6b9855923a5208f01bd7a9bbb87a63736160609a60"
   },
+  "3459f6e5693b6432623a031f": {
+    "arxiv_url": "https://arxiv.org/abs/2611.29851v1",
+    "arxiv_title": "LexiDet-OVD: Benchmarking Lexical Sensitivity in Open-Vocabulary Object Detection",
+    "arxiv_author_roster_hash": "91f8d23c0a46d7dbfac4d3dbc21bbacbce775903ca9e41aed1d2f17d74120433"
+  },
   "357a8a36482c1db5997fbf0d": {
     "arxiv_url": "https://arxiv.org/abs/2609.31364v1",
     "arxiv_title": "OpenVAM: Open-World Visual Attention Modeling with VLMs",
@@ -542,6 +562,11 @@
     "arxiv_url": "https://arxiv.org/abs/2602.00192v2",
     "arxiv_title": "AI-Generated Image Detectors Exploit Global Artifacts: Evidence from Inpainting Exchange",
     "arxiv_author_roster_hash": "3d0130ce5079dbd736e55112d62e8c4cd6c54565b0df9f458afff16cf7b1549a"
+  },
+  "373109c01d32e6688ae0bf7e": {
+    "arxiv_url": "https://arxiv.org/abs/2611.35949v1",
+    "arxiv_title": "A Case for Axis-Decoupled, Channel-Primary Vision Transformers without Auxiliary Modules",
+    "arxiv_author_roster_hash": "46afe35adb47e324e8e30aed79d53eb33720da6c3d34bb9e6b08b9e3b87fa506"
   },
   "385c957ed4fa1c69a5bf25d9": {
     "arxiv_url": "https://arxiv.org/abs/2608.30751v2",
@@ -658,6 +683,11 @@
     "arxiv_url": "https://arxiv.org/abs/2603.12421v2",
     "arxiv_title": "A Neuro-Symbolic Framework Combining Inductive and Deductive Reasoning for Autonomous Driving Planning",
     "arxiv_author_roster_hash": "a86ff6d62a206eeb241fd142fe9bea5e12d1d198747cb3c2ec342348dc9a4843"
+  },
+  "44a0b03462239558043966d3": {
+    "arxiv_url": "https://arxiv.org/abs/2611.33821v1",
+    "arxiv_title": "RadOncGym: An Agent-Based Framework for Radiotherapy Dose-Mimicking Optimization",
+    "arxiv_author_roster_hash": "f2779190ecfcec3e234522d83c723a066c1a0b0d03749cdaa5bc3fe3345ea373"
   },
   "453c0671645ed76594fad7d9": {
     "arxiv_url": "https://arxiv.org/abs/2605.27960v1",
@@ -795,6 +825,11 @@
     "arxiv_url": "https://arxiv.org/abs/2611.09987v1",
     "arxiv_title": "Stochastic Deep Supervision for Gallery-Consistent Early-Exit Face Recognition",
     "arxiv_author_roster_hash": "a4c132e4650ee7481385e8d8d92d6310b05f632000884c8795a943dc419588fe"
+  },
+  "55939a8b1a4a3309b64f049f": {
+    "arxiv_url": "https://arxiv.org/abs/2611.39331v1",
+    "arxiv_title": "Think Before Watching: Planning to Select Frames for Video Understanding",
+    "arxiv_author_roster_hash": "4b55bb7aeb6dd54728edc391d1c5193a00f1994983da709504d467c63fad5191"
   },
   "55d52959d8f7c25bd1a5c960": {
     "arxiv_url": "https://arxiv.org/abs/2611.04452v1",
@@ -1052,6 +1087,11 @@
     "arxiv_title": "Rethinking the Test-Time Prompt Tuning Objective from the Perspective of Calibration",
     "arxiv_author_roster_hash": "7bb9373bd0f3a5593c1703206d584b7a4272a89032d29cd1f8b16fda463f9c74"
   },
+  "7077e85ee59a6d074f53f894": {
+    "arxiv_url": "https://arxiv.org/abs/2611.27756v1",
+    "arxiv_title": "Ref-YOLO-World: Decoupling Text-Side Computation for Efficient Referring Expression Comprehension on Edge Devices",
+    "arxiv_author_roster_hash": "f6957125375dbc53c0718d2361403c562c73258e0da6f46bfaee5e4b2e02a237"
+  },
   "70ebdc668c6ed59228dba444": {
     "arxiv_url": "https://arxiv.org/abs/2610.29811v1",
     "arxiv_title": "Compositionality with Primitives: A Unified View from Euclidean to Hyperbolic Vision-Language Models",
@@ -1292,10 +1332,20 @@
     "arxiv_title": "Soft Mixture-of-Recursions: Going Deeper with Recursive Vision Transformers",
     "arxiv_author_roster_hash": "2cb75295e973642b8cde33152b1af7d986d9b26ddd2d46db276b3f63ecfa65f6"
   },
+  "8a2877e15832d5e016e51d8b": {
+    "arxiv_url": "https://arxiv.org/abs/2611.36876v1",
+    "arxiv_title": "TAVO: Target-Aware Source Curation for Budgeted Cross-Center Tumor Segmentation",
+    "arxiv_author_roster_hash": "b946f30cd78a6951ed57f71e2dd3b6e5e5bd6f94ebf7976e81829cac006eae11"
+  },
   "8b39bd89a2d5cf1c97f9dce4": {
     "arxiv_url": "https://arxiv.org/abs/2611.04712v1",
     "arxiv_title": "VISAGE: Vertex-based Intrinsic Surface Appearance GEneration via Dual-Stream Diffusion for Arbitrary 3D Heads",
     "arxiv_author_roster_hash": "cc1c07fd419267feaa663ed1913a87ca6bb84eb9176529b4496a0f34df9ddc9e"
+  },
+  "8bd59ec791a984c280419853": {
+    "arxiv_url": "https://arxiv.org/abs/2611.35977v1",
+    "arxiv_title": "Where to Cut? Adaptive Thresholds for Density-Ratio Few-Shot Segmentation",
+    "arxiv_author_roster_hash": "bb81f7ff11627ea6829417a117b7be318101d0aab74319d672621248710cfec0"
   },
   "8bd8217dde0a7ce988dcda0d": {
     "arxiv_url": "https://arxiv.org/abs/2610.39584v1",
@@ -1647,6 +1697,11 @@
     "arxiv_title": "Hierarchical Incremental Beta Splatting for Online Reconstruction",
     "arxiv_author_roster_hash": "f2b2761723c1d7c60b8694dfa12fbe8dfe5f93434b70af633d200bea4f25481b"
   },
+  "b868e133297f48af9bd02748": {
+    "arxiv_url": "https://arxiv.org/abs/2611.33792v1",
+    "arxiv_title": "Spatial Transcriptomics Prediction from Histology via Topology-Informed Graph Attention and Gene-Semantics Conditioning",
+    "arxiv_author_roster_hash": "6a62824fd94cc85b03710dfd94e04e339b5b022f9eb05f64841e8926a50c759f"
+  },
   "b8d3054a2780c82f6899d490": {
     "arxiv_url": "https://arxiv.org/abs/2611.06688v1",
     "arxiv_title": "Don't Replace, Complement: A Detector-Agnostic Subspace Signal for Near-OOD Detection",
@@ -1676,6 +1731,11 @@
     "arxiv_url": "https://arxiv.org/abs/2510.07441v3",
     "arxiv_title": "A Closer Look at Evaluation of Text-to-Video Models Under Camera Motion",
     "arxiv_author_roster_hash": "b05c67cd45d36afef4491a723465aabd419a3b3622dc8c170a6b15e8767efe64"
+  },
+  "bf36a0b6d4df803feb9bd74a": {
+    "arxiv_url": "https://arxiv.org/abs/2611.29712v1",
+    "arxiv_title": "UniDR: Learning To Generate Anatomical Deformations From Images via Unified Diffusion Modeling and Registration",
+    "arxiv_author_roster_hash": "37c744d63532f4f990dca4a87f82da2ac808c06fafc08a0ed54d2bd1b4d08d03"
   },
   "bf481e5a4f63ab0580b828d7": {
     "arxiv_url": "https://arxiv.org/abs/2611.09956v1",
@@ -1808,7 +1868,10 @@
       "title": "StablePrivacy: Zero-Shot Full-Body Video Anonymization Using Diffusion Models For Downstream Data Utility",
       "url": "https://rohit901.github.io/stable-privacy/",
       "verified_at": "2026-12-01"
-    }
+    },
+    "arxiv_url": "https://arxiv.org/abs/2611.38312v1",
+    "arxiv_title": "StablePrivacy: Zero-Shot Full-Body Video Anonymization Using Diffusion Models For Downstream Data Utility",
+    "arxiv_author_roster_hash": "5b06de6b285ec111775e2150a3b15dbb96944cab21f4faa9e61da0eac8b16890"
   },
   "c84717c28b9e977ce2e8b418": {
     "arxiv_url": "https://arxiv.org/abs/2603.29943v2",
@@ -1849,6 +1912,11 @@
     "arxiv_url": "https://arxiv.org/abs/2610.24885v2",
     "arxiv_title": "Goal Images Are Control Targets: Spatially-Grounded Goal-Image Synthesis for Robotic Manipulation",
     "arxiv_author_roster_hash": "9592d014ea95d797dec5f4ae8ff5d5fe68827072fc8a91e1fdf6854320bd5f62"
+  },
+  "d10801e18db53a6ae9de7ec0": {
+    "arxiv_url": "https://arxiv.org/abs/2611.38100v1",
+    "arxiv_title": "Semantic-Skeleton: Canonizing Quadruped Skeletons for Cross-Skeletal Pose Forecasting",
+    "arxiv_author_roster_hash": "de241d842e2bf6c73edf99d5edb6a14539df6a57dae7761b61c2670b47ed116a"
   },
   "d17ad18a6e7bfb8403a9ade5": {
     "arxiv_url": "https://arxiv.org/abs/2606.30968v2",
