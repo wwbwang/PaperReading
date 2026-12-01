@@ -408,6 +408,8 @@ ICIP 2026 的 Show & Tell 最佳演示（4518）和两项入围（4513、4526）
 
 ICIP 2026 另收录 30 篇期刊论文展示和 62 条一页摘要。其中 28 篇期刊论文在日程中标为 Spotlight，58 条一页摘要排入 Poster，重复的 Show & Tell 展示合并到原记录。这两类单独标注，常规及特别场次录取名单仍按 649 篇展示。[官方名单](https://2026.ieeeicip.org/list-of-accepted-one-page-abstracts-and-journal-papers/) · [官方逐日日程](https://2026.ieeeicip.org/ieee-icip-2026-daily-program/)
 
+ICIP 2026 的 30 篇期刊展示均已关联出版 DOI。其中 28 篇按官方日程的 IEEE Xplore 文章编号及题名核对出版登记，4 篇从同 DOI 的站内期刊记录补入已核实的 arXiv 入口。详情可分别打开期刊论文和会议日程。[官方逐日日程](https://2026.ieeeicip.org/ieee-icip-2026-daily-program/) · [IEEE 出版登记示例](https://api.crossref.org/works/10.1109/tip.2026.3653202)
+
 截至 2026-11-28，635 篇已关联出版 DOI 的常规及特别场次论文均有站内摘要。另 14 篇按录取名单收录，其中 1 篇有单独标注的作者预印本摘要。62 条一页摘要中有 58 条提供站内正文，30 篇期刊展示均有摘要。剩余 17 条的标题和署名可在官方名单核对，完整会议资料由 IEEE 通过 Guidebook 向已注册参会者提供。[作者预印本](https://arxiv.org/abs/2608.17662v1) · [完整会议资料公告](https://2026.ieeeicip.org/2026/09/23/full-icip-2026-program-with-pdfs-available-via-guidebook-ieee-icip-2026/)
 
 ACM Multimedia 2025、2026 的获奖论文可在「奖项与展示」中筛选。Best Paper、Outstanding Paper 等标签依据各届官网公布的奖项，按论文题名及作者核对。[2025 获奖名单](https://acmmm2025.org/awards/) · [2026 获奖名单](https://2026.acmmm.org/site/awards.html)
