@@ -50,6 +50,10 @@ class PaperReadingTests(unittest.TestCase):
                 ("upscalers", "", "", "turbovsr fantastic video upscalers and where to find them", ""),
                 ("low-light", "", "", "a memory controller dominated network for low light video enhancement", ""),
                 ("low-light-reverse", "", "", "", "enhancement of low illumination videos"),
+                ("compressed-quality", "", "", "efficient compressed video quality enhancement", ""),
+                ("compressed-removal", "", "", "", "reduction of video compression artifacts"),
+                ("compressed-reduction", "", "", "video compression artifact reduction", ""),
+                ("quality-assessment", "", "", "compressed video quality assessment with fine grained artifact perception", ""),
                 ("cn-image", "", "", "", "图像超分辨率"),
                 ("cn-literal", "", "图像修复", "", ""),
                 ("generation", "", "", "denoising for real world video generation", ""),
@@ -75,20 +79,24 @@ class PaperReadingTests(unittest.TestCase):
     def test_expansion_extends_literal_results_and_preserves_scope_and_exclusions(self):
         self.assertEqual(self.search()["ids"], ["literal"])
         expanded = self.search(subtopics="1")
+        compression = {"compressed-quality", "compressed-removal", "compressed-reduction"}
         self.assertEqual(set(expanded["ids"]), {"literal", "vsr", "degraded", "noise", "uhd", "joint",
-                                                "upscalers", "low-light", "low-light-reverse"})
+                                                "upscalers", "low-light", "low-light-reverse"} | compression)
         self.assertEqual(expanded["matches"], {"vsr": "视频超分辨率", "degraded": "视频超分辨率",
                                               "noise": "视频去噪", "uhd": "视频去噪", "joint": "视频低光增强",
                                               "upscalers": "视频超分辨率", "low-light": "视频低光增强",
-                                              "low-light-reverse": "视频低光增强"})
+                                              "low-light-reverse": "视频低光增强",
+                                              **dict.fromkeys(compression, "视频去压缩伪影")})
         for query in ("视频修复", "视频复原"):
             with self.subTest(query=query):
                 self.assertEqual(self.search(query)["ids"], [])
                 self.assertEqual(self.search(query, subtopics="1"), expanded)
         self.assertEqual(self.search("diffusion restoration video", subtopics="1")["ids"], ["literal", "vsr"])
         self.assertEqual(self.search(subtopics="1", keyword_scope="keywords")["ids"], ["literal"])
+        self.assertIn("compressed-removal", self.search(subtopics="1", keyword_scope="abstract")["ids"])
+        self.assertNotIn("compressed-removal", self.search(subtopics="1", keyword_scope="title")["ids"])
         self.assertEqual(set(self.search(subtopics="1", exclude="diffusion")["ids"]),
-                         {"degraded", "noise", "uhd", "joint", "upscalers", "low-light", "low-light-reverse"})
+                         {"degraded", "noise", "uhd", "joint", "upscalers", "low-light", "low-light-reverse"} | compression)
 
     def test_indexed_expansion_preserves_language_scope_and_exclusions(self):
         if not prepare_search_index(self.search_database):
@@ -109,7 +117,7 @@ class PaperReadingTests(unittest.TestCase):
             ("all", "video diffusion", {"literal", "vsr"}),
             ("keywords", "super resolution", {"unrelated"}),
             ("title", "super resolution", {"vsr", "degraded"}),
-            ("abstract", "video", {"noise", "low-light-reverse"}),
+            ("abstract", "video", {"noise", "low-light-reverse", "compressed-removal"}),
             ("all", "图像", {"cn-image", "cn-literal"}),
         ):
             with self.subTest(scope=scope, terms=terms):

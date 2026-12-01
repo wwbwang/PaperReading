@@ -46,6 +46,8 @@ HTML 和 CSS 使用 ETag 重新验证。带内容哈希的评分快照和详情�
 
 `/api/keywords` 每次最多读取 25 篇；`/api/search` 的 `keyword_scope` 支持 `all`、`both`、`keywords`、`title`、`abstract`。网页显式发送 `all` 作为默认值；接口省略范围时保留旧版 `both` 行为。三个文本字段均预先归一化，不请求外部服务、不增加首屏载荷。当前 2027 快照中 `Video Restoration` 在 `both` 下为 17 篇，在 `all` 下为 42 篇；这些是文字匹配数量，不代表主题相关性判断。
 
+「包含子方向」也覆盖压缩视频质量增强及压缩伪影削减的常用表达。在 CVPR 2025 的快照中，用 `Video Restoration` 只查标题并打开扩展，可找到 17 篇，其中新增匹配的两篇属于压缩视频增强。 [RivuletMLP 正式论文](https://openaccess.thecvf.com/content/CVPR2025/html/He_RivuletMLP_An_MLP-based_Architecture_for_Efficient_Compressed_Video_Quality_Enhancement_CVPR_2025_paper.html) · [Plug-and-Play Versatile Compressed Video Enhancement 正式论文](https://openaccess.thecvf.com/content/CVPR2025/html/Zeng_Plug-and-Play_Versatile_Compressed_Video_Enhancement_CVPR_2025_paper.html)
+
 ## 主题词云
 
 词云统计当前筛选的全部论文。优先使用作者 Keywords，缺失时从标题提出英文候选短语，再在标题和摘要中匹配。每个主题在每篇论文中只计一次，字号随篇数增大。鼠标悬停或键盘聚焦可查看篇数与占比。
