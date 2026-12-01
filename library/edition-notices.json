@@ -43,9 +43,9 @@
     "show_when_available": true
   },
   "iccv/2027": {
-    "label": "10 月开会",
-    "description": "ICCV 2027 将于 10 月在香港举行。此页尚未收录当届论文。",
-    "url": "https://iccv.thecvf.com/Conferences/2027"
+    "label": "10/05–07 主会",
+    "description": "ICCV 2027 在香港举行，10 月 3–4 日为研讨会和教程，10 月 5–7 日为主会。官网目前公布了研讨会提案截止日，主会论文投稿和录取日程待公布。",
+    "url": "https://iccv.thecvf.com/Conferences/2027/Dates"
   },
   "iclr/2027": {
     "label": "公开投稿核对",
@@ -61,8 +61,8 @@
   },
   "icml/2027": {
     "label": "01/22 论文截稿",
-    "description": "主会计划于 2027 年 1 月 8 日开放投稿，1 月 22 日截止全文提交。",
-    "url": "https://icml.cc/Conferences/2027/CallForPapers"
+    "description": "主会 1 月 8 日开放投稿，1 月 14 日截止摘要，1 月 22 日截止全文。官方计划于 5 月 3 日向作者通知最终决定，主会于 8 月 2–4 日举行。",
+    "url": "https://icml.cc/Conferences/2027/Dates"
   },
   "icip/2026": {
     "label": "完整会议资料 · 官方说明",
