@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T14:57:47.808514+00:00",
+  "generated_at": "2026-12-01T15:05:26.717830+00:00",
   "venues": 24,
   "datasets": [
     {
@@ -3476,10 +3476,10 @@
       ],
       "status": "available",
       "message": "已缓存公开记录；字段覆盖见下方统计。",
-      "sha256": "70ac09b651861322cda20a86535ad5771f9079630f8cdc7f783225de644c4f7f",
-      "paper_count": 770,
+      "sha256": "db8048f032c8a9092f15dd28b7c1f45acc70dfbb4a0fce1b1575726d351110d8",
+      "paper_count": 771,
       "abstract_count": 728,
-      "author_count": 769,
+      "author_count": 771,
       "keyword_count": 1,
       "scored_count": 0,
       "abstract_supplement": "library/abstracts/icip-2026.jsonl",
@@ -3489,7 +3489,7 @@
       "coverage_note": "官网录取名单含 649 篇常规及特别场次论文，含 635 篇已关联出版 DOI 的论文，另有 14 篇按录取名单收录。另单列 30 篇期刊论文展示和 62 条一页摘要。展示类型按官网逐日日程标注。",
       "keyword_supplement": "library/keywords/icip-2026.jsonl",
       "manifest_path": "library/icip/2026/manifest.json",
-      "manifest_sha256": "996d9437b44c93f7de398319a5dbdcffd55d62a5da8668cf8e6a3b29db1ca8a3",
+      "manifest_sha256": "1b41c84a2e225201f70f08727e079e91f292b6b233f811f92c9288c9eeb83498",
       "raw_response_count": 2
     },
     {

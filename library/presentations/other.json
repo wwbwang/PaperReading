@@ -11206,7 +11206,7 @@
       "Satellite Workshop": "https://2026.ieeeicip.org/satellite-workshops/",
       "Runner-Up": "https://www.ieeecfm.org/"
     },
-    "note": "常规及特别场次有 15 篇未在日程中核实到 Oral 或 Poster，18 篇 Top 3% 同时标有 Spotlight。Poster 另含 58 条一页摘要，Spotlight 另含 28 篇期刊论文展示。Show & Tell 最佳演示及两项入围以颁奖方公告和官方日程为准。兼有 Show & Tell 的海报沿用已有条目。期刊论文展示共 30 篇，含 2 篇场次未核实的录取名单记录。最佳论文、最佳学生论文、最佳产业论文和最佳在研论文各核实 1 篇，另两篇经作者或机构公告核实为最佳产业论文奖入围。另收录 HydroImaging 主办方日程中有编号和完整署名的 12 篇工作坊报告。另核实 15 项工作坊报告，并标注 Coding for Machines 最佳论文与亚军、Time-Resolved Computational Imaging 的一项最佳论文。",
+    "note": "常规及特别场次有 15 篇未在日程中核实到 Oral 或 Poster，18 篇 Top 3% 同时标有 Spotlight。Poster 另含 58 条一页摘要，Spotlight 另含 28 篇期刊论文展示。Show & Tell 最佳演示及两项入围以颁奖方公告和官方日程为准。兼有 Show & Tell 的海报沿用已有条目。期刊论文展示共 30 篇，含 2 篇场次未核实的录取名单记录。最佳论文、最佳学生论文、最佳产业论文和最佳在研论文各核实 1 篇，另两篇经作者或机构公告核实为最佳产业论文奖入围。另收录 HydroImaging 主办方日程中有编号和完整署名的 12 篇工作坊报告。另核实 15 项工作坊报告，并标注 Coding for Machines 最佳论文与亚军、Time-Resolved Computational Imaging 的一项最佳论文。其中 Conv2D 开销估算报告的完整署名已按慕尼黑工大论文目录核对。",
     "groupIds": {
       "Best Demo": [
         "icip-2026-program-4518"
@@ -11925,7 +11925,8 @@
         "icip-2026-mlow-gesture": "https://artsci.ucla.edu/art-sci-events-all?page=179#:~:text=Revealing%20Hidden%20Response%20Ambiguity%20in%20Binary%20Evaluation%20of%20Cultural%20Gesture%20Understanding",
         "icip-2026-tof-3889": "https://alumni.media.mit.edu/~ayush/ToF2026/#:~:text=Towards%20Quantile%20Sensing",
         "icip-2026-tof-4128": "https://alumni.media.mit.edu/~ayush/ToF2026/#:~:text=Generative%20Point-Cloud%20Priors%20for%20Deblurring%20and%20Super-Resolution%20of%20Single-Photon%20LiDAR",
-        "icip-2026-tof-4215": "https://alumni.media.mit.edu/~ayush/ToF2026/#:~:text=PHASE%20TRACE%3A%20A%20Physically%20Based%20Ray%20Tracer%20for%20the%20Simulation%20of%20Indirect%20Time-of-flight%20Cameras"
+        "icip-2026-tof-4215": "https://alumni.media.mit.edu/~ayush/ToF2026/#:~:text=PHASE%20TRACE%3A%20A%20Physically%20Based%20Ray%20Tracer%20for%20the%20Simulation%20of%20Indirect%20Time-of-flight%20Cameras",
+        "icip-2026-cfm-conv2d-cost": "https://www.ieeecfm.org/#:~:text=Runtime%2C%20Power%2C%20and%20Energy%20Estimation%20for%20Conv2D%20Operation%20in%20Learned%20Image%20Compression"
       },
       "Runner-Up": {
         "icip-2026-cfm-prune-with-confidence": "https://drive.google.com/file/d/1ZUbZLAbvDLCry4xvyrSXaNf5j3orT0D8/view"
