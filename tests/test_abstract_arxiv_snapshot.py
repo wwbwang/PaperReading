@@ -184,6 +184,23 @@ class ArxivSnapshotTests(unittest.TestCase):
             self.assertEqual(apply_author_preprints('accv', 2026, [p], directory), 1)
             self.assertNotIn('preprint_url', p)
 
+    def test_snapshot_refresh_preserves_independently_verified_versions(self):
+        edition = ('accv', 2026)
+        p = paper()
+        _, scanned, _ = self.run_scan([p], [submission()])
+        verified = dict(scanned[edition]['p'], preprint_url='https://arxiv.org/abs/2601.00002v1',
+                        preprint_source='作者预印本摘要（按出版 DOI 及公开方法核对）')
+        with tempfile.TemporaryDirectory() as temp:
+            directory = Path(temp)
+            path = directory / 'accv-2026.jsonl'
+            path.write_text(json.dumps(verified) + '\n')
+            for matches in ({}, scanned):
+                with self.subTest(matches=bool(matches)):
+                    save_independent(directory, {edition: [p]}, matches)
+                    self.assertEqual(json.loads(path.read_text()), verified)
+                    apply_author_preprints(*edition, [p], directory)
+                    self.assertEqual(p['preprint_url'], verified['preprint_url'])
+
     def test_cornell_zip_and_legacy_collector_share_one_matcher(self):
         with tempfile.TemporaryDirectory() as temp:
             archive = Path(temp) / 'sample.zip'

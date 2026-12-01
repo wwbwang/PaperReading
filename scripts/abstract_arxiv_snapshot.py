@@ -26,6 +26,7 @@ else:
 PUBLISHED = re.compile(r"10\.\d{4,9}/[-._;()/:a-z0-9]+", re.I)
 ARXIV = re.compile(r"(?:\d{4}\.\d{4,5}|[a-z-]+(?:\.[A-Z]{2})?/\d{7})", re.I)
 TITLE_CLEAN = re.compile(r"[^a-z0-9]+")
+SNAPSHOT_PREPRINT_SOURCE = '作者预印本摘要（同题、全体作者）'
 VENUES = {
     "accv": r"accv|asian conference on computer vision",
     "acmmm": r"acm\s*(?:mm|multimedia)|acm international conference on multimedia",
@@ -315,7 +316,7 @@ def scan(targets, stream, links=None):
                 'title': p['title'],
                 'author_roster_hash': roster_signature(p['authors']),
                 'preprint_abstract': text,
-                'preprint_source': '作者预印本摘要（同题、全体作者）',
+                'preprint_source': SNAPSHOT_PREPRINT_SOURCE,
                 'preprint_url': url,
             }
         else:
@@ -330,7 +331,7 @@ def scan(targets, stream, links=None):
 
 
 def save_independent(directory, targets, independent):
-    """Replace only records examined in this scan; readers see a complete file atomically."""
+    """Replace scanned entries while preserving versions verified through other sources."""
     import fcntl
     import hashlib
 
@@ -347,8 +348,12 @@ def save_independent(directory, targets, independent):
             fcntl.flock(stream, fcntl.LOCK_EX)
             previous = {r['id']: r for r in read_entries(path)}
             current = {r['id'] for r in papers}
-            updated = {k: r for k, r in previous.items() if k not in current}
-            updated.update(new)
+            updated = dict(new)
+            # A title/roster scan cannot invalidate a version matched by other evidence.
+            updated.update({
+                key: row for key, row in previous.items()
+                if key not in current or row.get('preprint_source') != SNAPSHOT_PREPRINT_SOURCE
+            })
             if updated == previous:
                 continue
             with tempfile.NamedTemporaryFile(mode='w', encoding='utf-8', dir=directory, delete=False) as out:

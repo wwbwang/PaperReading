@@ -328,6 +328,8 @@ Crossref 期刊同步会核对分页返回的唯一 DOI 数量。刷新同一来
 
 缺失摘要按出版 DOI 和题名核对，每条保留来源链接。运行 `python scripts/abstract_pr.py --editions pr/2026` 可核对大学论文库和公开存档。`python scripts/abstract_semantic_scholar.py --venues pr --years 2025 2026 2027 --exact-doi` 只批查本地缺摘要的 DOI，并缓存每批响应。随后运行 `python scripts/sync_library.py --apply-local` 将补录内容合入论文库。
 
+arXiv 元数据刷新会重新核对自动按题名和作者匹配的记录。已经通过出版 DOI、作者项目页或其他证据独立核实的预印本保留原始关联。11 月 28 日的 Cornell 快照 v314 未为 ACCV 2026 或 Pattern Recognition 2025–2027 补入新摘要。
+
 从作者 PDF 提取摘要需要 Poppler 的 `pdftotext`。缺少该工具时，多来源批处理会继续核对其他来源，并报告 PDF 步骤未执行。
 
 期刊详情中的 OpenAlex 摘要附该论文的索引记录。早期快照已记录 OpenAlex 来源但缺少逐篇链接时，由本地出版 DOI 生成入口。摘要文本仍取自本地快照。[OpenAlex DOI 查询说明](https://help.openalex.org/data/works/dois/)
