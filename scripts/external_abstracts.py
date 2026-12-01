@@ -3,6 +3,7 @@ import re
 from urllib.parse import urlsplit
 
 from scripts.abstract_backfill import read_entries, title_key
+from scripts.abstract_preprints import roster_signature
 from scripts.publication_notices import PUBLICATION_NOTICE_STATUSES, PUBLISHER_NOTICE_TYPES, publication_notice_status
 
 
@@ -21,6 +22,8 @@ ARTICLE_PATHS = {
     "www.cs.uic.edu": re.compile(r"/~[a-zA-Z0-9_-]+/files/[a-zA-Z0-9_.-]+\.pdf"),
     "pure.seoultech.ac.kr": re.compile(r"/en/publications/[a-z0-9-]+/?"),
     "www.scilit.com": re.compile(r"/publications/[a-f0-9]{32}/?"),
+    "strathprints.strath.ac.uk": re.compile(r"/(?:id/eprint/)?[0-9]+/?"),
+    "irislab.cau.ac.kr": re.compile(r"/[0-9]{4}/[0-9]{2}/[0-9]{2}/[a-z0-9-]+\.html"),
 }
 PR_PUBLICATION = re.compile(r"10\.1016/j\.patcog\.\d{4}\.\d+")
 PR_PRIMARY_URL = re.compile(r"https://linkinghub\.elsevier\.com/retrieve/pii/(S00313203[0-9]{7}[0-9X])")
@@ -70,6 +73,9 @@ def valid_reading_url(url):
         return False
     if parts.netloc in READING_HOSTS:
         return bool(parts.path.strip("/"))
+    if parts.netloc == "xzhang9308.github.io":
+        return (parts.path == "/publications/" and not parts.query
+                and re.fullmatch(r"[a-z]+[0-9]{4}[a-z0-9]+", parts.fragment) is not None)
     article_path = ARTICLE_PATHS.get(parts.netloc)
     return bool(article_path and not parts.query and not parts.fragment and article_path.fullmatch(parts.path))
 
@@ -91,8 +97,8 @@ def apply_external_abstracts(venue, year, papers, directory):
         if (not (paper.get("abstract") or "").strip() and not (paper.get("preprint_abstract") or "").strip()
                 and paper["status"] not in PUBLICATION_NOTICE_STATUSES
                 and not publication_notice_status(venue, paper["title"])):
-            if (row and row.get("doi") and doi == row["doi"].casefold()
-                    and title_key(paper["title"]) == title_key(row["title"])
+            if (row and title_key(paper["title"]) == title_key(row["title"])
+                    and matches_abstract_record(paper, row, doi)
                     and row.get("abstract_source") and valid_reading_url(row.get("abstract_url"))):
                 link = {"url": row["abstract_url"], "source": row["abstract_source"]}
             elif (venue == "pr" and PR_PUBLICATION.fullmatch(doi) and valid_reading_url(publisher_url)
@@ -105,3 +111,13 @@ def apply_external_abstracts(venue, year, papers, directory):
                 del paper["external_abstract"]
             changed += 1
     return changed
+
+
+def matches_abstract_record(paper, row, doi):
+    if expected_doi := row.get("doi"):
+        return doi == expected_doi.casefold()
+    # Workshop schedules may contain an abstract-bearing author version before a DOI is assigned.
+    original_url = row.get("original_url")
+    roster = row.get("author_roster_hash")
+    return bool(original_url and original_url in (paper.get("paper_url"), paper.get("program_url"))
+                and roster and roster == roster_signature(paper.get("authors")))

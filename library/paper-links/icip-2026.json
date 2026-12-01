@@ -782,16 +782,6 @@
       "verified_at": "2026-12-01"
     }
   },
-  "icip-2026-cfm-prune-with-confidence": {
-    "related_source": {
-      "title": "Prune with Confidence: Uncertainty-Calibrated Token Selection for Vision-Language Models",
-      "original_url": "https://www.ieeecfm.org/#:~:text=Prune%20with%20Confidence%3A%20Uncertainty-Calibrated%20Token%20Selection%20for%20Vision-Language%20Models",
-      "url": "https://xzhang9308.github.io/publications/#:~:text=Prune%20with%20Confidence",
-      "label": "作者论文目录与摘要",
-      "evidence_url": "https://www.ieeecfm.org/#:~:text=Prune%20with%20Confidence%3A%20Uncertainty-Calibrated%20Token%20Selection%20for%20Vision-Language%20Models",
-      "verified_at": "2026-12-01"
-    }
-  },
   "icip-2026-cfm-local-rate-control": {
     "related_source": {
       "title": "Towards Local Rate Control in Neural Video Compression",
@@ -809,36 +799,6 @@
     "arxiv_url": "https://arxiv.org/abs/2601.14130v1",
     "arxiv_title": "GIC-DLC: Differentiable Logic Circuits for Hardware-Friendly Grayscale Image Compression",
     "arxiv_author_roster_hash": "b84ebd3b74730f347de6783a858265b335bc0847acfaa24be02da5052f1357f8"
-  },
-  "icip-2026-cfm-semantic-safety": {
-    "related_source": {
-      "title": "Reliability-Gated Semantic Safety Layer for Machine-Centric Wireless Video-Frame Transmission",
-      "original_url": "https://www.ieeecfm.org/#:~:text=Reliability-Gated%20Semantic%20Safety%20Layer%20for%20Machine-Centric%20Wireless%20Video-Frame%20Transmission",
-      "url": "https://strathprints.strath.ac.uk/97419/",
-      "label": "作者机构稿件及摘要",
-      "evidence_url": "https://www.ieeecfm.org/#:~:text=Reliability-Gated%20Semantic%20Safety%20Layer%20for%20Machine-Centric%20Wireless%20Video-Frame%20Transmission",
-      "verified_at": "2026-12-01"
-    }
-  },
-  "icip-2026-cfm-trajectory-aware": {
-    "related_source": {
-      "title": "Trajectory-Aware Semantic Video Coding for Machines at Ultra-Low Bitrate",
-      "original_url": "https://www.ieeecfm.org/#:~:text=Trajectory-Aware%20Semantic%20Video%20Coding%20for%20Machines%20at%20Ultra-Low%20Bitrate",
-      "url": "https://strathprints.strath.ac.uk/97420/",
-      "label": "作者机构稿件及摘要",
-      "evidence_url": "https://www.ieeecfm.org/#:~:text=Trajectory-Aware%20Semantic%20Video%20Coding%20for%20Machines%20at%20Ultra-Low%20Bitrate",
-      "verified_at": "2026-12-01"
-    }
-  },
-  "icip-2026-mlow-gesture": {
-    "related_source": {
-      "title": "Revealing Hidden Response Ambiguity in Binary Evaluation of Cultural Gesture Understanding",
-      "original_url": "https://artsci.ucla.edu/art-sci-events-all?page=179#:~:text=Revealing%20Hidden%20Response%20Ambiguity%20in%20Binary%20Evaluation%20of%20Cultural%20Gesture%20Understanding",
-      "url": "https://irislab.cau.ac.kr/2026/06/27/workshop-icipw26.html",
-      "label": "作者机构摘要",
-      "evidence_url": "https://artsci.ucla.edu/art-sci-events-all?page=179#:~:text=Revealing%20Hidden%20Response%20Ambiguity%20in%20Binary%20Evaluation%20of%20Cultural%20Gesture%20Understanding",
-      "verified_at": "2026-12-01"
-    }
   },
   "icip-2026-tof-3889": {
     "related_source": {

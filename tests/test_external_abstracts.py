@@ -7,6 +7,7 @@ from pathlib import Path
 from unittest.mock import patch
 
 from scripts import build_library
+from scripts.abstract_preprints import roster_signature
 from scripts.external_abstracts import apply_external_abstracts, apply_publication_notices, valid_reading_url
 from scripts.sync_library import crossref_paper, paper_counts, recover_cached_pr_abstract_urls
 
@@ -65,6 +66,35 @@ class ExternalAbstractTests(unittest.TestCase):
         self.assertIn("另有 1 篇仅提供外部摘要入口。", result["iclr"]["coverageMessage"])
         with sqlite3.connect(assets / "_search.sqlite3") as db:
             self.assertEqual(db.execute("SELECT text FROM abstracts").fetchone(), ("",))
+
+    def test_workshop_links_require_the_official_record_and_author_roster(self):
+        program = "https://workshop.example.org/#paper-42"
+        authors = ["Alice Example", "Bo Example"]
+        row = dict(self.entry, venue="icip", year=2026, doi="", original_url=program,
+                   abstract_url="https://strathprints.strath.ac.uk/97419/",
+                   author_roster_hash=roster_signature(authors))
+        (self.root / "icip-external-abstracts.jsonl").write_text(json.dumps(row) + "\n")
+        official = dict(self.paper, doi="", paper_url=program, authors=authors)
+        published = dict(official, doi="10.1234/assigned", paper_url="https://doi.org/10.1234/assigned",
+                         program_url=program, authors=list(reversed(authors)))
+        for paper in (official, published):
+            self.assertEqual(apply_external_abstracts("icip", 2026, [paper], self.root), 1)
+            self.assertEqual(paper["external_abstract"]["url"], row["abstract_url"])
+        for change in ({"paper_url": "https://workshop.example.org/#paper-43"},
+                       {"authors": ["Alice Example"]}, {"title": "Another paper"},
+                       {"abstract": "Locally available abstract."}):
+            paper = dict(official, **change)
+            self.assertEqual(apply_external_abstracts("icip", 2026, [paper], self.root), 1)
+            self.assertNotIn("external_abstract", paper)
+
+    def test_conference_abstract_links_land_on_an_individual_item(self):
+        for path in ("https://strathprints.strath.ac.uk/97419/",
+                     "https://irislab.cau.ac.kr/2026/06/27/workshop-icipw26.html",
+                     "https://xzhang9308.github.io/publications/#zhu2026prunewithconfidence"):
+            self.assertTrue(valid_reading_url(path))
+            self.assertFalse(valid_reading_url(path.replace("https://", "https://example.org@")))
+        self.assertFalse(valid_reading_url("https://xzhang9308.github.io/publications/"))
+        self.assertFalse(valid_reading_url("https://strathprints.strath.ac.uk/"))
 
     def test_publisher_and_institution_links_point_to_specific_articles(self):
         for url in (
