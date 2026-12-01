@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T10:56:54.389165+00:00",
+  "generated_at": "2026-12-01T12:12:45.306353+00:00",
   "venues": 24,
   "datasets": [
     {
@@ -4777,13 +4777,13 @@
       "status": "available",
       "message": "已缓存公开记录；字段覆盖见下方统计。",
       "abstract_supplement": "library/abstracts/pr-2025.jsonl",
-      "sha256": "7f000e01ab4b13d646a41a1b29b11f1aad503bd683ace77d13f309f30839058f",
+      "sha256": "a533b8ad80a202c9468fa1455d15ee6d4181e381b97ef0a2bbae4a62d1069a16",
       "paper_count": 888,
       "preprint_abstract_count": 1,
       "abstract_count": 300,
       "external_abstract_count": 586,
       "author_count": 888,
-      "keyword_count": 6,
+      "keyword_count": 7,
       "scored_count": 0,
       "attempted_sources": [
         "https://api.crossref.org/journals/0031-3203/works?filter=from-pub-date%3A2025-01-01%2Cuntil-pub-date%3A2025-12-31%2Ctype%3Ajournal-article&rows=1000&cursor=%2A",
@@ -4798,7 +4798,7 @@
       ],
       "keyword_supplement": "library/keywords/pr-2025.jsonl",
       "manifest_path": "library/pr/2025/manifest.json",
-      "manifest_sha256": "0d79dc5f294672e051bd61dc3d14fe0ee011d785ff8ec010a9310e7c31707764",
+      "manifest_sha256": "00cec23fcf292ef616392e9bb52d0dbc6867b4f881d4209a8ea8487365c45e03",
       "raw_response_count": 9
     },
     {
@@ -4819,13 +4819,13 @@
       "message": "已缓存公开记录；字段覆盖见下方统计。",
       "publication_supplement": "library/publications/pr-2026.jsonl",
       "abstract_supplement": "library/abstracts/pr-2026.jsonl",
-      "sha256": "2b468b7b240e312111b9dafcabda227957677020eef87cd02c25f4dd70b74dad",
+      "sha256": "ed98878ec92f5ceb213265cd41b34c91eb5bedd9921248b93ecb1aec829d2ed6",
       "paper_count": 2574,
       "preprint_abstract_count": 15,
       "abstract_count": 721,
       "external_abstract_count": 1825,
       "author_count": 2574,
-      "keyword_count": 8,
+      "keyword_count": 9,
       "scored_count": 0,
       "attempted_sources": [
         "https://api.crossref.org/journals/0031-3203/works?filter=from-pub-date%3A2026-01-01%2Cuntil-pub-date%3A2026-12-31%2Ctype%3Ajournal-article&rows=1000&cursor=%2A",
@@ -4845,7 +4845,7 @@
       ],
       "keyword_supplement": "library/keywords/pr-2026.jsonl",
       "manifest_path": "library/pr/2026/manifest.json",
-      "manifest_sha256": "12b9e4de83592da19d256788504a36dab1c665848ba569194ab0ebfda5ba431b",
+      "manifest_sha256": "c548f1007dd91f130248c8d4d14f62eadc834722e9378fba32963cc77d9077b2",
       "raw_response_count": 14
     },
     {

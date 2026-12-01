@@ -360,6 +360,8 @@ Pattern Recognition 2025–2027 有 6 篇新增正式关键词，来自出版方
 
 12 月 1 日补入两条站内摘要。山西大学公开 PDF 按出版 DOI、题名和全体署名核对，EPA-Net 的项目页按出版文章编号、题名和全体署名核对。另补入 8 篇论文的正式关键词及 4 个作者代码入口。 [山西大学公开 PDF](https://cicip.sxu.edu.cn/docs/2025-03/f566d0844aed4b3393e06a3ca667fd32.pdf) · [EPA-Net 作者项目](https://github.com/xglllll/EPA-Net)
 
+两篇光场超分辨率论文的作者仓库已按出版方回链、文章编号和署名核对。LF-DGT 同步出版方关键词，电池射线检测论文同步香港理工大学机构库关键词，并将摘要阅读入口更新为该机构的同 DOI 记录。[LF-DGT](https://github.com/YigengLiao/LF-DGT) · [AFA-LFSR](https://github.com/haozhang25/AFA-LFSR) · [香港理工大学机构记录](https://research.polyu.edu.hk/en/publications/a-segment-anything-model-adaptation-framework-for-battery-visual-/)
+
 12 月 1 日再从两份作者公开 PDF 和一份大学存档 PDF 补入 3 篇 2026 年论文的摘要与 Keywords，逐篇核对出版 DOI、完整题名和全体作者。ICA_CLIP 补充出版页列出的作者代码与数据入口。 [作者 PDF](https://happyisac.github.io/PersonHomePage/paper/PR_2026_LiuXin.pdf) · [DCSVAE 作者 PDF](https://www.xoveexu.com/file/paper/25-06-PR-DCSVAE.pdf) · [云南师范大学存档](https://ein.ynnu.edu.cn/__local/9/D0/F7/79A81D0A251A07415204389633C_BB4DBE54_3E0D7AF.pdf#page=111) · [ICA_CLIP 出版页](https://www.sciencedirect.com/science/article/pii/S0031320326014305)
 
 Pattern Recognition 2025 的 UPT-Flow、UniRTL 和 2026 的 OFVFusion 从作者项目固定版本补入摘要，详情标注为作者项目页摘要。三篇以及 DFDAN 均提供作者代码入口。关联依据为 Crossref 出版 DOI、题名和作者，以及项目指向的同一 DOI 或出版文章编号。[UPT-Flow](https://github.com/NJUPT-IPR-XuLintao/UPT-Flow) · [UniRTL](https://github.com/Liamzh0331/Unismot) · [OFVFusion](https://github.com/Sunny-OpenLab/OFVFusion) · [DFDAN](https://github.com/Supereeeee/DFDAN)
