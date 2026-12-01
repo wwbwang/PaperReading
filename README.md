@@ -384,7 +384,7 @@ ACCV 2026 的官方录取名单有 378 篇，已全部收录。暂定日程列�
 
 12 月 1 日复核，官方 CVF 论文集入口仍返回 404。新增五条配套资源，包含 MTV 和 MFE-MIL 的作者代码、GTASA 数据集、Compressed Structural Tokens 的作者模型集合，以及 EviGraph 的作者机构论文记录。逐篇依据保存在 `library/paper-links/accv-2026.json`。 另新增 1 条清华大学（新竹）公开作者目录链接，题名和署名与官方口头报告名单一致。 [作者目录](https://www.ee.nthu.edu.tw/cwlin/pub.htm)[CVF 论文集发布安排](https://accv2026.org/submissions/author-guidelines/) · [MTV 作者代码](https://github.com/Becomebright/MTV) · [GTASA 数据集](https://huggingface.co/datasets/nnc-001/gtasa-01)
 
-ACCV 全量同步时同时读取录取名单和日程。日程变动会更新展示类型，已有论文 ID 继续有效。遇到名单缺失或与日程无法逐篇对应时，保留上次可用的快照。
+ACCV 全量同步时同时读取录取名单和日程。日程变动会更新展示类型，已有论文 ID 继续有效。论文暂时从日程移除时，按录取记录、题名和全体作者核对后保留已有 OpenReview 链接。已核实的旧日程题名可用于重新关联 CVF 摘要及 PDF。遇到名单缺失或与日程无法逐篇对应时，保留上次可用的快照。
 
 补入 GARF-IR 的作者研究介绍，以及 Motion-Aware Temporal Alignment 的作者实验室论文记录。两篇的摘要仍待正式来源。另按作者实验室目录和项目页核对 9 篇图像复原、去噪和超分论文的代码及项目链接，覆盖 CVPR、ICCV、ECCV、AAAI 和 ICLR。[ACCV 官方日程](https://accv2026.org/conference-program/) · [GARF-IR 作者介绍](https://www.linkedin.com/posts/muhammad-ali-iqbal-phd-b32a55121_accv2026-computervision-artificialintelligence-activity-7508910956970668032-eKNC) · [汉阳大学 VILAB 论文目录](https://sites.google.com/view/lliger9/publication)
 

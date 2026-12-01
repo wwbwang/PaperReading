@@ -126,7 +126,8 @@ class LibraryTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as temporary, patch("scripts.sync_library.DATA", Path(temporary)), \
                 patch("scripts.sync_library.Cache.get",
                       side_effect=[schedule, roster, rescheduled, roster, schedule, b"<table></table>",
-                                   rescheduled, conflicting]) as get:
+                                   rescheduled, conflicting, schedule, roster,
+                                   schedule, roster.replace(b"Fifth Author", b"Different Author")]) as get:
             folder = Path(temporary) / "accv/2026"
             folder.mkdir(parents=True)
             (folder / "program-titles.jsonl").write_text(json.dumps({
@@ -152,6 +153,17 @@ class LibraryTests(unittest.TestCase):
             sync_one("accv", 2026, {"paths": []}, refresh=True)
             self.assertEqual((folder / "papers.jsonl").read_bytes(), updated)
             self.assertIn("Conflicting ACCV author lists", (folder / "refresh-error.json").read_text())
+            sync_one("accv", 2026, {"paths": []}, refresh=True)
+            listed = {p["id"]: p for p in map(json.loads, (folder / "papers.jsonl").read_text().splitlines())}
+            restored = listed["accv-2026-accepted-4"]
+            self.assertEqual(restored["status"], "Accepted")
+            self.assertEqual(restored["paper_url"], "https://openreview.net/forum?id=NewestFor1")
+            self.assertEqual(restored["pdf_url"], "https://openreview.net/pdf?id=NewestFor1")
+            sync_one("accv", 2026, {"paths": []}, refresh=True)
+            changed = {p["id"]: p for p in map(json.loads, (folder / "papers.jsonl").read_text().splitlines())}
+            self.assertEqual(changed["accv-2026-accepted-4"]["authors"], ["Different Author"])
+            self.assertTrue(changed["accv-2026-accepted-4"]["paper_url"].startswith(
+                "https://accv2026.org/accepted-papers/"))
             papers = {p["id"]: p for p in map(json.loads, raw.splitlines())}
         self.assertEqual({key: row["status"] for key, row in papers.items()},
                          {"OralForum1": "Oral", "PosterFor1": "Poster", "LegacyFor1": "Accepted",

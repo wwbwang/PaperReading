@@ -79,8 +79,8 @@ def apply_abstracts(venue, year, papers, directory=LIBRARY / 'abstracts'):
         if not entry:
             continue
         fields = ('abstract', 'abstract_source', 'abstract_url')
-        if (venue == 'accv' and entry['abstract_source'] == 'CVF 官方论文集'
-                and accv_proceedings_pdf(year, entry['abstract_url'], entry.get('pdf_url'))):
+        cvf_accv = venue == 'accv' and entry['abstract_source'] == 'CVF 官方论文集'
+        if cvf_accv and accv_proceedings_pdf(year, entry['abstract_url'], entry.get('pdf_url')):
             fields += ('pdf_url',)
         if paper.get('abstract'):
             if all(paper.get(k) == entry[k] for k in fields):
@@ -94,7 +94,7 @@ def apply_abstracts(venue, year, papers, directory=LIBRARY / 'abstracts'):
                 if not managed or source_priority(entry['abstract_source']) > source_priority(old_source):
                     continue
         titles = [paper['title']]
-        if (venue, year) == ('wacv', 2027) and paper.get('source') == 'CVF 官方公开论文集':
+        if cvf_accv or ((venue, year) == ('wacv', 2027) and paper.get('source') == 'CVF 官方公开论文集'):
             titles.extend(paper.get('title_aliases', ()))
         if title_key(entry['title']) not in map(title_key, titles):
             # BMVC's acceptance listing and proceedings use the same submission ID even after a title revision.

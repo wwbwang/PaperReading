@@ -215,6 +215,20 @@ class AbstractBackfillTests(unittest.TestCase):
         self.assertEqual(article, dict(abstract, paper_url=forum, pdf_url=official_pdf))
         self.assertEqual(apply_abstracts('accv', 2026, [article], self.directory), 0)
 
+    def test_accv_publisher_abstract_survives_verified_schedule_title_change(self):
+        from scripts.abstract_backfill import apply_abstracts
+
+        root = 'https://openaccess.thecvf.com/content/ACCV2026/'
+        entry = dict(self.sample('accv-2026'), abstract_url=root + 'html/test_paper.html',
+                     pdf_url=root + 'papers/test_paper.pdf')
+        (self.directory / 'accv-2026.jsonl').write_text(json.dumps(entry))
+        article = {'id': entry['id'], 'title': 'Updated schedule title'}
+        self.assertEqual(apply_abstracts('accv', 2026, [article], self.directory), 0)
+        article['title_aliases'] = [entry['title']]
+        self.assertEqual(apply_abstracts('accv', 2026, [article], self.directory), 1)
+        self.assertEqual(article['abstract'], entry['abstract'])
+        self.assertEqual(article['pdf_url'], entry['pdf_url'])
+
     def test_ieee_abstract_requires_matching_doi_article_number_and_title(self):
         from scripts.abstract_backfill import title_key
         from scripts.abstract_programs import collect_ieee_abstracts

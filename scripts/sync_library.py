@@ -1235,6 +1235,11 @@ def accv_official_papers(cache, year, directory):
         with previous.open() as stream:
             saved = list(map(json.loads, stream))
     saved_ids = {row["id"] for row in saved if row["id"].startswith(prefix)}
+    by_previous_title = defaultdict(dict)
+    for row in saved:
+        if valid_forum(openreview_id(row.get("paper_url"))):
+            for title in (row["title"], *row.get("title_aliases", ())):
+                by_previous_title[title_key(title)][row["id"]] = row
     # The maintained supplement preserves IDs when rebuilding a new local snapshot.
     supplement = DATA / "presentations" / f"accv-{year}-papers.jsonl"
     if supplement.is_file():
@@ -1269,9 +1274,10 @@ def accv_official_papers(cache, year, directory):
                 paper["authors"] = names
         else:
             link = url + "#:~:text=" + quote(title, safe="")
-            accepted_title = title_key(title)
-            prior = [row for row in saved if valid_forum(row["id"]) and any(
-                title_key(t) == accepted_title for t in (row["title"], *row.get("title_aliases", ())))]
+            listed = comparable_roster(names)
+            prior = [row for row in by_previous_title[title_key(title)].values()
+                     if listed and listed == comparable_roster(row["authors"])
+                     and row["id"] in (stable_id, openreview_id(row["paper_url"]))]
             if len(prior) == 1:
                 paper = base("accv", year, prior[0]["id"], prior[0]["title"], prior[0]["paper_url"])
                 paper.update(pdf_url=prior[0]["pdf_url"], title_aliases=prior[0].get("title_aliases", []))
