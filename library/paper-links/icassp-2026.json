@@ -6839,8 +6839,10 @@
     "program_type": "期刊论文展示",
     "verification_urls": [
       "https://cmsworkshops.com/ICASSP2026/view_paper.php?PaperNum=18892&bare=1",
-      "https://api.crossref.org/works/10.1109/lsp.2025.3575619"
-    ]
+      "https://api.crossref.org/works/10.1109/lsp.2025.3575619",
+      "https://arxiv.org/abs/2503.14315v2"
+    ],
+    "arxiv_url": "https://arxiv.org/abs/2503.14315v2"
   },
   "icassp-2026-program-18899": {
     "doi": "10.1109/tip.2025.3623382",
@@ -6863,7 +6865,8 @@
     "program_type": "期刊论文展示",
     "verification_urls": [
       "https://cmsworkshops.com/ICASSP2026/view_paper.php?PaperNum=18917&bare=1",
-      "https://api.crossref.org/works/10.1109/taslpro.2025.3574849"
+      "https://api.crossref.org/works/10.1109/taslpro.2025.3574849",
+      "https://arxiv.org/abs/2405.04476v7"
     ],
     "authors": [
       "Lijun Wang",
@@ -6873,7 +6876,8 @@
       "Jianqiang Huang",
       "Yuntao Kong",
       "Shogo Okada"
-    ]
+    ],
+    "arxiv_url": "https://arxiv.org/abs/2405.04476v7"
   },
   "icassp-2026-program-18940": {
     "doi": "10.1109/tci.2025.3643318",
