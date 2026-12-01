@@ -781,5 +781,93 @@
       "evidence_url": "https://2026.ieeeicip.org/list-of-accepted-regular-and-special-session-papers/",
       "verified_at": "2026-12-01"
     }
+  },
+  "icip-2026-cfm-prune-with-confidence": {
+    "related_source": {
+      "title": "Prune with Confidence: Uncertainty-Calibrated Token Selection for Vision-Language Models",
+      "original_url": "https://www.ieeecfm.org/#:~:text=Prune%20with%20Confidence%3A%20Uncertainty-Calibrated%20Token%20Selection%20for%20Vision-Language%20Models",
+      "url": "https://xzhang9308.github.io/publications/#:~:text=Prune%20with%20Confidence",
+      "label": "作者论文目录与摘要",
+      "evidence_url": "https://www.ieeecfm.org/#:~:text=Prune%20with%20Confidence%3A%20Uncertainty-Calibrated%20Token%20Selection%20for%20Vision-Language%20Models",
+      "verified_at": "2026-12-01"
+    }
+  },
+  "icip-2026-cfm-local-rate-control": {
+    "related_source": {
+      "title": "Towards Local Rate Control in Neural Video Compression",
+      "original_url": "https://www.ieeecfm.org/#:~:text=Towards%20Local%20Rate%20Control%20in%20Neural%20Video%20Compression",
+      "url": "https://www.lms.tf.fau.eu/lmsicip-2026/",
+      "label": "作者机构论文名单",
+      "evidence_url": "https://www.ieeecfm.org/#:~:text=Towards%20Local%20Rate%20Control%20in%20Neural%20Video%20Compression",
+      "verified_at": "2026-12-01"
+    },
+    "arxiv_url": "https://arxiv.org/abs/2601.14240v1",
+    "arxiv_title": "LRC-DHVC: Towards Local Rate Control in Neural Video Compression",
+    "arxiv_author_roster_hash": "520e944a099c63da60c1fd86d8540a0f280d8d6caa40b18e74d5875512d5f8da"
+  },
+  "icip-2026-cfm-gic-dlc": {
+    "arxiv_url": "https://arxiv.org/abs/2601.14130v1",
+    "arxiv_title": "GIC-DLC: Differentiable Logic Circuits for Hardware-Friendly Grayscale Image Compression",
+    "arxiv_author_roster_hash": "b84ebd3b74730f347de6783a858265b335bc0847acfaa24be02da5052f1357f8"
+  },
+  "icip-2026-cfm-semantic-safety": {
+    "related_source": {
+      "title": "Reliability-Gated Semantic Safety Layer for Machine-Centric Wireless Video-Frame Transmission",
+      "original_url": "https://www.ieeecfm.org/#:~:text=Reliability-Gated%20Semantic%20Safety%20Layer%20for%20Machine-Centric%20Wireless%20Video-Frame%20Transmission",
+      "url": "https://strathprints.strath.ac.uk/97419/",
+      "label": "作者机构稿件及摘要",
+      "evidence_url": "https://www.ieeecfm.org/#:~:text=Reliability-Gated%20Semantic%20Safety%20Layer%20for%20Machine-Centric%20Wireless%20Video-Frame%20Transmission",
+      "verified_at": "2026-12-01"
+    }
+  },
+  "icip-2026-cfm-trajectory-aware": {
+    "related_source": {
+      "title": "Trajectory-Aware Semantic Video Coding for Machines at Ultra-Low Bitrate",
+      "original_url": "https://www.ieeecfm.org/#:~:text=Trajectory-Aware%20Semantic%20Video%20Coding%20for%20Machines%20at%20Ultra-Low%20Bitrate",
+      "url": "https://strathprints.strath.ac.uk/97420/",
+      "label": "作者机构稿件及摘要",
+      "evidence_url": "https://www.ieeecfm.org/#:~:text=Trajectory-Aware%20Semantic%20Video%20Coding%20for%20Machines%20at%20Ultra-Low%20Bitrate",
+      "verified_at": "2026-12-01"
+    }
+  },
+  "icip-2026-mlow-gesture": {
+    "related_source": {
+      "title": "Revealing Hidden Response Ambiguity in Binary Evaluation of Cultural Gesture Understanding",
+      "original_url": "https://artsci.ucla.edu/art-sci-events-all?page=179#:~:text=Revealing%20Hidden%20Response%20Ambiguity%20in%20Binary%20Evaluation%20of%20Cultural%20Gesture%20Understanding",
+      "url": "https://irislab.cau.ac.kr/2026/06/27/workshop-icipw26.html",
+      "label": "作者机构摘要",
+      "evidence_url": "https://artsci.ucla.edu/art-sci-events-all?page=179#:~:text=Revealing%20Hidden%20Response%20Ambiguity%20in%20Binary%20Evaluation%20of%20Cultural%20Gesture%20Understanding",
+      "verified_at": "2026-12-01"
+    }
+  },
+  "icip-2026-tof-3889": {
+    "related_source": {
+      "title": "Towards Quantile Sensing",
+      "original_url": "https://alumni.media.mit.edu/~ayush/ToF2026/#:~:text=Towards%20Quantile%20Sensing",
+      "url": "https://www.bu.edu/eng/2026/10/30/professor-vivek-goyal-wins-best-paper-award-for-quantile-sensing/",
+      "label": "作者机构获奖公告与方法介绍",
+      "evidence_url": "https://alumni.media.mit.edu/~ayush/ToF2026/#:~:text=Towards%20Quantile%20Sensing",
+      "verified_at": "2026-12-01"
+    }
+  },
+  "icip-2026-tof-4128": {
+    "related_source": {
+      "title": "Generative Point-Cloud Priors for Deblurring and Super-Resolution of Single-Photon LiDAR",
+      "original_url": "https://alumni.media.mit.edu/~ayush/ToF2026/#:~:text=Generative%20Point-Cloud%20Priors%20for%20Deblurring%20and%20Super-Resolution%20of%20Single-Photon%20LiDAR",
+      "url": "https://researchportal.hw.ac.uk/en/publications/generative-point-cloud-priors-for-deblurring-and-super-resolution/",
+      "label": "作者机构稿件及摘要",
+      "evidence_url": "https://alumni.media.mit.edu/~ayush/ToF2026/#:~:text=Generative%20Point-Cloud%20Priors%20for%20Deblurring%20and%20Super-Resolution%20of%20Single-Photon%20LiDAR",
+      "verified_at": "2026-12-01"
+    }
+  },
+  "icip-2026-tof-4215": {
+    "related_source": {
+      "title": "PHASE TRACE: A Physically Based Ray Tracer for the Simulation of Indirect Time-of-flight Cameras",
+      "original_url": "https://alumni.media.mit.edu/~ayush/ToF2026/#:~:text=PHASE%20TRACE%3A%20A%20Physically%20Based%20Ray%20Tracer%20for%20the%20Simulation%20of%20Indirect%20Time-of-flight%20Cameras",
+      "url": "https://github.com/AlexandraMielke/PhaseTrace",
+      "label": "作者代码和引用信息",
+      "evidence_url": "https://alumni.media.mit.edu/~ayush/ToF2026/#:~:text=PHASE%20TRACE%3A%20A%20Physically%20Based%20Ray%20Tracer%20for%20the%20Simulation%20of%20Indirect%20Time-of-flight%20Cameras",
+      "verified_at": "2026-12-01"
+    }
   }
 }

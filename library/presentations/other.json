@@ -11203,9 +11203,10 @@
       "Best Student Paper": "https://fr.linkedin.com/in/prashant-ghimire-8579b6188",
       "Best Industry Paper": "https://fr.linkedin.com/in/prashant-ghimire-8579b6188",
       "Best Industry Paper Finalist": "https://www.kddi-research.jp/topics/2026/091801.html",
-      "Satellite Workshop": "https://2026.ieeeicip.org/satellite-workshops/"
+      "Satellite Workshop": "https://2026.ieeeicip.org/satellite-workshops/",
+      "Runner-Up": "https://www.ieeecfm.org/"
     },
-    "note": "常规及特别场次有 15 篇未在日程中核实到 Oral 或 Poster，18 篇 Top 3% 同时标有 Spotlight。Poster 另含 58 条一页摘要，Spotlight 另含 28 篇期刊论文展示。Show & Tell 最佳演示及两项入围以颁奖方公告和官方日程为准。兼有 Show & Tell 的海报沿用已有条目。期刊论文展示共 30 篇，含 2 篇场次未核实的录取名单记录。最佳论文、最佳学生论文、最佳产业论文和最佳在研论文各核实 1 篇，另两篇经作者或机构公告核实为最佳产业论文奖入围。另收录 HydroImaging 主办方日程中有编号和完整署名的 12 篇工作坊报告。",
+    "note": "常规及特别场次有 15 篇未在日程中核实到 Oral 或 Poster，18 篇 Top 3% 同时标有 Spotlight。Poster 另含 58 条一页摘要，Spotlight 另含 28 篇期刊论文展示。Show & Tell 最佳演示及两项入围以颁奖方公告和官方日程为准。兼有 Show & Tell 的海报沿用已有条目。期刊论文展示共 30 篇，含 2 篇场次未核实的录取名单记录。最佳论文、最佳学生论文、最佳产业论文和最佳在研论文各核实 1 篇，另两篇经作者或机构公告核实为最佳产业论文奖入围。另收录 HydroImaging 主办方日程中有编号和完整署名的 12 篇工作坊报告。另核实 15 项工作坊报告，并标注 Coding for Machines 最佳论文与亚军、Time-Resolved Computational Imaging 的一项最佳论文。",
     "groupIds": {
       "Best Demo": [
         "icip-2026-program-4518"
@@ -11880,7 +11881,9 @@
     },
     "groupEvidence": {
       "Best Paper": {
-        "151f6f80767c23ef29fb9d84": "https://www.minds.iitb.ac.in/news-details/best-paper-award-at-ieee-icip-2026"
+        "151f6f80767c23ef29fb9d84": "https://www.minds.iitb.ac.in/news-details/best-paper-award-at-ieee-icip-2026",
+        "icip-2026-cfm-lidar-codec": "https://drive.google.com/file/d/1dMYU4c1hZ3MWTIlmHZGRYdTAk3vlUqC9/view",
+        "icip-2026-tof-3889": "https://www.bu.edu/eng/2026/10/30/professor-vivek-goyal-wins-best-paper-award-for-quantile-sensing/"
       },
       "Best Work in Progress Paper": {
         "icip-2026-program-4121": "https://visy.fi/news/visy-at-icip-2026-a-week-for-the-global-imaging-community-in-tampere/"
@@ -11907,7 +11910,25 @@
         "icip-2026-hydro-4355": "https://hydroimaging.github.io/#schedule:~:text=Paper%204355",
         "icip-2026-hydro-4358": "https://hydroimaging.github.io/#schedule:~:text=Paper%204358",
         "icip-2026-hydro-4362": "https://hydroimaging.github.io/#schedule:~:text=Paper%204362",
-        "icip-2026-hydro-4386": "https://hydroimaging.github.io/#schedule:~:text=Paper%204386"
+        "icip-2026-hydro-4386": "https://hydroimaging.github.io/#schedule:~:text=Paper%204386",
+        "icip-2026-microscopy-electron-count": "https://events.aimicroscopy.org/icip-2026/#:~:text=Secondary%20Electron%20Count%20Moments%20as%20Features%20to%20Improve%20Learning-based%20Critical%20Dimension%20Estimation",
+        "icip-2026-microscopy-landweber-admm": "https://events.aimicroscopy.org/icip-2026/#:~:text=Reweighting%20Landweber%20and%20ADMM%20for%20Image%20Reconstruction",
+        "icip-2026-microscopy-planet": "https://events.aimicroscopy.org/icip-2026/#:~:text=PLANeT%3A%20Prior-Embedding%20and%20Learning%20Alignment%20in%20Neural%20Tomosynthesis%20for%20In-line%20Inspection",
+        "icip-2026-microscopy-mouse-brain": "https://events.aimicroscopy.org/icip-2026/#:~:text=3D%20Mouse%20Brain%20Microscopic%20Segmentation%20via%20Green%20AI",
+        "icip-2026-microscopy-cryoem-refinement": "https://events.aimicroscopy.org/icip-2026/#:~:text=3-D%20Homogeneous%20Refinement%20of%20Cryo-EM%20Reconstructions%20Using%20Implicit%20Neural%20Representations",
+        "icip-2026-cfm-lidar-codec": "https://www.ieeecfm.org/#:~:text=Enhancing%203D%20Machine%20Perception%20with%20Learned%20Lidar%20Codec%20Features",
+        "icip-2026-cfm-prune-with-confidence": "https://www.ieeecfm.org/#:~:text=Prune%20with%20Confidence%3A%20Uncertainty-Calibrated%20Token%20Selection%20for%20Vision-Language%20Models",
+        "icip-2026-cfm-local-rate-control": "https://www.ieeecfm.org/#:~:text=Towards%20Local%20Rate%20Control%20in%20Neural%20Video%20Compression",
+        "icip-2026-cfm-gic-dlc": "https://www.ieeecfm.org/#:~:text=Differentiable%20Logic%20Circuits",
+        "icip-2026-cfm-semantic-safety": "https://www.ieeecfm.org/#:~:text=Reliability-Gated%20Semantic%20Safety%20Layer%20for%20Machine-Centric%20Wireless%20Video-Frame%20Transmission",
+        "icip-2026-cfm-trajectory-aware": "https://www.ieeecfm.org/#:~:text=Trajectory-Aware%20Semantic%20Video%20Coding%20for%20Machines%20at%20Ultra-Low%20Bitrate",
+        "icip-2026-mlow-gesture": "https://artsci.ucla.edu/art-sci-events-all?page=179#:~:text=Revealing%20Hidden%20Response%20Ambiguity%20in%20Binary%20Evaluation%20of%20Cultural%20Gesture%20Understanding",
+        "icip-2026-tof-3889": "https://alumni.media.mit.edu/~ayush/ToF2026/#:~:text=Towards%20Quantile%20Sensing",
+        "icip-2026-tof-4128": "https://alumni.media.mit.edu/~ayush/ToF2026/#:~:text=Generative%20Point-Cloud%20Priors%20for%20Deblurring%20and%20Super-Resolution%20of%20Single-Photon%20LiDAR",
+        "icip-2026-tof-4215": "https://alumni.media.mit.edu/~ayush/ToF2026/#:~:text=PHASE%20TRACE%3A%20A%20Physically%20Based%20Ray%20Tracer%20for%20the%20Simulation%20of%20Indirect%20Time-of-flight%20Cameras"
+      },
+      "Runner-Up": {
+        "icip-2026-cfm-prune-with-confidence": "https://drive.google.com/file/d/1ZUbZLAbvDLCry4xvyrSXaNf5j3orT0D8/view"
       }
     }
   },
