@@ -3252,5 +3252,37 @@
       "https://arxiv.org/abs/2609.27489v1",
       "https://openreview.net/forum?id=rQ2KZrjFXs"
     ]
+  },
+  "O49HqYGb2z": {
+    "arxiv_url": "https://arxiv.org/abs/2602.06078v1",
+    "arxiv_title": "Allocate Marginal Reviews to Borderline Papers Using LLM Comparative Ranking",
+    "arxiv_author_roster_hash": "a47780563b05e2b67c480bf3f6c8577e2d684b356a646f60e301d79c06cb589a",
+    "arxiv_verification": "题名、全部署名及分配额外审稿的同一方法，另有同题 ICLR 工作坊稿",
+    "verification_urls": [
+      "https://arxiv.org/abs/2602.06078v1",
+      "https://neurips.cc/virtual/2026/poster/140077",
+      "https://tsornwanee.github.io/research/",
+      "https://alimama-tech.github.io/aims-2026/"
+    ]
+  },
+  "xmvm5TQJnM": {
+    "arxiv_url": "https://arxiv.org/abs/2608.13566v1",
+    "arxiv_title": "Don't Claim Benchmark-Oriented Optimization Improves General Coding Capability — Diverse Evaluation Is Required",
+    "arxiv_author_roster_hash": "609c57ccea53a33f5c3bc5b75e60319e2415dcfa1aa3477625fa3766040ec7c6",
+    "arxiv_verification": "题名、全部署名及 Django 实验一致，arXiv 版本标注为 ICLR 2026 DL4Code 工作坊稿",
+    "verification_urls": [
+      "https://arxiv.org/abs/2608.13566v1",
+      "https://neurips.cc/virtual/2026/poster/179728"
+    ]
+  },
+  "yYJYksvTw5": {
+    "arxiv_url": "https://arxiv.org/abs/2509.17334v1",
+    "arxiv_title": "Medical AI Must Be an AI Colleague, Not an Oracle",
+    "arxiv_author_roster_hash": "9b0af9ca03eef3f96d46f97ae9e57182def98fca0b98afb122f1087186e5130b",
+    "arxiv_verification": "早期作者稿的题名不同，全体作者、Oracle/AI Colleague 对照及医疗责任分析均对应",
+    "verification_urls": [
+      "https://arxiv.org/abs/2509.17334v1",
+      "https://neurips.cc/virtual/2026/poster/139994"
+    ]
   }
 }

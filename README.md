@@ -116,6 +116,8 @@ Whispers 和 LaughLoop 的作者项目页明确链接到本地记录对应的 Op
 
 逐篇核对论坛 ID 后，11 月 29 日从结构化日程和单篇海报页合计核实的 7,896 篇主赛道论文均已有审稿正文，共 24,706 条。另有 1 条仅见于镜像的记录 *Policy Regret Minimization in Partially Observable Markov Games*（`1VKGfiEOgk`），仍待核验公开审稿。评估与数据集赛道规定录取论文的审稿公开，本地尚未取得该赛道 970 篇日程论文、2 条历史记录或立场论文赛道 137 篇的正文。11 月 27 日复核 potentialpaper 公开归档，两个赛道各抽查 2 篇，加上该镜像记录，均未找到对应投稿记录。11 月 28 日检查了 Paper Copilot 当前镜像中评估与数据集赛道的 697 条及立场论文赛道的 59 条，评分列均为空。potentialpaper 会议级评分接口当日仅收录主赛道。[Paper Copilot 评估与数据集列表](https://papercopilot.com/paper-list/neurips-paper-list/neurips-2026-paper-list-evaluations-datasets-track/) · [Paper Copilot 立场论文列表](https://papercopilot.com/paper-list/neurips-paper-list/neurips-2026-paper-list-position-track/) · [OpenReview 论坛](https://openreview.net/forum?id=1VKGfiEOgk) · [归档抽查样例](https://potentialpaper.com/api/v1/pages/openreview%3A08X5C49LWf/submissions) · [评估与数据集赛道审稿指南](https://neurips.cc/Conferences/2026/EvaluationsDatasetsReviewerGuidelines) · [各届本地覆盖数](library/review-coverage/editions.json)
 
+12 月 1 日复查评估与数据集及立场论文各一个已知论坛。OpenReview 的公开 notes 请求返回 HTTP 403，未能核验这两个样本的评审。另查到的公开 ReviewArena 归档在 NeurIPS 部分仅覆盖到 2025 年。[ReviewArena 数据说明](https://huggingface.co/datasets/P0u4a/paper_reviews#coverage)
+
 NeurIPS 2025 的 Poster 筛选覆盖 5,703 篇，包括官方日程的 5,639 篇和 Creative AI 正式论文集的 64 篇。Creative AI 研究论文按赛道说明采用海报形式，逐篇展位尚未核实。NeurIPS 2026 的 Poster 筛选共覆盖 9,002 篇，其中 9,000 篇来自 12 月 1 日的结构化日程，另有 2 条 Creative AI 海报。新版日程补入两个此前缺失的主赛道论坛条目，即 What Makes a Good Path? 和 Reinforcing Multimodal Reasoning Against Visual Degradation，此前已在本站收录。NORMA 新增悉尼海报展位 S204。官方日程按论坛 ID 去重，同一篇论文可以同时有 Poster 与 Oral 或 Spotlight 标签。期刊邀请和复现展示单独统计。[2025 官方日程](https://neurips.cc/static/virtual/data/neurips-2025-orals-posters.json) · [2025 Creative AI 赛道说明](https://neurips.cc/Conferences/2025/CallForCreativeAI) · [2025 Creative AI 正式论文集](https://proceedings.neurips.cc/paper_files/paper/2025) · [2026 官方日程](https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json) · [NORMA 官方日程](https://neurips.cc/virtual/2026/poster/151056)
 
 下载上述版本中的对应文件后，可重新导入本地。命令会校验发布文件摘要，保留时间较新的缓存结果。
@@ -384,7 +386,7 @@ WACV 2027 的历史记录 Sparse Groundings 已关联 ICML 2026 Mechanistic Inte
 
 点云 DCS-Net 的历史记录已关联作者主页列出的 arXiv v4。两版的第一作者、方法名称和摘要内容对应，题名和共同作者名单不同。站内详情单独标注作者稿，并保留旧日程署名和待核实状态。[arXiv v4](https://arxiv.org/abs/2402.02088v4) · [第一作者论文目录](https://gentlefress.github.io/publications/)
 
-NeurIPS 2026 的 137 篇立场论文中，46 篇已关联 arXiv 版本。按题名及完整署名逐篇匹配，姓名缩写和版本差异结合作者页面或作者稿首页核对。逐篇关联保存在 `library/paper-links/neurips-2026.json`。[arXiv API](https://info.arxiv.org/help/api/index.html)
+NeurIPS 2026 的 137 篇立场论文中，49 篇已关联 arXiv 版本。新增三篇按完整署名和论文内容复核，其中一篇的 arXiv 页面标记为 ICLR 2026 DL4Code 工作坊版，另一篇是使用不同题名的早期医疗 AI 作者稿。会议摘要、署名、论坛及审稿仍对应 NeurIPS 场次。逐篇依据保存在 `library/paper-links/neurips-2026.json`。[工作坊作者稿](https://arxiv.org/abs/2608.13566v1) · [早期医疗 AI 作者稿](https://arxiv.org/abs/2509.17334v1) · [额外审稿分配作者稿](https://arxiv.org/abs/2602.06078v1)
 
 NeurIPS 2026 的 5 篇受邀 Annals of Statistics 论文增设 arXiv 入口。按正式记录的题名和完整署名核对 arXiv 版本，详情页同时保留期刊 DOI 入口。主赛道有 1 篇论文的镜像展示标签由 Spotlight 更正为 Oral。[官方期刊展示名单](https://blog.neurips.cc/2026/10/15/announcing-the-neurips-2026-journal-track/) · [官方口头报告页](https://neurips.cc/virtual/2026/poster/155443) · [逐篇核对记录](library/paper-links/neurips-2026.json)
 
