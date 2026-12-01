@@ -1533,5 +1533,45 @@
       "evidence_url": "https://www.sciencedirect.com/science/article/pii/S003132032501550X",
       "verified_at": "2026-12-01"
     }
+  },
+  "1383ac3445e836345d37384f": {
+    "related_source": {
+      "evidence_url": "https://doi.org/10.1016/j.patcog.2026.113157",
+      "label": "作者公开 PDF",
+      "original_url": "https://doi.org/10.1016/j.patcog.2026.113157",
+      "title": "Class-imbalanced graph contrastive clustering for sleep apnea prediction in mental health",
+      "url": "https://happyisac.github.io/PersonHomePage/paper/PR_2026_LiuXin.pdf",
+      "verified_at": "2026-12-01"
+    }
+  },
+  "ac066a6a9ee08c1b7de48f17": {
+    "related_source": {
+      "evidence_url": "https://doi.org/10.1016/j.patcog.2026.113430",
+      "label": "大学公开存档 PDF",
+      "original_url": "https://doi.org/10.1016/j.patcog.2026.113430",
+      "title": "Dual-strategy retrieval-augmented generation for anomaly recovery in large language models",
+      "url": "https://ein.ynnu.edu.cn/__local/9/D0/F7/79A81D0A251A07415204389633C_BB4DBE54_3E0D7AF.pdf#page=111",
+      "verified_at": "2026-12-01"
+    }
+  },
+  "c41d3687ccdd41fc39b4626b": {
+    "related_source": {
+      "evidence_url": "https://doi.org/10.1016/j.patcog.2025.111928",
+      "label": "作者公开 PDF",
+      "original_url": "https://doi.org/10.1016/j.patcog.2025.111928",
+      "title": "Generalizing across non-stationary series via learning dynamic causal factors",
+      "url": "https://www.xoveexu.com/file/paper/25-06-PR-DCSVAE.pdf",
+      "verified_at": "2026-12-01"
+    }
+  },
+  "588cae8d5b87338763f5dea4": {
+    "related_source": {
+      "evidence_url": "https://www.sciencedirect.com/science/article/pii/S0031320326014305",
+      "label": "作者代码与数据",
+      "original_url": "https://doi.org/10.1016/j.patcog.2026.114466",
+      "title": "Interpretable image complexity modeling via multi-attribute cross-modal learning and cognitive alignment",
+      "url": "https://github.com/Yuan-Liu1-dev/ICACLIP/tree/master",
+      "verified_at": "2026-12-01"
+    }
   }
 }
