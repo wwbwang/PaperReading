@@ -89,7 +89,6 @@ export function DashboardContent() {
   const [, setReadingVersion] = useState(0);
   const [readKeys, setReadKeys] = useState(() => !linkedPaperId && reading.hideRead ? reading.readKeys() : null);
   const hideRead = readKeys !== null;
-  const topicMode = reading.topicMode;
   const editionPrefix = `${venue}/${metadata.year}/`;
   useEffect(() => {
     let active = true;
@@ -153,7 +152,9 @@ export function DashboardContent() {
     recognitionSources.get(source).push(label);
   }
   const statuses = useMemo(() => [...new Set(allRows.map(row => row.status))], [allRows]);
-  const [savedFilters, recordFilters, finishTyping] = usePaperFilterHistory();
+  const defaultTopicMode = reading.topicMode;
+  const [savedFilters, recordFilters, finishTyping] = usePaperFilterHistory(defaultTopicMode);
+  const topicMode = savedFilters.topicMode ?? defaultTopicMode;
   // A history entry can outlive the edition's submission statuses and score bins.
   const filters = useMemo(() => {
     const status = statuses.includes(savedFilters.status) ? savedFilters.status : "all";
@@ -418,8 +419,8 @@ export function DashboardContent() {
     </details>
     <div ref={topicControls} className="iclr-topic-filters" role="group" aria-label="主题筛选">
       <select name="topic-mode" aria-label="主题匹配方式" value={topicMode} onChange={event => {
+        recordFilters({ topicMode: event.target.value });
         reading.setTopicMode(event.target.value);
-        setReadingVersion(version => version + 1);
       }}>
         {Object.entries(TOPIC_MODES).map(([value, text]) => <option key={value} value={value}>{text}</option>)}
       </select>

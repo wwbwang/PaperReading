@@ -12,7 +12,7 @@ function readFilters(state) {
   return { ...DEFAULT_PAPER_FILTERS, ...state?.[HISTORY_KEY] };
 }
 
-export function usePaperFilterHistory() {
+export function usePaperFilterHistory(defaultTopicMode) {
   const [filters, setFilters] = useState(() => readFilters(window.history.state));
   const current = useRef(filters);
   const typing = useRef(null);
@@ -29,14 +29,20 @@ export function usePaperFilterHistory() {
   }, []);
 
   function recordFilters(changes, field) {
-    const previous = current.current;
+    const previous = { ...current.current, topicMode: current.current.topicMode ?? defaultTopicMode };
     const next = { ...previous, page: 0, ...changes };
     if (Object.keys(next).every(key => next[key] === previous[key])) return;
 
     const replace = field && typing.current === field;
     const state = { ...window.history.state, [HISTORY_KEY]: next };
     if (replace) window.history.replaceState(state, "");
-    else window.history.pushState(state, "");
+    else {
+      // Pin the mode before creating a history entry so a later preference change cannot alter it.
+      if (current.current.topicMode == null) {
+        window.history.replaceState({ ...window.history.state, [HISTORY_KEY]: previous }, "");
+      }
+      window.history.pushState(state, "");
+    }
     typing.current = field ?? null;
     current.current = next;
     setFilters(next);
