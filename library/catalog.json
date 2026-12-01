@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T09:45:29.316517+00:00",
+  "generated_at": "2026-12-01T09:50:34.160503+00:00",
   "venues": 24,
   "datasets": [
     {
@@ -4818,12 +4818,12 @@
       "message": "已缓存公开记录；字段覆盖见下方统计。",
       "publication_supplement": "library/publications/pr-2026.jsonl",
       "abstract_supplement": "library/abstracts/pr-2026.jsonl",
-      "sha256": "70769ce923b7e56bbe1badc7857d58708fac114448d408cde7e7c48fffcffaf6",
-      "paper_count": 2580,
+      "sha256": "ab2d579ed74551a53f58a4e9e1497e83a9b198f55ab62c1dcfac77f2361b26a8",
+      "paper_count": 2574,
       "preprint_abstract_count": 15,
-      "abstract_count": 719,
-      "external_abstract_count": 1833,
-      "author_count": 2580,
+      "abstract_count": 718,
+      "external_abstract_count": 1828,
+      "author_count": 2574,
       "keyword_count": 5,
       "scored_count": 0,
       "attempted_sources": [
@@ -4844,7 +4844,7 @@
       ],
       "keyword_supplement": "library/keywords/pr-2026.jsonl",
       "manifest_path": "library/pr/2026/manifest.json",
-      "manifest_sha256": "755ab338609317b64f06f75ab92b7e022283e9ebd921b51d70ae67937429ed58",
+      "manifest_sha256": "7b646f40437812aa0633e8e3e9a6840ce622ee5c4896419accb439a9a60e6b18",
       "raw_response_count": 14
     },
     {
@@ -4853,12 +4853,12 @@
       "label": "Pattern Recognition",
       "kind": "journal",
       "homepage": "https://www.sciencedirect.com/journal/pattern-recognition",
-      "retrieved_at": "2026-11-29T11:55:57.357391+00:00",
+      "retrieved_at": "2026-12-01T09:49:10.684846+00:00",
       "errors": [],
       "official_coverage_verified": false,
       "review_policy": "仅展示来源提供的公开评分和正文；缺失不计为零分。",
-      "api_reported_count": 677,
-      "abstract_enrichment_error": null,
+      "api_reported_count": 684,
+      "abstract_enrichment_error": "<urlopen error [Errno -3] Temporary failure in name resolution>",
       "source_label": "Crossref 出版机构元数据；OpenAlex 摘要（按已发表 DOI 精确关联）",
       "abstract_enriched_count": 0,
       "status": "available",
@@ -4866,12 +4866,12 @@
       "publication_supplement": "library/publications/pr-2027.jsonl",
       "abstract_supplement": "library/abstracts/pr-2027.jsonl",
       "keyword_supplement": "library/keywords/pr-2027.jsonl",
-      "sha256": "b84be4bfe35109d9334ebcf6dd5eb2619220f443d1a9165d6833ee7c03761e4f",
-      "paper_count": 672,
+      "sha256": "03e0637e165a2afa0e20a5b19008d5a28c6c5a88d197d407bd155ffd80e60d14",
+      "paper_count": 679,
       "preprint_abstract_count": 4,
-      "abstract_count": 172,
-      "external_abstract_count": 492,
-      "author_count": 672,
+      "abstract_count": 173,
+      "external_abstract_count": 498,
+      "author_count": 679,
       "keyword_count": 3,
       "scored_count": 0,
       "attempted_sources": [
@@ -4879,8 +4879,8 @@
         "https://api.openalex.org/works?filter=primary_location.source.issn%3A0031-3203%2Cpublication_year%3A2027&per-page=200&page=1&select=doi%2Cabstract_inverted_index%2Cprimary_location"
       ],
       "manifest_path": "library/pr/2027/manifest.json",
-      "manifest_sha256": "72faf1bae261aa7179ade150b130294e11169c8d7015d601a7dae79391b40b65",
-      "raw_response_count": 2
+      "manifest_sha256": "c13ed15f24f2c54f27359df136f4c70667d4ca26478618e8452afb672fdfb19a",
+      "raw_response_count": 1
     },
     {
       "venue": "siggraph",

@@ -387,5 +387,10 @@
     "arxiv_preprint_title": "GarmentX: Autoregressive Parametric Representations for High-Fidelity 3D Garment Generation",
     "arxiv_verification": "完整署名、题名改动和两版摘要",
     "arxiv_abstract_shared_four_word_sequences": 177
+  },
+  "3408ecb0a077f7f470b84713": {
+    "doi": "10.1016/j.patcog.2026.115299",
+    "source_url": "https://openalex.org/W7167228403",
+    "arxiv_url": "https://arxiv.org/abs/2607.01535v2"
   }
 }
