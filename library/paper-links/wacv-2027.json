@@ -2495,5 +2495,159 @@
       "url": "https://arxiv.org/abs/2611.40949v1",
       "label": "作者预印本（署名有差异）"
     }
+  },
+  "7238b46c03034a9fbc02d66e": {
+    "related_source": {
+      "title": "Open-World Scene Deocclusion",
+      "original_url": "https://wacv.thecvf.com/virtual/2027/poster/2355",
+      "url": "https://arxiv.org/abs/2611.17695v1",
+      "label": "arXiv 作者稿（署名写法有差异）",
+      "verified_at": "2026-12-01",
+      "arxiv_authors": [
+        "K. M. S. J. Kumarasinghe",
+        "Neil A. Dodgson",
+        "Fang-Lue Zhang"
+      ],
+      "verification_note": "同题，摘要内容、主要署名及作者稿会议年份与官方日程核对。"
+    }
+  },
+  "85ae32c0d6a07436a22e95a6": {
+    "related_source": {
+      "title": "Reference-Guided Data Curation for 3D Medical Vision-Language Pretraining",
+      "original_url": "https://wacv.thecvf.com/virtual/2027/poster/2544",
+      "url": "https://arxiv.org/abs/2611.23484v1",
+      "label": "arXiv 作者稿（署名写法有差异）",
+      "verified_at": "2026-12-01",
+      "arxiv_authors": [
+        "Faidra Patsatzi",
+        "Ashwin Kumar",
+        "Chong Wang",
+        "Curtis P. Langlotz",
+        "Reinhard Heckel",
+        "Akshay S. Chaudhari"
+      ],
+      "verification_note": "同题，摘要内容、主要署名及作者稿会议年份与官方日程核对。"
+    }
+  },
+  "8da0aa543c743824eac6e486": {
+    "related_source": {
+      "title": "SCCV-6D: Sparse Canonical Coordinate Voting for Holistic Multi-View RGB-D 6D Pose Estimation in Robotic Bin Picking",
+      "original_url": "https://wacv.thecvf.com/virtual/2027/poster/2485",
+      "url": "https://arxiv.org/abs/2611.25819v1",
+      "label": "arXiv 作者稿（署名写法有差异）",
+      "verified_at": "2026-12-01",
+      "arxiv_authors": [
+        "Nico Leuze",
+        "Samed Dogan",
+        "Maximilian Hoh",
+        "Henry Schaub",
+        "Alfred Schöttl"
+      ],
+      "verification_note": "同题，摘要内容、主要署名及作者稿会议年份与官方日程核对。"
+    }
+  },
+  "5aa0fa5e94e57deb578d986c": {
+    "related_source": {
+      "title": "Rain Beyond Streaks: Cascaded Realistic Rain and Wet Surface Synthesis via Scene Priors",
+      "original_url": "https://wacv.thecvf.com/virtual/2027/poster/1950",
+      "url": "https://arxiv.org/abs/2611.07793v1",
+      "label": "arXiv 作者稿（署名写法有差异）",
+      "verified_at": "2026-12-01",
+      "arxiv_authors": [
+        "Melissa Tijink",
+        "Kirill Tolstobrov",
+        "Shunxin Wang",
+        "Estefania Talavera",
+        "Duc V. Le",
+        "Luuk Spreeuwers",
+        "Shaodi You",
+        "Nicola Strisciuglio"
+      ],
+      "verification_note": "同题，摘要内容、主要署名及作者稿会议年份与官方日程核对。"
+    }
+  },
+  "135ffc757f4cb476e701b8d7": {
+    "related_source": {
+      "title": "DEFDVO: Deformable Deep Visual Odometry for Equirectangular Images",
+      "original_url": "https://wacv.thecvf.com/virtual/2027/poster/2446",
+      "url": "https://arxiv.org/abs/2611.19095v1",
+      "label": "arXiv 作者稿（署名写法有差异）",
+      "verified_at": "2026-12-01",
+      "arxiv_authors": [
+        "Burak Sevsay",
+        "Egor Bondarev",
+        "Erkut Akdag"
+      ],
+      "verification_note": "同题，摘要内容、主要署名及作者稿会议年份与官方日程核对。"
+    }
+  },
+  "da5cc1a530c1c5166395c9b5": {
+    "related_source": {
+      "title": "Video Generalized Category Discovery",
+      "original_url": "https://wacv.thecvf.com/virtual/2027/poster/2472",
+      "url": "https://arxiv.org/abs/2611.30316v1",
+      "label": "arXiv 作者稿（署名写法有差异）",
+      "verified_at": "2026-12-01",
+      "arxiv_authors": [
+        "Bardia Safaei",
+        "Vishal M. Patel"
+      ],
+      "verification_note": "同题，摘要内容、主要署名及作者稿会议年份与官方日程核对。"
+    }
+  },
+  "aa62c614ab7df43995bd8cea": {
+    "related_source": {
+      "title": "Multimodal Hierarchical Mixture-of-Experts for 3D Medical Vision-Language Modeling",
+      "original_url": "https://wacv.thecvf.com/virtual/2027/poster/1818",
+      "url": "https://arxiv.org/abs/2611.08185v1",
+      "label": "arXiv 作者稿（署名写法有差异）",
+      "verified_at": "2026-12-01",
+      "arxiv_authors": [
+        "Gizem Mert",
+        "Szymon Płotka",
+        "Pedro R. A. S. Bassi",
+        "Wenxuan Li",
+        "Zongwei Zhou",
+        "Jarosław B. Ćwikła",
+        "Arkadiusz Sitek",
+        "Ewa Szczurek"
+      ],
+      "verification_note": "同题，摘要内容、主要署名及作者稿会议年份与官方日程核对。"
+    }
+  },
+  "9c61a1755786e19c66628928": {
+    "related_source": {
+      "title": "MADJEPA: Enhanced Multi-Stage Joint-Embedding Predictive Architecture for Medical Anomaly Detection",
+      "original_url": "https://wacv.thecvf.com/virtual/2027/poster/2027",
+      "url": "https://arxiv.org/abs/2611.25194v2",
+      "label": "arXiv 作者稿（署名写法有差异）",
+      "verified_at": "2026-12-01",
+      "arxiv_authors": [
+        "Ioana-Sabina Stoian",
+        "Florinel-Alin Croitoru",
+        "Vlad Hondru",
+        "Andreea Iuliana Ionescu",
+        "Andrei Paun",
+        "Radu Tudor Ionescu"
+      ],
+      "verification_note": "同题，摘要内容、主要署名及作者稿会议年份与官方日程核对。"
+    }
+  },
+  "93de7fb93da0da53e96eaefc": {
+    "related_source": {
+      "title": "Anchor Behavior, Not Parameters: Rehearsal-Free Continual Learning with a Single Shared Prompt",
+      "original_url": "https://wacv.thecvf.com/virtual/2027/poster/2682",
+      "url": "https://arxiv.org/abs/2611.12777v1",
+      "label": "arXiv 作者稿（署名写法有差异）",
+      "verified_at": "2026-12-01",
+      "arxiv_authors": [
+        "Duy-Cuong Bui",
+        "Trung-Anh Dang",
+        "Vincent Nguyen",
+        "Duc V. Le",
+        "Ngoc-Son Vu"
+      ],
+      "verification_note": "同题，摘要内容、主要署名及作者稿会议年份与官方日程核对。"
+    }
   }
 }

@@ -875,5 +875,10 @@
       "url": "https://suanlab.com/publication/#:~:text=DuoMamba",
       "label": "作者团队成果目录"
     }
+  },
+  "6dZg06d2tD": {
+    "arxiv_url": "https://arxiv.org/abs/2611.37076v1",
+    "arxiv_title": "MFilter: Pair-Conditioned Keypoint Matchability for Lightweight Sparse Matching",
+    "arxiv_author_roster_hash": "d7bc034fb91a1f617e0ba5caf45d63a9015119cf93841c3c24bf9ec41930b387"
   }
 }
