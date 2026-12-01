@@ -12,7 +12,7 @@ import tempfile
 import fcntl
 import time
 import unicodedata
-from urllib.error import HTTPError
+from urllib.error import HTTPError, URLError
 from urllib.parse import quote, urlencode
 from urllib.request import ProxyHandler, Request, build_opener
 
@@ -20,12 +20,14 @@ if __package__:
     from .abstract_preprints import collect_linked_api, collect_preprints
     from .abstract_programs import accv_proceedings_pdf, collect_accv_proceedings, collect_ieee_abstracts, collect_programs
     from .abstract_repositories import archive_abstracts, deposit_links, repository_abstracts
+    from .metadata_http import can_retry_dns_with_proxy
     from .publication_notices import PUBLICATION_NOTICE_STATUSES
     from .raw_sources import source_bytes
 else:
     from abstract_preprints import collect_linked_api, collect_preprints
     from abstract_programs import accv_proceedings_pdf, collect_accv_proceedings, collect_ieee_abstracts, collect_programs
     from abstract_repositories import archive_abstracts, deposit_links, repository_abstracts
+    from metadata_http import can_retry_dns_with_proxy
     from publication_notices import PUBLICATION_NOTICE_STATUSES
     from raw_sources import source_bytes
 
@@ -156,7 +158,13 @@ def acquire(url, cache, max_bytes=None, *, refresh=False, opener=None):
         return path.read_bytes()
     request = Request(url, headers={'User-Agent': 'PaperReading/1.0 (public academic metadata)'})
     try:
-        with (opener or build_opener(ProxyHandler({}))).open(request, timeout=30) as resp:
+        try:
+            response = (opener or build_opener(ProxyHandler({}))).open(request, timeout=30)
+        except URLError as exc:
+            if opener is not None or not can_retry_dns_with_proxy(exc, url):
+                raise
+            response = build_opener().open(request, timeout=30)
+        with response as resp:
             content = resp.read() if max_bytes is None else resp.read(max_bytes + 1)
             if max_bytes is not None and len(content) > max_bytes:
                 raise ValueError("Repository landing page exceeds size limit")

@@ -1,11 +1,14 @@
 import hashlib
+from io import BytesIO
 import json
 from pathlib import Path
+import socket
 import tempfile
 import unittest
-from unittest.mock import patch
+from unittest.mock import Mock, patch
+from urllib.error import HTTPError, URLError
 
-from scripts.abstract_backfill import abstract_text, apply_abstracts, load_targets, openalex_abstract
+from scripts.abstract_backfill import abstract_text, acquire, apply_abstracts, load_targets, openalex_abstract
 
 
 class AbstractBackfillTests(unittest.TestCase):
@@ -45,6 +48,29 @@ class AbstractBackfillTests(unittest.TestCase):
         ) as read:
             self.assertEqual(load_targets(), {('iclr', 2026): [missing]})
             self.assertEqual(read.call_args_list[0].args, (self.directory / 'iclr2026/papers.jsonl',))
+
+    def test_abstract_source_recovers_dns_failure_using_the_configured_proxy(self):
+        url = 'https://openaccess.thecvf.com/ACCV2026'
+        direct, proxy = Mock(), Mock()
+        direct.open.side_effect = URLError(socket.gaierror(socket.EAI_AGAIN, 'DNS unavailable'))
+        proxy.open.return_value = BytesIO(b'Public proceedings')
+        with patch('scripts.abstract_backfill.build_opener', side_effect=[direct, proxy]) as build, \
+                patch('scripts.metadata_http.getproxies', return_value={'https': 'http://proxy.local:8080'}), \
+                patch('scripts.metadata_http.proxy_bypass', return_value=False):
+            self.assertEqual(acquire(url, self.directory, max_bytes=64), b'Public proceedings')
+            self.assertEqual(acquire(url, self.directory), b'Public proceedings')
+            self.assertEqual(build.call_count, 2)
+            build.assert_called_with()
+
+    def test_abstract_source_reports_http_denial_without_switching_proxy(self):
+        url = 'https://openaccess.thecvf.com/ACCV2026'
+        with patch('scripts.abstract_backfill.build_opener') as build, \
+                patch('scripts.metadata_http.getproxies') as proxies:
+            build.return_value.open.side_effect = HTTPError(url, 403, 'Denied', {}, None)
+            with self.assertRaisesRegex(RuntimeError, 'HTTP 403'):
+                acquire(url, self.directory)
+            build.assert_called_once()
+            proxies.assert_not_called()
 
     def test_fill_only_matching_paper_and_preserve_existing_abstract(self):
         entry = self.sample()

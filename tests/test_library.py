@@ -8,6 +8,7 @@ from unittest.mock import Mock, patch
 from urllib.error import HTTPError, URLError
 
 from scripts import sync_library as sync
+from scripts import metadata_http
 from scripts.paper_venues import VENUES, YEARS, not_held, valid_dataset
 from scripts.raw_sources import source_bytes
 from scripts.sync_library import (
@@ -943,8 +944,8 @@ class LibraryTests(unittest.TestCase):
         proxy.open.return_value = BytesIO(b'{"results":[]}')
         with tempfile.TemporaryDirectory() as directory, \
                 patch.object(sync, "build_opener", side_effect=[direct, proxy]) as build, \
-                patch.object(sync, "getproxies", return_value={"https": "http://proxy.local:8080"}), \
-                patch.object(sync, "proxy_bypass", return_value=False) as bypass:
+                patch.object(metadata_http, "getproxies", return_value={"https": "http://proxy.local:8080"}), \
+                patch.object(metadata_http, "proxy_bypass", return_value=False) as bypass:
             folder = Path(directory)
             self.assertEqual(Cache(folder).json(url), {"results": []})
             self.assertEqual(Cache(folder).json(url), {"results": []})
@@ -959,7 +960,7 @@ class LibraryTests(unittest.TestCase):
         url = "https://api.openalex.org/works"
         for code, attempts in ((403, 1), (429, 3)):
             with self.subTest(code=code), tempfile.TemporaryDirectory() as directory, \
-                    patch.object(sync, "build_opener") as build, patch.object(sync, "getproxies") as proxies, \
+                    patch.object(sync, "build_opener") as build, patch.object(metadata_http, "getproxies") as proxies, \
                     patch.object(sync.time, "sleep") as sleep:
                 build.return_value.open.side_effect = HTTPError(url, code, "Unavailable", {"Retry-After": "12"}, None)
                 with self.assertRaises(HTTPError):
