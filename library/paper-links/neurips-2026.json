@@ -3284,5 +3284,35 @@
       "https://arxiv.org/abs/2509.17334v1",
       "https://neurips.cc/virtual/2026/poster/139994"
     ]
+  },
+  "BJBLK1QAnN": {
+    "related_source": {
+      "title": "What Can AI Offer as a Design Probe for Creativity? Reflections from Co-Designing a Creative Writing Tool",
+      "original_url": "https://openreview.net/forum?id=BJBLK1QAnN",
+      "url": "https://arxiv.org/abs/2606.14411v2",
+      "label": "相关研究 · Fabula",
+      "verified_at": "2026-12-01",
+      "verification_note": "两篇论文讨论同一 Fabula 写作工具，Fabula 论文描述两种界面及写作社区研究。此入口关联独立论文。"
+    }
+  },
+  "O9ZOnF0ABH": {
+    "related_source": {
+      "title": "Magic Quill: A Real-time Score Engraving System for Live MIDI Performances",
+      "original_url": "https://openreview.net/forum?id=O9ZOnF0ABH",
+      "url": "https://www.saneworkshop.org/sane2026/#:~:text=PM-10.%20Magic%20Quill",
+      "label": "SANE 同题展示与摘要",
+      "verified_at": "2026-12-01",
+      "verification_note": "SANE 官方日程列出同题研究和同一组作者，摘要描述同一个浏览器乐谱系统。NeurIPS 录取及展示状态仍按原记录。"
+    }
+  },
+  "grYGtRGLcn": {
+    "related_source": {
+      "title": "Cadence: Music-Responsive Stage Lighting in Concert Video Generation",
+      "original_url": "https://openreview.net/forum?id=grYGtRGLcn",
+      "url": "https://lydiaychen.com/research2/#cadence-music-responsive-stage-lighting-in-concert-video-generation",
+      "label": "作者论文目录",
+      "verified_at": "2026-12-01",
+      "verification_note": "作者目录列出完整题名和 Creative AI 赛道，并在引用中给出同一 OpenReview 论坛编号。"
+    }
   }
 }
