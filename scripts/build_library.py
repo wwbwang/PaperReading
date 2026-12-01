@@ -214,7 +214,12 @@ def snapshot(venue, year, assets):
     related_sources = {}
     for paper in papers:
         link = links.get(paper["id"], {}).get("related_source")
-        if link and link["title"] == paper["title"] and link["original_url"] == paper["paper_url"]:
+        if not link:
+            continue
+        current = link["original_url"] == paper["paper_url"] and link["title"] == paper["title"]
+        migrated = (link["original_url"] == paper.get("previous_paper_url")
+                    and link["title"] in (paper["title"], *paper.get("title_aliases", ())))
+        if current or migrated:
             related_sources[paper["id"]] = {
                 "url": link["url"],
                 "label": link["label"],

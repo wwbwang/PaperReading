@@ -335,12 +335,14 @@ class LibraryTests(unittest.TestCase):
             rows = {row["id"]: row for row in map(json.loads, original.splitlines())}
             self.assertEqual(set(rows), {"stable-id", "retired-id"})
             first = rows["stable-id"]
+            self.assertEqual(first["previous_paper_url"], program_url)
             self.assertEqual(first["title"], earlier["previous_title"])
             self.assertEqual(first["title_aliases"], [earlier["title"]])
             self.assertEqual((first["status"], first["program_url"], first["pdf_url"]), ("Poster", program_url, pdf_url))
             self.assertEqual(first["abstract"], "Cached schedule abstract")
             self.assertEqual(first["abstract_url"], program_url)
             second = rows["retired-id"]
+            self.assertEqual(second["previous_paper_url"], retired["paper_url"])
             self.assertEqual(second["status"], "Published")
             self.assertFalse({"program_url", "unavailable_paper_url", "program_type"} & second.keys())
             sync_one(venue, year, {})

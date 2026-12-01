@@ -522,6 +522,8 @@ def retain_cvf_program_ids(rows, supplement):
     for paper, previous in matches:
         if claims[previous["id"]] == 1:
             paper["id"] = previous["id"]
+            if previous.get("paper_url"):
+                paper["previous_paper_url"] = previous["paper_url"]
             aliases = list(dict.fromkeys(title for title in titles(previous) if title != paper["title"]))
             if aliases:
                 paper["title_aliases"] = aliases

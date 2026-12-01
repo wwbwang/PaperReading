@@ -93,4 +93,4 @@ class PresentationTests(unittest.TestCase):
         rows = {row["id"]: row for row in map(json.loads, first.splitlines())}
         self.assertEqual(set(rows), {"saved-id", "other-cvf-id"})
         self.assertEqual(rows["saved-id"], {**paper, "id": "saved-id", "status": "Poster", "program_url": schedule,
-                                           "title_aliases": [previous["title"]]})
+                                           "previous_paper_url": schedule, "title_aliases": [previous["title"]]})

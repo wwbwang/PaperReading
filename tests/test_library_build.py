@@ -156,6 +156,41 @@ class LibraryBuildTests(unittest.TestCase):
             for field in ("abstract", "abstract_source", "arxiv_url"):
                 self.assertEqual(detail[field], paper[field])
 
+    def test_related_link_requires_the_verified_previous_url_and_title(self):
+        from scripts.sync_library import base
+
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            folder = root / "library/wacv/2027"
+            folder.mkdir(parents=True)
+            program = "https://wacv.thecvf.com/virtual/2027/poster/123"
+            publisher = "https://openaccess.thecvf.com/content/WACV2027/html/paper.html"
+            template = base("wacv", 2027, "verified", "Published title", publisher)
+            template.update(previous_paper_url=program, title_aliases=["Program title"])
+            papers = [template, dict(template, id="wrong-url", previous_paper_url=program + "4"),
+                      dict(template, id="wrong-title", title_aliases=["Unrelated title"])]
+            raw = "".join(json.dumps(paper) + "\n" for paper in papers).encode()
+            (folder / "papers.jsonl").write_bytes(raw)
+            (folder / "manifest.json").write_text(json.dumps({
+                "status": "available", "sha256": hashlib.sha256(raw).hexdigest(),
+                "abstract_count": 0, "author_count": 0, "keyword_count": 0, "retrieved_at": "2026-12-01T00:00:00Z",
+            }))
+            link = {"title": "Program title", "original_url": program,
+                    "url": "https://example.org/project", "label": "作者项目页"}
+            assets = root / "assets"
+            with patch.object(build, "ROOT", root), patch.object(build, "verified_links",
+                    return_value={paper["id"]: {"related_source": link} for paper in papers}):
+                snapshot = build.snapshot("wacv", 2027, assets)
+            for row in snapshot["queries"]["papers"]["rows"]:
+                chunk = json.loads((assets / f"{row['detail_chunk']}.json").read_text())
+                detail = chunk[row["id"]]
+                self.assertEqual(detail["paper_url"], publisher)
+                self.assertNotIn("previous_paper_url", detail)
+                if row["id"] == "verified":
+                    self.assertEqual(detail["related_source"], {"url": link["url"], "label": link["label"]})
+                else:
+                    self.assertNotIn("related_source", detail)
+
     def test_author_abstracts_keep_full_text_and_are_labelled_as_preprints(self):
         from scripts.sync_library import base
 
