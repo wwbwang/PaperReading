@@ -1,6 +1,6 @@
 import React, { useEffect, useLayoutEffect, useMemo, useRef, useState } from "react";
 import { DataComponent, MetricCard, Section, useDataApp } from "../../data-app-public.jsx";
-import { binLabel, countAxis, meanLabel, pageOf, papersInSelection, scoreDistributions, sortPapers, STATUS_LABELS } from "./paper-data.mjs";
+import { binLabel, countAxis, meanLabel, pageOf, papersInSelection, restoreScoreSelection, scoreDistributions, sortPapers, STATUS_LABELS } from "./paper-data.mjs";
 import { paperRecognition } from "./paper-recognition.mjs";
 import recognitionAnnouncements from "./paper-recognition.json";
 import { loadPaperPreviews, loadPaperDetails } from "./paper-loader.mjs";
@@ -156,22 +156,17 @@ export function DashboardContent() {
   const defaultTopicMode = reading.topicMode;
   const [savedFilters, recordFilters, finishTyping] = usePaperFilterHistory(defaultTopicMode);
   const topicMode = savedFilters.topicMode ?? defaultTopicMode;
+  const scales = metadata.scoreScales;
   // A history entry can outlive the edition's submission statuses and score bins.
   const filters = useMemo(() => {
     const status = statuses.includes(savedFilters.status) ? savedFilters.status : "all";
-    const selection = exact && typeof savedFilters.selection === "number" ? "all" : savedFilters.selection;
-    return { ...savedFilters, status, selection };
-  }, [savedFilters, statuses, exact]);
+    return { ...savedFilters, status, ...restoreScoreSelection(allRows, savedFilters, exact, scales) };
+  }, [allRows, savedFilters, statuses, exact, scales]);
   const { input, keywordInput, excludeInput, keywordScope, authorInput, topics, listInput,
-    status, recognitionLabel, selection, order, page } = filters;
-  const scales = metadata.scoreScales;
+    status, recognitionLabel, selection, selectionScale, scoreScale, order, page } = filters;
   const sortedRows = useMemo(() => sortPapers(allRows, order, scales), [allRows, order, scales]);
   const visibleRows = useMemo(() => readKeys?.size ? sortedRows.filter(row => !readKeys.has(editionPrefix + row.id)) : sortedRows,
     [sortedRows, readKeys, editionPrefix]);
-  const scoreScale = scales?.[filters.scoreScale] ? filters.scoreScale : "all";
-  // Historical score filters predate separate scales and applied to the original main-track scores.
-  const selectionScale = scales && selection !== "all" && selection !== "missing"
-    ? (scales[filters.selectionScale] ? filters.selectionScale : scoreScale !== "all" ? scoreScale : Object.keys(scales)[0]) : null;
   const chosenScale = scales?.[selectionScale];
   const label = value => {
     const valueLabel = exact ? meanLabel(value) : binLabel(value, chosenScale || scale);

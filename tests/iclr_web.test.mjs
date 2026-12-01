@@ -1,7 +1,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { existsSync, readFileSync } from "node:fs";
-import { createPaperIndex, countAxis, exactMeanKey, meanLabel, exactHistogram, scoreBin, binLabel, histogram, filterPapers, scoreDistributions, selectPapers, pageOf } from "../web/src/content/dashboard/paper-data.mjs";
+import { createPaperIndex, countAxis, exactMeanKey, meanLabel, exactHistogram, scoreBin, binLabel, histogram, filterPapers, scoreDistributions, selectPapers, restoreScoreSelection, pageOf } from "../web/src/content/dashboard/paper-data.mjs";
 
 test("different review scales have independent distributions, percentages, bin selection and score order", () => {
   const scales = {six: {min: 1, max: 6}, ten: {min: 1, max: 10}};
@@ -15,6 +15,24 @@ test("different review scales have independent distributions, percentages, bin s
   assert.deepEqual(selectPapers(rows, "all", "desc", scales).map(r => r.id), ["A", "C", "B", "D"]);
   assert.deepEqual(selectPapers(rows, "missing", "desc", scales).map(r => r.id), ["D"]);
   assert.deepEqual(scoreDistributions(rows.slice(1, 2), rows, true, null, scales, "ten")[0].bins.map(bin => bin.count), [1, 0]);
+});
+
+test("history restores real score bins and clears bins that disappeared from the edition", () => {
+  const rows = [{ bin: "3/1" }];
+  const defaults = { selection: "all", selectionScale: null, scoreScale: "all" };
+  assert.deepEqual(restoreScoreSelection(rows, { ...defaults, selection: "3/1" }, true),
+    { ...defaults, selection: "3/1" });
+  assert.deepEqual(restoreScoreSelection(rows, { ...defaults, selection: "7/2" }, true), defaults);
+  assert.deepEqual(restoreScoreSelection(rows, { ...defaults, selection: 4 }, true), defaults);
+
+  const scales = { six: { min: 1, max: 6 }, ten: { min: 1, max: 10 } };
+  const grouped = [{ bin: "4/1", score_scale_key: "six" }, { bin: "9/1", score_scale_key: "ten" }];
+  assert.deepEqual(restoreScoreSelection(grouped, { ...defaults, selection: "4/1", selectionScale: "ten" }, true, scales), defaults);
+  assert.deepEqual(restoreScoreSelection(grouped, { ...defaults, selection: "4/1", selectionScale: "obsolete" }, true, scales), defaults);
+  assert.deepEqual(restoreScoreSelection(grouped, { ...defaults, selection: "4/1" }, true, scales),
+    { ...defaults, selection: "4/1", selectionScale: "six" });
+  assert.deepEqual(restoreScoreSelection(grouped, { ...defaults, selection: "9/1", scoreScale: "ten" }, true, scales),
+    { selection: "9/1", selectionScale: "ten", scoreScale: "ten" });
 });
 
 test("count axis labels match their geometric positions even for small results", () => {

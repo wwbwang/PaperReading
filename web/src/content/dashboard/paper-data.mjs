@@ -114,6 +114,22 @@ export function papersInSelection(rows, selection, scales, selectionScale) {
     row.bin === selection && (!binScale || row.score_scale_key === binScale));
 }
 
+export function restoreScoreSelection(rows, filters, exact, scales) {
+  const { selection, selectionScale } = filters;
+  const scoreScale = scales && Object.hasOwn(scales, filters.scoreScale) ? filters.scoreScale : "all";
+  if (selection === "all" || selection === "missing") return { selection, selectionScale: null, scoreScale };
+  const binScale = scales
+    ? selectionScale ?? (scoreScale === "all" ? Object.keys(scales)[0] : scoreScale)
+    : null;
+  // Only test against the whole edition. Other active filters may legitimately leave an existing bin empty.
+  const wrongScale = (selectionScale && (!scales || !Object.hasOwn(scales, selectionScale)))
+    || (scoreScale !== "all" && scoreScale !== binScale);
+  if (wrongScale || (exact && !rows.some(row => row.bin === selection && (!binScale || row.score_scale_key === binScale)))) {
+    return { selection: "all", selectionScale: null, scoreScale };
+  }
+  return { selection, selectionScale: binScale, scoreScale };
+}
+
 export function sortPapers(rows, order = "desc", scales) {
   const scaleOrder = Object.keys(scales || {});
   const ranks = new Map(scaleOrder.map((key, index) => [key, index]));
