@@ -944,8 +944,7 @@ def program_metadata(venue, year):
     fields = {"program_supplement": f"library/presentations/{venue}-{year}-papers.jsonl"}
     if (venue, year) == ("acmmm", 2026):
         fields["coverage_note"] = ("已按 ACM MM 官方日程核对 1,703 篇主赛道论文。有正式 DOI 的记录使用出版社登记信息，"
-                                   "仅见于日程的论文附官方日程链接。论文目录另含其他赛道和部分同期活动。"
-                                   "录取率使用主赛道 7,103 篇送审、1,703 篇录取的官方统计。")
+                                   "仅见于日程的论文附官方日程链接。论文目录另含其他赛道和部分同期活动。")
     if (venue, year) == ("icml", 2025):
         fields["coverage_note"] = "主赛道官方最初录取 3,260 篇。随后有 3 篇经程序主席批准撤稿，现存有效录取 3,257 篇。另收录立场论文 73 篇、公开拒稿和受邀期刊展示。"
     if (venue, year) == ("neurips", 2025):
@@ -1367,13 +1366,13 @@ def sync_one(venue, year, tree, refresh=False, refresh_sources=False):
                                             [*previous.get("sources", ()), *cache.sources]}.values())
                 if has_findings:
                     coverage["sources"].sort(key=lambda source: source["url"])
+            if supplement.is_file():
+                coverage.update(program_metadata(venue, year))
             changed = (program_changes or publication_changes or submission_changes or abstract_changes or preprint_changes
                        or external_changes or score_changes or link_changes or title_changes or keyword_changes or excluded
                        or cvf_changes or pdf_changes or publisher_abstracts or publication_notices or math_title_changes
                        or findings_changes)
             if changed:
-                if supplement.is_file():
-                    previous.update(program_metadata(venue, year))
                 if publications.is_file():
                     previous["publication_supplement"] = f"library/publications/{publications.name}"
                 if abstract_changes:

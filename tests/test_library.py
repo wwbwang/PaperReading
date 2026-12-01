@@ -51,6 +51,30 @@ class LibraryTests(unittest.TestCase):
             self.assertEqual(source.read_bytes(), actual)
         self.assertEqual(json.loads(actual), {**paper, "title": "Published title", "title_aliases": ["Submission title"], "pdf_url": pdf})
 
+    def test_offline_sync_updates_program_scope_without_changing_papers(self):
+        venue, year = "acmmm", 2026
+        paper = base(venue, year, "record1", "Conference paper", "https://example.org/paper")
+        raw = (json.dumps(paper) + "\n").encode()
+        with tempfile.TemporaryDirectory() as folder, patch("scripts.sync_library.DATA", Path(folder)), \
+                patch("scripts.sync_library.verified_links", return_value={}):
+            root = Path(folder)
+            directory = root / venue / str(year)
+            directory.mkdir(parents=True)
+            source = directory / "papers.jsonl"
+            source.write_bytes(raw)
+            manifest = directory / "manifest.json"
+            manifest.write_text(json.dumps({
+                "status": "available", "paper_count": 1, "sha256": hashlib.sha256(raw).hexdigest(),
+                "coverage_note": "Outdated statistics",
+            }))
+            supplement = root / "presentations/acmmm-2026-papers.jsonl"
+            supplement.parent.mkdir()
+            supplement.touch()
+            sync_one(venue, year, {})
+            self.assertEqual(source.read_bytes(), raw)
+            self.assertEqual(json.loads(manifest.read_text())["coverage_note"],
+                             sync.program_metadata(venue, year)["coverage_note"])
+
     def test_accv_official_program_keeps_presentation_status_after_sync(self):
         oral = '''<li class="paper" data-presentation-id="O1-1"><a href="https://openreview.net/forum?id=OralForum1">Oral paper</a>
             <div class="paper-authors">Rafał Scherer; Second Author</div></li>'''

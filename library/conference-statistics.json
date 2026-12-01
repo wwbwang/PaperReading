@@ -275,6 +275,7 @@
   "aaai/2025": {
     "accepted": 3032,
     "submitted": 12957,
+    "submitted_label": "送审",
     "scope": "AAAI 2025 主技术赛道，按送审的完整论文统计",
     "verified_at": "2026-11-18",
     "sources": [
@@ -291,9 +292,10 @@
   "aaai/2026": {
     "accepted": 4167,
     "submitted": 23680,
+    "submitted_label": "有效投稿",
     "participant_reported_submissions": true,
-    "scope": "AAAI 2026 主技术赛道的有效投稿数和录取数来自参会机构公告。程序主席开幕报告另列摘要注册 30,948 篇",
-    "verified_at": "2026-11-27",
+    "scope": "AAAI 2026 主技术赛道的 23,680 篇有效投稿和 4,167 篇录取来自参会机构公告。AAAI 正式论文集前言另列主技术赛道初始投稿近 29,000 篇，合规筛查后约 23,000 篇进入审稿。程序主席开幕报告另列 30,948 篇摘要注册",
+    "verified_at": "2026-12-01",
     "sources": [
       {
         "label": "北京航空航天大学参会实验室公告",
@@ -310,6 +312,10 @@
       {
         "label": "AAAI 审稿进度说明区分初始投稿与合规送审",
         "url": "https://aaai.org/conference/aaai/aaai-26/review-process-update/"
+      },
+      {
+        "label": "AAAI 正式论文集前言：初始投稿和合规送审规模",
+        "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/713"
       }
     ]
   },
@@ -385,11 +391,14 @@
   },
   "acmmm/2026": {
     "accepted": 1703,
-    "submitted": 7103,
-    "submitted_label": "送审",
-    "scope": "ACM MM 2026 主赛道进入评审的投稿，按 ACM Multimedia 官方历史统计",
-    "verified_at": "2026-11-27",
+    "submitted": 7220,
+    "scope": "ACM 数字图书馆的 MM ’26 届次统计列出 7,220 篇投稿及 1,703 篇录取。ACM Multimedia 官方历年研究赛道统计另列 7,103 篇进入评审的论文，对应送审录取率 23.98%",
+    "verified_at": "2026-12-01",
     "sources": [
+      {
+        "label": "ACM 数字图书馆：MM 2026 届次投稿与录取统计",
+        "url": "https://doi.org/10.1145/3767308.3836624"
+      },
       {
         "label": "ACM Multimedia 官方历年主赛道统计",
         "url": "https://acmmm.org/"

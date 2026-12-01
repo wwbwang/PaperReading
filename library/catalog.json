@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T07:54:24.915946+00:00",
+  "generated_at": "2026-12-01T08:16:07.295393+00:00",
   "venues": 24,
   "datasets": [
     {
@@ -212,10 +212,10 @@
       "program_supplement": "library/presentations/acmmm-2026-papers.jsonl",
       "abstract_supplement": "library/abstracts/acmmm-2026.jsonl",
       "preprint_abstract_count": 0,
-      "coverage_note": "已按 ACM MM 官方日程核对 1,703 篇主赛道论文。有正式 DOI 的记录使用出版社登记信息，仅见于日程的论文附官方日程链接。论文目录另含其他赛道和部分同期活动。录取率使用主赛道 7,103 篇送审、1,703 篇录取的官方统计。",
+      "coverage_note": "已按 ACM MM 官方日程核对 1,703 篇主赛道论文。有正式 DOI 的记录使用出版社登记信息，仅见于日程的论文附官方日程链接。论文目录另含其他赛道和部分同期活动。",
       "external_abstract_count": 0,
       "manifest_path": "library/acmmm/2026/manifest.json",
-      "manifest_sha256": "e4ab3a4d741d4914ac9efde0dfa14ac78022aa183b8acc6a70c1be7778466ae1",
+      "manifest_sha256": "4e0186d11789e6e12e8a9ce4e5b6631209e53f60daa9b569256e817309b1405d",
       "raw_response_count": 14
     },
     {
