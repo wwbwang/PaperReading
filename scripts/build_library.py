@@ -83,9 +83,9 @@ def decision_counts(rows, statistics=None):
     return counts
 
 
-def conference_count_display(entry, source, *, public_submissions=None, include_scope=True):
+def conference_count_display(entry, source, *, public_submissions=None):
     verified = entry.get("statistics")
-    scope_detail = f"；{verified['scope'].rstrip('。')}" if verified and include_scope else ""
+    scope_detail = f"；{verified['scope'].rstrip('。')}" if verified else ""
     listed = entry.get("acceptanceListCount")
     admitted = entry["acceptedPaperCount"]
     submitted = entry["totalPaperCount"]
@@ -672,16 +672,12 @@ def portal():
             entry.update(decision_counts(rows, statistics.get(f"{venue}/{year}")))
             entries.append(entry)
             text = f'{len(rows):,}<span> 篇</span>' if rows else {"not_held": "本年不举办", "unavailable": "暂未获取"}.get(status, "暂未获取")
-            info = f'本地收录 {entry["reviewCount"]:,} 条公开评分' if entry["reviewCount"] else "本地尚未收录公开评分"
             if kind != "journal" and (rows or entry.get("statistics")):
                 public_submissions = notices.get(f"{venue}/{year}", {}).get("public_submissions")
-                text, submission_info = conference_count_display(entry, meta.get("source", ""),
-                                                                 public_submissions=public_submissions, include_scope=False)
-                info = f"{submission_info}；{info}"
+                text, _ = conference_count_display(entry, meta.get("source", ""), public_submissions=public_submissions)
             if meta.get("availabilityNotice"):
-                notice = meta["availabilityNotice"]
-                text, info = html.escape(notice["label"]), notice["description"]
-            cards.append(f'<a class="year-card" data-year="{year}" data-status="{status}" href="/{venue}/{year}/" title="{html.escape(info)}">'
+                text = html.escape(meta["availabilityNotice"]["label"])
+            cards.append(f'<a class="year-card" data-year="{year}" data-status="{status}" href="/{venue}/{year}/">'
                          f'<span class="sr-only">{html.escape(label)} </span><span class="year-heading">{year}</span> '
                          f'<span class="year-count">{text}</span><span class="year-arrow" aria-hidden="true">↗</span></a>')
         type_label = {"conference": "会议", "journal": "期刊", "workshop": "Workshop"}[kind]
@@ -732,7 +728,7 @@ def portal():
     # Each edition compresses its own build and data. The portal owns only these entries.
     for path in (WEB / "dist").iterdir():
         if path.is_file() or path.name in {"authors", "reading-list", "daily-papers", "author-assets"}:
-            compress(path)
+            compress(path, brotli=path.name == "index.html")
 
 
 def main():

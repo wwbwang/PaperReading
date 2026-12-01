@@ -189,7 +189,8 @@ def compress(directory, *, brotli=False):
         with path.open("rb") as source:
             source_stat = os.fstat(source.fileno())
             encodings = [".gz"]
-            if source_stat.st_size >= 65536 and (brotli or path.suffix == ".html" or path.name.startswith("snapshot.")):
+            large_page = source_stat.st_size >= 65536 and (path.suffix == ".html" or path.name.startswith("snapshot."))
+            if brotli or large_page:
                 encodings.append(".br")
             for suffix in encodings:
                 compressed = path.with_name(path.name + suffix)
