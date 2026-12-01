@@ -4,20 +4,41 @@
     "publisher_url": "https://doi.org/10.1145/3799902.3811147",
     "schedule_url": "https://doi.org/10.1145/3799902.3811147",
     "pdf_url": "",
-    "arxiv_url": "https://arxiv.org/abs/2604.19039v1"
+    "arxiv_url": "https://arxiv.org/abs/2604.19039v1",
+    "related_source": {
+      "label": "SIGGRAPH Asia 官方报告日程",
+      "original_url": "https://doi.org/10.1145/3799902.3811147",
+      "title": "Generative Texture Filtering",
+      "url": "https://sa2026.conference-schedule.org/presentation/?id=papersdef_111&sess=sess106",
+      "verified_at": "2026-12-01"
+    }
   },
   "4b066e32bd118cc8e245fdce": {
     "doi": "10.1145/3799902.3811149",
     "publisher_url": "https://doi.org/10.1145/3799902.3811149",
     "schedule_url": "https://doi.org/10.1145/3799902.3811149",
     "pdf_url": "",
-    "arxiv_url": "https://arxiv.org/abs/2606.21300v1"
+    "arxiv_url": "https://arxiv.org/abs/2606.21300v1",
+    "related_source": {
+      "label": "SIGGRAPH Asia 官方报告日程",
+      "original_url": "https://doi.org/10.1145/3799902.3811149",
+      "title": "SCOPE: Scale-Consistent One-Pass Estimation of 3D Geometry",
+      "url": "https://sa2026.conference-schedule.org/presentation/?id=papersdef_112&sess=sess115",
+      "verified_at": "2026-12-01"
+    }
   },
   "8aa938540a28e7edf7e4fb30": {
     "doi": "10.1145/3799902.3811067",
     "publisher_url": "https://doi.org/10.1145/3799902.3811067",
     "schedule_url": "https://doi.org/10.1145/3799902.3811067",
-    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3799902.3811067"
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3799902.3811067",
+    "related_source": {
+      "label": "SIGGRAPH Asia 官方报告日程",
+      "original_url": "https://doi.org/10.1145/3799902.3811067",
+      "title": "Multi-Agent CAD Code Generation",
+      "url": "https://sa2026.conference-schedule.org/presentation/?id=papersdef_105&sess=sess112",
+      "verified_at": "2026-12-01"
+    }
   },
   "papers_1023": {
     "doi": "10.1145/3799902.3811172",
@@ -630,7 +651,14 @@
     "arxiv_title": "VeraRetouch: A Lightweight Fully Differentiable Framework for Multi-Task Reasoning Photo Retouching",
     "arxiv_author_roster_hash": "6debe3d84006a18988f4213120b57d89fb80556bfd51f501cafb0379f38a7a6c",
     "arxiv_preprint_title": "VeraRetouch: A Lightweight Fully Differentiable Framework for Multi-Task Reasoning Photo Retouching",
-    "arxiv_verification": "题名和完整署名"
+    "arxiv_verification": "题名和完整署名",
+    "related_source": {
+      "label": "SIGGRAPH Asia 官方报告日程",
+      "original_url": "https://doi.org/10.1145/3799902.3811065",
+      "title": "VeraRetouch: A Lightweight Fully Differentiable Framework for Multi-Task Reasoning Photo Retouching",
+      "url": "https://sa2026.conference-schedule.org/presentation/?id=papersdef_104&sess=sess151",
+      "verified_at": "2026-12-01"
+    }
   },
   "papers_263": {
     "doi": "10.1145/3799902.3811052",
@@ -742,7 +770,14 @@
     "arxiv_title": "PEAR: Pixel-aligned Expressive humAn mesh Recovery",
     "arxiv_author_roster_hash": "a6265b6fa3f777561e418cad07ead123b0d901496d76a0d67530b4eb3ffaf7a5",
     "arxiv_preprint_title": "PEAR: Pixel-aligned Expressive humAn mesh Recovery",
-    "arxiv_verification": "题名和完整署名"
+    "arxiv_verification": "题名和完整署名",
+    "related_source": {
+      "label": "SIGGRAPH Asia 官方报告日程",
+      "original_url": "https://doi.org/10.1145/3799902.3811096",
+      "title": "PEAR: Pixel-aligned Expressive humAn mesh Recovery",
+      "url": "https://sa2026.conference-schedule.org/presentation/?id=papersdef_106&sess=sess118",
+      "verified_at": "2026-12-01"
+    }
   },
   "papers_650": {
     "doi": "10.1145/3799902.3811114",
@@ -758,7 +793,14 @@
     "arxiv_title": "Generalizable and Relightable Gaussian Splatting for Human Novel View Synthesis",
     "arxiv_author_roster_hash": "db364f3c35d7d5676985d5865037becf0157fe9f8a59c6af3b7a193c4e7bb958",
     "arxiv_preprint_title": "Generalizable and Relightable Gaussian Splatting for Human Novel View Synthesis",
-    "arxiv_verification": "题名和完整署名"
+    "arxiv_verification": "题名和完整署名",
+    "related_source": {
+      "label": "SIGGRAPH Asia 官方报告日程",
+      "original_url": "https://doi.org/10.1145/3799902.3811132",
+      "title": "Generalizable and Relightable Gaussian Splatting for Human Novel View Synthesis",
+      "url": "https://sa2026.conference-schedule.org/presentation/?id=papersdef_109&sess=sess102",
+      "verified_at": "2026-12-01"
+    }
   },
   "papers_654": {
     "doi": "10.1145/3799902.3811116",
@@ -910,7 +952,14 @@
     "arxiv_title": "SynthVerse: A Large-Scale Diverse Synthetic Dataset for Point Tracking",
     "arxiv_author_roster_hash": "361f2e1cc7f4dbcdd2114ac713ef11025541a6d330fe57e1ca3ca481d62319f7",
     "arxiv_preprint_title": "SynthVerse: A Large-Scale Diverse Synthetic Dataset for Point Tracking",
-    "arxiv_verification": "题名和完整署名"
+    "arxiv_verification": "题名和完整署名",
+    "related_source": {
+      "label": "SIGGRAPH Asia 官方报告日程",
+      "original_url": "https://doi.org/10.1145/3799902.3811183",
+      "title": "SynthVerse: A Large-Scale Diverse Synthetic Dataset for Point Tracking",
+      "url": "https://sa2026.conference-schedule.org/presentation/?id=papersdef_114&sess=sess142",
+      "verified_at": "2026-12-01"
+    }
   },
   "papers_1071": {
     "doi": "10.1145/3799902.3811181",
@@ -942,7 +991,14 @@
     "arxiv_title": "TrajVG: 3D Trajectory-Coupled Visual Geometry Learning",
     "arxiv_author_roster_hash": "af4a1b9e2f58aa97fcb93d5c18308789ac9e25f17b30f632c03f6b00fd935688",
     "arxiv_preprint_title": "TrajVG: 3D Trajectory-Coupled Visual Geometry Learning",
-    "arxiv_verification": "题名和完整署名"
+    "arxiv_verification": "题名和完整署名",
+    "related_source": {
+      "label": "SIGGRAPH Asia 官方报告日程",
+      "original_url": "https://doi.org/10.1145/3799902.3811184",
+      "title": "TrajVG: 3D Trajectory-Coupled Visual Geometry Learning",
+      "url": "https://sa2026.conference-schedule.org/presentation/?id=papersdef_115&sess=sess116",
+      "verified_at": "2026-12-01"
+    }
   },
   "papers_875": {
     "doi": "10.1145/3799902.3811151",
@@ -1046,7 +1102,14 @@
     "arxiv_title": "VFXMaster: Unlocking Dynamic Visual Effect Generation via In-Context Learning",
     "arxiv_author_roster_hash": "abaac5a98a3305b0c3efe7880a3f10fb40ee52a89ab0c7a9608f58a9f5143496",
     "arxiv_preprint_title": "VFXMaster: Unlocking Dynamic Visual Effect Generation via In-Context Learning",
-    "arxiv_verification": "题名和完整署名"
+    "arxiv_verification": "题名和完整署名",
+    "related_source": {
+      "label": "SIGGRAPH Asia 官方报告日程",
+      "original_url": "https://doi.org/10.1145/3799902.3811208",
+      "title": "VFXMaster: Unlocking Dynamic Visual Effect Generation via In-Context Learning",
+      "url": "https://sa2026.conference-schedule.org/presentation/?id=papersdef_117&sess=sess147",
+      "verified_at": "2026-12-01"
+    }
   },
   "papers_1504": {
     "doi": "10.1145/3799902.3811219",
@@ -1286,7 +1349,14 @@
     "arxiv_title": "DissolveStereo: Coarse Depth Injection for Zero-Shot Stereo Video Generation",
     "arxiv_author_roster_hash": "d502a181ebd90ce31395924e3492dda81b82f6ad394b0a0ac0a520cb8eaf5da2",
     "arxiv_preprint_title": "DissolveStereo: Coarse Depth Injection for Zero-Shot Stereo Video Generation",
-    "arxiv_verification": "题名和完整署名"
+    "arxiv_verification": "题名和完整署名",
+    "related_source": {
+      "label": "SIGGRAPH Asia 官方报告日程",
+      "original_url": "https://doi.org/10.1145/3811390",
+      "title": "DissolveStereo: Coarse Depth Injection for Zero-Shot Stereo Video Generation",
+      "url": "https://sa2026.conference-schedule.org/presentation/?id=papersdef_118&sess=sess150",
+      "verified_at": "2026-12-01"
+    }
   },
   "papers_1142": {
     "doi": "10.1145/3811372",
@@ -1351,5 +1421,77 @@
     "arxiv_author_roster_hash": "435642d61b163390cd646a29fc371b27b151b427e6e40812596a5ddd4e743f25",
     "arxiv_preprint_title": "SegviGen: Repurposing 3D Generative Model for Part Segmentation",
     "arxiv_verification": "题名和完整署名"
+  },
+  "154602aee17431e5f29c93b0": {
+    "related_source": {
+      "label": "SIGGRAPH Asia 官方报告日程",
+      "original_url": "https://doi.org/10.1145/3811365",
+      "title": "SCom DAG: compact representation of spatial data for real-time rendering",
+      "url": "https://sa2026.conference-schedule.org/presentation/?id=papersdef_116&sess=sess107",
+      "verified_at": "2026-12-01"
+    }
+  },
+  "44c3fae70e7f321a7e7712a5": {
+    "related_source": {
+      "label": "SIGGRAPH Asia 官方报告日程",
+      "original_url": "https://doi.org/10.1145/3799902.3811051",
+      "title": "Fast Cutting of Cage Based Deformation with Walk on Spheres",
+      "url": "https://sa2026.conference-schedule.org/presentation/?id=papersdef_103&sess=sess113",
+      "verified_at": "2026-12-01"
+    }
+  },
+  "44c9db030e0896d147abf0fc": {
+    "related_source": {
+      "label": "SIGGRAPH Asia 官方报告日程",
+      "original_url": "https://doi.org/10.1145/3799902.3811158",
+      "title": "Real-Time Light-Field Path Tracing for 3D Displays via Sparse Spatial-Angular-Temporal Reconstruction",
+      "url": "https://sa2026.conference-schedule.org/presentation/?id=papersdef_113&sess=sess107",
+      "verified_at": "2026-12-01"
+    }
+  },
+  "72fb25e06db250ace92a6622": {
+    "related_source": {
+      "label": "SIGGRAPH Asia 官方报告日程",
+      "original_url": "https://doi.org/10.1145/3811349",
+      "title": "ProXeek: Seeking and Leveraging Real-World Objects and Environments as Haptic Proxies for Virtual Reality through Multimodal Reasoning",
+      "url": "https://sa2026.conference-schedule.org/presentation/?id=papersdef_110&sess=sess155",
+      "verified_at": "2026-12-01"
+    }
+  },
+  "838f554fbbf01161f5f52bf3": {
+    "related_source": {
+      "label": "SIGGRAPH Asia 官方报告日程",
+      "original_url": "https://doi.org/10.1145/3811290",
+      "title": "An Extended Full GKS Formulation for High-Efficiency and Low-Memory Two-Phase Flow Simulation",
+      "url": "https://sa2026.conference-schedule.org/presentation/?id=papersdef_101&sess=sess126",
+      "verified_at": "2026-12-01"
+    }
+  },
+  "8cdb63390c76fafa69fa9887": {
+    "related_source": {
+      "label": "SIGGRAPH Asia 官方报告日程",
+      "original_url": "https://doi.org/10.1145/3811292",
+      "title": "Kinetic Predicted-Moment Flux Reconstruction for High-Order High-Performance Fluid Simulation",
+      "url": "https://sa2026.conference-schedule.org/presentation/?id=papersdef_102&sess=sess126",
+      "verified_at": "2026-12-01"
+    }
+  },
+  "dd5ec2406440e0161953438e": {
+    "related_source": {
+      "label": "SIGGRAPH Asia 官方报告日程",
+      "original_url": "https://doi.org/10.1145/3811328",
+      "title": "A Real-time, Multiscale and Procedural Feather Appearance Model",
+      "url": "https://sa2026.conference-schedule.org/presentation/?id=papersdef_107&sess=sess101",
+      "verified_at": "2026-12-01"
+    }
+  },
+  "f0819dd1e35679df9afe62d5": {
+    "related_source": {
+      "label": "SIGGRAPH Asia 官方报告日程",
+      "original_url": "https://doi.org/10.1145/3799902.3811111",
+      "title": "Nonlinear Multigrid for Injective Embedding",
+      "url": "https://sa2026.conference-schedule.org/presentation/?id=papersdef_108&sess=sess115",
+      "verified_at": "2026-12-01"
+    }
   }
 }

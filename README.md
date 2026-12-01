@@ -294,7 +294,7 @@ npm test
 
 SIGGRAPH 位于 TPAMI 后、ICCV 前，提供 2025–2027 年入口。收录范围为 SIGGRAPH 正式出版的 Technical Papers。遇到仅有日程简介的条目会标明来源。下载记录及原始响应保存在本地 `library/siggraph/<year>/`，可用 `python scripts/sync_library.py --venues siggraph` 更新，再运行 `python scripts/build_library.py --venues siggraph` 构建并更新首页。
 
-SIGGRAPH 2026 已逐 DOI 核对 Conference Papers 195 篇和 TOG 45(4) 132 篇。309 篇安排在洛杉矶口头报告，另 18 篇安排在 12 月 1–4 日 SIGGRAPH Asia 2026 吉隆坡口头报告。按主办方延期政策，论文保留原出版届次，页面提供两个报告场次的筛选。[延期政策](https://www.siggraph.org/siggraph-events/conferences/deferred-paper-presentation/) · [吉隆坡官方日程](https://sa2026.conference-schedule.org/?filter1=sstype101)
+SIGGRAPH 2026 已逐 DOI 核对 Conference Papers 195 篇和 TOG 45(4) 132 篇。309 篇安排在洛杉矶口头报告，另 18 篇安排在 12 月 1–4 日 SIGGRAPH Asia 2026 吉隆坡口头报告。按主办方延期政策，论文保留原出版届次，页面提供两个报告场次的筛选。吉隆坡场的 18 篇均按题名和完整署名核对至逐篇官方日程，展开论文即可查看报告时间和会场。[延期政策](https://www.siggraph.org/siggraph-events/conferences/deferred-paper-presentation/) · [吉隆坡官方日程](https://sa2026.conference-schedule.org/search-program/)
 
 SIGGRAPH 2026 新增 96 篇论文的 arXiv 作者稿入口，包括 68 篇 Conference Papers 和 28 篇 TOG。先按出版 DOI 找候选，再用 arXiv 原页核对题名、署名及版本。作者稿与正式 DOI 同时展示。[arXiv 关联示例](https://arxiv.org/abs/2602.22960v2)
 

@@ -12340,7 +12340,7 @@
       "Oral": "https://s2026.siggraph.org/program/technical-papers/",
       "Best Paper": "https://blog.siggraph.org/2026/05/siggraph-2026-technical-papers-awards-best-papers-honorable-mentions-and-test-of-time.html/",
       "Honorable Mention": "https://blog.siggraph.org/2026/05/siggraph-2026-technical-papers-awards-best-papers-honorable-mentions-and-test-of-time.html/",
-      "Oral (SIGGRAPH Asia)": "https://sa2026.conference-schedule.org/?filter1=sstype101"
+      "Oral (SIGGRAPH Asia)": "https://sa2026.conference-schedule.org/search-program/"
     },
     "note": "ACM 正式出版的 Technical Papers 共 327 篇，含 Conference Papers 195 篇和 TOG 45(4) 132 篇。按官方逐篇日程核对，309 篇安排在 SIGGRAPH 2026 洛杉矶场口头报告，另 18 篇安排在 12 月 1–4 日 SIGGRAPH Asia 2026 吉隆坡场口头报告。所有论文均归入原出版届次。",
     "sources": [
@@ -12348,13 +12348,13 @@
       "https://doi.org/10.1145/3799902",
       "https://dl.acm.org/toc/tog/2026/45/4",
       "https://www.siggraph.org/siggraph-events/conferences/deferred-paper-presentation/",
-      "https://sa2026.conference-schedule.org/?filter1=sstype101",
+      "https://sa2026.conference-schedule.org/search-program/",
       "https://sa2026.conference-schedule.org/presentation/?id=papersdef_109&sess=sess102",
       "https://sa2026.conference-schedule.org/presentation/?id=papersdef_116&sess=sess107",
       "https://sa2026.conference-schedule.org/presentation/?id=papersdef_111&sess=sess106",
       "https://sa2026.conference-schedule.org/presentation/?id=papersdef_103&sess=sess113",
       "https://sa2026.conference-schedule.org/presentation/?id=papersdef_113&sess=sess107",
-      "https://sa2026.conference-schedule.org/session/?sess=sess115",
+      "https://sa2026.conference-schedule.org/presentation/?id=papersdef_112&sess=sess115",
       "https://sa2026.conference-schedule.org/presentation/?id=papersdef_104&sess=sess151",
       "https://sa2026.conference-schedule.org/presentation/?id=papersdef_110&sess=sess155",
       "https://sa2026.conference-schedule.org/presentation/?id=papersdef_101&sess=sess126",
@@ -12365,7 +12365,7 @@
       "https://sa2026.conference-schedule.org/presentation/?id=papersdef_117&sess=sess147",
       "https://sa2026.conference-schedule.org/presentation/?id=papersdef_106&sess=sess118",
       "https://sa2026.conference-schedule.org/presentation/?id=papersdef_107&sess=sess101",
-      "https://sa2026.conference-schedule.org/session/?sess=sess116",
+      "https://sa2026.conference-schedule.org/presentation/?id=papersdef_115&sess=sess116",
       "https://sa2026.conference-schedule.org/presentation/?id=papersdef_108&sess=sess115"
     ],
     "officialCounts": {
@@ -12396,7 +12396,7 @@
         "f0819dd1e35679df9afe62d5"
       ]
     },
-    "source": "https://sa2026.conference-schedule.org/?filter1=sstype101"
+    "source": "https://sa2026.conference-schedule.org/search-program/"
   },
   "siggraph/2027": {
     "source": "https://s2027.siggraph.org/program/technical-papers/",
