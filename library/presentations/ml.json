@@ -33351,7 +33351,7 @@
   },
   "neurips/2026": {
     "source": "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
-    "scheduleNote": "按官方结构化日程的论坛 ID 合并场次。主赛道日程共 7,894 篇，含 113 篇 Oral、291 篇 Spotlight。Evaluations and Datasets 有 15 篇 Oral、32 篇 Spotlight，Position 有 5 篇 Oral、11 篇 Spotlight。结构化日程列出 8,997 篇有海报场次和展位的研究论文。另有 2 篇主赛道海报已通过官方单篇页面核对。",
+    "scheduleNote": "按官方结构化日程的论坛 ID 合并场次。主赛道日程共 7,896 篇，含 113 篇 Oral、291 篇 Spotlight。Evaluations and Datasets 有 15 篇 Oral、32 篇 Spotlight，Position 有 5 篇 Oral、11 篇 Spotlight。结构化日程列出 9,000 篇有海报场次和展位的研究论文。",
     "mainPosterPages": {
       "82yEbCFK30": "https://neurips.cc/virtual/2026/poster/155141",
       "QPjqzE6cUh": "https://neurips.cc/virtual/2026/poster/152777"
@@ -40089,6 +40089,7 @@
         "dJ8kBICHqU",
         "dJqzCskE60",
         "dJy3Ipz0tx",
+        "dKixXaecA3",
         "dKuZvfswsY",
         "dLTzQWpUx2",
         "dLWVvbCLnT",
@@ -43379,7 +43380,7 @@
     },
     "verified_at": "2026-11-27",
     "officialCounts": {
-      "Poster": 9001
+      "Poster": 9002
     }
   },
   "neurips/2027": {
