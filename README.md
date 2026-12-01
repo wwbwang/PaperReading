@@ -444,6 +444,8 @@ ECCV 2026 的 Best Paper 和 Best Paper Honorable Mention 按官方奖项页核�
 
 IJCAI 的关键词取自官方论文详情的 Keywords 字段，保留完整的分级名称，供关键词搜索和词云共用。
 
+12 月 1 日以公开会场日程和论坛编号核对 NeurIPS 2026 作者，修正 19 条可确认的姓名写法。ACCV 2026 逐篇核对 378 条官方录取记录，更新 SOFA 的第一作者写法。作者覆盖范围沿用会议正式公开记录。 [NeurIPS 官方结构化日程](https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json) · [ACCV 2026 官方日程](https://accv2026.org/conference-program/)
+
 NeurIPS 2026 的官方日程未列出作者关键词。已核对 7,896 条记录的公开镜像使用 Computer Vision、Deep Learning 等研究领域标签。该届词云对缺少逐篇关键词的论文使用标题和摘要提取的主题。[官方日程](https://neurips.cc/Downloads/2026) · [公开镜像版本](https://huggingface.co/datasets/ai-conferences/NeurIPS2026/tree/a8c99e29cf57820539485e02b6e2f91127d616ed)
 
 ICIP 2025 的 28 场官方海报日程共 338 条展示记录，均可在「奖项与展示」中筛选 Poster。其中新补入的 18 条为 IEEE 期刊论文的会议展示，已核对日程题名、作者与出版 DOI，并补入逐篇摘要和官方日程链接。期刊展示独立于主会常规论文录取统计。[ICIP 2025 技术日程](https://cmsworkshops.com/ICIP2025/technical_program.php)

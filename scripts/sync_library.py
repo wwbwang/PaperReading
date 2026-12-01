@@ -268,6 +268,24 @@ def apply_program_titles(directory, papers):
     return changes
 
 
+def apply_program_authors(directory, papers):
+    path = directory / "program-authors.jsonl"
+    if not path.is_file():
+        return 0
+    records = {row["id"]: row for row in map(json.loads, path.read_text().splitlines())}
+    changes = 0
+    for paper in papers:
+        record = records.get(paper["id"])
+        if (record and record["program_url"] in (paper.get("paper_url"), paper.get("program_url"))
+                and title_key(record["title"]) in map(title_key, (paper["title"], *paper.get("title_aliases", ())))
+                and paper.get("authors") == record["previous_authors"]):
+            authors = public_author_names(record["authors"])
+            if authors and authors != paper["authors"]:
+                paper["authors"] = authors
+                changes += 1
+    return changes
+
+
 def mirror(cache, venue, year, tree):
     slug = "nips" if venue == "neurips" else venue
     path = f"{slug}/{slug}{year}.json"
@@ -1368,10 +1386,10 @@ def sync_one(venue, year, tree, refresh=False, refresh_sources=False):
         has_external = (abstract_path.parent / f"{venue}-external-abstracts.jsonl").is_file() or previous.get("external_abstract_count")
         has_ratings = (DATA / "ratings" / f"{venue}-{year}.jsonl").is_file()
         has_keywords = keyword_path.is_file() or previous.get("keyword_supplement")
-        has_program_titles = (directory / "program-titles.jsonl").is_file()
+        has_program_edits = any((directory / f"program-{field}.jsonl").is_file() for field in ("titles", "authors"))
         has_findings = findings_edition and not refresh_sources and cache.has("https://openaccess.thecvf.com" + findings_edition[0])
         if (supplement.is_file() or publications.is_file() or abstract_path.is_file() or has_keywords
-                or has_preprints or has_external or has_ratings or has_program_titles or exclusions or check_cvf or has_findings
+                or has_preprints or has_external or has_ratings or has_program_edits or exclusions or check_cvf or has_findings
                 or venue == "acmmm" or venue in ISSNS or verified_links(venue, year)):
             path = directory / "papers.jsonl"
             raw = path.read_bytes() if previous.get("paper_count") else b""
@@ -1397,6 +1415,7 @@ def sync_one(venue, year, tree, refresh=False, refresh_sources=False):
             pdf_changes = recover_cached_acm_pdfs(cache, papers) if venue == "acmmm" and not refresh_sources else 0
             score_changes = apply_archive_ratings(venue, year, papers, DATA)
             title_changes = apply_program_titles(directory, papers)
+            author_changes = apply_program_authors(directory, papers)
             keyword_changes = apply_manuscript_keywords(papers, keyword_path) if has_keywords else 0
             cvf_changes, coverage = audit_cvf_mirror(cache, venue, year, papers, cached_only=True) if check_cvf else (0, {})
             if has_findings:
@@ -1409,7 +1428,7 @@ def sync_one(venue, year, tree, refresh=False, refresh_sources=False):
             if supplement.is_file():
                 coverage.update(program_metadata(venue, year))
             changed = (program_changes or publication_changes or submission_changes or abstract_changes or preprint_changes
-                       or external_changes or score_changes or link_changes or title_changes or keyword_changes or excluded
+                       or external_changes or score_changes or link_changes or title_changes or author_changes or keyword_changes or excluded
                        or cvf_changes or pdf_changes or publisher_abstracts or publication_notices or math_title_changes
                        or findings_changes)
             if changed:
@@ -1538,6 +1557,7 @@ def sync_one(venue, year, tree, refresh=False, refresh_sources=False):
     apply_publication_notices(venue, rows, year=year, directory=abstract_path.parent)
     apply_external_abstracts(venue, year, rows, abstract_path.parent)
     apply_program_titles(directory, rows)
+    apply_program_authors(directory, rows)
     if keyword_path.is_file() and apply_manuscript_keywords(rows, keyword_path):
         meta["keyword_supplement"] = f"library/keywords/{keyword_path.name}"
     apply_archive_ratings(venue, year, rows, DATA)

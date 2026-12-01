@@ -84,6 +84,25 @@ class LibraryTests(unittest.TestCase):
             self.assertEqual(source.read_bytes(), actual)
         self.assertEqual(json.loads(actual), {**paper, "title": "Published title", "title_aliases": ["Submission title"], "pdf_url": pdf})
 
+    def test_program_author_correction_requires_matching_title_url_and_previous_roster(self):
+        url = "https://neurips.cc/virtual/2026/poster/42"
+        paper = dict(base("neurips", 2026, "forum-id", "Conference paper", url),
+                     authors=["Bo Example", "A. Example"])
+        correction = dict(id=paper["id"], title=paper["title"], program_url=url,
+                          previous_authors=paper["authors"], authors=["Bo Example", "Alice Example"])
+        later = dict(paper, authors=["Bo Example", "Alice M. Example"])
+        other_title = dict(paper, title="Unrelated paper")
+        other_link = dict(paper, paper_url="https://neurips.cc/virtual/2026/poster/43")
+        with tempfile.TemporaryDirectory() as folder:
+            directory = Path(folder)
+            (directory / "program-authors.jsonl").write_text(json.dumps(correction) + "\n")
+            self.assertEqual(sync.apply_program_authors(directory, [paper, later, other_title, other_link]), 1)
+            self.assertEqual(sync.apply_program_authors(directory, [paper]), 0)
+        self.assertEqual(paper["authors"], correction["authors"])
+        self.assertEqual(later["authors"], ["Bo Example", "Alice M. Example"])
+        self.assertEqual(other_title["authors"], correction["previous_authors"])
+        self.assertEqual(other_link["authors"], correction["previous_authors"])
+
     def test_offline_sync_updates_program_scope_without_changing_papers(self):
         venue, year = "acmmm", 2026
         paper = base(venue, year, "record1", "Conference paper", "https://example.org/paper")
