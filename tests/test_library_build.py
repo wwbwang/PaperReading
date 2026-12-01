@@ -18,6 +18,33 @@ from scripts.paper_topics import read_snapshot_ranking
 
 
 class LibraryBuildTests(unittest.TestCase):
+    def test_dashboard_delivery_repairs_missing_and_empty_shared_scripts(self):
+        with tempfile.TemporaryDirectory() as directory:
+            dist = Path(directory)
+            folder = dist / "edition"
+            folder.mkdir()
+            runtime = b"window.runtime = true;"
+            content = b"window.content = true;"
+            runtime_hash = hashlib.sha256(runtime).hexdigest()
+            (folder / "index.html").write_bytes(
+                b'<html><head><meta name="data-app-runtime-sha256" content="' + runtime_hash.encode() +
+                b'"><meta name="data-app-content" content="deferred-content-v1"></head><body>'
+                b'<script>' + runtime + b'</script><script>' + content + b'</script></body></html>'
+            )
+            scripts = dist / "dashboard-assets"
+            build.prepare_dashboard_delivery(folder, dist)
+            runtime_path = scripts / f"{runtime_hash}.js"
+            content_path = scripts / f"{hashlib.sha256(content).hexdigest()}.js"
+            page = folder / "_dashboard.html"
+            original = page.read_bytes()
+            self.assertIn(runtime_path.name.encode(), original)
+            runtime_path.unlink()
+            content_path.write_bytes(b"")
+            build.prepare_dashboard_delivery(folder, dist)
+            self.assertEqual(runtime_path.read_bytes(), runtime)
+            self.assertEqual(content_path.read_bytes(), content)
+            self.assertEqual(page.read_bytes(), original)
+
     def test_portal_html_refresh_preserves_an_open_response(self):
         with tempfile.TemporaryDirectory() as directory:
             page = Path(directory) / "index.html"
@@ -253,7 +280,14 @@ class LibraryBuildTests(unittest.TestCase):
                 old.write_text(f'<meta name="data-app-local-snapshot" content="{old_bootstrap}">old site')
                 old.with_name(old_bootstrap).write_text('{"previous":true}')
             original_html = old.read_text()
-            new_html = f'<meta name="data-app-local-snapshot" content="{bootstrap}">current site'
+            runtime = "window.runtime = true;"
+            content = "window.content = true;"
+            runtime_hash = hashlib.sha256(runtime.encode()).hexdigest()
+            content_hash = hashlib.sha256(content.encode()).hexdigest()
+            new_html = ('<html><head><meta name="data-app-content" content="deferred-content-v1">'
+                        f'<meta name="data-app-local-snapshot" content="{bootstrap}">'
+                        f'<meta name="data-app-runtime-sha256" content="{runtime_hash}">'
+                        f'</head><body><script>{runtime}</script><script>{content}</script></body></html>')
             expected_html = original_html
 
             def snapshot(year, assets):
@@ -317,7 +351,7 @@ class LibraryBuildTests(unittest.TestCase):
                     raise OSError(errno.ENOTEMPTY, "Old index still open")
                 return rmtree(path, *args, **kwargs)
 
-            def compress_before_publication(path):
+            def compress_before_publication(path, **_):
                 self.assertEqual(old.read_text(), expected_html)
                 if compression_failure:
                     raise OSError("Compression failed")
@@ -355,6 +389,12 @@ class LibraryBuildTests(unittest.TestCase):
             self.assertEqual(old.read_text(), original_html if fail or corrupt or compression_failure else new_html)
             self.assertEqual(old.with_suffix(".html.gz").is_file(), not (fail or corrupt or compression_failure))
             if not fail and not corrupt and not compression_failure:
+                # The fast page is available before the portal is rebuilt.
+                served_html = old.with_name("_dashboard.html").read_text()
+                for digest, script in ((runtime_hash, runtime), (content_hash, content)):
+                    name = f"{digest}.js"
+                    self.assertIn(f'src="/dashboard-assets/{name}"', served_html)
+                    self.assertEqual((web / "dist/dashboard-assets" / name).read_text(), script)
                 database = web / "dist/data/iclr/2027" / revision / "_search.sqlite3"
                 stats, ranking = read_snapshot_ranking(database)
                 self.assertEqual(stats["paper_count"], 2)

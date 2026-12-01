@@ -409,9 +409,12 @@ def prepare_dashboard_delivery(folder, dist):
     """Give the local server a cacheable version of the verified dashboard."""
     path = folder / "index.html"
     online = folder / "_dashboard.html"
+    assets = dist / "dashboard-assets"
     if online.is_file() and online.stat().st_mtime_ns >= path.stat().st_mtime_ns:
-        compress(online)
-        return
+        names = re.findall(r'<script defer src="/dashboard-assets/([a-f0-9]{64}\.js)"', online.read_text())
+        if len(names) == 2 and all((assets / name).is_file() and (assets / name).stat().st_size for name in names):
+            compress(online)
+            return
     original = path.read_text()
     scripts = list(re.finditer(r"<script>(.*?)</script>", original, re.S))
     runtime = re.search(r'<meta name="data-app-runtime-sha256" content="([a-f0-9]{64})">', original)
@@ -419,7 +422,6 @@ def prepare_dashboard_delivery(folder, dist):
             or hashlib.sha256(scripts[0][1].encode()).hexdigest() != runtime[1]):
         return
 
-    assets = dist / "dashboard-assets"
     assets.mkdir(exist_ok=True)
     tags = []
     for script in scripts:
@@ -427,7 +429,7 @@ def prepare_dashboard_delivery(folder, dist):
         digest = hashlib.sha256(source.encode())
         name = f"{digest.hexdigest()}.js"
         asset = assets / name
-        if not asset.is_file():
+        if not asset.is_file() or asset.stat().st_size == 0:
             publish_html(asset, source)
         compress(asset, brotli=True)
         integrity = base64.b64encode(digest.digest()).decode("ascii")
@@ -608,6 +610,7 @@ def build_one(venue, year, project=None, builder=None):
         write_json(ready / "authored-build.json", {"inputSha256": fingerprint,
                    "requiredFiles": [str(path.relative_to(dist)) for path in required]})
         compress(ready)
+        prepare_dashboard_delivery(ready, dist)
         target.parent.mkdir(parents=True, exist_ok=True)
         old = temporary / "old"
         retired = temporary.parent / "retired-editions"
