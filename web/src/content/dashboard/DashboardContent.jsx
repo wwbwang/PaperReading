@@ -285,7 +285,10 @@ export function DashboardContent() {
   ];
   const tableFilters = [...scopeFilters, ...(selection === "all" ? [] : [{ id: "score-range", label: exact ? "精确平均分" : "平均分区间", value: selection === "missing" ? "未收录评分" : label(selection) }]),
     ...(listQuery.trim() ? [{ id: "selection-search", label: "当前结果内搜索", value: listQuery.trim() }] : [])];
-  const selectionLabel = linkedPaperId ? "论文详情" : selection === "all" ? recognized?.label ?? "全部论文" : selection === "missing" ? "未收录评分的论文" : `${label(selection)} 分`;
+  const selectionLabel = linkedPaperId ? "论文详情"
+    : selection === "missing" ? "未收录评分的论文"
+    : selection !== "all" ? `${label(selection)} 分`
+    : recognized?.label ?? (tableFilters.length ? "筛选结果" : "全部论文");
   const retrieved = new Date(snapshot.iclr.retrievedAt).toLocaleString("zh-CN", { timeZone: "Asia/Shanghai", hour12: false });
   const editionNav = <nav className="iclr-library-nav" aria-label="论文库导航"><div><a href="/">← 论文库首页</a><a href="/reading-list/">待阅读</a><a href="/authors/">作者跟踪</a></div><div><span>{metadata.label || "ICLR"}</span>{[2025, 2026, 2027].map(year => <a key={year} href={`/${venue}/${year}/`} aria-current={!linkedPaperId && metadata.year === year ? "page" : undefined}>{year}</a>)}</div></nav>;
   const audit = metadata.presentations;
