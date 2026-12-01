@@ -178,6 +178,8 @@ ICASSP 2026 按 148 个口头场次和 385 个海报场次核对了 880 条 Oral
 
 ICASSP 2026 本地收录 4,731 条，其中 4,717 条提供站内摘要，另有 11 条标注为作者预印本摘要，1 条可在出版方阅读。其余 2 条目前仅能核实日程中的题名和作者。[出版方摘要](https://www.sciencedirect.com/science/article/abs/pii/S0165168425004517)
 
+ICASSP 2026 的 EEG-AAD 挑战赛已补入 4 篇报告的名次。跨受试者赛道第一、第二、第三分别对应 Multi-Expert Voting、CSC-AADNet 和 Invincible 报告，跨场次赛道第一和第三分别对应 Dynamic Prototype Learning 和 CSC-AADNet。按组委会榜单、官方场次及逐篇出版摘要或作者资料核对。CSC-AADNet 和 Invincible 另有作者代码入口，Invincible 的正式出版和摘要仍待核实。[组委会榜单](https://fchest.github.io/icassp-aad/) · [官方海报场次](https://www.cmsworkshops.com/ICASSP2026/view_session.php?SessionID=1492) · [CSC-AADNet 项目](https://orangep0p.github.io/CSC-AADNet/) · [Invincible 第一作者说明](https://www.linkedin.com/posts/keyan-vohra_icassp2026-ieee-research-activity-7465028397283491840-seRM)
+
 ### 公开审稿备份
 
 Git 保存数据处理代码和覆盖报告，已下载的公开审稿正文保存在本地缓存。可用下列命令打包 SQLite 和早期逐篇 JSON，再恢复到一个新目录核对。恢复会校验各文件 SHA-256、SQLite 完整性及记录数。

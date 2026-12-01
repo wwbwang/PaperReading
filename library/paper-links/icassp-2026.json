@@ -7202,5 +7202,21 @@
       "https://cmsworkshops.com/ICASSP2026/view_paper.php?PaperNum=19237&bare=1",
       "https://api.crossref.org/works/10.1109/ojsp.2026.3659053"
     ]
+  },
+  "14eff3b5e53ce01b3bb59bac": {
+    "related_source": {
+      "title": "CSC-AADNet: Addressing Cross-Subject and Cross-Scenario Challenges in EEG-Based Auditory Attention Decoding - ICASSP-2026 EEG-AAD Challenge",
+      "original_url": "https://doi.org/10.1109/icassp55912.2026.11464349",
+      "url": "https://github.com/OrangeP0P/Code-of-CSC-AADNet",
+      "label": "作者代码"
+    }
+  },
+  "icassp-2026-program-19006": {
+    "related_source": {
+      "title": "ENHANCED CROSS-SUBJECT EEG AUDITORY ATTENTION DECODING WITH SUBJECT-SPECIFIC NORMALIZATION AND DATA AUGMENTATION",
+      "original_url": "https://cmsworkshops.com/ICASSP2026/view_paper.php?PaperNum=19006&bare=1",
+      "url": "https://github.com/Keyan786/EEG-AAD-ICASSP-2026-CHALLENEGE",
+      "label": "作者代码"
+    }
   }
 }
