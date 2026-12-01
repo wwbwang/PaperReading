@@ -761,5 +761,15 @@
       "manuscript_url": "https://raw.githubusercontent.com/azureecho111/SCONE/160c2a6962a646f029211aae0d2f7263d3e251ca/scone.pdf",
       "manuscript_sha256": "9b2b0a7d4ac8170c78202f0956837d1989eba05e2c75b467ce32611fcc1a82c0"
     }
+  },
+  "icip-2026-accept-b880e9c2e39e966e": {
+    "related_source": {
+      "evidence_url": "https://2026.ieeeicip.org/list-of-accepted-regular-and-special-session-papers/",
+      "label": "作者论文目录",
+      "original_url": "https://2026.ieeeicip.org/list-of-accepted-regular-and-special-session-papers/#:~:text=Text-Centric%20Dual-Layer%20Attention%20for%20Multimodal%20Emotion%20Analysis%20with%20Missing%20Modalities",
+      "title": "Text-Centric Dual-Layer Attention for Multimodal Emotion Analysis with Missing Modalities",
+      "url": "https://huichen3313.github.io/",
+      "verified_at": "2026-12-01"
+    }
   }
 }

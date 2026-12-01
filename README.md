@@ -430,7 +430,7 @@ ICIP 2026 的公开录取名单涵盖已完成终稿提交并移交 IEEE 版权�
 
 ICIP 2026 的最佳学生论文和最佳产业论文各核实 1 篇，另有 2 篇最佳产业论文奖入围。按大会公告及作者或机构资料对应 IEEE 正式出版记录，标签可打开逐篇来源。参会机构 KDDI 报告约 650 篇获录取，首页沿用 649 篇公开录取名单口径，详情列出两者。总投稿数待核实。[大会获奖公告的公开转发](https://fr.linkedin.com/in/prashant-ghimire-8579b6188) · [产业奖获奖作者](https://sf219.github.io/) · [KDDI 参会报告](https://www.kddi-research.jp/topics/2026/091801.html) · [三菱电机作者公告](https://vincentcorlay1.wordpress.com/)
 
-ICIP 2026 详情另列正式论文集的 635 篇，本地 DOI 集合与 IEEE 在 Crossref 登记的会议论文集一致。公开录取名单中仍有 14 篇未关联该论文集的 DOI。[IEEE 论文集登记记录](https://api.crossref.org/works?filter=prefix%3A10.1109%2Ccontainer-title%3A2026+IEEE+International+Conference+on+Image+Processing+%28ICIP%29%2Ctype%3Aproceedings-article&rows=1000&select=DOI%2Ctitle)
+ICIP 2026 详情另列正式论文集的 635 篇，本地 DOI 集合与 IEEE 在 Crossref 登记的会议论文集一致。公开录取名单中仍有 14 篇未关联该论文集的 DOI。 12 月 1 日在作者目录中核对到 Text-Centric Dual-Layer Attention 的题名、全体作者和会议年份，详情补入该目录入口。作者页的 PDF 按钮尚无链接，暂缺摘要。 [作者目录](https://huichen3313.github.io/)[IEEE 论文集登记记录](https://api.crossref.org/works?filter=prefix%3A10.1109%2Ccontainer-title%3A2026+IEEE+International+Conference+on+Image+Processing+%28ICIP%29%2Ctype%3Aproceedings-article&rows=1000&select=DOI%2Ctitle)
 
 ICIP 2026 的 Show & Tell 最佳演示（4518）和两项入围（4513、4526）已按奖项赞助方公告与官方日程核对。4518 和 4513 补入演示记录，署名取官方日程中相互关联的同题报告。4526 沿用关联海报 4380 的书签。演示标签区分获奖和入围，两条新增演示单独统计。[官方日程](https://2026.ieeeicip.org/ieee-icip-2026-daily-program/) · [奖项赞助方公告](https://th.linkedin.com/company/merl)
 
