@@ -772,7 +772,15 @@
   "0dd068fc0cec261f00c3095c": {
     "arxiv_url": "https://arxiv.org/abs/2604.09445v2",
     "arxiv_title": "AsymLoc: Towards Asymmetric Feature Matching for Efficient Visual Localization",
-    "arxiv_author_roster_hash": "10d71ce1a141e040201d2c7ac95daf2c412ac944b50d4fc431a465a3fc87d11d"
+    "arxiv_author_roster_hash": "10d71ce1a141e040201d2c7ac95daf2c412ac944b50d4fc431a465a3fc87d11d",
+    "related_source": {
+      "title": "AsymLoc: Towards Asymmetric Feature Matching for Efficient Visual Localization",
+      "original_url": "https://cvpr.thecvf.com/virtual/2026/poster/36715",
+      "url": "https://cvpr.thecvf.com/media/PosterPDFs/CVPR%202026/36715.png?t=1779240845.570811",
+      "label": "官方会场海报",
+      "evidence_url": "https://cvpr.thecvf.com/virtual/2026/poster/36715",
+      "verified_at": "2026-12-01"
+    }
   },
   "0ddbc61af6c294ad6b9d8962": {
     "arxiv_url": "https://arxiv.org/abs/2508.19195v3",
@@ -1486,7 +1494,15 @@
   "19ea0fd211685864e084e6ec": {
     "arxiv_url": "https://arxiv.org/abs/2603.08064v3",
     "arxiv_title": "Evaluating Generative Models via One-Dimensional Code Distributions",
-    "arxiv_author_roster_hash": "80d111fd255adc211e9f817aec8a160dd792d0e1b590ccb1a38711813df9e6a3"
+    "arxiv_author_roster_hash": "80d111fd255adc211e9f817aec8a160dd792d0e1b590ccb1a38711813df9e6a3",
+    "related_source": {
+      "title": "Evaluating Generative Models via One-Dimensional Code Distributions",
+      "original_url": "https://cvpr.thecvf.com/virtual/2026/poster/39614",
+      "url": "https://cvpr.thecvf.com/media/PosterPDFs/CVPR%202026/39614.png?t=1778741299.8405886",
+      "label": "官方会场海报",
+      "evidence_url": "https://cvpr.thecvf.com/virtual/2026/poster/39614",
+      "verified_at": "2026-12-01"
+    }
   },
   "19fd8ae5cafb9c77ce9cfb67": {
     "arxiv_url": "https://arxiv.org/abs/2605.07429v2",
@@ -2441,7 +2457,15 @@
   "2ab59957b80d6bdd295d2657": {
     "arxiv_url": "https://arxiv.org/abs/2603.23439v2",
     "arxiv_title": "SIGMA: A Physics-Based Benchmark for Gas Chimney Understanding in Seismic Images",
-    "arxiv_author_roster_hash": "6c0d641b2ce6a0bd401a9e04318d93076725eb7bed479d4cdb9459f886f6dfc9"
+    "arxiv_author_roster_hash": "6c0d641b2ce6a0bd401a9e04318d93076725eb7bed479d4cdb9459f886f6dfc9",
+    "related_source": {
+      "title": "SIGMA: A Physics-Based Benchmark for Gas Chimney Understanding in Seismic Images",
+      "original_url": "https://cvpr.thecvf.com/virtual/2026/poster/37024",
+      "url": "https://airvlab.github.io/sigma",
+      "label": "官方日程所列项目页",
+      "evidence_url": "https://cvpr.thecvf.com/virtual/2026/poster/37024",
+      "verified_at": "2026-12-01"
+    }
   },
   "2ab59ee055970b462885dca6": {
     "arxiv_url": "https://arxiv.org/abs/2601.01593v2",
@@ -3978,7 +4002,15 @@
   "46f2e7c9c047fb74e005cb66": {
     "arxiv_url": "https://arxiv.org/abs/2512.10416v3",
     "arxiv_title": "Beyond Endpoints: Path-Centric Reasoning for Vectorized Off-Road Network Extraction",
-    "arxiv_author_roster_hash": "d78835f4ca4b64d32e87b1ada84eae1a860a4f2e40a656ac3bbab6e9a8a215a6"
+    "arxiv_author_roster_hash": "d78835f4ca4b64d32e87b1ada84eae1a860a4f2e40a656ac3bbab6e9a8a215a6",
+    "related_source": {
+      "title": "Beyond Endpoints: Path-Centric Reasoning for Vectorized Off-Road Network Extraction",
+      "original_url": "https://cvpr.thecvf.com/virtual/2026/poster/36195",
+      "url": "https://cvpr.thecvf.com/media/PosterPDFs/CVPR%202026/36195.png?t=1780219103.732656",
+      "label": "官方会场海报",
+      "evidence_url": "https://cvpr.thecvf.com/virtual/2026/poster/36195",
+      "verified_at": "2026-12-01"
+    }
   },
   "47060b8ce6286103a624d4d9": {
     "arxiv_url": "https://arxiv.org/abs/2604.00503v2",
@@ -5991,7 +6023,15 @@
   "6e6977806d8dab1090e52302": {
     "arxiv_url": "https://arxiv.org/abs/2602.14929v2",
     "arxiv_title": "WRIVINDER: Towards Spatial Intelligence for Geo-locating Ground Images onto Satellite Imagery",
-    "arxiv_author_roster_hash": "03c788a08fcaace536942a456cd4dec5ff82d383c3e79c96e2911be0bfc29b06"
+    "arxiv_author_roster_hash": "03c788a08fcaace536942a456cd4dec5ff82d383c3e79c96e2911be0bfc29b06",
+    "related_source": {
+      "title": "WRIVINDER: Towards Spatial Intelligence for Geo-locating Ground Images onto Satellite Imagery",
+      "original_url": "https://cvpr.thecvf.com/virtual/2026/poster/39144",
+      "url": "https://cvpr.thecvf.com/media/PosterPDFs/CVPR%202026/39144.png?t=1779291478.5671775",
+      "label": "官方会场海报",
+      "evidence_url": "https://cvpr.thecvf.com/virtual/2026/poster/39144",
+      "verified_at": "2026-12-01"
+    }
   },
   "6e6ed53143c6a2ea868cb47e": {
     "arxiv_url": "https://arxiv.org/abs/2510.12747v1",
@@ -7167,7 +7207,15 @@
   "8440e9287675e4c931683cf7": {
     "arxiv_url": "https://arxiv.org/abs/2606.07288v2",
     "arxiv_title": "ExMesh: EXplicit Mesh Reconstruction with Topology Adaptation",
-    "arxiv_author_roster_hash": "bf56e1840ec54a5d222c507e0b2e7d1e75e8f348e885ae6c2d00d04ae8760189"
+    "arxiv_author_roster_hash": "bf56e1840ec54a5d222c507e0b2e7d1e75e8f348e885ae6c2d00d04ae8760189",
+    "related_source": {
+      "title": "ExMesh: EXplicit Mesh Reconstruction with Topology Adaptation",
+      "original_url": "https://cvpr.thecvf.com/virtual/2026/poster/39611",
+      "url": "https://cvpr.thecvf.com/media/PosterPDFs/CVPR%202026/39611.png?t=1779029951.1762316",
+      "label": "官方会场海报",
+      "evidence_url": "https://cvpr.thecvf.com/virtual/2026/poster/39611",
+      "verified_at": "2026-12-01"
+    }
   },
   "8448b1620bcc39d88e2c9d34": {
     "arxiv_url": "https://arxiv.org/abs/2601.13719v2",
@@ -7212,7 +7260,15 @@
   "84bb07b77bcea085643a393e": {
     "arxiv_url": "https://arxiv.org/abs/2605.14110v1",
     "arxiv_title": "SToRe3D: Sparse Token Relevance in ViTs for Efficient Multi-View 3D Object Detection",
-    "arxiv_author_roster_hash": "68c90dcfe9400ab8bec926393db3254e9113a6527f1fba0422ba28d0dae62c86"
+    "arxiv_author_roster_hash": "68c90dcfe9400ab8bec926393db3254e9113a6527f1fba0422ba28d0dae62c86",
+    "related_source": {
+      "title": "SToRe3D: Sparse Token Relevance in ViTs for Efficient Multi-View 3D Object Detection",
+      "original_url": "https://cvpr.thecvf.com/virtual/2026/poster/39727",
+      "url": "https://cvpr.thecvf.com/media/PosterPDFs/CVPR%202026/39727.png?t=1780369935.3324091",
+      "label": "官方会场海报",
+      "evidence_url": "https://cvpr.thecvf.com/virtual/2026/poster/39727",
+      "verified_at": "2026-12-01"
+    }
   },
   "84bba9676f65bb2c44f6371b": {
     "arxiv_url": "https://arxiv.org/abs/2604.00455v1",
@@ -7447,7 +7503,15 @@
   "89c0b80b9cc0e28a70a3e673": {
     "arxiv_url": "https://arxiv.org/abs/2512.24461v1",
     "arxiv_title": "Align While Search: Belief-Guided Exploratory Inference for World-Grounded Embodied Agents",
-    "arxiv_author_roster_hash": "33339f177fac2583fbe779aa3df3bc2660c5373e519b1ea64628061ae5efe5c9"
+    "arxiv_author_roster_hash": "33339f177fac2583fbe779aa3df3bc2660c5373e519b1ea64628061ae5efe5c9",
+    "related_source": {
+      "title": "Align While Search: Belief-Guided Exploratory Inference for World-Grounded Embodied Agents",
+      "original_url": "https://cvpr.thecvf.com/virtual/2026/poster/39011",
+      "url": "https://cvpr.thecvf.com/media/PosterPDFs/CVPR%202026/39011.png?t=1780591220.788713",
+      "label": "官方会场海报",
+      "evidence_url": "https://cvpr.thecvf.com/virtual/2026/poster/39011",
+      "verified_at": "2026-12-01"
+    }
   },
   "89fe6af5402415b023280060": {
     "arxiv_url": "https://arxiv.org/abs/2512.07834v2",
@@ -7742,7 +7806,15 @@
   "8f3fc7a7a31f94d361894cf7": {
     "arxiv_url": "https://arxiv.org/abs/2512.21778v2",
     "arxiv_title": "Scene-VLM: Multimodal Video Scene Segmentation via Vision-Language Models",
-    "arxiv_author_roster_hash": "ccdedc7ddf32ee028a349e7119e164cf8c126f09033a737efc4267d3bd536c44"
+    "arxiv_author_roster_hash": "ccdedc7ddf32ee028a349e7119e164cf8c126f09033a737efc4267d3bd536c44",
+    "related_source": {
+      "title": "Scene-VLM: Multimodal Video Scene Segmentation via Vision-Language Models",
+      "original_url": "https://cvpr.thecvf.com/virtual/2026/poster/36843",
+      "url": "https://cvpr.thecvf.com/media/PosterPDFs/CVPR%202026/36843.png?t=1779223542.8699553",
+      "label": "官方会场海报",
+      "evidence_url": "https://cvpr.thecvf.com/virtual/2026/poster/36843",
+      "verified_at": "2026-12-01"
+    }
   },
   "8f625baa46e38e39e7f7b95d": {
     "arxiv_url": "https://arxiv.org/abs/2603.27383v2",
@@ -8182,7 +8254,15 @@
   "9840e0c350f3499e65f56e46": {
     "arxiv_url": "https://arxiv.org/abs/2511.07923v3",
     "arxiv_title": "Exploring the Underwater World Segmentation without Extra Training",
-    "arxiv_author_roster_hash": "3e8d0d4c3e3229edfc31ea0644f33b23868e1a0390e1a340f64484371d5b5a26"
+    "arxiv_author_roster_hash": "3e8d0d4c3e3229edfc31ea0644f33b23868e1a0390e1a340f64484371d5b5a26",
+    "related_source": {
+      "title": "Exploring the Underwater World Segmentation without Extra Training",
+      "original_url": "https://cvpr.thecvf.com/virtual/2026/poster/36971",
+      "url": "https://cvpr.thecvf.com/media/PosterPDFs/CVPR%202026/36971.png?t=1779104501.1538074",
+      "label": "官方会场海报",
+      "evidence_url": "https://cvpr.thecvf.com/virtual/2026/poster/36971",
+      "verified_at": "2026-12-01"
+    }
   },
   "9849caec94f54de28d458137": {
     "arxiv_url": "https://arxiv.org/abs/2605.09802v1",
@@ -9069,7 +9149,15 @@
   "a8fc824265d162420feb1e55": {
     "arxiv_url": "https://arxiv.org/abs/2602.18867v3",
     "arxiv_title": "Similarity-as-Evidence: Calibrating Overconfident VLMs for Interpretable and Label-Efficient Medical Active Learning",
-    "arxiv_author_roster_hash": "f21633b8fd8f3552a1da140ede63d6f86ebf4c3657f244e7d37fb5997b609f56"
+    "arxiv_author_roster_hash": "f21633b8fd8f3552a1da140ede63d6f86ebf4c3657f244e7d37fb5997b609f56",
+    "related_source": {
+      "title": "Similarity-as-Evidence: Calibrating Overconfident VLMs for Interpretable and Label-Efficient Medical Active Learning",
+      "original_url": "https://cvpr.thecvf.com/virtual/2026/poster/39472",
+      "url": "https://cvpr.thecvf.com/media/PosterPDFs/CVPR%202026/39472.png?t=1779088523.71763",
+      "label": "官方会场海报",
+      "evidence_url": "https://cvpr.thecvf.com/virtual/2026/poster/39472",
+      "verified_at": "2026-12-01"
+    }
   },
   "a90a4b55e042cf8c9eeb46a7": {
     "arxiv_url": "https://arxiv.org/abs/2512.14423v2",
@@ -11741,7 +11829,15 @@
     "arxiv_author_name_variants": {
       "Karren D. Yang": "Karren Dai Yang"
     },
-    "arxiv_page_sha256": "80669c2a1faf1e192210f6bbd4d8943c2ae1ddc9b8266ef564808c13af629579"
+    "arxiv_page_sha256": "80669c2a1faf1e192210f6bbd4d8943c2ae1ddc9b8266ef564808c13af629579",
+    "related_source": {
+      "title": "AMusE: Audio-Visual Benchmark and Alignment Framework for Agentic Multi-Speaker Understanding",
+      "original_url": "https://cvpr.thecvf.com/virtual/2026/poster/37018",
+      "url": "https://cvpr.thecvf.com/media/PosterPDFs/CVPR%202026/37018.png?t=1779209815.6295469",
+      "label": "官方会场海报",
+      "evidence_url": "https://cvpr.thecvf.com/virtual/2026/poster/37018",
+      "verified_at": "2026-12-01"
+    }
   },
   "d89d72204497436e7834e028": {
     "arxiv_url": "https://arxiv.org/abs/2605.13855v1",
@@ -12177,6 +12273,16 @@
     "arxiv_url": "https://arxiv.org/abs/2503.01347v4",
     "arxiv_title": "From Spots to Pixels: Dense Spatial Gene Expression Prediction from Histology Images",
     "arxiv_author_roster_hash": "602edb64e6d6b40cd53541c5c0ad2539c32416cf1cdce5d83e0e55c3935ad428"
+  },
+  "e1b16a705d0fff124fce4e86": {
+    "related_source": {
+      "title": "Factorize, Reconstruct, Enhance: A Unified Framework for Multimodal Sentiment Analysis",
+      "original_url": "https://cvpr.thecvf.com/virtual/2026/poster/39669",
+      "url": "https://cvpr.thecvf.com/media/PosterPDFs/CVPR%202026/39669.png?t=1779656372.4475346",
+      "label": "官方会场海报",
+      "evidence_url": "https://cvpr.thecvf.com/virtual/2026/poster/39669",
+      "verified_at": "2026-12-01"
+    }
   },
   "e1c7c2b0ba804bf0304d90a8": {
     "arxiv_url": "https://arxiv.org/abs/2603.04337v2",
@@ -12691,7 +12797,15 @@
   "e9c559acdbd70833bfeb6283": {
     "arxiv_url": "https://arxiv.org/abs/2603.09173v1",
     "arxiv_title": "Point Cloud as a Foreign Language for Multi-modal Large Language Model",
-    "arxiv_author_roster_hash": "e5fce3acfaf769bb8aa6d98d9c07045413bddc59a155d37a847135ae4963b07a"
+    "arxiv_author_roster_hash": "e5fce3acfaf769bb8aa6d98d9c07045413bddc59a155d37a847135ae4963b07a",
+    "related_source": {
+      "title": "Point Cloud as a Foreign Language for Multi-modal Large Language Model",
+      "original_url": "https://cvpr.thecvf.com/virtual/2026/poster/39009",
+      "url": "https://snehaputul.github.io/sage_3D/",
+      "label": "官方日程所列项目页",
+      "evidence_url": "https://cvpr.thecvf.com/virtual/2026/poster/39009",
+      "verified_at": "2026-12-01"
+    }
   },
   "e9d038c688a3b68c7c6fbe7d": {
     "arxiv_url": "https://arxiv.org/abs/2512.13276v1",
@@ -13266,7 +13380,15 @@
   "f4682793b5bac28fca15f997": {
     "arxiv_url": "https://arxiv.org/abs/2511.11005v3",
     "arxiv_title": "Draft and Refine with Visual Experts",
-    "arxiv_author_roster_hash": "d5493dcd0a8542b1058179622c06558a032d3cf2cd8e92af99034d82b39f7604"
+    "arxiv_author_roster_hash": "d5493dcd0a8542b1058179622c06558a032d3cf2cd8e92af99034d82b39f7604",
+    "related_source": {
+      "title": "Draft and Refine with Visual Experts",
+      "original_url": "https://cvpr.thecvf.com/virtual/2026/poster/39981",
+      "url": "https://cvpr.thecvf.com/media/PosterPDFs/CVPR%202026/39981.png?t=1778274942.8302598",
+      "label": "官方会场海报",
+      "evidence_url": "https://cvpr.thecvf.com/virtual/2026/poster/39981",
+      "verified_at": "2026-12-01"
+    }
   },
   "f46fc7fef0b321a56d0328b9": {
     "arxiv_url": "https://arxiv.org/abs/2603.06917v2",
@@ -13731,7 +13853,15 @@
   "fd0234b0c1e72e11a7ff8d09": {
     "arxiv_url": "https://arxiv.org/abs/2603.02438v1",
     "arxiv_title": "ORCA: Orchestrated Reasoning with Collaborative Agents for Document Visual Question Answering",
-    "arxiv_author_roster_hash": "d98179129bdaf1692f67dcd8baa57a9a9ee0d101cf143530aa4bd9a09bb9c0a2"
+    "arxiv_author_roster_hash": "d98179129bdaf1692f67dcd8baa57a9a9ee0d101cf143530aa4bd9a09bb9c0a2",
+    "related_source": {
+      "title": "ORCA: Orchestrated Reasoning with Collaborative Agents for Document Visual Question Answering",
+      "original_url": "https://cvpr.thecvf.com/virtual/2026/poster/37084",
+      "url": "https://github.com/AymenLass/ORCA",
+      "label": "官方日程所列项目页",
+      "evidence_url": "https://cvpr.thecvf.com/virtual/2026/poster/37084",
+      "verified_at": "2026-12-01"
+    }
   },
   "fd03309da0100f2e4fba1010": {
     "arxiv_url": "https://arxiv.org/abs/2511.22533v2",
