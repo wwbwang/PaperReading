@@ -15,5 +15,16 @@
       "note_id": "vswjaXz49H",
       "original_url": "https://openreview.net/forum?id=fCPAMpPhLn&noteId=vswjaXz49H"
     }
-  ]
+  ],
+  "latest_snapshot_check": {
+    "checked_at": "2026-12-01",
+    "mirror_commit": "db7914cb44218aa1a4ce7921ef3212e98a51e99f",
+    "archive_sha256_verified": true,
+    "archive_forums_scanned": 42790,
+    "affected_forums_checked": 75,
+    "score_rows_without_corresponding_text": 74,
+    "score_rows_with_ambiguous_reviewer_alias": 2,
+    "ambiguous_forum_id": "p0QruD1HwN",
+    "archive_notes_added": 0
+  }
 }
