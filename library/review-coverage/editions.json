@@ -1,12 +1,12 @@
 {
-  "checked_at": "2026-11-29",
+  "checked_at": "2026-12-01",
   "measure": "按届次及论文 ID 计数。会议审稿覆盖数使用可追溯的公开评审段落。受邀期刊展示、MLRC 复现展示与仅日程收录的演示另计。",
   "totals": {
     "papers": 155487,
     "with_text": 96232,
     "checked_empty": 2481,
     "without_verified_result": 56348,
-    "review_notes": 338290,
+    "review_notes": 338291,
     "journal_presentations": 408,
     "demo_presentations": 2,
     "reproduction_presentations": 16
@@ -47,7 +47,7 @@
       "with_text": 71794,
       "checked_empty": 2481,
       "without_verified_result": 0,
-      "review_notes": 248996
+      "review_notes": 248997
     },
     "accepted_and_opt_in": {
       "papers": 25856,
@@ -611,7 +611,7 @@
       "with_text": 40800,
       "checked_empty": 1989,
       "without_verified_result": 0,
-      "review_notes": 126389
+      "review_notes": 126390
     },
     {
       "venue": "icml",

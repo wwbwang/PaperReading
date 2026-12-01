@@ -1,0 +1,19 @@
+{
+  "venue": "iclr",
+  "year": 2027,
+  "checked_at": "2026-12-01",
+  "scope": "Papers whose snapshot score count differs from local public notes, verified by forum ID and reviewer alias",
+  "checked_forums": 31,
+  "score_rows_without_text_before_import": 30,
+  "score_rows_without_text_after_import": 29,
+  "review_notes_added": [
+    {
+      "archive_url": "https://huggingface.co/datasets/IlyaGusev/twicetold/blob/ea182f9e6518266b665ee16f9a9da2ba1d8ab41d/raw/iclr2027_raw.jsonl",
+      "archive_sha256": "213b544909a2d697da6f9c3b21307c49c25501bcc9682839e9f304807471b424",
+      "archive_date": "2026-11-15",
+      "forum_id": "fCPAMpPhLn",
+      "note_id": "vswjaXz49H",
+      "original_url": "https://openreview.net/forum?id=fCPAMpPhLn&noteId=vswjaXz49H"
+    }
+  ]
+}
