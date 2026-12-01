@@ -739,7 +739,7 @@ class LibraryTests(unittest.TestCase):
             (["Published"], {**partial, "accepted": 1}, "1 · <span>总投稿待核实</span>", "录取 1（已核实）"),
             (["Published"], {**partial, "submitted": 100}, "12 / <span>总投稿</span> 100", "录取率 12.00%"),
             (["Published"], {**partial, "submitted": 100, "submitted_label": "送审"},
-             "12 / <span>送审</span> 100", "录取 12 / 送审 100"),
+             "12 / <span>送审</span> 100", "送审录取率 12.00%"),
         ]
         for statuses, statistic, counts, scope in cases:
             with self.subTest(counts=counts):

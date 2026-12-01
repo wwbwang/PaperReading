@@ -127,8 +127,9 @@ def conference_count_display(entry, source, *, public_submissions=None):
         return f"<span>{label}</span> {accepted} · <span>收录</span> {collected:,}", info
 
     total = f"{submitted:,}" if submitted is not None else "—"
-    rate = f"；录取率 {100 * admitted / submitted:.2f}%" if admitted is not None and submitted is not None else ""
     submitted_label = verified.get("submitted_label", "总投稿")
+    rate_label = "送审录取率" if submitted_label == "送审" else "录取率"
+    rate = f"；{rate_label} {100 * admitted / submitted:.2f}%" if admitted is not None and submitted is not None else ""
     participant_source = "；投稿据参会机构" if verified.get("participant_reported_submissions") else ""
     return (f"<span>录取</span> {accepted} / <span>{html.escape(submitted_label)}</span> {total}",
             f"录取 {accepted} / {submitted_label} {total}{participant_source}{scope_detail}{rate}")
