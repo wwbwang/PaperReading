@@ -1,9 +1,11 @@
 import hashlib
 import json
+import socket
 import tempfile
 import unittest
 from pathlib import Path
-from unittest.mock import patch
+from unittest.mock import Mock, patch
+from urllib.error import HTTPError, URLError
 
 from scripts import sync_library as sync
 from scripts.paper_venues import VENUES, YEARS, not_held, valid_dataset
@@ -16,6 +18,36 @@ from scripts.build_library import conference_count_display, decision_counts, sna
 
 
 class LibraryTests(unittest.TestCase):
+    def test_publishing_catalog_reconciles_coverage_after_a_journal_changes_year(self):
+        policies = (sync.DATA / "review-coverage/policy-sources.json").read_text()
+        paper = {"id": "paper", "status": "Published"}
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            data = root / "library"
+            coverage = data / "review-coverage"
+            coverage.mkdir(parents=True)
+            (coverage / "policy-sources.json").write_text(policies)
+
+            def write_year(year, rows):
+                folder = data / "pr" / str(year)
+                sync.write_json(folder / "manifest.json", {
+                    "venue": "pr", "year": year, "status": "available",
+                    "homepage": "https://example.org", "paper_count": len(rows),
+                })
+                (folder / "papers.jsonl").write_text("".join(json.dumps(row) + "\n" for row in rows))
+
+            with patch.object(sync, "ROOT", root), patch.object(sync, "DATA", data):
+                write_year(2026, [paper])
+                write_year(2027, [])
+                sync.publish_catalog()
+                write_year(2026, [])
+                write_year(2027, [paper])
+                sync.publish_catalog()
+            report = json.loads((coverage / "editions.json").read_text())
+            counts = {entry["year"]: entry["papers"] for entry in report["editions"]}
+            self.assertEqual(counts, {2026: 0, 2027: 1})
+            self.assertEqual(report["totals"]["papers"], 1)
+
     def test_bmvc_proceedings_reads_authors_after_the_title_link(self):
         index = b'''<tr><td><strong>12</strong><br />
             Example title<br /></td><td><strong><a href="/proceedings/12/">Example title</a></strong><br />
@@ -572,6 +604,7 @@ class LibraryTests(unittest.TestCase):
                     patch.object(sync, "cvf", return_value=[proceedings]), \
                     patch.object(sync, "merge_cvf_findings", side_effect=TimeoutError("Findings unavailable")), \
                     patch.object(sync, "journal", return_value=([article], {})), \
+                    patch.object(sync, "build_report", return_value={}), \
                     patch.object(sync, "conference_crossref") as fallback:
                 sync.main()
                 index.assert_called_once_with(sync.MIRROR_INDEX_URL)
@@ -588,6 +621,7 @@ class LibraryTests(unittest.TestCase):
             root = Path(folder)
             args = ["sync_library.py", "--venues", "tip", "--years", "2027", "--refresh-sources"]
             with patch.multiple(sync, ROOT=root, DATA=root / "library"), patch.object(sync.sys, "argv", args), \
+                    patch.object(sync, "build_report", return_value={}), \
                     patch.object(Cache, "json") as index, patch.object(sync, "journal", return_value=([], {})) as journal:
                 sync.main()
             index.assert_not_called()
@@ -898,6 +932,43 @@ class LibraryTests(unittest.TestCase):
                 self.assertNotEqual(latest.get(url), previous)
             self.assertEqual(source_bytes(folder, receipt), previous)
             self.assertEqual(source_bytes(folder, latest.sources[0]), b'{"message":"new"}')
+
+    def test_metadata_dns_failure_retries_through_configured_proxy(self):
+        from io import BytesIO
+
+        url = "https://api.openalex.org/works"
+        direct = Mock()
+        direct.open.side_effect = URLError(socket.gaierror(socket.EAI_AGAIN, "DNS unavailable"))
+        proxy = Mock()
+        proxy.open.return_value = BytesIO(b'{"results":[]}')
+        with tempfile.TemporaryDirectory() as directory, \
+                patch.object(sync, "build_opener", side_effect=[direct, proxy]) as build, \
+                patch.object(sync, "getproxies", return_value={"https": "http://proxy.local:8080"}), \
+                patch.object(sync, "proxy_bypass", return_value=False) as bypass:
+            folder = Path(directory)
+            self.assertEqual(Cache(folder).json(url), {"results": []})
+            self.assertEqual(Cache(folder).json(url), {"results": []})
+            direct.open.assert_called_once()
+            proxy.open.assert_called_once()
+            bypass.assert_called_once_with("api.openalex.org")
+            self.assertEqual(build.call_count, 2)
+            self.assertEqual(build.call_args_list[0].args[0].proxies, {})
+            build.assert_called_with()
+
+    def test_metadata_http_denials_and_rate_limits_never_switch_proxy(self):
+        url = "https://api.openalex.org/works"
+        for code, attempts in ((403, 1), (429, 3)):
+            with self.subTest(code=code), tempfile.TemporaryDirectory() as directory, \
+                    patch.object(sync, "build_opener") as build, patch.object(sync, "getproxies") as proxies, \
+                    patch.object(sync.time, "sleep") as sleep:
+                build.return_value.open.side_effect = HTTPError(url, code, "Unavailable", {"Retry-After": "12"}, None)
+                with self.assertRaises(HTTPError):
+                    Cache(Path(directory)).get(url)
+                self.assertEqual(build.return_value.open.call_count, attempts)
+                self.assertEqual(sleep.call_count, attempts - 1)
+                if code == 429:
+                    sleep.assert_called_with(12)
+                proxies.assert_not_called()
 
     def test_journal_rejects_incomplete_crossref_result(self):
         class Cache:

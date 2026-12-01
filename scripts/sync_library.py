@@ -8,6 +8,7 @@ import hashlib
 import html
 import json
 import re
+import socket
 import sys
 import time
 import threading
@@ -17,9 +18,9 @@ from datetime import datetime, timezone
 from collections import Counter, defaultdict
 from difflib import SequenceMatcher
 from pathlib import Path
-from urllib.error import HTTPError
-from urllib.parse import quote, urlencode, urljoin
-from urllib.request import ProxyHandler, Request, build_opener
+from urllib.error import HTTPError, URLError
+from urllib.parse import quote, urlencode, urljoin, urlsplit
+from urllib.request import ProxyHandler, Request, build_opener, getproxies, proxy_bypass
 from xml.etree import ElementTree
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -33,6 +34,7 @@ from scripts.paper_links import openreview_id, publication_exclusions, valid_for
 from scripts.paper_venues import ISSNS, VENUES, YEARS, not_held
 from scripts.paper_keywords import apply_manuscript_keywords, keyword_search_text, public_author_names
 from scripts.raw_sources import preserve_previous_source, source_bytes
+from scripts.review_coverage import build_report
 from scripts.sync_iclr import numeric
 
 DATA = ROOT / "library"
@@ -128,6 +130,8 @@ class Cache:
             if hashlib.sha256(content).hexdigest() != record["sha256"]:
                 raise ValueError("Raw cache checksum mismatch")
         else:
+            opener = build_opener(ProxyHandler({}))
+            using_proxy = False
             for attempt in range(3):
                 try:
                     if url.startswith("https://api.crossref.org/"):
@@ -135,7 +139,6 @@ class Cache:
                         with _crossref_lock:
                             time.sleep(max(0, _crossref_next - time.monotonic()))
                             _crossref_next = time.monotonic() + 1.5
-                    opener = build_opener(ProxyHandler({}))
                     with opener.open(Request(url, headers={"User-Agent": "PaperReading/1.0 (public research metadata)"}), timeout=40) as response:
                         content = response.read()
                     break
@@ -144,6 +147,12 @@ class Cache:
                         raise
                     if attempt == 2:
                         raise
+                    if not using_proxy and isinstance(error, URLError) and isinstance(error.reason, socket.gaierror):
+                        destination = urlsplit(url)
+                        if getproxies().get(destination.scheme) and not proxy_bypass(destination.netloc):
+                            opener = build_opener()
+                            using_proxy = True
+                            continue
                     delay = error.headers.get("Retry-After", "") if isinstance(error, HTTPError) else ""
                     time.sleep(min(45, int(delay) if delay.isdigit() else 10 * (attempt + 1) if isinstance(error, HTTPError) and error.code == 429 else 2 ** attempt))
             record = {"url": url, "retrieved_at": now(), "sha256": hashlib.sha256(content).hexdigest(), "bytes": len(content)}
@@ -1558,6 +1567,11 @@ def write_catalog():
     write_json(DATA / "catalog.json", {"generated_at": now(), "venues": len(VENUES), "datasets": catalog})
 
 
+def publish_catalog():
+    write_catalog()
+    write_json(DATA / "review-coverage/editions.json", build_report(ROOT))
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--venues", nargs="+", choices=list(VENUES), default=list(VENUES))
@@ -1569,7 +1583,7 @@ def main():
     parser.add_argument("--refresh-sources", action="store_true", help="Request fresh public source responses, including the mirror index")
     args = parser.parse_args()
     if args.catalog_only:
-        write_catalog()
+        publish_catalog()
         return
     if args.apply_local:
         for venue in args.venues:
@@ -1578,7 +1592,7 @@ def main():
                 if manifest.is_file() and (json.loads(manifest.read_text()).get("status") == "available" or
                         (DATA / "presentations" / f"{venue}-{year}-papers.jsonl").is_file()):
                     sync_one(venue, year, {})
-        write_catalog()
+        publish_catalog()
         return
     if args.keywords_only:
         targets = [(venue, year) for venue in sorted(set(args.venues) & {"ijcai", "ijcv", "eccv"})
@@ -1587,7 +1601,7 @@ def main():
             parser.error("--keywords-only currently supports IJCAI, IJCV and ECCV 2026")
         with concurrent.futures.ThreadPoolExecutor(max_workers=2) as pool:
             list(pool.map(lambda target: backfill_keywords(*target, args.refresh_sources), targets))
-        write_catalog()
+        publish_catalog()
         return
     targets = [(v, y) for v in args.venues for y in args.years]
     tree = {}
@@ -1603,7 +1617,7 @@ def main():
             print(f"Paper Copilot index unavailable: {tree['error']}", file=sys.stderr, flush=True)
     with concurrent.futures.ThreadPoolExecutor(max_workers=4) as pool:
         list(pool.map(lambda item: sync_one(*item, tree, refresh=args.refresh or args.refresh_sources, refresh_sources=args.refresh_sources), targets))
-    write_catalog()
+    publish_catalog()
 
 
 if __name__ == "__main__":
