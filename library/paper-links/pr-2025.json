@@ -777,5 +777,15 @@
       "evidence_url": "https://github.com/Supereeeee/DFDAN/blob/cb0b40d3e95b25c0b98103a23bc24ff0e9ab665e/README.md",
       "verified_at": "2026-11-29"
     }
+  },
+  "062e2d61c3e91d4954e9ee30": {
+    "related_source": {
+      "title": "Image dehazing via self-supervised depth guidance",
+      "original_url": "https://doi.org/10.1016/j.patcog.2024.111051",
+      "url": "https://github.com/DongLiangSXU/Depth-Guidance-dehazing",
+      "label": "作者代码",
+      "evidence_url": "https://cicip.sxu.edu.cn/docs/2025-03/f566d0844aed4b3393e06a3ca667fd32.pdf",
+      "verified_at": "2026-12-01"
+    }
   }
 }
