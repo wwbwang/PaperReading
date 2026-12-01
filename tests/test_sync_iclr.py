@@ -142,10 +142,15 @@ class ScoresTest(unittest.TestCase):
             with patch.object(build_iclr_web, "ROOT", root):
                 self.assertEqual(build_iclr_web.snapshot(2027)["iclr"]["authorPaperCount"], 0)
                 official = {"id": paper["id"], "readers": ["everyone"], "content": {
-                    "title": {"value": paper["title"]}, "authors": {"value": ["Alice Li"], "readers": ["everyone"]}}}
-                sync.export([official], {**PROVENANCE, "source": "openreview", "official_coverage_verified": True},
-                            output, "main")
-                self.assertEqual(build_iclr_web.snapshot(2027)["iclr"]["authorPaperCount"], 1)
+                    "title": {"value": paper["title"]}, "authors": {"value": ["Alice Li"], "readers": ["everyone"]},
+                    "venue": {"value": "ICLR 2027 Poster"}, "venueid": {"value": "ICLR.cc/2027/Conference"}}}
+                manifest = sync.export([official], {**PROVENANCE, "source": "openreview", "official_coverage_verified": True},
+                                       output, "main")
+                data = build_iclr_web.snapshot(2027)
+                self.assertEqual(data["iclr"]["authorPaperCount"], 1)
+                self.assertEqual(data["queries"]["papers"]["rows"][0]["status"], "Poster")
+                self.assertNotIn("Mirror reviewer aliases", " ".join(manifest["limitations"]))
+                self.assertIn("核对公开接口", data["queries"]["papers"]["source"]["evidenceFlow"][1]["detail"])
 
     def test_zero_and_missing_remain_distinct_and_aligned(self):
         paper, reviews = sync.normalize_mirror(record(), PROVENANCE)

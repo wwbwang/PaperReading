@@ -313,11 +313,12 @@ def export(records, provenance, output, track, year=2027):
                 "statuses": dict(Counter(p["status"] for p in papers)),
                 "tracks": dict(Counter(p["track"] for p in papers)),
                 "limitations": [
-                    "Coverage of a mirror is not proof of the official public submission total.",
+                    "The snapshot covers public submissions; the conference-wide submission total needs a separate official source.",
                     "PDF URLs are constructed from forum IDs; PDF accessibility was not batch-verified.",
-                    "Mirror reviewer aliases have no review note IDs or review modification times.",
+                    *(["Mirror reviewer aliases have no review note IDs or review modification times."]
+                      if provenance["source"] == "papercopilot" else []),
                     "Scores are snapshot values, not a reconstructed review history.",
-                    ("ICLR 2027 is in its review/discussion period in this snapshot; scores can change and Active is not an acceptance decision."
+                    ("Active indicates a record without a final decision in this snapshot."
                      if year == 2027 else "ICLR 2026 reset reviews to the pre-rebuttal state after its security incident."),
                 ]}
     for name in ["papers.jsonl", "papers.csv", "reviews.csv"]:

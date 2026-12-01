@@ -139,7 +139,7 @@ export function DashboardContent() {
   const iclr = venue === "iclr";
   const exact = metadata.exactScores ?? metadata.year === 2027;
   const hasRatings = useMemo(() => allRows.some(row => row.rating_count > 0), [allRows]);
-  const blind = iclr && metadata.year === 2027;
+  const iclr2027 = iclr && metadata.year === 2027;
   const missingSubmissionCount = metadata.officialSubmissionCount === null && metadata.reportedSubmissionCount == null;
   const coverageNote = metadata.kind !== "journal" && missingSubmissionCount && allRows.length
     ? ` · ${metadata.source.includes("镜像") ? "镜像" : "本地"}收录 ${number(allRows.length)} 篇，官方总投稿仍待核实`
@@ -399,7 +399,7 @@ export function DashboardContent() {
       </select></label>
       <label className="iclr-author-filter"><span>作者搜索</span><input type="search" name="authors" maxLength={500} value={authorInput}
         onChange={event => recordFilters({ authorInput: event.target.value }, "authorInput")} onBlur={finishTyping} disabled={!metadata.authorPaperCount} aria-describedby="author-search-availability"
-        placeholder={metadata.authorPaperCount ? "作者姓名，支持部分匹配…" : blind ? "作者尚未公开（双盲审稿中）" : "当前快照未提供公开作者"} /></label>
+        placeholder={metadata.authorPaperCount ? "作者姓名，支持部分匹配…" : "当前快照未提供公开作者"} /></label>
       <label><span>投稿状态</span><select name="paper-status" value={status} onChange={event => recordFilters({ status: event.target.value })}>
         <option value="all">全部状态</option>{statuses.map(value => <option key={value} value={value}>{STATUS_LABELS[value] || value}</option>)}
       </select></label>
@@ -414,8 +414,8 @@ export function DashboardContent() {
       : `当前快照中有 ${number(metadata.keywordPaperCount)} / ${number(allRows.length)} 篇提供 Keywords。`}</p>}
     <p id="author-search-availability" className="iclr-author-note iclr-muted">{metadata.authorPaperCount
       ? `${number(metadata.authorPaperCount)} / ${number(allRows.length)} 篇有作者信息；支持姓名部分匹配，多个词需匹配同一位作者。`
-      : blind
-        ? <>本届快照尚无会议公开作者名单，作者搜索暂不可用。<a href="https://blog.iclr.cc/2026/09/02/submission-policies-for-iclr-2027/" target="_blank" rel="noopener noreferrer">官方政策</a>说明作者身份在双盲审稿结束后公开；名单公开并更新数据后自动启用。</>
+      : iclr2027
+        ? <>当前快照尚无会议正式作者名单。同步正式署名后即可搜索。 <a href="https://iclr.cc/Conferences/2027/AuthorGuidelines#reviewing-process" target="_blank" rel="noopener noreferrer">官方作者指南 ↗</a></>
         : "当前年份的快照未提供会议公开作者信息，暂不可按作者搜索。"}</p>
     </details>
     <div ref={topicControls} className="iclr-topic-filters" role="group" aria-label="主题筛选">

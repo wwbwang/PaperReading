@@ -145,7 +145,8 @@ def snapshot(year=2027, assets=None):
         ],
         "evidenceFlow": [
             {"title": "原始来源", "detail": source_label + "；" + source_url},
-            {"title": "本地核对", "detail": "scripts/validate_iclr.py 核对原始镜像与论文导出；官方接口受限，镜像覆盖尚未经官方全量核对。"},
+            {"title": "本地核对", "detail": "核对原始镜像、论文导出和逐条评分。官方总投稿数按组委会统计另行核实。"
+             if mirror else "核对公开接口的分页数量和论文 ID，再校验本地论文与评分导出。官方总投稿数按组委会统计另行核实。"},
             {"title": "网站变换", "detail": "scripts/build_iclr_web.py 按指定年份加载主会记录，使用原始总评分计算精确均分。模糊查询默认覆盖标题、关键词和摘要，多词须全部命中；使用 Unicode 归一化并忽略大小写和分隔符。作者仅使用会议公开名单，忽略 Anonymous 等占位值；不从预印本或标题推断作者。作者查询的所有词需命中同一作者；浏览器交集筛选后重新计数。"},
         ],
     }

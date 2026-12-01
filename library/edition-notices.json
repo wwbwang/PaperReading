@@ -49,7 +49,7 @@
   },
   "iclr/2027": {
     "label": "ICLR 官方日程与投稿政策",
-    "description": "首页的 42,790 篇是 11 月 15 日的镜像收录数，与当天 OpenReview 公开名单一致。当前论文库采用 12 月 1 日的 42,789 篇快照，比此前少一条审稿中记录。变动原因和官方总投稿数待核实。录取待定，官方计划于 2026 年 12 月 16 日公布最终决定。作者搜索会在本站同步会议正式公开的署名后启用。",
+    "description": "首页若显示 42,790 篇镜像收录，指 11 月 15 日与 OpenReview 公开名单核对的历史数量。官方日程列出 2026 年 12 月 16 日为决定通知日。录取状态和署名以本页快照中的正式记录为准。",
     "public_submissions": {"count": 42790, "checked_at": "2026-11-15", "label": "镜像收录"},
     "url": "https://iclr.cc/Conferences/2027/CallForPapers",
     "show_when_available": true
