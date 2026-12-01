@@ -502,6 +502,8 @@ PDF 开头不足以解析前两页时，可加 `--complete` 抓取并验证大�
 
 “已核实”要求本地会议或出版方公开署名与作者、团队或合作者公开目录及项目中的完整题名同时匹配。仅姓名匹配的记录显示为“同名待核实”，默认不展示。已确认属于其他同名作者的记录从对应关注作者的候选中移除，核验依据按届次和论文 ID 保存。年份、署名及投稿状态均沿用本地正式来源，跟踪覆盖已收录并提供公开署名的记录。同一作品的多个年份或来源保留为独立记录。
 
+12 月 1 日以完整题名和 DOI 检查出版方登记，并将作者 ORCID 与作者本人或机构公开档案中的单位或同 DOI 成果交叉核对。共确认 20 条作者关联，移除 78 条已确认属于同名作者的候选。逐篇依据写入对应作者档案，含所用出版快照的 SHA-256。少数缺 ORCID 的论文按正式署名和作者成果目录或正式论文的单位核对。[港科广朱磊主页](https://sites.google.com/site/indexlzhu/home) · [张宇伦的 ETH 机构档案](https://www.research-collection.ethz.ch/entities/person/efec3814-ec64-4e5f-bc06-56bb5d79b7d8) · [张磊的港理工机构档案](https://research.polyu.edu.hk/en/persons/lei-zhang-2/)
+
 王鑫涛的论文依据其个人主页与合作者项目中的作者主页链接、单位或合作名单，核对正式会议的完整题名和公开署名。已确认属于复旦同名作者的记录及来源也保存在 `library/authors/xintao-wang.json`。自动刷新会保留带逐篇核验链接的记录。[王鑫涛个人主页](https://xinntao.github.io/) · [ShotStream 作者项目](https://luo0207.github.io/ShotStream/) · [同名作者核对示例](https://empgseed-seed.github.io/)
 
 ```bash

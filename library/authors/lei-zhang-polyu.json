@@ -436,5 +436,277 @@
       "venue": "IEEE Transactions on Neural Networks and Learning Systems 2025",
       "url": "https://doi.org/10.1109/TNNLS.2025.3557055"
     }
+  ],
+  "excluded_records": [
+    {
+      "key": "acmmm/2025/8b3ed0d668a8ab77556849c9",
+      "title": "RTR-GS: 3D Gaussian Splatting for Inverse Rendering with Radiance Transfer and Reflection",
+      "verified_at": "2026-12-01",
+      "verification_urls": [
+        "https://doi.org/10.1145/3746027.3755197",
+        "https://orcid.org/0000-0002-2286-0314"
+      ],
+      "publisher_source_sha256": "afa5b7e8331b3b05032852abb170bc29ada62411e525559e109a774c8f59af65"
+    },
+    {
+      "key": "acmmm/2025/be042db940d8244a58f5c4be",
+      "title": "Talking Head Generation via Viewpoint and Lighting Simulation Based on Global Representation",
+      "verified_at": "2026-12-01",
+      "verification_urls": [
+        "https://doi.org/10.1145/3746027.3755503",
+        "https://orcid.org/0000-0002-2286-0314"
+      ],
+      "publisher_source_sha256": "36e2756246e3c8938fba830ce8e52567e901551b1b6e96f90e7167d1adde9760"
+    },
+    {
+      "key": "acmmm/2025/d99795bd609cd87cf4ede13e",
+      "title": "Open-Set Image Tagging with Multi-Grained Text Supervision",
+      "verified_at": "2026-12-01",
+      "verification_urls": [
+        "https://doi.org/10.1145/3746027.3755316",
+        "https://orcid.org/0000-0001-6926-0538"
+      ],
+      "publisher_source_sha256": "19cc364d346885c2d91fed2f3dd39d5f3400c1ee5d603871027e905977b5180e"
+    },
+    {
+      "key": "ijcv/2025/43f5293921692a5f9e92bc7e",
+      "title": "Unsupervised Robust Domain Adaptation: Paradigm, Theory and Algorithm",
+      "verified_at": "2026-12-01",
+      "verification_urls": [
+        "https://doi.org/10.1007/s11263-025-02614-0",
+        "https://orcid.org/0000-0002-5305-8543",
+        "https://www.ecva.net/papers/eccv_2020/papers_ECCV/papers/123690307.pdf"
+      ],
+      "publisher_source_sha256": "225d91f882f88ec694500d6e9ec6e42d337cb817cc683731c4cad06d4264457f"
+    },
+    {
+      "key": "ijcv/2026/74f418933c1261ad363a7cba",
+      "title": "Implicit Non-Causal Factors are Out via Dataset Splitting for Domain Generalization Object Detection",
+      "verified_at": "2026-12-01",
+      "verification_urls": [
+        "https://doi.org/10.1007/s11263-026-02771-w",
+        "https://orcid.org/0000-0002-5305-8543",
+        "https://www.ecva.net/papers/eccv_2020/papers_ECCV/papers/123690307.pdf"
+      ],
+      "publisher_source_sha256": "cd4a5dd340d96d3f49682103cb2eaaff891f9e5c0befba3bf427cc4021bdafbb"
+    },
+    {
+      "key": "pr/2025/ee720f00506e69bb618a9d7c",
+      "title": "Zero-Shot Sketch-Based Image Retrieval with teacher-guided and student-centered cross-modal bidirectional knowledge distillation",
+      "verified_at": "2026-12-01",
+      "verification_urls": [
+        "https://doi.org/10.1016/j.patcog.2025.111529",
+        "https://orcid.org/0000-0002-5305-8543",
+        "https://www.ecva.net/papers/eccv_2020/papers_ECCV/papers/123690307.pdf"
+      ],
+      "publisher_source_sha256": "ac59d0b67b4d10f4c3813ca839b85af154c9cffcf013d89fd00f174f95db74c5"
+    },
+    {
+      "key": "pr/2026/2238307fb0c6a720dec9b621",
+      "title": "Generative model-based mixed-semantic enhancement for transductive zero-shot learning",
+      "verified_at": "2026-12-01",
+      "verification_urls": [
+        "https://doi.org/10.1016/j.patcog.2026.113124",
+        "https://orcid.org/0000-0002-5305-8543",
+        "https://www.ecva.net/papers/eccv_2020/papers_ECCV/papers/123690307.pdf"
+      ],
+      "publisher_source_sha256": "0bda2cb1bd4fb038881393a14382f520613b6b20d17be7909a13d27fb5d81040"
+    },
+    {
+      "key": "tcsvt/2025/376ba8700972ee4ad7aef693",
+      "title": "Multi-Model Synergy Perception for Open-World Person Re-Identification",
+      "verified_at": "2026-12-01",
+      "verification_urls": [
+        "https://doi.org/10.1109/tcsvt.2025.3577279",
+        "https://orcid.org/0000-0002-5305-8543",
+        "https://www.ecva.net/papers/eccv_2020/papers_ECCV/papers/123690307.pdf"
+      ],
+      "publisher_source_sha256": "4d5ed54a6df595b2e29f482ce2d79cc3eef04c827715e1c4ffe4872016f24b7d"
+    },
+    {
+      "key": "tcsvt/2025/83cfb53ae26a625b3d6bb788",
+      "title": "Remove to Regenerate: Boosting Adversarial Generalization With Attack Invariance",
+      "verified_at": "2026-12-01",
+      "verification_urls": [
+        "https://doi.org/10.1109/tcsvt.2024.3487761",
+        "https://orcid.org/0000-0002-5305-8543",
+        "https://www.ecva.net/papers/eccv_2020/papers_ECCV/papers/123690307.pdf"
+      ],
+      "publisher_source_sha256": "4d5ed54a6df595b2e29f482ce2d79cc3eef04c827715e1c4ffe4872016f24b7d"
+    },
+    {
+      "key": "tcsvt/2025/a33274ab245b661a9e9a8a92",
+      "title": "Matryoshka Learning With Metric Transfer for Image-Text Matching",
+      "verified_at": "2026-12-01",
+      "verification_urls": [
+        "https://doi.org/10.1109/tcsvt.2025.3558996",
+        "https://orcid.org/0000-0002-2839-8693"
+      ],
+      "publisher_source_sha256": "4d5ed54a6df595b2e29f482ce2d79cc3eef04c827715e1c4ffe4872016f24b7d"
+    },
+    {
+      "key": "tcsvt/2025/bc92b7e8a55913dcf5676dae",
+      "title": "Fully Semantic Gap Recovery for End-to-End Image Captioning",
+      "verified_at": "2026-12-01",
+      "verification_urls": [
+        "https://doi.org/10.1109/tcsvt.2025.3558088",
+        "https://orcid.org/0000-0002-2839-8693"
+      ],
+      "publisher_source_sha256": "4d5ed54a6df595b2e29f482ce2d79cc3eef04c827715e1c4ffe4872016f24b7d"
+    },
+    {
+      "key": "tcsvt/2026/f981c667bdc57422bfca99c8",
+      "title": "Associating and Disentangling Foreground-Background for Text-based Image Editing",
+      "verified_at": "2026-12-01",
+      "verification_urls": [
+        "https://doi.org/10.1109/tcsvt.2026.3748506",
+        "https://orcid.org/0000-0002-2839-8693"
+      ],
+      "publisher_source_sha256": "b8ccf159a24c6a70912edd6dfa1843e379ef3323f698e80c00a4bc04473ce90a"
+    },
+    {
+      "key": "tip/2025/2bacb9368b847dc21329f1e1",
+      "title": "Boosting Faithful Multi-Modal LLMs via Complementary Visual Grounding",
+      "verified_at": "2026-12-01",
+      "verification_urls": [
+        "https://doi.org/10.1109/tip.2025.3644140",
+        "https://orcid.org/0000-0002-2839-8693"
+      ],
+      "publisher_source_sha256": "c2bc03beb9b7ef401bf3f2980beb3aac790c20e211a8b80a49035b6a0f1930dd"
+    },
+    {
+      "key": "tip/2025/7ddaa2afeca99c0df801b344",
+      "title": "Improving Video Summarization by Exploring the Coherence Between Corresponding Captions",
+      "verified_at": "2026-12-01",
+      "verification_urls": [
+        "https://doi.org/10.1109/tip.2025.3598709",
+        "https://orcid.org/0000-0002-2839-8693"
+      ],
+      "publisher_source_sha256": "c2bc03beb9b7ef401bf3f2980beb3aac790c20e211a8b80a49035b6a0f1930dd"
+    },
+    {
+      "key": "tip/2025/b821853c97f69131ccfbb20e",
+      "title": "Consistent Image Layout Editing With Diffusion Models",
+      "verified_at": "2026-12-01",
+      "verification_urls": [
+        "https://doi.org/10.1109/tip.2025.3623869",
+        "https://orcid.org/0000-0002-2286-0314"
+      ],
+      "publisher_source_sha256": "c2bc03beb9b7ef401bf3f2980beb3aac790c20e211a8b80a49035b6a0f1930dd"
+    },
+    {
+      "key": "tip/2026/42ebc6d796a5ee7c27f48118",
+      "title": "Token Calibration for Transformer-Based Domain Adaptation",
+      "verified_at": "2026-12-01",
+      "verification_urls": [
+        "https://doi.org/10.1109/tip.2025.3647367",
+        "https://orcid.org/0000-0002-5305-8543",
+        "https://www.ecva.net/papers/eccv_2020/papers_ECCV/papers/123690307.pdf"
+      ],
+      "publisher_source_sha256": "beb75481e7743f29705c11c2041d05a3c06f8392e441294223914943c32314e0"
+    },
+    {
+      "key": "tip/2026/bb42c26c49c404bb7cac4ed8",
+      "title": "Subjective-Objective Emotion-Correlated Generation Network for Subjective Video Captioning",
+      "verified_at": "2026-12-01",
+      "verification_urls": [
+        "https://doi.org/10.1109/tip.2025.3649363",
+        "https://orcid.org/0000-0002-2839-8693"
+      ],
+      "publisher_source_sha256": "beb75481e7743f29705c11c2041d05a3c06f8392e441294223914943c32314e0"
+    },
+    {
+      "key": "tmm/2025/8ce2354eaa43f0d5def7e0b8",
+      "title": "IMU-Assisted Gray Pixel Shift for Video White Balance Stabilization",
+      "verified_at": "2026-12-01",
+      "verification_urls": [
+        "https://doi.org/10.1109/tmm.2025.3535396",
+        "https://orcid.org/0000-0002-2286-0314"
+      ],
+      "publisher_source_sha256": "323ac6c8654e7d9d6feb00cad72709d20e9f61c07d477e6bc52544b952ca3dcd"
+    },
+    {
+      "key": "tmm/2026/0c8e5cb5daee8cb7f0c5aeb6",
+      "title": "Multimodal Reasoning With LLM for Encrypted Traffic Interpretation: A Benchmark",
+      "verified_at": "2026-12-01",
+      "verification_urls": [
+        "https://doi.org/10.1109/tmm.2026.3730256",
+        "https://orcid.org/0000-0002-5305-8543",
+        "https://www.ecva.net/papers/eccv_2020/papers_ECCV/papers/123690307.pdf"
+      ],
+      "publisher_source_sha256": "305f7d5ceae19e736f1f71bfaa51e67d8cbd76a31a999100fc124215ab1c1b8c"
+    },
+    {
+      "key": "tmm/2026/41271b57344069e8fbcb1a58",
+      "title": "Rectifying Adversarial Sample With Low Entropy Prior for Test-Time Defense",
+      "verified_at": "2026-12-01",
+      "verification_urls": [
+        "https://doi.org/10.1109/tmm.2025.3632635",
+        "https://orcid.org/0000-0002-5305-8543",
+        "https://www.ecva.net/papers/eccv_2020/papers_ECCV/papers/123690307.pdf"
+      ],
+      "publisher_source_sha256": "7d129593b4b793f2d83645c8e5230349af0c60de1e7ed2672f5dd67272b65f84"
+    },
+    {
+      "key": "tmm/2026/524350ebd9bd6a64a8792450",
+      "title": "Synergy Enhancement for Talking Head Generation Based on Alignment and Fusion",
+      "verified_at": "2026-12-01",
+      "verification_urls": [
+        "https://doi.org/10.1109/tmm.2026.3719153",
+        "https://orcid.org/0000-0002-2286-0314"
+      ],
+      "publisher_source_sha256": "305f7d5ceae19e736f1f71bfaa51e67d8cbd76a31a999100fc124215ab1c1b8c"
+    },
+    {
+      "key": "tpami/2025/a1a0e322306bb74dc069c531",
+      "title": "ED-Pose++: Enhanced Explicit Box Detection for Conventional and Interactive Multi-Object Keypoint Detection",
+      "verified_at": "2026-12-01",
+      "verification_urls": [
+        "https://doi.org/10.1109/tpami.2025.3555527",
+        "https://orcid.org/0000-0001-6926-0538"
+      ],
+      "publisher_source_sha256": "07af99a1ba349c19525cf635ecb09cd05b1f3145481060f2bd3b63a958a7f6e0"
+    },
+    {
+      "key": "tpami/2026/91d24aed6765b729400dfaec",
+      "title": "SMPLest-X: Ultimate Scaling for Expressive Human Pose and Shape Estimation",
+      "verified_at": "2026-12-01",
+      "verification_urls": [
+        "https://doi.org/10.1109/tpami.2025.3618174",
+        "https://orcid.org/0000-0001-6926-0538"
+      ],
+      "publisher_source_sha256": "c8444e184bd3454c336c9dd501008938be562628a3293bb45a503950bab30f86"
+    },
+    {
+      "key": "tpami/2026/936924b80625b9c5d4b5bb7c",
+      "title": "T-Rex2++: Toward Generic Object Perception via Text-Visual Prompt Synergy",
+      "verified_at": "2026-12-01",
+      "verification_urls": [
+        "https://doi.org/10.1109/tpami.2026.3672908",
+        "https://orcid.org/0000-0001-6926-0538"
+      ],
+      "publisher_source_sha256": "c8444e184bd3454c336c9dd501008938be562628a3293bb45a503950bab30f86"
+    },
+    {
+      "key": "tpami/2026/be072acdfa423cbe19551aba",
+      "title": "Toward Accurate Image Generation via Dynamic Generative Image Transformer",
+      "verified_at": "2026-12-01",
+      "verification_urls": [
+        "https://doi.org/10.1109/tpami.2026.3653620",
+        "https://orcid.org/0000-0002-2839-8693"
+      ],
+      "publisher_source_sha256": "c8444e184bd3454c336c9dd501008938be562628a3293bb45a503950bab30f86"
+    },
+    {
+      "key": "tpami/2026/c9a8b19d6b531aad6fdf68e1",
+      "title": "M3C: Resist Agnostic Attacks by Mitigating Consistent Class Confusion Prior",
+      "verified_at": "2026-12-01",
+      "verification_urls": [
+        "https://doi.org/10.1109/tpami.2025.3614495",
+        "https://orcid.org/0000-0002-5305-8543",
+        "https://www.ecva.net/papers/eccv_2020/papers_ECCV/papers/123690307.pdf"
+      ],
+      "publisher_source_sha256": "c8444e184bd3454c336c9dd501008938be562628a3293bb45a503950bab30f86"
+    }
   ]
 }

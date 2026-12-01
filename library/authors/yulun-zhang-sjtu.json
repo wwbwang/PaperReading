@@ -267,6 +267,206 @@
       "title": "S 2 -Transformer for Mask-aware Hyperspectral Image Reconstruction",
       "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence (TPAMI), 2025",
       "url": "https://yulunzhang.com/publications/#xia2023diffi2i"
+    },
+    {
+      "title": "Standing on the Giants: Informative Messenger Prompts With Self-Adapter for Image Restoration",
+      "venue": "TCSVT 2026",
+      "url": "https://doi.org/10.1109/tcsvt.2026.3677280",
+      "verified_at": "2026-12-01",
+      "verification_urls": [
+        "https://doi.org/10.1109/tcsvt.2026.3677280",
+        "https://orcid.org/0000-0002-2288-5079",
+        "https://www.research-collection.ethz.ch/entities/person/efec3814-ec64-4e5f-bc06-56bb5d79b7d8"
+      ],
+      "publisher_source_sha256": "ab53e28e678801871e621c396a7b2a9027ec9ab4aee1bc1daaf58007ed3ebb0f"
+    },
+    {
+      "title": "Efficient Image Dehazing via Prior-Guided Hierarchical Harmonization Network",
+      "venue": "TCSVT 2026",
+      "url": "https://doi.org/10.1109/tcsvt.2026.3700528",
+      "verified_at": "2026-12-01",
+      "verification_urls": [
+        "https://doi.org/10.1109/tcsvt.2026.3700528",
+        "https://orcid.org/0000-0002-2288-5079",
+        "https://www.research-collection.ethz.ch/entities/person/efec3814-ec64-4e5f-bc06-56bb5d79b7d8"
+      ],
+      "publisher_source_sha256": "ab53e28e678801871e621c396a7b2a9027ec9ab4aee1bc1daaf58007ed3ebb0f"
+    },
+    {
+      "title": "Restoration of Images Taken Through a Dirty Window Using Optics-Guided Transformer",
+      "venue": "TIP 2025",
+      "url": "https://doi.org/10.1109/tip.2025.3573500",
+      "verified_at": "2026-12-01",
+      "verification_urls": [
+        "https://doi.org/10.1109/tip.2025.3573500",
+        "https://orcid.org/0000-0002-2288-5079",
+        "https://www.research-collection.ethz.ch/entities/person/efec3814-ec64-4e5f-bc06-56bb5d79b7d8"
+      ],
+      "publisher_source_sha256": "c2bc03beb9b7ef401bf3f2980beb3aac790c20e211a8b80a49035b6a0f1930dd"
+    },
+    {
+      "title": "Spatial Frequency Modulation Network for Efficient Image Dehazing",
+      "venue": "TIP 2025",
+      "url": "https://doi.org/10.1109/tip.2025.3579148",
+      "verified_at": "2026-12-01",
+      "verification_urls": [
+        "https://doi.org/10.1109/tip.2025.3579148",
+        "https://orcid.org/0000-0002-2288-5079",
+        "https://www.research-collection.ethz.ch/entities/person/efec3814-ec64-4e5f-bc06-56bb5d79b7d8"
+      ],
+      "publisher_source_sha256": "c2bc03beb9b7ef401bf3f2980beb3aac790c20e211a8b80a49035b6a0f1930dd"
+    },
+    {
+      "title": "DiffI2I: Efficient Diffusion Model for Image-to-Image Translation",
+      "venue": "TPAMI 2025",
+      "url": "https://doi.org/10.1109/tpami.2024.3498003",
+      "verified_at": "2026-12-01",
+      "verification_urls": [
+        "https://doi.org/10.1109/tpami.2024.3498003",
+        "https://orcid.org/0000-0002-2288-5079",
+        "https://www.research-collection.ethz.ch/entities/person/efec3814-ec64-4e5f-bc06-56bb5d79b7d8"
+      ],
+      "publisher_source_sha256": "07af99a1ba349c19525cf635ecb09cd05b1f3145481060f2bd3b63a958a7f6e0"
+    },
+    {
+      "title": "Calibration-Free Raw Image Denoising via Fine-Grained Noise Estimation",
+      "venue": "TPAMI 2025",
+      "url": "https://doi.org/10.1109/tpami.2025.3550264",
+      "verified_at": "2026-12-01",
+      "verification_urls": [
+        "https://doi.org/10.1109/tpami.2025.3550264",
+        "https://orcid.org/0000-0002-2288-5079",
+        "https://www.research-collection.ethz.ch/entities/person/efec3814-ec64-4e5f-bc06-56bb5d79b7d8"
+      ],
+      "publisher_source_sha256": "07af99a1ba349c19525cf635ecb09cd05b1f3145481060f2bd3b63a958a7f6e0"
+    },
+    {
+      "title": "BiVM: Accurate Binarized Neural Network for Efficient Video Matting",
+      "venue": "TPAMI 2025",
+      "url": "https://doi.org/10.1109/tpami.2025.3584928",
+      "verified_at": "2026-12-01",
+      "verification_urls": [
+        "https://doi.org/10.1109/tpami.2025.3584928",
+        "https://orcid.org/0000-0002-2288-5079",
+        "https://www.research-collection.ethz.ch/entities/person/efec3814-ec64-4e5f-bc06-56bb5d79b7d8"
+      ],
+      "publisher_source_sha256": "07af99a1ba349c19525cf635ecb09cd05b1f3145481060f2bd3b63a958a7f6e0"
+    },
+    {
+      "title": "Latent Diffusion Enhanced Rectangle Transformer for Hyperspectral Image Restoration",
+      "venue": "TPAMI 2025",
+      "url": "https://doi.org/10.1109/tpami.2024.3475249",
+      "verified_at": "2026-12-01",
+      "verification_urls": [
+        "https://doi.org/10.1109/tpami.2024.3475249",
+        "https://orcid.org/0000-0002-2288-5079",
+        "https://www.research-collection.ethz.ch/entities/person/efec3814-ec64-4e5f-bc06-56bb5d79b7d8"
+      ],
+      "publisher_source_sha256": "07af99a1ba349c19525cf635ecb09cd05b1f3145481060f2bd3b63a958a7f6e0"
+    },
+    {
+      "title": "Segment Concealed Objects With Incomplete Supervision",
+      "venue": "TPAMI 2025",
+      "url": "https://doi.org/10.1109/tpami.2025.3576209",
+      "verified_at": "2026-12-01",
+      "verification_urls": [
+        "https://doi.org/10.1109/tpami.2025.3576209",
+        "https://orcid.org/0000-0002-2288-5079",
+        "https://www.research-collection.ethz.ch/entities/person/efec3814-ec64-4e5f-bc06-56bb5d79b7d8"
+      ],
+      "publisher_source_sha256": "07af99a1ba349c19525cf635ecb09cd05b1f3145481060f2bd3b63a958a7f6e0"
+    },
+    {
+      "title": "Diffusion Models in Low-Level Vision: A Survey",
+      "venue": "TPAMI 2025",
+      "url": "https://doi.org/10.1109/tpami.2025.3545047",
+      "verified_at": "2026-12-01",
+      "verification_urls": [
+        "https://doi.org/10.1109/tpami.2025.3545047",
+        "https://orcid.org/0000-0002-2288-5079",
+        "https://www.research-collection.ethz.ch/entities/person/efec3814-ec64-4e5f-bc06-56bb5d79b7d8"
+      ],
+      "publisher_source_sha256": "07af99a1ba349c19525cf635ecb09cd05b1f3145481060f2bd3b63a958a7f6e0"
+    },
+    {
+      "title": "Learning From Each Other: Generalized Federated Incremental Semantic Segmentation",
+      "venue": "TPAMI 2026",
+      "url": "https://doi.org/10.1109/tpami.2026.3664293",
+      "verified_at": "2026-12-01",
+      "verification_urls": [
+        "https://doi.org/10.1109/tpami.2026.3664293",
+        "https://orcid.org/0000-0002-2288-5079",
+        "https://www.research-collection.ethz.ch/entities/person/efec3814-ec64-4e5f-bc06-56bb5d79b7d8"
+      ],
+      "publisher_source_sha256": "c8444e184bd3454c336c9dd501008938be562628a3293bb45a503950bab30f86"
+    },
+    {
+      "title": "Binarized High-Efficiency RAW Video Restoration and Beyond",
+      "venue": "TPAMI 2026",
+      "url": "https://doi.org/10.1109/tpami.2026.3725551",
+      "verified_at": "2026-12-01",
+      "verification_urls": [
+        "https://doi.org/10.1109/tpami.2026.3725551",
+        "https://orcid.org/0000-0002-2288-5079",
+        "https://www.research-collection.ethz.ch/entities/person/efec3814-ec64-4e5f-bc06-56bb5d79b7d8"
+      ],
+      "publisher_source_sha256": "c8444e184bd3454c336c9dd501008938be562628a3293bb45a503950bab30f86"
+    },
+    {
+      "title": "Crafting Your Evolving Dreams: Concept-Incremental Versatile Customization",
+      "venue": "TPAMI 2026",
+      "url": "https://doi.org/10.1109/tpami.2026.3700787",
+      "verified_at": "2026-12-01",
+      "verification_urls": [
+        "https://doi.org/10.1109/tpami.2026.3700787",
+        "https://orcid.org/0000-0002-2288-5079",
+        "https://www.research-collection.ethz.ch/entities/person/efec3814-ec64-4e5f-bc06-56bb5d79b7d8"
+      ],
+      "publisher_source_sha256": "c8444e184bd3454c336c9dd501008938be562628a3293bb45a503950bab30f86"
+    },
+    {
+      "title": "QuantSR+: Pushing the Limit of Quantized Image Super-Resolution Networks",
+      "venue": "TPAMI 2026",
+      "url": "https://doi.org/10.1109/tpami.2026.3697683",
+      "verified_at": "2026-12-01",
+      "verification_urls": [
+        "https://doi.org/10.1109/tpami.2026.3697683",
+        "https://orcid.org/0000-0002-2288-5079",
+        "https://www.research-collection.ethz.ch/entities/person/efec3814-ec64-4e5f-bc06-56bb5d79b7d8"
+      ],
+      "publisher_source_sha256": "c8444e184bd3454c336c9dd501008938be562628a3293bb45a503950bab30f86"
+    },
+    {
+      "title": "Task Relevance-Driven Prompt Expansion for Federated Continual Learning",
+      "venue": "TPAMI 2026",
+      "url": "https://doi.org/10.1109/tpami.2026.3748054",
+      "verified_at": "2026-12-01",
+      "verification_urls": [
+        "https://doi.org/10.1109/tpami.2026.3748054",
+        "https://orcid.org/0000-0002-2288-5079",
+        "https://www.research-collection.ethz.ch/entities/person/efec3814-ec64-4e5f-bc06-56bb5d79b7d8"
+      ],
+      "publisher_source_sha256": "15e88cad4862ae0e8a27816084c6a0d200ae763f915ffea4b59e87c0f2e4d141"
+    },
+    {
+      "title": "All-in-one Adverse Weather Removal via Prior-modulated and Velocity-constrained Rectified Flow",
+      "venue": "NeurIPS 2026",
+      "url": "https://yulunzhang.com/publications/#dong2026pvrf",
+      "verified_at": "2026-12-01",
+      "verification_urls": [
+        "https://yulunzhang.com/publications/#dong2026pvrf",
+        "https://neurips.cc/virtual/2026/poster/149069"
+      ]
+    },
+    {
+      "title": "Audio-Assisted Face Video Restoration with Temporal and Identity Complementary Learning",
+      "venue": "AAAI 2026",
+      "url": "https://ojs.aaai.org/index.php/AAAI/article/download/37254/41216#page=1",
+      "verified_at": "2026-12-01",
+      "verification_urls": [
+        "https://ojs.aaai.org/index.php/AAAI/article/download/37254/41216#page=1",
+        "https://cs.sjtu.edu.cn/en/jiaoshiml/zhangyulun.html"
+      ]
     }
   ]
 }

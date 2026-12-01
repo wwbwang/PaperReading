@@ -79,5 +79,106 @@
       "venue": "Lecture Notes in Computer Science 2026",
       "url": "https://doi.org/10.1007/978-3-032-37196-6_20"
     }
+  ],
+  "excluded_records": [
+    {
+      "key": "acmmm/2026/5a7a5409c796af939230aac7",
+      "title": "Semantic-Embedded Bitstream: An INR-based Image Compression Framework Supporting Instant Editing",
+      "verified_at": "2026-12-01",
+      "verification_urls": [
+        "https://doi.org/10.1145/3767308.3835875",
+        "https://orcid.org/0000-0002-6627-0009",
+        "https://doi.org/10.1145/3746278.3759393"
+      ],
+      "publisher_source_sha256": "181387142b9708ca3fa72408bb3dffbc8261f713997809525cae4cd6b2d30e33"
+    },
+    {
+      "key": "tcsvt/2025/81ea5b793181f171a042e641",
+      "title": "A Theoretical and Experimental Study for Dependent Learned Rate-Distortion Optimization",
+      "verified_at": "2026-12-01",
+      "verification_urls": [
+        "https://doi.org/10.1109/tcsvt.2025.3555152",
+        "https://orcid.org/0000-0002-6627-0009",
+        "https://doi.org/10.1145/3746278.3759393"
+      ],
+      "publisher_source_sha256": "4d5ed54a6df595b2e29f482ce2d79cc3eef04c827715e1c4ffe4872016f24b7d"
+    },
+    {
+      "key": "tcsvt/2026/275cc946d8859a040f0b06c5",
+      "title": "Pre-Trained Prior-Assisted Dynamic Point Cloud Compression via Feature Prediction",
+      "verified_at": "2026-12-01",
+      "verification_urls": [
+        "https://doi.org/10.1109/tcsvt.2026.3686193",
+        "https://orcid.org/0000-0002-6627-0009",
+        "https://doi.org/10.1145/3746278.3759393"
+      ],
+      "publisher_source_sha256": "ab53e28e678801871e621c396a7b2a9027ec9ab4aee1bc1daaf58007ed3ebb0f"
+    },
+    {
+      "key": "tcsvt/2026/6bed6ef0954fbf2bc89addb9",
+      "title": "CNVC: A Compact Neural Video Codec With Instance-Level Adaptation",
+      "verified_at": "2026-12-01",
+      "verification_urls": [
+        "https://doi.org/10.1109/tcsvt.2025.3640077",
+        "https://orcid.org/0000-0002-6627-0009",
+        "https://doi.org/10.1145/3746278.3759393"
+      ],
+      "publisher_source_sha256": "ab53e28e678801871e621c396a7b2a9027ec9ab4aee1bc1daaf58007ed3ebb0f"
+    },
+    {
+      "key": "tcsvt/2026/cc1bd6acd0daf3255c30b75d",
+      "title": "An Overview of the JPEG AI Learning-Based Image Coding Standard",
+      "verified_at": "2026-12-01",
+      "verification_urls": [
+        "https://doi.org/10.1109/tcsvt.2025.3613244",
+        "https://orcid.org/0000-0002-6627-0009",
+        "https://doi.org/10.1145/3746278.3759393"
+      ],
+      "publisher_source_sha256": "ab53e28e678801871e621c396a7b2a9027ec9ab4aee1bc1daaf58007ed3ebb0f"
+    },
+    {
+      "key": "tcsvt/2026/d203cbb0f2a471c88a8d25fd",
+      "title": "RNeRV: Recurrent Neural Representation for Video Compression",
+      "verified_at": "2026-12-01",
+      "verification_urls": [
+        "https://doi.org/10.1109/tcsvt.2026.3714469",
+        "https://orcid.org/0000-0002-6627-0009",
+        "https://doi.org/10.1145/3746278.3759393"
+      ],
+      "publisher_source_sha256": "b8ccf159a24c6a70912edd6dfa1843e379ef3323f698e80c00a4bc04473ce90a"
+    },
+    {
+      "key": "tip/2025/6a6a1abd567df0d4068836d4",
+      "title": "Structure-Aware Generative Point Cloud Compression for Visual Perception",
+      "verified_at": "2026-12-01",
+      "verification_urls": [
+        "https://doi.org/10.1109/tip.2025.3607630",
+        "https://orcid.org/0000-0002-6627-0009",
+        "https://doi.org/10.1145/3746278.3759393"
+      ],
+      "publisher_source_sha256": "c2bc03beb9b7ef401bf3f2980beb3aac790c20e211a8b80a49035b6a0f1930dd"
+    },
+    {
+      "key": "tip/2025/80aaff09cd92e560768b4bc7",
+      "title": "Advances in Predictive RAHT for Geometric Point Cloud Compression",
+      "verified_at": "2026-12-01",
+      "verification_urls": [
+        "https://doi.org/10.1109/tip.2025.3565992",
+        "https://orcid.org/0000-0002-6627-0009",
+        "https://doi.org/10.1145/3746278.3759393"
+      ],
+      "publisher_source_sha256": "c2bc03beb9b7ef401bf3f2980beb3aac790c20e211a8b80a49035b6a0f1930dd"
+    },
+    {
+      "key": "tip/2025/d492fef08af70815dbb234d1",
+      "title": "Reconstruction Reordered Intra Block Copy for Screen Content Coding",
+      "verified_at": "2026-12-01",
+      "verification_urls": [
+        "https://doi.org/10.1109/tip.2025.3579988",
+        "https://orcid.org/0000-0002-6627-0009",
+        "https://doi.org/10.1145/3746278.3759393"
+      ],
+      "publisher_source_sha256": "c2bc03beb9b7ef401bf3f2980beb3aac790c20e211a8b80a49035b6a0f1930dd"
+    }
   ]
 }

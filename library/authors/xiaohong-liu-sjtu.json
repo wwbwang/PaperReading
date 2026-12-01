@@ -381,6 +381,17 @@
       "title": "NTIRE 2026 X-AIGC Quality Assessment Challenge: Methods and Results",
       "venue": "NTIRE 2026",
       "url": "https://openaccess.thecvf.com/content/CVPR2026W/NTIRE/html/Liu_NTIRE_2026_X-AIGC_Quality_Assessment_Challenge_Methods_and_Results_CVPRW_2026_paper.html"
+    },
+    {
+      "title": "All-in-one Adverse Weather Removal via Prior-modulated and Velocity-constrained Rectified Flow",
+      "venue": "NeurIPS 2026",
+      "url": "https://yulunzhang.com/publications/#dong2026pvrf",
+      "verified_at": "2026-12-01",
+      "verification_urls": [
+        "https://yulunzhang.com/publications/#dong2026pvrf",
+        "https://neurips.cc/virtual/2026/poster/149069",
+        "https://jhc.sjtu.edu.cn/~xiaohongliu/publications/"
+      ]
     }
   ]
 }
