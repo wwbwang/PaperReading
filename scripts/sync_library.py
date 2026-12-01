@@ -820,6 +820,12 @@ def merge_program_papers(venue, year, rows, path=None):
             for field in ("authors", "keywords", "abstract", "pdf_url", "doi"):
                 if paper.get(field) and not same_id.get(field):
                     updated[field] = paper[field]
+            if ((venue, year) == ("wacv", 2027)
+                    and same_id.get("source") == paper.get("source") == "WACV 2027 官方录用名单"
+                    and paper.get("authors_source") == "https://wacv.thecvf.com/Conferences/2027/AcceptedPapers"
+                    and paper.get("program_url") and paper["program_url"] == same_id.get("program_url")
+                    and paper.get("authors") and paper["authors"] != same_id.get("authors")):
+                updated["authors"] = paper["authors"]
             if (same_id.get("abstract_source", "").startswith("官方日程 Description") and paper.get("abstract")
                     and doi(paper) and (doi(paper) == doi(same_id) or paper.get("program_url") == same_id.get("paper_url"))):
                 updated["abstract"] = paper["abstract"]

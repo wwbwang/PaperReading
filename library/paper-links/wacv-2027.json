@@ -1448,7 +1448,9 @@
   "949ed69094ca80d8014d7d5b": {
     "arxiv_url": "https://arxiv.org/abs/2603.06570v2",
     "arxiv_title": "SUREON: A Benchmark and Vision-Language Model for Surgical Reasoning",
-    "arxiv_author_roster_hash": "ddf61d36251236fb1bf98c534efac3902b53495c44dbf27d8bfa93092f8e65d3"
+    "arxiv_author_roster_hash": "0036211e1ca15cdb106a56f5b19323d941d1bb720bda38cd66eef7fe74e872d9",
+    "evidence_url": "https://wacv.thecvf.com/Conferences/2027/AcceptedPapers#:~:text=SUREON%3A%20A%20Benchmark%20and%20Vision%2DLanguage%20Model%20for%20Surgical%20Reasoning",
+    "verification_note": "arXiv 作者稿署名 Alejandra Perez 与官方录取名单的 Alejandra Perez Rondon 用名不同，完整题名和其余作者顺序一致。"
   },
   "976a271535ec9f78078ff77a": {
     "arxiv_url": "https://arxiv.org/abs/2609.29225v1",
@@ -1906,7 +1908,9 @@
   "cd2f2eca0e479a5e918a19aa": {
     "arxiv_url": "https://arxiv.org/abs/2610.30740v1",
     "arxiv_title": "Where Did the Light Come From? Diagnosing Cast-Shadow Reasoning in VLMs and Borrowing the Missing Shadow Prior from Image Generation Models",
-    "arxiv_author_roster_hash": "68e94147ab37237cf78deb1fffd1616fa25867c512ef91f3e37a5e7cb9cb71ea"
+    "arxiv_author_roster_hash": "d6a4629e2abafe24987763607a70b196b5e0ba9920301a33b494066be8fb7a3a",
+    "evidence_url": "https://wacv.thecvf.com/Conferences/2027/AcceptedPapers#:~:text=Where%20Did%20the%20Light%20Come%20From%3F%20Diagnosing%20Cast%2DShadow%20Reasoning%20in%20VLMs%20and%20Borrowing%20the%20Missing%20Shadow%20Prior%20from%20Image%20Generation%20Models",
+    "verification_note": "arXiv 作者稿署名 Brian Bernhard Moser 与官方录取名单的 Brian B. Moser 用名不同，完整题名和其余作者顺序一致。"
   },
   "ce8f51524d1932298d8d22a1": {
     "arxiv_url": "https://arxiv.org/abs/2610.24885v2",

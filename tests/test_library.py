@@ -292,6 +292,23 @@ class LibraryTests(unittest.TestCase):
             self.assertEqual(merge_program_papers("wacv", 2027, papers, path), 0)
         self.assertEqual(papers, [{**current, "abstract": previous["abstract"]}])
 
+    def test_wacv_verified_author_roster_corrects_schedule_without_overwriting_proceedings(self):
+        url = "https://wacv.thecvf.com/virtual/2027/poster/123"
+        scheduled = dict(base("wacv", 2027, "stable-id", "Conference paper", url),
+                         authors=["A. Example"], source="WACV 2027 官方录用名单",
+                         program_url=url, status="Poster")
+        correction = dict(scheduled, authors=["Alice Example"],
+                          authors_source="https://wacv.thecvf.com/Conferences/2027/AcceptedPapers")
+        published = dict(scheduled, authors=["Alice M. Example"], source="CVF 官方公开论文集")
+        with tempfile.TemporaryDirectory() as folder:
+            path = Path(folder) / "wacv-2027-papers.jsonl"
+            path.write_text(json.dumps(correction) + "\n")
+            self.assertEqual(merge_program_papers("wacv", 2027, [scheduled], path), 1)
+            self.assertEqual(merge_program_papers("wacv", 2027, [scheduled], path), 0)
+            self.assertEqual(merge_program_papers("wacv", 2027, [published], path), 0)
+        self.assertEqual(scheduled["authors"], ["Alice Example"])
+        self.assertEqual(published["authors"], ["Alice M. Example"])
+
     def test_wacv_proceedings_refresh_retains_ids_and_does_not_relink_retired_posters(self):
         venue, year = "wacv", 2027
         author = ["Example Author"]
