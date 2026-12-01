@@ -453,6 +453,8 @@ ACM Multimedia 2026 有 77 篇缺少直达出版 PDF 的论文提供 arXiv 入�
 
 IJCV 和 ECCV 2026 优先使用 Springer 论文页展示的 Keywords 列表。IJCV 按发表 DOI 关联。ECCV 按官方出版目录、论文标题和第一作者核对章节。首位作者的姓名或排序有差异时，还需核对摘要和两份名单中的同一位作者。ECCV 章节缺少关键词时，可运行 `python scripts/collect_eccv_keywords.py`，从会议官网关联的公开 PDF 检查题名、第一作者和明确标注的 Keywords，再用 `python scripts/sync_library.py --apply-local --venues eccv --years 2026` 合入快照。逐篇来源保存在 `keywords_source` 或 `keywords_url`。词云仍可从标题和摘要为其余论文提取主题。
 
+已保存逐篇关键词来源的记录，在展开详情和单篇阅读页提供「关键词来源」链接。链接指向核对过的出版方页面或作者稿。
+
 2026-11-27 核对了 ECCV 2026 收录的 2,835 篇记录。其中 2,374 篇有来源可查的关键词，另外 461 篇的 Springer 章节快照均未列出关键词栏。按会议 PDF 可检索的文本复核了其中 237 篇，232 篇未命中 “Keywords”，另外 5 篇只在正文中提到该词。剩余 224 篇中，223 篇未能检索 PDF，1 篇只有出版页入口。这些记录继续使用题名和摘要生成词云主题。[出版页示例](https://link.springer.com/chapter/10.1007/978-3-032-37211-6_10) · [正文提及关键词的 PDF 示例](https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/9008.pdf)
 
 PDF 开头不足以解析前两页时，可加 `--complete` 抓取并验证大小不超过 32 MiB 的完整官方 PDF。完整模式也会读取正文，用同一篇论文中的拼写还原换行拆开的关键词。

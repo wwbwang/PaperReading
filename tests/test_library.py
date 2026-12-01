@@ -890,6 +890,37 @@ class LibraryTests(unittest.TestCase):
             self.assertEqual(data["queries"]["papers"]["rows"], [])
             self.assertEqual(data["iclr"]["datasetStatus"], "unavailable")
 
+    def test_snapshot_keeps_source_links_for_keywords_with_verified_urls(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            folder = root / "library/ijcv/2026"
+            folder.mkdir(parents=True)
+            rows = [
+                {**base("ijcv", 2026, identity, identity, "https://example.org/paper"), **fields}
+                for identity, fields in (
+                    ("manuscript", {"keywords": "vision", "keywords_url": "https://example.org/author.pdf"}),
+                    ("publisher", {"keywords": "restoration", "keywords_source": "https://example.org/publisher"}),
+                    ("invalid", {"keywords": "example", "keywords_url": "https://trusted.example@untrusted.example/"}),
+                    ("empty", {"keywords_source": "https://example.org/no-terms"}),
+                )
+            ]
+            raw = "".join(json.dumps(paper) + "\n" for paper in rows).encode()
+            (folder / "papers.jsonl").write_bytes(raw)
+            (folder / "manifest.json").write_text(json.dumps({
+                "status": "available", "retrieved_at": "2026-12-01T00:00:00Z", "sha256": hashlib.sha256(raw).hexdigest(),
+                "abstract_count": 0, "author_count": 0, "keyword_count": 3,
+            }))
+            assets = root / "assets"
+            with patch("scripts.build_library.ROOT", root):
+                data = snapshot("ijcv", 2026, assets)
+            details = {}
+            for row in data["queries"]["papers"]["rows"]:
+                details[row["id"]] = json.loads((assets / f"{row['detail_chunk']}.json").read_text())[row["id"]]
+            self.assertEqual(details["manuscript"]["keywords_url"], "https://example.org/author.pdf")
+            self.assertEqual(details["publisher"]["keywords_url"], "https://example.org/publisher")
+            self.assertNotIn("keywords_url", details["invalid"])
+            self.assertNotIn("keywords_url", details["empty"])
+
     def test_abstract_enrichment_paginates_and_joins_only_exact_published_dois(self):
         from urllib.parse import parse_qs, urlsplit
 

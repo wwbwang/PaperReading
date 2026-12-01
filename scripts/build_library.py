@@ -19,6 +19,7 @@ from contextlib import contextmanager
 from datetime import datetime, timezone
 from fractions import Fraction
 from pathlib import Path
+from urllib.parse import urlsplit
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
@@ -173,6 +174,21 @@ def arxiv_source_links(papers):
     return links
 
 
+def keyword_source_url(paper):
+    if paper.get("keywords"):
+        for field in ("keywords_url", "keywords_source"):
+            url = paper.get(field)
+            if not isinstance(url, str) or not url.startswith("https://") or re.search(r"[\s\\\x00-\x1f\x7f]", url):
+                continue
+            try:
+                source = urlsplit(url)
+                if source.hostname and source.username is None:
+                    return url
+            except ValueError:
+                continue
+    return None
+
+
 def snapshot(venue, year, assets):
     folder = ROOT / "library" / venue / str(year)
     manifest = json.loads((folder / "manifest.json").read_text())
@@ -205,6 +221,9 @@ def snapshot(venue, year, assets):
             }
     if related_sources:
         revision_inputs["related_sources"] = related_sources
+    keyword_sources = {paper["id"]: url for paper in papers if (url := keyword_source_url(paper))}
+    if keyword_sources:
+        revision_inputs["keyword_sources"] = keyword_sources
     revision = hashlib.sha256(json.dumps(revision_inputs, sort_keys=True).encode()).hexdigest()
     assets.mkdir(parents=True)
     db = sqlite3.connect(assets / "_search.sqlite3")
@@ -240,6 +259,8 @@ def snapshot(venue, year, assets):
             if ratings and (not scale_key or any(n < 1 or n > score_scales[scale_key]["max"] for n in ratings)):
                 raise ValueError(f"Score outside the scale for {paper['id']}")
         detail = {key: paper[key] for key in ["id", "abstract", "paper_url", "pdf_url", "authors"]}
+        if source_url := keyword_sources.get(paper["id"]):
+            detail["keywords_url"] = source_url
         unavailable_url = paper.get("unavailable_paper_url")
         if unavailable_url and detail["paper_url"] == unavailable_url:
             detail["paper_url"] = ""

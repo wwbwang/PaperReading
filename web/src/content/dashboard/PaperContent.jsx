@@ -71,6 +71,9 @@ export function DetailBody({ paper, metadata, detail }) {
     </div>
     {detail.program_type && <p className="iclr-paper-authors"><strong>收录类别</strong> <span>{detail.program_type}</span></p>}
     <p className="iclr-paper-authors"><strong>作者</strong> <span>{detail.authors?.length ? detail.authors.join("；") : (!metadata.venue || metadata.venue === "iclr") && metadata.year === 2027 ? "双盲审稿中，作者名单尚未公开。" : "来源未提供作者信息。"}</span></p>
+    {detail.keywords_url && <p className="iclr-paper-authors">
+      <a className="iclr-abstract-source" href={detail.keywords_url} target="_blank" rel="noopener noreferrer">关键词来源 ↗</a>
+    </p>}
     <h3>{paper.preprint_preview || (detail.preprint_abstract && !detail.abstract) ? "作者预印本摘要" : "摘要"}</h3>
     {!detail.abstract && !detail.preprint_abstract && detail.external_abstract
       ? <ExternalAbstractLink link={detail.external_abstract} />
