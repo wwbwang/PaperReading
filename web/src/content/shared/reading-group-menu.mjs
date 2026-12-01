@@ -1,6 +1,11 @@
 let dismissMenu;
 
 export function openReadingGroupMenu(event, reading, paper, onChange) {
+  if (event.type === "contextmenu") {
+    const selection = document.getSelection();
+    const selectedText = selection && !selection.isCollapsed && selection.containsNode(event.target, true);
+    if (selectedText || event.target.closest("a[href], input, textarea, select, [contenteditable]:not([contenteditable='false'])")) return;
+  }
   event.preventDefault();
   event.stopPropagation();
   dismissMenu?.();
