@@ -250,7 +250,15 @@
   "Eg0Cm8ELNg": {
     "arxiv_url": "https://arxiv.org/abs/2601.13886v2",
     "arxiv_title": "MTV: Revisiting Multi-Task Visual Representation Learning",
-    "arxiv_author_roster_hash": "0e366bbb0f51ccf8126b0d47533fa064c6102472349d1b5c5e9f2105f16f1035"
+    "arxiv_author_roster_hash": "0e366bbb0f51ccf8126b0d47533fa064c6102472349d1b5c5e9f2105f16f1035",
+    "related_source": {
+      "title": "MTV: Revisiting Multi-Task Visual Representation Learning",
+      "original_url": "https://openreview.net/forum?id=Eg0Cm8ELNg",
+      "url": "https://github.com/Becomebright/MTV",
+      "label": "作者代码",
+      "verified_at": "2026-12-01",
+      "verification_url": "https://arxiv.org/abs/2601.13886v2"
+    }
   },
   "FZdD1lvRjx": {
     "arxiv_url": "https://arxiv.org/abs/2508.08066v2",
@@ -476,7 +484,15 @@
   "UtPpdM9Qt9": {
     "arxiv_url": "https://arxiv.org/abs/2610.10225v1",
     "arxiv_title": "Masked Feature Encoding for Large-Scale Whole Slide Image Representation",
-    "arxiv_author_roster_hash": "cfaae5ca7e822872b7b867b25220d48420e94d2640e37d14187e68e4bcc145b0"
+    "arxiv_author_roster_hash": "cfaae5ca7e822872b7b867b25220d48420e94d2640e37d14187e68e4bcc145b0",
+    "related_source": {
+      "title": "Masked Feature Encoding for Large-Scale Whole Slide Image Representation",
+      "original_url": "https://openreview.net/forum?id=UtPpdM9Qt9",
+      "url": "https://github.com/AtlasAnalyticsLab/MFE-MIL",
+      "label": "作者代码",
+      "verified_at": "2026-12-01",
+      "verification_url": "https://atlasanalyticslab.github.io/publications/"
+    }
   },
   "WFDcYBi1vC": {
     "arxiv_url": "https://arxiv.org/abs/2610.25570v1",
@@ -545,7 +561,15 @@
   "bhF2048LNj": {
     "arxiv_url": "https://arxiv.org/abs/2604.10385v4",
     "arxiv_title": "GTASA: Ground Truth Annotations for Spatiotemporal Analysis, Evaluation and Training of Video Models",
-    "arxiv_author_roster_hash": "d80c89d7c8bcebd1e3f90bdbce7422f26d47d6c8407a5d287dc8f187f2327f38"
+    "arxiv_author_roster_hash": "d80c89d7c8bcebd1e3f90bdbce7422f26d47d6c8407a5d287dc8f187f2327f38",
+    "related_source": {
+      "title": "GTASA: Ground Truth Annotations for Spatiotemporal Analysis, Evaluation and Training of Video Models",
+      "original_url": "https://openreview.net/forum?id=bhF2048LNj",
+      "url": "https://huggingface.co/datasets/nnc-001/gtasa-01",
+      "label": "作者数据集",
+      "verified_at": "2026-12-01",
+      "verification_url": "https://github.com/ncudlenco/mta-sim"
+    }
   },
   "cBPzbhuKvA": {
     "arxiv_author_roster_hash": "075be89df14e79012d6cdf8478522d75dbd26fb13fae6f1649d2d27307fc613c",
@@ -780,5 +804,25 @@
     "arxiv_url": "https://arxiv.org/abs/2611.13486v1",
     "arxiv_title": "Hand–Object Contact Transition Detection in Egocentric Video",
     "arxiv_author_roster_hash": "20654ff489ae41acb52f35d4f55f65f78434363c4767a06583a716e73383f88d"
+  },
+  "ileuqdQM7e": {
+    "related_source": {
+      "title": "Compressed Structural Tokens: Quantisation-Robust Frame-to-Graph Generation with Small VLMs",
+      "original_url": "https://openreview.net/forum?id=ileuqdQM7e",
+      "url": "https://huggingface.co/collections/lewiswatson/frame2kg-optimised",
+      "label": "作者模型",
+      "verified_at": "2026-12-01",
+      "verification_url": "https://huggingface.co/collections/lewiswatson/frame2kg-optimised"
+    }
+  },
+  "Gwf7YG7cSt": {
+    "related_source": {
+      "title": "EviGraph: Evidence-Graph Frame Selection for Long-Video Question Answering",
+      "original_url": "https://openreview.net/forum?id=Gwf7YG7cSt",
+      "url": "https://pure.nitech.ac.jp/ja/publications/evigraph-evidence-graph-frame-selection-for-long-video-question-a/",
+      "label": "作者机构论文记录",
+      "verified_at": "2026-12-01",
+      "verification_url": "https://accv2026.org/conference-program/"
+    }
   }
 }
