@@ -1,5 +1,5 @@
 {
-  "retrieved_at": "2026-11-18T03:04:25.114291+00:00",
+  "retrieved_at": "2026-12-01T11:57:54.272462+00:00",
   "sources": [
     {
       "url": "https://vision.insait.ai/publications/",
@@ -95,6 +95,48 @@
       "title": "T2I-Adapter: Learning Adapters to Dig out More Controllable Ability for Text-to-Image Diffusion Models",
       "venue": "Proceedings of the AAAI Conference on Artificial Intelligence (AAAI), 2024",
       "url": "https://liangbinxie.github.io/"
+    },
+    {
+      "title": "Universal Adversarial Purification with DDIM Metric Loss for Stable Diffusion",
+      "venue": "AAAI 2026",
+      "url": "https://www.fst.um.edu.mo/personal/jtzhou/",
+      "verification_urls": [
+        "https://www.fst.um.edu.mo/personal/jtzhou/",
+        "https://arxiv.org/html/2601.07253",
+        "https://liangbinxie.github.io/",
+        "https://doi.org/10.1609/aaai.v40i16.38345"
+      ]
+    },
+    {
+      "title": "SimpleGVR: A Simple Baseline for Latent-Cascaded Generative Video Super-Resolution",
+      "venue": "ICLR 2026",
+      "url": "https://liangbinxie.github.io/",
+      "verification_urls": [
+        "https://liangbinxie.github.io/",
+        "https://proceedings.iclr.cc/paper_files/paper/2026/hash/876b45367d9069f0e91e359c57155ab1-Abstract-Conference.html",
+        "https://openreview.net/forum?id=ZnwBhBZhFb"
+      ]
+    },
+    {
+      "title": "Lumina-OmniLV: A Unified Multimodal Framework for General Low-Level Vision",
+      "venue": "ECCV 2026",
+      "url": "https://andrew0613.github.io/OmniLV_page/",
+      "verification_urls": [
+        "https://andrew0613.github.io/OmniLV_page/",
+        "https://liangbinxie.github.io/",
+        "https://link.springer.com/chapter/10.1007/978-3-032-37041-9_22"
+      ]
+    },
+    {
+      "title": "VideoPainter: Any-length Video Inpainting and Editing with Plug-and-Play Context Control",
+      "venue": "SIGGRAPH 2025",
+      "url": "https://github.com/TencentARC/VideoPainter",
+      "verification_urls": [
+        "https://github.com/TencentARC/VideoPainter",
+        "https://liangbinxie.github.io/",
+        "https://www.siggraph.org/wp-content/uploads/2025/08/Conference-Papers.html",
+        "https://doi.org/10.1145/3721238.3730673"
+      ]
     }
   ]
 }

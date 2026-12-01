@@ -1,5 +1,5 @@
 {
-  "retrieved_at": "2026-11-29T07:15:44.887023+00:00",
+  "retrieved_at": "2026-12-01T11:57:54.272462+00:00",
   "sources": [
     {
       "url": "https://xpixel.group/publication.html",
@@ -485,6 +485,190 @@
         "https://xinntao.github.io/assets/js/data.js",
         "https://proceedings.neurips.cc/paper_files/paper/2025/hash/4dbb159f2c68b359b3b6ed7dd039481c-Abstract-Datasets_and_Benchmarks_Track.html",
         "https://github.com/NJU-LINK/MVU-Eval"
+      ]
+    },
+    {
+      "title": "VideoCanvas: Unified Video Completion from Arbitrary Spatiotemporal Patches via In-Context Conditioning",
+      "venue": "CVPR 2026 Findings",
+      "url": "https://onevfall.github.io/project_page/videocanvas/",
+      "verification_urls": [
+        "https://onevfall.github.io/project_page/videocanvas/",
+        "https://xinntao.github.io/",
+        "https://xinntao.github.io/assets/js/data.js",
+        "https://openaccess.thecvf.com/content/CVPR2026F/html/Cai_VideoCanvas_Unified_Video_Completion_from_Arbitrary_Spatiotemporal_Patches_via_In-Context_CVPRF_2026_paper.html"
+      ]
+    },
+    {
+      "title": "MAVIN: Multi-Shot Audio-Visual Generation with Customized Narrative Control",
+      "venue": "ECCV 2026",
+      "url": "https://liukqchoco.github.io/MAVIN/",
+      "verification_urls": [
+        "https://liukqchoco.github.io/MAVIN/",
+        "https://xinntao.github.io/",
+        "https://link.springer.com/chapter/10.1007/978-3-032-37321-2_6"
+      ]
+    },
+    {
+      "title": "MemLearner: Learning to Query Context Memory for Video World Models",
+      "venue": "ECCV 2026",
+      "url": "https://yujiwen.github.io/memlearner/",
+      "verification_urls": [
+        "https://yujiwen.github.io/memlearner/",
+        "https://xinntao.github.io/",
+        "https://link.springer.com/chapter/10.1007/978-3-032-37595-7_6"
+      ]
+    },
+    {
+      "title": "OmniX: From Unified Panoramic Generation and Perception To Graphics-Ready 3D Scenes",
+      "venue": "ECCV 2026",
+      "url": "https://yukun-huang.github.io/OmniX/",
+      "verification_urls": [
+        "https://yukun-huang.github.io/OmniX/",
+        "https://xinntao.github.io/",
+        "https://link.springer.com/chapter/10.1007/978-3-032-37271-0_30"
+      ]
+    },
+    {
+      "title": "ShotStream: Streaming Multi-Shot Video Generation for Interactive Storytelling",
+      "venue": "ECCV 2026",
+      "url": "https://luo0207.github.io/ShotStream/",
+      "verification_urls": [
+        "https://luo0207.github.io/ShotStream/",
+        "https://xinntao.github.io/",
+        "https://arxiv.org/abs/2603.25746",
+        "https://link.springer.com/chapter/10.1007/978-3-032-37261-1_12"
+      ]
+    },
+    {
+      "title": "AnchorWorld: Embodied Egocentric World Simulation with View-based Evolution Customization",
+      "venue": "NeurIPS 2026",
+      "url": "https://arxiv.org/html/2606.07326",
+      "verification_urls": [
+        "https://arxiv.org/html/2606.07326",
+        "https://xinntao.github.io/",
+        "https://neurips.cc/virtual/2026/poster/150033"
+      ]
+    },
+    {
+      "title": "Edit-R2: Context-Aware Reinforcement Learning for Multi-Turn Image Editing",
+      "venue": "NeurIPS 2026",
+      "url": "https://arxiv.org/html/2606.05950",
+      "verification_urls": [
+        "https://arxiv.org/html/2606.05950",
+        "https://xinntao.github.io/",
+        "https://github.com/yuxiaooye/Edit-R2",
+        "https://neurips.cc/virtual/2026/poster/150113"
+      ]
+    },
+    {
+      "title": "GARDO: Reinforcing Diffusion Models without Reward Hacking",
+      "venue": "NeurIPS 2026",
+      "url": "https://arxiv.org/html/2512.24138",
+      "verification_urls": [
+        "https://arxiv.org/html/2512.24138",
+        "https://xinntao.github.io/",
+        "https://neurips.cc/virtual/2026/poster/150985"
+      ]
+    },
+    {
+      "title": "Position: Next-Generation Game Engines Should Be Built on Interactive Generative Video",
+      "venue": "NeurIPS 2026 Position Paper Track",
+      "url": "https://arxiv.org/html/2503.17359",
+      "verification_urls": [
+        "https://arxiv.org/html/2503.17359",
+        "https://xinntao.github.io/",
+        "https://openreview.net/forum?id=VxQbci6P05"
+      ]
+    },
+    {
+      "title": "Temporal Concentration from Rollout Errors: Implicit Preference Optimization for Text-to-Video Diffusion",
+      "venue": "NeurIPS 2026",
+      "url": "https://arxiv.org/html/2607.28058",
+      "verification_urls": [
+        "https://arxiv.org/html/2607.28058",
+        "https://xinntao.github.io/",
+        "https://neurips.cc/virtual/2026/poster/154737"
+      ]
+    },
+    {
+      "title": "UniCustom: Unified Visual Conditioning for Multi-reference Image Generation",
+      "venue": "NeurIPS 2026",
+      "url": "https://yiyanxu.github.io/UniCustom/",
+      "verification_urls": [
+        "https://yiyanxu.github.io/UniCustom/",
+        "https://xinntao.github.io/",
+        "https://neurips.cc/virtual/2026/poster/155407"
+      ]
+    },
+    {
+      "title": "CineMaster: A 3D-Aware and Controllable Framework for Cinematic Text-to-Video Generation",
+      "venue": "SIGGRAPH 2025",
+      "url": "https://cinemaster-dev.github.io/",
+      "verification_urls": [
+        "https://cinemaster-dev.github.io/",
+        "https://xinntao.github.io/",
+        "https://doi.org/10.1145/3721238.3730755"
+      ]
+    }
+  ],
+  "excluded_records": [
+    {
+      "key": "icml/2025/BOrR7YqKUt",
+      "title": "CoSER: Coordinating LLM-Based Persona Simulation of Established Roles",
+      "verified_at": "2026-12-01",
+      "verification_urls": [
+        "https://neph0s.github.io/",
+        "https://icml.cc/virtual/2025/poster/46115"
+      ]
+    },
+    {
+      "key": "neurips/2025/eumRwpgdMU",
+      "title": "ARIA: Training Language Agents with Intention-driven Reward Aggregation",
+      "verified_at": "2026-12-01",
+      "verification_urls": [
+        "https://aria-agent.github.io/",
+        "https://neph0s.github.io/",
+        "https://openreview.net/forum?id=eumRwpgdMU"
+      ]
+    },
+    {
+      "key": "neurips/2025/y7ahj9RoXQ",
+      "title": "ORIGAMISPACE: Benchmarking Multimodal LLMs in Multi-Step Spatial Reasoning with Mathematical Constraints",
+      "verified_at": "2026-12-01",
+      "verification_urls": [
+        "https://arxiv.org/html/2511.18450",
+        "https://neph0s.github.io/",
+        "https://openreview.net/forum?id=y7ahj9RoXQ"
+      ]
+    },
+    {
+      "key": "iclr/2026/VSNmchfjgB",
+      "title": "Harnessing Uncertainty: Entropy-Modulated Policy Gradients for Long-Horizon LLM Agents",
+      "verified_at": "2026-12-01",
+      "verification_urls": [
+        "https://empgseed-seed.github.io/",
+        "https://neph0s.github.io/",
+        "https://openreview.net/forum?id=VSNmchfjgB"
+      ]
+    },
+    {
+      "key": "icml/2026/YVNn8t1XMX",
+      "title": "Harnessing Uncertainty: Entropy-Modulated Policy Gradients for Long-Horizon LLM Agents",
+      "verified_at": "2026-12-01",
+      "verification_urls": [
+        "https://empgseed-seed.github.io/",
+        "https://neph0s.github.io/",
+        "https://openreview.net/forum?id=YVNn8t1XMX"
+      ]
+    },
+    {
+      "key": "iclr/2026/I88toT6Leg",
+      "title": "The PIMMUR Principles: Ensuring Validity in Collective Behavior of LLM Societies",
+      "verified_at": "2026-12-01",
+      "verification_urls": [
+        "https://arxiv.org/html/2509.18052",
+        "https://neph0s.github.io/",
+        "https://openreview.net/forum?id=I88toT6Leg"
       ]
     }
   ]

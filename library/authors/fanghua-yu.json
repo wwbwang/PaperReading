@@ -1,5 +1,5 @@
 {
-  "retrieved_at": "2026-11-18T02:38:39.987680+00:00",
+  "retrieved_at": "2026-12-01T11:57:54.272462+00:00",
   "sources": [
     {
       "url": "https://vision.insait.ai/publications/",
@@ -81,6 +81,16 @@
       "title": "OSRT: Omnidirectional Image Super-Resolution with Distortion-aware Transformer",
       "venue": "Computer Vision and Pattern Recognition (CVPR), 2023",
       "url": "https://xpixel.group/2022/10/11/OSRT.html?src=lab"
+    },
+    {
+      "title": "SimpleGVR: A Simple Baseline for Latent-Cascaded Generative Video Super-Resolution",
+      "venue": "ICLR 2026",
+      "url": "https://liangbinxie.github.io/",
+      "verification_urls": [
+        "https://liangbinxie.github.io/",
+        "https://proceedings.iclr.cc/paper_files/paper/2026/hash/876b45367d9069f0e91e359c57155ab1-Abstract-Conference.html",
+        "https://openreview.net/forum?id=ZnwBhBZhFb"
+      ]
     }
   ]
 }

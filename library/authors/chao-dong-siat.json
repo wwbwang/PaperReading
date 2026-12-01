@@ -1,5 +1,5 @@
 {
-  "retrieved_at": "2026-12-01T11:24:14.458417+00:00",
+  "retrieved_at": "2026-12-01T11:57:54.272462+00:00",
   "sources": [
     {
       "url": "https://xpixel.group/publication.html",
@@ -461,6 +461,26 @@
       "title": "Enhanced Super-Resolution Generative Adversarial Networks (ESRGAN)",
       "venue": "European Conference on Computer Vision (ECCV), 2018, Workshop",
       "url": "https://www.jasongt.com/publications"
+    },
+    {
+      "title": "SimpleGVR: A Simple Baseline for Latent-Cascaded Generative Video Super-Resolution",
+      "venue": "ICLR 2026",
+      "url": "https://liangbinxie.github.io/",
+      "verification_urls": [
+        "https://liangbinxie.github.io/",
+        "https://proceedings.iclr.cc/paper_files/paper/2026/hash/876b45367d9069f0e91e359c57155ab1-Abstract-Conference.html",
+        "https://openreview.net/forum?id=ZnwBhBZhFb"
+      ]
+    },
+    {
+      "title": "Lumina-OmniLV: A Unified Multimodal Framework for General Low-Level Vision",
+      "venue": "ECCV 2026",
+      "url": "https://andrew0613.github.io/OmniLV_page/",
+      "verification_urls": [
+        "https://andrew0613.github.io/OmniLV_page/",
+        "https://people.ucas.ac.cn/~chaodong",
+        "https://link.springer.com/chapter/10.1007/978-3-032-37041-9_22"
+      ]
     }
   ]
 }
