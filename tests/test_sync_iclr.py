@@ -26,6 +26,49 @@ def record(**overrides):
     return row
 
 
+class SnapshotPublicationTest(unittest.TestCase):
+    def test_failed_mirror_refresh_keeps_the_last_validated_snapshot(self):
+        def fetcher(row):
+            payload = json.dumps([row]).encode()
+            pointer = f"oid sha256:{hashlib.sha256(payload).hexdigest()}\nsize {len(payload)}\n".encode()
+            fetch = Mock()
+            fetch.json.return_value = [{"sha": "abc", "commit": {"committer": {"date": "2026-12-01T00:00:00Z"}}}]
+            fetch.get.side_effect = [pointer, payload]
+            return fetch
+
+        with tempfile.TemporaryDirectory() as directory:
+            output = Path(directory)
+            (output / "raw").mkdir()
+
+            def refresh(row):
+                return sync.sync_snapshot(fetcher(row), output, "papercopilot", True, 100, "main", 2027)
+
+            baseline = refresh(record(rating="1;2;3"))
+            files = (*sync.MIRROR_FILES, *baseline["output_sha256"], "validation.json", "manifest.json")
+            original = {name: (output / name).read_bytes() for name in files}
+            updated = record(title="Revised title", rating="1;2;4")
+            with patch.object(sync, "validate", side_effect=ValueError("validation failed")):
+                with self.assertRaisesRegex(ValueError, "validation failed"):
+                    refresh(updated)
+            self.assertEqual(original, {name: (output / name).read_bytes() for name in files})
+
+            original_replace = Path.replace
+
+            def interrupted_replace(path, destination):
+                if destination == output / "reviews.csv" and "previous" not in path.parts:
+                    raise OSError("publication interrupted")
+                return original_replace(path, destination)
+
+            with patch.object(Path, "replace", interrupted_replace):
+                with self.assertRaisesRegex(OSError, "publication interrupted"):
+                    refresh(updated)
+            self.assertEqual(original, {name: (output / name).read_bytes() for name in files})
+            self.assertFalse(list((output / "raw").glob(".snapshot-*")))
+            refresh(updated)
+            self.assertEqual(json.loads((output / "papers.jsonl").read_text())["title"], "Revised title")
+            self.assertTrue(json.loads((output / "validation.json").read_text())["passed"])
+
+
 class ScoresTest(unittest.TestCase):
     def test_official_venue_ids_preserve_decisions_and_acceptance_counts(self):
         from scripts.build_library import decision_counts

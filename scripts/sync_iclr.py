@@ -8,6 +8,7 @@ import hashlib
 import json
 import re
 import sys
+import tempfile
 import time
 from collections import Counter
 from datetime import datetime, timezone
@@ -23,7 +24,9 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 from scripts.paper_keywords import public_author_names
 from scripts.review_text import public_notes, reviewer_alias
+from scripts.validate_iclr import validate
 REVIEW_FIELDS = ["rating", "confidence", "soundness", "presentation", "contribution", "informativeness"]
+MIRROR_FILES = ("raw/papercopilot.json", "raw/papercopilot_source.json")
 
 
 def now():
@@ -323,6 +326,51 @@ def export(records, provenance, output, track, year=2027):
     return manifest
 
 
+def publish_snapshot(staging, output, files):
+    previous = staging / "previous"
+    previous.mkdir()
+    for name in files:
+        destination = output / name
+        if destination.exists():
+            (previous / name).parent.mkdir(parents=True, exist_ok=True)
+            (previous / name).hardlink_to(destination)
+
+    published = []
+    try:
+        for name in files:
+            (staging / name).replace(output / name)
+            published.append(name)
+    except BaseException:
+        for name in reversed(published):
+            backup = previous / name
+            if backup.exists():
+                backup.replace(output / name)
+            else:
+                (output / name).unlink()
+        raise
+
+
+def sync_snapshot(fetcher, output, source, refresh, page_size, track, year):
+    raw = output / "raw"
+    with tempfile.TemporaryDirectory(prefix=".snapshot-", dir=raw) as directory:
+        staging = Path(directory)
+        if source == "openreview":
+            records, provenance = official_records(fetcher, raw, refresh, page_size, year)
+            mirror_files = ()
+        else:
+            (staging / "raw").mkdir()
+            for name in MIRROR_FILES:
+                if (output / name).is_file():
+                    (staging / name).hardlink_to(output / name)
+            records, provenance = mirror_records(fetcher, staging / "raw", refresh, year)
+            mirror_files = MIRROR_FILES
+        manifest = export(records, provenance, staging, track, year)
+        del records
+        validate(staging)
+        publish_snapshot(staging, output, (*mirror_files, *manifest["output_sha256"], "validation.json", "manifest.json"))
+        return manifest
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--year", type=int, choices=[2026, 2027], default=2027)
@@ -342,20 +390,18 @@ def main():
     raw = args.output / "raw"
     raw.mkdir(exist_ok=True)
     fetcher = Fetcher(args.no_env_proxy)
-    try:
-        if args.source == "openreview":
-            records, provenance = official_records(fetcher, raw, args.refresh, args.page_size, args.year)
-        else:
-            records, provenance = mirror_records(fetcher, raw, args.refresh, args.year)
-        manifest = export(records, provenance, args.output, args.track, args.year)
-    except Exception as exc:
-        message = f"{type(exc).__name__}: {exc}"
-        error = {"source": args.source, "failed_at": now(), "error": message}
-        if isinstance(exc, HTTPError):
-            error.update(http_status=exc.code, response=exc.read().decode(errors="replace")[:2000])
-        save_json(raw / "last_error.json", error)
-        print(message, file=sys.stderr)
-        return 1
+    with (raw / ".snapshot-write.lock").open("ab") as lock:
+        fcntl.flock(lock, fcntl.LOCK_EX)
+        try:
+            manifest = sync_snapshot(fetcher, args.output, args.source, args.refresh, args.page_size, args.track, args.year)
+        except Exception as exc:
+            message = f"{type(exc).__name__}: {exc}"
+            error = {"source": args.source, "failed_at": now(), "error": message}
+            if isinstance(exc, HTTPError):
+                error.update(http_status=exc.code, response=exc.read().decode(errors="replace")[:2000])
+            save_json(raw / "last_error.json", error)
+            print(message, file=sys.stderr)
+            return 1
     print(json.dumps({k: manifest[k] for k in ["paper_count", "review_count", "papers_without_ratings"]}))
     return 0
 

@@ -11,6 +11,14 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 
+def mirror_scores(value, count):
+    if not count or value is None or value == "":
+        return [None] * count
+    tokens = str(value).split(";")
+    return [None if token.strip().lower() in ("", "null", "none", "nan", "n/a")
+            else float(token.partition(":")[0]) for token in tokens]
+
+
 def validate(directory):
     manifest = json.loads((directory / "manifest.json").read_text())
     allowed_ratings = manifest.get("rating_scale", {}).get("values", [0, 2, 4, 6, 8, 10])
@@ -57,15 +65,11 @@ def validate(directory):
         for row in source:
             paper = by_id[row.get("openreview_forum") or row["id"]]
             assert paper["title"] == row["title"] and paper["abstract"] == (row.get("abstract") or None)
-            expected = [] if not row.get("reviewers") else [
-                None if token.strip().lower() in ("", "null", "none", "nan", "n/a") else float(token)
-                for token in row["rating"].split(";")
-            ]
+            count = len(paper["reviews"])
+            expected = mirror_scores(row.get("rating"), count)
             assert paper["ratings"] == expected, f"Source rating mismatch: {paper['id']}"
             for field in ["confidence", "soundness", "presentation", "contribution", "informativeness"]:
-                tokens = str(row.get(field)).split(";") if row.get(field) else [""] * len(paper["reviews"])
-                numbers = [None if t.strip().lower() in ("", "null", "none", "nan", "n/a")
-                           else float(t) for t in tokens]
+                numbers = mirror_scores(row.get(field), count)
                 assert [r.get(field) for r in paper["reviews"]] == numbers
         source_matches = len(source)
     for name, expected in manifest["output_sha256"].items():
@@ -80,11 +84,11 @@ def validate(directory):
               "official_full_coverage_verified": manifest["provenance"]["official_coverage_verified"],
               "pdf_accessibility_verified": False}
     (directory / "validation.json").write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n")
-    print(json.dumps(report, ensure_ascii=False, indent=2))
+    return report
 
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("directory", nargs="?", type=Path,
                         default=Path(__file__).resolve().parents[1] / "iclr2027")
-    validate(parser.parse_args().directory)
+    print(json.dumps(validate(parser.parse_args().directory), ensure_ascii=False, indent=2))
