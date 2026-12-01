@@ -4,6 +4,7 @@ const AWARDS = [
   "Best Work in Progress Paper",
   "Best Open Source Software", "Best Interactive Art", "Honorable Mention – Interactive Art",
   "Best Demo", "Best Demo Finalist", "Most Popular Demo", "Best Interactive Experience Demo",
+  "Challenge Winner", "Challenge Third Place", "Perceptual Quality Award", "Restoration Fidelity Award",
   "Distinguished Paper", "Editors' Choice", "Honorable Mention", "Student Honorable Mention", "Runner-Up", "Award Candidate", "Top 3%",
   "CVPR Compute Gold Star", "CVPR Compute Transparency Champion", "Efficient CVPR Badge",
 ];

@@ -15848,7 +15848,7 @@
   },
   "ntire/2026": {
     "source": "https://cvlai.net/ntire/2026/#schedule",
-    "note": "官方日程列出 76 个具名海报，其中 69 篇可对应 CVF 论文集，另 7 项仅核实海报展示。13 篇挑战报告已与日程中明确标为现场的场次对应。",
+    "note": "官方日程列出 76 个具名海报，其中 69 篇可对应 CVF 论文集，另 7 项仅核实海报展示。13 篇挑战报告已与日程中明确标为现场的场次对应。挑战赛奖项按组委会证书核对到 20 条本地论文或海报记录。点击奖项标签可查看对应证书页。",
     "sources": [
       "https://cvlai.net/ntire/2026/#schedule",
       "https://cvpr.thecvf.com/virtual/2026/workshop/36029",
@@ -15952,7 +15952,49 @@
     },
     "groupSources": {
       "Poster": "https://cvlai.net/ntire/2026/#schedule",
-      "Oral": "https://cvlai.net/ntire/2026/#schedule"
+      "Oral": "https://cvlai.net/ntire/2026/#schedule",
+      "Challenge Winner": "https://cvlai.net/ntire/2026/NTIRE2026awards_certificates.pdf",
+      "Runner-Up": "https://cvlai.net/ntire/2026/NTIRE2026awards_certificates.pdf",
+      "Challenge Third Place": "https://cvlai.net/ntire/2026/NTIRE2026awards_certificates.pdf",
+      "Honorable Mention": "https://cvlai.net/ntire/2026/NTIRE2026awards_certificates.pdf",
+      "Perceptual Quality Award": "https://cvlai.net/ntire/2026/NTIRE2026awards_certificates.pdf",
+      "Restoration Fidelity Award": "https://cvlai.net/ntire/2026/NTIRE2026awards_certificates.pdf"
+    },
+    "groupEvidence": {
+      "Challenge Winner": {
+        "2e09f613d83931bb76d4b5a0": "https://cvlai.net/ntire/2026/NTIRE2026awards_certificates.pdf#page=68",
+        "2f556c9573df2ce8808afa75": "https://cvlai.net/ntire/2026/NTIRE2026awards_certificates.pdf#page=101",
+        "48901bbbda9de623d22ea0ad": "https://cvlai.net/ntire/2026/NTIRE2026awards_certificates.pdf#page=52",
+        "5793e967d76ad9511a383c51": "https://cvlai.net/ntire/2026/NTIRE2026awards_certificates.pdf#page=92",
+        "9740c72ab701336bfa1ec79f": "https://cvlai.net/ntire/2026/NTIRE2026awards_certificates.pdf#page=65",
+        "9ab6c66ab3206f36cbc60446": "https://cvlai.net/ntire/2026/NTIRE2026awards_certificates.pdf#page=37",
+        "c6d0868b00048e070dc0b220": "https://cvlai.net/ntire/2026/NTIRE2026awards_certificates.pdf#page=78"
+      },
+      "Runner-Up": {
+        "60cf6becd6ebf71f08b9a319": "https://cvlai.net/ntire/2026/NTIRE2026awards_certificates.pdf#page=40",
+        "90b96f1ca5dc5d17fa80a76d": "https://cvlai.net/ntire/2026/NTIRE2026awards_certificates.pdf#page=4",
+        "988c6fe6c0a374e15f145286": "https://cvlai.net/ntire/2026/NTIRE2026awards_certificates.pdf#page=102",
+        "a5803da3a5bf44f622d632e9": "https://cvlai.net/ntire/2026/NTIRE2026awards_certificates.pdf#page=44",
+        "ea3b2418752fb3c65557307d": "https://cvlai.net/ntire/2026/NTIRE2026awards_certificates.pdf#page=121"
+      },
+      "Challenge Third Place": {
+        "000cc4c2cb356cb01a8ac3ea": "https://cvlai.net/ntire/2026/NTIRE2026awards_certificates.pdf#page=94",
+        "116cc205c36b374649fa65c5": "https://cvlai.net/ntire/2026/NTIRE2026awards_certificates.pdf#page=80",
+        "2ce663176756c13f49cfb451": "https://cvlai.net/ntire/2026/NTIRE2026awards_certificates.pdf#page=109",
+        "9ab6c66ab3206f36cbc60446": "https://cvlai.net/ntire/2026/NTIRE2026awards_certificates.pdf#page=36",
+        "ntire-2026-poster-260-1": "https://cvlai.net/ntire/2026/NTIRE2026awards_certificates.pdf#page=97"
+      },
+      "Honorable Mention": {
+        "5fb86fd1ec9c518fa4cabd2e": "https://cvlai.net/ntire/2026/NTIRE2026awards_certificates.pdf#page=55",
+        "ntire-2026-poster-203-2": "https://cvlai.net/ntire/2026/NTIRE2026awards_certificates.pdf#page=33"
+      },
+      "Perceptual Quality Award": {
+        "2cffc3c72c53a1261b213260": "https://cvlai.net/ntire/2026/NTIRE2026awards_certificates.pdf#page=74"
+      },
+      "Restoration Fidelity Award": {
+        "2cffc3c72c53a1261b213260": "https://cvlai.net/ntire/2026/NTIRE2026awards_certificates.pdf#page=77",
+        "61ffc033fa688a0896b78f46": "https://cvlai.net/ntire/2026/NTIRE2026awards_certificates.pdf#page=75"
+      }
     },
     "officialCounts": {
       "Poster": 76,
