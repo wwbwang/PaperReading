@@ -14,7 +14,7 @@ import threading
 import tempfile
 import unicodedata
 from datetime import datetime, timezone
-from collections import defaultdict
+from collections import Counter, defaultdict
 from difflib import SequenceMatcher
 from pathlib import Path
 from urllib.error import HTTPError
@@ -224,7 +224,8 @@ def repair_mirror_links(venue, year, papers):
             verified_arxiv = verified_doi
             if roster:
                 verified_arxiv = ((not doi or verified_doi)
-                                  and source.get("arxiv_title") == updated.get("title", paper["title"])
+                                  and source.get("arxiv_title") in (updated.get("title", paper["title"]),
+                                                                     *paper.get("title_aliases", ()))
                                   and roster == roster_signature(updated.get("authors", paper.get("authors"))))
             if verified_arxiv:
                 updated["arxiv_url"] = arxiv
@@ -246,10 +247,13 @@ def apply_program_titles(directory, papers):
         record = corrections.get(paper["id"])
         if not record or record["program_url"] not in (paper.get("paper_url"), paper.get("program_url")):
             continue
-        aliases = list(dict.fromkeys(t for t in [*record["aliases"], *paper.get("title_aliases", ()), paper["title"]]
-                                     if t != record["title"]))
-        updated = {"title": record["title"], "title_aliases": aliases}
-        if record.get("pdf_url"):
+        cvf_wacv = ((paper.get("venue"), paper.get("year"), paper.get("source"))
+                    == ("wacv", 2027, "CVF 官方公开论文集"))
+        title = paper["title"] if cvf_wacv else record["title"]
+        aliases = list(dict.fromkeys(t for t in [*record["aliases"], *paper.get("title_aliases", ()),
+                                               paper["title"], record["title"]] if t != title))
+        updated = {"title": title, "title_aliases": aliases}
+        if record.get("pdf_url") and not (cvf_wacv and paper.get("pdf_url")):
             updated["pdf_url"] = record["pdf_url"]
         if any(paper.get(key) != value for key, value in updated.items()):
             paper.update(updated)
@@ -489,21 +493,31 @@ def merge_cvf_findings(cache, venue, year, papers, previous, *, cached_only=Fals
 
 def retain_cvf_program_ids(rows, supplement):
     """Keep reading and presentation IDs when a program paper gains a CVF record."""
+    def titles(paper):
+        return tuple(filter(None, (paper["title"], paper.get("previous_title"))))
+
+    def match_key(title):
+        return keyword_search_text(title).replace(" ", "")
+
     scheduled = defaultdict(list)
     for line in supplement.read_text().splitlines():
         paper = json.loads(line)
-        scheduled[keyword_search_text(paper["title"]).replace(" ", "")].append(paper)
-    published = defaultdict(list)
-    for paper in rows:
-        published[keyword_search_text(paper["title"]).replace(" ", "")].append(paper)
-    for key, papers in published.items():
-        candidates = scheduled.get(key, ())
-        if len(papers) != 1 or len(candidates) != 1:
-            continue
-        paper, previous = papers[0], candidates[0]
         authors = roster_signature(paper["authors"])
-        if authors and authors == roster_signature(previous["authors"]):
+        if authors:
+            for key in {match_key(title) for title in titles(paper)}:
+                scheduled[key, authors].append(paper)
+    matches = []
+    for paper in rows:
+        candidates = scheduled.get((match_key(paper["title"]), roster_signature(paper["authors"])), ())
+        if len(candidates) == 1:
+            matches.append((paper, candidates[0]))
+    claims = Counter(previous["id"] for _, previous in matches)
+    for paper, previous in matches:
+        if claims[previous["id"]] == 1:
             paper["id"] = previous["id"]
+            aliases = list(dict.fromkeys(title for title in titles(previous) if title != paper["title"]))
+            if aliases:
+                paper["title_aliases"] = aliases
 
 
 def acm_pdf(doi, links):
@@ -788,7 +802,9 @@ def merge_program_papers(venue, year, rows, path=None):
             updated = {}
             if doi(same_id) and doi(paper) and doi(same_id) != doi(paper):
                 raise ValueError(f"Conflicting publication DOI: {paper['id']}")
-            if title_key(same_id) != key:
+            cvf_wacv = ((venue, year) == ("wacv", 2027) and same_id.get("source") == "CVF 官方公开论文集"
+                        and paper.get("source") == "WACV 2027 官方录用名单")
+            if title_key(same_id) != key and not (cvf_wacv and paper["title"] in same_id.get("title_aliases", ())):
                 if not prior_title or same_id["title"] != prior_title:
                     raise ValueError(f"Conflicting program ID: {paper['id']}")
                 updated["title"] = paper["title"]
@@ -819,6 +835,8 @@ def merge_program_papers(venue, year, rows, path=None):
                   and same_id.get("program_url") and not same_id.get("abstract_url")):
                 updated["abstract_url"] = same_id["program_url"]
             for field in ("program_type", "program_url", "challenge_report_url"):
+                if cvf_wacv and paper.get("unavailable_paper_url") and field in {"program_type", "program_url"}:
+                    continue
                 if paper.get(field) and paper[field] != same_id.get(field):
                     updated[field] = paper[field]
             if paper.get("paper_url") and paper["paper_url"] != same_id.get("paper_url") and (not same_id.get("paper_url") or "#:~:text=" in same_id["paper_url"] or same_id["paper_url"] == paper.get("program_url") or
@@ -1305,7 +1323,8 @@ def iclr_reference(local_path):
 
 
 def uses_mirror(venue, year):
-    return (venue not in ISSNS and venue != "accv" and (venue, year) not in {("iclr", 2026), ("iclr", 2027)}
+    return (venue not in ISSNS and venue != "accv"
+            and (venue, year) not in {("iclr", 2026), ("iclr", 2027), ("wacv", 2027)}
             and not not_held(venue, year))
 
 
@@ -1409,6 +1428,9 @@ def sync_one(venue, year, tree, refresh=False, refresh_sources=False):
             elif venue == "accv":
                 rows = accv_official_papers(cache, year, directory)
                 meta.update(source_label="ACCV 官方录取名单及主会议程", official_coverage_verified=True)
+            elif (venue, year) == ("wacv", 2027):
+                rows = cvf(cache, venue, year)
+                meta.update(source_label="CVF 官方公开论文集", official_coverage_verified=True)
             else:
                 mirror_error = tree.get("error")
                 if mirror_error:

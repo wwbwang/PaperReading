@@ -388,6 +388,8 @@ CVPR 2026 的 26 条 CVF 失效记录中，另有 6 条可从详情打开可核�
 
 WACV 2027 本地保留 1,075 篇记录，其中 387 篇可直接打开 arXiv。12 月 1 日复查官方结构化日程的 1,069 篇均为 Poster。补入日程列出的 49 个可访问项目页或代码仓库，以及通过这些链接核实的 9 个 arXiv 版本。TMAL 的题名按官方日程更新，旧题名仍可用于搜索。11 月 29 日，官方录取名单与虚拟会场目录均列出 1,069 篇。其余 6 篇的旧论文页返回 404，保留此前收录的题名、署名和摘要，录取及展示状态待核实。15 篇已按官方页面更新题名，旧题名仍可搜索。VideoSketcher 的 arXiv 链接按摘要和全体署名核对，署名 Alex Schwing 和 Alexander Schwing 对应同一人。 另一条历史记录的作者稿按同题、共有作者和摘要内容核对。该版本另列两位作者，站内保留旧官方日程署名。ACCV 2026 新增 108 个 arXiv 入口，ICASSP 2025、2026 分别新增 1,010 和 1,382 个，ICIP 2025、2026 分别新增 128 和 148 个。按出版 DOI，或按题名与完整公开署名核对。新链接保存在 `library/paper-links/`。[WACV 2027 官方录用名单](https://wacv.thecvf.com/Conferences/2027/AcceptedPapers) · [虚拟会场论文目录](https://wacv.thecvf.com/static/virtual/data/wacv-2027-orals-posters.json) · [VideoSketcher 作者稿](https://arxiv.org/abs/2602.15819v2) · [同题作者稿的 v1](https://arxiv.org/abs/2608.29705v1) · [arXiv 元数据版本 313](https://www.kaggle.com/datasets/Cornell-University/arxiv/versions/313)
 
+WACV 2027 论文集上线后，运行 `python scripts/sync_library.py --venues wacv --years 2027 --refresh-sources` 从 CVF 更新。正式论文按当前或已核实的旧日程题名与完整署名唯一对应时，沿用论文 ID，书签和阅读状态继续可用。列表展示出版题名，日程题名仍可搜索。正式摘要缺失时，继续展示已有的日程摘要及其来源。匹配到正式论文的历史记录会移除已失效的日程链接。[WACV 官方发布安排](https://wacv.thecvf.com/Conferences/2027/AuthorGuides)
+
 WACV 2027 的历史记录 Sparse Groundings 已关联 ICML 2026 Mechanistic Interpretability 工作坊官方海报。按相同题名、共同作者和摘要内容核对两版。工作坊版另列一位作者。论文详情保留 WACV 历史记录的署名和待核实状态。[工作坊官方海报](https://mechinterpworkshop.com/posters/virtual/#:~:text=Sparse%20Groundings) · [作者主页](https://pipeparodi.com/)
 
 点云 DCS-Net 的历史记录已关联作者主页列出的 arXiv v4。两版的第一作者、方法名称和摘要内容对应，题名和共同作者名单不同。站内详情单独标注作者稿，并保留旧日程署名和待核实状态。[arXiv v4](https://arxiv.org/abs/2402.02088v4) · [第一作者论文目录](https://gentlefress.github.io/publications/)

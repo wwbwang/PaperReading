@@ -247,6 +247,73 @@ class LibraryTests(unittest.TestCase):
             self.assertEqual(merge_program_papers("wacv", 2027, papers, path), 0)
         self.assertEqual(papers, [{**current, "abstract": previous["abstract"]}])
 
+    def test_wacv_proceedings_refresh_retains_ids_and_does_not_relink_retired_posters(self):
+        venue, year = "wacv", 2027
+        author = ["Example Author"]
+        program_url = "https://wacv.thecvf.com/virtual/2027/poster/123"
+        cvf_url = "https://openaccess.thecvf.com/content/WACV2027/html/record.html"
+        pdf_url = "https://openaccess.thecvf.com/content/WACV2027/papers/record.pdf"
+        earlier = dict(base(venue, year, "stable-id", "Updated schedule title", program_url),
+                       authors=author, source="WACV 2027 官方录用名单", status="Poster",
+                       previous_title="Earlier schedule title", program_url=program_url)
+        retired = dict(base(venue, year, "retired-id", "Retired poster", program_url + "4"),
+                       authors=author, source=earlier["source"], status="Unknown", program_url=program_url + "4",
+                       unavailable_paper_url=program_url + "4", program_type="旧日程")
+        published = dict(base(venue, year, "cvf-id", earlier["previous_title"], cvf_url),
+                         authors=author, source="CVF 官方公开论文集", pdf_url=pdf_url)
+        recovered = dict(base(venue, year, "cvf-retired", retired["title"], cvf_url + "?second"),
+                         authors=author, source=published["source"], abstract="Published abstract")
+        with tempfile.TemporaryDirectory() as folder, patch.object(sync, "DATA", Path(folder)), \
+                patch.object(sync, "cvf", return_value=[published, recovered]), \
+                patch.object(sync, "mirror", side_effect=AssertionError("WACV must use the official proceedings")), \
+                patch.object(sync, "verified_links", return_value={}):
+            data = Path(folder)
+            program = data / "presentations/wacv-2027-papers.jsonl"
+            program.parent.mkdir()
+            program.write_text("\n".join(map(json.dumps, (earlier, retired))))
+            abstracts = data / "abstracts/wacv-2027.jsonl"
+            abstracts.parent.mkdir()
+            abstracts.write_text(json.dumps(dict(id=earlier["id"], title=earlier["title"],
+                                                 abstract="Cached schedule abstract", abstract_source="官方日程摘要",
+                                                 abstract_url=program_url)) + "\n")
+            edition = data / "wacv/2027"
+            edition.mkdir(parents=True)
+            (edition / "program-titles.jsonl").write_text(json.dumps(dict(id=earlier["id"], title=earlier["title"],
+                      aliases=[earlier["previous_title"]], program_url=program_url)) + "\n")
+
+            sync_one(venue, year, {}, refresh=True)
+            manifest = json.loads((edition / "manifest.json").read_text())
+            self.assertEqual(manifest["paper_count"], 2)
+            self.assertEqual(manifest["source_label"], published["source"])
+            records = edition / "papers.jsonl"
+            original = records.read_bytes()
+            rows = {row["id"]: row for row in map(json.loads, original.splitlines())}
+            self.assertEqual(set(rows), {"stable-id", "retired-id"})
+            first = rows["stable-id"]
+            self.assertEqual(first["title"], earlier["previous_title"])
+            self.assertEqual(first["title_aliases"], [earlier["title"]])
+            self.assertEqual((first["status"], first["program_url"], first["pdf_url"]), ("Poster", program_url, pdf_url))
+            self.assertEqual(first["abstract"], "Cached schedule abstract")
+            self.assertEqual(first["abstract_url"], program_url)
+            second = rows["retired-id"]
+            self.assertEqual(second["status"], "Published")
+            self.assertFalse({"program_url", "unavailable_paper_url", "program_type"} & second.keys())
+            sync_one(venue, year, {})
+            self.assertEqual(records.read_bytes(), original)
+
+    def test_wacv_proceedings_matches_require_a_unique_roster_and_id(self):
+        previous = dict(id="stable", title="New title", previous_title="Old title", authors=["Example Author"])
+        papers = [dict(id="one", title="Old title", authors=previous["authors"]),
+                  dict(id="two", title="New title", authors=previous["authors"]),
+                  dict(id="three", title="New title", authors=["Different Author"])]
+        with tempfile.TemporaryDirectory() as folder:
+            path = Path(folder) / "program.jsonl"
+            path.write_text(json.dumps(previous) + "\n")
+            sync.retain_cvf_program_ids(papers, path)
+            self.assertEqual([p["id"] for p in papers], ["one", "two", "three"])
+            sync.retain_cvf_program_ids(papers[1:], path)
+            self.assertEqual([p["id"] for p in papers], ["one", "stable", "three"])
+
     def test_ijcv_keywords_use_the_visible_list_and_require_exact_doi(self):
         doi = "10.1007/s11263-026-02801-7"
         page = (f'<meta name="citation_doi" content="{doi}"/>'

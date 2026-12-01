@@ -89,7 +89,10 @@ def apply_abstracts(venue, year, papers, directory=LIBRARY / 'abstracts'):
                 managed = paper.get('abstract_url') and (source_priority(old_source) or old_source == entry['abstract_source'])
                 if not managed or source_priority(entry['abstract_source']) > source_priority(old_source):
                     continue
-        if title_key(entry['title']) != title_key(paper['title']):
+        titles = [paper['title']]
+        if (venue, year) == ('wacv', 2027) and paper.get('source') == 'CVF 官方公开论文集':
+            titles.extend(paper.get('title_aliases', ()))
+        if title_key(entry['title']) not in map(title_key, titles):
             # BMVC's acceptance listing and proceedings use the same submission ID even after a title revision.
             match = re.fullmatch(r'bmvc-2026-(\d+)', paper['id']) if (venue, year) == ('bmvc', 2026) else None
             if not match or entry['abstract_url'] != f'https://bmvc2026.bmva.org/proceedings/papers/paper_{int(match[1]):05d}/':

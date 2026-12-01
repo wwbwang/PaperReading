@@ -71,10 +71,11 @@ class PresentationTests(unittest.TestCase):
         schedule = "https://wacv.thecvf.com/virtual/2027/poster/2442"
         formal = "https://openaccess.thecvf.com/content/WACV2027/html/Example.html"
         previous = base(venue, year, "saved-id", "An example: paper", schedule)
-        previous.update(authors=["First Author", "Second Author"], status="Poster", program_url=schedule)
+        previous.update(authors=["First Author", "Second Author"], status="Poster", program_url=schedule,
+                        source="WACV 2027 官方录用名单")
         conflicting = dict(previous, id="other-saved-id", title="Some other title")
         paper = base(venue, year, "cvf-id", "An example paper", formal)
-        paper.update(authors=previous["authors"], pdf_url=formal.replace(".html", ".pdf"),
+        paper.update(authors=previous["authors"], pdf_url=formal.replace(".html", ".pdf"), source="CVF 官方公开论文集",
                      abstract="The full abstract from the official proceedings.")
         different = dict(paper, id="other-cvf-id", title="Some other title", authors=["Different Author"])
         with tempfile.TemporaryDirectory() as folder, patch("scripts.sync_library.DATA", Path(folder)), \
@@ -91,4 +92,5 @@ class PresentationTests(unittest.TestCase):
             self.assertEqual(path.read_bytes(), first)
         rows = {row["id"]: row for row in map(json.loads, first.splitlines())}
         self.assertEqual(set(rows), {"saved-id", "other-cvf-id"})
-        self.assertEqual(rows["saved-id"], {**paper, "id": "saved-id", "status": "Poster", "program_url": schedule})
+        self.assertEqual(rows["saved-id"], {**paper, "id": "saved-id", "status": "Poster", "program_url": schedule,
+                                           "title_aliases": [previous["title"]]})
