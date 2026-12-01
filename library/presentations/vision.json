@@ -5494,7 +5494,7 @@
       "Highlight",
       "Award Candidate"
     ],
-    "note": "主会六场日程可逐篇核对 4,068 篇海报。官网 Highlight 名单有 575 篇，另有 1 篇见于主会手册，合计可逐篇核对 576 篇。手册概览记载 4,072 篇海报邀请和 578 篇 Highlight。74 篇奖项候选均已逐篇核对。Findings 单独举办，Oral 和 Highlight 可同时具有 Poster 标签。 计算报告奖项仅覆盖已按作者或机构公告核实的主会论文，完整获奖名单待核实。点击论文的奖项标签可查看逐篇来源。",
+    "note": "主会六场日程可逐篇核对 4,068 篇海报。官网 Highlight 名单有 575 篇，另有 1 篇见于主会手册，合计可逐篇核对 576 篇。手册概览记载 4,072 篇海报邀请和 578 篇 Highlight。74 篇奖项候选均已逐篇核对。Findings 单独举办，Oral 和 Highlight 可同时具有 Poster 标签。计算报告奖项按作者或机构公告逐篇核实，覆盖主会及 Findings 已核实的记录，完整获奖名单待核实。点击论文的奖项标签可查看逐篇来源。",
     "source": "https://media.eventhosts.cc/Conferences/CVPR2026/CVPR_main_conf_2026_15.pdf#page=3",
     "sources": [
       "https://cvpr.thecvf.com/Conferences/2026/Schedule?type=Poster",
@@ -9584,6 +9584,8 @@
       "CVPR Compute Transparency Champion": {
         "1065ed413343547fe9d5bb1f": "https://www.linkedin.com/posts/zeeshan-hayder-993b02b7_cvpr2026-efficientcvpr-computetransparencychampion-activity-7469594968249155585-gRAB",
         "2cbd986d255d4c0c38ea9496": "https://kevinliu-osu.github.io/awards/index.html",
+        "38c99816ac4ea36fe7fd8059": "https://web.suda.edu.cn/future/2022/0926/c43329a24794/page12.psp",
+        "412e205be38d0a10c2412c50": "https://github.com/HyunJunSik/StreamLined/#our-paper-has-been-honored-with-the-cvpr-compute-transparency-champion-award",
         "455ae7a147464c6a789cfd25": "https://eng.unimelb.edu.au/ingenium/feit-researchers-recognised-for-their-work-in-computer-vision-and-anomaly-detection",
         "592309253983612a00adddd2": "https://jianwang-cmu.github.io/",
         "61edd18b58dfaa924f894d2b": "https://liangqiong.github.io/",
