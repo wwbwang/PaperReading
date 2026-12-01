@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useRef, useState } from "react";
+import { useCallback, useEffect, useLayoutEffect, useRef, useState } from "react";
 
 const HISTORY_KEY = "paperreadingFilters";
 
@@ -16,7 +16,25 @@ export function usePaperFilterHistory(defaultTopicMode) {
   const [filters, setFilters] = useState(() => readFilters(window.history.state));
   const current = useRef(filters);
   const typing = useRef(null);
+  const previousPreference = useRef();
   const finishTyping = useCallback(() => { typing.current = null; }, []);
+
+  useLayoutEffect(() => {
+    const reload = previousPreference.current === undefined
+      && window.performance.getEntriesByType("navigation")[0]?.type === "reload";
+    const preferenceChanged = previousPreference.current !== undefined
+      && previousPreference.current !== defaultTopicMode;
+    previousPreference.current = defaultTopicMode;
+    const previous = current.current;
+    if ((!reload && !preferenceChanged) || previous.topicMode == null || previous.topicMode === defaultTopicMode) return;
+
+    // Update the active entry without altering filters saved in earlier entries.
+    const next = { ...previous, topicMode: defaultTopicMode, page: 0 };
+    window.history.replaceState({ ...window.history.state, [HISTORY_KEY]: next }, "");
+    typing.current = null;
+    current.current = next;
+    setFilters(next);
+  }, [defaultTopicMode]);
 
   useEffect(() => {
     function restore(event) {
