@@ -1,5 +1,6 @@
 import { readingState, element, externalLink, portalPaperAliases } from "/reading-state.mjs";
 import { browserStorage, paperReadingState, AUTHOR_PREFERENCES_KEY, PAPER_READING_PREFIX } from "/author-assets/paper-reading-state.mjs";
+import { openReadingGroupMenu } from "/author-assets/reading-group-menu.mjs";
 import { renderPaperTitle } from "/paper-title.mjs";
 import { copyText } from "/author-assets/copy-text.mjs";
 
@@ -171,7 +172,13 @@ function paperCard(paper) {
     storageStatus();render();
   });
   const actions = element("div", undefined, "reading-actions");
-  actions.append(queue, button);
+  const group = element("button", "分组", "read-button");
+  group.type = "button";
+  group.dataset.readingAction = "group";
+  const groupMenu = event => openReadingGroupMenu(event, reading, { ...paper, label: paper.venueLabel }, render);
+  card.addEventListener("contextmenu", groupMenu);
+  group.addEventListener("click", groupMenu);
+  actions.append(queue, group, button);
   card.append(body, actions);return card;
 }
 function render() {

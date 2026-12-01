@@ -9,6 +9,29 @@ function memoryStorage(value = null) {
     removeItem: key => data.delete(key), get length() { return data.size; }, key: index => [...data.keys()][index] ?? null };
 }
 
+test("reading groups share canonical papers and only remove the selected membership", () => {
+  const storage = memoryStorage();
+  const old = "iclr/2027/old", key = "iclr/2027/new";
+  storage.setItem(PAPER_READING_PREFIX + old, JSON.stringify({ title: "Paper", label: "ICLR", addedAt: 10 }));
+  const state = paperReadingState(storage, { [old]: key });
+  const otherTab = paperReadingState(storage, { [old]: key });
+  const first = state.createGroup("复原");
+  const second = state.createGroup("编辑");
+  assert.equal(state.createGroup(" 复原 "), null);
+  state.addToGroup({ key: old, title: "Paper", label: "ICLR" }, first.id);
+  state.addToGroup({ key, title: "Paper", label: "ICLR" }, second.id);
+  assert.deepEqual(otherTab.pendingPapers().map(p => [p.key, p.addedAt, p.groupIds]), [[key, 10, [first.id, second.id]]]);
+  state.removeFromGroup(old, first.id);
+  assert.deepEqual(otherTab.paperGroups(key), [second.id]);
+  assert.ok(otherTab.isPending(key));
+  assert.equal(state.renameGroup(second.id, "复原"), false);
+  assert.ok(state.renameGroup(second.id, "视频编辑"));
+  assert.equal(otherTab.groups()[1].name, "视频编辑");
+  state.deleteGroup(second.id);
+  assert.deepEqual(otherTab.pendingPapers()[0].groupIds, []);
+  assert.ok(otherTab.isPending(key));
+});
+
 test("initial author follows persist even after explicitly unfollowing everyone", () => {
   const storage = memoryStorage(), state = readingState(["dong"], storage);
   assert.ok(state.follows("dong"));

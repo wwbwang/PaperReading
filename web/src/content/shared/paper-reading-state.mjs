@@ -2,6 +2,7 @@ export const AUTHOR_PREFERENCES_KEY = "paperreading.authors.v1";
 export const PAPER_READING_PREFIX = "paperreading.read.v1:";
 export const HIDE_READ_PAPERS_KEY = "paperreading.hide-read.v1";
 export const TOPIC_MODE_KEY = "paperreading.topic-mode.v1";
+export const READING_GROUPS_KEY = "paperreading.reading-groups.v1";
 const PAPER_ALIASES_KEY = "paperreading.paper-aliases.v1";
 let aliasRequest;
 
@@ -48,6 +49,7 @@ export function paperReadingState(storage, aliases = cachedAliases(storage)) {
   const destinations = new Map(), sources = new Map();
   let sessionHideRead;
   let sessionTopicMode;
+  let sessionGroups;
   let legacySnapshot;
   let available = true;
   function legacyRead() {
@@ -140,6 +142,26 @@ export function paperReadingState(storage, aliases = cachedAliases(storage)) {
     return new Set([...keys].map(canonical));
   }
 
+  function groups() {
+    if (sessionGroups) return sessionGroups;
+    try {
+      const saved = JSON.parse(storage.getItem(READING_GROUPS_KEY) || "[]");
+      return Array.isArray(saved) ? saved.filter(group =>
+        typeof group?.id === "string" && typeof group.name === "string") : [];
+    } catch { available = false; return []; }
+  }
+
+  function saveGroups(value) {
+    try {
+      storage.setItem(READING_GROUPS_KEY, JSON.stringify(value));
+      sessionGroups = undefined;
+    } catch { sessionGroups = value; available = false; }
+  }
+
+  function groupIds(entry) {
+    return Array.isArray(entry?.groupIds) ? entry.groupIds : [];
+  }
+
   return {
     setAliases,
     isRead: key => get(key) === "1",
@@ -170,20 +192,55 @@ export function paperReadingState(storage, aliases = cachedAliases(storage)) {
     mark(key, read) {
       save(key, read ? "1" : "0");
     },
-    addPending(key, title, label, addedAt = Date.now()) {
-      save(key, JSON.stringify({ title, label, addedAt }));
+    addPending(key, title, label, addedAt = Date.now(), memberships = groupIds(pendingEntry(get(key)))) {
+      save(key, JSON.stringify({ title, label, addedAt, groupIds: memberships }));
     },
     removePending(key) {
       if (pendingEntry(get(key))) save(key, "0");
     },
+    groups,
+    createGroup(name) {
+      name = name.trim();
+      if (!name || groups().some(group => group.name === name)) return null;
+      const group = { id: Array.from(crypto.getRandomValues(new Uint32Array(4)), value => value.toString(36)).join("-"), name };
+      saveGroups([...groups(), group]);
+      return group;
+    },
+    renameGroup(id, name) {
+      name = name.trim();
+      const current = groups();
+      if (!name || current.some(group => group.id !== id && group.name === name)) return false;
+      if (!current.some(group => group.id === id)) return false;
+      saveGroups(current.map(group => group.id === id ? { id, name } : group));
+      return true;
+    },
+    deleteGroup(id) {
+      saveGroups(groups().filter(group => group.id !== id));
+    },
+    paperGroups(key) {
+      return groupIds(pendingEntry(get(key)));
+    },
+    addToGroup({ key, title, label }, id) {
+      const active = new Set(groups().map(group => group.id));
+      if (!active.has(id)) return;
+      const entry = pendingEntry(get(key)) ?? { title, label, addedAt: Date.now() };
+      const memberships = new Set(groupIds(entry).filter(group => active.has(group)));
+      memberships.add(id);
+      save(key, JSON.stringify({ ...entry, groupIds: [...memberships] }));
+    },
+    removeFromGroup(key, id) {
+      const entry = pendingEntry(get(key));
+      if (entry) save(key, JSON.stringify({ ...entry, groupIds: groupIds(entry).filter(group => group !== id) }));
+    },
     pendingPapers() {
       const papers = [];
+      const activeGroups = new Set(groups().map(group => group.id));
       for (const key of savedKeys(new Set())) {
         const match = /^([a-z0-9-]+)\/(\d{4})\/(.+)$/.exec(key);
         const entry = pendingEntry(get(key));
         if (!match || !entry) continue;
         const [, venue, year, id] = match;
-        papers.push({ ...entry, key, url: `/${venue}/${year}/?${new URLSearchParams({ paper: id })}` });
+        papers.push({ ...entry, groupIds: groupIds(entry).filter(id => activeGroups.has(id)), key, url: `/${venue}/${year}/?${new URLSearchParams({ paper: id })}` });
       }
       return papers.sort((a, b) => b.addedAt - a.addedAt || a.key.localeCompare(b.key));
     },

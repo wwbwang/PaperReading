@@ -14,6 +14,13 @@
     <header class="library-intro">
       <div><h1>待阅读</h1><p id="reading-count" role="status"></p></div>
     </header>
+    <div class="reading-group-controls">
+      <label for="reading-group">分组</label>
+      <select id="reading-group"></select>
+      <button id="create-reading-group" type="button">新建分组</button>
+      <button id="rename-reading-group" type="button" hidden>重命名</button>
+      <button id="delete-reading-group" type="button" hidden>删除分组</button>
+    </div>
     <p id="storage-status" class="state-message" role="status"></p>
     <div id="reading-feedback" class="reading-feedback" hidden>
       <span id="reading-feedback-text" role="status"></span>
@@ -22,7 +29,7 @@
     <ul id="reading-list" class="reading-list" aria-label="待阅读论文"></ul>
     <div id="reading-empty" class="empty-state" hidden>
       <strong>还没有待阅读的论文</strong>
-      <p>在论文卡片上点击「待阅读」，即可加入此列表。</p>
+      <p>点击论文上的「待阅读」可加入。右键点击论文可选分组。</p>
       <a href="/">浏览论文库 →</a>
     </div>
   </main>

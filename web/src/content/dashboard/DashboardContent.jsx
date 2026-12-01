@@ -11,6 +11,7 @@ import restorationTopics from "./restoration-topics.json";
 import { TopicCloud } from "./TopicCloud.jsx";
 import { AbstractText, PaperAbstract } from "./AbstractText.jsx";
 import { AUTHOR_PREFERENCES_KEY, browserStorage, HIDE_READ_PAPERS_KEY, loadPaperAliases, paperReadingState, PAPER_READING_PREFIX, TOPIC_MODE_KEY } from "../shared/paper-reading-state.mjs";
+import { openReadingGroupMenu } from "../shared/reading-group-menu.mjs";
 import "./iclr.css";
 
 const number = value => value.toLocaleString("zh-CN");
@@ -512,7 +513,12 @@ export function DashboardContent() {
             const readingKey = editionPrefix + paper.id;
             const isRead = reading.isRead(readingKey);
             const isPending = reading.isPending(readingKey);
-            return <li key={paper.id} className="iclr-paper-item">
+            const groupMenu = event => openReadingGroupMenu(event, reading,
+              { key: readingKey, title: paper.title, label: metadata.label || venue.toUpperCase() }, () => {
+                if (hideRead) setReadKeys(reading.readKeys());
+                setReadingVersion(version => version + 1);
+              });
+            return <li key={paper.id} className="iclr-paper-item" onContextMenu={groupMenu}>
               <div className="iclr-paper-card">
                 <div className="iclr-paper-heading">
                   <h3><button className="iclr-paper-title" type="button" aria-expanded={isOpen} aria-controls={isOpen ? `details-${paper.id}` : undefined}
@@ -544,6 +550,7 @@ export function DashboardContent() {
                       else reading.addPending(readingKey, paper.title, metadata.label || venue.toUpperCase());
                       setReadingVersion(version => version + 1);
                     }}>{isPending ? "✓ 待阅读" : "待阅读"}</button>
+                  <button className="iclr-button" type="button" onClick={groupMenu}>分组</button>
                   <button className="iclr-button iclr-read-button" type="button" aria-pressed={isRead}
                     aria-label={`已阅读 · ${paper.title}`} title={isRead ? "标为未读" : "标为已读"}
                     onClick={event => toggleRead(readingKey, event.currentTarget)}>

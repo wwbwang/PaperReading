@@ -127,6 +127,9 @@ footer p {text-align:right;margin:0;line-height:1.8}
 .reading-list .copy-title {margin-inline-start:10px;font-size:12px}
 .reading-list h2 {font-size:16px;line-height:1.5;margin:0;font-weight:600;overflow-wrap:anywhere}
 .reading-actions {align-self:start;display:flex;flex-wrap:wrap;gap:8px;font-size:12px}
+.reading-group-controls {display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:0 0 16px}
+.reading-group-controls select {max-width:min(280px,100%)}
+.reading-group-names {margin:6px 0 0;overflow-wrap:anywhere}
 .daily-date,.daily-filters {display:flex;align-items:center;gap:8px;flex-wrap:wrap}
 .daily-date select {font-variant-numeric:tabular-nums}
 .daily-filters .check-label {display:inline-flex;align-items:center;gap:4px;padding:0 6px}

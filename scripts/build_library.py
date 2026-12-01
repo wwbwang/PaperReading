@@ -743,6 +743,7 @@ def portal():
     publish_asset(WEB / "src/content/dashboard/abstract-math.mjs", author_assets / "abstract-math.mjs")
     publish_asset(WEB / "src/content/shared/copy-text.mjs", author_assets / "copy-text.mjs")
     publish_asset(WEB / "src/content/shared/paper-reading-state.mjs", author_assets / "paper-reading-state.mjs")
+    publish_asset(WEB / "src/content/shared/reading-group-menu.mjs", author_assets / "reading-group-menu.mjs")
     write_json(WEB / "dist/catalog.json", {"title": "PaperReading", "datasets": entries})
     refresh_daily_feed(ROOT / "library", WEB / "dist", datetime.now(timezone.utc).date())
     build_tracking(WEB / "dist", datasets)
