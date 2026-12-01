@@ -854,5 +854,26 @@
       "evidence_url": "https://sites.google.com/view/lliger9/publication",
       "verified_at": "2026-12-01"
     }
+  },
+  "dLG6W9rQ6M": {
+    "arxiv_url": "https://arxiv.org/abs/2611.39264v1",
+    "arxiv_title": "CrossDD: Cross-Reference Disparity Estimation and Defocus Deblurring Using Dual-Pixel Sensor",
+    "arxiv_author_roster_hash": "dd8774638d6ed68889b0c2c5f4be93a4d82965e5d242ef9122052d6047fade4b"
+  },
+  "8R48TUheRA": {
+    "related_source": {
+      "title": "SoccerNet 2026 Challenges Results",
+      "original_url": "https://openreview.net/forum?id=8R48TUheRA",
+      "url": "https://arxiv.org/abs/2607.07320v1",
+      "label": "作者预印本（部分姓名写法有差异）"
+    }
+  },
+  "s5tBtqk92i": {
+    "related_source": {
+      "title": "DuoMamba: A Vision Backbone with Duo Scan and Resolution-Aware Mixer Scheduling",
+      "original_url": "https://openreview.net/forum?id=s5tBtqk92i",
+      "url": "https://suanlab.com/publication/#:~:text=DuoMamba",
+      "label": "作者团队成果目录"
+    }
   }
 }

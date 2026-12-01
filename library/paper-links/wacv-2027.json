@@ -2482,5 +2482,18 @@
     "arxiv_url": "https://arxiv.org/abs/2604.10675v2",
     "arxiv_title": "HiddenObjects: Scalable Spatial Prior Extraction for Object Placement from Diffusion Models",
     "arxiv_author_roster_hash": "bf62b101d8cc6a773fcc68d60eaa65f33f71e0252ed9d2ad221ce94b0545ce85"
+  },
+  "24f2df7d1126740cefd00949": {
+    "arxiv_url": "https://arxiv.org/abs/2611.39900v1",
+    "arxiv_title": "PRISM: Pan-Script Table Structure Recognition by Invariant Spatial Modeling",
+    "arxiv_author_roster_hash": "6a73962a7eafe17ea95122204d7605243f01df4631f97f7ed70e32e177c36b27"
+  },
+  "b0da218c8e8045f23e730df8": {
+    "related_source": {
+      "title": "Will It Render? Learned Attention Steering for Object Presence in Text-to-Video",
+      "original_url": "https://wacv.thecvf.com/virtual/2027/poster/2404",
+      "url": "https://arxiv.org/abs/2611.40949v1",
+      "label": "作者预印本（署名有差异）"
+    }
   }
 }

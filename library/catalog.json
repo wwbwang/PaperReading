@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T14:18:37.888390+00:00",
+  "generated_at": "2026-12-01T14:25:52.625814+00:00",
   "venues": 24,
   "datasets": [
     {
@@ -121,7 +121,7 @@
       "message": "已缓存公开记录；字段覆盖见下方统计。",
       "abstract_supplement": "library/abstracts/accv-2026.jsonl",
       "keyword_supplement": "library/keywords/accv-2026.jsonl",
-      "sha256": "603d7a9460eef414fd571c395d798e24a902324ed66135fdee7919c669aa358d",
+      "sha256": "b0bb496abb45b3fe2f3b6e465bcb9b5e0daad3cdbce151b1198189f9f2d06cda",
       "paper_count": 378,
       "preprint_abstract_count": 32,
       "abstract_count": 124,
@@ -135,7 +135,7 @@
       ],
       "program_supplement": "library/presentations/accv-2026-papers.jsonl",
       "manifest_path": "library/accv/2026/manifest.json",
-      "manifest_sha256": "bb280f32d35bf4571434bac4fc2ff5e65fe76233c73673aaf8b0bd0d6b476a98",
+      "manifest_sha256": "0f8f4ed73898164a0f3d9393a08c685122435a182eefc50bb3a3a754d70dabbf",
       "raw_response_count": 2
     },
     {
@@ -5788,13 +5788,13 @@
       "keyword_count": 0,
       "scored_count": 0,
       "source_label": "会议官方录用名单",
-      "sha256": "ebc4317d0b9e007f8f67337a1820a347dd18a9dea62943b2b20f42de98a868a4",
+      "sha256": "5d2e9c7c7bb5fd78cc115db2af69ff017aeb6e11a246b25fdec3f146e7b24dde",
       "program_supplement": "library/presentations/wacv-2027-papers.jsonl",
       "abstract_supplement": "library/abstracts/wacv-2027.jsonl",
       "preprint_abstract_count": 0,
       "external_abstract_count": 0,
       "manifest_path": "library/wacv/2027/manifest.json",
-      "manifest_sha256": "265d7348673367c75a89006fb3207df6727cb4f268bf428c4d7d4e8ce5c9daaf",
+      "manifest_sha256": "97751fbecfc426e3a5b735b88c30f0d5fb0b8796dd3437a2445ae4a94d24a687",
       "raw_response_count": 1
     }
   ]
