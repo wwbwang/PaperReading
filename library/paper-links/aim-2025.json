@@ -6,7 +6,15 @@
     "verification_urls": [
       "https://openaccess.thecvf.com/content/ICCV2025W/AIM/html/Falaleev_DIFFRACT_Diffusion-based_Restoration_via_Adaptive_Control_and_Thresholding_for_Diffraction_ICCVW_2025_paper.html",
       "https://arxiv.org/abs/2504.16951v2"
-    ]
+    ],
+    "related_source": {
+      "title": "DIFFRACT: Diffusion-based Restoration via Adaptive Control and Thresholding for Diffraction Imaging",
+      "original_url": "https://openaccess.thecvf.com/content/ICCV2025W/AIM/html/Falaleev_DIFFRACT_Diffusion-based_Restoration_via_Adaptive_Control_and_Thresholding_for_Diffraction_ICCVW_2025_paper.html",
+      "url": "https://fanis.ai/blog/diffract/",
+      "label": "作者机构项目介绍",
+      "evidence_url": "https://openaccess.thecvf.com/content/ICCV2025W/AIM/html/Falaleev_DIFFRACT_Diffusion-based_Restoration_via_Adaptive_Control_and_Thresholding_for_Diffraction_ICCVW_2025_paper.html",
+      "verified_at": "2026-12-01"
+    }
   },
   "aim-2025-program-50": {
     "related_source": {
@@ -36,6 +44,36 @@
         "https://ai-benchmark.com/workshops/mai/2025/",
         "https://openaccess.thecvf.com/content/CVPR2025W/MAI/html/Ignatov_Learned_Smartphone_ISP_on_Mobile_GPUs_Mobile_AI_2025_Challenge_CVPRW_2025_paper.html"
       ]
+    }
+  },
+  "35255f70f679b709b84e2e6f": {
+    "related_source": {
+      "title": "Boosting Inverse Tone Mapping via Diffusion Regularization",
+      "original_url": "https://openaccess.thecvf.com/content/ICCV2025W/AIM/html/Lu_Boosting_Inverse_Tone_Mapping_via_Diffusion_Regularization_ICCVW_2025_paper.html",
+      "url": "https://github.com/xin1u/BITM",
+      "label": "作者代码",
+      "evidence_url": "https://openaccess.thecvf.com/content/ICCV2025W/AIM/html/Lu_Boosting_Inverse_Tone_Mapping_via_Diffusion_Regularization_ICCVW_2025_paper.html",
+      "verified_at": "2026-12-01"
+    }
+  },
+  "088ba0fef2da9b4915de4027": {
+    "related_source": {
+      "title": "ReBaIR: Reference-Based Image Restoration",
+      "original_url": "https://openaccess.thecvf.com/content/ICCV2025W/AIM/html/Bernasconi_ReBaIR_Reference-Based_Image_Restoration_ICCVW_2025_paper.html",
+      "url": "https://studios.disneyresearch.com/2025/09/29/rebair-reference-based-image-restoration/",
+      "label": "作者机构项目页",
+      "evidence_url": "https://openaccess.thecvf.com/content/ICCV2025W/AIM/html/Bernasconi_ReBaIR_Reference-Based_Image_Restoration_ICCVW_2025_paper.html",
+      "verified_at": "2026-12-01"
+    }
+  },
+  "f2b19f818434987178d8c545": {
+    "related_source": {
+      "title": "LMLT : Low-to-high Multi-Level Vision Transformer for Lightweight Image Super-Resolution",
+      "original_url": "https://openaccess.thecvf.com/content/ICCV2025W/AIM/html/Kim_LMLT__Low-to-high_Multi-Level_Vision_Transformer_for_Lightweight_Image_Super-Resolution_ICCVW_2025_paper.html",
+      "url": "https://github.com/jwgdmkj/LMLT",
+      "label": "作者代码",
+      "evidence_url": "https://openaccess.thecvf.com/content/ICCV2025W/AIM/html/Kim_LMLT__Low-to-high_Multi-Level_Vision_Transformer_for_Lightweight_Image_Super-Resolution_ICCVW_2025_paper.html",
+      "verified_at": "2026-12-01"
     }
   }
 }

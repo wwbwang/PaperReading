@@ -17,7 +17,7 @@
   },
   "aim/2026": {
     "label": "论文集待核实",
-    "description": "已核对 ECCV 2026 的 Workshop 名单，未找到 Advances in Image Manipulation。本届的举办情况和论文集仍待确认。",
+    "description": "截至 2026 年 12 月 1 日，ECCV 和 CVPR 的官方 Workshop 名单均未列出 AIM。本届的举办情况和论文集仍待确认。",
     "url": "https://eccv.ecva.net/Conferences/2026/Workshops"
   },
   "cvpr/2026": {

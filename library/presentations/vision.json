@@ -497,16 +497,26 @@
     },
     "groupSources": {
       "Oral": "https://www.cvlai.net/aim/2025/#schedule",
-      "Poster": "https://www.cvlai.net/aim/2025/#schedule"
+      "Poster": "https://www.cvlai.net/aim/2025/#schedule",
+      "Challenge Winner": "https://cvlai.net/aim/2025/AIM2025awards_certificates.pdf",
+      "Challenge Third Place": "https://cvlai.net/aim/2025/AIM2025awards_certificates.pdf"
+    },
+    "groupEvidence": {
+      "Challenge Winner": {
+        "35255f70f679b709b84e2e6f": "https://cvlai.net/aim/2025/AIM2025awards_certificates.pdf#page=27"
+      },
+      "Challenge Third Place": {
+        "74b5c490e15f1b6bb6feb263": "https://cvlai.net/aim/2025/AIM2025awards_certificates.pdf#page=18"
+      }
     },
     "authoritative": [
       "Oral"
     ],
-    "note": "官方日程列出 27 条海报、15 条口头报告。CVF 论文集收录 23 篇，其中 19 篇的展板号已公布，11 篇也有口头报告。AIM 50、51、54、56 四项联合挑战报告按日程单列，均有口头报告和海报场次，出版信息待核实。"
+    "note": "官方日程列出 27 条海报、15 条口头报告。CVF 论文集收录 23 篇，其中 19 篇的展板号已公布，11 篇也有口头报告。AIM 50、51、54、56 四项联合挑战报告按日程单列，均有口头报告和海报场次，出版信息待核实。官方证书与 CVF 论文各自报告的参赛成绩一致，已关联逆色调映射第 1 名和高帧率去模糊第 1 赛道第 3 名。"
   },
   "aim/2026": {
     "source": "https://eccv.ecva.net/Conferences/2026/Workshops",
-    "note": "截至 2026-11-26，ECCV 2026 官方 workshop 目录未列 AIM，尚未核实本届活动或论文名单。"
+    "note": "截至 2026-12-01，ECCV 和 CVPR 2026 的官方 Workshop 目录均未列 AIM，尚未核实本届活动或论文名单。"
   },
   "aim/2027": {
     "source": "https://www.cvlai.net/aim/2025/",

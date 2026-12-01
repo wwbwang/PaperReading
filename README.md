@@ -459,6 +459,8 @@ NTIRE 2026 的奖项筛选新增 20 条论文或海报记录上的 22 项挑战�
 
 AIM 2025 的 CVF 论文集收录 23 篇，均列入官方海报日程，其中 19 篇有展板号、11 篇同时有口头报告。另收录 AIM 50、51、54、56 四项与 Mobile AI 联合的挑战报告。四项均有官方口头报告和海报场次，站内展示日程所列姓名。AIM 50 与 AIM 54 在站内展示同一挑战的正式报告摘要。两篇报告发布于 CVPR 2025 Mobile AI Workshop，详情链接到 CVF 可查看正式题名和完整署名。AIM 51 与 AIM 56 的正式出版及摘要待核实。 12 月 1 日核对，Mobile AI 2025 官网所链的移动端去噪与扩散赛页面均已显示 2026 年，本站保留 AIM 2025 日程的原记录。 [Mobile AI 2025 挑战目录](https://ai-benchmark.com/workshops/mai/2025/)海报 AIM 15 的旧题名 *Self-Controlled Diffusion for Denoising in Scientific Imaging* 可搜索到正式发表的 DIFFRACT，论文详情也提供 arXiv 入口。[官方日程](https://cvlai.net/aim/2025/#schedule) · [CVF 论文集](https://openaccess.thecvf.com/ICCV2025_workshops/AIM) · [arXiv 版本记录](https://arxiv.org/abs/2504.16951)
 
+AIM 2025 的逆色调映射第 1 名和高帧率去模糊第 1 赛道第 3 名，已按组委会证书上的参赛者与 CVF 论文记载的方案和成绩核对。奖项标签直达证书页。另补入 BITM、LMLT 的作者代码，以及 ReBaIR、DIFFRACT 的作者机构项目页。[逆色调映射证书](https://cvlai.net/aim/2025/AIM2025awards_certificates.pdf#page=27) · [高帧率去模糊证书](https://cvlai.net/aim/2025/AIM2025awards_certificates.pdf#page=18)
+
 ACM Multimedia 的 PDF 入口使用出版方在 Crossref 登记的正式版本链接，按 DOI 逐篇关联。`--apply-local` 也会从此前缓存的 Crossref 响应补入已核实的 PDF 链接。[ACM Digital Library 开放获取说明](https://libraries.acm.org/binaries/content/assets/libraries/acmo/tbi-an-acm-digital-library-flyer-a4-mar25.pdf)
 
 ACM Multimedia 2026 有 77 篇缺少直达出版 PDF 的论文提供 arXiv 入口。先按出版 DOI 查找候选，再逐篇核对 arXiv 的题名及完整署名。论文详情保留 ACM 出版 DOI，作者稿版本及匹配依据存于 `library/paper-links/acmmm-2026.json`。[arXiv 关联示例](https://arxiv.org/abs/2608.05967v1)
