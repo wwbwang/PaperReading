@@ -1573,5 +1573,15 @@
       "url": "https://github.com/Yuan-Liu1-dev/ICACLIP/tree/master",
       "verified_at": "2026-12-01"
     }
+  },
+  "28aff10e9d2eaf60442357b2": {
+    "doi": "10.1016/j.patcog.2026.113649",
+    "source_url": "https://www.sciencedirect.com/science/article/abs/pii/S003132032600614X",
+    "related_source": {
+      "title": "Diff-magnifier: Utilizing state space model for diffusion processes in breast tumor pathological image super-resolution and classification",
+      "original_url": "https://doi.org/10.1016/j.patcog.2026.113649",
+      "url": "https://github.com/magnetliu/diff-magnifier",
+      "label": "作者仓库"
+    }
   }
 }

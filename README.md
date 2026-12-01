@@ -372,6 +372,8 @@ Pattern Recognition 2025–2027 有 6 篇新增正式关键词，来自出版方
 
 Pattern Recognition 2025 的 UPT-Flow、UniRTL 和 2026 的 OFVFusion 从作者项目固定版本补入摘要，详情标注为作者项目页摘要。三篇以及 DFDAN 均提供作者代码入口。关联依据为 Crossref 出版 DOI、题名和作者，以及项目指向的同一 DOI 或出版文章编号。[UPT-Flow](https://github.com/NJUPT-IPR-XuLintao/UPT-Flow) · [UniRTL](https://github.com/Liamzh0331/Unismot) · [OFVFusion](https://github.com/Sunny-OpenLab/OFVFusion) · [DFDAN](https://github.com/Supereeeee/DFDAN)
 
+Pattern Recognition 2027 的 PIT 按期刊、文章编号、完整题名和署名核对作者项目，补入固定版本的项目摘要和代码入口。另补入一份以 DOI 核对的卡迪夫大学作者稿存档，以及 Diff-magnifier 的出版关键词和出版页链接的作者仓库。[PIT 作者项目固定版本](https://github.com/WYPetuous/PIT/blob/9735b68b8d90436a3127ad155470fe12748bd938/README.md) · [卡迪夫大学存档](https://orca.cardiff.ac.uk/id/eprint/190391/) · [Diff-magnifier 出版记录](https://www.sciencedirect.com/science/article/abs/pii/S003132032600614X)
+
 11 月 29 日重新核对 Pattern Recognition 2027 的 Crossref 结果。返回的 677 条登记中有 5 条为编委会名单，论文库保留其余 672 条，论文记录与刷新前一致。[Crossref 期刊登记](https://api.crossref.org/journals/0031-3203/works?filter=from-pub-date%3A2027-01-01%2Cuntil-pub-date%3A2027-12-31%2Ctype%3Ajournal-article&rows=1000)
 
 12 月 1 日，Crossref 2027 年登记增至 684 条。排除 5 条编委会名单后收录 679 条。新增的 7 条中，6 条来自之前归在 2026 年的提前出版记录，1 条首次收录。六条沿用论文 ID，旧年份书签可跳转，阅读状态随记录迁移。Hidden-Shot 保留站内摘要及固定 arXiv 版本。[Crossref 期刊登记](https://api.crossref.org/journals/0031-3203/works?filter=from-pub-date%3A2027-01-01%2Cuntil-pub-date%3A2027-12-31%2Ctype%3Ajournal-article&rows=1000)

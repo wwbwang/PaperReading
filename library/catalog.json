@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T13:39:51.464367+00:00",
+  "generated_at": "2026-12-01T13:46:30.990849+00:00",
   "venues": 24,
   "datasets": [
     {
@@ -4819,13 +4819,13 @@
       "message": "已缓存公开记录；字段覆盖见下方统计。",
       "publication_supplement": "library/publications/pr-2026.jsonl",
       "abstract_supplement": "library/abstracts/pr-2026.jsonl",
-      "sha256": "ed98878ec92f5ceb213265cd41b34c91eb5bedd9921248b93ecb1aec829d2ed6",
+      "sha256": "2b71ae2b1e7fb065a7570d319387816f085eedb0f6a5ce8e5c4c00fa5c00e178",
       "paper_count": 2574,
       "preprint_abstract_count": 15,
       "abstract_count": 721,
       "external_abstract_count": 1825,
       "author_count": 2574,
-      "keyword_count": 9,
+      "keyword_count": 10,
       "scored_count": 0,
       "attempted_sources": [
         "https://api.crossref.org/journals/0031-3203/works?filter=from-pub-date%3A2026-01-01%2Cuntil-pub-date%3A2026-12-31%2Ctype%3Ajournal-article&rows=1000&cursor=%2A",
@@ -4845,7 +4845,7 @@
       ],
       "keyword_supplement": "library/keywords/pr-2026.jsonl",
       "manifest_path": "library/pr/2026/manifest.json",
-      "manifest_sha256": "c548f1007dd91f130248c8d4d14f62eadc834722e9378fba32963cc77d9077b2",
+      "manifest_sha256": "10e12958e0a5c4ba2011315511303d468382251422025d39fea94f4d8de291a5",
       "raw_response_count": 14
     },
     {
@@ -4867,11 +4867,11 @@
       "publication_supplement": "library/publications/pr-2027.jsonl",
       "abstract_supplement": "library/abstracts/pr-2027.jsonl",
       "keyword_supplement": "library/keywords/pr-2027.jsonl",
-      "sha256": "03e0637e165a2afa0e20a5b19008d5a28c6c5a88d197d407bd155ffd80e60d14",
+      "sha256": "716bc3e52acbb70692c37744b78af5ad87ac6a6221c49c81124035e55ca36eef",
       "paper_count": 679,
       "preprint_abstract_count": 4,
-      "abstract_count": 173,
-      "external_abstract_count": 498,
+      "abstract_count": 174,
+      "external_abstract_count": 497,
       "author_count": 679,
       "keyword_count": 3,
       "scored_count": 0,
@@ -4880,7 +4880,7 @@
         "https://api.openalex.org/works?filter=primary_location.source.issn%3A0031-3203%2Cpublication_year%3A2027&per-page=200&page=1&select=doi%2Cabstract_inverted_index%2Cprimary_location"
       ],
       "manifest_path": "library/pr/2027/manifest.json",
-      "manifest_sha256": "864fa5eb61a093fd2572da054c44b8000fd2552f39c2e5e284a899d241d11473",
+      "manifest_sha256": "dc68c84f66145deb407fa41e9aef7e1299b3472212010a5653656782a4142519",
       "raw_response_count": 2
     },
     {

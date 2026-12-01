@@ -73,7 +73,13 @@
   "3b2cff174a4627b0f199c141": {
     "doi": "10.1016/j.patcog.2026.115077",
     "source_url": "https://openalex.org/W4399511011",
-    "arxiv_url": "https://arxiv.org/abs/2406.04888v3"
+    "arxiv_url": "https://arxiv.org/abs/2406.04888v3",
+    "related_source": {
+      "title": "Training-free video editing via optical flow-enhanced score distillation",
+      "original_url": "https://doi.org/10.1016/j.patcog.2026.115077",
+      "url": "https://orca.cardiff.ac.uk/id/eprint/190391/",
+      "label": "卡迪夫大学作者稿存档"
+    }
   },
   "3be6e5d4176d28a96620ad29": {
     "doi": "10.1016/j.patcog.2026.115120",
@@ -392,5 +398,15 @@
     "doi": "10.1016/j.patcog.2026.115299",
     "source_url": "https://openalex.org/W7167228403",
     "arxiv_url": "https://arxiv.org/abs/2607.01535v2"
+  },
+  "01fd0a3ea0533ccc21bb11c6": {
+    "doi": "10.1016/j.patcog.2026.115132",
+    "source_url": "https://github.com/WYPetuous/PIT/blob/9735b68b8d90436a3127ad155470fe12748bd938/README.md",
+    "related_source": {
+      "title": "Spatial–frequency collaborative learning for infrared image super-resolution",
+      "original_url": "https://doi.org/10.1016/j.patcog.2026.115132",
+      "url": "https://github.com/WYPetuous/PIT",
+      "label": "作者代码"
+    }
   }
 }
