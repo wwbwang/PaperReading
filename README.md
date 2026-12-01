@@ -442,14 +442,14 @@ ICIP 2026 的 30 篇期刊展示均已关联出版 DOI。其中 28 篇按官方�
 
 ACM Multimedia 2025、2026 的获奖论文可在「奖项与展示」中筛选。Best Paper、Outstanding Paper 等标签依据各届官网公布的奖项，按论文题名及作者核对。[2025 获奖名单](https://acmmm2025.org/awards/) · [2026 获奖名单](https://2026.acmmm.org/site/awards.html)
 
-NTIRE 2025 的 Oral 筛选收录 14 项具名报告，其中 *Efficient Video Quality Enhancement via Look-up Tables* 和 *SPAN-F* 的题名、报告者和时间来自官方日程，出版状态待核实。两项只计入展示，详情可打开组委会赛报中的 Maqic 和 XiaomiMM 方案。SPAN-F 的署名按日程和赛报附录更正为 Pan Pan。[NTIRE 2025 官方日程](https://cvlai.net/ntire/2025/#schedule) · [XiaomiMM 公开名单](https://arxiv.org/html/2504.10686#A1.SSx3)
+NTIRE 2025 的 Oral 筛选收录 14 项具名报告，其中 *Efficient Video Quality Enhancement via Look-up Tables* 和 *SPAN-F* 的题名、报告者和时间来自官方日程，出版状态待核实。两项只计入展示，详情可打开组委会赛报中的 Maqic 和 XiaomiMM 方案。SPAN-F 的署名按日程和赛报附录更正为 Pan Pan。 SPAN-F 另链接作者仓库的口头报告记录，视频会议增强报告链接组委会颁发给两位报告者的挑战赛荣誉提名证书。ReSyn 海报链接列出完整作者的项目页，可从该页打开代码。 [作者仓库](https://github.com/hongyuanyu/SPAN#readme) · [官方证书](https://www.cvlai.net/ntire/2025/NTIRE2025awards_certificates.pdf#page=35) · [ReSyn 项目页](https://yuzhend.github.io/ReSyn.github.io/)[NTIRE 2025 官方日程](https://cvlai.net/ntire/2025/#schedule) · [XiaomiMM 公开名单](https://arxiv.org/html/2504.10686#A1.SSx3)
 
 NTIRE 2026 可在「奖项与展示」筛选 13 篇现场口头挑战报告和 76 项海报。海报中 69 篇有 CVF 正式论文，另 7 项已核实海报场次，出版信息待确认。海报 203-2 和 268-2 分别按正式赛报中的 PairRPN-Judge 与 YuFans 方案及队员名单补齐作者。[官方日程](https://cvlai.net/ntire/2026/#schedule) · [CVF 论文集](https://openaccess.thecvf.com/CVPR2026_workshops/NTIRE) · [逐篇证据](library/paper-links/ntire-2026.json)
 海报 201-1、259-2 和 260-1 的署名按 CVF 官方赛报及补充材料的 INTSIG、AIT 和 FengFans 队伍名单核对，共补齐 3 条记录。海报 202-2 的正式署名仍待核实。
 
 海报 195-2 的详情已链接 CVF 官方挑战报告第 7.3 节。报告的参考文献 [85] 列出海报原题和两位作者，站内仍保留官方海报日程作为原始记录。[官方挑战报告](https://openaccess.thecvf.com/content/CVPR2026W/NTIRE/papers/Seizinger_The_First_Controllable_Bokeh_Rendering_Challenge_at_NTIRE_2026_CVPRW_2026_paper.pdf#page=6)
 
-AIM 2025 的 CVF 论文集收录 23 篇，均列入官方海报日程，其中 19 篇有展板号、11 篇同时有口头报告。另收录 AIM 50、51、54、56 四项与 Mobile AI 联合的挑战报告。四项均有官方口头报告和海报场次，站内展示日程所列姓名。AIM 50 与 AIM 54 在站内展示同一挑战的正式报告摘要。两篇报告发布于 CVPR 2025 Mobile AI Workshop，详情链接到 CVF 可查看正式题名和完整署名。AIM 51 与 AIM 56 的正式出版及摘要待核实。海报 AIM 15 的旧题名 *Self-Controlled Diffusion for Denoising in Scientific Imaging* 可搜索到正式发表的 DIFFRACT，论文详情也提供 arXiv 入口。[官方日程](https://cvlai.net/aim/2025/#schedule) · [CVF 论文集](https://openaccess.thecvf.com/ICCV2025_workshops/AIM) · [arXiv 版本记录](https://arxiv.org/abs/2504.16951)
+AIM 2025 的 CVF 论文集收录 23 篇，均列入官方海报日程，其中 19 篇有展板号、11 篇同时有口头报告。另收录 AIM 50、51、54、56 四项与 Mobile AI 联合的挑战报告。四项均有官方口头报告和海报场次，站内展示日程所列姓名。AIM 50 与 AIM 54 在站内展示同一挑战的正式报告摘要。两篇报告发布于 CVPR 2025 Mobile AI Workshop，详情链接到 CVF 可查看正式题名和完整署名。AIM 51 与 AIM 56 的正式出版及摘要待核实。 12 月 1 日核对，Mobile AI 2025 官网所链的移动端去噪与扩散赛页面均已显示 2026 年，本站保留 AIM 2025 日程的原记录。 [Mobile AI 2025 挑战目录](https://ai-benchmark.com/workshops/mai/2025/)海报 AIM 15 的旧题名 *Self-Controlled Diffusion for Denoising in Scientific Imaging* 可搜索到正式发表的 DIFFRACT，论文详情也提供 arXiv 入口。[官方日程](https://cvlai.net/aim/2025/#schedule) · [CVF 论文集](https://openaccess.thecvf.com/ICCV2025_workshops/AIM) · [arXiv 版本记录](https://arxiv.org/abs/2504.16951)
 
 ACM Multimedia 的 PDF 入口使用出版方在 Crossref 登记的正式版本链接，按 DOI 逐篇关联。`--apply-local` 也会从此前缓存的 Crossref 响应补入已核实的 PDF 链接。[ACM Digital Library 开放获取说明](https://libraries.acm.org/binaries/content/assets/libraries/acmo/tbi-an-acm-digital-library-flyer-a4-mar25.pdf)
 

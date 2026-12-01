@@ -20,6 +20,34 @@
       "https://cvlai.net/ntire/2025/#schedule",
       "https://arxiv.org/html/2504.10686#A1.SSx3"
     ],
-    "verification_note": "NTIRE 正式日程与组委会赛报附录的 XiaomiMM 名单均列 Pan Pan。"
+    "verification_note": "NTIRE 正式日程与组委会赛报附录的 XiaomiMM 名单均列 Pan Pan。",
+    "related_source": {
+      "title": "SPAN-F: An Enhanced Swift Parameter-free Attention Network for Efficient Super-Resolution",
+      "original_url": "https://cvlai.net/ntire/2025/#:~:text=SPAN-F%3A%20An%20Enhanced%20Swift%20Parameter-free%20Attention%20Network%20for%20Efficient%20Super-Resolution",
+      "url": "https://github.com/hongyuanyu/SPAN#readme",
+      "label": "作者仓库中的 SPAN-F 报告记录",
+      "evidence_url": "https://arxiv.org/html/2504.10686#A1.SSx3",
+      "verified_at": "2026-12-01"
+    }
+  },
+  "ntire-2025-oral-1110": {
+    "related_source": {
+      "title": "Efficient Video Quality Enhancement via Look-up Tables",
+      "original_url": "https://cvlai.net/ntire/2025/#:~:text=Efficient%20Video%20Quality%20Enhancement%20via%20Look-up%20Tables",
+      "url": "https://www.cvlai.net/ntire/2025/NTIRE2025awards_certificates.pdf#page=35",
+      "label": "视频会议增强挑战赛荣誉提名证书",
+      "evidence_url": "https://cvlai.net/ntire/2025/#schedule",
+      "verified_at": "2026-12-01"
+    }
+  },
+  "ntire-2025-poster-270": {
+    "related_source": {
+      "title": "Exploring Real&Synthetic Dataset and Linear Attention in Image Restoration",
+      "original_url": "https://cvlai.net/ntire/2025/#:~:text=Exploring%20Real%26Synthetic%20Dataset%20and%20Linear%20Attention%20in%20Image%20Restoration",
+      "url": "https://yuzhend.github.io/ReSyn.github.io/",
+      "label": "作者项目页与代码",
+      "evidence_url": "https://arxiv.org/abs/2412.03814v2",
+      "verified_at": "2026-12-01"
+    }
   }
 }
