@@ -20,7 +20,13 @@
       "team_url": "https://xpixel.group/",
       "publications_url": "https://xpixel.group/publication.html",
       "identity_verified_at": "2026-11-17",
-      "identity_note": "国科大导师主页确认董超的先进院身份；正式公开作者名单中的姓名须与团队已发表论文标题精确关联后，才计为已核实。"
+      "identity_note": "国科大导师主页确认董超的先进院身份；正式公开作者名单中的姓名须与团队或合作者公开发表目录中的题名精确匹配，才计为已核实。",
+      "publication_sources": {
+        "https://xpixel.group/publication.html": "xpixel",
+        "https://vision.insait.ai/publications/": "insait",
+        "https://zhiyuanyou.github.io/": "zhiyuan",
+        "https://www.jasongt.com/publications": "jinjin"
+      }
     },
     {
       "id": "lvmin-zhang",
