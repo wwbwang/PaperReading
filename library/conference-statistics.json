@@ -65,8 +65,8 @@
     "submitted": 30709,
     "participant_reported_submissions": true,
     "excluded_program_types": ["Evaluations and Datasets Track", "Position Paper Track", "Creative AI Track"],
-    "scope": "首页采用主赛道录取与有效投稿数，来源为 RIKEN 与 UNSW 公告。12 月 1 日更新的官方结构化日程按论坛编号去重后列出 7,895 篇主赛道论文，另有 1 篇从官方单篇海报页核实。评估与数据集赛道据参会机构及论文作者公告录取 971 篇、有效投稿 3,757 篇，本地已有 970 条日程记录，另保留 2 条历史记录，当前状态待核实。两位不同论文的作者均报告立场论文赛道录取率为 22.9%。本地收录该赛道 137 条日程记录，最终录取数与总投稿数仍待核实",
-    "verified_at": "2026-11-28",
+    "scope": "首页采用主赛道录取与有效投稿数，来源为 RIKEN 与 UNSW 公告。12 月 1 日 13:12 UTC 版的官方结构化日程按论坛编号去重后列出 7,892 篇主赛道论文，另有 4 篇从官方单篇海报页核实。评估与数据集赛道据参会机构及论文作者公告录取 971 篇、有效投稿 3,757 篇，本地已有 970 条日程记录，另保留 2 条历史记录，当前状态待核实。两位不同论文的作者均报告立场论文赛道录取率为 22.9%。本地收录该赛道 137 条日程记录，最终录取数与总投稿数仍待核实",
+    "verified_at": "2026-12-01",
     "sources": [
       {
         "label": "RIKEN AIP 录取公告",
@@ -81,12 +81,20 @@
         "url": "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json"
       },
       {
-        "label": "Fed-AGA 官方海报页 · S1108",
-        "url": "https://neurips.cc/virtual/2026/poster/155141"
+        "label": "官方单篇海报页 · S3305",
+        "url": "https://neurips.cc/virtual/2026/poster/154295"
       },
       {
-        "label": "RAM-Net 官方海报页 · S4225",
-        "url": "https://neurips.cc/virtual/2026/poster/152777"
+        "label": "官方单篇海报页 · S4000",
+        "url": "https://neurips.cc/virtual/2026/poster/153476"
+      },
+      {
+        "label": "官方单篇海报页 · S3915",
+        "url": "https://neurips.cc/virtual/2026/poster/151061"
+      },
+      {
+        "label": "官方单篇海报页 · S4311",
+        "url": "https://neurips.cc/virtual/2026/poster/148527"
       },
       {
         "label": "香港中文大学（深圳）公布的评估与数据集赛道统计",
@@ -111,8 +119,8 @@
     "accepted": 3260,
     "submitted": 12107,
     "participant_reported_submissions": true,
-    "scope": "ICML 2025 主会录取数来自官方 Fact Sheet，投稿数来自 RIKEN 公告，统计范围为主会常规论文。本地另外收录立场论文、选择公开的拒稿和受邀期刊展示",
-    "verified_at": "2026-11-27",
+    "scope": "ICML 2025 主会录取数来自官方 Fact Sheet，精确投稿数沿用 RIKEN 公告。程序联合主席的采访另给出 12,000 余篇主会论文和约 350 篇独立赛道立场论文。本地另外收录立场论文、选择公开的拒稿和受邀期刊展示",
+    "verified_at": "2026-12-01",
     "sources": [
       {
         "label": "ICML 官方 Fact Sheet：主会录取 3,260 篇，录取率约 27%",
@@ -121,6 +129,10 @@
       {
         "label": "RIKEN AIP 公告：3,260 篇录取 / 12,107 篇投稿",
         "url": "https://aip.riken.jp/news/icml2025/?lang=en"
+      },
+      {
+        "label": "华盛顿大学程序联合主席采访：两条投稿赛道规模",
+        "url": "https://ece.uw.edu/spotlight/the-2025-international-conference-on-machine-learning-qa-with-professor-maryam-fazel/"
       }
     ]
   },
@@ -294,7 +306,7 @@
     "submitted": 23680,
     "submitted_label": "有效投稿",
     "participant_reported_submissions": true,
-    "scope": "AAAI 2026 主技术赛道的 23,680 篇有效投稿和 4,167 篇录取来自参会机构公告。AAAI 正式论文集前言另列主技术赛道初始投稿近 29,000 篇，合规筛查后约 23,000 篇进入审稿。程序主席开幕报告另列 30,948 篇摘要注册",
+    "scope": "AAAI 2026 主技术赛道的 23,680 篇有效投稿和 4,167 篇录取来自参会机构公告。AAAI 正式论文集前言另列初始投稿近 29,000 篇，程序主席开幕报告列出 30,948 篇摘要注册。主技术赛道 AI 评审试点报告核实 22,977 篇进入完整评审阶段，与首页统计的有效投稿口径分别保留",
     "verified_at": "2026-12-01",
     "sources": [
       {
@@ -316,6 +328,10 @@
       {
         "label": "AAAI 正式论文集前言：初始投稿和合规送审规模",
         "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/713"
+      },
+      {
+        "label": "AAAI-26 评审试点报告：主技术赛道 22,977 篇进入完整评审",
+        "url": "https://arxiv.org/html/2604.13940v1#S1"
       }
     ]
   },

@@ -33351,7 +33351,7 @@
   },
   "neurips/2026": {
     "source": "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
-    "scheduleNote": "按官方结构化日程的论坛 ID 合并场次。主赛道日程共 7,894 篇，含 113 篇 Oral、291 篇 Spotlight。Evaluations and Datasets 有 15 篇 Oral、32 篇 Spotlight，Position 有 5 篇 Oral、11 篇 Spotlight。结构化日程列出 8,998 篇有海报场次和展位的研究论文。另有 2 篇主赛道海报已通过官方单篇页面核对。",
+    "scheduleNote": "按官方结构化日程的论坛 ID 合并场次。主赛道日程共 7,892 篇，含 113 篇 Oral、291 篇 Spotlight。Evaluations and Datasets 有 15 篇 Oral、32 篇 Spotlight，Position 有 5 篇 Oral、11 篇 Spotlight。结构化日程列出 8,996 篇有海报场次和展位的研究论文。另有 4 篇主赛道海报已通过官方单篇页面核对。",
     "mainPosterPages": {
       "1NNDe1C284": "https://neurips.cc/virtual/2026/poster/155984",
       "82yEbCFK30": "https://neurips.cc/virtual/2026/poster/155141",
@@ -33360,7 +33360,11 @@
       "WIuScfyKmS": "https://neurips.cc/virtual/2026/poster/151993",
       "0Cyh5Wvx03": "https://neurips.cc/virtual/2026/loc/sydney/poster/156125",
       "zQY7TOySRe": "https://neurips.cc/virtual/2026/loc/sydney/poster/148229",
-      "bl5HDT7AO1": "https://neurips.cc/virtual/2026/loc/sydney/poster/151253"
+      "bl5HDT7AO1": "https://neurips.cc/virtual/2026/loc/sydney/poster/151253",
+      "EmsqCfKK01": "https://neurips.cc/virtual/2026/poster/154295",
+      "L509wfhr0h": "https://neurips.cc/virtual/2026/poster/153476",
+      "dIhTYcLqCB": "https://neurips.cc/virtual/2026/poster/151061",
+      "xDozosGMuJ": "https://neurips.cc/virtual/2026/poster/148527"
     },
     "note": "Journal Presentation 筛选覆盖官方邀请名单的 88 篇论文，含 1 篇场次待核实，MLRC 复现赛道单列。邀请公告将 DINOv3 列在 JMLR 分组，详情的发表期刊按论文出版版本标为 TMLR。另有 2 条 Creative AI 海报已按官方单篇日程核对。",
     "groupSources": {
