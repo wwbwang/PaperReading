@@ -504,7 +504,8 @@ def build_one(venue, year, project=None, builder=None):
     digest.update(json.dumps(recognition, sort_keys=True).encode())
     inputs = [*sorted((WEB / "src/content").rglob("*")), Path(__file__), ROOT / "tools/reader/index.mjs",
               ROOT / "scripts/build_iclr_web.py", ROOT / "scripts/paper_keywords.py", ROOT / "scripts/paper_venues.py"]
-    inputs.extend(ROOT / "scripts" / name for name in ("paper_topics.py", "search_index.py", "snapshot_abstracts.py"))
+    inputs.extend(ROOT / "scripts" / name for name in ("abstract_backfill.py", "paper_topics.py", "search_index.py",
+                                                        "snapshot_abstracts.py"))
     inputs.append(ROOT / f"library/paper-links/{venue}-{year}.json")
     inputs.append(ROOT / f"iclr{year}/manifest.json" if venue == "iclr" and year in (2026, 2027) else ROOT / "library" / venue / str(year) / "manifest.json")
     if venue == "iclr" and year in (2026, 2027):

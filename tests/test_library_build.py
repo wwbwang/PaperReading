@@ -201,21 +201,25 @@ class LibraryBuildTests(unittest.TestCase):
             author = base("accv", 2026, "author", "Example", "https://example.org/paper")
             author.update(abstract="Public abstract.", abstract_source="arXiv 作者稿（已核对署名）",
                           abstract_url="https://arxiv.org/abs/2601.00001")
+            licensed = dict(author, id="licensed", abstract_source="作者预印本（arXiv，CC BY-SA 4.0）")
+            earlier = dict(author, id="earlier", abstract_source="arXiv v2 · 作者曾标注 Spotlight，现行日程待核实")
             official = dict(author, id="official", abstract_source="CVF 官方论文集",
                             abstract_url="https://openaccess.thecvf.com/content/ACCV2026/html/Example.html")
-            raw = "".join(json.dumps(paper) + "\n" for paper in (author, official)).encode()
+            raw = "".join(json.dumps(paper) + "\n" for paper in (author, licensed, earlier, official)).encode()
             (folder / "papers.jsonl").write_bytes(raw)
             (folder / "manifest.json").write_text(json.dumps({
-                "status": "available", "sha256": hashlib.sha256(raw).hexdigest(), "abstract_count": 2,
+                "status": "available", "sha256": hashlib.sha256(raw).hexdigest(), "abstract_count": 4,
                 "author_count": 0, "keyword_count": 0, "retrieved_at": "2026-11-28T00:00:00Z",
             }))
             assets = root / "assets"
             with patch.object(build, "ROOT", root):
                 snapshot = build.snapshot("accv", 2026, assets)
-            preview, formal = snapshot["queries"]["papers"]["rows"]
+            preview, licensed_preview, earlier_preview, formal = snapshot["queries"]["papers"]["rows"]
             self.assertTrue(preview["preprint_preview"])
+            self.assertTrue(licensed_preview["preprint_preview"])
+            self.assertTrue(earlier_preview["preprint_preview"])
             self.assertNotIn("preprint_preview", formal)
-            self.assertIn("上述摘要中有 1 篇源自作者预印本", snapshot["iclr"]["coverageMessage"])
+            self.assertIn("上述摘要中有 3 篇源自作者预印本", snapshot["iclr"]["coverageMessage"])
             detail = json.loads((assets / f"{preview['detail_chunk']}.json").read_text())["author"]
             self.assertEqual((detail["abstract"], detail["abstract_url"]), (author["abstract"], author["abstract_url"]))
             self.assertEqual(detail["arxiv_url"], author["abstract_url"])

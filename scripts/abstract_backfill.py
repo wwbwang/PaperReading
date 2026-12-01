@@ -57,7 +57,8 @@ def read_entries(path):
 
 
 def is_author_preprint(source):
-    return source.startswith(('arXiv 作者预印本', 'arXiv 作者稿', 'SSRN 作者预印本'))
+    return (source.startswith(('arXiv 作者预印本', 'arXiv 作者稿', 'SSRN 作者预印本', '作者预印本（arXiv'))
+            or bool(re.match(r'arXiv v[1-9]\d* · 作者', source)))
 
 
 def source_priority(source):

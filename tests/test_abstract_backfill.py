@@ -137,7 +137,8 @@ class AbstractBackfillTests(unittest.TestCase):
         official = self.sample('accv-2026')
         for source in ('作者项目页所列 ACCV 2026 论文摘要', '作者实验室公开的 ACCV 2026 会议稿',
                        '作者实验室 MacsLAB 公布的 ACCV 2026 论文摘要',
-                       'arXiv 作者稿（论文注明录用于 ACCV 2026）'):
+                       'arXiv 作者稿（论文注明录用于 ACCV 2026）', '作者预印本（arXiv，CC BY 4.0）',
+                       'arXiv v2 · 作者曾标注 Spotlight，现行日程待核实'):
             with self.subTest(source=source):
                 author = dict(official, abstract='Earlier author version.', abstract_source=source,
                               abstract_url='https://example.org/author-copy')
