@@ -3314,5 +3314,36 @@
       "verified_at": "2026-12-01",
       "verification_note": "作者目录列出完整题名和 Creative AI 赛道，并在引用中给出同一 OpenReview 论坛编号。"
     }
+  },
+  "journal-156638": {
+    "doi": "10.1214/26-aos2628",
+    "schedule_url": "https://neurips.cc/virtual/2026/poster/156638",
+    "publisher_url": "https://doi.org/10.1214/26-aos2628",
+    "pdf_url": "",
+    "authors": [
+      "Shenggang Hu",
+      "Louis Aslett",
+      "Hongsheng Dai",
+      "Murray Pollock",
+      "Gareth O. Roberts"
+    ],
+    "arxiv_url": "https://arxiv.org/abs/2403.07772v3",
+    "arxiv_title": "Privacy Guarantees in Posterior Sampling under Contamination",
+    "arxiv_author_roster_hash": "ccfba18a550eac3a667cdad196bc6a93ff6197772b2b20762be247acf7a3d08b",
+    "verification_urls": [
+      "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "https://doi.org/10.1214/26-aos2628",
+      "https://arxiv.org/abs/2403.07772v3"
+    ]
+  },
+  "journal-156640": {
+    "related_source": {
+      "title": "Spectral Asymptotics of Neural Network Jacobians: Convergency, Universality, and Phase Transition",
+      "original_url": "https://doi.org/10.1214/26-aos2654",
+      "label": "官方日程所列作者稿 PDF",
+      "url": "https://www.e-publications.org/ims/submission/AOS/user/submissionFile/71281?confirm=ca86d376",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/156640",
+      "verified_at": "2026-12-01"
+    }
   }
 }
