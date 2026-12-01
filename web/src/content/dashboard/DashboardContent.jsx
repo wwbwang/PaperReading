@@ -1,4 +1,4 @@
-import React, { useEffect, useLayoutEffect, useMemo, useState } from "react";
+import React, { useEffect, useLayoutEffect, useMemo, useRef, useState } from "react";
 import { DataComponent, MetricCard, Section, useDataApp } from "../../data-app-public.jsx";
 import { binLabel, countAxis, meanLabel, pageOf, papersInSelection, scoreDistributions, sortPapers, STATUS_LABELS } from "./paper-data.mjs";
 import { paperRecognition } from "./paper-recognition.mjs";
@@ -176,11 +176,29 @@ export function DashboardContent() {
     return chosenScale ? `${chosenScale.label} · ${valueLabel}` : valueLabel;
   };
   const [topicInput, setTopicInput] = useState("");
+  const topicControls = useRef(null);
+  const pendingTopicFocus = useRef(null);
   const topicKeys = useMemo(() => topics.map(topic => topic.key), [topics]);
   const activeTopicMode = topicKeys.length ? topicMode : "all";
-  function toggleTopic(topic) {
-    if (topicKeys.includes(topic.key)) recordFilters({ topics: topics.filter(value => value.key !== topic.key) });
-    else if (topics.length < 12) recordFilters({ topics: [...topics, topic] });
+  useLayoutEffect(() => {
+    const key = pendingTopicFocus.current;
+    if (key === null) return;
+    pendingTopicFocus.current = null;
+    const controls = topicControls.current;
+    if (!controls) return;
+    const button = Array.from(controls.querySelectorAll("button[data-selected-topic]"))
+      .find(element => element.dataset.selectedTopic === key);
+    (button ?? controls.querySelector("select"))?.focus();
+  }, [topics]);
+  function toggleTopic(topic, event) {
+    const index = topicKeys.indexOf(topic.key);
+    if (index < 0 && topics.length >= 12) return;
+    const next = index < 0 ? [...topics, topic] : topics.filter(value => value.key !== topic.key);
+    // The cloud and ranking are replaced for the new scope. Keep keyboard focus on the selection controls.
+    if (event?.currentTarget === document.activeElement && (event.type === "keydown" || event.detail === 0)) {
+      pendingTopicFocus.current = index < 0 ? topic.key : next[index]?.key ?? next.at(-1)?.key ?? "";
+    }
+    recordFilters({ topics: next });
   }
   const setSelection = (selection, key = null) => recordFilters({ selection, selectionScale: selection === "all" || selection === "missing" ? null : key });
   const query = input.trim(), keywordQuery = keywordInput.trim(), excludeQuery = excludeInput.trim();
@@ -395,15 +413,15 @@ export function DashboardContent() {
         ? <>本届快照尚无会议公开作者名单，作者搜索暂不可用。<a href="https://blog.iclr.cc/2026/09/02/submission-policies-for-iclr-2027/" target="_blank" rel="noopener noreferrer">官方政策</a>说明作者身份在双盲审稿结束后公开；名单公开并更新数据后自动启用。</>
         : "当前年份的快照未提供会议公开作者信息，暂不可按作者搜索。"}</p>
     </details>
-    <div className="iclr-topic-filters" role="group" aria-label="主题筛选">
+    <div ref={topicControls} className="iclr-topic-filters" role="group" aria-label="主题筛选">
       <select name="topic-mode" aria-label="主题匹配方式" value={topicMode} onChange={event => {
         reading.setTopicMode(event.target.value);
         setReadingVersion(version => version + 1);
       }}>
         {Object.entries(TOPIC_MODES).map(([value, text]) => <option key={value} value={value}>{text}</option>)}
       </select>
-      {topics.map(topic => <button key={topic.key} type="button" className="iclr-topic-pill"
-        aria-label={`移除主题 ${topic.label}`} onClick={() => toggleTopic(topic)}>{topic.label}<span aria-hidden="true">×</span></button>)}
+      {topics.map(topic => <button key={topic.key} type="button" className="iclr-topic-pill" data-selected-topic={topic.key}
+        aria-label={`移除主题 ${topic.label}`} onClick={event => toggleTopic(topic, event)}>{topic.label}<span aria-hidden="true">×</span></button>)}
       {topics.length > 0 && <button type="button" className="iclr-button" onClick={() => recordFilters({ topics: [] })}>清除主题</button>}
       {topicMode === "any" && <form className="iclr-topic-add" onSubmit={event => {
         event.preventDefault();

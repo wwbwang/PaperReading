@@ -46,7 +46,7 @@ function TopicRanking({ metadata, scope, exclude, result, selected, onSelect }) 
             return <tr key={word.key}>
               <td>{number(offset + index + 1)}</td>
               <td><button className="iclr-rank-word" type="button" aria-pressed={active}
-                disabled={!active && selected.length >= 12} onClick={() => onSelect({ key: word.key, label: word.label })}>{word.label}</button></td>
+                disabled={!active && selected.length >= 12} onClick={event => onSelect({ key: word.key, label: word.label }, event)}>{word.label}</button></td>
               <td>{number(word.count)}</td>
               <td>{word.percentage.toFixed(2)}%</td>
             </tr>;
@@ -125,8 +125,8 @@ export function TopicCloud({ metadata, rows, domain, selected, onSelect, scopeFi
                 return <g key={word.key} role="button" tabIndex={disabled ? -1 : 0} aria-disabled={disabled || undefined}
                   aria-pressed={active} aria-label={`${word.fullLabel}，${word.count} 篇论文`}
                   data-topic={word.key} data-count={word.count} transform={`translate(${word.x},${word.y})`}
-                  onClick={() => { if (!disabled) onSelect({ key: word.key, label: word.fullLabel }); }}
-                  onKeyDown={event => { if (!disabled && ["Enter", " "].includes(event.key)) { event.preventDefault(); onSelect({ key: word.key, label: word.fullLabel }); } }}>
+                  onClick={event => { if (!disabled) onSelect({ key: word.key, label: word.fullLabel }, event); }}
+                  onKeyDown={event => { if (!disabled && ["Enter", " "].includes(event.key)) { event.preventDefault(); onSelect({ key: word.key, label: word.fullLabel }, event); } }}>
                   <title>{word.fullLabel} · {word.count.toLocaleString("zh-CN")} 篇 · {word.percentage.toFixed(2)}%{active ? " · 点击移除主题筛选" : " · 点击叠加主题筛选"}</title>
                   <rect x={-word.box.width / 2} y={-word.box.height / 2} width={word.box.width} height={word.box.height} rx="5" />
                   <text textAnchor="middle" dominantBaseline="central" style={{ fontSize: word.fontSize, fill: `color-mix(in srgb, var(--chart-${word.color}) 85%, var(--text))` }}>{word.label}</text>
