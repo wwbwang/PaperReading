@@ -530,7 +530,7 @@ AAAI 2025 和 2026 的 Poster 标签按大会官网发布的 PDF 日程核对。
 
 两届共有 6,857 条 Poster 标签直达官方 PDF 对应页。AAAI 2026 的 PDF 无表格边框，按表头与展板号定位每行，再核对题名和署名。重复的日程行仅保留一个站内入口。
 
-AAAI 2025 和 2026 分别有 662 和 1,166 个 Oral 标签可打开官方日程对应页。2025 年手册中部分题名显示不全，使用同一行可辨认的作者姓名和唯一题名匹配。新进教师专题可跳转至官网标题。其余 31 和 52 个已有 Oral 标签仍可筛选，逐篇链接待核实。[AAAI 2025 主赛道口头报告日程](https://aaai.org/wp-content/uploads/2025/02/AAAI-25-Main-Track-Oral-Talks-Schedule-2.22.pdf) · [AAAI 2026 主赛道口头报告日程](https://aaai.org/wp-content/uploads/2026/01/Main-track-oral-talks.pdf)
+AAAI 2025 的 693 个 Oral 标签均可打开对应日程或专题来源。AAAI 2026 的 1,218 个 Oral 标签中，1,213 个已有对应链接。按公开署名和报告内容核对日程中的截断题名与早期题名。新进教师专题优先打开官网对应报告标题或线上会场单篇页，一篇链接到论文集 New Faculty Highlights 专题目录。2026 年 Senior Member 专题的 13 条链接直达 Underline 单篇报告，按出版 DOI 核对。另 1 条链接至作者公开的报告稿，剩余 5 篇的逐篇来源待核实。[AAAI 2025 主赛道口头报告日程](https://aaai.org/wp-content/uploads/2025/02/AAAI-25-Main-Track-Oral-Talks-Schedule-2.22.pdf) · [AAAI 2026 主赛道口头报告日程](https://aaai.org/wp-content/uploads/2026/01/Main-track-oral-talks.pdf) · [AAAI 2026 新进教师专题](https://aaai.org/conference/aaai/aaai-26/new-faculty-highlights-program/) · [AAAI 线上会场说明](https://aaai.org/conference/aaai/aaai-26/content-on-underline-io/)
 
 AAAI 2025 另补入三条可直接阅读的摘要入口，分别来自官方线上会场的单篇停车场占用海报、同题同作者的 ISEF 项目档案，以及美国联邦政府应急准备论文的固定版本 arXiv 作者稿。会议署名和展示状态沿用 AAAI 日程。M2PA 后续 ACL Findings 版更换了一位作者，仍作为相关版本展示。[AAAI 单篇海报摘要](https://underline.io/events/473/posters/19643/poster/112692-small-things-brought-together-a-weak-labeling-approach-for-quantifying-parking-lot-occupancy-at-high-frequency-without-detecting-individual-cars?tab=abstract) · [ISEF 项目摘要](https://abstracts.societyforscience.org/Home/FullAbstract?ProjectId=25181) · [arXiv 作者稿](https://arxiv.org/abs/2407.17347v1) · [ACL Findings 相关版本](https://aclanthology.org/2025.findings-acl.1191/)
 
