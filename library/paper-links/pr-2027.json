@@ -440,5 +440,16 @@
       "source_version_url": "https://github.com/Kuangxd/PET-Mamba/blob/4a173d7ab2fa6c7eb7bcfbb943c9adce36b98a9d/README.md",
       "source_sha256": "bdd4b7978db309609c5eff74f0a5bcc9f70941b30d5d9874eed63ef2d5ff9fb2"
     }
+  },
+  "96d82b86409d9731697c12b6": {
+    "related_source": {
+      "title": "Multi-pattern hybrid-attention network for lightweight image super-resolution",
+      "original_url": "https://doi.org/10.1016/j.patcog.2026.115364",
+      "url": "https://github.com/sdjvhfb/HAESR",
+      "label": "作者代码",
+      "evidence_url": "https://chaoren88.github.io/",
+      "verified_at": "2026-12-02",
+      "source_version_url": "https://github.com/sdjvhfb/HAESR/tree/59984d26d7f96a17679007bc1ead39d03497a68c"
+    }
   }
 }

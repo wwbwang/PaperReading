@@ -78,5 +78,16 @@
       "evidence_url": "https://sites.google.com/view/lliger9/publication",
       "verified_at": "2026-12-01"
     }
+  },
+  "25Zlvl7JxW": {
+    "related_source": {
+      "title": "HQGS: High-Quality Novel View Synthesis with Gaussian Splatting in Degraded Scenes",
+      "original_url": "https://iclr.cc/virtual/2025/poster/31164",
+      "url": "https://github.com/linxin0/HQGS",
+      "label": "作者代码",
+      "evidence_url": "https://chaoren88.github.io/",
+      "verified_at": "2026-12-02",
+      "source_version_url": "https://github.com/linxin0/HQGS/tree/5c40b66a2c883e6d180e177ddac54ddbb74a120c"
+    }
   }
 }

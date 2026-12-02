@@ -844,10 +844,11 @@
     "related_source": {
       "title": "Runtime, Power, and Energy Estimation for Conv2D Operation in Learned Image Compression",
       "original_url": "https://www.ieeecfm.org/#:~:text=Runtime%2C%20Power%2C%20and%20Energy%20Estimation%20for%20Conv2D%20Operation%20in%20Learned%20Image%20Compression",
-      "url": "https://www.ce.cit.tum.de/en/lmt/team/mitarbeiter/eteke-cem/publications/#:~:text=Runtime%2C%20Power%2C%20and%20Energy%20Estimation",
-      "label": "作者机构论文目录",
-      "verified_at": "2026-12-01",
-      "verification_note": "工作坊日程题名为 Operation，作者机构目录写作 Operations，报告人与其余题名字段一致。"
+      "url": "https://mediatum.ub.tum.de/1857357",
+      "label": "慕尼黑工大论文存档",
+      "verified_at": "2026-12-02",
+      "verification_note": "mediaTUM 列出相同的完整署名和 ICIP 2026 Satellite Workshops。工作坊日程题名为 Operation，存档题名为 Operations。存档提供书目和 BibTeX。",
+      "evidence_url": "https://www.ce.cit.tum.de/en/lmt/team/mitarbeiter/eteke-cem/publications/#:~:text=Runtime%2C%20Power%2C%20and%20Energy%20Estimation"
     }
   },
   "icip-2026-hydro-3956": {

@@ -877,7 +877,16 @@
   "32618": {
     "arxiv_url": "https://arxiv.org/abs/2503.18703v1",
     "arxiv_title": "Channel Consistency Prior and Self-Reconstruction Strategy Based Unsupervised Image Deraining",
-    "arxiv_author_roster_hash": "84641abb44888c12d9fa7b2335dd082be5fa8d24f98b806d807d352f88b7a603"
+    "arxiv_author_roster_hash": "84641abb44888c12d9fa7b2335dd082be5fa8d24f98b806d807d352f88b7a603",
+    "related_source": {
+      "title": "Channel Consistency Prior and Self-Reconstruction Strategy Based Unsupervised Image Deraining",
+      "original_url": "https://openaccess.thecvf.com/content/CVPR2025/html/Dong_Channel_Consistency_Prior_and_Self-Reconstruction_Strategy_Based_Unsupervised_Image_Deraining_CVPR_2025_paper.html",
+      "url": "https://github.com/GuangluDong0728/CSUD-Unsupervised-Deraining-CVPR2025",
+      "label": "作者代码",
+      "evidence_url": "https://chaoren88.github.io/",
+      "verified_at": "2026-12-02",
+      "source_version_url": "https://github.com/GuangluDong0728/CSUD-Unsupervised-Deraining-CVPR2025/tree/622dea153a6df270f05ae5d122a1b57ee1760e2d"
+    }
   },
   "32619": {
     "arxiv_url": "https://arxiv.org/abs/2505.24139v2",
@@ -8722,7 +8731,16 @@
   "34754": {
     "arxiv_url": "https://arxiv.org/abs/2503.19295v1",
     "arxiv_title": "Exploring Semantic Feature Discrimination for Perceptual Image Super-Resolution and Opinion-Unaware No-Reference Image Quality Assessment",
-    "arxiv_author_roster_hash": "548b3693a7a1dd1f96bc3786960644982c46261090b06a1b29df4137e64ec239"
+    "arxiv_author_roster_hash": "548b3693a7a1dd1f96bc3786960644982c46261090b06a1b29df4137e64ec239",
+    "related_source": {
+      "title": "Exploring Semantic Feature Discrimination for Perceptual Image Super-Resolution and Opinion-Unaware No-Reference Image Quality Assessment",
+      "original_url": "https://openaccess.thecvf.com/content/CVPR2025/html/Dong_Exploring_Semantic_Feature_Discrimination_for_Perceptual_Image_Super-Resolution_and_Opinion-Unaware_CVPR_2025_paper.html",
+      "url": "https://github.com/GuangluDong0728/SFD",
+      "label": "作者代码",
+      "evidence_url": "https://chaoren88.github.io/",
+      "verified_at": "2026-12-02",
+      "source_version_url": "https://github.com/GuangluDong0728/SFD/tree/f229fd40d0992ac61849ed4ad7648aaa265f7c94"
+    }
   },
   "34755": {
     "arxiv_url": "https://arxiv.org/abs/2505.04410v1",
@@ -10042,7 +10060,16 @@
   "35103": {
     "arxiv_url": "https://arxiv.org/abs/2505.12630v1",
     "arxiv_title": "Degradation-Aware Feature Perturbation for All-in-One Image Restoration",
-    "arxiv_author_roster_hash": "c7a53ecdeabce53c24cd9f484c439b0ef83ba26378bd4f98c9a84fe67155f39a"
+    "arxiv_author_roster_hash": "c7a53ecdeabce53c24cd9f484c439b0ef83ba26378bd4f98c9a84fe67155f39a",
+    "related_source": {
+      "title": "Degradation-Aware Feature Perturbation for All-in-One Image Restoration",
+      "original_url": "https://openaccess.thecvf.com/content/CVPR2025/html/Tian_Degradation-Aware_Feature_Perturbation_for_All-in-One_Image_Restoration_CVPR_2025_paper.html",
+      "url": "https://github.com/TxpHome/DFPIR",
+      "label": "作者代码",
+      "evidence_url": "https://chaoren88.github.io/",
+      "verified_at": "2026-12-02",
+      "source_version_url": "https://github.com/TxpHome/DFPIR/tree/b9ba223d655d2c174507c83527ba3958dfb90f7d"
+    }
   },
   "35105": {
     "arxiv_url": "https://arxiv.org/abs/2410.11761v3",

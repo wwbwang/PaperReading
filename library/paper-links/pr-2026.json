@@ -1605,5 +1605,15 @@
       "source_version_url": "https://github.com/frankiamrank/CLOVER/blob/c9de99953649ea334794584a705477900221663f/README.md",
       "source_sha256": "1194a2826801f4b764a0405ed5fe04bd558488ece2a0536a4e5b5710d64320b7"
     }
+  },
+  "0ff3fb9cd823ff1fbdc2a176": {
+    "related_source": {
+      "title": "DeRestormer: Revisit versatile image restoration via deformable attention mechanism",
+      "original_url": "https://doi.org/10.1016/j.patcog.2026.113345",
+      "url": "https://github.com/Kingsley-Cyl/DeRestormer",
+      "label": "作者代码",
+      "evidence_url": "https://www.sciencedirect.com/science/article/abs/pii/S0031320326003109",
+      "verified_at": "2026-12-02"
+    }
   }
 }
