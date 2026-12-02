@@ -1583,5 +1583,15 @@
       "url": "https://github.com/magnetliu/diff-magnifier",
       "label": "作者仓库"
     }
+  },
+  "a947c17a07019e499057c06c": {
+    "related_source": {
+      "title": "Degradation accordant plug-and-play for low-rank tensor recovery",
+      "original_url": "https://doi.org/10.1016/j.patcog.2025.112612",
+      "url": "https://taixiangjiang.github.io/demos/dap-plus/demo_index.html",
+      "label": "作者演示",
+      "evidence_url": "https://taixiangjiang.github.io/",
+      "verified_at": "2026-12-02"
+    }
   }
 }
