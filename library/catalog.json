@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T14:55:52.748982+00:00",
+  "generated_at": "2026-12-02T16:04:44.731742+00:00",
   "venues": 24,
   "datasets": [
     {
@@ -5441,11 +5441,11 @@
       "status": "available",
       "message": "已缓存公开记录；字段覆盖见下方统计。",
       "abstract_supplement": "library/abstracts/tcsvt-2026.jsonl",
-      "sha256": "cfec11fc7f844445d73a5168e14d4eb496d1b8bbdf23a42ecbf22e61da889237",
+      "sha256": "45021cd29d54e33b51411313f31608da8dd63875f8381fbbf672b4c10eee0725",
       "paper_count": 1675,
-      "preprint_abstract_count": 1,
-      "abstract_count": 1665,
-      "external_abstract_count": 1,
+      "preprint_abstract_count": 0,
+      "abstract_count": 1674,
+      "external_abstract_count": 0,
       "author_count": 1675,
       "keyword_count": 0,
       "scored_count": 0,
@@ -5461,7 +5461,7 @@
         "https://api.openalex.org/works?filter=primary_location.source.issn%3A1051-8215%2Cpublication_year%3A2026&per-page=200&page=7&select=doi%2Cabstract_inverted_index%2Cprimary_location"
       ],
       "manifest_path": "library/tcsvt/2026/manifest.json",
-      "manifest_sha256": "7b0ce096bea7749e865a0dafc011045d1d9128023cced8e46f1d3799a44a1593",
+      "manifest_sha256": "239e087f5729abbf8c862b161e515d7dc6868d642e9a11bf1972e049f37dde4d",
       "raw_response_count": 9
     },
     {

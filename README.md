@@ -584,7 +584,7 @@ IEEE 出版登记的标题有时用 HTML 标签和换行标记缩写、上标和
 
 12 月 2 日通过 PubMed 的公开 E-utilities 按出版 DOI 和题名补入 TPAMI 2026 的 7 篇正式摘要及 TIP 2026 的 1 篇。TIP 的另一篇使用核对完整署名的固定 arXiv 作者稿，FuseAgent 使用本站已保存的 ICLR 2026 公开投稿版，详情注明期刊版增列一位作者。两篇均单独标明作者稿来源。TPAMI 和 TIP 2026 的研究条目现均可在站内阅读正式摘要或作者稿摘要，TCSVT 2026 仍有 8 篇缺可读摘要。可用 `python scripts/abstract_backfill.py --sources pubmed --editions tpami/2026 tip/2026 tcsvt/2026` 复查。[OmniIR 正式摘要](https://pubmed.ncbi.nlm.nih.gov/43117853/) · [TIP 作者稿](https://arxiv.org/abs/2506.19893v2) · [FuseAgent 公开投稿](https://openreview.net/forum?id=FUiOZXchu5)
 
-TCSVT 的 PalmDPL 缺少站内摘要。按出版 DOI、题名和全部署名核对后，论文详情提供 Koç Lab 公开作者稿的摘要页入口，出版链接和年份沿用 Crossref 的 IEEE 登记。[作者论文目录](https://www.koclab.net/publications.html) · [作者稿摘要页](https://cetinkayakoc.net/docs/j106.pdf#page=4)
+12 月 2 日从 IEEE Xplore 补入 TCSVT 2026 的 9 篇正式摘要。按 Crossref 出版 DOI 对应 IEEE 文章编号，再核对 DOI 和题名。本地 1,675 条记录中，有 1,674 条可在站内读到摘要，另 1 条是无摘要的编者按。PalmDPL 和 FuseAgent 的作者版本仍可从详情打开。[PalmDPL 正式摘要](https://ieeexplore.ieee.org/abstract/document/11820872) · [PalmDPL 作者稿](https://cetinkayakoc.net/docs/j106.pdf#page=4) · [FuseAgent 正式摘要](https://ieeexplore.ieee.org/abstract/document/11816451) · [FuseAgent 公开投稿](https://openreview.net/forum?id=FUiOZXchu5)
 
 同批核对 5 个固定 arXiv 版本，LoRetta 另附作者代码。正式题名和署名沿用出版登记，作者版本和少量姓名拼写差异记录于 `library/paper-links/`。[LoRetta 作者稿](https://arxiv.org/abs/2608.04106v1) · [作者代码](https://github.com/yusiwei77-star/LoRetta)
 
