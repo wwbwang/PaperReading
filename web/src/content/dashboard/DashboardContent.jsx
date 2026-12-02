@@ -514,6 +514,7 @@ export function DashboardContent() {
             const isPending = reading.isPending(readingKey);
             const paperGroups = recognition.filter(group => group.ids.has(paper.id));
             const statusGroup = paperGroups.find(group => group.label.toLowerCase() === paper.status?.toLowerCase());
+            const linkedProgram = paperGroups.find(group => group.label === paper.program_type && group.evidence?.[paper.id]);
             const groupMenu = event => openReadingGroupMenu(event, reading,
               { key: readingKey, title: paper.title, label: metadata.label || venue.toUpperCase() }, () => {
                 if (hideRead) setReadKeys(reading.readKeys({ includeAliases: true }));
@@ -528,9 +529,9 @@ export function DashboardContent() {
                 </div>
                 <div className="iclr-paper-meta">
                   {search.matches?.[paper.id] && <span className="iclr-direction">匹配子方向 · {search.matches[paper.id]}</span>}
-                  {paper.program_type && <span className="iclr-muted">{paper.program_type}</span>}
+                  {paper.program_type && !linkedProgram && <span className="iclr-muted">{paper.program_type}</span>}
                   <PaperStatus status={paper.status} href={statusGroup?.evidence?.[paper.id]} />
-                  {paperGroups.filter(group => group !== statusGroup && group.label !== paper.program_type)
+                  {paperGroups.filter(group => group !== statusGroup && (group.label !== paper.program_type || group === linkedProgram))
                     .map(group => group.evidence?.[paper.id]
                       ? <a className="iclr-status" key={group.label} data-presentation href={group.evidence[paper.id]} target="_blank" rel="noopener noreferrer">{group.label} ↗</a>
                       : <span className="iclr-status" key={group.label} data-presentation>{group.label}</span>)}
