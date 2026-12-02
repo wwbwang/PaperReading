@@ -198,7 +198,14 @@
   "8YhXxZRLLB": {
     "arxiv_url": "https://arxiv.org/abs/2610.05743v1",
     "arxiv_title": "Robust Local Optimization Done Right",
-    "arxiv_author_roster_hash": "67eba616762e27b19cde51c401dda3ce39f0aee28f882d32ec4a8d26dfcddace"
+    "arxiv_author_roster_hash": "67eba616762e27b19cde51c401dda3ce39f0aee28f882d32ec4a8d26dfcddace",
+    "related_source": {
+      "title": "Robust Local Optimization Done Right",
+      "original_url": "https://openreview.net/forum?id=8YhXxZRLLB",
+      "url": "https://localoptimizationdoneright.github.io/",
+      "label": "作者项目页（含代码与复现实验）",
+      "evidence_url": "https://prittjam.github.io/"
+    }
   },
   "8cPaIdIVnm": {
     "arxiv_url": "https://arxiv.org/abs/2610.00981v1",
@@ -228,7 +235,14 @@
   "C0fY4UfvTu": {
     "arxiv_url": "https://arxiv.org/abs/2605.29429v2",
     "arxiv_title": "One Click per Cell Type Suffices: Training-free Group Interaction for Cell Instance Segmentation",
-    "arxiv_author_roster_hash": "37d86674236008f1323c3d6d929301d403f22b67365d3503b1220a6bb61afa73"
+    "arxiv_author_roster_hash": "37d86674236008f1323c3d6d929301d403f22b67365d3503b1220a6bb61afa73",
+    "related_source": {
+      "title": "One Click per Cell Type Suffices: Training-free Group Interaction for Cell Instance Segmentation",
+      "original_url": "https://openreview.net/forum?id=C0fY4UfvTu",
+      "url": "https://shjo-april.github.io/Chain-of-Prompts/",
+      "label": "作者项目页",
+      "evidence_url": "https://shjo-april.github.io/"
+    }
   },
   "CAhK36FeVp": {
     "arxiv_url": "https://arxiv.org/abs/2610.22320v1",
@@ -505,7 +519,14 @@
   "WFDcYBi1vC": {
     "arxiv_url": "https://arxiv.org/abs/2610.25570v1",
     "arxiv_title": "DiffGround: Semantic Difference-Guided Zero-Shot Video Question Grounding",
-    "arxiv_author_roster_hash": "bdb0a0322ac259c470d94b11eaa7e09f8aba1d0527f2225e571f2819497a73b0"
+    "arxiv_author_roster_hash": "bdb0a0322ac259c470d94b11eaa7e09f8aba1d0527f2225e571f2819497a73b0",
+    "related_source": {
+      "title": "DiffGround: Semantic Difference-Guided Zero-Shot Video Question Grounding",
+      "original_url": "https://openreview.net/forum?id=WFDcYBi1vC",
+      "url": "https://github.com/steven413d/DiffGround",
+      "label": "作者仓库（暂未发布代码）",
+      "evidence_url": "https://arxiv.org/abs/2610.25570"
+    }
   },
   "WKN2XAWbnO": {
     "arxiv_url": "https://arxiv.org/abs/2610.32289v1",
@@ -1033,6 +1054,24 @@
       "label": "作者机构成果记录",
       "evidence_url": "https://accv2026.org/conference-program/#poster-1:~:text=P1-21",
       "verified_at": "2026-12-02"
+    }
+  },
+  "BBGRwBCqPB": {
+    "related_source": {
+      "title": "VDRShadow: Visual Detail Reconstruction with Parameter-Efficient Feature Adaptation for Shadow Detection",
+      "original_url": "https://openreview.net/forum?id=BBGRwBCqPB",
+      "url": "https://www.meiji.ac.jp/cip/english/news/2026/g7jb3t0000000b6c.html",
+      "label": "作者机构录取公告",
+      "evidence_url": "https://accv2026.org/conference-program/#poster-2:~:text=P2-49"
+    }
+  },
+  "qs1GzvNKXm": {
+    "related_source": {
+      "title": "MSO-Diff: Tuning-Free Controlled Multi-Subject and Multi-Object Personalization in Text-to-Image Diffusion Models",
+      "original_url": "https://openreview.net/forum?id=qs1GzvNKXm",
+      "url": "https://github.com/MRifqiFz/MSO-Diff",
+      "label": "作者仓库（暂未发布代码）",
+      "evidence_url": "https://arxiv.org/abs/2612.01052v1"
     }
   }
 }

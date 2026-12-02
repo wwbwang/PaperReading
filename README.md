@@ -428,6 +428,8 @@ ACCV 2026 的官方录取名单有 378 篇，已全部收录。暂定日程列�
 
 12 月 2 日再次核对 CVF 入口，正式论文集仍未上线。按本地 ICLR 2026 历史快照与 ACCV 正式署名核对了两份早期公开投稿摘要，详情单列稿件版本。DGS 的题名和署名与作者代码库一致。Nuclei Discovery 的早期稿题名有变化，按题名中的双曲多尺度表征、密度比分析和亚型特异细胞核发现，以及全体署名与名古屋工大成果目录核对。另为 BindTrack 和 SHEAR 补上 KITTI 官方评测和作者团队目录入口。[DGS 作者代码](https://github.com/liyuxuan-github/DGS) · [名古屋工大成果记录](https://pure.nitech.ac.jp/ja/publications/foundation-model-based-hyperbolic-multi-scale-representation-lear/) · [KITTI 评测](https://www.cvlibs.net/datasets/kitti/eval_tracking_detail.php?result=c6a2b4df7ff9ce298bd27305b7cc34d3401bcc37)
 
+ACCV 2026 再补入 5 个作者资料入口。Robust Local Optimization 和 Chain-of-Prompts 提供作者项目页，DiffGround 与 MSO-Diff 的仓库标注为暂未发布代码。VDRShadow 的作者机构公告使用先前题名，已按五位作者和官方日程中的题名变体关联。该记录的摘要仍待公开。[Robust Local Optimization 作者项目](https://localoptimizationdoneright.github.io/) · [Chain-of-Prompts 作者项目](https://shjo-april.github.io/Chain-of-Prompts/) · [VDRShadow 作者机构公告](https://www.meiji.ac.jp/cip/english/news/2026/g7jb3t0000000b6c.html)
+
 ACCV 全量同步时同时读取录取名单和日程。日程变动会更新展示类型，已有论文 ID 继续有效。论文暂时从日程移除时，按录取记录、题名和全体作者核对后保留已有 OpenReview 链接。已核实的旧日程题名可用于重新关联 CVF 摘要及 PDF。遇到名单缺失或与日程无法逐篇对应时，保留上次可用的快照。
 
 12 月 1 日再核对 ACCV 2026 和 WACV 2027 的公开来源，两届 CVF 论文集入口仍未上线，WACV 官方日程仍有 1,069 篇。补入 CrossDD 和 PRISM 的固定 arXiv 入口。PRISM 的预印本把正式日程中的 Nitin Patel 写作 Nitin Singh Patel，题名、内容和其他作者一致。Will It Render? 的 arXiv 版多列一位作者，SoccerNet 2026 报告的预印本有几位作者的姓名写法不同，两篇均单独标注作者稿。DuoMamba 补入作者团队成果目录，摘要仍待公开来源。[CrossDD](https://arxiv.org/abs/2611.39264v1) · [PRISM 官方日程](https://wacv.thecvf.com/virtual/2027/poster/1709) · [PRISM 作者稿](https://arxiv.org/abs/2611.39900v1) · [Will It Render? 作者稿](https://arxiv.org/abs/2611.40949v1) · [SoccerNet 作者目录](https://jyrao.github.io/publication/2026-07-08-soccernet-2026-challenges-results) · [DuoMamba 作者团队目录](https://suanlab.com/publication/#:~:text=DuoMamba)
@@ -437,6 +439,8 @@ ACCV 全量同步时同时读取录取名单和日程。日程变动会更新展
 CVPR 2025 和 WACV 2025 的本地记录按正式论文页 URL 与 CVF 主会论文集逐篇核对，分别覆盖 2,871 和 929 篇。同步时以 CVF 索引修正 PDF 链接并保留原论文 ID。详情页同时标注组委会手册的录取决定数。[CVPR 2025 论文集](https://openaccess.thecvf.com/CVPR2025?day=all) · [WACV 2025 论文集](https://openaccess.thecvf.com/WACV2025?day=all)
 
 12 月 2 日从视觉会议公开日程补入 2,304 个资源入口。CVPR 2025／2026 分别补入 789／19 个，ICCV 2025 补入 688 个，ECCV 2026 补入 697 个，WACV 2026／2027 分别补入 97／14 个。按题名、已核实的题名别名及完整署名与本地论文关联，逐篇日程页作为核对依据保存在资源数据中。CVPR 2026 的公开文件返回首批 200 条日程记录，下一页请求返回 403。运行 `python -m scripts.sync_vision_resources --refresh` 可复查。 [CVPR 2025 日程](https://cvpr.thecvf.com/static/virtual/data/cvpr-2025-orals-posters.json) · [CVPR 2026 日程](https://cvpr.thecvf.com/static/virtual/data/cvpr-2026-orals-posters.json) · [ICCV 2025 日程](https://iccv.thecvf.com/static/virtual/data/iccv-2025-orals-posters.json) · [ECCV 2026 日程](https://eccv.ecva.net/static/virtual/data/eccv-2026-orals-posters.json) · [WACV 2026 日程](https://wacv.thecvf.com/static/virtual/data/wacv-2026-orals-posters.json) · [WACV 2027 日程](https://wacv.thecvf.com/static/virtual/data/wacv-2027-orals-posters.json)
+
+CVPR 2026 从 11 月 26 日存档的公开海报日程补入 3,119 个材料入口，其中有 178 个幻灯片 PDF 和 2,941 个海报图片。按日程编号、题名和完整作者名单关联已核实的主会海报，优先显示原有项目或代码入口，其次显示幻灯片，最后用海报补充。论文详情区分正式论文 PDF 与展示材料。安装 `beautifulsoup4` 后，可以运行 `python -m scripts.sync_vision_resources --editions cvpr/2026` 重放已保存的公开日程。[官方海报日程](https://cvpr.thecvf.com/Conferences/2026/Schedule?type=Poster)
 
 WACV 2026 的四项主会论文奖已按 CVF 官方颁奖录像逐篇核实。应用和算法赛道各有一篇最佳论文和一篇最佳学生论文，论文标签可打开对应的录像时间点。大会公布有 13 篇候选，现可逐篇核实 4 篇。会上另颁发了 WACV 2016 论文的时间检验奖，归属原发表届次。[官方颁奖录像](https://www.youtube.com/watch?v=AiPd9G0ItiA&t=1080s)
 
