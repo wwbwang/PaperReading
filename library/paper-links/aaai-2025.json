@@ -1,0 +1,56 @@
+{
+  "aaai-2025-poster-m2pa": {
+    "related_source": {
+      "title": "M2PA: A Multi-Memory Planning Agent for Open-World Inspired by Cognitive Theory",
+      "original_url": "https://aaai.org/wp-content/uploads/2025/02/AAAI-25-Friday-Poster-Schedule-2.27.25.pdf#page=2",
+      "url": "https://aclanthology.org/2025.findings-acl.1191/",
+      "label": "ACL Findings 2025 相关版本",
+      "verified_at": "2026-12-02"
+    }
+  },
+  "aaai-2025-poster-small-businesses": {
+    "related_source": {
+      "title": "Artificial Intelligence for Small Businesses",
+      "original_url": "https://aaai.org/wp-content/uploads/2025/02/AAAI-25-Friday-Poster-Schedule-2.27.25.pdf#page=43",
+      "url": "https://underline.io/events/473/posters/19638",
+      "label": "AAAI 2025 本科生海报会场",
+      "verified_at": "2026-12-02"
+    }
+  },
+  "aaai-2025-poster-fast-unlearning": {
+    "related_source": {
+      "title": "Are There Models That Unlearn as Fast as They Learn?",
+      "original_url": "https://aaai.org/wp-content/uploads/2025/02/AAAI-25-Friday-Poster-Schedule-2.27.25.pdf#page=44",
+      "url": "https://underline.io/events/473/posters/19638",
+      "label": "AAAI 2025 本科生海报会场",
+      "verified_at": "2026-12-02"
+    }
+  },
+  "aaai-2025-poster-gazelink": {
+    "related_source": {
+      "title": "GazeLink: A Multi-language Low-cost Mobile Eye-gesture Communication System with Large Language Models for People with Amyotrophic Lateral Sclerosis",
+      "original_url": "https://aaai.org/wp-content/uploads/2025/02/AAAI-25-Friday-Poster-Schedule-2.27.25.pdf#page=44",
+      "url": "https://abstracts.societyforscience.org/Home/FullAbstract?ProjectId=25529",
+      "label": "ISEF 项目摘要",
+      "verified_at": "2026-12-02"
+    }
+  },
+  "aaai-2025-poster-ai-emergency-preparedness": {
+    "related_source": {
+      "title": "AI Emergency Preparedness: Examining the federal government's ability to detect and respond to AI-related national security threats",
+      "original_url": "https://aaai.org/wp-content/uploads/2025/02/AAAI-25-Friday-Poster-Schedule-2.27.25.pdf#page=46",
+      "url": "https://arxiv.org/abs/2407.17347v1",
+      "label": "作者预印本",
+      "verified_at": "2026-12-02"
+    }
+  },
+  "aaai-2025-poster-parking-lot-occupancy": {
+    "related_source": {
+      "title": "Small Things Brought Together: A Weak Labeling Approach for Quantifying Parking Lot Occupancy at High Frequency Without Detecting Individual Cars",
+      "original_url": "https://aaai.org/wp-content/uploads/2025/02/AAAI-25-Friday-Poster-Schedule-2.27.25.pdf#page=49",
+      "url": "https://underline.io/events/473/posters/19643",
+      "label": "AAAI 2025 AI for Social Impact 海报会场",
+      "verified_at": "2026-12-02"
+    }
+  }
+}

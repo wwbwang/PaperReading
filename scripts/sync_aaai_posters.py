@@ -1,4 +1,4 @@
-"""Match the official AAAI poster schedules to published local records."""
+"""Match the official AAAI poster schedules to local paper and program records."""
 import argparse
 import json
 import re
@@ -165,7 +165,11 @@ def sync(year, refresh):
                 if entry["year"] == year:
                     confirmed[entry["schedule"]].append(entry)
     program, schedules = SOURCES[year]
-    ids = set()
+    # These rows have been checked against their exact PDF pages. Some have
+    # corrected titles or names that cannot be matched to the printed cells.
+    program_ids = {paper["id"] for paper in papers if paper["status"] == "Poster (program only)"
+                   and paper.get("source") == "AAAI 官方海报日程"}
+    ids = set(program_ids)
     for label, url in schedules:
         rows = list(schedule_rows(cache.get(url)))
         if not rows:
@@ -180,7 +184,9 @@ def sync(year, refresh):
     edition.setdefault("groupIds", {})["Poster"] = sorted(ids)
     edition["groupSources"]["Poster"] = program
     edition.setdefault("officialCounts", {})["Poster"] = len(ids)
-    edition["scheduleNote"] = f"Poster 筛选收录与官方海报日程按题名和作者核对的 {len(ids):,} 条本地记录。"
+    edition["scheduleNote"] = f"Poster 筛选收录与官方海报日程核对的 {len(ids):,} 条本地记录。"
+    if program_ids:
+        edition["scheduleNote"] += f"其中 {len(program_ids):,} 条仅见于日程，正式出版待核实。"
     edition["sources"] = list(dict.fromkeys([*edition["sources"], program, *(url for _, url in schedules)]))
     edition["verified_at"] = date.today().isoformat()
     write_json(path, audit)

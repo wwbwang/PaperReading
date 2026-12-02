@@ -2,10 +2,10 @@
   "checked_at": "2026-12-02",
   "measure": "按届次及论文 ID 计数。会议审稿覆盖数使用可追溯的公开评审段落。受邀期刊展示、MLRC 复现展示与仅日程收录的演示另计。",
   "totals": {
-    "papers": 155680,
+    "papers": 155695,
     "with_text": 96232,
     "checked_empty": 2481,
-    "without_verified_result": 56541,
+    "without_verified_result": 56556,
     "review_notes": 338291,
     "journal_presentations": 408,
     "demo_presentations": 2,
@@ -13,10 +13,10 @@
   },
   "by_policy": {
     "confidential_process": {
-      "papers": 13283,
+      "papers": 13298,
       "with_text": 0,
       "checked_empty": 0,
-      "without_verified_result": 13283,
+      "without_verified_result": 13298,
       "review_notes": 0
     },
     "no_snapshot": {
@@ -76,10 +76,10 @@
         "label": "官方规定审稿流程保密。尚未核实决定后由会议或出版方统一公开评审。",
         "url": "https://aaai.org/wp-content/uploads/2024/11/Publications_Ethics_and_Malpractice_Statement-July-2024_v3.pdf"
       },
-      "papers": 3486,
+      "papers": 3495,
       "with_text": 0,
       "checked_empty": 0,
-      "without_verified_result": 3486,
+      "without_verified_result": 3495,
       "review_notes": 0,
       "publisher_metadata": {
         "examined_local_dois": 3486,
@@ -95,10 +95,10 @@
         "label": "官方规定审稿流程保密。尚未核实决定后由会议或出版方统一公开评审。",
         "url": "https://aaai.org/wp-content/uploads/2024/11/Publications_Ethics_and_Malpractice_Statement-July-2024_v3.pdf"
       },
-      "papers": 4920,
+      "papers": 4926,
       "with_text": 0,
       "checked_empty": 0,
-      "without_verified_result": 4920,
+      "without_verified_result": 4926,
       "review_notes": 0,
       "publisher_metadata": {
         "examined_local_dois": 4920,

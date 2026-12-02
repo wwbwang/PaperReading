@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T10:08:55.107640+00:00",
+  "generated_at": "2026-12-02T10:42:32.481680+00:00",
   "venues": 24,
   "datasets": [
     {
@@ -18,17 +18,17 @@
       "abstract_enriched_count": 0,
       "status": "available",
       "message": "已缓存公开记录；字段覆盖见下方统计。",
-      "sha256": "faf3651ba96c6d36cf9b989531971ef222abeab4ccdfd6d732ff0b06efb68af2",
-      "paper_count": 3486,
+      "sha256": "23ca9f5b2a4e175b80137b65a79186da774768940668e24cdfe6d54a7afb194f",
+      "paper_count": 3495,
       "abstract_count": 3486,
-      "author_count": 3486,
+      "author_count": 3495,
       "keyword_count": 0,
       "scored_count": 0,
       "program_supplement": "library/presentations/aaai-2025-papers.jsonl",
       "preprint_abstract_count": 0,
       "external_abstract_count": 0,
       "manifest_path": "library/aaai/2025/manifest.json",
-      "manifest_sha256": "301ae7afa96f48562d95490c7aa946885d62f3b561e53ec47fdc62b5d697beb3",
+      "manifest_sha256": "2d96adb3e66dea3fbfbc6888bb3956fb05a5339525610f8cc4e3e35a48d97657",
       "raw_response_count": 4
     },
     {
@@ -47,17 +47,17 @@
       "abstract_enriched_count": 0,
       "status": "available",
       "message": "已缓存公开记录；字段覆盖见下方统计。",
-      "sha256": "faf51b16db7c881a36bd567ce55c536c8da37d1901e24fe446b523fb664e98e5",
-      "paper_count": 4920,
+      "sha256": "cb6f5dfebe660e568404cf6b1b093cef3fb96f8b89c49fcd8248e58f27b65748",
+      "paper_count": 4926,
       "abstract_count": 4920,
-      "author_count": 4920,
+      "author_count": 4926,
       "keyword_count": 0,
       "scored_count": 0,
       "program_supplement": "library/presentations/aaai-2026-papers.jsonl",
       "preprint_abstract_count": 0,
       "external_abstract_count": 0,
       "manifest_path": "library/aaai/2026/manifest.json",
-      "manifest_sha256": "556115861eff88f009889a6138624c4175c60150efb4c6e69abf93e0c9860fcb",
+      "manifest_sha256": "759e369030a9d7916606dbd8e97094e6c2cf5c0e660e8494693cc25c77052750",
       "raw_response_count": 5
     },
     {
@@ -112,16 +112,16 @@
       "label": "ACCV",
       "kind": "conference",
       "homepage": "https://accv2026.org/",
-      "retrieved_at": "2026-11-29T06:20:08.532567+00:00",
+      "retrieved_at": "2026-12-02T10:40:48.838397+00:00",
       "errors": [],
       "official_coverage_verified": true,
       "review_policy": "仅展示来源提供的公开评分和正文；缺失不计为零分。",
-      "source_label": "ACCV 官方录取名单",
+      "source_label": "ACCV 官方录取名单及主会议程",
       "status": "available",
       "message": "已缓存公开记录；字段覆盖见下方统计。",
       "abstract_supplement": "library/abstracts/accv-2026.jsonl",
       "keyword_supplement": "library/keywords/accv-2026.jsonl",
-      "sha256": "9c338b7737134fa15a59f2e34125e3a07a831bc2d9988d43531072d3474641d0",
+      "sha256": "c546e360a33d8c797c936839dd46ee5058b6c8d704901c29fd1008ea70188fab",
       "paper_count": 378,
       "preprint_abstract_count": 33,
       "abstract_count": 127,
@@ -130,12 +130,11 @@
       "keyword_count": 85,
       "scored_count": 0,
       "attempted_sources": [
-        "https://accv2026.org/conference-program/",
-        "https://accv2026.org/accepted-papers/"
+        "https://accv2026.org/accepted-papers/",
+        "https://accv2026.org/conference-program/"
       ],
-      "program_supplement": "library/presentations/accv-2026-papers.jsonl",
       "manifest_path": "library/accv/2026/manifest.json",
-      "manifest_sha256": "aa8ca4716b1ae3094c3ee6c9ce69a03fd396c483f7083e0619f59bf039597502",
+      "manifest_sha256": "6d82e525f973c78f52d2a3a85648c0fdb33625df3c9bb9387024bdfcffa9cfc7",
       "raw_response_count": 2
     },
     {

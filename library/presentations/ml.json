@@ -2227,6 +2227,15 @@
         "aa5b7d4ee8aaf6cceeb9c942",
         "aa6503e11dd2c623b9f5436a",
         "aaa72bd17d5fe827e364c975",
+        "aaai-2025-poster-ai-emergency-preparedness",
+        "aaai-2025-poster-alcott",
+        "aaai-2025-poster-deep-radon-prior",
+        "aaai-2025-poster-fast-unlearning",
+        "aaai-2025-poster-gazelink",
+        "aaai-2025-poster-m2pa",
+        "aaai-2025-poster-parking-lot-occupancy",
+        "aaai-2025-poster-small-businesses",
+        "aaai-2025-poster-stegavision",
         "aabc3f99dcf9b840a0a1ff0c",
         "aae2760b66019c78de7a701c",
         "ab13d3ba22708720ae51b3cc",
@@ -2919,9 +2928,9 @@
       ]
     },
     "officialCounts": {
-      "Poster": 2198
+      "Poster": 2207
     },
-    "scheduleNote": "Poster 筛选收录与官方海报日程按题名和作者核对的 2,198 条本地记录。"
+    "scheduleNote": "Poster 筛选收录与官方海报日程核对的 2,207 条本地记录。其中 9 条仅见于日程，正式出版待核实。"
   },
   "aaai/2026": {
     "source": "https://aaai.org/conference/aaai/aaai-26/main-technical-track/",
@@ -7279,6 +7288,12 @@
         "aa8b3b8a8e842fbd7bef1761",
         "aa9e6d8ddb780d37759dad46",
         "aaace90bf08f079b241e3a84",
+        "aaai-2026-poster-brainsync",
+        "aaai-2026-poster-integrity",
+        "aaai-2026-poster-mace-rl",
+        "aaai-2026-poster-natural-selection",
+        "aaai-2026-poster-social-decision",
+        "aaai-2026-poster-transpatch",
         "aabbb3482d6359f1694c05d6",
         "aabcc84b5cfe4a5b79d0e88f",
         "aad7e8d52d311a376164edd5",
@@ -8821,9 +8836,9 @@
       ]
     },
     "officialCounts": {
-      "Poster": 4644
+      "Poster": 4650
     },
-    "scheduleNote": "Poster 筛选收录与官方海报日程按题名和作者核对的 4,644 条本地记录。"
+    "scheduleNote": "Poster 筛选收录与官方海报日程核对的 4,650 条本地记录。其中 6 条仅见于日程，正式出版待核实。"
   },
   "aaai/2027": {
     "source": "https://aaai.org/conference/aaai/aaai-27/submission-instructions/",
@@ -40222,7 +40237,7 @@
   },
   "neurips/2026": {
     "source": "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
-    "scheduleNote": "按官方结构化日程的论坛 ID 合并场次。主赛道日程共 7,893 篇，含 113 篇 Oral、291 篇 Spotlight。Evaluations and Datasets 日程共 970 篇，含 15 篇 Oral、32 篇 Spotlight。Position 日程共 137 篇，含 5 篇 Oral、11 篇 Spotlight。结构化日程列出 8,996 篇有海报场次和展位的研究论文。",
+    "scheduleNote": "按官方结构化日程的论坛 ID 合并场次。主赛道日程共 7,893 篇，含 113 篇 Oral、291 篇 Spotlight。Evaluations and Datasets 日程共 970 篇，含 15 篇 Oral、32 篇 Spotlight。Position 日程共 137 篇，含 5 篇 Oral、11 篇 Spotlight。结构化日程列出 8,996 篇有海报场次和展位的研究论文。另有 3 篇主赛道海报已通过官方单篇页面核对。",
     "mainPosterPages": {
       "1NNDe1C284": "https://neurips.cc/virtual/2026/poster/155984",
       "82yEbCFK30": "https://neurips.cc/virtual/2026/poster/155141",
@@ -40235,7 +40250,10 @@
       "EmsqCfKK01": "https://neurips.cc/virtual/2026/poster/154295",
       "L509wfhr0h": "https://neurips.cc/virtual/2026/poster/153476",
       "dIhTYcLqCB": "https://neurips.cc/virtual/2026/poster/151061",
-      "xDozosGMuJ": "https://neurips.cc/virtual/2026/poster/148527"
+      "xDozosGMuJ": "https://neurips.cc/virtual/2026/poster/148527",
+      "u8WasX4zQq": "https://neurips.cc/virtual/2026/loc/sydney/poster/148934",
+      "M3Ecn7ndl6": "https://neurips.cc/virtual/2026/loc/paris/poster/153344",
+      "44Ctpt6ZWD": "https://neurips.cc/virtual/2026/loc/sydney/poster/155642"
     },
     "note": "Journal Presentation 筛选覆盖官方邀请名单的 88 篇论文，含 1 篇场次待核实，MLRC 复现赛道单列。邀请公告将 DINOv3 列在 JMLR 分组，详情的发表期刊按论文出版版本标为 TMLR。另有 2 条 Creative AI 海报已按官方单篇日程核对。",
     "groupSources": {
@@ -42071,6 +42089,7 @@
         "5oHobTGS7m",
         "5obHwQa2tL",
         "5pGVh6PbGd",
+        "5pWANdn0Cl",
         "5pw171JMVp",
         "5q0bsL4UMO",
         "5qGuryamh7",
@@ -44313,6 +44332,7 @@
         "LKwGo7qHJW",
         "LMJ8tizxt5",
         "LNfGvRotT3",
+        "LNzV4tfoSx",
         "LOBMS1ffZw",
         "LOIQXC7mpg",
         "LOW2f7vBIQ",
@@ -44692,6 +44712,7 @@
         "Ny6sj0KcJQ",
         "NzsjoeFQ45",
         "O0Hwud8ZLX",
+        "O19BzWLPGz",
         "O1QyK9MzL5",
         "O2hhgaHNkq",
         "O3nA8awPs4",
@@ -50257,7 +50278,7 @@
     },
     "verified_at": "2026-12-02",
     "officialCounts": {
-      "Poster": 8998
+      "Poster": 9001
     }
   },
   "neurips/2027": {
