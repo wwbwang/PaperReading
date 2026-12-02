@@ -1,5 +1,6 @@
 """Reconcile peer-reviewed NeurIPS research tracks with the local mirror and program supplement."""
 import argparse
+from collections import defaultdict
 import hashlib
 import html
 import json
@@ -15,6 +16,7 @@ from scripts.openreview_tracks import NEURIPS_TRACKS
 from scripts.paper_keywords import public_author_names
 from scripts.paper_links import openreview_id, program_presentation_media, program_resource_url, valid_forum, verified_links
 
+PRESENTATION_LABELS = ("Oral", "Spotlight", "Poster")
 PROGRAM_URL = "https://neurips.cc/static/virtual/data/neurips-{}-orals-posters.json"
 
 
@@ -89,7 +91,83 @@ def reconcile_titles(directory, papers, events, tracks):
         write_papers(path, corrections.values())
 
 
-def sync_presentation_ids(events, tracks, path, *, creative_posters=()):
+def neurips_track(event, tracks):
+    source = event.get("sourceurl") or ""
+    return tracks.get(source.removeprefix("cdmx-").removesuffix("-cdmx"))
+
+
+def neurips_events(events, tracks, year):
+    for e in events:
+        label = e.get("eventtype")
+        if label not in {"Poster", "Oral"} or not e.get("visible") or not neurips_track(e, tracks):
+            continue
+        if type(e.get("id")) is not int or e.get("virtualsite_url") != f"/virtual/{year}/{label.lower()}/{e['id']}":
+            continue
+        yield e
+
+
+def oral_forum(event, events, tracks, title_forums):
+    track = neurips_track(event, tracks)
+    title = title_key(event["name"])
+    remaining = [event]
+    seen = set()
+    forums = set()
+    while remaining:
+        peer = remaining.pop()
+        if peer["id"] in seen or neurips_track(peer, tracks) != track or title_key(peer["name"]) != title:
+            continue
+        seen.add(peer["id"])
+        if (forum := openreview_id(peer.get("paper_url"))) and valid_forum(forum):
+            forums.add(forum)
+        remaining.extend(events[key] for key in (peer.get("related_events_ids") or ()) if key in events)
+    # Some duplicate venue records link only to each other, even though the
+    # official poster for that same unique title carries the submission ID.
+    candidates = title_forums.get((track, title), set())
+    if not forums:
+        forums = candidates
+    if len(forums) == 1 and (not candidates or forums <= candidates):
+        return next(iter(forums))
+    return ""
+
+
+def neurips_research_links(events, tracks, year):
+    indexed = {e["id"]: e for e in neurips_events(events, tracks, year)}
+    title_forums = defaultdict(set)
+    for e in indexed.values():
+        if e["eventtype"] == "Poster" and valid_forum(forum := openreview_id(e.get("paper_url"))):
+            title_forums[(neurips_track(e, tracks), title_key(e["name"]))].add(forum)
+    choices = {label: defaultdict(dict) for label in PRESENTATION_LABELS}
+    for e in indexed.values():
+        labels = []
+        if e["eventtype"] == "Poster":
+            forum = openreview_id(e.get("paper_url"))
+            if not valid_forum(forum):
+                continue
+            if e.get("session") and e.get("poster_position"):
+                labels.append("Poster")
+            if (e.get("decision") or "").lower() == "accept (spotlight)":
+                labels.append("Spotlight")
+        elif e.get("session") and e.get("starttime"):
+            forum = oral_forum(e, indexed, tracks, title_forums)
+            if not forum:
+                raise ValueError(f"Unverified NeurIPS {year} oral event {e['id']}")
+            labels.append("Oral")
+        for label in labels:
+            # Prefer the primary conference event if the same paper has two
+            # oral slots. Retain a Mexico City slot when it is the only one.
+            priority = (e["sourceurl"] in tracks, -e["id"])
+            choices[label][forum][priority] = "https://neurips.cc" + e["virtualsite_url"]
+    return {label: {forum: options[max(options)] for forum, options in records.items()}
+            for label, records in choices.items()}
+
+
+def creative_poster_pages(papers):
+    return {p["id"]: url for p in papers if p.get("program_type") == "Creative AI Track"
+            and p["status"] == "Poster" and p.get("source") == "NeurIPS Creative AI 官方日程"
+            and re.fullmatch(r"https://neurips\.cc/virtual/2026/loc/sydney/[0-9]+", url := p.get("program_url") or "")}
+
+
+def sync_presentation_ids(events, tracks, path, *, creative_posters=(), creative_pages=None):
     if not path.is_file():
         return
     audit = json.loads(path.read_text())
@@ -129,8 +207,15 @@ def sync_presentation_ids(events, tracks, path, *, creative_posters=()):
                for field, groups in fields.items()}
     updated["groupSources"] = {**edition.get("groupSources", {}), "Poster": PROGRAM_URL.format(2026)}
     updated["officialCounts"] = {**edition.get("officialCounts", {}), "Poster": len(forums["Poster"])}
-    if any(detail_only.values()) or "groupEvidence" in edition:
-        updated["groupEvidence"] = {**edition.get("groupEvidence", {}), **detail_only}
+    evidence = neurips_research_links(events, tracks, 2026)
+    for label, pages in detail_only.items():
+        evidence[label].update(pages)
+    evidence["Poster"].update(creative_pages or {})
+    updated["groupEvidence"] = {
+        **edition.get("groupEvidence", {}),
+        **{label: {pid: url for pid, url in sorted(pages.items()) if pid in forums[label]}
+           for label, pages in evidence.items()},
+    }
     main = track_forums["Main Conference Track"]
     datasets = track_forums["Evaluations and Datasets Track"]
     position = track_forums["Position Paper Track"]
@@ -273,7 +358,8 @@ def supplement(year, cache):
         reconcile_titles(directory, local, events, tracks)
         creative_posters = {paper["id"] for paper in previous if paper.get("program_type") == "Creative AI Track"
                             and paper["status"] == "Poster" and paper.get("source") == "NeurIPS Creative AI 官方日程"}
-        sync_presentation_ids(events, tracks, DATA / "presentations/ml.json", creative_posters=creative_posters)
+        sync_presentation_ids(events, tracks, DATA / "presentations/ml.json",
+                              creative_posters=creative_posters, creative_pages=creative_poster_pages(previous))
     forums = None
     for event in events:
         track = tracks.get(event["sourceurl"])

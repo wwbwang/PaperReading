@@ -42,7 +42,7 @@ def collect(year, source):
     if year == 2026:
         journals.update({"https://api.github.com/repos/JmlrOrg/v26",
                          "https://api.github.com/repos/JmlrOrg/v27", "TMLR-2026", "ANN-STATS-2026"})
-    keys = set()
+    links = {}
     counts = Counter()
     sessions = {(event["room_name"], event["starttime"], event["endtime"])
                 for event in events if event["visible"] and event["poster_position"] and event.get("session")}
@@ -68,13 +68,15 @@ def collect(year, source):
                 candidates = [row["id"] for row in journal_rows if title_key(row["title"]) == title_key(event["name"])
                               and names and author_keys(row["authors"]) == names]
                 key = candidates[0] if len(candidates) == 1 else None
-        if key not in rows or key in keys:
+        if key not in rows or key in links:
             raise ValueError(f"Unmatched or repeated ICML {year} poster event {event['id']}")
-        keys.add(key)
+        if event.get("virtualsite_url") != f"/virtual/{year}/poster/{event['id']}":
+            raise ValueError(f"Unexpected ICML {year} poster URL for event {event['id']}")
+        links[key] = "https://icml.cc" + event["virtualsite_url"]
         counts[tracks.get(track, "Journal")] += 1
-    if not keys:
+    if not links:
         raise ValueError(f"No assigned posters in the ICML {year} schedule")
-    return sorted(keys), counts
+    return links, counts
 
 
 def main():
@@ -83,7 +85,9 @@ def main():
     for year in (2025, 2026):
         audit = audits[f"icml/{year}"]
         source = audit["source"]
-        keys, counts = collect(year, source)
+        links, counts = collect(year, source)
+        keys = sorted(links)
+        audit.setdefault("groupEvidence", {})["Poster"] = dict(sorted(links.items()))
         audit["groupIds"]["Poster"] = keys
         audit["groupSources"]["Poster"] = source
         audit.setdefault("officialCounts", {})["Poster"] = len(keys)

@@ -6,13 +6,30 @@ from unittest.mock import Mock, patch
 
 from scripts.build_library import apply_presentations
 from scripts.sync_neurips_program import (
-    creative_publications, journal_paper_links, presenting_journal, reconcile_titles,
+    creative_publications, journal_paper_links, neurips_research_links, presenting_journal, reconcile_titles,
     record_program_resources, record_research_pdf_links, supplement, sync_presentation_ids,
 )
 from scripts.sync_library import apply_program_titles, merge_program_papers, repair_mirror_links
 
 
 class NeurIPSProgramTests(unittest.TestCase):
+    def test_oral_links_follow_related_events_and_keep_the_primary_venue(self):
+        track = "https://openreview.net/group?id=NeurIPS.cc/2025/Conference"
+        common = {"name": "Research paper", "sourceurl": track, "visible": True,
+                  "session": "Scheduled", "starttime": "10:00"}
+        poster = dict(common, id=10, eventtype="Poster", virtualsite_url="/virtual/2025/poster/10",
+                      paper_url="https://openreview.net/forum?id=abcDef1234", poster_position="12")
+        primary = dict(common, id=11, eventtype="Oral", virtualsite_url="/virtual/2025/oral/11",
+                       related_events_ids=[10])
+        duplicate = dict(primary, id=12, sourceurl=f"cdmx-{track}-cdmx",
+                         virtualsite_url="/virtual/2025/oral/12", related_events_ids=[11])
+        tracks = {track: "Main Conference Track"}
+        links = neurips_research_links([duplicate, poster, primary], tracks, 2025)
+        self.assertEqual(links["Oral"], {"abcDef1234": "https://neurips.cc/virtual/2025/oral/11"})
+        self.assertEqual(links["Poster"], {"abcDef1234": "https://neurips.cc/virtual/2025/poster/10"})
+        with self.assertRaisesRegex(ValueError, "Unverified NeurIPS"):
+            neurips_research_links([poster, dict(primary, name="Different paper")], tracks, 2025)
+
     def test_resources_require_unambiguous_official_forum_and_preserve_curated_links(self):
         forum = "abcDef1234"
         url = f"https://openreview.net/forum?id={forum}"
