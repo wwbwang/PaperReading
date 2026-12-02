@@ -8,5 +8,25 @@
       "evidence_url": "https://sites.google.com/view/lliger9/publication",
       "verified_at": "2026-12-01"
     }
+  },
+  "aaai-2026-poster-mace-rl": {
+    "related_source": {
+      "title": "MACE-RL: Meta-Adaptive Curiosity-Driven Exploration with Episodic Memory in RL Environments (Student Abstract)",
+      "original_url": "https://aaai.org/2026-student-abstracts-and-posters-program-posters/#page=3",
+      "url": "https://zenodo.org/records/20679827",
+      "label": "Zenodo 作者版本（增列一位作者）",
+      "verified_at": "2026-12-02",
+      "evidence_url": "https://api.datacite.org/dois/10.5281/zenodo.20679827"
+    }
+  },
+  "aaai-2026-poster-social-decision": {
+    "related_source": {
+      "title": "The Crossroads of AI Social Decision: A Two-Dimensional Analysis of Decision Maturity and Cultural Orientation in LLMs (Student Abstract)",
+      "original_url": "https://aaai.org/2026-student-abstracts-and-posters-program-posters/#page=4",
+      "url": "https://repositories.cdlib.org/uc/item/76b263jz",
+      "label": "加州大学数字图书馆收录版本",
+      "verified_at": "2026-12-02",
+      "evidence_url": "https://api.crossref.org/works/10.2139/ssrn.7311198"
+    }
   }
 }

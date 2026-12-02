@@ -496,6 +496,8 @@ AAAI 2025 和 2026 的 Poster 标签按大会官网发布的 PDF 日程核对。
 
 12 月 2 日为 6 条仅见于 AAAI 海报日程的记录补入摘要来源。StegaVision 的完整摘要取自标注 AAAI-25 Student Abstract 的 CC BY 4.0 作者稿。其他 5 条提供逐篇摘要入口，含两条 AAAI 线上会场摘要、两条 ISEF 项目摘要以及 Deep Radon Prior 的期刊版摘要。作者栏继续使用 AAAI 官方日程署名。[StegaVision 作者稿](https://arxiv.org/abs/2411.05838v1) · [线上本科生海报会场](https://underline.io/events/473/posters/19638) · [Deep Radon Prior 期刊版](https://pubmed.ncbi.nlm.nih.gov/40056836/)
 
+AAAI 2026 的 *The Crossroads of AI Social Decision* 补入 SSRN 公开作者稿摘要，按 Crossref 登记核对完整题名和两位作者。加州大学数字图书馆也提供可读摘要。*Integrity* 补入同题、同作者的 ISEF 2025 项目摘要入口。*MACE-RL* 的 Zenodo 作者版本增列一位作者，详情单列该稿件入口，署名栏沿用 AAAI 日程。[SSRN 稿件登记](https://api.crossref.org/works/10.2139/ssrn.7311198) · [加州大学数字图书馆](https://repositories.cdlib.org/uc/item/76b263jz) · [ISEF 摘要](https://abstracts.societyforscience.org/Home/FullAbstract?ProjectId=26565) · [Zenodo 作者版本](https://zenodo.org/records/20679827)
+
 AAAI 2025 的演示奖、学生摘要奖、博士生论坛海报奖，以及 AAAI 2026 的最佳演示、演示亚军和学生摘要奖按官方名单标注。论文可同时保留展示与奖项标签。[AAAI 2025 获奖名单](https://aaai.org/about-aaai/aaai-awards/aaai-25-paper-awards/) · [AAAI 2026 获奖名单](https://aaai.org/about-aaai/aaai-awards/aaai-conference-paper-awards-and-recognition/)
 
 AAAI 已将一篇 2025 论文的出版题名标注为撤回，Crossref 同一 DOI 也记录了撤回事件。站内显示「已撤回（出版后）」，历史海报标签和论文入口保留。[Crossref 出版记录](https://api.crossref.org/works/10.1609/aaai.v39i8.32924)
