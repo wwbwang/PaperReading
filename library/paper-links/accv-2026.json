@@ -994,5 +994,45 @@
       "evidence_url": "https://accv2026.org/conference-program/#poster-1:~:text=P1-75",
       "verified_at": "2026-12-02"
     }
+  },
+  "1JY8gop4Oa": {
+    "related_source": {
+      "title": "SHEAR: Semantic Hierarchical Elimination to Alleviate Retrieval-induced Redundancy in Multimodal RAG",
+      "original_url": "https://openreview.net/forum?id=1JY8gop4Oa",
+      "url": "https://idsl.seoultech.ac.kr/index.php?p=publication#:~:text=SHEAR",
+      "label": "作者团队成果目录",
+      "evidence_url": "https://accv2026.org/conference-program/#poster-1:~:text=P1-40",
+      "verified_at": "2026-12-02"
+    }
+  },
+  "1KwiAdz6Jw": {
+    "related_source": {
+      "title": "BindTrack: Binding Cross-Modal Trajectories for Robust 3D Multi-Object Tracking",
+      "original_url": "https://openreview.net/forum?id=1KwiAdz6Jw",
+      "url": "https://www.cvlibs.net/datasets/kitti/eval_tracking_detail.php?result=c6a2b4df7ff9ce298bd27305b7cc34d3401bcc37",
+      "label": "KITTI 官方评测结果",
+      "evidence_url": "https://accv2026.org/conference-program/#poster-2:~:text=P2-78",
+      "verified_at": "2026-12-02"
+    }
+  },
+  "7b8uUJDUkD": {
+    "related_source": {
+      "title": "DGS: Robust and Diverse Watermarks for Diffusion Models",
+      "original_url": "https://openreview.net/forum?id=7b8uUJDUkD",
+      "url": "https://github.com/liyuxuan-github/DGS",
+      "label": "作者代码",
+      "evidence_url": "https://accv2026.org/conference-program/#poster-3:~:text=P3-70",
+      "verified_at": "2026-12-02"
+    }
+  },
+  "EstlTWuFvl": {
+    "related_source": {
+      "title": "Foundation-Model-Based Hyperbolic Multi-Scale Representation Learning and Density-Ratio Analysis for Subtype-Specific Nuclei Discovery",
+      "original_url": "https://openreview.net/forum?id=EstlTWuFvl",
+      "url": "https://pure.nitech.ac.jp/ja/publications/foundation-model-based-hyperbolic-multi-scale-representation-lear/",
+      "label": "作者机构成果记录",
+      "evidence_url": "https://accv2026.org/conference-program/#poster-1:~:text=P1-21",
+      "verified_at": "2026-12-02"
+    }
   }
 }

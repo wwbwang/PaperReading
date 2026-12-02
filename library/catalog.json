@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T13:12:57.491041+00:00",
+  "generated_at": "2026-12-02T13:41:54.780968+00:00",
   "venues": 24,
   "datasets": [
     {
@@ -121,9 +121,9 @@
       "message": "已缓存公开记录；字段覆盖见下方统计。",
       "abstract_supplement": "library/abstracts/accv-2026.jsonl",
       "keyword_supplement": "library/keywords/accv-2026.jsonl",
-      "sha256": "346fa6e166bda687686139c5756bfb06356c7ee5d8782d1ae674cedacc0ee806",
+      "sha256": "c042b6871486b4d92624fe1a40242fc9660a5146af2e7418ca75f0630059b5f2",
       "paper_count": 378,
-      "preprint_abstract_count": 34,
+      "preprint_abstract_count": 36,
       "abstract_count": 127,
       "external_abstract_count": 0,
       "author_count": 378,
@@ -135,7 +135,7 @@
       ],
       "program_supplement": "library/presentations/accv-2026-papers.jsonl",
       "manifest_path": "library/accv/2026/manifest.json",
-      "manifest_sha256": "fb5bdf850ac443061f17db4b1dfa7670b02acd2f7b69d183b088c38914db9c2d",
+      "manifest_sha256": "c5a8229fe204f154d80c206b30333273af1a9cd71d2637aa8d4dd3a264fad2ff",
       "raw_response_count": 2
     },
     {
