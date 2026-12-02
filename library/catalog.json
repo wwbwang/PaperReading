@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T16:11:24.119370+00:00",
+  "generated_at": "2026-12-02T18:40:08.808175+00:00",
   "venues": 24,
   "datasets": [
     {
@@ -3447,10 +3447,10 @@
       ],
       "status": "available",
       "message": "已缓存公开记录；字段覆盖见下方统计。",
-      "sha256": "838f87a2cc66f47dbac42b9265f949fe98c3f1489276af905aaa1f08707a3f18",
-      "paper_count": 642,
-      "abstract_count": 641,
-      "author_count": 642,
+      "sha256": "51be43a3e1ee183bfc0e804815bf2215f81a30c33c89aa7477a469648c839445",
+      "paper_count": 643,
+      "abstract_count": 642,
+      "author_count": 643,
       "keyword_count": 1,
       "scored_count": 0,
       "abstract_supplement": "library/abstracts/icip-2025.jsonl",
@@ -3459,7 +3459,7 @@
       "external_abstract_count": 0,
       "keyword_supplement": "library/keywords/icip-2025.jsonl",
       "manifest_path": "library/icip/2025/manifest.json",
-      "manifest_sha256": "7d02dce367e365c5a745b62dca9c19ef997d9a3fd3847f7af805e06d14772a4b",
+      "manifest_sha256": "5ff0ec1e8ac19b27b511449c4f797bbd36eefb64d91be9b5aeadbc6731db01a8",
       "raw_response_count": 2
     },
     {

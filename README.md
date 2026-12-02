@@ -528,6 +528,8 @@ NeurIPS 2026 的官方日程未列出作者关键词。已核对 7,896 条记录
 
 ICIP 2025 的 28 场官方海报日程共 338 条展示记录，均可在「奖项与展示」中筛选 Poster。其中新补入的 18 条为 IEEE 期刊论文的会议展示，已核对日程题名、作者与出版 DOI，并补入逐篇摘要和官方日程链接。期刊展示独立于主会常规论文录取统计。[ICIP 2025 技术日程](https://cmsworkshops.com/ICIP2025/technical_program.php)
 
+ICIP 2025 的 **174 个 Oral、36 个 Spotlight、338 个 Poster 和 28 个期刊展示标签**均可打开主办方的逐篇日程。Spotlight 口头报告可同时按两个标签筛选。本次新增 1 篇正式发表于 IEEE Open Journal of Signal Processing 的会议口头展示，补入经 DOI 核实的开放摘要，主会录取统计沿用原口径。3 个日程题名有截断、拼写或冠词差异，已核对完整作者名单。运行 `python scripts/sync_icip_2025_presentations.py` 可从公开资料重建。 [官方技术日程](https://cmsworkshops.com/ICIP2025/technical_program.php) · [新增展示详情](https://cmsworkshops.com/ICIP2025/view_paper.php?PaperNum=2974) · [期刊 DOI](https://doi.org/10.1109/OJSP.2025.3571679)
+
 ICIP 2025 另收录 IEEE ICIPW 独立论文集的 131 篇文章。IEEE 在 Crossref 登记 138 条，剔除封面、目录和作者索引等 7 条资料。摘要按出版 DOI 和题名与 OpenAlex 逐篇核对。工作坊可在「奖项与展示」中筛选，主会录取统计沿用普通论文赛道口径。[IEEE 工作坊出版登记](https://api.crossref.org/works?filter=prefix%3A10.1109%2Ccontainer-title%3A2025+IEEE+International+Conference+on+Image+Processing+Workshops+%28ICIPW%29%2Ctype%3Aproceedings-article&rows=250)
 
 ICIP 2026 的 HydroImaging 工作坊页面列出 12 项具名报告。补入主会逐日日程中的 4355 和 4362 后，已核对到 14 项，均有正式公开署名和日程编号。正式出版状态按逐篇出版记录核对。[HydroImaging 官方日程](https://hydroimaging.github.io/#schedule)
