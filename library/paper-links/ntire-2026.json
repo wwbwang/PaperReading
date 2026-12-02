@@ -129,7 +129,14 @@
     "verification_urls": [
       "https://arxiv.org/html/2605.05510v1"
     ],
-    "verification_note": "挑战组委会报告的参考文献 [85] 与海报题名相同，附录 A 的 YuFans 队伍名单列出两位作者全名。"
+    "verification_note": "挑战组委会报告的参考文献 [85] 与海报题名相同，附录 A 的 YuFans 队伍名单列出两位作者全名。",
+    "related_source": {
+      "title": "Geometric Test-Time Augmentation for Controllable Aperture Bokeh Rendering",
+      "original_url": "https://cvlai.net/ntire/2026/#schedule:~:text=%23%20195-2%3A",
+      "url": "https://arxiv.org/html/2605.05510v1#S7.SS3",
+      "label": "NTIRE 挑战报告（YuFans 团队章节）",
+      "verified_at": "2026-12-02"
+    }
   },
   "ntire-2026-poster-268-2": {
     "schedule_url": "https://cvlai.net/ntire/2026/#schedule:~:text=%23%20268-2%3A",
@@ -144,7 +151,14 @@
       "https://arxiv.org/html/2604.10532#S4.SS4",
       "https://arxiv.org/html/2604.10532#A1.SSx4"
     ],
-    "verification_note": "官方日程题名对应赛报的 YuFans 方案。赛报第 4.4 节同时写明一步扩散和测试时 IQA 优化，附录 A 列出完整队员名单。"
+    "verification_note": "官方日程题名对应赛报的 YuFans 方案。赛报第 4.4 节同时写明一步扩散和测试时 IQA 优化，附录 A 列出完整队员名单。",
+    "related_source": {
+      "title": "One-Step Diffusion Meets Test-Time IQA Optimization for Real-World Face Restoration",
+      "original_url": "https://cvlai.net/ntire/2026/#schedule:~:text=%23%20268-2%3A",
+      "url": "https://openaccess.thecvf.com/content/CVPR2026W/NTIRE/papers/Wang_The_Second_Challenge_on_Real-World_Face_Restoration_at_NTIRE_2026_CVPRW_2026_paper.pdf#page=6",
+      "label": "NTIRE 挑战报告（FengFans 团队章节）",
+      "verified_at": "2026-12-02"
+    }
   },
   "ntire-2026-poster-203-2": {
     "schedule_url": "https://cvlai.net/ntire/2026/#schedule:~:text=%23%20203-2%3A",
@@ -158,7 +172,14 @@
       "https://openaccess.thecvf.com/content/CVPR2026W/NTIRE/papers/Zhong_NTIRE_2026_Challenge_Report_on_Anomaly_Detection_of_Face_Enhancement_CVPRW_2026_paper.pdf#page=6",
       "https://openaccess.thecvf.com/content/CVPR2026W/NTIRE/papers/Zhong_NTIRE_2026_Challenge_Report_on_Anomaly_Detection_of_Face_Enhancement_CVPRW_2026_paper.pdf#page=8"
     ],
-    "verification_note": "组委会赛报第 3.4 节把 PairRPN-Judge 对应至 jinfengxiyulou 队，附录 A 列明两位队员。"
+    "verification_note": "组委会赛报第 3.4 节把 PairRPN-Judge 对应至 jinfengxiyulou 队，附录 A 列明两位队员。",
+    "related_source": {
+      "title": "Anomaly Detection of Face Enhancement for UGC Images : A Decoupled Detector Ensemble with PairRPN-Judge",
+      "original_url": "https://cvlai.net/ntire/2026/#schedule:~:text=%23%20203-2%3A",
+      "url": "https://openaccess.thecvf.com/content/CVPR2026W/NTIRE/papers/Zhong_NTIRE_2026_Challenge_Report_on_Anomaly_Detection_of_Face_Enhancement_CVPRW_2026_paper.pdf#page=6",
+      "label": "NTIRE 挑战报告（PairRPN-Judge 团队章节）",
+      "verified_at": "2026-12-02"
+    }
   },
   "ntire-2026-poster-201-1": {
     "schedule_url": "https://cvlai.net/ntire/2026/#schedule:~:text=%23%20201-1%3A",
@@ -191,7 +212,14 @@
       "https://openaccess.thecvf.com/content/CVPR2026W/NTIRE/papers/Liu_The_First_Challenge_on_Remote_Sensing_Infrared_Image_Super-Resolution_at_CVPRW_2026_paper.pdf#page=6",
       "https://openaccess.thecvf.com/content/CVPR2026W/NTIRE/supplemental/Liu_The_First_Challenge_CVPRW_2026_supplemental.pdf#page=12"
     ],
-    "verification_note": "CVF 正式赛报第 4.3 节描述 FengFans 方案，官方补充材料第 12 页列出对应海报题名及三位成员。"
+    "verification_note": "CVF 正式赛报第 4.3 节描述 FengFans 方案，官方补充材料第 12 页列出对应海报题名及三位成员。",
+    "related_source": {
+      "title": "Weighted HAT-L Ensemble with Test-Time Augmentation for Remote Sensing Infrared Image Super-Resolution",
+      "original_url": "https://cvlai.net/ntire/2026/#schedule:~:text=%23%20260-1%3A",
+      "url": "https://arxiv.org/html/2604.21312v1#S4.SS3",
+      "label": "NTIRE 挑战报告（FengFans 团队章节）",
+      "verified_at": "2026-12-02"
+    }
   },
   "ntire-2026-poster-259-2": {
     "schedule_url": "https://cvlai.net/ntire/2026/#schedule:~:text=%23%20259-2%3A",
