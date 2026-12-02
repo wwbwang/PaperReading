@@ -101,6 +101,8 @@ class JournalAbstractSourceTests(unittest.TestCase):
     def test_portal_slug_matches_public_url(self):
         title = "Multimodal emotion recognition via large model guided dialogue state tracking with dynamic graph refinement"
         self.assertEqual(slug(title), "multimodal-emotion-recognition-via-large-model-guided-dialogue-st")
+        title = "HAViG: Hierarchical adaptive visual grounding framework for video question answering"
+        self.assertEqual(slug(title), "havig-hierarchical-adaptive-visual-grounding-framework-for-video-")
 
     def test_ssrn_revised_title_checks_full_ordered_author_roster(self):
         paper = {

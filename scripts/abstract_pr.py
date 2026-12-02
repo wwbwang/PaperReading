@@ -107,7 +107,7 @@ def metadata(targets, fetch):
 
 def slug(title):
     ascii_title = unicodedata.normalize("NFKD", title).encode("ascii", "ignore").decode().lower()
-    return re.sub(r"[^a-z0-9]+", "-", ascii_title.replace("'", "")).strip("-")[:65].rstrip("-")
+    return re.sub(r"[^a-z0-9]+", "-", ascii_title.replace("'", "")).strip("-")[:65]
 
 
 def universities(targets, works, fetch, emit):

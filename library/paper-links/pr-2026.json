@@ -1593,5 +1593,17 @@
       "evidence_url": "https://taixiangjiang.github.io/",
       "verified_at": "2026-12-02"
     }
+  },
+  "31cab963ab4b20834946b83a": {
+    "related_source": {
+      "title": "Closing the training-sampling gap in conditional diffusion models for versatile image restoration",
+      "original_url": "https://doi.org/10.1016/j.patcog.2025.112983",
+      "url": "https://github.com/frankiamrank/CLOVER",
+      "label": "作者代码",
+      "evidence_url": "https://www.sciencedirect.com/science/article/pii/S0031320325016462",
+      "verified_at": "2026-12-02",
+      "source_version_url": "https://github.com/frankiamrank/CLOVER/blob/c9de99953649ea334794584a705477900221663f/README.md",
+      "source_sha256": "1194a2826801f4b764a0405ed5fe04bd558488ece2a0536a4e5b5710d64320b7"
+    }
   }
 }
