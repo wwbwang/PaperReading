@@ -193,3 +193,14 @@ class ExternalAbstractTests(unittest.TestCase):
         self.assertEqual(self.paper["status"], "Guest Editorial")
         counts = build_library.decision_counts([self.paper])
         self.assertEqual((counts["acceptedPaperCount"], counts["pendingDecisionCount"]), (0, 0))
+
+    def test_verified_retraction_keeps_the_article_separate_from_submission_decisions(self):
+        paper = {**self.paper, "title": "RETRACTED: Example", "abstract": "Original abstract"}
+        entry = {**self.entry, "venue": "aaai", "year": 2025, "title": paper["title"],
+                 "publication_type": "Retracted article"}
+        (self.root / "aaai-publisher-notices.jsonl").write_text(json.dumps(entry) + "\n")
+        self.assertEqual(apply_publication_notices("aaai", [paper], year=2025, directory=self.root), 1)
+        self.assertEqual(paper["status"], "Retracted")
+        self.assertEqual(paper["abstract"], "Original abstract")
+        counts = build_library.decision_counts([paper])
+        self.assertEqual((counts["acceptedPaperCount"], counts["pendingDecisionCount"]), (0, 0))

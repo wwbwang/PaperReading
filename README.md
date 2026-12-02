@@ -456,6 +456,8 @@ AAAI 2025 和 2026 的 Poster 标签按大会官网发布的 PDF 日程与正式
 
 AAAI 2025 的演示奖、学生摘要奖、博士生论坛海报奖，以及 AAAI 2026 的最佳演示、演示亚军和学生摘要奖按官方名单标注。论文可同时保留展示与奖项标签。[AAAI 2025 获奖名单](https://aaai.org/about-aaai/aaai-awards/aaai-25-paper-awards/) · [AAAI 2026 获奖名单](https://aaai.org/about-aaai/aaai-awards/aaai-conference-paper-awards-and-recognition/)
 
+AAAI 已将一篇 2025 论文的出版题名标注为撤回，Crossref 同一 DOI 也记录了撤回事件。站内显示「已撤回（出版后）」，历史海报标签和论文入口保留。[Crossref 出版记录](https://api.crossref.org/works/10.1609/aaai.v39i8.32924)
+
 NeurIPS 2026 的官方日程未列出作者关键词。已核对 7,896 条记录的公开镜像使用 Computer Vision、Deep Learning 等研究领域标签。该届词云对缺少逐篇关键词的论文使用标题和摘要提取的主题。[官方日程](https://neurips.cc/Downloads/2026) · [公开镜像版本](https://huggingface.co/datasets/ai-conferences/NeurIPS2026/tree/a8c99e29cf57820539485e02b6e2f91127d616ed)
 
 ICIP 2025 的 28 场官方海报日程共 338 条展示记录，均可在「奖项与展示」中筛选 Poster。其中新补入的 18 条为 IEEE 期刊论文的会议展示，已核对日程题名、作者与出版 DOI，并补入逐篇摘要和官方日程链接。期刊展示独立于主会常规论文录取统计。[ICIP 2025 技术日程](https://cmsworkshops.com/ICIP2025/technical_program.php)

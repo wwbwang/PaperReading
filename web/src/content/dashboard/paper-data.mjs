@@ -17,6 +17,7 @@ export const STATUS_LABELS = {
   Editorial: "社论",
   "Removal Notice": "撤回通知",
   "Publication Removed": "出版方已撤下",
+  Retracted: "已撤回（出版后）",
 };
 
 export const DEFAULT_SCALE = { min: 1, max: 4 };

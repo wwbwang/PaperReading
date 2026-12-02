@@ -11,6 +11,7 @@ PUBLISHER_NOTICE_TYPES = {
     "Guest Editorial": "Guest Editorial",
     "Editor's Note": "Editor's Note",
     "Editorial": "Editorial",
+    "Retracted article": "Retracted",
 }
 PUBLICATION_NOTICE_STATUSES = frozenset((*PR_NOTICE_STATUSES.values(), *PUBLISHER_NOTICE_TYPES.values()))
 

@@ -13,6 +13,7 @@ function isICIPAcceptanceRecord(metadata, paper) {
 export function missingAbstractNotice(metadata, paper) {
   if (metadata.publisherAbstractNotices?.[paper.id]) return "出版社公开页面未列出摘要。";
   if (paper.status === "Publication Removed") return "出版方已撤下此文。";
+  if (paper.status === "Retracted") return "出版方已撤回此文。";
   if (paper.status === "Correction Notice" || paper.status === "Removal Notice") return "通知内容见出版方原始页面。";
   if (isICIPAcceptanceRecord(metadata, paper)) return "官方录取名单提供题名和作者，尚未取得公开摘要。";
   if (paper.status.endsWith(" (program only)")) {
