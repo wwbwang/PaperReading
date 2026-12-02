@@ -542,7 +542,7 @@ AAAI 2025 另补入三条可直接阅读的摘要入口，分别来自官方线�
 
 AAAI 2026 的 *The Crossroads of AI Social Decision* 补入 SSRN 公开作者稿摘要，按 Crossref 登记核对完整题名和两位作者。加州大学数字图书馆也提供可读摘要。*Integrity* 补入同题、同作者的 ISEF 2025 项目摘要入口。*MACE-RL* 的 Zenodo 作者版本增列一位作者，详情单列该稿件入口，署名栏沿用 AAAI 日程。[SSRN 稿件登记](https://api.crossref.org/works/10.2139/ssrn.7311198) · [加州大学数字图书馆](https://repositories.cdlib.org/uc/item/76b263jz) · [ISEF 摘要](https://abstracts.societyforscience.org/Home/FullAbstract?ProjectId=26565) · [Zenodo 作者版本](https://zenodo.org/records/20679827)
 
-AAAI 2025 的演示奖、学生摘要奖、博士生论坛海报奖，以及 AAAI 2026 的最佳演示、演示亚军和学生摘要奖按官方名单标注。论文可同时保留展示与奖项标签。[AAAI 2025 获奖名单](https://aaai.org/about-aaai/aaai-awards/aaai-25-paper-awards/) · [AAAI 2026 获奖名单](https://aaai.org/about-aaai/aaai-awards/aaai-conference-paper-awards-and-recognition/)
+AAAI 2025 的演示奖、学生摘要奖、博士生论坛海报奖，以及 AAAI 2026 的最佳演示、演示亚军和学生摘要奖按官方名单标注。两届的 30 个获奖标签均链接到官网对应条目，学生摘要和博士生论坛按获奖报告人的署名核对。论文可同时保留展示与奖项标签。[AAAI 2025 获奖名单](https://aaai.org/about-aaai/aaai-awards/aaai-25-paper-awards/) · [AAAI 2026 获奖名单](https://aaai.org/about-aaai/aaai-awards/aaai-conference-paper-awards-and-recognition/)
 
 AAAI 已将一篇 2025 论文的出版题名标注为撤回，Crossref 同一 DOI 也记录了撤回事件。站内显示「已撤回（出版后）」，历史海报标签和论文入口保留。[Crossref 出版记录](https://api.crossref.org/works/10.1609/aaai.v39i8.32924)
 
@@ -586,7 +586,7 @@ ICIP 2026 的 30 篇期刊展示均已关联出版 DOI。其中 28 篇按官方�
 
 截至 2026-11-28，635 篇已关联出版 DOI 的常规及特别场次论文均有站内摘要。另 14 篇按录取名单收录，其中 1 篇有单独标注的作者预印本摘要。62 条一页摘要中有 58 条提供站内正文，30 篇期刊展示均有摘要。剩余 17 条的标题和署名可在官方名单核对，完整会议资料由 IEEE 通过 Guidebook 向已注册参会者提供。[作者预印本](https://arxiv.org/abs/2608.17662v1) · [完整会议资料公告](https://2026.ieeeicip.org/2026/09/23/full-icip-2026-program-with-pdfs-available-via-guidebook-ieee-icip-2026/)
 
-ACM Multimedia 2025、2026 的获奖论文可在「奖项与展示」中筛选。Best Paper、Outstanding Paper 等标签依据各届官网公布的奖项，按论文题名及作者核对。[2025 获奖名单](https://acmmm2025.org/awards/) · [2026 获奖名单](https://2026.acmmm.org/site/awards.html)
+ACM Multimedia 2025、2026 的获奖论文可在「奖项与展示」中筛选。Best Paper、Outstanding Paper 等标签依据各届官网公布的奖项，按论文题名及作者核对。2025 年的 23 个获奖标签均链接到官网对应条目，其中最佳论文公告的 Afordance 拼写按正式出版题名及完整署名核对。[2025 获奖名单](https://acmmm2025.org/awards/) · [2026 获奖名单](https://2026.acmmm.org/site/awards.html)
 
 ACM Multimedia 2026 的 17 个 Best Paper、75 个 Outstanding Paper 和 1 个 Best Open Source Software 标签可定位到官方获奖表的对应论文。逐篇核对题名和完整署名，姓名倒序或省略中间名的条目按名单复核。[ACM Multimedia 2026 获奖表](https://2026.acmmm.org/site/awards.html)
 

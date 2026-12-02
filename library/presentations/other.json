@@ -1564,11 +1564,53 @@
         "fdd75faa88735b7ed23c9421": "https://whova.com/embedded/session/sa54pNCpHUFy1OTIEiEzceQu5kPuSm3dYlEnqAJdV4o%3D/4938546/?widget=primary",
         "feb1db7b99aa4f41f1293655": "https://whova.com/embedded/session/sa54pNCpHUFy1OTIEiEzceQu5kPuSm3dYlEnqAJdV4o%3D/4938588/?widget=primary",
         "ff550e3b9c57841908c65176": "https://whova.com/embedded/session/sa54pNCpHUFy1OTIEiEzceQu5kPuSm3dYlEnqAJdV4o%3D/4938258/?widget=primary"
+      },
+      "Outstanding Paper": {
+        "007525981d9eec454f44091d": "https://acmmm2025.org/awards/#:~:text=SyMuPe%3A%20Affective%20and%20Controllable%20Symbolic%20Music%20Performance",
+        "254d348d5fe7b99540a3a29c": "https://acmmm2025.org/awards/#:~:text=GeoQE%3A%20Enhancing%20Quality%20of%20Experience%20in%20Point%20Cloud%20Streaming",
+        "38a29177d99c00b7ecdce894": "https://acmmm2025.org/awards/#:~:text=IM%2DPOI%3A%20Bridging%20ID%20and%20Multi%2Dmodal%20Gaps%20in%20Next%20POI%20Recommendation",
+        "425f50fd8476beccc1b129be": "https://acmmm2025.org/awards/#:~:text=Towards%20Effective%20Open%2Dset%20Graph%20Class%2Dincremental%20Learning",
+        "4dd5f700f8294742f47a1690": "https://acmmm2025.org/awards/#:~:text=SimViews%3A%20An%20Interactive%20Multi%2DAgent%20System%20Simulating%20Visitor%2Dto%2DVisitor%20Conversational%20Patterns%20to%20Present%20Diverse%20Perspectives%20of%20Artifacts%20in%20Virtual%20Museums",
+        "76963602e239babddcdc42ef": "https://acmmm2025.org/awards/#:~:text=Multi%2Dfaceted%20Complementary%20Learning%20for%20Incomplete%20Multi%2Dview%20Multi%2Dlabel%20Classification",
+        "9040353621074d8c2d9b112c": "https://acmmm2025.org/awards/#:~:text=Robust%20Multi%2Dview%20Clustering%20via%20Pseudo%20Label%20Guided%20Universum%20Learning",
+        "948e339397c834b40ba99f35": "https://acmmm2025.org/awards/#:~:text=CalibCLIP%3A%20Contextual%20Calibration%20of%20Dominant%20Semantics%20for%20Text%2DDriven%20Image%20Retrieval",
+        "9559fbf02683736af02a430c": "https://acmmm2025.org/awards/#:~:text=MoCERNet%3A%20A%20Modality%2DComplete%20Modeling%20Framework%20for%20Emotion%20Recognition%20in%20Physiological%20Signals%20under%20Imperfect%20Modal%20Matching",
+        "9b71745af1c3da1f95742ea4": "https://acmmm2025.org/awards/#:~:text=Interpreting%20Radiologist%E2%80%99s%20Intention%20from%20Eye%20Movements%20in%20Chest%20X%2Dray%20Diagnosis",
+        "b8914730ff1687b60613e869": "https://acmmm2025.org/awards/#:~:text=RadLAS%3A%20A%20Foundation%20Model%20for%20Interpretable%20Radiography%20Image%20Analysis%20with%20Lesion%2DAware%20Self%2DSupervised%20Pre%2Dtraining",
+        "c1e3be7e15173a3aef7ad531": "https://acmmm2025.org/awards/#:~:text=Unified%20Medical%20Image%20Segmentation%20with%20State%20Space%20Modeling%20Snake",
+        "d43120d195a9924958a92dbb": "https://acmmm2025.org/awards/#:~:text=Generalizing%20to%20New%20Area%3A%20Self%2DDistillation%20Curriculum%20Learning%20for%20Fine%2DGrained%20Cross%20View%20Localization",
+        "e93086474d70001af534f1ae": "https://acmmm2025.org/awards/#:~:text=Differentially%20Private%20Visual%20Learning%20with%20Public%20Subspace%20Augmented%20by%20Synthetic%20Data",
+        "fdd75faa88735b7ed23c9421": "https://acmmm2025.org/awards/#:~:text=ASTER%3A%20Adaptive%20Dynamic%20Layer%2DSkipping%20for%20Efficient%20Transformer%20Inference%20via%20Markov%20Decision%20Process"
+      },
+      "Best Demo": {
+        "05297e058ed32c2d4c229f13": "https://acmmm2025.org/awards/#:~:text=Talk%2C%20Imagine%2C%20Evolve%3A%20A%20Unified%20Multimodal%20Agent%20for%20Seamless%20Visual%20Generation%20and%20Editing"
+      },
+      "Best Paper": {
+        "141338dcf594ca9d7aa4c8fb": "https://acmmm2025.org/awards/#:~:text=Open%2DVocabulary%203D%20Afordance%20Understanding%20via%20Functional%20Text%20Enhancement%20and%20Multilevel%20Representation%20Alignment"
+      },
+      "Honorable Mention – Interactive Art": {
+        "5a0fb754528de65fdc7eafd4": "https://acmmm2025.org/awards/#:~:text=Robosax%20Melody%20Slot%20Machine"
+      },
+      "Best Student Paper": {
+        "7180bbb9d02d243318c2853d": "https://acmmm2025.org/awards/#:~:text=Building%20Embodied%20EvoAgent%3A%20A%20Brain%2Dinspired%20Paradigm%20for%20Bridging%20Multimodal%20Large%20Models%20and%20World%20Models"
+      },
+      "Best Interactive Experience Demo": {
+        "887c7887d60fca50e281cea2": "https://acmmm2025.org/awards/#:~:text=CounterHelp%3A%20Promoting%20Online%20Civil%20Courage%20Among%20Young%20People%20Through%20AI%2DGenerated%20Counterspeech"
+      },
+      "Best Open Source Software": {
+        "a3187be8f772bd756aa7f52f": "https://acmmm2025.org/awards/#:~:text=Video%20Lecture%20Analysis%20Toolkit%3A%20An%20Open%2DSource%20Framework%20for%20Interactive%20Learning"
+      },
+      "Most Popular Demo": {
+        "bb36aaece59b77ad294b6b0f": "https://acmmm2025.org/awards/#:~:text=MetAdv%3A%20A%20Unified%20and%20Interactive%20Adversarial%20Testing%20Platform%20for%20Autonomous%20Driving"
+      },
+      "Best Interactive Art": {
+        "d75d241236f789b467e2e7d5": "https://acmmm2025.org/awards/#:~:text=Embodied%20Ink%3A%20A%20Multisensory%20Reinterpretation%20of%20Chinese%20Calligraphy%20Through%20Digital%20Twins%20and%20Immersive%20Realities"
       }
     },
     "sources": [
       "https://acmmm2025.org/acm-mm25-conference-agends/",
-      "https://whova.com/xems/apis/event_webpage/agenda/public/get_agendas/?event_id=sa54pNCpHUFy1OTIEiEzceQu5kPuSm3dYlEnqAJdV4o%3D"
+      "https://whova.com/xems/apis/event_webpage/agenda/public/get_agendas/?event_id=sa54pNCpHUFy1OTIEiEzceQu5kPuSm3dYlEnqAJdV4o%3D",
+      "https://acmmm2025.org/awards/"
     ]
   },
   "acmmm/2026": {

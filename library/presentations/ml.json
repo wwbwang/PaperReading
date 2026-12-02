@@ -701,7 +701,12 @@
     },
     "groupSources": {
       "Oral": "https://aaai.org/conference/aaai/aaai-25/main-technical-track/",
-      "Poster": "https://aaai.org/conference/aaai/aaai-25/main-technical-track/"
+      "Poster": "https://aaai.org/conference/aaai/aaai-25/main-technical-track/",
+      "Outstanding Paper": "https://aaai.org/about-aaai/aaai-awards/aaai-25-paper-awards/",
+      "Doctoral Consortium Best Poster": "https://aaai.org/about-aaai/aaai-awards/aaai-25-paper-awards/",
+      "Best Poster": "https://aaai.org/about-aaai/aaai-awards/aaai-25-paper-awards/",
+      "Best Demo": "https://aaai.org/about-aaai/aaai-awards/aaai-25-paper-awards/",
+      "Student Abstract Award": "https://aaai.org/about-aaai/aaai-awards/aaai-25-paper-awards/"
     },
     "sources": [
       "https://aaai.org/wp-content/uploads/2025/01/AAAI-25-AISI-Oral-Presentation-Schedule.pdf",
@@ -713,7 +718,8 @@
       "https://aaai.org/conference/aaai/aaai-25/main-technical-track/",
       "https://aaai.org/wp-content/uploads/2025/02/AAAI-25-Thursday-Poster-Schedule-2.27.25.pdf",
       "https://aaai.org/wp-content/uploads/2025/02/AAAI-25-Friday-Poster-Schedule-2.27.25.pdf",
-      "https://aaai.org/wp-content/uploads/2025/02/AAAI-25-Saturday-Poster-Schedule-2.27.25.pdf"
+      "https://aaai.org/wp-content/uploads/2025/02/AAAI-25-Saturday-Poster-Schedule-2.27.25.pdf",
+      "https://aaai.org/about-aaai/aaai-awards/aaai-25-paper-awards/"
     ],
     "verified_at": "2026-12-02",
     "groupIds": {
@@ -5835,6 +5841,31 @@
         "fd6eb4fe0a2c18e990c26463": "https://aaai.org/wp-content/uploads/2025/02/AAAI-25-Main-Track-Oral-Talks-Schedule-2.22.pdf#page=8",
         "fd93578d5131fec968a57cdc": "https://aaai.org/wp-content/uploads/2025/02/AAAI-25-Main-Track-Oral-Talks-Schedule-2.22.pdf#page=14",
         "febeb40183c51dd01b099963": "https://aaai.org/wp-content/uploads/2025/02/AAAI-25-Main-Track-Oral-Talks-Schedule-2.22.pdf#page=12"
+      },
+      "Outstanding Paper": {
+        "04d1b86f1b469e4fdc3a0cbb": "https://aaai.org/about-aaai/aaai-awards/aaai-25-paper-awards/#:~:text=Every%20Bit%20Helps%3A%20Achieving%20the%20Optimal%20Distortion%20with%20a%20Few%20Queries",
+        "78228016649ec66bb9d0b477": "https://aaai.org/about-aaai/aaai-awards/aaai-25-paper-awards/#:~:text=Revelations%3A%20A%20Decidable%20Class%20of%20POMDPs%20with%20Omega%2DRegular%20Objectives",
+        "79f495246a21c3a574ab19c1": "https://aaai.org/about-aaai/aaai-awards/aaai-25-paper-awards/#:~:text=Efficient%20Rectification%20of%20Neuro%2DSymbolic%20Reasoning%20Inconsistencies%20by%20Abductive%20Reflection",
+        "d8cd6f9b5590396a553afcdc": "https://aaai.org/about-aaai/aaai-awards/aaai-25-paper-awards/#:~:text=DivShift%3A%20Exploring%20Domain%2DSpecific%20Distribution%20Shifts%20in%20Large%2DScale%2C%20Volunteer%2DCollected%20Biodiversity%20Datasets"
+      },
+      "Doctoral Consortium Best Poster": {
+        "1634a5a5df05f8b5caacc3ab": "https://aaai.org/about-aaai/aaai-awards/aaai-25-paper-awards/#:~:text=Intelligent%20Clinical%20Assistant%20for%20Personalized%20Responses%20and%20Clinical%20Summaries",
+        "6bbaff7c65d138565e1a4f60": "https://aaai.org/about-aaai/aaai-awards/aaai-25-paper-awards/#:~:text=Multimodal%20Commonsense%20Knowledge%20Distillation%20for%20Visual%20Question%20Answering",
+        "917620c4986639d86c78ce1a": "https://aaai.org/about-aaai/aaai-awards/aaai-25-paper-awards/#:~:text=The%20Mainstays%20of%20Trustworthy%20Machine%20Learning",
+        "9dd15012a02ad27ab642644e": "https://aaai.org/about-aaai/aaai-awards/aaai-25-paper-awards/#:~:text=Understanding%20Microtargeting%20Pattern%20on%20Social%20Media"
+      },
+      "Best Poster": {
+        "1947efbd08b844da6bda4987": "https://aaai.org/about-aaai/aaai-awards/aaai-25-paper-awards/#:~:text=BindGPT%3A%20A%20Scalable%20Framework%20for%203D%20Molecular%20Design%20via%20Language%20Modeling%20and%20Reinforcement%20Learning",
+        "6b3e6beaf67189a17707a6ca": "https://aaai.org/about-aaai/aaai-awards/aaai-25-paper-awards/#:~:text=Computing%20Game%20Symmetries%20and%20Equilibria%20That%20Respect%20Them",
+        "f0ffc54d945c7b7642a415ce": "https://aaai.org/about-aaai/aaai-awards/aaai-25-paper-awards/#:~:text=Eliminating%20Majority%20Illusion%20is%20Easy"
+      },
+      "Best Demo": {
+        "4c41ca0a6a00b142fb0e0cb8": "https://aaai.org/about-aaai/aaai-awards/aaai-25-paper-awards/#:~:text=MerryQuery%3A%20A%20Trustworthy%20LLM%2DPowered%20Tool%20Providing%20Personalized%20Support%20for%20Educators%20and%20Students",
+        "edfe20f9aacdc7e386fbce88": "https://aaai.org/about-aaai/aaai-awards/aaai-25-paper-awards/#:~:text=Neurosymbolic%20Reinforcement%20Learning%3A%20Playing%20MiniHack%20With%20Probabilistic%20Logic%20Shields"
+      },
+      "Student Abstract Award": {
+        "5d58a90028d1fbd853a2a8f7": "https://aaai.org/about-aaai/aaai-awards/aaai-25-paper-awards/#:~:text=Multi%2DModal%20Hand%2Dto%2DMouth%20Gesture%20Recognition%20in%20Activity%2DOriented%20RGB%2DThermal%20Footage",
+        "fd48e7a4aed3f526beba338e": "https://aaai.org/about-aaai/aaai-awards/aaai-25-paper-awards/#:~:text=Understanding%20Unique%20Behavioral%20Patterns%20through%20Multimodal%20Analysis%20of%20Eye%2DHand%20Coordination%20in%20Autistic%20Children"
       }
     }
   },
@@ -7065,7 +7096,13 @@
     },
     "groupSources": {
       "Oral": "https://aaai.org/conference/aaai/aaai-26/main-technical-track/",
-      "Poster": "https://aaai.org/conference/aaai/aaai-26/aaai-26-know-before-you-go/#poster-board-display-locations"
+      "Poster": "https://aaai.org/conference/aaai/aaai-26/aaai-26-know-before-you-go/#poster-board-display-locations",
+      "Best Paper": "https://aaai.org/about-aaai/aaai-awards/aaai-conference-paper-awards-and-recognition/",
+      "Outstanding Paper": "https://aaai.org/about-aaai/aaai-awards/aaai-conference-paper-awards-and-recognition/",
+      "Best Poster": "https://aaai.org/about-aaai/aaai-awards/aaai-conference-paper-awards-and-recognition/",
+      "Best Demo Runner-Up": "https://aaai.org/about-aaai/aaai-awards/aaai-conference-paper-awards-and-recognition/",
+      "Best Demo": "https://aaai.org/about-aaai/aaai-awards/aaai-conference-paper-awards-and-recognition/",
+      "Student Abstract Award": "https://aaai.org/about-aaai/aaai-awards/aaai-conference-paper-awards-and-recognition/"
     },
     "sources": [
       "https://aaai.org/wp-content/uploads/2026/01/Main-track-oral-talks.pdf",
@@ -7099,7 +7136,8 @@
       "https://underline.io/lecture/138760-knowledge-guided-machine-learning-a-paradigm-shift-in-ai-for-science",
       "https://underline.io/lecture/138761-scaling-up-ai-alignment",
       "https://underline.io/lecture/138896-towards-human-centered-proactive-conversational-ai",
-      "https://www.cse.msu.edu/~kordjams/papers/Parisa__AAAI_Senior_Member_Track.pdf"
+      "https://www.cse.msu.edu/~kordjams/papers/Parisa__AAAI_Senior_Member_Track.pdf",
+      "https://aaai.org/about-aaai/aaai-awards/aaai-conference-paper-awards-and-recognition/"
     ],
     "verified_at": "2026-12-02",
     "groupIds": {
@@ -17627,6 +17665,33 @@
         "ffc0e857d084ee6797bf24eb": "https://aaai.org/wp-content/uploads/2026/01/Main-track-oral-talks.pdf#page=21",
         "ffc765ac3091fc0809f21d50": "https://aaai.org/wp-content/uploads/2026/01/Main-track-oral-talks.pdf#page=36",
         "ffc85de7377408f581367465": "https://aaai.org/wp-content/uploads/2026/01/Main-track-oral-talks.pdf#page=31"
+      },
+      "Best Paper": {
+        "0b7790cdffc80f4d2abca827": "https://aaai.org/about-aaai/aaai-awards/aaai-conference-paper-awards-and-recognition/#:~:text=PlantTraitNet%3A%20An%20Uncertainty%2DAware%20Multimodal%20Framework%20for%20Global%2DScale%20Plant%20Trait%20Inference%20from%20Citizen%20Science%20Data",
+        "34bb7f47ee3aba2337ceb92c": "https://aaai.org/about-aaai/aaai-awards/aaai-conference-paper-awards-and-recognition/#:~:text=On%20the%20Alignment%20of%20Large%20Language%20Models%20with%20Global%20Human%20Opinion",
+        "c3004d86ed214becee91bfe7": "https://aaai.org/about-aaai/aaai-awards/aaai-conference-paper-awards-and-recognition/#:~:text=Generalizable%20Slum%20Detection%20from%20Satellite%20Imagery%20with%20Mixture%2Dof%2DExperts"
+      },
+      "Outstanding Paper": {
+        "0c0f13fd27ed3bacddfef209": "https://aaai.org/about-aaai/aaai-awards/aaai-conference-paper-awards-and-recognition/#:~:text=Causal%20Structure%20Learning%20for%20Dynamical%20Systems%20with%20Theoretical%20Score%20Analysis",
+        "1ab5f01ef3942533eca87144": "https://aaai.org/about-aaai/aaai-awards/aaai-conference-paper-awards-and-recognition/#:~:text=LLM2CLIP%3A%20Powerful%20Language%20Model%20Unlocks%20Richer%20Cross%2DModality%20Representation",
+        "7aa2af515251dcc62af2f6a4": "https://aaai.org/about-aaai/aaai-awards/aaai-conference-paper-awards-and-recognition/#:~:text=Model%20Change%20for%20Description%20Logic%20Concepts",
+        "931faebc2dc8278cb4bce230": "https://aaai.org/about-aaai/aaai-awards/aaai-conference-paper-awards-and-recognition/#:~:text=High%2DPass%20Matters%3A%20Theoretical%20Insights%20and%20Sheaflet%2DBased%20Design%20for%20Hypergraph%20Neural%20Networks",
+        "b042fcc046029e4eff66643d": "https://aaai.org/about-aaai/aaai-awards/aaai-conference-paper-awards-and-recognition/#:~:text=ReconVLA%3A%20Reconstructive%20Vision%2DLanguage%2DAction%20Model%20as%20Effective%20Robot%20Perceiver"
+      },
+      "Best Poster": {
+        "5f9352a2f854ea134fa3273f": "https://aaai.org/about-aaai/aaai-awards/aaai-conference-paper-awards-and-recognition/#:~:text=MindCross%3A%20Fast%20New%20Subject%20Adaptation%20with%20Limited%20Data%20for%20Cross%2Dsubject%20Video%20Reconstruction%20from%20Brain%20Signals",
+        "d304cd6b9631f384b01783e8": "https://aaai.org/about-aaai/aaai-awards/aaai-conference-paper-awards-and-recognition/#:~:text=CAMAR%3A%20Continuous%20Actions%20Multi%2DAgent%20Routing",
+        "e0b783a87b666c3364834597": "https://aaai.org/about-aaai/aaai-awards/aaai-conference-paper-awards-and-recognition/#:~:text=Fractured%20Glass%2C%20Failing%20Cameras%3A%20Simulating%20PhysicsBased%20Adversarial%20Samples%20for%20Autonomous%20Driving%20Systems",
+        "ed5a4a695494dae8a1d9b4ac": "https://aaai.org/about-aaai/aaai-awards/aaai-conference-paper-awards-and-recognition/#:~:text=Preference%20Elicitation%20for%20Step%2DWise%20Explanations%20in%20Logic%20Puzzles"
+      },
+      "Best Demo Runner-Up": {
+        "7a27d5c9672af52785010847": "https://aaai.org/about-aaai/aaai-awards/aaai-conference-paper-awards-and-recognition/#:~:text=Caption%20Anything%20in%20Video%3A%20Fine%2Dgrained%20Object%2Dcentric%20Captioning%20via%20Spatiotemporal%20Multimodal%20Prompting"
+      },
+      "Best Demo": {
+        "cb132b1f7fa182e3a6afb6d4": "https://aaai.org/about-aaai/aaai-awards/aaai-conference-paper-awards-and-recognition/#:~:text=Next%2DGeneration%20Metalens%20Vision%20System%3A%20Powered%20by%20AI%20and%20Applied%20to%20AI"
+      },
+      "Student Abstract Award": {
+        "db0f54be1a189ce51ae6bacb": "https://aaai.org/about-aaai/aaai-awards/aaai-conference-paper-awards-and-recognition/#:~:text=Cumulant%20Attention%20in%20Vision%20Transformers"
       }
     }
   },
