@@ -420,7 +420,7 @@ TPAMI、IJCV、TIP、TMM、TCSVT 和 TCI 的 2025–2026 年论文已补入 2,24
 
 IJCV 的更正通知、客座社论和编者按，以及 TPAMI 的社论，依据出版方记录显示各自的类型。详情页会注明出版页面未列摘要的记录。用 `python scripts/verify_ijcv_notices.py` 可离线复核 IJCV 的原始页面、DOI 和条目类型。
 
-BMVC 2025 的 276 篇论文使用正式论文集逐篇公开的作者名单。按主会逐日日程核对了 245 篇海报和 31 篇口头报告，并按官网标注 Best Paper、Best Poster 和 Best Presentation。[正式论文集](https://bmvc2025.bmva.org/proceedings/conference-proceedings/) · [官方日程](https://bmvc2025.bmva.org/programme/programme/) · [官网获奖名单](https://bmvc2025.bmva.org/)
+BMVC 2025 的 276 篇论文使用正式论文集逐篇公开的作者名单。按主会逐日日程核对了 244 篇海报和 31 篇口头报告，并按官网标注 Best Paper、Best Poster 和 Best Presentation。第 705 号仅见于可选海报名单，口头报告时段与海报参与情况待核实。[正式论文集](https://bmvc2025.bmva.org/proceedings/conference-proceedings/) · [官方日程](https://bmvc2025.bmva.org/programme/programme/) · [官网获奖名单](https://bmvc2025.bmva.org/)
 
 BMVC 2026 首页采用 BMVA 历年统计的 404 篇录取和 1,448 篇投稿。主会逐日日程列出 25 篇口头报告和 379 篇海报，按论文编号核对共 404 篇。大会录取页正文写 406 篇，逐篇录取名单与正式论文集均列出相同的 405 个编号，已全部收录。第 37 号论文列在两份名单中，展示场次尚未核实。三个数字差异的原因尚无公开说明。[BMVA 历年统计](https://www.bmva.org/bmvc/statistics/) · [大会录取名单](https://bmvc2026.bmva.org/programme/accepted_papers/) · [正式论文集](https://bmvc2026.bmva.org/proceedings/) · [官方日程](https://bmvc2026.bmva.org/programme/programme/)
 
@@ -459,6 +459,10 @@ CVPR 2025 和 2026 的主会六场海报分别核对 2,871 篇和 4,068 篇，�
 CVPR 2026 主会手册概览写 578 篇 Highlight。逐篇复核六场海报，包括题名缩写和跨页续行，扣除六处图例后有 576 个论文标记，与站内 Highlight 筛选逐条一致。官网 Highlight 名单只列其中 575 篇。手册概览多出的两篇尚无可对应的逐篇记录。[手册概览](https://media.eventhosts.cc/Conferences/CVPR2026/CVPR_main_conf_2026_15.pdf#page=3) · [手册逐篇日程](https://media.eventhosts.cc/Conferences/CVPR2026/CVPR_main_conf_2026_15.pdf#page=20) · [官网 Highlight 名单](https://cvpr.thecvf.com/virtual/2026/events/Highlights2026)
 
 CVPR 2025／2026、ICCV 2025、ECCV 2026 和 WACV 2025／2026／2027 的 17,281 个展示标签可打开官方来源。其中有 15,303 个 Poster、616 个 Oral、1,227 个 Highlight 和 135 个 Spotlight。同篇论文可有多个标签。CVPR 2026 用官网日程的逐篇锚点，WACV 2025 的 929 个海报与 203 个口头报告用节目册页码，WACV 2027 链接到录取论文页，逐篇场次尚待公布。可用 `python scripts/sync_vision_presentations.py` 和 `python scripts/sync_wacv_2025_presentations.py` 复核。 [CVPR 2026 官方日程](https://cvpr.thecvf.com/Conferences/2026/Schedule?type=Poster) · [WACV 2025 官方节目册](https://wacv2025.thecvf.com/wp-content/uploads/2025/02/WACV-2025-Program.pdf) · [WACV 2027 官方录取名单](https://wacv.thecvf.com/Conferences/2027/AcceptedPapers)
+
+BMVC 2025／2026、ACCV 2026 和 IJCAI 2025／2026 的 Oral 与 Poster 标签也已连接到官方日程，合计 5,476 个链接。BMVC 用官方论文编号核对，题名有变化时另核对完整署名。ACCV 用 OpenReview 论坛 ID 区分同一篇论文的口头与海报时段。IJCAI 2025 核对蒙特利尔、广州和博士生分论坛三套日程，IJCAI 2026 用正式 DOI 核对。运行 `python scripts/sync_conference_schedule_links.py` 可复核。 [BMVC 2025 日程](https://bmvc2025.bmva.org/programme/programme/) · [BMVC 2026 日程](https://bmvc2026.bmva.org/programme/programme/) · [ACCV 2026 日程](https://accv2026.org/conference-program/) · [IJCAI 2025 展示说明](https://2025.ijcai.org/author-presentation-requirements/) · [IJCAI 2026 论文与时段](https://2026.ijcai.org/accepted-papers/)
+
+ACM MM 2025 的 752 个 Oral 标签直达官网日程所指定的 Whova 单篇报告页面，按正式论文题名或已核实的日程题名关联。范围覆盖大会三天的现场研究论文报告，远程视频、场次讨论和工作坊单列。 [ACM MM 2025 官方议程](https://acmmm2025.org/acm-mm25-conference-agends/) · [公开逐篇日程](https://whova.com/embedded/event/sa54pNCpHUFy1OTIEiEzceQu5kPuSm3dYlEnqAJdV4o%3D/?utc_source=ems)
 
 CVPR 2026 另收录 CVF Findings 独立论文集的 941 篇，均有官方摘要、作者、论文页和 PDF 链接，可按 Findings 状态筛选。主会录取统计采用组委会公布的 4,089／16,092。RVLF 在 CVF 目录中的论文页返回 404，本站已按官方页面的题名、完整署名和页码关联至可用版本，PDF 沿用目录中可用的链接。[Findings 官方目录](https://openaccess.thecvf.com/CVPR2026_findings?day=all) · [RVLF 正式论文页](https://openaccess.thecvf.com/content/CVPR2026F/html/Rao_FVLF_A_Reinforcing_Vision-Language_Framework_for_Gloss-Free_Sign_Language_Translation_CVPRF_2026_paper.html)
 
