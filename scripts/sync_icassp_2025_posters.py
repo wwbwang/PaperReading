@@ -4,10 +4,12 @@ import re
 import sys
 from collections import defaultdict
 from pathlib import Path
+from urllib.parse import urlsplit
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
 from scripts.sync_library import DATA, Cache, base, clean, write_json, write_papers
+from scripts.paper_links import program_resource_url
 from scripts.sync_neurips_program import title_key
 
 PROGRAM = "https://icassp25.conflux.events/program"
@@ -48,12 +50,29 @@ def program_paper(label, event, numbers):
     return paper
 
 
+def presentation_media(label, event):
+    directory, name = ("posters", "Posters?") if label == "Poster" else ("slides", "Slides")
+    files = set()
+    for item in event["links"] or ():
+        if item.get("type") != "DOCUMENT" or not re.fullmatch(name + r"(?: [0-9]+ \(PDF\))?", item.get("name") or ""):
+            continue
+        url = program_resource_url(item.get("url"))
+        parsed = urlsplit(url)
+        if (parsed.netloc in {"confcats-event-sessions.s3.amazonaws.com", "confcats-event-sessions.s3.us-east-1.amazonaws.com"}
+                and re.fullmatch(rf"/icassp25/{directory}/[0-9]+(?:_[0-9]+)?\.pdf", parsed.path)
+                and (not parsed.query or re.fullmatch(r"VersionId=[-._A-Za-z0-9%]+", parsed.query))
+                and not parsed.fragment):
+            files.add(url)
+    return next(iter(files)) if len(files) == 1 else None
+
+
 def reconcile(label, sessions, by_number, by_title):
     events = [paper for session in sessions for paper in session["presentations"] or ()]
     if not events or len({paper["id"] for paper in events}) != len(events):
         raise ValueError(f"Missing or duplicated ICASSP 2025 {label} events")
     matched = set()
     program_only = []
+    evidence = {}
     for event in events:
         numbers = {link[1] for item in event["links"] or () if (link := DOCUMENT.fullmatch(item["url"] or ""))}
         if number := PROCEEDINGS_NUMBERS.get(event["id"]):
@@ -66,15 +85,23 @@ def reconcile(label, sessions, by_number, by_title):
         if len(candidates) != 1:
             if candidates:
                 raise ValueError(f"Ambiguous match for ICASSP 2025 {label} event {event['id']}")
-            program_only.append(program_paper(label, event, numbers))
-            continue
-        paper_id = next(iter(candidates))
-        if paper_id in matched:
-            raise ValueError(f"Multiple {label} events matched ICASSP 2025 paper {paper_id}")
-        matched.add(paper_id)
+            paper = program_paper(label, event, numbers)
+            program_only.append(paper)
+            paper_id = paper["id"]
+        else:
+            paper_id = next(iter(candidates))
+            if paper_id in matched:
+                raise ValueError(f"Multiple {label} events matched ICASSP 2025 paper {paper_id}")
+            matched.add(paper_id)
+        if url := presentation_media(label, event):
+            evidence[paper_id] = url
     if not matched:
         raise ValueError(f"No ICASSP 2025 {label} events matched the proceedings")
-    return matched, program_only
+    # A file assigned to multiple papers cannot verify any individual entry.
+    counts = defaultdict(int)
+    for url in evidence.values():
+        counts[urlsplit(url).path] += 1
+    return matched, program_only, {paper_id: url for paper_id, url in evidence.items() if counts[urlsplit(url).path] == 1}
 
 
 def main():
@@ -108,9 +135,10 @@ def main():
     supplemental_rows = []
     notes = []
     for label, sessions in schedule.items():
-        matched, program_only = reconcile(label, sessions, by_number, by_title)
+        matched, program_only, evidence = reconcile(label, sessions, by_number, by_title)
         scheduled_ids = matched | {paper["id"] for paper in program_only}
         audit.setdefault("groupIds", {})[label] = sorted(scheduled_ids)
+        audit.setdefault("groupEvidence", {})[label] = dict(sorted(evidence.items()))
         audit["groupSources"][label] = PROGRAM
         additional = {paper_id for title in audit["groups"][label] for paper_id in by_title[title_key(title)]} - matched
         notes.append(
@@ -119,8 +147,9 @@ def main():
             + (f"另保留 {len(additional):,} 篇已核实的论文。" if additional else "")
         )
         supplemental_rows.extend(program_only)
-        print(f"ICASSP 2025 {label}: {len(matched):,} proceedings matches, {len(program_only):,} program-only records")
-    audit["note"] = "".join(notes) + "三个 Industry Spotlight 专题为活动场次，无逐篇论文名单。"
+        print(f"ICASSP 2025 {label}: {len(matched):,} proceedings matches, {len(program_only):,} program-only records, {len(evidence):,} materials")
+    audit["note"] = ("".join(notes) + "带链接的 Poster、Oral 分别打开主办方日程列出的海报和幻灯片。"
+                     "三个 Industry Spotlight 专题为活动场次，无逐篇论文名单。")
     supplement = DATA / "presentations/icassp-2025-papers.jsonl"
     with supplement.open() as stream:
         existing = [paper for paper in map(json.loads, stream) if not paper["id"].startswith(prefixes)]

@@ -8,12 +8,25 @@ from unittest.mock import MagicMock, patch
 from scripts.abstract_preprints import roster_signature
 from scripts.build_library import apply_presentations
 from scripts.sync_aaai_posters import match_posters, schedule_rows
+from scripts.sync_icassp_2025_posters import presentation_media
 from scripts.sync_icassp_2026_presentations import PAPER_PAGE, match_presentation_links
 from scripts.sync_iclr_2026_posters import MAIN_TRACK, match_official_schedule
 from scripts.sync_library import base, sync_one
 
 
 class PresentationTests(unittest.TestCase):
+    def test_icassp_2025_media_requires_one_official_file_for_the_display_type(self):
+        prefix = "https://confcats-event-sessions.s3.amazonaws.com/icassp25/"
+        poster = {"name": "Posters 12 (PDF)", "type": "DOCUMENT",
+                  "url": prefix + "posters/12_1.pdf?VersionId=abc"}
+        slides = {"name": "Slides", "type": "DOCUMENT", "url": prefix + "slides/12.pdf"}
+        unrelated = dict(poster, url="https://example.org/icassp25/posters/12_1.pdf")
+        links = [poster, slides, unrelated]
+        self.assertEqual(presentation_media("Poster", {"links": links}), poster["url"])
+        self.assertEqual(presentation_media("Oral", {"links": links}), slides["url"])
+        self.assertIsNone(presentation_media("Poster", {"links": [slides, unrelated]}))
+        self.assertIsNone(presentation_media("Poster", {"links": [poster, dict(poster, url=poster["url"] + "2")]}))
+
     def test_icassp_schedule_links_use_the_canonical_poster_slot(self):
         poster = {"id": "poster", "title": "Published title", "status": "Published",
                   "doi": "10.1109/icassp55912.2026.10000000"}
