@@ -10,7 +10,7 @@ from urllib.error import HTTPError, URLError
 
 from scripts.abstract_backfill import abstract_text, acquire, apply_abstracts, load_targets, openalex_abstract, title_key
 from scripts.abstract_programs import ICIP_2026_PROGRAM, collect_icip_2026_abstracts, icip_2026_program_entries
-from scripts.sync_icip_workshops import new_workshop_papers
+from scripts.sync_icip_workshops import demo_evidence, new_program_papers
 
 
 class AbstractBackfillTests(unittest.TestCase):
@@ -45,12 +45,33 @@ class AbstractBackfillTests(unittest.TestCase):
         collect_icip_2026_abstracts([dict(row, authors=['Alice Example'])], page, matched, title_key)
         matched.assert_not_called()
         entries = list(icip_2026_program_entries(page))
-        self.assertEqual(list(new_workshop_papers(entries, [row])), [])
-        paper, = new_workshop_papers(entries, [])
+        self.assertEqual(list(new_program_papers(entries, [row])), [])
+        paper, = new_program_papers(entries, [])
         self.assertEqual((paper['id'], paper['title'], paper['program_type']),
                          ('icip-2026-workshop-10', 'Workshop paper', 'Computational Imaging'))
         self.assertEqual(paper['status'], 'Satellite Workshop (program only)')
         self.assertNotIn('doi', paper)
+
+    def test_icip_demo_uses_the_linked_paper_and_challenges_require_abstracts(self):
+        text = 'The authors evaluate a method for recovering structure from a series of observations. ' * 3
+        page = f'''<details class="session"><summary><span class="main"><strong>Show &amp; Tell Demos 1</strong>
+          </span></summary><li id="paper-30"><div class="line"><b>Different demonstration title
+          <a href="#paper-10">🎤 #10</a></b></div></li></details>
+          <li id="paper-10"><div class="line"><b>Paper title</b><a class="xplore-link"
+          href="https://ieeexplore.ieee.org/document/1234">Published paper</a></div></li>
+          <details class="session"><summary><span class="main"><strong>Grand Challenge ⚔️ Imaging</strong>
+          </span></summary><li id="paper-21"><div class="line"><b>Technical report</b></div>
+          <div class="authors">Alice Example (University, City)</div>
+          <details class="abstract"><summary>Abstract</summary><p>{text}</p></details></li>
+          <li id="paper-22"><div class="line"><b>Short report</b></div>
+          <div class="authors">Alice Example (University, City)</div></li></details>'''
+        entries = list(icip_2026_program_entries(page))
+        target = {'id': 'published', 'title': 'Paper title', 'doi': '10.1109/icip61757.2026.1234'}
+        self.assertEqual(demo_evidence(entries, [target]), {'published': ICIP_2026_PROGRAM + '#paper-30'})
+        self.assertEqual(demo_evidence(entries, [dict(target, doi='10.1109/other.1234')]), {})
+        report, = new_program_papers(entries, [target], 'challenge')
+        self.assertEqual((report['id'], report['status'], report['program_type']),
+                         ('icip-2026-challenge-21', 'Grand Challenge (program only)', 'Imaging'))
 
     def test_single_edition_backfill_only_reads_that_editions_papers(self):
         catalog = [dict(venue=v, year=2026, paper_count=2, abstract_count=1) for v in ('accv', 'icip')]

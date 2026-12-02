@@ -4,6 +4,7 @@ export const STATUS_LABELS = {
   "Poster (program only)": "Poster · 仅日程收录",
   "Oral (program only)": "Oral · 仅日程收录",
   "Satellite Workshop (program only)": "卫星工作坊 · 仅日程收录",
+  "Grand Challenge (program only)": "挑战赛 · 仅日程收录",
   "Demo (program only)": "演示 · 仅日程收录",
   "Mirror only": "镜像收录 · 录取未核实",
   "Journal Presentation": "期刊论文展示",

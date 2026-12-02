@@ -22,15 +22,16 @@ def icip_2026_program_entries(markup):
         number = re.fullmatch(r'paper-(\d+)', item['id'])
         title = item.select_one('.line b')
         abstract = item.select_one('details.abstract')
-        if not (number and title and abstract):
+        if not (number and title):
             continue
+        links = [a['href'].removeprefix('#paper-') for a in item.select('.line a[href^="#paper-"]')]
         for reference in title.select('a[href^="#paper-"]'):
             reference.decompose()
-        if heading := abstract.find('summary'):
+        if abstract and (heading := abstract.find('summary')):
             heading.decompose()
-        text = abstract.get_text(' ', strip=True)
+        text = abstract.get_text(' ', strip=True) if abstract else ''
         if len(text.split()) < 25 or text.endswith(('…', '...')):
-            continue
+            text = ''
         source = item.select_one('.authors')
         roster = re.sub(r'\s*\((?:[^()]|\([^()]*\))*\)', '', source.get_text(' ', strip=True)) if source else ''
         authors = [name.strip() for name in roster.split(',')] if roster.strip() and not re.search(r'[()]', roster) else []
@@ -38,12 +39,14 @@ def icip_2026_program_entries(markup):
         article = re.fullmatch(r'https://ieeexplore\.ieee\.org/document/(\d+)/?', link['href']) if link else None
         session = item.find_parent('details', class_='session')
         header = session.select_one('summary .main strong') if session else None
-        workshop = (header.get_text(' ', strip=True).removeprefix('Satellite Workshop 🛰️').strip()
-                    if header and 'violet' in session.get('class', ()) else '')
+        label = header.get_text(' ', strip=True) if header else ''
+        workshop = label.removeprefix('Satellite Workshop 🛰️').strip() if label.startswith('Satellite Workshop') else ''
+        challenge = label.removeprefix('Grand Challenge ⚔️').strip() if label.startswith('Grand Challenge ⚔️') else ''
         yield {'title': title.get_text(' ', strip=True), 'abstract': text, 'authors': authors,
                'number': number[1], 'url': f'{ICIP_2026_PROGRAM}#paper-{number[1]}',
                'doi': '10.1109/icip61757.2026.' + article[1] if article else '',
-               'workshop': workshop}
+               'workshop': workshop, 'challenge': challenge, 'demo': label.startswith('Show & Tell Demos '),
+               'links': links}
 
 
 def collect_icip_2026_abstracts(rows, markup, put, title_key):
@@ -58,6 +61,8 @@ def collect_icip_2026_abstracts(rows, markup, put, title_key):
         if row.get('status') == 'Satellite Workshop (program only)' and (roster := public_roster(row.get('authors'))):
             by_workshop_identity[title_key(row['title']), roster].append(row)
     for item in icip_2026_program_entries(markup):
+        if not item['abstract']:
+            continue
         key = title_key(item['title'])
         published = by_doi.get(item['doi'])
         if published and title_key(published['title']) == key:
