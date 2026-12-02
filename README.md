@@ -510,6 +510,8 @@ NeurIPS 2026 的 5 篇受邀 Annals of Statistics 论文增设 arXiv 入口。�
 
 另补入两条期刊展示的阅读入口。Privacy Guarantees 按出版 DOI 的正式名单更正署名顺序，并关联 arXiv v3。Spectral Asymptotics 保留正式 DOI，另提供官方日程链接的作者稿 PDF，已核对 PDF 首页的题名与全体作者。[Privacy Guarantees 作者版](https://arxiv.org/abs/2403.07772v3) · [Spectral Asymptotics 官方展示页](https://neurips.cc/virtual/2026/poster/156640)
 
+NeurIPS 2025 和 2026 的 34、87 个已安排场次的 Journal Presentation 标签直达官方逐篇海报页。2026 年另 1 篇在正式邀请名单中，标签定位到该论文的邀请条目，场次仍待核实。[2025 官方日程](https://neurips.cc/static/virtual/data/neurips-2025-orals-posters.json) · [2026 官方邀请名单](https://blog.neurips.cc/2026/10/15/announcing-the-neurips-2026-journal-track/)
+
 ICCV 2025 的 2,701 篇主会正式论文已与 CVF 论文集逐篇核对。另有 1 条镜像记录和 Findings 工作坊论文集的 31 篇正式论文单列，后者可按 Findings 状态筛选。NeurIPS 2025、2026 的研究赛道按官方日程链接、题名及 OpenReview 论坛 ID 核对 PDF 入口。[ICCV 2025 主会论文集](https://openaccess.thecvf.com/ICCV2025?day=all) · [ICCV 2025 Findings 工作坊论文集](https://openaccess.thecvf.com/ICCV2025_workshops/Findings) · [NeurIPS 2025 日程数据](https://neurips.cc/static/virtual/data/neurips-2025-orals-posters.json) · [NeurIPS 2026 日程数据](https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json)
 
 ECCV 2026 的 2,834 条官方录取记录已与 Springer 78 卷正式论文集逐篇关联，另补收 1 篇只见于出版目录的论文。详情并列提供正式章节与现有会议 PDF 链接，正式出版时修订的题名可用于搜索。一篇论文的章节页只提供摘要首句，详情采用会议日程的完整摘要。逐篇关联保存在 `library/paper-links/eccv-2026.json`，新增论文保存在 `library/publications/eccv-2026.jsonl`。首页按官方录取名单显示 2,834 / 10,473。[ECCV 官方录取名单](https://eccv.ecva.net/Conferences/2026/AcceptedPapers) · [ECCV 官方论文集目录](https://eccv.ecva.net/Conferences/2026)

@@ -14,8 +14,9 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from scripts.abstract_backfill import read_entries, title_key
 from scripts.openreview_tracks import NEURIPS_TRACKS
 from scripts.paper_links import openreview_id, valid_forum, verified_links
+from scripts.sync_conference_schedule_links import text_fragment
 from scripts.sync_icml_posters import collect
-from scripts.sync_neurips_program import creative_poster_pages, neurips_research_links
+from scripts.sync_neurips_program import creative_poster_pages, neurips_research_links, presenting_journal
 from scripts.sync_library import Cache, DATA, write_json
 from scripts.sync_ml_resources import POSTER_TYPES, presentation_identity, schedule_event
 from scripts.sync_vision_presentations import author_keys
@@ -95,6 +96,47 @@ def neurips_evidence(year, audit, papers, links, creative_links=None):
     missing = {label: ids[label] - result[label].keys() for label in LABELS}
     if any(missing.values()):
         raise ValueError(f"Missing NeurIPS {year} paper-level events: {missing}")
+    return result
+
+
+def neurips_journal_links(year, audit, papers, events, cache):
+    label = "Journal Presentation"
+    expected = set(audit["groupIds"][label])
+    audited = {p["id"]: p for p in papers if p["id"] in expected}
+    result = {}
+    for event in events:
+        if (event["eventtype"] != "Poster" or not event.get("visible")
+                or not presenting_journal(year, event.get("sourceurl") or "")):
+            continue
+        paper_id = f"journal-{event['id']}"
+        if (paper := audited.get(paper_id)) is None or paper["source"] != "NeurIPS 期刊展示官方日程":
+            continue
+        path = f"/virtual/{year}/poster/{event['id']}"
+        url = "https://neurips.cc" + path
+        if (event["virtualsite_url"] != path or paper.get("program_url") != url
+                or title_key(event["name"]) != title_key(paper["title"]) or paper_id in result):
+            raise ValueError(f"Conflicting NeurIPS {year} journal poster: {paper_id}")
+        result[paper_id] = url
+    pending = [paper for paper in audited.values() if paper["source"] == "NeurIPS 官方期刊邀请名单"]
+    if pending:
+        source = audit["groupSources"][label]
+        page = BeautifulSoup(cache.get(source), "html.parser")
+        for paper in pending:
+            forum = openreview_id(paper["paper_url"])
+            titles = set()
+            for link in page.select("p > a[href]"):
+                if not forum or openreview_id(link["href"]) != forum:
+                    continue
+                authors = link.parent.find_previous_sibling("p")
+                heading = authors.find_previous_sibling("p") if authors else None
+                if heading:
+                    title = heading.get_text(" ", strip=True)
+                    if title_key(re.sub(r"^\d+\)\s*", "", title)) == title_key(paper["title"]):
+                        titles.add(title)
+            if len(titles) == 1:
+                result[paper["id"]] = text_fragment(source, next(iter(titles)))
+    if result.keys() != expected:
+        raise ValueError(f"Missing NeurIPS {year} journal evidence: {expected - result.keys()}")
     return result
 
 
@@ -198,6 +240,8 @@ def main():
                         *(f"{CREATIVE_PROGRAM}session/{i}" for i in range(129139, 129143)),
                         *(f"https://neurips.cc/virtual/2025/panel/{i}" for i in NEURIPS_2025_PANELS)]))
                 evidence = neurips_evidence(year, audit, papers, neurips_research_links(events, tracks, year), creative)
+                cache = Cache(DATA / edition / "raw", keep_versions=True, opener=build_opener())
+                evidence["Journal Presentation"] = neurips_journal_links(year, audit, papers, events, cache)
             audit.setdefault("groupEvidence", {}).update({label: dict(sorted(links.items())) for label, links in evidence.items()})
             print(edition, {label: len(links) for label, links in evidence.items()}, flush=True)
     write_json(path, audits)
