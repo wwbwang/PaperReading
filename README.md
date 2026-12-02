@@ -328,7 +328,9 @@ npm test
 
 ICLR 2026 按论坛 ID 核对官方结构化日程，确认 223 篇有时段的口头报告和 5,311 篇有时段与展板的已录取海报。详情标签直接链接对应场次。另保留历史日程存档中仍可核实展板的 7 篇海报，并沿用 224 篇 Oral 的录取分类。运行 `python scripts/sync_iclr_2026_posters.py --refresh` 可刷新官方来源，后续重新构建 ICLR 2026 页面。 [官方结构化日程](https://iclr.cc/static/virtual/data/iclr-2026-orals-posters.json)
 
-ICLR 2026、ICML 2025 和 ICML 2026 分别为 3,530、2,105 和 3,353 篇论文关联了公开的官方幻灯片或海报。论文详情和单篇阅读页各显示一个资料入口，有幻灯片时优先显示。按正式论坛 ID 和题名或已核实的题名变体关联。口头报告使用临时编号时，按同赛道关联的海报确认正式论坛 ID。ICML 受邀期刊展示按官方日程或出版链接与题名核对。逐篇证据保存在 `library/paper-links/`。运行 `python scripts/sync_ml_resources.py --refresh` 后重新构建相应届次即可更新。 [ICLR 2026 官方资料](https://iclr.cc/Downloads/2026) · [ICML 2025 官方资料](https://icml.cc/Downloads/2025) · [ICML 2026 官方资料](https://icml.cc/Downloads/2026)
+ICLR 2025 的 3,703 篇正式论文均关联官方海报页面，其中 3,678 篇的日程有时段和展板号。213 篇 Oral 的标签直达报告场次，380 篇 Spotlight 的标签可打开官网对应论文。两条撤稿记录保留原状态。可运行 `python scripts/sync_iclr_2025_posters.py --refresh` 刷新并核对来源。 [官方结构化日程](https://iclr.cc/static/virtual/data/iclr-2025-orals-posters.json)
+
+ICLR 2025／2026 和 ICML 2025／2026 分别为 2,702／3,530 和 2,105／3,353 篇论文关联了公开的官方幻灯片或海报。论文详情和单篇阅读页各显示一个资料入口，有幻灯片时优先显示。按正式论坛 ID 和题名或已核实的题名变体关联。口头报告使用临时编号时，按同赛道关联的海报确认正式论坛 ID。ICML 受邀期刊展示按官方日程或出版链接与题名核对。逐篇证据保存在 `library/paper-links/`。运行 `python scripts/sync_ml_resources.py --refresh` 后重新构建相应届次即可更新。 [ICLR 2025 官方资料](https://iclr.cc/Downloads/2025) · [ICLR 2026 官方资料](https://iclr.cc/Downloads/2026) · [ICML 2025 官方资料](https://icml.cc/Downloads/2025) · [ICML 2026 官方资料](https://icml.cc/Downloads/2026)
 
 `scripts/paper_venues.py` 维护 24 个来源：ICLR、CVPR、ICCV、ECCV、NeurIPS、ICML、AAAI、IJCAI、WACV、BMVC、ACCV、ACM MM、ICIP、ICASSP、SIGGRAPH；TPAMI、IJCV、TIP、TCSVT、TMM、TCI、Pattern Recognition；NTIRE、AIM。首页提供每个来源的三个年份入口，区分已采集记录、单双年不举办和公开数据暂未取得。
 
@@ -545,6 +547,8 @@ ICIP 2026 的 30 篇期刊展示均已关联出版 DOI。其中 28 篇按官方�
 截至 2026-11-28，635 篇已关联出版 DOI 的常规及特别场次论文均有站内摘要。另 14 篇按录取名单收录，其中 1 篇有单独标注的作者预印本摘要。62 条一页摘要中有 58 条提供站内正文，30 篇期刊展示均有摘要。剩余 17 条的标题和署名可在官方名单核对，完整会议资料由 IEEE 通过 Guidebook 向已注册参会者提供。[作者预印本](https://arxiv.org/abs/2608.17662v1) · [完整会议资料公告](https://2026.ieeeicip.org/2026/09/23/full-icip-2026-program-with-pdfs-available-via-guidebook-ieee-icip-2026/)
 
 ACM Multimedia 2025、2026 的获奖论文可在「奖项与展示」中筛选。Best Paper、Outstanding Paper 等标签依据各届官网公布的奖项，按论文题名及作者核对。[2025 获奖名单](https://acmmm2025.org/awards/) · [2026 获奖名单](https://2026.acmmm.org/site/awards.html)
+
+ACM Multimedia 2026 可筛选全部 1,779 项有编号的海报与 174 项口头报告，标签直达官方场次。海报含主赛道 1,703 项、数据集赛道 50 项、BNI 25 项和复现赛道 1 项。同一篇论文有两种展示时同时显示。优先按题名和完整署名关联，题名或署名不同的条目以官方日程摘要和出版摘要复核。两条日程只列题名的海报按正式论文集中的唯一同题记录关联。可运行 `python scripts/sync_acmmm_2026_presentations.py --refresh` 更新。 [官方技术日程](https://2026.acmmm.org/site/technical-programme.html) · [正式节目册](https://2026.acmmm.org/site/ACMMM2026_Full_Programme.pdf)
 
 NTIRE 2025 的 Oral 筛选收录 14 项具名报告，其中 *Efficient Video Quality Enhancement via Look-up Tables* 和 *SPAN-F* 的题名、报告者和时间来自官方日程，出版状态待核实。两项只计入展示，详情可打开组委会赛报中的 Maqic 和 XiaomiMM 方案。SPAN-F 的署名按日程和赛报附录更正为 Pan Pan。 SPAN-F 另链接作者仓库的口头报告记录，视频会议增强报告链接组委会颁发给两位报告者的挑战赛荣誉提名证书。ReSyn 海报链接列出完整作者的项目页，可从该页打开代码。 [作者仓库](https://github.com/hongyuanyu/SPAN#readme) · [官方证书](https://www.cvlai.net/ntire/2025/NTIRE2025awards_certificates.pdf#page=35) · [ReSyn 项目页](https://yuzhend.github.io/ReSyn.github.io/)[NTIRE 2025 官方日程](https://cvlai.net/ntire/2025/#schedule) · [XiaomiMM 公开名单](https://arxiv.org/html/2504.10686#A1.SSx3)
 
