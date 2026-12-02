@@ -444,6 +444,8 @@ CVPR 2025 和 WACV 2025 的本地记录按正式论文页 URL 与 CVF 主会论�
 
 CVPR 2026 从 11 月 26 日存档的公开海报日程补入 3,119 个材料入口，其中有 178 个幻灯片 PDF 和 2,941 个海报图片。按日程编号、题名和完整作者名单关联已核实的主会海报，优先显示原有项目或代码入口，其次显示幻灯片，最后用海报补充。论文详情区分正式论文 PDF 与展示材料。安装 `beautifulsoup4` 后，可以运行 `python -m scripts.sync_vision_resources --editions cvpr/2026` 重放已保存的公开日程。[官方海报日程](https://cvpr.thecvf.com/Conferences/2026/Schedule?type=Poster)
 
+12 月 2 日另从结构化官方日程为 CVPR 2025、ICCV 2025、ECCV 2026 和 WACV 2026 的论文详情分别补入 1,505、1,346、1,747 和 403 个展示材料入口，共 4,757 个海报和 244 个幻灯片。按题名与完整署名匹配论文，材料路径须对应同一公开场次。已有资源的论文保留原关联。可运行 `python -m scripts.sync_vision_resources --editions cvpr/2025 iccv/2025 eccv/2026 wacv/2026` 重放。[CVPR 日程](https://cvpr.thecvf.com/static/virtual/data/cvpr-2025-orals-posters.json) · [ICCV 日程](https://iccv.thecvf.com/static/virtual/data/iccv-2025-orals-posters.json) · [ECCV 日程](https://eccv.ecva.net/static/virtual/data/eccv-2026-orals-posters.json) · [WACV 日程](https://wacv.thecvf.com/static/virtual/data/wacv-2026-orals-posters.json)
+
 WACV 2026 的四项主会论文奖已按 CVF 官方颁奖录像逐篇核实。应用和算法赛道各有一篇最佳论文和一篇最佳学生论文，论文标签可打开对应的录像时间点。大会公布有 13 篇候选，现可逐篇核实 4 篇。会上另颁发了 WACV 2016 论文的时间检验奖，归属原发表届次。[官方颁奖录像](https://www.youtube.com/watch?v=AiPd9G0ItiA&t=1080s)
 
 CVPR 2025 和 2026 的主会六场海报分别核对 2,871 篇和 4,068 篇，均可按 Poster 筛选。2026 年有 42 个日程题名与出版题名不同，按完整署名或官方海报页面的 CVF 论文链接核对。列表显示出版题名，搜索也匹配这 42 个日程题名。逐篇对应关系保存在 `library/cvpr/2026/program-titles.jsonl`。Findings 单独举办，海报计数采用主会日程口径。[CVPR 2025 官方日程](https://cvpr.thecvf.com/Conferences/2025/AcceptedPapers) · [CVPR 2026 官方日程](https://cvpr.thecvf.com/Conferences/2026/Schedule?type=Poster)
