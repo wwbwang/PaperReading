@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T12:49:12.119911+00:00",
+  "updated_at": "2026-12-02T13:00:18.483081+00:00",
   "years": [
     2025,
     2026,
@@ -11560,7 +11560,7 @@
         {
           "key": "tpami/2026/f6e7c314f3cc85156a6e20d6",
           "id": "f6e7c314f3cc85156a6e20d6",
-          "title": "Improved and Accelerated Text-to-Image Generation With\n                    Collect, Reflect, and Refine",
+          "title": "Improved and Accelerated Text-to-Image Generation With Collect, Reflect, and Refine",
           "venue": "tpami",
           "venueLabel": "TPAMI",
           "year": 2026,
@@ -25507,26 +25507,6 @@
           "first_seen": "2026-11-29T05:53:24.825916+00:00"
         },
         {
-          "key": "icip/2026/3cc079c978289a83bbde1ef8",
-          "id": "3cc079c978289a83bbde1ef8",
-          "title": "A\n                    2\n                    SR: Any-Resolution and Any-Step Diffusion Image Super Resolution with Pure ConvNets",
-          "venue": "icip",
-          "venueLabel": "ICIP",
-          "year": 2026,
-          "status": "Poster",
-          "authors": [
-            "Ruiqing Wang",
-            "Kai Zhang"
-          ],
-          "identity": "candidate",
-          "evidence_url": "",
-          "paper_url": "https://doi.org/10.1109/icip61757.2026.11630461",
-          "pdf_url": "",
-          "rating_mean": null,
-          "rating_count": 0,
-          "first_seen": "2026-11-29T05:53:24.825916+00:00"
-        },
-        {
           "key": "icip/2026/2680bc337c8912860130399f",
           "id": "2680bc337c8912860130399f",
           "title": "Adapting Pre-Trained Diffusion Model for Blind Image Denoising Via Noise Compensation and Timestep Prediction",
@@ -25543,6 +25523,26 @@
           "identity": "candidate",
           "evidence_url": "",
           "paper_url": "https://doi.org/10.1109/icip61757.2026.11630269",
+          "pdf_url": "",
+          "rating_mean": null,
+          "rating_count": 0,
+          "first_seen": "2026-11-29T05:53:24.825916+00:00"
+        },
+        {
+          "key": "icip/2026/3cc079c978289a83bbde1ef8",
+          "id": "3cc079c978289a83bbde1ef8",
+          "title": "A²SR: Any-Resolution and Any-Step Diffusion Image Super Resolution with Pure ConvNets",
+          "venue": "icip",
+          "venueLabel": "ICIP",
+          "year": 2026,
+          "status": "Poster",
+          "authors": [
+            "Ruiqing Wang",
+            "Kai Zhang"
+          ],
+          "identity": "candidate",
+          "evidence_url": "",
+          "paper_url": "https://doi.org/10.1109/icip61757.2026.11630461",
           "pdf_url": "",
           "rating_mean": null,
           "rating_count": 0,
@@ -38380,7 +38380,7 @@
         {
           "key": "tpami/2026/9994346b347686fe205945a4",
           "id": "9994346b347686fe205945a4",
-          "title": "LN3Diff++: Scalable\n                    L\n                    atent\n                    N\n                    eural Fields\n                    D\n                    iffusion for Speedy\n                    3D\n                    Generation",
+          "title": "LN3Diff++: Scalable Latent Neural Fields Diffusion for Speedy 3D Generation",
           "venue": "tpami",
           "venueLabel": "TPAMI",
           "year": 2026,
@@ -49909,7 +49909,7 @@
         {
           "key": "tpami/2026/9994346b347686fe205945a4",
           "id": "9994346b347686fe205945a4",
-          "title": "LN3Diff++: Scalable\n                    L\n                    atent\n                    N\n                    eural Fields\n                    D\n                    iffusion for Speedy\n                    3D\n                    Generation",
+          "title": "LN3Diff++: Scalable Latent Neural Fields Diffusion for Speedy 3D Generation",
           "venue": "tpami",
           "venueLabel": "TPAMI",
           "year": 2026,
