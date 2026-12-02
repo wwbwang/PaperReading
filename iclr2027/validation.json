@@ -1,17 +1,17 @@
 {
-  "validated_at": "2026-12-01T13:03:53.634278+00:00",
+  "validated_at": "2026-12-02T09:12:20.065595+00:00",
   "passed": true,
   "conference": "ICLR 2027",
   "paper_count": 42789,
-  "review_count": 126463,
+  "review_count": 126470,
   "source_papers_reconciled": 42789,
   "missing_abstracts": 0,
   "papers_without_ratings": 1989,
   "zero_ratings": 0,
   "statuses": {
-    "Active": 33399,
-    "Withdraw": 7184,
-    "Desk Reject": 2206
+    "Active": 33351,
+    "Withdraw": 7230,
+    "Desk Reject": 2208
   },
   "official_full_coverage_verified": false,
   "pdf_accessibility_verified": false

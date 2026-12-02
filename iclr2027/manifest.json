@@ -12,45 +12,45 @@
     ]
   },
   "scope": "main",
-  "generated_at": "2026-12-01T13:03:45.385112+00:00",
+  "generated_at": "2026-12-02T09:12:12.486870+00:00",
   "provenance": {
     "conference": "ICLR 2027",
     "source": "papercopilot",
     "repository": "https://github.com/papercopilot/paperlists",
-    "commit": "db7914cb44218aa1a4ce7921ef3212e98a51e99f",
-    "source_commit_time": "2026-12-01T08:13:42Z",
-    "url": "https://media.githubusercontent.com/media/papercopilot/paperlists/db7914cb44218aa1a4ce7921ef3212e98a51e99f/iclr/iclr2027.json",
-    "sha256": "a05ba4c7c7c7b779642b9f881e066ca538dd3e38861250bbefdcf00632424683",
-    "bytes": 210880759,
-    "retrieved_at": "2026-12-01T13:03:37.887533+00:00",
+    "commit": "1560f022447d6fbb07c6dcf55f8d26dd94706b61",
+    "source_commit_time": "2026-12-02T08:13:00Z",
+    "url": "https://media.githubusercontent.com/media/papercopilot/paperlists/1560f022447d6fbb07c6dcf55f8d26dd94706b61/iclr/iclr2027.json",
+    "sha256": "d3fdad1d9a9e3c8b019a182bd4d8a95e89f16e57020fb2bfdb8a7625b821e2c3",
+    "bytes": 210879292,
+    "retrieved_at": "2026-12-02T09:12:05.161633+00:00",
     "upstream_collection_time": null,
     "official_coverage_verified": false
   },
   "source_record_count": 42789,
   "paper_count": 42789,
-  "review_count": 126463,
-  "rating_count": 126463,
+  "review_count": 126470,
+  "rating_count": 126470,
   "papers_without_ratings": 1989,
   "papers_without_abstract": 0,
   "zero_ratings_preserved": 0,
   "statuses": {
-    "Active": 33399,
-    "Withdraw": 7184,
-    "Desk Reject": 2206
+    "Active": 33351,
+    "Withdraw": 7230,
+    "Desk Reject": 2208
   },
   "tracks": {
     "main": 42789
   },
   "limitations": [
-    "Coverage of a mirror is not proof of the official public submission total.",
+    "The snapshot covers public submissions; the conference-wide submission total needs a separate official source.",
     "PDF URLs are constructed from forum IDs; PDF accessibility was not batch-verified.",
     "Mirror reviewer aliases have no review note IDs or review modification times.",
     "Scores are snapshot values, not a reconstructed review history.",
-    "ICLR 2027 is in its review/discussion period in this snapshot; scores can change and Active is not an acceptance decision."
+    "Active indicates a record without a final decision in this snapshot."
   ],
   "output_sha256": {
-    "papers.jsonl": "3ff005aec57edce948e135f340628809a5daa5f2ab146b4fcf5f4d52409206c3",
-    "papers.csv": "fea09c9084cd2cf8205e7ea4fb237407b158e8d7712e6d9cbb9d3404d2173052",
-    "reviews.csv": "c4ed79d48d0a60188497579883c41875423120b64a666fdfd0bc59b10c8f6624"
+    "papers.jsonl": "26da392c35bf26b476ddbdfbf5db7bbb5904238aecd72ce03c7642a5013c54c5",
+    "papers.csv": "296fef398e1d3958980a3b64c1f4315e1e22280b046460c2e9d44252d789d2c1",
+    "reviews.csv": "8ee80b6b0129376fa0353a461718208c9c998e195028f280ca1631a9a41095f8"
   }
 }

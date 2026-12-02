@@ -26,5 +26,16 @@
     "score_rows_with_ambiguous_reviewer_alias": 2,
     "ambiguous_forum_id": "p0QruD1HwN",
     "archive_notes_added": 0
+  },
+  "local_score_matching_check": {
+    "checked_at": "2026-12-02",
+    "mirror_commit": "1560f022447d6fbb07c6dcf55f8d26dd94706b61",
+    "local_paper_count": 42789,
+    "local_review_notes": 126390,
+    "score_rows_without_corresponding_text": 81,
+    "text_rows_without_snapshot_score": 1,
+    "score_rows_with_ambiguous_reviewer_alias": 2,
+    "affected_forums_checked": 82,
+    "additional_matching_notes_in_local_sources": 0
   }
 }
