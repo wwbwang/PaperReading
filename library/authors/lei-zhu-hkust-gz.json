@@ -1,5 +1,5 @@
 {
-  "retrieved_at": "2026-12-02T08:43:27.287589+00:00",
+  "retrieved_at": "2026-12-02T13:32:37.442461+00:00",
   "sources": [
     {
       "url": "https://sites.google.com/site/indexlzhu/publication-list",
@@ -916,6 +916,17 @@
         "https://sites.google.com/site/indexlzhu/publication-list"
       ],
       "publisher_source_sha256": "7b75ae1b9ef71fea15069a7ee9ad76d67664886b46603b2c9ce16ce7fc63308a"
+    },
+    {
+      "title": "LucidNFT: LR-Anchored Multi-Reward Preference Optimization for Flow-Based Real-World Super-Resolution",
+      "venue": "NeurIPS 2026",
+      "url": "https://w2genai-lab.github.io/LucidNFT/",
+      "verified_at": "2026-12-02",
+      "verification_urls": [
+        "https://neurips.cc/virtual/2026/poster/152037",
+        "https://w2genai-lab.github.io/LucidNFT/",
+        "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page/ZHU-Lei/leizhu"
+      ]
     }
   ],
   "excluded_records": [

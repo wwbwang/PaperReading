@@ -259,6 +259,8 @@ python scripts/backup_papers.py restore .runtime/review-backups/paper-snapshots.
 
 2026-12-01 在独立临时目录完成恢复演练，校验了 217 个论文快照与来源文件，以及 213 个审稿备份文件。论文备份对应 09:50 UTC 的目录，已从恢复结果确认 Pattern Recognition 的跨年迁移与 Hidden-Shot 的摘要及链接。审稿备份包含 7 个 SQLite 数据库和 98,714 条缓存记录，其中含已核对但无公开正文的记录。
 
+2026-12-02 重新打包并在独立目录完整恢复后才替换上述两份备份。论文包的 217 个快照及来源文件与 13:12 UTC 的目录对应，覆盖 156,010 条记录。审稿包通过 213 个文件的校验，7 个 SQLite 数据库合计 98,714 条缓存记录。
+
 ## 抓取、更新与运行
 
 抓取和服务脚本使用 Python 3.10+ 标准库；网站构建使用已安装的 Data 仪表盘组件及 Node.js 24。首次构建单篇阅读器时会按 `tools/reader/package-lock.json` 安装依赖，也可先运行 `npm ci --prefix tools/reader`。以下命令在项目根目录执行。抓取器默认年份为 **2027**；网站构建默认同时生成 **2026 和 2027**。
@@ -315,6 +317,8 @@ npm test
 测试覆盖两个年份的全部 62,603 篇论文及逐条评分对照、精简首屏与详情的完整性、首屏体积限制、评分边界、0 分与缺失值、筛选分页、全部原始关键词与搜索索引的逐条对照、关键词部分词/多词匹配、组合搜索、按页读取和年份隔离及 HTTP 缓存。浏览器和 HTTP 核验记录保存在忽略目录 `.runtime/`，与论文数据分开。
 
 ## 多会议、期刊与 Workshop（2025–2027）
+
+ICLR 2026 按论坛 ID 核对官方结构化日程，确认 223 篇有时段的口头报告和 5,311 篇有时段与展板的已录取海报。详情标签直接链接对应场次。另保留历史日程存档中仍可核实展板的 7 篇海报，并沿用 224 篇 Oral 的录取分类。运行 `python scripts/sync_iclr_2026_posters.py --refresh` 可刷新官方来源，后续重新构建 ICLR 2026 页面。 [官方结构化日程](https://iclr.cc/static/virtual/data/iclr-2026-orals-posters.json)
 
 `scripts/paper_venues.py` 维护 24 个来源：ICLR、CVPR、ICCV、ECCV、NeurIPS、ICML、AAAI、IJCAI、WACV、BMVC、ACCV、ACM MM、ICIP、ICASSP、SIGGRAPH；TPAMI、IJCV、TIP、TCSVT、TMM、TCI、Pattern Recognition；NTIRE、AIM。首页提供每个来源的三个年份入口，区分已采集记录、单双年不举办和公开数据暂未取得。
 
@@ -577,6 +581,8 @@ IEEE 出版登记的标题有时用 HTML 标签和换行标记缩写、上标和
 12 月 1 日以完整题名和 DOI 检查出版方登记，并将作者 ORCID 与作者本人或机构公开档案中的单位或同 DOI 成果交叉核对。共确认 20 条作者关联，移除 78 条已确认属于同名作者的候选。逐篇依据写入对应作者档案，含所用出版快照的 SHA-256。少数缺 ORCID 的论文按正式署名和作者成果目录或正式论文的单位核对。[港科广朱磊主页](https://sites.google.com/site/indexlzhu/home) · [张宇伦的 ETH 机构档案](https://www.research-collection.ethz.ch/entities/person/efec3814-ec64-4e5f-bc06-56bb5d79b7d8) · [张磊的港理工机构档案](https://research.polyu.edu.hk/en/persons/lei-zhang-2/)
 
 12 月 2 日再确认 19 条作者关联，排除 55 条同名候选。逐篇按正式题名、DOI 和作者 ORCID 对照已有核实成果，并用同名研究者本人书目核对了张凯的部分候选。论文页继续使用会议和出版方公开的署名。[刘笑宏的出版署名](https://doi.org/10.1145/3746027.3758239) · [Tian Ye 作者主页](https://owen718.github.io/) · [另一位 Kai Zhang 的论文目录](https://drogozhang.github.io/publications/)
+
+同日按 NeurIPS 2026 日程的新题名和完整署名，将 LucidNFT 关联到费崧、Tian Ye 和朱磊。EditMGT 的作者项目和 CVPR 论文集均列出港科大（广州）的 Tian Ye，同题同署名的 ICLR 2026 公开投稿沿用原决定。另排除费崧的 4 条同名候选，逐篇证据保存在作者档案。[LucidNFT 作者项目](https://w2genai-lab.github.io/LucidNFT/) · [EditMGT 作者项目](https://github.com/weichow23/editmgt) · [中科院软件所成果公告](https://www.iscas.cas.cn/xwdt2016/kyjz2016/202601/t20260115_8108660.html)
 
 王鑫涛的论文依据其个人主页与合作者项目中的作者主页链接、单位或合作名单，核对正式会议的完整题名和公开署名。已确认属于复旦同名作者的记录及来源也保存在 `library/authors/xintao-wang.json`。自动刷新会保留带逐篇核验链接的记录。[王鑫涛个人主页](https://xinntao.github.io/) · [ShotStream 作者项目](https://luo0207.github.io/ShotStream/) · [同名作者核对示例](https://empgseed-seed.github.io/)
 

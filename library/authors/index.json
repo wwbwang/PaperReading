@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T13:00:18.483081+00:00",
+  "updated_at": "2026-12-02T13:32:47.267797+00:00",
   "years": [
     2025,
     2026,
@@ -9842,34 +9842,10 @@
         "https://sites.google.com/site/indexlzhu/publication-list": "numbered",
         "https://owen718.github.io/pubs/": "tian-ye"
       },
-      "evidence_retrieved_at": "2026-11-24T11:37:50.376515+00:00",
-      "verifiedCount": 5,
-      "candidateCount": 8,
+      "evidence_retrieved_at": "2026-12-02T13:32:37.442461+00:00",
+      "verifiedCount": 6,
+      "candidateCount": 3,
       "papers": [
-        {
-          "key": "aaai/2026/65be400f4a63ac7cbe0c9d4d",
-          "id": "65be400f4a63ac7cbe0c9d4d",
-          "title": "Doubly Debiased Test-Time Prompt Tuning for Vision-Language Models",
-          "venue": "aaai",
-          "venueLabel": "AAAI",
-          "year": 2026,
-          "status": "Published",
-          "authors": [
-            "Fei Song",
-            "Yi Li",
-            "Rui Wang",
-            "Jiahuan Zhou",
-            "Changwen Zheng",
-            "Jiangmeng Li"
-          ],
-          "identity": "candidate",
-          "evidence_url": "",
-          "paper_url": "https://doi.org/10.1609/aaai.v40i11.37863",
-          "pdf_url": "https://ojs.aaai.org/index.php/AAAI/article/download/37863/41825",
-          "rating_mean": null,
-          "rating_count": 0,
-          "first_seen": "2026-11-24T11:41:30.588312+00:00"
-        },
         {
           "key": "cvpr/2026/37e48e8bba5d64f7a8cc2e40",
           "id": "37e48e8bba5d64f7a8cc2e40",
@@ -9947,76 +9923,6 @@
           "first_seen": "2026-11-24T11:41:30.588312+00:00"
         },
         {
-          "key": "iclr/2026/5bxmmuRhO6",
-          "id": "5bxmmuRhO6",
-          "title": "Supporting Multimodal Intermediate Fusion with Informatic Constraint and Distribution Coherence",
-          "venue": "iclr",
-          "venueLabel": "ICLR",
-          "year": 2026,
-          "status": "Poster",
-          "authors": [
-            "Yi Li",
-            "Fei Song",
-            "Changwen Zheng",
-            "Jiangmeng Li"
-          ],
-          "identity": "candidate",
-          "evidence_url": "",
-          "paper_url": "https://openreview.net/forum?id=5bxmmuRhO6",
-          "pdf_url": "https://openreview.net/pdf?id=5bxmmuRhO6",
-          "rating_mean": 4.5,
-          "rating_count": 4,
-          "first_seen": "2026-11-24T11:41:30.588312+00:00"
-        },
-        {
-          "key": "iclr/2026/rPVEIAJ0cC",
-          "id": "rPVEIAJ0cC",
-          "title": "The Principle of Isomorphism: A Theory of Population Activity in Grid Cells and Beyond",
-          "venue": "iclr",
-          "venueLabel": "ICLR",
-          "year": 2026,
-          "status": "Withdraw",
-          "authors": [
-            "Maoshen Xu",
-            "Fei Song",
-            "Yuxiu Shao",
-            "Bailu Si",
-            "Shanshan Qin"
-          ],
-          "identity": "candidate",
-          "evidence_url": "",
-          "paper_url": "https://openreview.net/forum?id=rPVEIAJ0cC",
-          "pdf_url": "https://openreview.net/pdf?id=rPVEIAJ0cC",
-          "rating_mean": 3.5,
-          "rating_count": 4,
-          "first_seen": "2026-11-24T11:41:30.588312+00:00"
-        },
-        {
-          "key": "ijcv/2026/3ec760e77e7b22b9ed6c28be",
-          "id": "3ec760e77e7b22b9ed6c28be",
-          "title": "AmPLe: Supporting Vision-Language Models via Adaptive-Debiased Ensemble Multi-Prompt Learning",
-          "venue": "ijcv",
-          "venueLabel": "IJCV",
-          "year": 2026,
-          "status": "Published",
-          "authors": [
-            "Fei Song",
-            "Yi Li",
-            "Jiangmeng Li",
-            "Rui Wang",
-            "Changwen Zheng",
-            "Fanjiang Xu",
-            "Hui Xiong"
-          ],
-          "identity": "candidate",
-          "evidence_url": "",
-          "paper_url": "https://doi.org/10.1007/s11263-025-02591-4",
-          "pdf_url": "https://link.springer.com/content/pdf/10.1007/s11263-025-02591-4.pdf",
-          "rating_mean": null,
-          "rating_count": 0,
-          "first_seen": "2026-11-24T11:41:30.588312+00:00"
-        },
-        {
           "key": "neurips/2026/W1dvS9O0dJ",
           "id": "W1dvS9O0dJ",
           "title": "LucidNFT: LR-Anchored Multi-Reward Preference Optimization for Flow-Based Real-World Super-Resolution",
@@ -10032,8 +9938,8 @@
             "Jianyu Lai",
             "Lei Zhu"
           ],
-          "identity": "candidate",
-          "evidence_url": "",
+          "identity": "verified",
+          "evidence_url": "https://w2genai-lab.github.io/LucidNFT/",
           "paper_url": "https://neurips.cc/virtual/2026/poster/152037",
           "arxiv_url": "https://arxiv.org/abs/2603.05947v4",
           "pdf_url": "https://openreview.net/pdf?id=W1dvS9O0dJ",
@@ -10698,9 +10604,9 @@
         "https://owen718.github.io/pubs/": "tian-ye",
         "https://sites.google.com/site/indexlzhu/publication-list": "numbered"
       },
-      "evidence_retrieved_at": "2026-12-02T08:43:27.287589+00:00",
-      "verifiedCount": 19,
-      "candidateCount": 47,
+      "evidence_retrieved_at": "2026-12-02T13:32:37.442461+00:00",
+      "verifiedCount": 22,
+      "candidateCount": 44,
       "papers": [
         {
           "key": "pr/2027/053452a77c0c82096cff77b0",
@@ -10802,8 +10708,8 @@
             "Tianshu Yang",
             "Songhua Liu"
           ],
-          "identity": "candidate",
-          "evidence_url": "",
+          "identity": "verified",
+          "evidence_url": "https://github.com/weichow23/editmgt",
           "paper_url": "https://openaccess.thecvf.com/content/CVPR2026/html/Chow_EditMGT_Unleashing_Potentials_of_Masked_Generative_Transformers_in_Image_Editing_CVPR_2026_paper.html",
           "arxiv_url": "https://arxiv.org/abs/2512.11715v2",
           "pdf_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Chow_EditMGT_Unleashing_Potentials_of_Masked_Generative_Transformers_in_Image_Editing_CVPR_2026_paper.pdf",
@@ -11091,8 +10997,8 @@
             "Tianshu Yang",
             "Songhua Liu"
           ],
-          "identity": "candidate",
-          "evidence_url": "",
+          "identity": "verified",
+          "evidence_url": "https://github.com/weichow23/editmgt",
           "paper_url": "https://openreview.net/forum?id=IDGX3ZJJzm",
           "pdf_url": "https://openreview.net/pdf?id=IDGX3ZJJzm",
           "rating_mean": 6.666666666666667,
@@ -11472,8 +11378,8 @@
             "Jianyu Lai",
             "Lei Zhu"
           ],
-          "identity": "candidate",
-          "evidence_url": "",
+          "identity": "verified",
+          "evidence_url": "https://w2genai-lab.github.io/LucidNFT/",
           "paper_url": "https://neurips.cc/virtual/2026/poster/152037",
           "arxiv_url": "https://arxiv.org/abs/2603.05947v4",
           "pdf_url": "https://openreview.net/pdf?id=W1dvS9O0dJ",
@@ -12973,9 +12879,9 @@
         "https://sites.google.com/site/indexlzhu/publication-list": "numbered",
         "https://owen718.github.io/pubs/": "tian-ye"
       },
-      "evidence_retrieved_at": "2026-12-02T08:43:27.287589+00:00",
-      "verifiedCount": 44,
-      "candidateCount": 46,
+      "evidence_retrieved_at": "2026-12-02T13:32:37.442461+00:00",
+      "verifiedCount": 45,
+      "candidateCount": 45,
       "papers": [
         {
           "key": "pr/2027/d28db330089c27d3e10c201e",
@@ -13825,8 +13731,8 @@
             "Jianyu Lai",
             "Lei Zhu"
           ],
-          "identity": "candidate",
-          "evidence_url": "",
+          "identity": "verified",
+          "evidence_url": "https://w2genai-lab.github.io/LucidNFT/",
           "paper_url": "https://neurips.cc/virtual/2026/poster/152037",
           "arxiv_url": "https://arxiv.org/abs/2603.05947v4",
           "pdf_url": "https://openreview.net/pdf?id=W1dvS9O0dJ",

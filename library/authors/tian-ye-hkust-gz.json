@@ -1,5 +1,5 @@
 {
-  "retrieved_at": "2026-12-02T08:43:27.287589+00:00",
+  "retrieved_at": "2026-12-02T13:32:37.442461+00:00",
   "sources": [
     {
       "url": "https://owen718.github.io/pubs/",
@@ -188,6 +188,28 @@
         "https://owen718.github.io/"
       ],
       "publisher_source_sha256": "c8444e184bd3454c336c9dd501008938be562628a3293bb45a503950bab30f86"
+    },
+    {
+      "title": "LucidNFT: LR-Anchored Multi-Reward Preference Optimization for Flow-Based Real-World Super-Resolution",
+      "venue": "NeurIPS 2026",
+      "url": "https://w2genai-lab.github.io/LucidNFT/",
+      "verified_at": "2026-12-02",
+      "verification_urls": [
+        "https://neurips.cc/virtual/2026/poster/152037",
+        "https://w2genai-lab.github.io/LucidNFT/",
+        "https://owen718.github.io/"
+      ]
+    },
+    {
+      "title": "EditMGT: Unleashing Potentials of Masked Generative Transformers in Image Editing",
+      "venue": "CVPR 2026",
+      "url": "https://github.com/weichow23/editmgt",
+      "verified_at": "2026-12-02",
+      "verification_urls": [
+        "https://openaccess.thecvf.com/content/CVPR2026/html/Chow_EditMGT_Unleashing_Potentials_of_Masked_Generative_Transformers_in_Image_Editing_CVPR_2026_paper.html",
+        "https://github.com/weichow23/editmgt",
+        "https://openreview.net/forum?id=IDGX3ZJJzm"
+      ]
     }
   ],
   "excluded_records": [

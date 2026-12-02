@@ -1,5 +1,5 @@
 {
-  "retrieved_at": "2026-11-24T11:37:50.376515+00:00",
+  "retrieved_at": "2026-12-02T13:32:37.442461+00:00",
   "sources": [
     {
       "url": "https://sites.google.com/site/indexlzhu/publication-list",
@@ -59,6 +59,59 @@
       "title": "SnowMaster: Comprehensive Real-world Image Desnowing via MLLM with Multi-Model Feedback Optimization",
       "venue": "In IEEE/CVF CVPR, pp. 4302-4312, 2025.",
       "url": "https://sites.google.com/site/indexlzhu/publication-list"
+    },
+    {
+      "title": "LucidNFT: LR-Anchored Multi-Reward Preference Optimization for Flow-Based Real-World Super-Resolution",
+      "venue": "NeurIPS 2026",
+      "url": "https://w2genai-lab.github.io/LucidNFT/",
+      "verified_at": "2026-12-02",
+      "verification_urls": [
+        "https://neurips.cc/virtual/2026/poster/152037",
+        "https://w2genai-lab.github.io/LucidNFT/",
+        "https://feisong123.github.io/"
+      ]
+    }
+  ],
+  "excluded_records": [
+    {
+      "key": "aaai/2026/65be400f4a63ac7cbe0c9d4d",
+      "title": "Doubly Debiased Test-Time Prompt Tuning for Vision-Language Models",
+      "verified_at": "2026-12-02",
+      "verification_urls": [
+        "https://doi.org/10.1609/aaai.v40i11.37863",
+        "https://ojs.aaai.org/index.php/AAAI/article/download/37863/41825#page=1",
+        "https://www.iscas.cas.cn/xwdt2016/kyjz2016/202601/t20260115_8108660.html"
+      ]
+    },
+    {
+      "key": "ijcv/2026/3ec760e77e7b22b9ed6c28be",
+      "title": "AmPLe: Supporting Vision-Language Models via Adaptive-Debiased Ensemble Multi-Prompt Learning",
+      "verified_at": "2026-12-02",
+      "verification_urls": [
+        "https://doi.org/10.1007/s11263-025-02591-4",
+        "https://www.iscas.cas.cn/xwdt2016/kyjz2016/202601/t20260115_8108660.html",
+        "https://arxiv.org/html/2512.18411v1"
+      ]
+    },
+    {
+      "key": "iclr/2026/5bxmmuRhO6",
+      "title": "Supporting Multimodal Intermediate Fusion with Informatic Constraint and Distribution Coherence",
+      "verified_at": "2026-12-02",
+      "verification_urls": [
+        "https://openreview.net/forum?id=5bxmmuRhO6",
+        "https://openreview.net/pdf?id=5bxmmuRhO6#page=1",
+        "https://openreview.net/pdf?id=DmD1wboID9#page=1"
+      ]
+    },
+    {
+      "key": "iclr/2026/rPVEIAJ0cC",
+      "title": "The Principle of Isomorphism: A Theory of Population Activity in Grid Cells and Beyond",
+      "verified_at": "2026-12-02",
+      "verification_urls": [
+        "https://openreview.net/forum?id=rPVEIAJ0cC",
+        "https://songfei-psy.github.io/",
+        "https://ssqinlab.com/publication/"
+      ]
     }
   ]
 }
