@@ -1176,8 +1176,13 @@ def official_list(cache, venue, year):
                 continue
             paper = base(venue, year, link[2], link[3], html.unescape(link[1]))
             # The schedule uses the same O-prefixed ID in both the oral and poster sessions.
-            presentation = re.search(r'\bdata-presentation-id="([OP])\d+-\d+"', attributes)
-            paper["status"] = {"O": "Oral", "P": "Poster"}[presentation[1]] if presentation else "Accepted"
+            presentation = re.search(r'\bdata-presentation-id="(([OP])(\d+)-\d+)"', attributes)
+            if presentation:
+                paper["status"] = {"O": "Oral", "P": "Poster"}[presentation[2]]
+                session = paper["status"].lower()
+                paper["program_url"] = f"{url}#{session}-{presentation[3]}:~:text={presentation[1]}"
+            else:
+                paper["status"] = "Accepted"
             authors = re.search(r'class="paper-authors"[^>]*>(.*?)</div>', block, re.S)
             paper["authors"] = public_author_names(clean(authors[1])) if authors else []
             paper["pdf_url"] = f"https://openreview.net/pdf?id={link[2]}"

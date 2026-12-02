@@ -59,6 +59,17 @@ class LibraryTests(unittest.TestCase):
             paper, = official_list(Cache(Path(directory)), "bmvc", 2025)
         self.assertEqual(paper["authors"], ["First Author", "Second Author"])
 
+    def test_accv_schedule_links_to_its_presentation_session(self):
+        index = b'''<li class="paper" data-presentation-id="O2-1">
+            <a href="https://openreview.net/forum?id=Abcdef1234">Oral paper</a></li>
+            <li class="paper" data-presentation-id="P3-52">
+            <a href="https://openreview.net/forum?id=Bcdefg1234">Poster paper</a></li>'''
+        with tempfile.TemporaryDirectory() as directory, patch.object(Cache, "get", return_value=index):
+            oral, poster = official_list(Cache(Path(directory)), "accv", 2026)
+        program = "https://accv2026.org/conference-program/"
+        self.assertEqual((oral["status"], oral["program_url"]), ("Oral", program + "#oral-2:~:text=O2-1"))
+        self.assertEqual((poster["status"], poster["program_url"]), ("Poster", program + "#poster-3:~:text=P3-52"))
+
     def test_offline_sync_applies_title_corrections_without_other_supplements(self):
         venue, year, forum = "iclr", 2025, "Abcdef1234"
         url = f"https://openreview.net/forum?id={forum}"
