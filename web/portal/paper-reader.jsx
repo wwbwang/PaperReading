@@ -1,8 +1,7 @@
 import React, { useEffect, useState } from "react";
 import { createRoot } from "react-dom/client";
 import { AbstractText } from "../src/content/dashboard/AbstractText.jsx";
-import { CopyTitle, DetailBody, Keywords, Scores } from "../src/content/dashboard/PaperContent.jsx";
-import { STATUS_LABELS } from "../src/content/dashboard/paper-data.mjs";
+import { CopyTitle, DetailBody, Keywords, PaperStatus, Scores } from "../src/content/dashboard/PaperContent.jsx";
 import { browserStorage, paperReadingState } from "../src/content/shared/paper-reading-state.mjs";
 import { openReadingGroupMenu } from "../src/content/shared/reading-group-menu.mjs";
 import { portalPaperAliases } from "./reading-state.mjs";
@@ -20,14 +19,15 @@ function PaperReader({ metadata, paper, detail, keywords, labels, labelSources, 
   const key = [metadata.venue, metadata.year, paper.id].join("/");
   const pending = reading.isPending(key), read = reading.isRead(key);
   const scale = metadata.scoreScales?.[paper.score_scale_key];
+  const statusLabel = labels.find(label => label.toLowerCase() === paper.status.toLowerCase());
   const threshold = metadata.venue === "iclr" ? ({2026: 6, 2027: 3})[metadata.year] : null;
   const groupMenu = event => openReadingGroupMenu(event, reading, { key, title: paper.title, label: metadata.label }, update);
   return <article className="reader" onContextMenu={groupMenu}>
     <a href={`/${metadata.venue}/${metadata.year}/`} className="reader-venue">← {metadata.conference}</a>
     <div className="reader-heading"><h1><AbstractText as="span" className="iclr-title-text" text={paper.title} /></h1><CopyTitle title={paper.title} /></div>
     <div className="iclr-paper-meta">
-      <span className="iclr-status">{STATUS_LABELS[paper.status] || paper.status}</span>
-      {labels.filter(label => label.toLowerCase() !== paper.status.toLowerCase()).map(label => labelSources?.[label]
+      <PaperStatus status={paper.status} href={labelSources?.[statusLabel]} />
+      {labels.filter(label => label !== statusLabel).map(label => labelSources?.[label]
         ? <a className="iclr-status" data-presentation key={label} href={labelSources[label]} target="_blank" rel="noopener noreferrer">{label} ↗</a>
         : <span className="iclr-status" data-presentation key={label}>{label}</span>)}
       {paper.rating_count > 0 && <><strong>均分 {paper.rating_mean.toFixed(2)}{scale && ` / ${scale.max}`}</strong><Scores paper={paper} positiveThreshold={threshold} /><span>{paper.rating_count} 位评分</span></>}

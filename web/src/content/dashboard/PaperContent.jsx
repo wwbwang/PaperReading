@@ -1,6 +1,7 @@
 import React, { useState } from "react";
 import { copyText } from "../shared/copy-text.mjs";
 import { PaperAbstract } from "./AbstractText.jsx";
+import { STATUS_LABELS } from "./paper-data.mjs";
 import { reviewForumUrl } from "./paper-loader.mjs";
 import { ReviewTable } from "./ReviewPreview.jsx";
 
@@ -23,6 +24,13 @@ export function missingAbstractNotice(metadata, paper) {
 
 export function ExternalAbstractLink({ link }) {
   return <a className="iclr-abstract-source" href={link.url} target="_blank" rel="noopener noreferrer">在{link.source}阅读摘要 ↗</a>;
+}
+
+export function PaperStatus({ status, href }) {
+  const label = STATUS_LABELS[status] || status;
+  return href
+    ? <a className="iclr-status" data-status={status} data-presentation href={href} target="_blank" rel="noopener noreferrer">{label} ↗</a>
+    : <span className="iclr-status" data-status={status}>{label}</span>;
 }
 
 export function CopyTitle({ title }) {
