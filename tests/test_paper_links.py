@@ -23,7 +23,8 @@ class PaperLinkTests(unittest.TestCase):
         self.assertFalse(valid_forum("1234567890"))
 
     def test_source_verified_corrections_preserve_local_ids(self):
-        sources = verified_links("icml", 2025)
+        sources = {key: source for key, source in verified_links("icml", 2025).items()
+                   if source.get("schedule_url")}
         schedule_ids = {"40123", *map(str, range(46710, 46718))}
         retracted_ids = {"23iGt7BBtl", "TyArXyYnvz", "WISfJyOA6M"}
         self.assertTrue((schedule_ids | retracted_ids) <= sources.keys())

@@ -55,6 +55,14 @@ def verified_links(venue, year, directory=LINKS):
     return json.loads(path.read_text()) if path.is_file() else {}
 
 
+def matched_related_source(paper, record):
+    link = record.get("related_source")
+    if (link and link["original_url"] in (paper.get("paper_url"), paper.get("previous_paper_url"))
+            and link["title"] in (paper["title"], *paper.get("title_aliases", ()))):
+        return {"url": link["url"], "label": link["label"]}
+    return None
+
+
 def publication_exclusions(venue, year, library=LINKS.parent):
     path = library / "presentations/excluded-publication-records.jsonl"
     entries = (json.loads(line) for line in path.read_text().splitlines()) if path.is_file() else ()

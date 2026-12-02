@@ -18,6 +18,43 @@ from scripts.paper_topics import read_snapshot_ranking
 
 
 class LibraryBuildTests(unittest.TestCase):
+    def test_iclr_media_updates_the_detail_revision_and_uses_verified_titles(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            edition = root / "iclr2026"
+            edition.mkdir()
+            paper_url = "https://openreview.net/forum?id=abcdef0123"
+            paper = {"id": "abcdef0123", "title": "Submission title", "status": "Poster", "rating_mean": 6,
+                     "ratings": [6], "reviews": [{"rating": 6}], "abstract": "Abstract",
+                     "paper_url": paper_url, "pdf_url": "https://openreview.net/pdf?id=abcdef0123"}
+            raw = (json.dumps(paper) + "\n").encode()
+            (edition / "papers.jsonl").write_bytes(raw)
+            (edition / "manifest.json").write_text(json.dumps({
+                "conference": "ICLR 2026", "output_sha256": {"papers.jsonl": hashlib.sha256(raw).hexdigest()},
+                "generated_at": "2026-12-02T00:00:00Z", "limitations": [],
+                "provenance": {"source": "openreview", "retrieved_at": "2026-12-02T00:00:00Z",
+                               "official_coverage_verified": True},
+            }))
+            titles = root / "library/iclr/2026/program-titles.jsonl"
+            titles.parent.mkdir(parents=True)
+            titles.write_text(json.dumps({"id": paper["id"], "title": "Published title", "aliases": [],
+                                         "program_url": paper_url}) + "\n")
+            links = root / "library/paper-links/iclr-2026.json"
+            links.parent.mkdir()
+            source = {"url": "https://iclr.cc/media/iclr-2026/Slides/123.pdf", "label": "ICLR 官方幻灯片"}
+            with patch.object(iclr, "ROOT", root):
+                initial_revision = iclr.snapshot(2026)["iclr"]["revision"]
+                links.write_text(json.dumps({paper["id"]: {"related_source": {
+                    **source, "title": "Submission title", "original_url": paper_url,
+                }}}))
+                data = iclr.snapshot(2026, root / "assets")
+            self.assertNotEqual(data["iclr"]["revision"], initial_revision)
+            row, = data["queries"]["papers"]["rows"]
+            self.assertEqual(row["title"], "Published title")
+            detail = json.loads((root / "assets" / f"{row['detail_chunk']}.json").read_text())[row["id"]]
+            self.assertEqual(detail["related_source"], source)
+            self.assertEqual(detail["paper_url"], paper_url)
+
     def test_dashboard_delivery_repairs_missing_and_empty_shared_scripts(self):
         with tempfile.TemporaryDirectory() as directory:
             dist = Path(directory)

@@ -18,6 +18,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 from scripts.paper_keywords import keyword_search_text, public_author_names
+from scripts.paper_links import matched_related_source, verified_links
 from scripts.sync_library import apply_program_titles
 WEB = ROOT / "web"
 def installed_builder():
@@ -57,6 +58,11 @@ def snapshot(year=2027, assets=None):
     program_titles = ROOT / f"library/iclr/{year}/program-titles.jsonl"
     if program_titles.is_file():
         revision_inputs["program_titles"] = hashlib.sha256(program_titles.read_bytes()).hexdigest()
+    paper_links = verified_links("iclr", year, ROOT / "library/paper-links")
+    related_sources = {paper_id: record["related_source"] for paper_id, record in paper_links.items()
+                       if record.get("related_source")}
+    if related_sources:
+        revision_inputs["related_sources"] = related_sources
     revision = hashlib.sha256(json.dumps(revision_inputs, sort_keys=True).encode()).hexdigest()
     keywords, authors = {}, {}
     if mirror:
@@ -113,6 +119,8 @@ def snapshot(year=2027, assets=None):
             detail["authors"] = paper_authors
             if paper.get("title_aliases"):
                 detail["title_aliases"] = paper["title_aliases"]
+            if related := matched_related_source(paper, paper_links.get(paper["id"], {})):
+                detail["related_source"] = related
             detail["reviews_json"] = json.dumps([
                 {**{k: r.get(k) for k in ["reviewer", *REVIEW_FIELDS]},
                  **({"note_id": r["review_id"]} if source_kind == "openreview" and r.get("review_id") else {})}

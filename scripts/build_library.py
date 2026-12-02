@@ -28,7 +28,7 @@ from scripts.abstract_backfill import OPENALEX_JOURNAL_ABSTRACT, is_author_prepr
 from scripts.daily_papers import refresh_daily_feed
 from scripts.external_abstracts import PUBLICATION_NOTICE_STATUSES
 from scripts.paper_keywords import keyword_search_text
-from scripts.paper_links import valid_forum, verified_links
+from scripts.paper_links import matched_related_source, valid_forum, verified_links
 from scripts.paper_topics import prepare_snapshot_ranking
 from scripts.search_index import MIN_INDEXED_PAPERS, prepare_search_index
 from scripts.snapshot_chunks import reuse_latest_chunks
@@ -213,19 +213,8 @@ def snapshot(venue, year, assets):
     arxiv_sources = arxiv_source_links(papers)
     if arxiv_sources:
         revision_inputs["arxiv_sources"] = arxiv_sources
-    related_sources = {}
-    for paper in papers:
-        link = links.get(paper["id"], {}).get("related_source")
-        if not link:
-            continue
-        current = link["original_url"] == paper["paper_url"] and link["title"] == paper["title"]
-        migrated = (link["original_url"] == paper.get("previous_paper_url")
-                    and link["title"] in (paper["title"], *paper.get("title_aliases", ())))
-        if current or migrated:
-            related_sources[paper["id"]] = {
-                "url": link["url"],
-                "label": link["label"],
-            }
+    related_sources = {paper["id"]: source for paper in papers
+                       if (source := matched_related_source(paper, links.get(paper["id"], {})))}
     if related_sources:
         revision_inputs["related_sources"] = related_sources
     keyword_sources = {paper["id"]: url for paper in papers if (url := keyword_source_url(paper))}
@@ -506,7 +495,7 @@ def build_one(venue, year, project=None, builder=None):
     digest.update(json.dumps(recognition, sort_keys=True).encode())
     inputs = [*sorted((WEB / "src/content").rglob("*")), Path(__file__), ROOT / "tools/reader/index.mjs",
               ROOT / "scripts/build_iclr_web.py", ROOT / "scripts/paper_keywords.py", ROOT / "scripts/paper_venues.py"]
-    inputs.extend(ROOT / "scripts" / name for name in ("abstract_backfill.py", "paper_topics.py", "search_index.py",
+    inputs.extend(ROOT / "scripts" / name for name in ("abstract_backfill.py", "paper_links.py", "paper_topics.py", "search_index.py",
                                                         "snapshot_abstracts.py"))
     inputs.append(ROOT / f"library/paper-links/{venue}-{year}.json")
     inputs.append(ROOT / f"iclr{year}/manifest.json" if venue == "iclr" and year in (2026, 2027) else ROOT / "library" / venue / str(year) / "manifest.json")

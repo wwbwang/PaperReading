@@ -1,0 +1,127 @@
+"""Attach official public ICLR and ICML presentation materials to local papers."""
+
+import argparse
+from collections import Counter, defaultdict
+from pathlib import Path
+import sys
+from urllib.request import build_opener
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from scripts.abstract_backfill import read_entries, title_key
+from scripts.paper_links import openreview_id, program_presentation_media, valid_forum, verified_links
+from scripts.sync_library import Cache, DATA, ROOT, apply_program_titles, write_json
+
+EDITIONS = ("iclr/2026", "icml/2025", "icml/2026")
+RESEARCH_STATUSES = {"Oral", "Spotlight", "Poster", "Poster (program only)"}
+POSTER_TYPES = {"Poster", "Oral Poster", "Spotlight Poster"}
+
+
+def schedule_event(event, year):
+    kind = event.get("event_type")
+    event_type = "oral" if kind == "Oral" else "poster"
+    return (kind in POSTER_TYPES | {"Oral"} and event.get("visible") is True
+            and event.get("virtualsite_url") == f"/virtual/{year}/{event_type}/{event['id']}")
+
+
+def match_resources(venue, year, papers, events, links):
+    site = f"https://{venue}.cc"
+    media_labels = {f"{venue.upper()} 官方幻灯片", f"{venue.upper()} 官方海报"}
+    group = f"https://openreview.net/group?id={venue.upper()}.cc/{year}/"
+    tracks = {group + "Conference"}
+    if venue == "icml":
+        tracks.add(group + "Position_Paper_Track")
+    by_forum, by_journal_url = defaultdict(list), defaultdict(list)
+    for paper in papers:
+        known = links.get(paper["id"], {})
+        if paper["status"] == "Journal Presentation" and venue == "icml":
+            for url in {paper.get("paper_url"), paper.get("program_url")} - {"", None}:
+                by_journal_url[url].append(paper)
+        if paper["status"] not in RESEARCH_STATUSES or known.get("status") == "Retracted Acceptance":
+            continue
+        forums = {openreview_id(paper.get("paper_url")), openreview_id(paper.get("pdf_url"))}
+        if paper["paper_url"] in (known.get("publisher_url"), known.get("schedule_url")):
+            forums.add(known.get("forum_id"))
+        forums = {forum for forum in forums if valid_forum(forum)}
+        if len(forums) == 1:
+            by_forum[forums.pop()].append(paper)
+
+    relevant = {event["id"]: event for event in events if schedule_event(event, year)}
+    resources = defaultdict(lambda: defaultdict(dict))
+    for event in relevant.values():
+        path, label = program_presentation_media(venue, year, event)
+        if not path:
+            continue
+        page = site + event["virtualsite_url"]
+        track = event.get("sourceurl")
+        if track in tracks:
+            forum = openreview_id(event.get("paper_url"))
+            forums = {forum} if valid_forum(forum) else set()
+            if event["event_type"] == "Oral":
+                # Some oral event pages use a synthetic ID; the linked poster uses the submission ID.
+                for related_id in event.get("related_events_ids") or ():
+                    peer = relevant.get(related_id)
+                    if peer and peer["event_type"] in POSTER_TYPES and peer.get("sourceurl") == track:
+                        if valid_forum(peer_forum := openreview_id(peer.get("paper_url"))):
+                            forums.add(peer_forum)
+            if len(forums) != 1:
+                continue
+            candidates = by_forum[forums.pop()]
+        else:
+            candidates = by_journal_url.get(page) or by_journal_url.get(event.get("paper_url"), ())
+        matches = [paper for paper in candidates
+                   if title_key(event["name"]) in map(title_key, (paper["title"], *paper.get("title_aliases", ())))]
+        if len(matches) != 1:
+            continue
+        paper, = matches
+        existing = links.get(paper["id"], {}).get("related_source")
+        if existing and existing["label"] not in media_labels:
+            continue
+        rank = (label.endswith("官方幻灯片"), event["event_type"] == "Oral")
+        url = site + path
+        resources[paper["id"]][rank][url] = {
+            "title": paper["title"], "original_url": paper["paper_url"],
+            "url": url, "label": label, "evidence_url": page,
+        }
+    matched = {paper_id: next(iter(best.values())) for paper_id, options in resources.items()
+               if len(best := options[max(options)]) == 1}
+    return {paper_id: record for paper_id, record in matched.items()
+            if record != links.get(paper_id, {}).get("related_source")}
+
+
+def sync(edition, *, refresh=False):
+    venue, year_text = edition.split("/")
+    year = int(year_text)
+    folder = DATA / edition
+    source = f"https://{venue}.cc/static/virtual/data/{venue}-{year}-orals-posters.json"
+    cache = Cache(folder / "raw", refresh=refresh, keep_versions=True, opener=build_opener())
+    schedule = cache.json(source)
+    events = schedule["results"]
+    if not events or schedule.get("next") or len(events) != schedule["count"]:
+        raise ValueError(f"Incomplete official schedule for {edition}")
+    paper_file = (ROOT / f"iclr{year}" if venue == "iclr" else folder) / "papers.jsonl"
+    papers = read_entries(paper_file)
+    if not papers:
+        raise ValueError(f"No local paper snapshot for {edition}")
+    if venue == "iclr":
+        apply_program_titles(folder, papers)
+    links = verified_links(venue, year)
+    resources = match_resources(venue, year, papers, events, links)
+    for paper_id in sorted(resources):
+        links.setdefault(paper_id, {})["related_source"] = resources[paper_id]
+    if resources:
+        write_json(DATA / "paper-links" / f"{venue}-{year}.json", links)
+    counts = Counter(record["label"] for record in resources.values())
+    print(f"{edition}: {len(resources):,} changed links from {len(events):,} schedule entries {dict(counts)}", flush=True)
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--editions", nargs="+", choices=EDITIONS, default=EDITIONS)
+    parser.add_argument("--refresh", action="store_true")
+    args = parser.parse_args()
+    for edition in args.editions:
+        sync(edition, refresh=args.refresh)
+
+
+if __name__ == "__main__":
+    main()
