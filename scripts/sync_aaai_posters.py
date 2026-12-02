@@ -3,6 +3,7 @@ import argparse
 import json
 import re
 import sys
+from bisect import bisect_right
 from collections import Counter, defaultdict
 from datetime import date
 from difflib import SequenceMatcher
@@ -41,8 +42,12 @@ def schedule_rows(document):
 
     columns = {}
     with pymupdf.open(stream=document, filetype="pdf") as pdf:
-        for page in pdf:
-            for table in page.find_tables().tables:
+        for page_number, page in enumerate(pdf, start=1):
+            tables = page.find_tables().tables
+            if not tables:
+                for title, authors in borderless_schedule_rows(page):
+                    yield page_number, title, authors
+            for table in tables:
                 rows = table.extract()
                 if not rows:
                     continue
@@ -60,7 +65,36 @@ def schedule_rows(document):
                     continue
                 for row in rows:
                     if row[title] and row[authors]:
-                        yield row[title], re.split(r"[;,]", row[authors])
+                        yield page_number, row[title], re.split(r"[;,]", row[authors])
+
+
+def borderless_schedule_rows(page):
+    """Read AAAI's Date / Board / Paper Title / Authors layout without printed edges."""
+    words = page.get_text("words")
+    if not words:
+        return
+    first_line = min(word[1] for word in words)
+    header = sorted((word for word in words if word[1] < first_line + 2), key=lambda word: word[0])
+    if [word[4] for word in header] != ["Date", "Board", "Paper", "Title", "Authors"]:
+        return
+    _, board_x, title_x, _, author_x = (word[0] for word in header)
+    boundaries = sorted(word[1] - 2 for word in words
+                        if abs(word[0] - board_x) < 1 and re.fullmatch(r"[0-9]+", word[4]))
+    cells = [([], []) for _ in boundaries]
+    for word in words:
+        if word[0] < title_x - 1:
+            continue
+        index = bisect_right(boundaries, word[1]) - 1
+        if index >= 0:
+            column = int(word[0] >= author_x - 1)
+            cells[index][column].append(word)
+
+    def cell_text(cell):
+        return " ".join(word[4] for word in sorted(cell, key=lambda word: (round(word[1]), word[0])))
+
+    for title, authors in cells:
+        if title and authors:
+            yield cell_text(title), re.split(r"[;,]", cell_text(authors))
 
 
 def name_key(name):
@@ -105,6 +139,7 @@ def close_title(schedule, published):
 
 
 def match_posters(papers, schedules, confirmed=()):
+    """Return the first verified PDF page where each local paper appears."""
     by_title = defaultdict(list)
     by_roster = defaultdict(list)
     by_doi = defaultdict(set)
@@ -125,15 +160,15 @@ def match_posters(papers, schedules, confirmed=()):
         names = frozenset(map(name_key, map(schedule_text, entry["schedule_authors"]))) - {""}
         confirmed_rows[title, names].update(by_doi.get(entry["doi"], ()))
 
-    found = set()
-    for title, authors in schedules:
+    found = {}
+    for page, title, authors in schedules:
         title = title_key(schedule_text(title))
         authors = list(map(schedule_text, authors))
         names = frozenset(map(name_key, authors)) - {""}
         verified = confirmed_rows.get((title, names))
         if verified:
             if len(verified) == 1:
-                found.update(verified)
+                found.setdefault(next(iter(verified)), page)
             continue
         same_title = by_title.get(title, ())
         candidates = [key for key, _, published in same_title
@@ -148,7 +183,7 @@ def match_posters(papers, schedules, confirmed=()):
                 if any(close_title(title, published) for published in titles):
                     candidates = [key]
         if len(candidates) == 1:
-            found.add(candidates[0])
+            found.setdefault(candidates[0], page)
     return found
 
 
@@ -165,32 +200,41 @@ def sync(year, refresh):
                 if entry["year"] == year:
                     confirmed[entry["schedule"]].append(entry)
     program, schedules = SOURCES[year]
+    sources = {url for _, url in schedules}
     # These rows have been checked against their exact PDF pages. Some have
     # corrected titles or names that cannot be matched to the printed cells.
-    program_ids = {paper["id"] for paper in papers if paper["status"] == "Poster (program only)"
-                   and paper.get("source") == "AAAI 官方海报日程"}
-    ids = set(program_ids)
+    evidence = {}
+    for paper in papers:
+        if paper["status"] != "Poster (program only)" or paper.get("source") != "AAAI 官方海报日程":
+            continue
+        url, _, fragment = paper["paper_url"].partition("#")
+        if url not in sources or not re.fullmatch(r"page=[1-9][0-9]*", fragment):
+            raise ValueError(f"Unverified schedule URL for AAAI {year} paper {paper['id']}")
+        evidence[paper["id"]] = paper["paper_url"]
+    program_only = len(evidence)
     for label, url in schedules:
         rows = list(schedule_rows(cache.get(url)))
         if not rows:
             raise ValueError(f"No poster schedule rows found in {label}: {url}")
         matched = match_posters(papers, rows, confirmed[label])
-        ids.update(matched)
+        for paper_id, page in matched.items():
+            evidence.setdefault(paper_id, f"{url}#page={page}")
         print(f"{year} {label}: {len(matched):,} distinct local records from {len(rows):,} rows", flush=True)
 
     path = DATA / "presentations" / "ml.json"
     audit = json.loads(path.read_text())
     edition = audit[f"aaai/{year}"]
-    edition.setdefault("groupIds", {})["Poster"] = sorted(ids)
+    edition.setdefault("groupIds", {})["Poster"] = sorted(evidence)
+    edition.setdefault("groupEvidence", {})["Poster"] = dict(sorted(evidence.items()))
     edition["groupSources"]["Poster"] = program
-    edition.setdefault("officialCounts", {})["Poster"] = len(ids)
-    edition["scheduleNote"] = f"Poster 筛选收录与官方海报日程核对的 {len(ids):,} 条本地记录。"
-    if program_ids:
-        edition["scheduleNote"] += f"其中 {len(program_ids):,} 条仅见于日程，正式出版待核实。"
+    edition.setdefault("officialCounts", {})["Poster"] = len(evidence)
+    edition["scheduleNote"] = f"Poster 筛选收录与官方海报日程核对的 {len(evidence):,} 条本地记录。标签直达 PDF 对应页。"
+    if program_only:
+        edition["scheduleNote"] += f"其中 {program_only:,} 条仅见于日程，正式出版待核实。"
     edition["sources"] = list(dict.fromkeys([*edition["sources"], program, *(url for _, url in schedules)]))
     edition["verified_at"] = date.today().isoformat()
     write_json(path, audit)
-    print(f"{year}: verified {len(ids):,} Poster records", flush=True)
+    print(f"{year}: verified {len(evidence):,} Poster records with PDF page links", flush=True)
 
 
 if __name__ == "__main__":

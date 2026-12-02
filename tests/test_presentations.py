@@ -72,8 +72,26 @@ class PresentationTests(unittest.TestCase):
         document = MagicMock()
         document.__enter__.return_value = [page_one, page_two]
         with patch.dict("sys.modules", {"pymupdf": SimpleNamespace(open=MagicMock(return_value=document))}):
-            rows = [(title, [name.strip() for name in authors]) for title, authors in schedule_rows(b"PDF")]
-        self.assertEqual(rows, [("First paper", ["Alice A", "Bob B"]), ("Continued paper", ["Carol C"])])
+            rows = [(page, title, [name.strip() for name in authors])
+                    for page, title, authors in schedule_rows(b"PDF")]
+        self.assertEqual(rows, [(1, "First paper", ["Alice A", "Bob B"]), (2, "Continued paper", ["Carol C"])])
+
+    def test_aaai_borderless_pdf_keeps_wrapped_title_and_authors_with_their_board(self):
+        rendered_words = [
+            (39, 38, "Date"), (83, 38, "Board"), (128, 38, "Paper"), (154, 38, "Title"), (350, 38, "Authors"),
+            (83, 55, "660"), (128, 54, "First"), (153, 54, "paper:"), (128, 64, "continued"),
+            (350, 55, "Alice"), (375, 55, "A;"), (350, 64, "Bo"), (364, 64, "B"),
+            (83, 80, "661"), (128, 79, "Second"), (159, 79, "paper"), (350, 80, "Carol"), (380, 80, "C"),
+        ]
+        page = MagicMock()
+        page.find_tables.return_value.tables = []
+        page.get_text.return_value = [(x, y, x + 8, y + 9, word) for x, y, word in reversed(rendered_words)]
+        document = MagicMock()
+        document.__enter__.return_value = [page]
+        with patch.dict("sys.modules", {"pymupdf": SimpleNamespace(open=MagicMock(return_value=document))}):
+            rows = [(n, title, list(map(str.strip, authors))) for n, title, authors in schedule_rows(b"PDF")]
+        self.assertEqual(rows, [(1, "First paper: continued", ["Alice A", "Bo B"]),
+                                (1, "Second paper", ["Carol C"])])
 
     def test_aaai_poster_matches_title_and_published_authors(self):
         papers = [
@@ -82,9 +100,10 @@ class PresentationTests(unittest.TestCase):
             {"id": "other", "title": "Schedule Title", "authors": ["José Díaz", "Lee Wang"]},
             {"id": "missing", "title": "No promotion", "authors": ["Yan Li"]},
         ]
-        self.assertEqual(match_posters(papers, [("Schedule\nTitle", ["Jose Diaz", "YanLi"])]), {"verified"})
-        self.assertFalse(match_posters(papers, [("Schedule Title", ["Jose Diaz"]), ("Novel title", ["Yan Li"])]))
-        self.assertFalse(match_posters(papers, [("Schedule Title", ["Jose Diaz", "YanLi", "Lee Wang"])]))
+        rows = [(4, "Schedule\nTitle", ["Jose Diaz", "YanLi"]), (5, "Schedule Title", ["Jose Diaz", "YanLi"])]
+        self.assertEqual(match_posters(papers, rows), {"verified": 4})
+        self.assertFalse(match_posters(papers, [(4, "Schedule Title", ["Jose Diaz"]), (4, "Novel title", ["Yan Li"])]))
+        self.assertFalse(match_posters(papers, [(4, "Schedule Title", ["Jose Diaz", "YanLi", "Lee Wang"])]))
 
     def test_aaai_poster_repairs_pdf_text_and_checks_revised_titles(self):
         papers = [
@@ -92,22 +111,22 @@ class PresentationTests(unittest.TestCase):
             {"id": "revision", "title": "Scene Reconstruction with Multi-View Features",
              "authors": ["Robin Kent", "Ren Lei"]},
         ]
-        self.assertEqual(match_posters(papers, [("Bird‚Äôs Eye View", ["Li Jia", "Ana Ruiz"])]), {"encoding"})
-        revised = [("Scene Reconstruction with Multi-View Features: A Benchmark", ["Robin Kent", "Ren Lei"])]
-        self.assertEqual(match_posters(papers, revised), {"revision"})
-        self.assertFalse(match_posters(papers, [(revised[0][0], ["Robin Kent"])]))
+        self.assertEqual(match_posters(papers, [(5, "Bird‚Äôs Eye View", ["Li Jia", "Ana Ruiz"])]), {"encoding": 5})
+        revised = [(15, "Scene Reconstruction with Multi-View Features: A Benchmark", ["Robin Kent", "Ren Lei"])]
+        self.assertEqual(match_posters(papers, revised), {"revision": 15})
+        self.assertFalse(match_posters(papers, [(15, revised[0][1], ["Robin Kent"])]))
         other_paper = {"id": "other", "title": "Object Matching", "authors": papers[1]["authors"]}
         self.assertFalse(match_posters([*papers, other_paper], revised))
 
     def test_aaai_confirmed_poster_requires_the_original_schedule_row_and_unique_doi(self):
         papers = [{"id": "p1", "doi": "10.1609/aaai.123", "title": "Final title", "authors": ["Ana Ruiz"]}]
         entries = [{"doi": papers[0]["doi"], "schedule_title": "Early title", "schedule_authors": ["Ana Ruiz"]}]
-        schedules = [("Early\ntitle", ["Ana Ruiz"])]
-        self.assertEqual(match_posters(papers, schedules, entries), {"p1"})
-        self.assertFalse(match_posters(papers, [("Early title", ["Ana Lin"])], entries))
+        schedules = [(12, "Early\ntitle", ["Ana Ruiz"])]
+        self.assertEqual(match_posters(papers, schedules, entries), {"p1": 12})
+        self.assertFalse(match_posters(papers, [(12, "Early title", ["Ana Lin"])], entries))
         self.assertFalse(match_posters([*papers, {**papers[0], "id": "p2"}], schedules, entries))
         other = {**papers[0], "id": "p2", "doi": "10.1609/aaai.456", "title": "Early title"}
-        self.assertEqual(match_posters([*papers, other], schedules, entries), {"p1"})
+        self.assertEqual(match_posters([*papers, other], schedules, entries), {"p1": 12})
 
     def test_verified_publication_authors_enable_preprint_on_first_sync(self):
         with tempfile.TemporaryDirectory() as tmp, patch("scripts.sync_library.DATA", Path(tmp)):
