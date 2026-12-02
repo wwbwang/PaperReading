@@ -316,7 +316,7 @@ def snapshot(venue, year, assets):
     if author_preprints:
         coverage += f" 上述摘要中有 {author_preprints:,} 篇源自作者预印本。"
     if manifest.get("preprint_abstract_count"):
-        coverage += f" 另有 {manifest['preprint_abstract_count']:,} 篇提供作者预印本摘要。"
+        coverage += f" 另有 {manifest['preprint_abstract_count']:,} 篇提供作者稿摘要。"
     if manifest.get("external_abstract_count"):
         coverage += f" 另有 {manifest['external_abstract_count']:,} 篇仅提供外部摘要入口。"
     missing_abstracts = sum(not (paper["abstract"] or paper.get("preprint_abstract") or paper.get("external_abstract"))

@@ -11,6 +11,7 @@ READING_HOSTS = {
     "hdl.handle.net", "ir.pku.edu.cn", "scholars.cityu.edu.hk", "scixplorer.org",
 }
 ARTICLE_PATHS = {
+    "aclanthology.org": re.compile(r"/20[0-9]{2}\.[a-z0-9-]+\.[1-9][0-9]*/?"),
     "alphaminers.ai": re.compile(r"/wp-content/uploads/[0-9]{4}/[0-9]{2}/[A-Za-z0-9_-]+\.pdf"),
     "arxiv.org": re.compile(r"/abs/[0-9]{4}\.[0-9]{4,5}v[1-9][0-9]*"),
     "durham-repository.worktribe.com": re.compile(r"/output/[0-9]+(?:/[a-z0-9-]+)?/?"),
@@ -86,6 +87,9 @@ def valid_reading_url(url):
     if parts.netloc == "xzhang9308.github.io":
         return (parts.path == "/publications/" and not parts.query
                 and re.fullmatch(r"[a-z]+[0-9]{4}[a-z0-9]+", parts.fragment) is not None)
+    if parts.netloc == "sites.google.com":
+        return (parts.path == "/nitech.jp/tamaki-lab/%E7%99%BA%E8%A1%A8%E8%AB%96%E6%96%87" and not parts.query
+                and re.fullmatch(r":~:text=[A-Za-z0-9%_-]+", parts.fragment) is not None)
     if parts.netloc == "cetinkayakoc.net":
         return (not parts.query and re.fullmatch(r"/docs/j[0-9]+\.pdf", parts.path) is not None
                 and re.fullmatch(r"page=[1-9][0-9]*", parts.fragment) is not None)

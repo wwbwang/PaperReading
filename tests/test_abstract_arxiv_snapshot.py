@@ -211,21 +211,22 @@ class ArxivSnapshotTests(unittest.TestCase):
                     apply_author_preprints(*edition, [p], directory)
                     self.assertEqual(p['preprint_url'], verified['preprint_url'])
 
-    def test_verified_openreview_manuscript_keeps_formal_author_list(self):
+    def test_verified_author_manuscripts_keep_formal_author_list(self):
         p = paper()
-        url = 'https://openreview.net/forum?id=Abcdef1234'
-        entry = {'id': p['id'], 'title': p['title'], 'preprint_url': url,
-                 'preprint_abstract': 'Earlier submission abstract', 'preprint_source': 'OpenReview 作者稿'}
+        entry = {'id': p['id'], 'title': p['title'],
+                 'preprint_abstract': 'Earlier submission abstract', 'preprint_source': '作者稿'}
         with tempfile.TemporaryDirectory() as temp:
             directory = Path(temp)
             path = directory / 'accv-2026.jsonl'
-            path.write_text(json.dumps(entry) + '\n')
-            self.assertEqual(apply_author_preprints('accv', 2026, [p], directory), 1)
-            self.assertEqual(p['authors'], ['Jane Lee', 'Jim Chao'])
-            self.assertEqual(p['preprint_url'], url)
-            path.write_text(json.dumps(dict(entry, preprint_url=url + '&redirect=other')) + '\n')
-            self.assertEqual(apply_author_preprints('accv', 2026, [p], directory), 1)
-            self.assertNotIn('preprint_url', p)
+            for url in ('https://openreview.net/forum?id=Abcdef1234', 'https://zenodo.org/records/20679827'):
+                with self.subTest(url=url):
+                    path.write_text(json.dumps(dict(entry, preprint_url=url)) + '\n')
+                    self.assertEqual(apply_author_preprints('accv', 2026, [p], directory), 1)
+                    self.assertEqual(p['authors'], ['Jane Lee', 'Jim Chao'])
+                    self.assertEqual(p['preprint_url'], url)
+                    path.write_text(json.dumps(dict(entry, preprint_url=url + '#other')) + '\n')
+                    self.assertEqual(apply_author_preprints('accv', 2026, [p], directory), 1)
+                    self.assertNotIn('preprint_url', p)
 
     def test_cornell_zip_and_legacy_collector_share_one_matcher(self):
         with tempfile.TemporaryDirectory() as temp:

@@ -100,11 +100,16 @@ class ExternalAbstractTests(unittest.TestCase):
     def test_conference_abstract_links_land_on_an_individual_item(self):
         for path in ("https://strathprints.strath.ac.uk/97419/",
                      "https://irislab.cau.ac.kr/2026/06/27/workshop-icipw26.html",
-                     "https://xzhang9308.github.io/publications/#zhu2026prunewithconfidence"):
+                     "https://xzhang9308.github.io/publications/#zhu2026prunewithconfidence",
+                     "https://aclanthology.org/2025.findings-acl.1191/",
+                     "https://sites.google.com/nitech.jp/tamaki-lab/%E7%99%BA%E8%A1%A8%E8%AB%96%E6%96%87"
+                     "#:~:text=Frame%20Selection%20for%20Long%2DVideo%20QA%20Data"):
             self.assertTrue(valid_reading_url(path))
             self.assertFalse(valid_reading_url(path.replace("https://", "https://example.org@")))
         self.assertFalse(valid_reading_url("https://xzhang9308.github.io/publications/"))
         self.assertFalse(valid_reading_url("https://strathprints.strath.ac.uk/"))
+        self.assertFalse(valid_reading_url("https://aclanthology.org/volumes/2025.findings-acl/"))
+        self.assertFalse(valid_reading_url("https://sites.google.com/nitech.jp/tamaki-lab/"))
 
     def test_publisher_and_institution_links_point_to_specific_articles(self):
         for url in (

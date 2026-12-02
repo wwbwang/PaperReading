@@ -75,7 +75,8 @@ export function DetailBody({ paper, metadata, detail }) {
       {detail.program_url && <a href={detail.program_url} target="_blank" rel="noopener noreferrer">官方日程 ↗</a>}
       {detail.challenge_report_url && <a href={detail.challenge_report_url} target="_blank" rel="noopener noreferrer">官方挑战报告 ↗</a>}
       {detail.arxiv_url && <a href={detail.arxiv_url} target="_blank" rel="noopener noreferrer">arXiv ↗</a>}
-      {relatedSource && <a href={relatedSource.url} target="_blank" rel="noopener noreferrer">{relatedSource.label} ↗</a>}
+      {relatedSource && relatedSource.url !== detail.external_abstract?.url && relatedSource.url !== detail.preprint_url
+        && <a href={relatedSource.url} target="_blank" rel="noopener noreferrer">{relatedSource.label} ↗</a>}
       <span className="iclr-muted">{paper.id}</span>
     </div>
     {detail.program_type && <p className="iclr-paper-authors"><strong>收录类别</strong> <span>{detail.program_type}</span></p>}
@@ -83,7 +84,7 @@ export function DetailBody({ paper, metadata, detail }) {
     {detail.keywords_url && <p className="iclr-paper-authors">
       <a className="iclr-abstract-source" href={detail.keywords_url} target="_blank" rel="noopener noreferrer">关键词来源 ↗</a>
     </p>}
-    <h3>{paper.preprint_preview || (detail.preprint_abstract && !detail.abstract) ? "作者预印本摘要" : "摘要"}</h3>
+    <h3>{paper.preprint_preview || (detail.preprint_abstract && !detail.abstract) ? "作者稿摘要" : "摘要"}</h3>
     {!detail.abstract && !detail.preprint_abstract && detail.external_abstract
       ? <ExternalAbstractLink link={detail.external_abstract} />
       : <PaperAbstract text={detail.abstract || detail.preprint_abstract} fallback={missingAbstractNotice(metadata, paper)} />}

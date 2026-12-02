@@ -558,7 +558,7 @@ export function DashboardContent() {
                     {isRead ? "✓ 已阅读" : "标为已读"}
                   </button>
                 </div>
-                {!isOpen && paper.preprint_preview && abstracts[paper.id] && <small className="iclr-muted">作者预印本摘要</small>}
+                {!isOpen && paper.preprint_preview && abstracts[paper.id] && <small className="iclr-muted">作者稿摘要</small>}
                 {!isOpen && (paper.external_abstract
                   ? <ExternalAbstractLink link={paper.external_abstract} />
                   : abstracts[paper.id] !== undefined && <PaperAbstract text={abstracts[paper.id]} className="iclr-abstract-inline" fallback={missingAbstractNotice(metadata, paper)} />)}
