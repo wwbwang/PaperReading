@@ -5871,7 +5871,7 @@
   },
   "aaai/2026": {
     "source": "https://aaai.org/conference/aaai/aaai-26/main-technical-track/",
-    "note": "已核实主赛道 1,058 篇、Emerging Trends in AI 10 篇、AI for Social Impact 52 篇、AI Alignment 50 篇口头报告。另有 Senior Member 19 篇、New Faculty Highlights 29 篇收录论文属于专题口头报告。Oral 的 1,213 个标签链接至对应日程或专题来源。另有 5 篇 Senior Member 报告待核实逐篇来源。",
+    "note": "已核实主赛道 1,058 篇、Emerging Trends in AI 10 篇、AI for Social Impact 52 篇、AI Alignment 50 篇口头报告。另有 Senior Member 19 篇、New Faculty Highlights 29 篇收录论文属于专题口头报告。Oral 的 1,218 个标签均有来源。其中 5 篇由 AAAI 的 Senior Member 报告规则与正式论文集专题目录共同核实，具体现场场次待核实。",
     "groups": {
       "Oral": [
         "10 Open Challenges Steering the Future of Vision-Language-Action Models",
@@ -7137,7 +7137,8 @@
       "https://underline.io/lecture/138761-scaling-up-ai-alignment",
       "https://underline.io/lecture/138896-towards-human-centered-proactive-conversational-ai",
       "https://www.cse.msu.edu/~kordjams/papers/Parisa__AAAI_Senior_Member_Track.pdf",
-      "https://aaai.org/about-aaai/aaai-awards/aaai-conference-paper-awards-and-recognition/"
+      "https://aaai.org/about-aaai/aaai-awards/aaai-conference-paper-awards-and-recognition/",
+      "https://aaai.org/conference/aaai/aaai-26/senior-member-call/"
     ],
     "verified_at": "2026-12-02",
     "groupIds": {
@@ -17240,6 +17241,7 @@
         "a92bc51a270869cc923a2f0f": "https://aaai.org/wp-content/uploads/2026/01/Main-track-oral-talks.pdf#page=2",
         "a939c45bd91a98c6b2bf3643": "https://aaai.org/wp-content/uploads/2026/01/Main-track-oral-talks.pdf#page=2",
         "a97dd858be17b9842a0aba37": "https://underline.io/lecture/138753-on-trustworthy-explainable-and-verifiable-high-level-autonomy-via-hierarchical-planning",
+        "a98461aad167f235eab0cc19": "https://www.proceedings.com/content/084/084896webtoc.pdf#page=9",
         "aa026f82b9d50714fc3fd02f": "https://aaai.org/wp-content/uploads/2026/01/Main-track-oral-talks.pdf#page=9",
         "aa0ebd13845e28235abc02a0": "https://aaai.org/wp-content/uploads/2026/01/Main-track-oral-talks.pdf#page=8",
         "aa295329f36fe3add1d961ba": "https://aaai.org/wp-content/uploads/2026/01/Main-track-oral-talks.pdf#page=34",
@@ -17262,6 +17264,7 @@
         "ae519b158857ddbe9ba7735a": "https://aaai.org/wp-content/uploads/2026/01/Main-track-oral-talks.pdf#page=29",
         "af80a4d1fbd3a0e81d1b8962": "https://aaai.org/wp-content/uploads/2026/01/Main-track-oral-talks.pdf#page=29",
         "af901eb7e8669ad52a4bf510": "https://aaai.org/wp-content/uploads/2026/01/Main-track-oral-talks.pdf#page=4",
+        "aff5d9293ec9d632b5f912bf": "https://www.proceedings.com/content/084/084896webtoc.pdf#page=8",
         "b041990eb8272f624c8217d8": "https://aaai.org/wp-content/uploads/2026/01/Main-track-oral-talks.pdf#page=8",
         "b042fcc046029e4eff66643d": "https://aaai.org/wp-content/uploads/2026/01/Main-track-oral-talks.pdf#page=14",
         "b0696630831f08dcdc174617": "https://www.proceedings.com/content/084/084897webtoc.pdf#page=3",
@@ -17297,6 +17300,7 @@
         "b5df4d66e1f8e6e823b3e9e6": "https://aaai.org/wp-content/uploads/2026/01/Main-track-oral-talks.pdf#page=13",
         "b5e75ddfcf7894708fe9a8a3": "https://aaai.org/wp-content/uploads/2026/01/Main-track-oral-talks.pdf#page=17",
         "b606ffd17e463617bb034cd6": "https://aaai.org/wp-content/uploads/2026/01/Main-track-oral-talks.pdf#page=23",
+        "b61bb0bd8b0ca53647323300": "https://www.proceedings.com/content/084/084896webtoc.pdf#page=8",
         "b62ade387265267b484fabee": "https://aaai.org/wp-content/uploads/2025/12/AIA-track-oral-talks-1.pdf#page=2",
         "b63f7025617fc1f620a82f25": "https://aaai.org/wp-content/uploads/2026/01/Main-track-oral-talks.pdf#page=7",
         "b6661cf1235f25b833ef96d6": "https://aaai.org/wp-content/uploads/2026/01/Main-track-oral-talks.pdf#page=25",
@@ -17322,6 +17326,7 @@
         "b96b90b607936dcc16314762": "https://underline.io/lecture/138747-voting-in-divisible-settings-a-survey",
         "b96fba99a066258e397dcf11": "https://aaai.org/wp-content/uploads/2026/01/Main-track-oral-talks.pdf#page=21",
         "b9a12330ae71029dce10aee6": "https://aaai.org/wp-content/uploads/2026/01/Main-track-oral-talks.pdf#page=31",
+        "b9aef3e49bd2f46a6ac7f024": "https://www.proceedings.com/content/084/084896webtoc.pdf#page=8",
         "ba53782355042284e9e7e2a8": "https://aaai.org/wp-content/uploads/2026/01/Main-track-oral-talks.pdf#page=23",
         "ba6f10eab160bd4de8fb4d7b": "https://aaai.org/wp-content/uploads/2026/01/Main-track-oral-talks.pdf#page=33",
         "baa942e28d7fa820305f2a66": "https://aaai.org/wp-content/uploads/2026/01/Main-track-oral-talks.pdf#page=32",
@@ -17656,6 +17661,7 @@
         "fd30454fa0231a2645f183a3": "https://aaai.org/wp-content/uploads/2026/01/Main-track-oral-talks.pdf#page=10",
         "fd534a0e09ca36a3a1ce897e": "https://aaai.org/wp-content/uploads/2026/01/Main-track-oral-talks.pdf#page=30",
         "fd7b7122d8f72619a6baf088": "https://aaai.org/wp-content/uploads/2026/01/Main-track-oral-talks.pdf#page=33",
+        "fdaca28165d6ec08419921a8": "https://www.proceedings.com/content/084/084896webtoc.pdf#page=8",
         "fdc43064e1aa1cf4eb38634a": "https://aaai.org/wp-content/uploads/2026/01/Main-track-oral-talks.pdf#page=20",
         "fdd285cbeb39a2494a09f913": "https://aaai.org/wp-content/uploads/2026/01/Main-track-oral-talks.pdf#page=7",
         "fded94cd248379f139c8bc40": "https://aaai.org/wp-content/uploads/2026/01/Main-track-oral-talks.pdf#page=32",
@@ -80453,7 +80459,7 @@
       "44Ctpt6ZWD": "https://neurips.cc/virtual/2026/loc/sydney/poster/155642",
       "MHeZHmPRnt": "https://neurips.cc/virtual/2026/loc/paris/poster/153300"
     },
-    "note": "Journal Presentation 筛选覆盖官方邀请名单的 88 篇论文，含 1 篇场次待核实，MLRC 复现赛道单列。邀请公告将 DINOv3 列在 JMLR 分组，详情的发表期刊按论文出版版本标为 TMLR。另有 2 条 Creative AI 海报已按官方单篇日程核对。",
+    "note": "Journal Presentation 筛选覆盖官方邀请名单的 88 篇论文，含 1 篇场次待核实，MLRC 复现赛道单列。邀请公告将 DINOv3 列在 JMLR 分组，详情的发表期刊按论文出版版本标为 TMLR。Creative AI 的 24 条记录提供逐篇来源，其中 2 条来自官方海报日程，21 条来自 Lacuna 公开索引，1 条来自作者项目。",
     "groupSources": {
       "Creative AI Track": "https://lacuna.tiptreesystems.com/venue/neurips-creative-ai-track-2026/2026",
       "Journal Presentation": "https://blog.neurips.cc/2026/10/15/announcing-the-neurips-2026-journal-track/",
@@ -100040,6 +100046,32 @@
         "journal-156798": "https://neurips.cc/virtual/2026/poster/156798",
         "journal-156799": "https://neurips.cc/virtual/2026/poster/156799",
         "journal-z7gczmhmmo": "https://blog.neurips.cc/2026/10/15/announcing-the-neurips-2026-journal-track/#:~:text=64%29%20VLMGuard%3A%20Bootstrapping%20Malicious%20Prompt%20Detectors%20from%20Unlabeled%20Vision%2DLanguage%20Prompts%20in%20the%20Wild"
+      },
+      "Creative AI Track": {
+        "9QPGiyCW7j": "https://lacuna.tiptreesystems.com/work/whispers-an-interactive-ai-thriller-series",
+        "B8Ce4MQwNb": "https://github.com/tsuzzy/In_a_Grove#citation",
+        "BJBLK1QAnN": "https://lacuna.tiptreesystems.com/work/what-can-ai-offer-as-a-design-probe",
+        "BcQST1O4Cz": "https://lacuna.tiptreesystems.com/work/playing-the-plot-optimizing-narrative-structure",
+        "GYefyKhsBx": "https://lacuna.tiptreesystems.com/work/effort",
+        "ILzA5aLDOT": "https://lacuna.tiptreesystems.com/work/corigami-an-ai-pipeline-for-co-designing-flat",
+        "JHhAa53Xth": "https://lacuna.tiptreesystems.com/work/shaping-ais-beliefs-before-it-generates-human-sense",
+        "KKLTKVVHkM": "https://neurips.cc/virtual/2026/loc/sydney/160685",
+        "M4wANp80Xm": "https://lacuna.tiptreesystems.com/work/incentives-shape-how-humans-co-create-with-generative",
+        "O9ZOnF0ABH": "https://lacuna.tiptreesystems.com/work/magic-quill-a-real-time-score-engraving-system",
+        "RghQTBZmdb": "https://lacuna.tiptreesystems.com/work/symbiotic-traces-an-ecological-record-of-language-model",
+        "T73GfYIaOF": "https://lacuna.tiptreesystems.com/work/exploring-textual-guidance-for-video-to-music-generation",
+        "UHbGK6aRSk": "https://lacuna.tiptreesystems.com/work/paintcopilot-modeling-painting-as-autonomous-artistic",
+        "aQ9QCMx2Na": "https://lacuna.tiptreesystems.com/work/getting-motif-ated-controllable-ai-compositions",
+        "gUabfXv8Me": "https://lacuna.tiptreesystems.com/work/the-sound-of-reasoning",
+        "grYGtRGLcn": "https://lacuna.tiptreesystems.com/work/cadence-music-responsive-stage-lighting-in-concert-video",
+        "iAb96aSsAn": "https://lacuna.tiptreesystems.com/work/how-to-get-an-audience-to-laugh",
+        "jbSGA8gYAf": "https://lacuna.tiptreesystems.com/work/smell-with-genji-rediscovering-sensory-experience",
+        "muNXLfniih": "https://lacuna.tiptreesystems.com/work/don-qui-copilot-an-experiment-in-the-surrender",
+        "ntBpndB87X": "https://lacuna.tiptreesystems.com/work/everyones-a-director-a-trip-to-the-moon",
+        "rQ2KZrjFXs": "https://neurips.cc/virtual/2026/loc/sydney/160631",
+        "ry7zWPXlGB": "https://lacuna.tiptreesystems.com/work/rope-flow-music-an-embodied-instrument-that-sonifies",
+        "tiRemj4H0R": "https://lacuna.tiptreesystems.com/work/in-the-mix-ai-support-for-live-dj",
+        "xYIJySuMt6": "https://lacuna.tiptreesystems.com/work/activation-steering-the-nan-shan-in-typhoon"
       }
     }
   },
