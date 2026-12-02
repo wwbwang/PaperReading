@@ -8,11 +8,36 @@ from unittest.mock import MagicMock, patch
 from scripts.abstract_preprints import roster_signature
 from scripts.build_library import apply_presentations
 from scripts.sync_aaai_posters import match_posters, schedule_rows
+from scripts.sync_icassp_2026_presentations import PAPER_PAGE, match_presentation_links
 from scripts.sync_iclr_2026_posters import MAIN_TRACK, match_official_schedule
 from scripts.sync_library import base, sync_one
 
 
 class PresentationTests(unittest.TestCase):
+    def test_icassp_schedule_links_use_the_canonical_poster_slot(self):
+        poster = {"id": "poster", "title": "Published title", "status": "Published",
+                  "doi": "10.1109/icassp55912.2026.10000000"}
+        journal = {"id": "journal", "title": "Journal title", "status": "Journal Presentation",
+                   "program_url": PAPER_PAGE + "30&bare=1"}
+        memberships = {"Poster": {"poster"}, "Oral": {"journal"}, "Journal Presentation": {"journal"}}
+
+        def listing(paper, label, number, **fields):
+            return {"matched_paper_id": paper["id"], "session_type": label, "title": paper["title"],
+                    "number": number, "source_url": PAPER_PAGE + number + "&bare=1", **fields}
+
+        canonical = listing(poster, "Poster", "20")
+        duplicate = listing(poster, "Poster", "21", canonical_doi=poster["doi"], doi="10.1109/other.1")
+        oral = listing(journal, "Oral", "30")
+        evidence = match_presentation_links([poster, journal], [duplicate, oral, canonical], memberships)
+        self.assertEqual(evidence, {"Poster": {"poster": PAPER_PAGE + "20"},
+                                   "Oral": {"journal": PAPER_PAGE + "30"},
+                                   "Journal Presentation": {"journal": PAPER_PAGE + "30"}})
+        with self.assertRaisesRegex(ValueError, "Unexpected ICASSP presentation"):
+            match_presentation_links([poster, journal], [dict(canonical, source_url=PAPER_PAGE + "21"), oral],
+                                     memberships)
+        with self.assertRaisesRegex(ValueError, "Incomplete ICASSP 2026 Poster"):
+            match_presentation_links([poster, journal], [duplicate, oral], memberships)
+
     def test_iclr_official_schedule_joins_oral_via_poster_even_without_a_board(self):
         papers = {"abcdefghij": {"status": "Oral"}, "lmnopqrst": {"status": "Poster"}}
 
