@@ -10,6 +10,64 @@ import unicodedata
 from urllib.parse import urljoin
 
 
+ICIP_2026_PROGRAM = 'https://2026.ieeeicip.org/ieee-icip-2026-daily-program/'
+
+
+def icip_2026_program_entries(markup):
+    """Read abstracts, official paper numbers, and author rosters from the daily program."""
+    from bs4 import BeautifulSoup
+
+    schedule = BeautifulSoup(markup, 'html.parser')
+    for item in schedule.select('li[id^="paper-"]'):
+        number = re.fullmatch(r'paper-(\d+)', item['id'])
+        title = item.select_one('.line b')
+        abstract = item.select_one('details.abstract')
+        if not (number and title and abstract):
+            continue
+        for reference in title.select('a[href^="#paper-"]'):
+            reference.decompose()
+        if heading := abstract.find('summary'):
+            heading.decompose()
+        text = abstract.get_text(' ', strip=True)
+        if len(text.split()) < 25 or text.endswith(('…', '...')):
+            continue
+        source = item.select_one('.authors')
+        roster = re.sub(r'\s*\((?:[^()]|\([^()]*\))*\)', '', source.get_text(' ', strip=True)) if source else ''
+        authors = [name.strip() for name in roster.split(',')] if roster.strip() and not re.search(r'[()]', roster) else []
+        link = item.select_one('a.xplore-link[href]')
+        article = re.fullmatch(r'https://ieeexplore\.ieee\.org/document/(\d+)/?', link['href']) if link else None
+        session = item.find_parent('details', class_='session')
+        header = session.select_one('summary .main strong') if session else None
+        workshop = (header.get_text(' ', strip=True).removeprefix('Satellite Workshop 🛰️').strip()
+                    if header and 'violet' in session.get('class', ()) else '')
+        yield {'title': title.get_text(' ', strip=True), 'abstract': text, 'authors': authors,
+               'number': number[1], 'url': f'{ICIP_2026_PROGRAM}#paper-{number[1]}',
+               'doi': '10.1109/icip61757.2026.' + article[1] if article else '',
+               'workshop': workshop}
+
+
+def collect_icip_2026_abstracts(rows, markup, put, title_key):
+    if __package__:
+        from .abstract_preprints import public_roster
+    else:
+        from abstract_preprints import public_roster
+
+    by_doi = {row['doi'].lower(): row for row in rows if row.get('doi')}
+    by_workshop_identity = defaultdict(list)
+    for row in rows:
+        if row.get('status') == 'Satellite Workshop (program only)' and (roster := public_roster(row.get('authors'))):
+            by_workshop_identity[title_key(row['title']), roster].append(row)
+    for item in icip_2026_program_entries(markup):
+        key = title_key(item['title'])
+        published = by_doi.get(item['doi'])
+        if published and title_key(published['title']) == key:
+            put(published, item['abstract'], 'ICIP 官方日程', item['url'])
+        elif not item['doi'] and item['workshop'] and (roster := public_roster(item['authors'])):
+            candidates = by_workshop_identity.get((key, roster), ())
+            if len(candidates) == 1:
+                put(candidates[0], item['abstract'], 'ICIP 官方日程', item['url'])
+
+
 def plain(markup):
     return unescape(re.sub(r'<[^>]+>', '', markup)).strip()
 
@@ -156,25 +214,7 @@ def collect_programs(targets, fetch, put, title_key):
     jobs = []
     icip = targets.get(('icip', 2026), [])
     if icip:
-        from bs4 import BeautifulSoup
-        url = 'https://2026.ieeeicip.org/ieee-icip-2026-daily-program/'
-        papers = {row['doi'].lower(): row for row in icip if row.get('doi')}
-        schedule = BeautifulSoup(fetch(url), 'html.parser')
-        for item in schedule.select('li[id^="paper-"]'):
-            title = item.select_one('.line b')
-            link = item.select_one('a.xplore-link[href]')
-            abstract = item.select_one('details.abstract')
-            if not (title and link and abstract and re.fullmatch(r'paper-\d+', item['id'])):
-                continue
-            article = re.fullmatch(r'https://ieeexplore\.ieee\.org/document/(\d+)/?', link['href'])
-            row = papers.get('10.1109/icip61757.2026.' + article[1]) if article else None
-            if row and title_key(row['title']) == title_key(title.get_text(' ', strip=True)):
-                heading = abstract.find('summary')
-                if heading:
-                    heading.decompose()
-                text = abstract.get_text(' ', strip=True)
-                if len(text.split()) >= 30 and not text.endswith(('…', '...')):
-                    put(row, text, 'ICIP 官方日程', f"{url}#{item['id']}")
+        collect_icip_2026_abstracts(icip, fetch(ICIP_2026_PROGRAM), put, title_key)
     wacv = 'https://wacv.thecvf.com'
     rows = targets.get(('wacv', 2027), [])
     if rows:

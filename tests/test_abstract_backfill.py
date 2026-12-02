@@ -8,7 +8,9 @@ import unittest
 from unittest.mock import Mock, patch
 from urllib.error import HTTPError, URLError
 
-from scripts.abstract_backfill import abstract_text, acquire, apply_abstracts, load_targets, openalex_abstract
+from scripts.abstract_backfill import abstract_text, acquire, apply_abstracts, load_targets, openalex_abstract, title_key
+from scripts.abstract_programs import ICIP_2026_PROGRAM, collect_icip_2026_abstracts, icip_2026_program_entries
+from scripts.sync_icip_workshops import new_workshop_papers
 
 
 class AbstractBackfillTests(unittest.TestCase):
@@ -23,6 +25,32 @@ class AbstractBackfillTests(unittest.TestCase):
         entry.update(changes)
         (self.directory / (edition + '.jsonl')).write_text(json.dumps(entry) + '\n')
         return entry
+
+    def test_icip_workshop_matches_complete_roster_and_imports_only_new_research(self):
+        text = 'The authors evaluate a method for recovering structure from a series of observations. ' * 3
+        page = f'''<details class="session violet"><summary><span class="main"><strong>
+          Satellite Workshop 🛰️ Computational Imaging</strong></span></summary>
+          <li id="paper-10"><div class="line"><b>Workshop paper<a href="#paper-90">🎪 #90</a></b></div>
+          <div class="authors">Alice Example (University, City), Bo Example (Institute)</div>
+          <details class="abstract"><summary>Abstract</summary><p>{text}</p></details></li>
+          <li id="paper-11"><div class="line"><b>Panel Discussion</b></div>
+          <div class="authors">Alice Example (University)</div>
+          <details class="abstract"><summary>Abstract</summary><p>{text}</p></details></li></details>'''
+        row = {'id': 'old', 'title': 'Workshop paper', 'status': 'Satellite Workshop (program only)',
+               'authors': ['Bo Example', 'Alice Example']}
+        matched = Mock()
+        collect_icip_2026_abstracts([row], page, matched, title_key)
+        matched.assert_called_once_with(row, text.strip(), 'ICIP 官方日程', ICIP_2026_PROGRAM + '#paper-10')
+        matched.reset_mock()
+        collect_icip_2026_abstracts([dict(row, authors=['Alice Example'])], page, matched, title_key)
+        matched.assert_not_called()
+        entries = list(icip_2026_program_entries(page))
+        self.assertEqual(list(new_workshop_papers(entries, [row])), [])
+        paper, = new_workshop_papers(entries, [])
+        self.assertEqual((paper['id'], paper['title'], paper['program_type']),
+                         ('icip-2026-workshop-10', 'Workshop paper', 'Computational Imaging'))
+        self.assertEqual(paper['status'], 'Satellite Workshop (program only)')
+        self.assertNotIn('doi', paper)
 
     def test_single_edition_backfill_only_reads_that_editions_papers(self):
         catalog = [dict(venue=v, year=2026, paper_count=2, abstract_count=1) for v in ('accv', 'icip')]
