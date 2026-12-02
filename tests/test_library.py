@@ -927,6 +927,45 @@ class LibraryTests(unittest.TestCase):
         self.assertTrue(normalize_mathml_title(old))
         self.assertEqual(title_key(old["title"]), title_key(title))
 
+    def test_ieee_titles_rejoin_publisher_markup_and_keep_search_aliases(self):
+        cases = (
+            ("H\n <sub>2</sub>\n OT: Tokenizer", "H₂OT: Tokenizer", "H2OT: Tokenizer"),
+            ("DC\n <sup>2</sup>\n MNet: Restoration", "DC²MNet: Restoration", "DC2MNet: Restoration"),
+            ("M\n <sup>2</sup>\n F\n <sup>2</sup>\n Net: Fusion", "M²F²Net: Fusion", "M2F2Net: Fusion"),
+            ("Method via\n <u>S</u>\n patial Attention with <SEG>", "Method via Spatial Attention with <SEG>", None),
+            ("Improve Customiza\n <b>b</b>\n le Training", "Improve Customizable Training", None),
+            ("A 360\n <sup>°</sup>\n 3D View", "A 360° 3D View", None),
+        )
+        for raw, display, plain in cases:
+            with self.subTest(raw=raw):
+                paper = crossref_paper({"DOI": "10.1109/TIP.TEST", "title": [raw]}, "tip", 2026)
+                self.assertEqual(paper["title"], display)
+                self.assertIn(sync.strip_title_markup(raw), paper["title_aliases"])
+                if plain:
+                    self.assertIn(plain, paper["title_aliases"])
+
+    def test_cached_ieee_title_repair_uses_the_manifest_version_and_preserves_curated_titles(self):
+        url = "https://api.crossref.org/journals/1057-7149/works?rows=1000"
+        doi = "10.1109/tip.test"
+        raw = "A\n <sup>2</sup>\n Net: Restoration"
+        legacy = sync.strip_title_markup(raw)
+        record = {"DOI": doi, "title": [raw]}
+        data = json.dumps({"message": {"items": [record]}}).encode()
+        checksum = hashlib.sha256(data).hexdigest()
+        paper = {"doi": doi, "title": legacy, "abstract": "An existing abstract"}
+        with tempfile.TemporaryDirectory() as temporary:
+            directory = Path(temporary)
+            (directory / "versions").mkdir()
+            (directory / "versions" / checksum).write_bytes(data)
+            (directory / hashlib.sha256(url.encode()).hexdigest()).write_bytes(b"new response")
+            source = [{"url": url, "sha256": checksum}]
+            curated = {**paper, "title": "A2-Net: Restoration"}
+            self.assertEqual(sync.recover_cached_ieee_titles(directory, [curated], source), 0)
+            self.assertEqual(sync.recover_cached_ieee_titles(directory, [paper], source), 1)
+            self.assertEqual(sync.recover_cached_ieee_titles(directory, [paper], source), 0)
+        self.assertEqual(paper["title"], "A²Net: Restoration")
+        self.assertEqual(paper["abstract"], "An existing abstract")
+
     def test_acm_registered_pdf_requires_the_exact_publication(self):
         doi = "10.1145/3767308.3834977"
         pdf = f"https://dl.acm.org/doi/pdf/{doi}"

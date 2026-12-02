@@ -73,6 +73,14 @@ MATH_SCRIPTS = {
     "msub": ("₍", "₎", str.maketrans("0123456789+-−=()pn", "₀₁₂₃₄₅₆₇₈₉₊₋₋₌₍₎ₚₙ")),
     "msup": ("⁽", "⁾", str.maketrans("0123456789+-−=()pn", "⁰¹²³⁴⁵⁶⁷⁸⁹⁺⁻⁻⁼⁽⁾ᵖⁿ")),
 }
+TITLE_MARKUP = re.compile(
+    r"</?(?:[\w-]+:)?(?:title|b|i|em|strong|sub|sup|span|italic|bold|sc|p|br)\b[^>]*>", re.I
+)
+IEEE_TITLE_MARKUP = re.compile(r"<(b|i|u|sub|sup)>([^<>]+)</\1>", re.I)
+IEEE_EMPHASIZED_LETTER = re.compile(r"(?<=[a-z])\n[ \t]+<(b|u)>([a-z])</\1>")
+IEEE_SCRIPT = re.compile(r"\s*<(su[bp])>([^<>]+)</\1>(\s*)", re.I)
+IEEE_SCRIPT_SUFFIX = re.compile(r"[-+,:;.)]|[A-Z0-9]{2}|[A-Z]\s*(?::|<su[bp]>)")
+IEEE_MODEL_SUFFIX = re.compile(r"[A-Za-z][A-Za-z0-9-]*\s*:")
 
 
 def mathml_title(title):
@@ -179,10 +187,48 @@ class Cache:
         return path.is_file() and path.with_suffix(".json").is_file()
 
 
-def base(venue, year, identity, title, url):
+def strip_title_markup(title):
     # Strip publication markup, preserving literal model tokens such as <SEG>.
-    markup = r"</?(?:[\w-]+:)?(?:title|b|i|em|strong|sub|sup|span|italic|bold|sc|p|br)\b[^>]*>"
-    title = html.unescape(re.sub(markup, "", str(title or ""), flags=re.I)).strip()
+    return html.unescape(TITLE_MARKUP.sub("", str(title or ""))).strip()
+
+
+def ieee_title(title):
+    """Read the inline styles in an IEEE deposit before flattening its indentation."""
+    if not IEEE_TITLE_MARKUP.search(title):
+        return strip_title_markup(title)
+    title = re.sub(r"(</(?:b|u)>)\n[ \t]+(?=[a-z]{2})", r"\1", title)
+    title = IEEE_EMPHASIZED_LETTER.sub(r"\2", title)
+    title = re.sub(r"(?<=[A-Z])\n[ \t]+<i>([a-z])</i>\n[ \t]+(?=[A-Z]{1,3}\b)", r"\1", title)
+
+    def script(match):
+        tag, value, whitespace = match[1].lower(), html.unescape(match[2]).strip(), match[3]
+        if value in {"°", "*"}:
+            return value + whitespace
+        left, right, mapping = MATH_SCRIPTS["m" + tag]
+        rendered = value.translate(mapping) if all(ord(char) in mapping for char in value) else left + value + right
+        tail = title[match.end():]
+        prefix = strip_title_markup(IEEE_SCRIPT.sub(r"\2", title[:match.start()]))
+        if IEEE_SCRIPT_SUFFIX.match(tail) or (re.fullmatch(r"[A-Za-z0-9-]+", prefix)
+                                             and IEEE_MODEL_SUFFIX.match(tail)):
+            return rendered
+        return rendered + whitespace
+
+    text = " ".join(strip_title_markup(re.sub(r"</?u>", "", IEEE_SCRIPT.sub(script, title), flags=re.I)).split())
+    return re.sub(r" (?=[:;,.)])| (?=-\S)|(?<=-) (?=\w)", "", text)
+
+
+def set_ieee_title(paper, raw_title):
+    title = ieee_title(raw_title)
+    if not title or title == paper["title"] or title_key(title) != title_key(paper["title"]):
+        return False
+    legacy = paper["title"]
+    aliases = [*paper.get("title_aliases", ()), legacy, " ".join(legacy.split()), unicodedata.normalize("NFKC", title)]
+    paper.update(title=title, title_aliases=list(dict.fromkeys(alias for alias in aliases if alias != title)))
+    return True
+
+
+def base(venue, year, identity, title, url):
+    title = strip_title_markup(title)
     paper = {"id": identity, "title": title, "abstract": "", "authors": [], "keywords": "",
              "paper_url": url, "pdf_url": "", "status": "Published", "ratings": [], "rating_mean": None,
              "reviews": [], "venue": venue, "year": year}
@@ -559,7 +605,10 @@ def acm_pdf(doi, links):
 
 def crossref_paper(raw, venue, year):
     doi = raw.get("DOI", "").lower()
-    paper = base(venue, year, hashlib.sha256(doi.encode()).hexdigest()[:24], (raw.get("title") or [""])[0], "https://doi.org/" + doi)
+    title = (raw.get("title") or [""])[0]
+    paper = base(venue, year, hashlib.sha256(doi.encode()).hexdigest()[:24], title, "https://doi.org/" + doi)
+    if doi.startswith("10.1109/") and IEEE_TITLE_MARKUP.search(title):
+        set_ieee_title(paper, title)
     paper.update(doi=doi, abstract=clean(raw.get("abstract")),
                  authors=[" ".join(filter(None, [a.get("given"), a.get("family")])) or a.get("name", "") for a in raw.get("author", [])],
                  source="Crossref 出版机构登记元数据")
@@ -572,6 +621,26 @@ def crossref_paper(raw, venue, year):
     if venue == "pr" and not paper["abstract"] and (url := sciencedirect_abstract_url(raw)):
         paper["publisher_abstract_url"] = url
     return paper
+
+
+def recover_cached_ieee_titles(raw_directory, papers, sources):
+    """Repair older exports from the exact Crossref pages they used."""
+    by_doi = {paper["doi"]: paper for paper in papers if paper.get("doi", "").startswith("10.1109/")}
+    if not by_doi:
+        return 0
+    count = 0
+    for source in sources:
+        if not re.fullmatch(r"https://api\.crossref\.org/(?:journals/[^/]+/)?works\?.+", source["url"]):
+            continue
+        content = source_bytes(raw_directory, source)
+        if content is None:
+            continue
+        for entry in json.loads(content)["message"].get("items", []):
+            paper = by_doi.get(entry.get("DOI", "").lower())
+            raw_title = (entry.get("title") or [""])[0]
+            if paper and IEEE_TITLE_MARKUP.search(raw_title) and paper["title"] == strip_title_markup(raw_title):
+                count += set_ieee_title(paper, raw_title)
+    return count
 
 
 def recover_cached_acm_pdfs(cache, papers):
@@ -985,7 +1054,8 @@ def remove_publication_matter(rows, exclusions):
             identity_matches = row["paper_url"] == entry["schedule_url"]
         else:
             identity_matches = entry["doi"].lower() == doi.lower()
-        if not identity_matches or keyword_search_text(entry["title"]) != keyword_search_text(row["title"]):
+        matching_title = keyword_search_text(entry["title"])
+        if not identity_matches or matching_title not in map(keyword_search_text, (row["title"], *row.get("title_aliases", ()))):
             raise ValueError(f"Publication exclusion does not match its source: {row['id']}")
     removed = len(rows) - len(keep)
     rows[:] = keep
@@ -1406,6 +1476,7 @@ def sync_one(venue, year, tree, refresh=False, refresh_sources=False):
                 cache, venue, year, papers, {paper["paper_url"]: paper for paper in papers}, cached_only=True)
                 if has_findings else (False, 0))
             math_title_changes = sum(map(normalize_mathml_title, papers)) if venue in ISSNS else 0
+            ieee_title_changes = recover_cached_ieee_titles(cache.directory, papers, previous.get("sources", ()))
             program_changes = (0 if venue == "accv" and previous.get("official_coverage_verified")
                                else merge_program_papers(venue, year, papers))
             publication_changes = merge_program_papers(venue, year, papers, publications)
@@ -1435,7 +1506,7 @@ def sync_one(venue, year, tree, refresh=False, refresh_sources=False):
                 coverage.update(program_metadata(venue, year))
             changed = (program_changes or publication_changes or submission_changes or abstract_changes or preprint_changes
                        or external_changes or score_changes or link_changes or title_changes or author_changes or keyword_changes or excluded
-                       or cvf_changes or pdf_changes or publisher_abstracts or publication_notices or math_title_changes
+                       or cvf_changes or pdf_changes or publisher_abstracts or publication_notices or math_title_changes or ieee_title_changes
                        or findings_changes)
             if changed:
                 if publications.is_file():
