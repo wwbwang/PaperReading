@@ -3,8 +3,9 @@ import argparse
 import json
 import re
 import sys
-from collections import defaultdict
+from collections import Counter, defaultdict
 from datetime import date
+from difflib import SequenceMatcher
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
@@ -67,18 +68,85 @@ def name_key(name):
     return author_search_text(name).replace(" ", "")
 
 
-def match_posters(papers, schedules):
+def schedule_text(value):
+    # Some AAAI PDF cells render UTF-8 bytes as Mac Roman characters.
+    try:
+        return value.encode("mac_roman").decode("utf-8")
+    except UnicodeError:
+        return value
+
+
+def name_forms(value):
+    parts = author_search_text(value).split()
+    if len(parts) > 2 and any(len(part) == 1 for part in parts[1:-1]):
+        parts = [parts[0], *(part for part in parts[1:-1] if len(part) > 1), parts[-1]]
+    return {"".join(parts), "".join(parts[-1:] + parts[:-1])} - {""}
+
+
+def author_match_count(published, scheduled):
+    published_forms = list(map(name_forms, published))
+    scheduled_forms = list(map(name_forms, scheduled))
+    pairs = [(i, j) for i, left in enumerate(published_forms)
+             for j, right in enumerate(scheduled_forms) if left & right]
+    left_counts = Counter(i for i, _ in pairs)
+    right_counts = Counter(j for _, j in pairs)
+    return sum(1 for i, j in pairs if left_counts[i] == right_counts[j] == 1)
+
+
+def close_title(schedule, published):
+    if min(len(schedule), len(published)) < 30:
+        return False
+    # Require a prefix or suffix for added subtitles and a close edit otherwise.
+    if schedule.startswith(published) or schedule.endswith(published):
+        return True
+    if published.startswith(schedule) or published.endswith(schedule):
+        return True
+    return SequenceMatcher(None, schedule, published, autojunk=False).ratio() >= 0.90
+
+
+def match_posters(papers, schedules, confirmed=()):
     by_title = defaultdict(list)
+    by_roster = defaultdict(list)
+    by_doi = defaultdict(set)
     for paper in papers:
-        names = set(map(name_key, paper["authors"])) - {""}
-        for title in {title_key(t) for t in (paper["title"], *paper.get("title_aliases", ()))}:
-            by_title[title].append((paper["id"], names))
+        authors = paper["authors"]
+        names = frozenset(map(name_key, authors)) - {""}
+        titles = {title_key(t) for t in (paper["title"], *paper.get("title_aliases", ()))}
+        for title in titles:
+            by_title[title].append((paper["id"], authors, names))
+        if names and len(names) == len(authors):
+            by_roster[names].append((paper["id"], titles))
+        if paper.get("doi"):
+            by_doi[paper["doi"].lower()].add(paper["id"])
+
+    confirmed_rows = defaultdict(set)
+    for entry in confirmed:
+        title = title_key(schedule_text(entry["schedule_title"]))
+        names = frozenset(map(name_key, map(schedule_text, entry["schedule_authors"]))) - {""}
+        confirmed_rows[title, names].update(by_doi.get(entry["doi"], ()))
 
     found = set()
     for title, authors in schedules:
-        names = set(map(name_key, authors)) - {""}
-        candidates = [key for key, published in by_title.get(title_key(title), ())
+        title = title_key(schedule_text(title))
+        authors = list(map(schedule_text, authors))
+        names = frozenset(map(name_key, authors)) - {""}
+        verified = confirmed_rows.get((title, names))
+        if verified:
+            if len(verified) == 1:
+                found.update(verified)
+            continue
+        same_title = by_title.get(title, ())
+        candidates = [key for key, _, published in same_title
                       if published and len(published & names) >= min(2, len(published))]
+        if not candidates and same_title:
+            candidates = [key for key, listed, published in same_title
+                          if published and author_match_count(listed, authors) >= min(2, len(published))]
+        if not same_title and len(names) == len(authors):
+            roster_matches = by_roster.get(names, ())
+            if len(roster_matches) == 1:
+                key, titles = roster_matches[0]
+                if any(close_title(title, published) for published in titles):
+                    candidates = [key]
         if len(candidates) == 1:
             found.add(candidates[0])
     return found
@@ -89,13 +157,20 @@ def sync(year, refresh):
     cache = Cache(directory / "raw", refresh=refresh)
     with (directory / "papers.jsonl").open() as stream:
         papers = [json.loads(line) for line in stream]
+    matches = DATA / "presentations" / "aaai-poster-matches.jsonl"
+    confirmed = defaultdict(list)
+    if matches.is_file():
+        with matches.open() as stream:
+            for entry in map(json.loads, stream):
+                if entry["year"] == year:
+                    confirmed[entry["schedule"]].append(entry)
     program, schedules = SOURCES[year]
     ids = set()
     for label, url in schedules:
         rows = list(schedule_rows(cache.get(url)))
         if not rows:
             raise ValueError(f"No poster schedule rows found in {label}: {url}")
-        matched = match_posters(papers, rows)
+        matched = match_posters(papers, rows, confirmed[label])
         ids.update(matched)
         print(f"{year} {label}: {len(matched):,} distinct local records from {len(rows):,} rows", flush=True)
 

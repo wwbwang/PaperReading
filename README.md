@@ -78,7 +78,7 @@ NeurIPS 2026 官方日程使用个人资料中的姓名。94 篇论文的姓名�
 
 在论文详情中点击评分即可展开对应审稿。ICLR 官方数据的评分按公开审稿 ID 关联正文，镜像数据按同一论坛内可唯一对应的匿名别名关联。对于有 OpenReview 记录、原快照缺少评分的论文，点击「查看公开审稿」可以按篇阅读。ICML 2025 和 2026 的原快照缺少评分。站点按公开审稿记录 ID 补入总体推荐分，用于列表、均分和分布图，两届的原始量表分别为 1–5 和 1–6。详情标出归档来源，可按原始审稿链接核对。NeurIPS 2025 主赛道与 Datasets and Benchmarks 采用 1–6 分，Position Paper Track 采用 1–10 分。年份页分别画图和筛选，单篇阅读页标明满分。已有评分沿用原快照，无法对应到具体评分的意见单独列出。
 
-2026-12-01（UTC）的本地公开审稿正文统计如下。「已核对」含已有正文和查询时未见公开正文的论文。待核验数量另见[覆盖报告](library/review-coverage/editions.json)。
+2026-12-02（UTC）的本地公开审稿正文统计如下。「已核对」含已有正文和查询时未见公开正文的论文。待核验数量另见[覆盖报告](library/review-coverage/editions.json)。
 
 | 年份 | 本地论文 | 与来源核对的论文 | 有公开正文的论文 | 公开审稿条数 |
 | --- | ---: | ---: | ---: | ---: |
@@ -450,7 +450,9 @@ IJCAI 的关键词取自官方论文详情的 Keywords 字段，保留完整的�
 
 12 月 1 日以公开会场日程和论坛编号核对 NeurIPS 2026 作者，修正 19 条可确认的姓名写法。ACCV 2026 逐篇核对 378 条官方录取记录，更新 SOFA 的第一作者写法。作者覆盖范围沿用会议正式公开记录。 [NeurIPS 官方结构化日程](https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json) · [ACCV 2026 官方日程](https://accv2026.org/conference-program/)
 
-AAAI 2025 和 2026 的 Poster 标签按大会官网发布的 PDF 日程逐条与本地出版题名及作者匹配。2025 年从 2,210 条日程记录核对出 2,061 篇，2026 年从 4,650 条核对出 4,556 篇。可用 `python scripts/sync_aaai_posters.py --year 2025` 或 `--year 2026` 复核。提取 PDF 表格需要 PyMuPDF，历史日程缓存在本地。已按官方获奖名单补齐 AAAI 2025 的演示奖、学生摘要奖和博士生论坛海报奖，以及 AAAI 2026 的最佳演示、演示亚军和学生摘要奖。论文原有展示与奖项标签可同时保留。[AAAI 2025 海报日程](https://aaai.org/conference/aaai/aaai-25/main-technical-track/) · [AAAI 2026 海报日程](https://aaai.org/conference/aaai/aaai-26/aaai-26-know-before-you-go/#poster-board-display-locations) · [AAAI 2025 获奖名单](https://aaai.org/about-aaai/aaai-awards/aaai-25-paper-awards/) · [AAAI 2026 获奖名单](https://aaai.org/about-aaai/aaai-awards/aaai-conference-paper-awards-and-recognition/)
+AAAI 2025 和 2026 的 Poster 标签按大会官网发布的 PDF 日程与正式出版记录核对。2025 年的 2,210 行日程中有 3 行重复，已关联 2,198 篇，9 条仍待核实。2026 年的 4,650 行中已关联 4,644 篇，4 条学生摘要和 2 条本科生交流报告仍待核实。题名改写和 PDF 跨行导致的特殊匹配保留原日程行与正式 DOI。运行 `python scripts/sync_aaai_posters.py --year 2025` 或 `--year 2026` 可复核。提取 PDF 表格需要 PyMuPDF，历史日程缓存在本地。[AAAI 2025 海报日程](https://aaai.org/conference/aaai/aaai-25/main-technical-track/) · [AAAI 2026 海报日程](https://aaai.org/conference/aaai/aaai-26/aaai-26-know-before-you-go/#poster-board-display-locations) · [逐篇核对记录](library/presentations/aaai-poster-matches.jsonl)
+
+AAAI 2025 的演示奖、学生摘要奖、博士生论坛海报奖，以及 AAAI 2026 的最佳演示、演示亚军和学生摘要奖按官方名单标注。论文可同时保留展示与奖项标签。[AAAI 2025 获奖名单](https://aaai.org/about-aaai/aaai-awards/aaai-25-paper-awards/) · [AAAI 2026 获奖名单](https://aaai.org/about-aaai/aaai-awards/aaai-conference-paper-awards-and-recognition/)
 
 NeurIPS 2026 的官方日程未列出作者关键词。已核对 7,896 条记录的公开镜像使用 Computer Vision、Deep Learning 等研究领域标签。该届词云对缺少逐篇关键词的论文使用标题和摘要提取的主题。[官方日程](https://neurips.cc/Downloads/2026) · [公开镜像版本](https://huggingface.co/datasets/ai-conferences/NeurIPS2026/tree/a8c99e29cf57820539485e02b6e2f91127d616ed)
 

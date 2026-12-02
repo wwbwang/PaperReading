@@ -41,6 +41,29 @@ class PresentationTests(unittest.TestCase):
         self.assertFalse(match_posters(papers, [("Schedule Title", ["Jose Diaz"]), ("Novel title", ["Yan Li"])]))
         self.assertFalse(match_posters(papers, [("Schedule Title", ["Jose Diaz", "YanLi", "Lee Wang"])]))
 
+    def test_aaai_poster_repairs_pdf_text_and_checks_revised_titles(self):
+        papers = [
+            {"id": "encoding", "title": "Bird’s Eye View", "authors": ["Jia Li", "Ana M. Ruiz"]},
+            {"id": "revision", "title": "Scene Reconstruction with Multi-View Features",
+             "authors": ["Robin Kent", "Ren Lei"]},
+        ]
+        self.assertEqual(match_posters(papers, [("Bird‚Äôs Eye View", ["Li Jia", "Ana Ruiz"])]), {"encoding"})
+        revised = [("Scene Reconstruction with Multi-View Features: A Benchmark", ["Robin Kent", "Ren Lei"])]
+        self.assertEqual(match_posters(papers, revised), {"revision"})
+        self.assertFalse(match_posters(papers, [(revised[0][0], ["Robin Kent"])]))
+        other_paper = {"id": "other", "title": "Object Matching", "authors": papers[1]["authors"]}
+        self.assertFalse(match_posters([*papers, other_paper], revised))
+
+    def test_aaai_confirmed_poster_requires_the_original_schedule_row_and_unique_doi(self):
+        papers = [{"id": "p1", "doi": "10.1609/aaai.123", "title": "Final title", "authors": ["Ana Ruiz"]}]
+        entries = [{"doi": papers[0]["doi"], "schedule_title": "Early title", "schedule_authors": ["Ana Ruiz"]}]
+        schedules = [("Early\ntitle", ["Ana Ruiz"])]
+        self.assertEqual(match_posters(papers, schedules, entries), {"p1"})
+        self.assertFalse(match_posters(papers, [("Early title", ["Ana Lin"])], entries))
+        self.assertFalse(match_posters([*papers, {**papers[0], "id": "p2"}], schedules, entries))
+        other = {**papers[0], "id": "p2", "doi": "10.1609/aaai.456", "title": "Early title"}
+        self.assertEqual(match_posters([*papers, other], schedules, entries), {"p1"})
+
     def test_verified_publication_authors_enable_preprint_on_first_sync(self):
         with tempfile.TemporaryDirectory() as tmp, patch("scripts.sync_library.DATA", Path(tmp)):
             directory = Path(tmp) / "icassp/2026"
