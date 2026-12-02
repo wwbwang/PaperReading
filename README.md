@@ -194,6 +194,8 @@ ICASSP 2026 首页展示会务承办方报告的 4,750 篇录取，以及组委�
 
 ICASSP 2026 按 148 个口头场次和 385 个海报场次核对了 880 条 Oral 与 3,788 个海报展位。两个展位对应同一篇论文的重复出版记录，按论文去重后有 3,787 篇 Poster。其中 4,517 篇关联 IEEE 会议论文集，147 篇确认为期刊论文展示，3 条暂按官方日程收录。逐条核对记录保存在本地 `library/icassp/2026/raw/official-program.jsonl`，展示筛选的论文 ID 保存在 `library/presentations/other.json`。[官方日程](https://cmsworkshops.com/ICASSP2026/technical_program.php) · [期刊论文展示规则](https://2026.ieeeicassp.org/publishing-and-paper-presentation-options/)
 
+全部 880 项 Oral、3,787 项 Poster 和 147 项 Journal Presentation 的标签可直达官方单篇日程。同一篇重复出版记录以正式保留版本对应的展位为准。可运行 `python scripts/sync_icassp_2026_presentations.py` 从已核对的本地官方日程重建链接。 [官方单篇日程示例](https://cmsworkshops.com/ICASSP2026/view_paper.php?PaperNum=10353)
+
 ICASSP 2026 的「卫星工作坊」筛选收录官方日程中的 66 条展示。64 篇已对应 IEEE 正式论文集，另外 2 条按日程收录，未取得正式出版记录。每条展示标签都链接到官方单篇日程。同一场工作坊的列表也能从其官方论文页查看。[官方工作坊总览](https://2026.ieeeicassp.org/satellite-workshops/) · [MuSiC-6GB 官方单篇日程](https://cmsworkshops.com/ICASSP2026/view_paper.php?PaperNum=18810)
 
 ICASSP 2026 本地收录 4,733 条，其中 4,717 条提供站内摘要，另有 12 条标注为作者预印本摘要，1 条可在出版方阅读。其余 3 条目前仅能核实日程中的题名和作者。卫星工作坊的 Adaptive Beam Selection 作者预印本采用 CC BY 4.0，正式署名保留官方日程版本。[出版方摘要](https://www.sciencedirect.com/science/article/abs/pii/S0165168425004517) · [作者预印本](https://arxiv.org/abs/2606.21713v1) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
