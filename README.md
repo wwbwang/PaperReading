@@ -146,6 +146,10 @@ NeurIPS 2025 的 Poster 筛选覆盖 5,703 篇，包括官方日程的 5,639 篇
 
 12 月 2 日 15:52 UTC 的官方结构化日程列出 113 篇主赛道 Oral。巴黎场 *Unifying Goal-Conditioned RL and Unsupervised Skill Learning via Control-Maximization* 已重新列入。*Natural Synthesis* 从结构化日程移出，其单篇页也未列场次，本站保留论文和审稿，当前 Poster 标签按日程更新。其余两赛道共 970 和 137 篇。此次从日程补入 405 个公开幻灯片、1,710 个公开海报和 2 个项目资源入口。逐篇核对论坛 ID、题名与场次编号，已有资源沿用原链接。重放本地快照可运行 `python scripts/sync_neurips_program.py --year 2026`。[官方结构化日程](https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json) · [巴黎场口头报告](https://neurips.cc/virtual/2026/loc/paris/oral/153301) · [Natural Synthesis 单篇页](https://neurips.cc/virtual/2026/poster/152164)
 
+NeurIPS 与 ICML 的 2025／2026 届共 **26,375 个 Oral、Spotlight 或 Poster 标签**可打开对应官方记录。同篇有口头和海报时，两个标签分别链接各自场次。NeurIPS 2025 在圣迭戈和墨西哥城均有口头场次的论文，标签优先打开主会场。6 篇立场论文的 Oral 标签连接大会列明其论文的两场专题讨论。ICML 的 Spotlight 指向官网标注该级别的海报页。可运行 `python scripts/sync_ml_presentation_links.py` 复核本地日程。 [NeurIPS 2025 日程](https://neurips.cc/virtual/2025/calendar) · [立场讨论一](https://neurips.cc/virtual/2025/panel/128225) · [立场讨论二](https://neurips.cc/virtual/2025/panel/128226) · [ICML 2025 日程](https://icml.cc/static/virtual/data/icml-2025-orals-posters.json) · [ICML 2026 日程](https://icml.cc/static/virtual/data/icml-2026-orals-posters.json)
+
+NeurIPS 2025 Creative AI 正式论文集的 64 篇论文已按题名、完整署名及摘要关联四场官方海报日程。逐篇海报页列出的 OpenReview 论坛中，补入 39 个入口，另按官方海报修正 1 个此前从镜像关联的入口。同一篇有两个官方记录时采用此前已核实的论坛。公开 notes 接口抽查返回 HTTP 403，按论坛 ID 核对 Twice-Told Critiques 的 NeurIPS 固定归档亦无匹配。 [Creative AI 第一场官方日程](https://neurips.cc/virtual/2025/loc/san-diego/session/129139) · [逐篇核对依据](library/paper-links/neurips-2025.json) · [Twice-Told 固定归档](https://huggingface.co/datasets/IlyaGusev/twicetold/blob/ea182f9e6518266b665ee16f9a9da2ba1d8ab41d/final/reviews/NeurIPS.parquet)
+
 下载上述版本中的对应文件后，可重新导入本地。命令会校验发布文件摘要，保留时间较新的缓存结果。
 
 ```sh

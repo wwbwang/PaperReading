@@ -2,57 +2,90 @@
   "0a7420ed5f888b5fe4396289": {
     "publisher_url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/3ff6d26192f2c4cb6c61f51c9ceaa18f-Abstract-Creative_AI_Track.html",
     "forum_id": "YUoJWG0duI",
-    "verification_urls": ["https://openreview.net/pdf?id=YUoJWG0duI"]
+    "verification_urls": [
+      "https://openreview.net/pdf?id=YUoJWG0duI",
+      "https://neurips.cc/virtual/2025/loc/san-diego/129279"
+    ]
   },
   "173b960655da5fa308f69160": {
     "publisher_url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/f138d73d65afef8f9229d4ff2ff14ffc-Abstract-Creative_AI_Track.html",
     "forum_id": "z51Nb5JZA4",
-    "verification_urls": ["https://openreview.net/pdf?id=z51Nb5JZA4"]
+    "verification_urls": [
+      "https://openreview.net/pdf?id=z51Nb5JZA4",
+      "https://neurips.cc/virtual/2025/loc/san-diego/129235"
+    ]
   },
   "257bd3b40c2ee1439410ff72": {
     "publisher_url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/4051771acaf5ba90abe0539e1dc2821e-Abstract-Creative_AI_Track.html",
     "forum_id": "tY3Jvs5jwN",
-    "verification_urls": ["https://openreview.net/pdf?id=tY3Jvs5jwN"]
+    "verification_urls": [
+      "https://openreview.net/pdf?id=tY3Jvs5jwN",
+      "https://neurips.cc/virtual/2025/loc/san-diego/129242"
+    ]
   },
   "4aea43f3cb5b10ac60f8c216": {
     "publisher_url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/43a1df2fbca5618436dc77f2031f6416-Abstract-Creative_AI_Track.html",
     "forum_id": "cgb5idUZPu",
-    "verification_urls": ["https://openreview.net/pdf?id=cgb5idUZPu"]
+    "verification_urls": [
+      "https://openreview.net/pdf?id=cgb5idUZPu",
+      "https://neurips.cc/virtual/2025/loc/san-diego/129271"
+    ]
   },
   "015f7d9ba3769aae8d4c6f7b": {
     "publisher_url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/b503f1c395086eab9ce95050df7b75cc-Abstract-Creative_AI_Track.html",
     "forum_id": "5uxw5CIVtC",
-    "verification_urls": ["https://openreview.net/pdf?id=5uxw5CIVtC"]
+    "verification_urls": [
+      "https://openreview.net/pdf?id=5uxw5CIVtC",
+      "https://neurips.cc/virtual/2025/loc/san-diego/129318"
+    ]
   },
   "1a1ed81597402d3ffbe75a30": {
     "publisher_url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/e7d712cef7adb2c0d3917b3b9c09cfcd-Abstract-Creative_AI_Track.html",
     "forum_id": "ccZIywkwrn",
-    "verification_urls": ["https://openreview.net/pdf?id=ccZIywkwrn"]
+    "verification_urls": [
+      "https://openreview.net/pdf?id=ccZIywkwrn",
+      "https://neurips.cc/virtual/2025/loc/san-diego/129272"
+    ]
   },
   "4a5b854a9dc3306c9a9d12cd": {
     "publisher_url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/baa91fd056ba7d6061112b48c012063f-Abstract-Creative_AI_Track.html",
     "forum_id": "oul9LWDi9S",
-    "verification_urls": ["https://openreview.net/pdf?id=oul9LWDi9S"]
+    "verification_urls": [
+      "https://openreview.net/pdf?id=oul9LWDi9S",
+      "https://neurips.cc/virtual/2025/loc/san-diego/129252"
+    ]
   },
   "5d0846563a6789f4bc58e353": {
     "publisher_url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/3d2c2f19aa4ca9493813f13aa044f926-Abstract-Creative_AI_Track.html",
     "forum_id": "7E9xZgmSK8",
-    "verification_urls": ["https://openreview.net/pdf?id=7E9xZgmSK8"]
+    "verification_urls": [
+      "https://openreview.net/pdf?id=7E9xZgmSK8",
+      "https://neurips.cc/virtual/2025/loc/san-diego/129317"
+    ]
   },
   "79fc28136168fa1e010d59c8": {
     "publisher_url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/b66a278b71f56c5eb763240fc02057cb-Abstract-Creative_AI_Track.html",
     "forum_id": "v7xMMLd4G0",
-    "verification_urls": ["https://openreview.net/pdf?id=v7xMMLd4G0"]
+    "verification_urls": [
+      "https://openreview.net/pdf?id=v7xMMLd4G0",
+      "https://neurips.cc/virtual/2025/loc/san-diego/129239"
+    ]
   },
   "86ed95face1291fa87c940b3": {
     "publisher_url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/91ae44cea7a1a23e24941b83d55427d7-Abstract-Creative_AI_Track.html",
     "forum_id": "4gJJwA30pc",
-    "verification_urls": ["https://openreview.net/pdf?id=4gJJwA30pc"]
+    "verification_urls": [
+      "https://openreview.net/pdf?id=4gJJwA30pc",
+      "https://neurips.cc/virtual/2025/loc/san-diego/129320"
+    ]
   },
   "d8d45e8f10410fe823019fd0": {
     "publisher_url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/2491a3e3d3762e82f0d9bfd10b4aa8be-Abstract-Creative_AI_Track.html",
     "forum_id": "VAO5VTZz4q",
-    "verification_urls": ["https://openreview.net/pdf?id=VAO5VTZz4q"]
+    "verification_urls": [
+      "https://openreview.net/pdf?id=VAO5VTZz4q",
+      "https://neurips.cc/virtual/2025/loc/san-diego/129284"
+    ]
   },
   "Bi1udlTjMb": {
     "schedule_url": "https://neurips.cc/virtual/2025/poster/136220",
@@ -94,7 +127,8 @@
     "publisher_url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/a3386597cce5ce1b2fe0f5c5c5a531db-Abstract-Creative_AI_Track.html",
     "forum_id": "EI9PCu5oFp",
     "verification_urls": [
-      "https://lacuna.tiptreesystems.com/work/panel-by-panel-souls-a-performative-workflow"
+      "https://lacuna.tiptreesystems.com/work/panel-by-panel-souls-a-performative-workflow",
+      "https://neurips.cc/virtual/2025/loc/san-diego/129304"
     ]
   },
   "16d1ae76fb2c2897019960aa": {
@@ -103,7 +137,8 @@
     "verification_urls": [
       "https://lacuna.tiptreesystems.com/work/studies-for-a-human-ai-co-creative-sound-artwork-using-a-real-time-multi-channel/wrk_e1ca0ef2f42452d5bfc1e0edf640bd74",
       "https://www.sony.com/en/SonyInfo/technology/Conference/NeurIPS2025/",
-      "https://arxiv.org/abs/2510.25228v2"
+      "https://arxiv.org/abs/2510.25228v2",
+      "https://neurips.cc/virtual/2025/loc/san-diego/129273"
     ],
     "arxiv_url": "https://arxiv.org/abs/2510.25228v2",
     "arxiv_title": "‘Studies for’ : A Human-AI Co-Creative Sound Artwork Using a Real-time Multi-channel Sound Generation Model",
@@ -114,48 +149,55 @@
     "publisher_url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/a437837e45f570ffb4ca39b8ec71c028-Abstract-Creative_AI_Track.html",
     "forum_id": "NFe9B6q365",
     "verification_urls": [
-      "https://lacuna.tiptreesystems.com/work/real-time-intuitive-ai-drawing-system-for-collaboration-enhancing-human/wrk_362fa889f20b0ed95df6150ac6bf7aaa"
+      "https://lacuna.tiptreesystems.com/work/real-time-intuitive-ai-drawing-system-for-collaboration-enhancing-human/wrk_362fa889f20b0ed95df6150ac6bf7aaa",
+      "https://neurips.cc/virtual/2025/loc/san-diego/129294"
     ]
   },
   "9e69f7794b7adb48b7fbf1d4": {
     "publisher_url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/7c9d96b1b0a820cd1c9987fb0f5a4c1c-Abstract-Creative_AI_Track.html",
     "forum_id": "k0qtIG8ZL7",
     "verification_urls": [
-      "https://lacuna.tiptreesystems.com/work/evaluating-in-silico-creativity-an-expert-review-of-ai-chess-compositions/wrk_97dc83a6cb86e79472bc04ff3682ba57"
+      "https://lacuna.tiptreesystems.com/work/evaluating-in-silico-creativity-an-expert-review-of-ai-chess-compositions/wrk_97dc83a6cb86e79472bc04ff3682ba57",
+      "https://neurips.cc/virtual/2025/loc/san-diego/129259"
     ]
   },
   "2954d1da1e13e23dee6aa306": {
     "publisher_url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/4962124728954e41e3cfe990b3a307f4-Abstract-Creative_AI_Track.html",
-    "forum_id": "Nn68toehqH",
+    "forum_id": "kMrpfLjIlM",
     "verification_urls": [
       "https://lacuna.tiptreesystems.com/work/music-arena-live-evaluation-for-text-to-music",
       "https://www.sony.com/en/SonyInfo/technology/Conference/NeurIPS2025/",
-      "https://arxiv.org/abs/2507.20900v2"
+      "https://arxiv.org/abs/2507.20900v2",
+      "https://neurips.cc/virtual/2025/loc/san-diego/129257",
+      "https://openreview.net/forum?id=Nn68toehqH"
     ],
     "arxiv_url": "https://arxiv.org/abs/2507.20900v2",
     "arxiv_title": "Music Arena: Live Evaluation for Text-to-Music",
     "arxiv_author_roster_hash": "9cdeec80801e908c54805b5577095d62b703922b16b24330320b8993874ed7aa",
-    "verification_note": "按题名及作者团队的参会页核对，预印本署名提供一位作者的中间名缩写。"
+    "verification_note": "按正式论文集题名、完整署名与摘要对应官方海报详情，采用官网链接的 OpenReview 论坛。"
   },
   "de6917907817e18e3f4b5dbd": {
     "publisher_url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/2749a7947a64433eba96f368206ab8ab-Abstract-Creative_AI_Track.html",
     "forum_id": "Kl8DZjFYDK",
     "verification_urls": [
-      "https://lacuna.tiptreesystems.com/work/go-witheflow-real-time-emotion-driven-audio-effects"
+      "https://lacuna.tiptreesystems.com/work/go-witheflow-real-time-emotion-driven-audio-effects",
+      "https://neurips.cc/virtual/2025/loc/san-diego/129295"
     ]
   },
   "88a066913de7735422f146cf": {
     "publisher_url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/ce57a4b9274d44d7692e715ed1876ded-Abstract-Creative_AI_Track.html",
     "forum_id": "r87JCp93Vl",
     "verification_urls": [
-      "https://lacuna.tiptreesystems.com/work/cultural-alien-sampler-open-ended-art-generation-balancing-originality-and/wrk_5a157a6dab509148896b132c3f39ffc5"
+      "https://lacuna.tiptreesystems.com/work/cultural-alien-sampler-open-ended-art-generation-balancing-originality-and/wrk_5a157a6dab509148896b132c3f39ffc5",
+      "https://neurips.cc/virtual/2025/loc/san-diego/129246"
     ]
   },
   "3d1b78415ddc05a7328da13b": {
     "publisher_url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/3bd4e338b06d69dbc16b66be1a0cd4f8-Abstract-Creative_AI_Track.html",
     "forum_id": "KDE2D9hp7Q",
     "verification_urls": [
-      "https://lacuna.tiptreesystems.com/work/possible-you-ai-generated-digital-twins-as-creative-mirrors-for-future-self/wrk_f6b8a0d48bdff286b2b558912904be5e"
+      "https://lacuna.tiptreesystems.com/work/possible-you-ai-generated-digital-twins-as-creative-mirrors-for-future-self/wrk_f6b8a0d48bdff286b2b558912904be5e",
+      "https://neurips.cc/virtual/2025/loc/san-diego/129296"
     ]
   },
   "uih8cWS3JF": {
@@ -173,7 +215,8 @@
     "forum_id": "C8Vo6sUWaN",
     "verification_urls": [
       "https://research.google/conferences-and-events/google-at-neurips-2025/#creative-ai-track",
-      "https://openreview.net/pdf/513ce1c0d1d4821cec32e710a4ae6a98569b3e9d.pdf"
+      "https://openreview.net/pdf/513ce1c0d1d4821cec32e710a4ae6a98569b3e9d.pdf",
+      "https://neurips.cc/virtual/2025/loc/san-diego/129307"
     ]
   },
   "46aac96557d4d0abcfe82844": {
@@ -183,7 +226,8 @@
       "https://research.google/conferences-and-events/google-at-neurips-2025/#creative-ai-track",
       "https://openreview.net/pdf/3bcccc57e7c0a95e6c62f2c4c5b54b4874aad05e.pdf",
       "https://www.ravid-shwartz-ziv.com/publication/chess-conceptual-alignment/",
-      "https://arxiv.org/abs/2510.26025v2"
+      "https://arxiv.org/abs/2510.26025v2",
+      "https://neurips.cc/virtual/2025/loc/san-diego/129309"
     ],
     "arxiv_url": "https://arxiv.org/abs/2510.26025v2",
     "arxiv_title": "Exploring Human-AI Conceptual Alignment through the Prism of Chess",
@@ -197,7 +241,8 @@
       "https://research.google/conferences-and-events/google-at-neurips-2025/#creative-ai-track",
       "https://openreview.net/pdf/0df9606ea991101db10e655a51d104121435aad3.pdf",
       "https://magenta.withgoogle.com/magenta-realtime",
-      "https://arxiv.org/abs/2508.04651v3"
+      "https://arxiv.org/abs/2508.04651v3",
+      "https://neurips.cc/virtual/2025/loc/san-diego/129287"
     ],
     "arxiv_url": "https://arxiv.org/abs/2508.04651v3",
     "arxiv_title": "Live Music Models",
@@ -209,7 +254,9 @@
     "forum_id": "Trmj1dfNmO",
     "verification_urls": [
       "https://openreview.net/pdf?id=Trmj1dfNmO",
-      "https://arxiv.org/abs/2512.17228v1"
+      "https://arxiv.org/abs/2512.17228v1",
+      "https://neurips.cc/virtual/2025/loc/san-diego/129285",
+      "https://neurips.cc/virtual/2025/loc/san-diego/129256"
     ],
     "arxiv_url": "https://arxiv.org/abs/2512.17228v1",
     "arxiv_title": "LUMIA: A Handheld Vision-to-Music System for Real-Time, Embodied Composition",
@@ -220,7 +267,8 @@
     "publisher_url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/9c6f6aefb8aa4feb0567e2d163c3ac27-Abstract-Creative_AI_Track.html",
     "forum_id": "fVHedJYVIk",
     "verification_urls": [
-      "https://openreview.net/pdf?id=fVHedJYVIk"
+      "https://openreview.net/pdf?id=fVHedJYVIk",
+      "https://neurips.cc/virtual/2025/loc/san-diego/129268"
     ]
   },
   "b09a71550ce407cfd7abe26a": {
@@ -228,7 +276,8 @@
     "forum_id": "8QJWS9e6V5",
     "verification_urls": [
       "https://ethanchang.design/projects/parrot.html",
-      "https://openreview.net/pdf?id=8QJWS9e6V5"
+      "https://openreview.net/pdf?id=8QJWS9e6V5",
+      "https://neurips.cc/virtual/2025/loc/san-diego/129316"
     ]
   },
   "b7e8806600edd4334d382500": {
@@ -238,8 +287,276 @@
     "arxiv_author_roster_hash": "9c68de432bc4fcd0051032831e953e6dc05ee1b5e8660bfb613283a3a2355eff",
     "verification_urls": [
       "https://www.sony.com/en/SonyInfo/technology/Conference/NeurIPS2025/",
-      "https://arxiv.org/abs/2506.18312v2"
+      "https://arxiv.org/abs/2506.18312v2",
+      "https://neurips.cc/virtual/2025/loc/san-diego/129248"
     ],
-    "verification_note": "按题名和全体署名核对，作者中间名缩写在版本间略有差异。"
+    "verification_note": "按题名和全体署名核对，作者中间名缩写在版本间略有差异。",
+    "forum_id": "qj3ps8lNIf"
+  },
+  "1145b716bc9f77599b9b2511": {
+    "publisher_url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/b03ef7ab813a01150740ac80e6c7e8a6-Abstract-Creative_AI_Track.html",
+    "forum_id": "OnUjmY51l8",
+    "verification_urls": [
+      "https://neurips.cc/virtual/2025/loc/san-diego/129292"
+    ]
+  },
+  "290eb0ec4f14f6ffe7439244": {
+    "publisher_url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/e37ba633f46635915994bd99db474305-Abstract-Creative_AI_Track.html",
+    "forum_id": "fv10MLVvL4",
+    "verification_urls": [
+      "https://neurips.cc/virtual/2025/loc/san-diego/129267"
+    ]
+  },
+  "2c59fe50a8b2f5a113316e5b": {
+    "publisher_url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/4dee9f370ea18236c3f4c17c3d8015cd-Abstract-Creative_AI_Track.html",
+    "forum_id": "RRT0SzO2FR",
+    "verification_urls": [
+      "https://neurips.cc/virtual/2025/loc/san-diego/129290"
+    ]
+  },
+  "2cd17f359b6cd05122ba3134": {
+    "publisher_url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/3503be50156ebf28a1fa4ebea4113dd4-Abstract-Creative_AI_Track.html",
+    "forum_id": "tYC19w4d1D",
+    "verification_urls": [
+      "https://neurips.cc/virtual/2025/loc/san-diego/129241"
+    ]
+  },
+  "423ad567b747d9db3160e307": {
+    "publisher_url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/b6525d77bb5b4929f6af11a6d53c4f59-Abstract-Creative_AI_Track.html",
+    "forum_id": "5kao6mqIFg",
+    "verification_urls": [
+      "https://neurips.cc/virtual/2025/loc/san-diego/129319"
+    ]
+  },
+  "46c3443ad33456fc75cf8cd3": {
+    "publisher_url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/6f4ffd47b29b0f1226e112f540f81008-Abstract-Creative_AI_Track.html",
+    "forum_id": "cyGU1R569i",
+    "verification_urls": [
+      "https://neurips.cc/virtual/2025/loc/san-diego/129270"
+    ]
+  },
+  "5802c1f1ff472cd0849a5c2b": {
+    "publisher_url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/899189eec57051b14ddac9fb839c799c-Abstract-Creative_AI_Track.html",
+    "forum_id": "RWlFje5eGq",
+    "verification_urls": [
+      "https://neurips.cc/virtual/2025/loc/san-diego/129289"
+    ]
+  },
+  "5d23069483c16b1f4feed4cd": {
+    "publisher_url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/fddf15bf1e988d1e2e86a24afe8e9052-Abstract-Creative_AI_Track.html",
+    "forum_id": "yjJu6gtyxn",
+    "verification_urls": [
+      "https://neurips.cc/virtual/2025/loc/san-diego/129236"
+    ]
+  },
+  "7d94fec1fc3e2f7cba7f4ae8": {
+    "publisher_url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/d9dbd63fac1856eb10d14e22d6898205-Abstract-Creative_AI_Track.html",
+    "forum_id": "XSgIEx5GWw",
+    "verification_urls": [
+      "https://neurips.cc/virtual/2025/loc/san-diego/129281"
+    ]
+  },
+  "84563a57520cd3d5c51a4c3d": {
+    "publisher_url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/7bb16375f9d6dedde526511a6ca6ad4e-Abstract-Creative_AI_Track.html",
+    "forum_id": "CUopugXn8Z",
+    "verification_urls": [
+      "https://neurips.cc/virtual/2025/loc/san-diego/129306"
+    ]
+  },
+  "8777904f31964c3dd4786411": {
+    "publisher_url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/adc67a34eb47147e37229543df7b5b26-Abstract-Creative_AI_Track.html",
+    "forum_id": "EZkJtXJbtZ",
+    "verification_urls": [
+      "https://neurips.cc/virtual/2025/loc/san-diego/129303"
+    ]
+  },
+  "90e48a09f17933b44c601034": {
+    "publisher_url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/c8adc62d2e6cede16ed806f58a6cfc16-Abstract-Creative_AI_Track.html",
+    "forum_id": "gzX840IFM4",
+    "verification_urls": [
+      "https://neurips.cc/virtual/2025/loc/san-diego/129264"
+    ]
+  },
+  "96d9d3edfe99738e3f7cfd8f": {
+    "publisher_url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/bf24636574309c92f5ea2b0c55e8c23a-Abstract-Creative_AI_Track.html",
+    "forum_id": "2knvRFzuOU",
+    "verification_urls": [
+      "https://neurips.cc/virtual/2025/loc/san-diego/129324"
+    ]
+  },
+  "9f1d26d0a1da5dcaa6ac05ca": {
+    "publisher_url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/1350a018b6442df34ef97648647a3e16-Abstract-Creative_AI_Track.html",
+    "forum_id": "T9Nd4ebGVc",
+    "verification_urls": [
+      "https://neurips.cc/virtual/2025/loc/san-diego/129286"
+    ]
+  },
+  "a6e20e658740887b6efab8a7": {
+    "publisher_url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/4fa42b8e14eeb7ae2d827a78e2cf37d6-Abstract-Creative_AI_Track.html",
+    "forum_id": "ZNklM01EFY",
+    "verification_urls": [
+      "https://neurips.cc/virtual/2025/loc/san-diego/129275"
+    ]
+  },
+  "a8d49cdc26b802da70ba3808": {
+    "publisher_url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/245a7772c1c6725c1e439d7f789b48c2-Abstract-Creative_AI_Track.html",
+    "forum_id": "K7TVfyrQnT",
+    "verification_urls": [
+      "https://neurips.cc/virtual/2025/loc/san-diego/129297"
+    ]
+  },
+  "ac3580c250d9ab8ffcdf5817": {
+    "publisher_url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/5b5e910744ca0e2471af69bf25b2ae6c-Abstract-Creative_AI_Track.html",
+    "forum_id": "fwYOOEstix",
+    "verification_urls": [
+      "https://neurips.cc/virtual/2025/loc/san-diego/129266"
+    ]
+  },
+  "adfa374e0eed232230151270": {
+    "publisher_url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/87fc2e7defe37cbfc803f06d2bcd922e-Abstract-Creative_AI_Track.html",
+    "forum_id": "9mij9Kc3Pa",
+    "verification_urls": [
+      "https://neurips.cc/virtual/2025/loc/san-diego/129312"
+    ]
+  },
+  "ae33b9a4e88b4fa51ff89f00": {
+    "publisher_url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/615229550c97d1c4d006a4bf6b54590e-Abstract-Creative_AI_Track.html",
+    "forum_id": "92B0EMiMlz",
+    "verification_urls": [
+      "https://neurips.cc/virtual/2025/loc/san-diego/129314"
+    ]
+  },
+  "c4f2cb846355c5643c691d72": {
+    "publisher_url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/5e32b6c0640fc56f6d689a1ba155767e-Abstract-Creative_AI_Track.html",
+    "forum_id": "k9HOf7NBLp",
+    "verification_urls": [
+      "https://neurips.cc/virtual/2025/loc/san-diego/129258"
+    ]
+  },
+  "c6b326209981cc15f092bde2": {
+    "publisher_url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/474a1cf382031a7d5f69cf06ed23bf01-Abstract-Creative_AI_Track.html",
+    "forum_id": "szkyt49bN5",
+    "verification_urls": [
+      "https://neurips.cc/virtual/2025/loc/san-diego/129243"
+    ]
+  },
+  "ccdcac8827779258b355587a": {
+    "publisher_url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/c4ef539fc537ad019d514341328426db-Abstract-Creative_AI_Track.html",
+    "forum_id": "pHKEHWu1Yr",
+    "verification_urls": [
+      "https://neurips.cc/virtual/2025/loc/san-diego/129251"
+    ]
+  },
+  "ce1ea0a61d8797a2bfe10609": {
+    "publisher_url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/51803731112cde21f6aaf207d0cd9e16-Abstract-Creative_AI_Track.html",
+    "forum_id": "m9FsiRwtnq",
+    "verification_urls": [
+      "https://neurips.cc/virtual/2025/loc/san-diego/129255"
+    ]
+  },
+  "ced9d19b30fe6b41d62e406c": {
+    "publisher_url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/a8ff6fc513c567311782c91e837b5ab9-Abstract-Creative_AI_Track.html",
+    "forum_id": "BroaBkQAGa",
+    "verification_urls": [
+      "https://neurips.cc/virtual/2025/loc/san-diego/129308"
+    ]
+  },
+  "d5dedb03ee9988e7d816b1ab": {
+    "publisher_url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/137298d9e40c90a36a29616d82e0e5a5-Abstract-Creative_AI_Track.html",
+    "forum_id": "jxpaeOzQXr",
+    "verification_urls": [
+      "https://neurips.cc/virtual/2025/loc/san-diego/129260"
+    ]
+  },
+  "d7aaabe15ae7386a38c625cf": {
+    "publisher_url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/9ff8d77c980a61f762a8026463267ecf-Abstract-Creative_AI_Track.html",
+    "forum_id": "8VaR11NaUa",
+    "verification_urls": [
+      "https://neurips.cc/virtual/2025/loc/san-diego/129315"
+    ]
+  },
+  "df06db188118843a9f4f5ebd": {
+    "publisher_url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/51e0f4062ab88b776fd0462381149bd3-Abstract-Creative_AI_Track.html",
+    "forum_id": "Ybs0jC08vr",
+    "verification_urls": [
+      "https://neurips.cc/virtual/2025/loc/san-diego/129277"
+    ]
+  },
+  "df530943e9ee6b8c94e62c08": {
+    "publisher_url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/d1e99f3594c49ed80014c5212b223b0e-Abstract-Creative_AI_Track.html",
+    "forum_id": "YUreTSbBgH",
+    "verification_urls": [
+      "https://neurips.cc/virtual/2025/loc/san-diego/129278"
+    ]
+  },
+  "e5ca6c9474f96fe0baf080fa": {
+    "publisher_url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/f57ace8683d1262c7cb5141234a86d41-Abstract-Creative_AI_Track.html",
+    "forum_id": "DgTjnTASXW",
+    "verification_urls": [
+      "https://neurips.cc/virtual/2025/loc/san-diego/129305"
+    ]
+  },
+  "e7321f38a5270ccaae69b61c": {
+    "publisher_url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/04440b43c10100305d21cdeb60262e98-Abstract-Creative_AI_Track.html",
+    "forum_id": "XBbW9zpRJ0",
+    "verification_urls": [
+      "https://neurips.cc/virtual/2025/loc/san-diego/129283"
+    ]
+  },
+  "f19a119bae65c080f188a161": {
+    "publisher_url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/919c7c8884daf4268bfe108c31d19784-Abstract-Creative_AI_Track.html",
+    "forum_id": "1NgLhWGEpu",
+    "verification_urls": [
+      "https://neurips.cc/virtual/2025/loc/san-diego/129325"
+    ]
+  },
+  "f2428221284a450971f0dfe9": {
+    "publisher_url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/8a70a1b21bd31d2a68c87aed4f901036-Abstract-Creative_AI_Track.html",
+    "forum_id": "XLdFf7Zarw",
+    "verification_urls": [
+      "https://neurips.cc/virtual/2025/loc/san-diego/129282"
+    ]
+  },
+  "f26a3c58b0e5e08b0a96ea75": {
+    "publisher_url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/afcb54794b58913b166518f91b094305-Abstract-Creative_AI_Track.html",
+    "forum_id": "wiLoIjygWP",
+    "verification_urls": [
+      "https://neurips.cc/virtual/2025/loc/san-diego/129238"
+    ]
+  },
+  "f646acf5d3b6a29926312bfd": {
+    "publisher_url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/a617e1ea2ff32758595d4f01142a7d67-Abstract-Creative_AI_Track.html",
+    "forum_id": "GbCyJlbA00",
+    "verification_urls": [
+      "https://neurips.cc/virtual/2025/loc/san-diego/129299"
+    ]
+  },
+  "fa326d6d570a3de41e2dc99e": {
+    "publisher_url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/57fd8c11123a66899dbb625c7318e986-Abstract-Creative_AI_Track.html",
+    "forum_id": "YO3TTfTZF4",
+    "verification_urls": [
+      "https://neurips.cc/virtual/2025/loc/san-diego/129280"
+    ]
+  },
+  "fabe2f2884fd0da3f9392672": {
+    "publisher_url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/b017db8ecfe8c0b3be8e292c2cb95896-Abstract-Creative_AI_Track.html",
+    "forum_id": "nap90xgOW6",
+    "verification_urls": [
+      "https://neurips.cc/virtual/2025/loc/san-diego/129253"
+    ]
+  },
+  "fcd3ffee1c2433580ac960c5": {
+    "publisher_url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/699cd30e07eb38444f8aa235bdc1de89-Abstract-Creative_AI_Track.html",
+    "forum_id": "pKXJ0wQ3Vn",
+    "verification_urls": [
+      "https://neurips.cc/virtual/2025/loc/san-diego/129250"
+    ]
+  },
+  "fd27b44b0d8b8ed06f55b9aa": {
+    "publisher_url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/e5aa52f25f237df8df9391eedede6a44-Abstract-Creative_AI_Track.html",
+    "forum_id": "3yeBer3J5z",
+    "verification_urls": [
+      "https://neurips.cc/virtual/2025/loc/san-diego/129323"
+    ]
   }
 }
