@@ -440,6 +440,8 @@ WACV 2027 的历史记录 Sparse Groundings 已关联 ICML 2026 Mechanistic Inte
 
 NeurIPS 2026 的 137 篇立场论文中，49 篇已关联 arXiv 版本。新增三篇按完整署名和论文内容复核，其中一篇的 arXiv 页面标记为 ICLR 2026 DL4Code 工作坊版，另一篇是使用不同题名的早期医疗 AI 作者稿。会议摘要、署名、论坛及审稿仍对应 NeurIPS 场次。逐篇依据保存在 `library/paper-links/neurips-2026.json`。[工作坊作者稿](https://arxiv.org/abs/2608.13566v1) · [早期医疗 AI 作者稿](https://arxiv.org/abs/2509.17334v1) · [额外审稿分配作者稿](https://arxiv.org/abs/2602.06078v1)
 
+12 月 2 日为 NeurIPS 2026 主赛道补入 3,827 个固定版本的 arXiv 入口。候选按论坛 ID 与会议记录关联，逐条核对 arXiv 在 DataCite 登记的题名、全体作者和版本，排除出版信息冲突及多篇共用的候选。正式会议的论文与审稿入口各自保留。可用 `python -m scripts.sync_neurips_arxiv_links /path/to/neurips-2026.parquet` 复核。 [候选目录固定版本](https://huggingface.co/datasets/ai-conferences/NeurIPS2026/tree/a8c99e29cf57820539485e02b6e2f91127d616ed/data) · [arXiv DOI 登记示例](https://api.datacite.org/dois/10.48550/arxiv.2605.29761)
+
 NeurIPS 2026 的 5 篇受邀 Annals of Statistics 论文增设 arXiv 入口。按正式记录的题名和完整署名核对 arXiv 版本，详情页同时保留期刊 DOI 入口。主赛道有 1 篇论文的镜像展示标签由 Spotlight 更正为 Oral。[官方期刊展示名单](https://blog.neurips.cc/2026/10/15/announcing-the-neurips-2026-journal-track/) · [官方口头报告页](https://neurips.cc/virtual/2026/poster/155443) · [逐篇核对记录](library/paper-links/neurips-2026.json)
 
 另补入两条期刊展示的阅读入口。Privacy Guarantees 按出版 DOI 的正式名单更正署名顺序，并关联 arXiv v3。Spectral Asymptotics 保留正式 DOI，另提供官方日程链接的作者稿 PDF，已核对 PDF 首页的题名与全体作者。[Privacy Guarantees 作者版](https://arxiv.org/abs/2403.07772v3) · [Spectral Asymptotics 官方展示页](https://neurips.cc/virtual/2026/poster/156640)
