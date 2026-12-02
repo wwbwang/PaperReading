@@ -10,7 +10,7 @@ import { CopyTitle, Keywords, Scores, DetailBody, ExternalAbstractLink, missingA
 import restorationTopics from "./restoration-topics.json";
 import { TopicCloud } from "./TopicCloud.jsx";
 import { AbstractText, PaperAbstract } from "./AbstractText.jsx";
-import { AUTHOR_PREFERENCES_KEY, browserStorage, HIDE_READ_PAPERS_KEY, loadPaperAliases, paperReadingState, PAPER_READING_PREFIX, TOPIC_MODE_KEY } from "../shared/paper-reading-state.mjs";
+import { AUTHOR_PREFERENCES_KEY, browserStorage, cachedPaperAliases, HIDE_READ_PAPERS_KEY, loadPaperAliases, PAPER_ALIASES_KEY, paperReadingState, PAPER_READING_PREFIX, TOPIC_MODE_KEY } from "../shared/paper-reading-state.mjs";
 import { openReadingGroupMenu } from "../shared/reading-group-menu.mjs";
 import "./iclr.css";
 
@@ -88,16 +88,21 @@ export function DashboardContent() {
   const [linkedPaperId] = useState(() => new URLSearchParams(window.location.search).get("paper"));
   const [reading] = useState(() => paperReadingState(browserStorage()));
   const [, setReadingVersion] = useState(0);
-  const [readKeys, setReadKeys] = useState(() => !linkedPaperId && reading.hideRead ? reading.readKeys() : null);
+  const [readKeys, setReadKeys] = useState(() => !linkedPaperId && reading.hideRead ? reading.readKeys({ includeAliases: true }) : null);
   const hideRead = readKeys !== null;
   const editionPrefix = `${venue}/${metadata.year}/`;
   useEffect(() => {
     let active = true;
     function refreshReading() {
-      setReadKeys(!linkedPaperId && reading.hideRead ? reading.readKeys() : null);
+      setReadKeys(!linkedPaperId && reading.hideRead ? reading.readKeys({ includeAliases: true }) : null);
       setReadingVersion(version => version + 1);
     }
     function onStorage(event) {
+      if (event.key === PAPER_ALIASES_KEY) {
+        reading.setAliases(cachedPaperAliases(browserStorage()));
+        refreshReading();
+        return;
+      }
       if (event.key === null || event.key === AUTHOR_PREFERENCES_KEY || event.key === HIDE_READ_PAPERS_KEY
         || event.key === TOPIC_MODE_KEY || event.key.startsWith(PAPER_READING_PREFIX)) refreshReading();
     }
@@ -127,13 +132,7 @@ export function DashboardContent() {
       target?.focus({ preventScroll: true });
     }
     reading.mark(key, read);
-    setReadKeys(keys => {
-      if (!keys) return keys;
-      const next = new Set(keys);
-      if (read) next.add(key);
-      else next.delete(key);
-      return next;
-    });
+    if (hideRead) setReadKeys(reading.readKeys({ includeAliases: true }));
     setReadingVersion(version => version + 1);
   }
   const iclr = venue === "iclr";
@@ -492,7 +491,7 @@ export function DashboardContent() {
           <div className="iclr-table-controls">
             <label className="iclr-hide-read"><input type="checkbox" checked={hideRead} onChange={event => {
               reading.setHideRead(event.target.checked);
-              setReadKeys(event.target.checked ? reading.readKeys() : null);
+              setReadKeys(event.target.checked ? reading.readKeys({ includeAliases: true }) : null);
               setReadingVersion(version => version + 1);
             }} /> 隐藏已读</label>
             {hasRatings && <label><span className="iclr-sr-only">排序方式</span><select value={order} onChange={event => recordFilters({ order: event.target.value })}>
@@ -512,7 +511,7 @@ export function DashboardContent() {
             const isPending = reading.isPending(readingKey);
             const groupMenu = event => openReadingGroupMenu(event, reading,
               { key: readingKey, title: paper.title, label: metadata.label || venue.toUpperCase() }, () => {
-                if (hideRead) setReadKeys(reading.readKeys());
+                if (hideRead) setReadKeys(reading.readKeys({ includeAliases: true }));
                 setReadingVersion(version => version + 1);
               });
             return <li key={paper.id} className="iclr-paper-item" onContextMenu={groupMenu}>

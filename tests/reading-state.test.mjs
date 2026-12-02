@@ -228,6 +228,9 @@ test("canonical read, pending and explicit unread each win over older duplicate 
   assert.deepEqual(now.pendingPapers(), []);
   before.mark(current, true);
   assert.equal(now.isRead(old), true);
+  assert.deepEqual(now.readKeys({ includeAliases: true }), new Set([current, old, middle]));
+  now.mark(old, false);
+  assert.deepEqual(now.readKeys({ includeAliases: true }), new Set());
 });
 
 test("duplicate pending entries collapse to the newest and remain scoped to their edition", () => {
@@ -249,6 +252,7 @@ test("journal papers assigned to a new year retain their reading and queue state
   assert.deepEqual(after.pendingPapers().map(p => p.url), ["/pr/2027/?paper=paper"]);
   before.mark(old, true);
   assert.deepEqual(after.readKeys(), new Set([current]));
+  assert.deepEqual(after.readKeys({ includeAliases: true }), new Set([current, old]));
   after.mark(current, false);
   assert.equal(after.isRead(old), false);
 });

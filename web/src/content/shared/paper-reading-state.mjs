@@ -3,7 +3,7 @@ export const PAPER_READING_PREFIX = "paperreading.read.v1:";
 export const HIDE_READ_PAPERS_KEY = "paperreading.hide-read.v1";
 export const TOPIC_MODE_KEY = "paperreading.topic-mode.v1";
 export const READING_GROUPS_KEY = "paperreading.reading-groups.v1";
-const PAPER_ALIASES_KEY = "paperreading.paper-aliases.v1";
+export const PAPER_ALIASES_KEY = "paperreading.paper-aliases.v1";
 let aliasRequest;
 
 export function browserStorage() {
@@ -20,7 +20,7 @@ function pendingEntry(value) {
   } catch { return null; }
 }
 
-function cachedAliases(storage) {
+export function cachedPaperAliases(storage) {
   try { return JSON.parse(storage?.getItem(PAPER_ALIASES_KEY) || "{}"); }
   catch { return {}; }
 }
@@ -35,7 +35,7 @@ export async function loadPaperAliases(storage) {
     }).catch(() => { aliasRequest = undefined; return null; });
   }
   const aliases = await aliasRequest;
-  if (!aliases) return cachedAliases(storage);
+  if (!aliases) return cachedPaperAliases(storage);
   try {
     const text = JSON.stringify(aliases);
     if (storage?.getItem(PAPER_ALIASES_KEY) !== text) storage?.setItem(PAPER_ALIASES_KEY, text);
@@ -43,7 +43,7 @@ export async function loadPaperAliases(storage) {
   return aliases;
 }
 
-export function paperReadingState(storage, aliases = cachedAliases(storage)) {
+export function paperReadingState(storage, aliases = cachedPaperAliases(storage)) {
   const previousRead = new Set();
   const sessionChanges = new Map();
   const destinations = new Map(), sources = new Map();
@@ -165,7 +165,16 @@ export function paperReadingState(storage, aliases = cachedAliases(storage)) {
   return {
     setAliases,
     isRead: key => get(key) === "1",
-    readKeys: () => new Set([...savedKeys(new Set(legacyRead()))].filter(key => get(key) === "1")),
+    readKeys({ includeAliases = false } = {}) {
+      const keys = new Set([...savedKeys(new Set(legacyRead()))].filter(key => get(key) === "1"));
+      if (includeAliases) {
+        // An edition can still be open with obsolete IDs after the index is rebuilt.
+        for (const [alias, key] of destinations) {
+          if (keys.has(key)) keys.add(alias);
+        }
+      }
+      return keys;
+    },
     get hideRead() {
       if (sessionHideRead !== undefined) return sessionHideRead;
       try { return storage.getItem(HIDE_READ_PAPERS_KEY) === "1"; }
