@@ -68,9 +68,9 @@ def main():
     for label, items in evidence.items():
         audit["groupIds"][label] = sorted(items)
         audit["groupSources"][label] = SCHEDULE
-    audit["groupEvidence"] = {label: dict(sorted(items.items())) for label, items in evidence.items()}
+    audit.setdefault("groupEvidence", {}).update({label: dict(sorted(items.items())) for label, items in evidence.items()})
     audit["scheduleSnapshot"] = cache.sources[-1]
-    audit["sources"] = [SCHEDULE, SITE + "/Downloads/2025"]
+    audit["sources"] = list(dict.fromkeys([*audit.get("sources", ()), SCHEDULE, SITE + "/Downloads/2025"]))
     audit["note"] = (
         f"主会 {len(evidence['Poster']):,} 篇正式论文均关联官方海报页面，"
         f"其中 {len(boards):,} 篇有展示时段和展板号。"
