@@ -1583,6 +1583,15 @@
         "bmvc-2025-988": "https://bmvc2025.bmva.org/programme/tuesday/#:~:text=Ink%20Enhancement%20for%20Ancient%20Bamboo%20Manuscripts%20Using%20Iterative%20Restoration%2DDegradation%20Adversarial%20Learning",
         "bmvc-2025-992": "https://bmvc2025.bmva.org/programme/monday/#:~:text=Dual%20Polarity%20Prompts%20with%20Stochastic%20Entropy%20Perturbation%20for%20Label%20Noise",
         "bmvc-2025-999": "https://bmvc2025.bmva.org/programme/tuesday/#:~:text=Lid%2DLab%2DNeRF%3A%20Generating%20Temporally%20Consistent%2C%20Labelled%20LiDAR%20Point%20Clouds%20using%20Neural%20Radiance%20Fields"
+      },
+      "Best Presentation": {
+        "bmvc-2025-1058": "https://bmvc2025.bmva.org/#:~:text=Atomizer%3A%20Generalizing%20to%20unseen%20modalities%20by%20breaking%20images%20down%20to%20a%20set%20of%20scalars"
+      },
+      "Best Poster": {
+        "bmvc-2025-18": "https://bmvc2025.bmva.org/#:~:text=Volumetric%20Temporal%20Texture%20for%20Smoke%20Stylization%20using%20Dynamic%20Radiance%20Fields"
+      },
+      "Best Paper": {
+        "bmvc-2025-26": "https://bmvc2025.bmva.org/#:~:text=Guiding%20a%20diffusion%20model%20with%20itself%20using%20sliding%20windows"
       }
     }
   },
@@ -2948,7 +2957,11 @@
       "Oral": "https://cvpr.thecvf.com/virtual/2025/events/oral",
       "Highlight": "https://cvpr.thecvf.com/Conferences/2025/AcceptedPapers",
       "Poster": "https://cvpr.thecvf.com/Conferences/2025/AcceptedPapers",
-      "Award Candidate": "https://safie.hatenablog.com/entry/cvpr2025"
+      "Award Candidate": "https://media.eventhosts.cc/Conferences/CVPR2025/CVPR_main_conf_2025.pdf",
+      "Best Student Paper": "https://cvpr.thecvf.com/Conferences/2025/News/Awards_Press",
+      "Honorable Mention": "https://cvpr.thecvf.com/Conferences/2025/News/Awards_Press",
+      "Best Paper": "https://cvpr.thecvf.com/Conferences/2025/News/Awards_Press",
+      "Student Honorable Mention": "https://cvpr.thecvf.com/Conferences/2025/News/Awards_Press"
     },
     "authoritative": [
       "Oral",
@@ -5830,12 +5843,14 @@
         "882c2588ec"
       ]
     },
-    "note": "主会日程逐篇列出 95 篇 Oral 和 2,871 篇 Poster，官网录取表标注 388 篇 Highlight。手册概览列出 96 篇 Oral、387 篇 Highlight 和 15 篇奖项候选，开幕式投影片上的候选总数为 14。Award Candidate 筛选覆盖两份逐篇记录共同列出的 14 篇。镜像另列《Reconstruction vs. Generation: Taming Optimization Dilemma in Latent Diffusion Models》，其候选身份仍待核实。Oral 和 Highlight 可同时具有 Poster 标签。",
+    "note": "主会日程逐篇列出 95 篇 Oral 和 2,871 篇 Poster，官网录取表标注 388 篇 Highlight。手册概览列出 96 篇 Oral、387 篇 Highlight 和 15 篇奖项候选，开幕式投影片上的候选总数为 14。Award Candidate 筛选覆盖主会手册逐篇标注奖杯的 14 篇。镜像另列《Reconstruction vs. Generation: Taming Optimization Dilemma in Latent Diffusion Models》，其候选身份仍待核实。Oral 和 Highlight 可同时具有 Poster 标签。",
     "source": "https://media.eventhosts.cc/Conferences/CVPR2025/CVPR_main_conf_2025.pdf#page=3",
     "sources": [
       "https://raw.githubusercontent.com/papercopilot/paperlists/54e24b262a44214af4698e569eccab99f4f7ec87/cvpr/cvpr2025.json",
-      "https://hirokatsukataoka.net/temp/presen/250616CVPR2025Report_FinalizedVer.pdf#page=13",
-      "https://safie.hatenablog.com/entry/cvpr2025"
+      "https://hirokatsukataoka.net/temp/presen/250616CVPR2025Report_FinalizedVer.pdf#page=14",
+      "https://safie.hatenablog.com/entry/cvpr2025",
+      "https://cvpr.thecvf.com/Conferences/2025/News/Awards_Press",
+      "https://media.eventhosts.cc/Conferences/CVPR2025/CVPR_main_conf_2025.pdf"
     ],
     "groupEvidence": {
       "Poster": {
@@ -9197,6 +9212,37 @@
         "35246": "https://cvpr.thecvf.com/virtual/2025/poster/35246",
         "35255": "https://cvpr.thecvf.com/virtual/2025/poster/35255",
         "35256": "https://cvpr.thecvf.com/virtual/2025/poster/35256"
+      },
+      "Award Candidate": {
+        "32459": "https://media.eventhosts.cc/Conferences/CVPR2025/CVPR_main_conf_2025.pdf#page=20",
+        "32867": "https://media.eventhosts.cc/Conferences/CVPR2025/CVPR_main_conf_2025.pdf#page=20",
+        "33073": "https://media.eventhosts.cc/Conferences/CVPR2025/CVPR_main_conf_2025.pdf#page=9",
+        "33202": "https://media.eventhosts.cc/Conferences/CVPR2025/CVPR_main_conf_2025.pdf#page=32",
+        "33434": "https://media.eventhosts.cc/Conferences/CVPR2025/CVPR_main_conf_2025.pdf#page=43",
+        "33593": "https://media.eventhosts.cc/Conferences/CVPR2025/CVPR_main_conf_2025.pdf#page=43",
+        "33821": "https://media.eventhosts.cc/Conferences/CVPR2025/CVPR_main_conf_2025.pdf#page=32",
+        "33969": "https://media.eventhosts.cc/Conferences/CVPR2025/CVPR_main_conf_2025.pdf#page=20",
+        "34172": "https://media.eventhosts.cc/Conferences/CVPR2025/CVPR_main_conf_2025.pdf#page=66",
+        "34330": "https://media.eventhosts.cc/Conferences/CVPR2025/CVPR_main_conf_2025.pdf#page=20",
+        "34343": "https://media.eventhosts.cc/Conferences/CVPR2025/CVPR_main_conf_2025.pdf#page=55",
+        "34657": "https://media.eventhosts.cc/Conferences/CVPR2025/CVPR_main_conf_2025.pdf#page=55",
+        "34758": "https://media.eventhosts.cc/Conferences/CVPR2025/CVPR_main_conf_2025.pdf#page=66",
+        "35152": "https://media.eventhosts.cc/Conferences/CVPR2025/CVPR_main_conf_2025.pdf#page=55"
+      },
+      "Best Student Paper": {
+        "32881": "https://cvpr.thecvf.com/Conferences/2025/News/Awards_Press#:~:text=Neural%20Inverse%20Rendering%20from%20Propagating%20Light"
+      },
+      "Honorable Mention": {
+        "33073": "https://cvpr.thecvf.com/Conferences/2025/News/Awards_Press#:~:text=Molmo%20and%20PixMo%3A%20Open%20Weights%20and%20Open%20Data%20for%20State%2Dof%2Dthe%2DArt%20Vision%2DLanguage%20Models",
+        "33202": "https://cvpr.thecvf.com/Conferences/2025/News/Awards_Press#:~:text=MegaSaM%3A%20Accurate%2C%20Fast%20and%20Robust%20Structure%20and%20Motion%20from%20Casual%20Dynamic%20Videos",
+        "33593": "https://cvpr.thecvf.com/Conferences/2025/News/Awards_Press#:~:text=Navigation%20World%20Models",
+        "34657": "https://cvpr.thecvf.com/Conferences/2025/News/Awards_Press#:~:text=3D%20Student%20Splatting%20and%20Scooping"
+      },
+      "Best Paper": {
+        "33969": "https://cvpr.thecvf.com/Conferences/2025/News/Awards_Press#:~:text=VGGT%3A%20Visual%20Geometry%20Grounded%20Transformer"
+      },
+      "Student Honorable Mention": {
+        "34758": "https://cvpr.thecvf.com/Conferences/2025/News/Awards_Press#:~:text=Generative%20Multimodal%20Pretraining%20with%20Discrete%20Diffusion%20Timestep%20Tokens"
       }
     }
   },
@@ -10013,7 +10059,11 @@
       "Award Candidate": "https://media.eventhosts.cc/Conferences/CVPR2026/CVPR_main_conf_2026_15.pdf",
       "CVPR Compute Gold Star": "https://cvpr.thecvf.com/Conferences/2026/ComputeReporting",
       "CVPR Compute Transparency Champion": "https://cvpr.thecvf.com/Conferences/2026/ComputeReporting",
-      "Efficient CVPR Badge": "https://cvpr.thecvf.com/Conferences/2026/ComputeReporting"
+      "Efficient CVPR Badge": "https://cvpr.thecvf.com/Conferences/2026/ComputeReporting",
+      "Best Student Paper": "https://cvpr.thecvf.com/Conferences/2026/News/Best_Papers",
+      "Best Paper": "https://cvpr.thecvf.com/Conferences/2026/News/Best_Papers",
+      "Honorable Mention": "https://cvpr.thecvf.com/Conferences/2026/News/Best_Papers",
+      "Student Honorable Mention": "https://cvpr.thecvf.com/Conferences/2026/News/Best_Papers"
     },
     "authoritative": [
       "Oral",
@@ -10026,7 +10076,8 @@
       "https://cvpr.thecvf.com/Conferences/2026/Schedule?type=Poster",
       "https://cvpr.thecvf.com/virtual/2026/events/Highlights2026",
       "https://cvpr.thecvf.com/Conferences/2026/News/Technical_Program",
-      "https://hirokatsukataoka.net/temp/presen/260611CVPR2026Report_FinalizedVer.pdf#page=24"
+      "https://hirokatsukataoka.net/temp/presen/260611CVPR2026Report_FinalizedVer.pdf#page=24",
+      "https://cvpr.thecvf.com/Conferences/2026/News/Best_Papers"
     ],
     "groupIds": {
       "Poster": [
@@ -19005,6 +19056,19 @@
         "f845c9bd522aaa0c2af4b9f8": "https://media.eventhosts.cc/Conferences/CVPR2026/CVPR_main_conf_2026_15.pdf#page=35",
         "fd19107422290c062f19207b": "https://media.eventhosts.cc/Conferences/CVPR2026/CVPR_main_conf_2026_15.pdf#page=20",
         "ff6e90682ad7d22581423845": "https://media.eventhosts.cc/Conferences/CVPR2026/CVPR_main_conf_2026_15.pdf#page=57"
+      },
+      "Best Student Paper": {
+        "681b583c7fa9c569a4e74b30": "https://cvpr.thecvf.com/Conferences/2026/News/Best_Papers#:~:text=Native%20and%20Compact%20Structured%20Latents%20for%203D%20Generation"
+      },
+      "Best Paper": {
+        "7707b5dd176c00d5ee504a0a": "https://cvpr.thecvf.com/Conferences/2026/News/Best_Papers#:~:text=Efficiently%20Reconstructing%20Dynamic%20Scenes%20One%20D4RT%20at%20a%20Time"
+      },
+      "Honorable Mention": {
+        "9ca11f54c555958093003d65": "https://cvpr.thecvf.com/Conferences/2026/News/Best_Papers#:~:text=NitroGen%3A%20An%20Open%20Foundation%20Model%20for%20Generalist%20Gaming%20Agents",
+        "f845c9bd522aaa0c2af4b9f8": "https://cvpr.thecvf.com/Conferences/2026/News/Best_Papers#:~:text=SAM%203D%3A%203Dfy%20Anything%20in%20Images"
+      },
+      "Student Honorable Mention": {
+        "ff6e90682ad7d22581423845": "https://cvpr.thecvf.com/Conferences/2026/News/Best_Papers#:~:text=ChordEdit%3A%20One%2DStep%20Low%2DEnergy%20Transport%20for%20Image%20Editing"
       }
     }
   },
@@ -19209,7 +19273,7 @@
       "Oral": "https://eccv.ecva.net/virtual/2026/events/oral",
       "Spotlight": "https://eccv.ecva.net/virtual/2026/events/spotlight",
       "Poster": "https://eccv.ecva.net/Conferences/2026/AcceptedPapers",
-      "Award Candidate": "https://tho-kn.github.io/projects/LAYS/static/images/Award_Candidate.jpg",
+      "Award Candidate": "https://bsky.app/profile/eccv.bsky.social/post/3mv5nc3ds7c27",
       "Best Paper": "https://eccv.ecva.net/virtual/2026/awards_detail",
       "Best Paper Honorable Mention": "https://eccv.ecva.net/virtual/2026/awards_detail"
     },
@@ -25065,6 +25129,18 @@
         "fd455786fa6d49621cca5a10": "https://eccv.ecva.net/virtual/2026/spotlight/6193",
         "fed77e9ac40ede2feb5e0e2b": "https://eccv.ecva.net/virtual/2026/spotlight/6198",
         "ffb9653eb13764bc824359aa": "https://eccv.ecva.net/virtual/2026/spotlight/6149"
+      },
+      "Award Candidate": {
+        "1b11f73bcf155cd2d2fd7420": "https://bsky.app/profile/eccv.bsky.social/post/3mv5nc3ds7c27",
+        "26c55ac395e8f0d6fa8f04ef": "https://bsky.app/profile/eccv.bsky.social/post/3mv5nc3ds7c27",
+        "2ffa7841eaa06320af9ef6ca": "https://bsky.app/profile/eccv.bsky.social/post/3mv5nc3ds7c27",
+        "4923622240084b5ae7ec7f50": "https://bsky.app/profile/eccv.bsky.social/post/3mv5nc3ds7c27",
+        "8af642f9ee2984705d499898": "https://bsky.app/profile/eccv.bsky.social/post/3mv5nc3ds7c27",
+        "99f9ff9de9590faaa48a31e6": "https://bsky.app/profile/eccv.bsky.social/post/3mv5nc3ds7c27",
+        "a97536d27625b32c0721598a": "https://bsky.app/profile/eccv.bsky.social/post/3mv5nc3ds7c27",
+        "d050a5204629edf9694b68c4": "https://bsky.app/profile/eccv.bsky.social/post/3mv5nc3ds7c27",
+        "dfb87b0b2a13b6074219ea6d": "https://bsky.app/profile/eccv.bsky.social/post/3mv5nc3ds7c27",
+        "fe953ffc82b3c686dea7c79f": "https://bsky.app/profile/eccv.bsky.social/post/3mv5nc3ds7c27"
       }
     },
     "note": "六场海报共 2,834 篇，按官方展示编号核对。Oral、Spotlight 可同时具有 Poster 标签。另有 1 篇仅见于 Springer 论文集，暂无会议展示记录。大会投影片公布了 10 篇奖项候选，官方奖项页公布了 1 篇最佳论文和 2 篇最佳论文荣誉提名，均已按题名和署名逐篇对应 Springer 正式论文集。",
@@ -25076,7 +25152,8 @@
       "https://cde.nus.edu.sg/ece/news/nus-ece-research-selected-as-eccv-2026-award-candidate/",
       "https://engr.ucr.edu/news/2026/09/21/bcoe-computer-vision-research-earns-recognition-eccv-2026",
       "https://gradientspaces.stanford.edu/",
-      "https://hsee.sztu.edu.cn/info/1109/4150.htm"
+      "https://hsee.sztu.edu.cn/info/1109/4150.htm",
+      "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:opdmel2jeaopomn66tref5gd/bafkreihwylmgx6t66gj3ti64zkdcpgyxgwqql6u2rohgqqluip3vagvf5u"
     ]
   },
   "eccv/2027": {
@@ -25442,7 +25519,11 @@
       "Oral": "https://iccv.thecvf.com/virtual/2025/events/oral",
       "Highlight": "https://iccv.thecvf.com/Conferences/2025/AcceptedPapers",
       "Poster": "https://iccv.thecvf.com/static/virtual/data/iccv-2025-orals-posters.json",
-      "Award Candidate": "https://hirokatsukataoka.net/temp/presen/251031ICCV2025Report_FinalizedVer.pdf#page=26"
+      "Award Candidate": "https://media.eventhosts.cc/Conferences/ICCV2025/iccv25_main_program.pdf",
+      "Best Student Paper Honorable Mention": "https://hirokatsukataoka.net/temp/presen/251031ICCV2025Report_FinalizedVer.pdf",
+      "Best Student Paper": "https://www.thecvf.com/?page_id=413",
+      "Best Paper": "https://www.thecvf.com/?page_id=413",
+      "Honorable Mention": "https://www.thecvf.com/?page_id=413"
     },
     "authoritative": [
       "Oral",
@@ -28154,7 +28235,7 @@
         "fdcdb9d721"
       ]
     },
-    "note": "官方日程的 2,701 篇海报已与 CVF 论文集逐篇核对。Oral 和 Highlight 可与海报标签同时出现。13 篇奖项候选按开幕式公布的名单逐篇核对。",
+    "note": "官方日程的 2,701 篇海报已与 CVF 论文集逐篇核对。Oral 和 Highlight 可与海报标签同时出现。13 篇奖项候选按主会节目册的奖杯标记和开幕式公布的名单逐篇核对。",
     "groupEvidence": {
       "Poster": {
         "0046c4de61": "https://iccv.thecvf.com/virtual/2025/poster/1845",
@@ -31189,8 +31270,40 @@
         "980": "https://iccv.thecvf.com/virtual/2025/poster/980",
         "985": "https://iccv.thecvf.com/virtual/2025/poster/985",
         "fdcdb9d721": "https://iccv.thecvf.com/virtual/2025/poster/2213"
+      },
+      "Award Candidate": {
+        "1094": "https://media.eventhosts.cc/Conferences/ICCV2025/iccv25_main_program.pdf#page=8",
+        "136": "https://media.eventhosts.cc/Conferences/ICCV2025/iccv25_main_program.pdf#page=39",
+        "141": "https://media.eventhosts.cc/Conferences/ICCV2025/iccv25_main_program.pdf#page=18",
+        "1634": "https://media.eventhosts.cc/Conferences/ICCV2025/iccv25_main_program.pdf#page=29",
+        "1665": "https://media.eventhosts.cc/Conferences/ICCV2025/iccv25_main_program.pdf#page=39",
+        "2583": "https://media.eventhosts.cc/Conferences/ICCV2025/iccv25_main_program.pdf#page=18",
+        "2675": "https://media.eventhosts.cc/Conferences/ICCV2025/iccv25_main_program.pdf#page=50",
+        "373": "https://media.eventhosts.cc/Conferences/ICCV2025/iccv25_main_program.pdf#page=29",
+        "390": "https://media.eventhosts.cc/Conferences/ICCV2025/iccv25_main_program.pdf#page=39",
+        "545": "https://media.eventhosts.cc/Conferences/ICCV2025/iccv25_main_program.pdf#page=50",
+        "68": "https://media.eventhosts.cc/Conferences/ICCV2025/iccv25_main_program.pdf#page=50",
+        "750": "https://media.eventhosts.cc/Conferences/ICCV2025/iccv25_main_program.pdf#page=39",
+        "973": "https://media.eventhosts.cc/Conferences/ICCV2025/iccv25_main_program.pdf#page=60"
+      },
+      "Best Student Paper Honorable Mention": {
+        "141": "https://hirokatsukataoka.net/temp/presen/251031ICCV2025Report_FinalizedVer.pdf#page=42"
+      },
+      "Best Student Paper": {
+        "2675": "https://www.thecvf.com/?page_id=413#:~:text=FlowEdit%3A%20Inversion%2DFree%20Text%2DBased%20Editing%20Using%20Pre%2DTrained%20Flow%20Models"
+      },
+      "Best Paper": {
+        "390": "https://www.thecvf.com/?page_id=413#:~:text=Generating%20Physically%20Stable%20and%20Buildable%20Brick%20Structures%20from%20Text"
+      },
+      "Honorable Mention": {
+        "973": "https://www.thecvf.com/?page_id=413#:~:text=Spatially%2DVarying%20Autofocus"
       }
-    }
+    },
+    "sources": [
+      "https://hirokatsukataoka.net/temp/presen/251031ICCV2025Report_FinalizedVer.pdf",
+      "https://media.eventhosts.cc/Conferences/ICCV2025/iccv25_main_program.pdf",
+      "https://www.thecvf.com/?page_id=413"
+    ]
   },
   "iccv/2026": {
     "source": "https://iccv.thecvf.com/",
@@ -31849,7 +31962,11 @@
     },
     "groupSources": {
       "Oral": "https://wacv2025.thecvf.com/wp-content/uploads/2025/02/wacv_2025_program_11.pdf",
-      "Poster": "https://wacv2025.thecvf.com/wp-content/uploads/2025/02/WACV-2025-Program.pdf"
+      "Poster": "https://wacv2025.thecvf.com/wp-content/uploads/2025/02/WACV-2025-Program.pdf",
+      "Best Student Paper": "https://drzhang.org/news/PAMI_TC_2025-3/",
+      "Best Paper (Applications)": "https://drzhang.org/news/PAMI_TC_2025-3/",
+      "Best Student Paper Honorable Mention": "https://drzhang.org/news/PAMI_TC_2025-3/",
+      "Best Paper (Algorithms)": "https://drzhang.org/news/PAMI_TC_2025-3/"
     },
     "note": "按主会程序册的五场海报核对，包含现场和线上展示。929 篇 CVF 正式论文均可筛选 Poster，口头报告可同时具有 Oral 和 Poster。",
     "groupIds": {
@@ -33924,8 +34041,23 @@
         "fa9e06aad9": "https://wacv2025.thecvf.com/wp-content/uploads/2025/02/wacv_2025_program_11.pdf#page=11",
         "fc2e978653": "https://wacv2025.thecvf.com/wp-content/uploads/2025/02/wacv_2025_program_11.pdf#page=25",
         "ff5cb5009f": "https://wacv2025.thecvf.com/wp-content/uploads/2025/02/wacv_2025_program_11.pdf#page=20"
+      },
+      "Best Student Paper": {
+        "009a2f2948": "https://drzhang.org/news/PAMI_TC_2025-3/#:~:text=GeoDiffuser%3A%20Geometry%2DBased%20Image%20Editing%20with%20Diffusion%20Models"
+      },
+      "Best Paper (Applications)": {
+        "5555b2e676": "https://drzhang.org/news/PAMI_TC_2025-3/#:~:text=Optimizing%20Vision%2DLanguage%20Model%20for%20Road%20Crossing%20Intention%20Estimation"
+      },
+      "Best Student Paper Honorable Mention": {
+        "d3246ec2a5": "https://drzhang.org/news/PAMI_TC_2025-3/#:~:text=Cross%2Ddomain%20and%20Cross%2Ddimension%20Learning%20for%20Image%2Dto%2DGraph%20Transformers"
+      },
+      "Best Paper (Algorithms)": {
+        "e983ae53b9": "https://drzhang.org/news/PAMI_TC_2025-3/#:~:text=RayGauss%3A%20Volumetric%20Gaussian%2DBased%20Ray%20Casting%20for%20Photorealistic%20Novel%20View%20Synthesis"
       }
-    }
+    },
+    "sources": [
+      "https://drzhang.org/news/PAMI_TC_2025-3/"
+    ]
   },
   "wacv/2026": {
     "groups": {
