@@ -323,14 +323,27 @@ class ReviewTextTests(unittest.TestCase):
         self.assertNotIn('"private"', raw)
 
     def test_rate_limit_does_not_switch_transport_or_retry_until_cooldown(self):
-        error = HTTPError("https://api2.openreview.net/notes", 429, "Limited", {}, io.BytesIO())
-        with patch.object(review_text, "build_opener") as opener:
+        error = HTTPError("https://api2.openreview.net/notes", 429, "Limited", {"Retry-After": "300"}, io.BytesIO())
+        now = time.time()
+        cached, = review_text.store_review_batch(
+            2027, [{"id": "paper-a", "notes": [note()]}], self.root,
+            retrieved_at="2020-01-01T00:00:00+00:00")
+        with patch.object(review_text, "build_opener") as opener, patch.object(review_text.time, "time") as clock:
+            clock.return_value = now
             opener.return_value.open.side_effect = error
-            for paper in ("paper-a", "paper-b"):
-                result, status = review_text.retrieve(2027, paper, self.root)
-                self.assertEqual((status, result["browser_status"]), (503, "rate_limited"))
+            result, status = review_text.retrieve(2027, "paper-b", self.root)
+            self.assertEqual((status, result["browser_status"]), (503, "rate_limited"))
+            clock.return_value = now + 61
+            result, status = review_text.retrieve(2025, "paper-b", self.root, venue="icml", refresh=True)
+            self.assertEqual((status, result["browser_status"]), (503, "rate_limited"))
+            result, status = review_text.retrieve(2027, "paper-a", self.root, refresh=True)
+            self.assertEqual((status, result["stale"], result["reviews"]), (200, True, cached["reviews"]))
+            self.assertEqual(review_text.cached_review(2027, "paper-a", self.root)[0], cached)
             self.assertEqual(opener.return_value.open.call_count, 1)
             self.browser_mock.assert_not_called()
+            clock.return_value = now + 301
+            self.assertEqual(review_text.retrieve(2027, "paper-b", self.root, refresh=True)[1], 503)
+            self.assertEqual(opener.return_value.open.call_count, 2)
 
     def test_inconsistent_http_pages_keep_cached_reviews(self):
         original = review_text.store_review_batch(

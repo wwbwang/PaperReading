@@ -11,6 +11,7 @@ import threading
 import time
 from datetime import datetime, timezone
 from contextlib import closing
+from email.utils import parsedate_to_datetime
 from pathlib import Path
 from urllib.error import HTTPError, URLError
 from urllib.parse import urlencode
@@ -40,6 +41,7 @@ TEXT_FIELDS = {
 _guard = threading.Lock()
 _blocked_until = 0
 _rate_limited_until = 0
+RATE_LIMIT_MESSAGE = "OpenReview 正在限流，请稍后重试。"
 _browser_verification_until = 0
 REVIEW_MAX_AGE = 7 * 86400
 _refresh_slot = threading.BoundedSemaphore(1)
@@ -48,6 +50,21 @@ _refresh_after = {}
 
 class BrowserVerificationRequired(Exception):
     """OpenReview can return its verification HTML with HTTP 200."""
+
+
+def rate_limit_deadline(error, now):
+    value = str((error.headers or {}).get("Retry-After", "")).strip()
+    try:
+        if re.fullmatch(r"[0-9]+", value):
+            return max(now + 60, now + int(value))
+        if value:
+            retry_at = parsedate_to_datetime(value)
+            if retry_at.tzinfo is None:
+                retry_at = retry_at.replace(tzinfo=timezone.utc)
+            return max(now + 60, retry_at.timestamp())
+    except (ValueError, TypeError, OverflowError):
+        pass
+    return now + 60
 
 
 def timestamp():
@@ -295,7 +312,7 @@ def retrieve(year, paper_id, root=ROOT, *, refresh=False, input_path=None, venue
             if cached and cached.get("status") == "available":
                 return {**cached, "stale": True, "message": "OpenReview 正在限流，显示上次成功获取的公开评价。"}, 200
             return {"status": "blocked", "paper_id": paper_id, "reviews": [],
-                    "browser_status": "rate_limited", "message": "OpenReview 正在限流，请一分钟后重试。"}, 503
+                    "browser_status": "rate_limited", "message": RATE_LIMIT_MESSAGE}, 503
         if input_path is None and time.time() < _browser_verification_until and (not refresh or public_http_only):
             if cached and cached.get("status") == "available":
                 return cached, 200
@@ -353,14 +370,16 @@ def retrieve(year, paper_id, root=ROOT, *, refresh=False, input_path=None, venue
             verification = isinstance(error, BrowserVerificationRequired)
             code = error.code if isinstance(error, HTTPError) else 200 if verification else None
             blocked = verification or code in (403, 429)
-            if blocked and time.time() >= _blocked_until:
-                _blocked_until = time.time() + (60 if code == 429 else 900)
+            if code == 429:
+                _rate_limited_until = rate_limit_deadline(error, time.time())
+            elif blocked and time.time() >= _blocked_until:
+                _blocked_until = time.time() + 900
             failure = {"source": "openreview", "year": year, "paper_id": paper_id,
                        "retrieved_at": timestamp(), "http_status": code, "error": type(error).__name__}
             save(raw_dir / "last_error.json", failure)
             try:
                 if code == 429:
-                    raise BrowserReviewError("rate_limited", "OpenReview 正在限流，请一分钟后重试。")
+                    raise BrowserReviewError("rate_limited", RATE_LIMIT_MESSAGE)
                 if public_http_only:
                     raise BrowserReviewError("unavailable", "OpenReview 暂未返回此会议的公开审稿，请稍后重试。")
                 pages = retrieve_pages(year, paper_id) if venue == "iclr" else retrieve_pages(year, paper_id, venue)
@@ -369,7 +388,7 @@ def retrieve(year, paper_id, root=ROOT, *, refresh=False, input_path=None, venue
             except BrowserReviewError as browser_error:
                 save(raw_dir / "last_error.json", {**failure, "browser_status": browser_error.status})
                 if browser_error.status == "rate_limited":
-                    _rate_limited_until = time.time() + 60
+                    _rate_limited_until = max(_rate_limited_until, time.time() + 60)
                 elif browser_error.status == "verification_required":
                     _browser_verification_until = time.time() + 900
                 message = str(browser_error)
