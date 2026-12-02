@@ -1,9 +1,39 @@
 import unittest
 
+from scripts.sync_vision_presentations import LABELS, match_entries, structured_entries
 from scripts.sync_vision_resources import CVPR_POSTER, CVPR_SLIDES, match_cvpr_media, match_resources
+from scripts.sync_wacv_2025_presentations import programme_links
 
 
 class VisionResourceTests(unittest.TestCase):
+    def test_presentation_links_keep_the_official_poster_identity_after_a_title_change(self):
+        paper = {"id": "42", "title": "New proceedings title", "authors": ["Ana Ruiz", "Pat Lee"],
+                 "paper_url": "https://openaccess.thecvf.com/content/ICCV2025/html/example.html"}
+        event = {"id": 42, "name": "Prior programme title", "authors": [{"fullname": name} for name in paper["authors"]],
+                 "sourceurl": "thecvf.com/ICCV/2025/Conference", "eventtype": "Poster", "visible": True,
+                 "virtualsite_url": "/virtual/2025/poster/42"}
+        ids = {label: set() for label in LABELS}
+        ids.update(Poster={"42"}, Highlight={"42"})
+
+        def match(*events):
+            rows = structured_entries("iccv", 2025, {"count": len(events), "results": events, "next": None})
+            return match_entries([paper], rows, ids)
+
+        url = "https://iccv.thecvf.com/virtual/2025/poster/42"
+        self.assertEqual(match(event), {"Poster": {"42": url}, "Highlight": {"42": url}, "Oral": {}, "Spotlight": {}})
+        self.assertFalse(match(dict(event, sourceurl="workshop"))["Poster"])
+        self.assertFalse(match(dict(event, authors=[{"fullname": "Other author"}]))["Poster"])
+        self.assertFalse(match(event, dict(event, id=43, name=paper["title"],
+                                           virtualsite_url="/virtual/2025/poster/43"))["Poster"])
+
+    def test_wacv_programme_link_uses_start_page_of_split_entry_with_matching_authors(self):
+        paper = {"id": "p", "title": "Split title", "authors": ["Ana Ruiz", "Pat Lee"]}
+        url = "https://wacv2025.thecvf.com/programme.pdf"
+        pages = {20: "previoustextsplit", 21: "titleanaruizpatlee"}
+        self.assertEqual(programme_links([paper], {"p"}, {}, pages, url), {"p": url + "#page=20"})
+        self.assertEqual(programme_links([paper], {"p"}, {}, {**pages, 21: "titleanaruizotherauthor"}, url), {})
+        self.assertEqual(programme_links([paper], {"p"}, {}, {**pages, 22: "splittitleanaruizpatlee"}, url), {})
+
     def test_resource_uses_official_title_and_full_roster_without_replacing_curated_links(self):
         paper = {"id": "paper", "title": "Final title", "title_aliases": ["Schedule title"],
                  "authors": ["Ana García", "Pat Lee"], "paper_url": "https://example.org/paper"}
