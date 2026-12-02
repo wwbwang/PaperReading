@@ -504,6 +504,8 @@ IJCAI 的关键词取自官方论文详情的 Keywords 字段，保留完整的�
 
 AAAI 2025 和 2026 的 Poster 标签按大会官网发布的 PDF 日程核对。2025 年的 2,210 行含 3 行重复，去重后收录 2,207 条，其中 2,198 条已关联正式出版。2026 年收录 4,650 条，其中 4,644 条已关联正式出版。其余 15 条标为「仅日程收录」，题名与署名链接到具体 PDF 页，独立出版状态待核实，主技术赛道录取统计沿用原口径。M2PA 的 ACL Findings 版本、GazeLink 的 ISEF 摘要等作为独立来源链接。运行 `python scripts/sync_aaai_posters.py --year 2025` 或 `--year 2026` 可复核，提取 PDF 表格需要 PyMuPDF。[AAAI 2025 海报日程](https://aaai.org/conference/aaai/aaai-25/main-technical-track/) · [AAAI 2026 海报日程](https://aaai.org/conference/aaai/aaai-26/aaai-26-know-before-you-go/#poster-board-display-locations) · [逐篇核对记录](library/presentations/aaai-poster-matches.jsonl)
 
+两届共有 6,857 条 Poster 标签直达官方 PDF 对应页。AAAI 2026 的 PDF 无表格边框，按表头与展板号定位每行，再核对题名和署名。重复的日程行仅保留一个站内入口。
+
 12 月 2 日为 6 条仅见于 AAAI 海报日程的记录补入摘要来源。StegaVision 的完整摘要取自标注 AAAI-25 Student Abstract 的 CC BY 4.0 作者稿。其他 5 条提供逐篇摘要入口，含两条 AAAI 线上会场摘要、两条 ISEF 项目摘要以及 Deep Radon Prior 的期刊版摘要。作者栏继续使用 AAAI 官方日程署名。[StegaVision 作者稿](https://arxiv.org/abs/2411.05838v1) · [线上本科生海报会场](https://underline.io/events/473/posters/19638) · [Deep Radon Prior 期刊版](https://pubmed.ncbi.nlm.nih.gov/40056836/)
 
 AAAI 2026 的 *The Crossroads of AI Social Decision* 补入 SSRN 公开作者稿摘要，按 Crossref 登记核对完整题名和两位作者。加州大学数字图书馆也提供可读摘要。*Integrity* 补入同题、同作者的 ISEF 2025 项目摘要入口。*MACE-RL* 的 Zenodo 作者版本增列一位作者，详情单列该稿件入口，署名栏沿用 AAAI 日程。[SSRN 稿件登记](https://api.crossref.org/works/10.2139/ssrn.7311198) · [加州大学数字图书馆](https://repositories.cdlib.org/uc/item/76b263jz) · [ISEF 摘要](https://abstracts.societyforscience.org/Home/FullAbstract?ProjectId=26565) · [Zenodo 作者版本](https://zenodo.org/records/20679827)
