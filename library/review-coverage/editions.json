@@ -6,7 +6,7 @@
     "with_text": 96232,
     "checked_empty": 2481,
     "without_verified_result": 56690,
-    "review_notes": 338291,
+    "review_notes": 338371,
     "journal_presentations": 408,
     "demo_presentations": 2,
     "reproduction_presentations": 16
@@ -47,7 +47,7 @@
       "with_text": 71794,
       "checked_empty": 2481,
       "without_verified_result": 0,
-      "review_notes": 248997
+      "review_notes": 249077
     },
     "accepted_and_opt_in": {
       "papers": 25856,
@@ -606,12 +606,12 @@
         "label": "公开审稿。逐篇是否有正文以官方 note 或可追溯归档为准。",
         "url": "https://iclr.cc/Conferences/2027/ReviewerGuidelines"
       },
-      "latest_text_cache_date": "2026-11-15",
+      "latest_text_cache_date": "2026-12-02",
       "papers": 42789,
       "with_text": 40800,
       "checked_empty": 1989,
       "without_verified_result": 0,
-      "review_notes": 126390
+      "review_notes": 126470
     },
     {
       "venue": "icml",
