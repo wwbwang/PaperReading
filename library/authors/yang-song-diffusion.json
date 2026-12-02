@@ -1,11 +1,26 @@
 {
-  "retrieved_at": "2026-11-28",
+  "retrieved_at": "2026-12-02T08:43:27.287589+00:00",
   "sources": [
-    {"url": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/7e9c2053258b1bdd32ff2654802cd594-Abstract-Conference.html", "retrieved_at": "2026-11-28"},
-    {"url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Zhang_Improving_Diffusion_Inverse_Problem_Solving_with_Decoupled_Noise_Annealing_CVPR_2025_paper.pdf", "retrieved_at": "2026-11-28"},
-    {"url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/d5bda93cd36f470fc9b175bbcd9cddab-Paper-Conference.pdf", "retrieved_at": "2026-11-28"},
-    {"url": "https://media.eventhosts.cc/Conferences/CVPR2026/CVPR_main_conf_2026_15.pdf", "retrieved_at": "2026-11-28"},
-    {"url": "https://openaccess.thecvf.com/content/CVPR2026/supplemental/Zhang_SpeeDiff_Scalable_Pixel-Anchored_CVPR_2026_supplemental.pdf", "retrieved_at": "2026-11-28"}
+    {
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/7e9c2053258b1bdd32ff2654802cd594-Abstract-Conference.html",
+      "retrieved_at": "2026-11-28"
+    },
+    {
+      "url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Zhang_Improving_Diffusion_Inverse_Problem_Solving_with_Decoupled_Noise_Annealing_CVPR_2025_paper.pdf",
+      "retrieved_at": "2026-11-28"
+    },
+    {
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/d5bda93cd36f470fc9b175bbcd9cddab-Paper-Conference.pdf",
+      "retrieved_at": "2026-11-28"
+    },
+    {
+      "url": "https://media.eventhosts.cc/Conferences/CVPR2026/CVPR_main_conf_2026_15.pdf",
+      "retrieved_at": "2026-11-28"
+    },
+    {
+      "url": "https://openaccess.thecvf.com/content/CVPR2026/supplemental/Zhang_SpeeDiff_Scalable_Pixel-Anchored_CVPR_2026_supplemental.pdf",
+      "retrieved_at": "2026-11-28"
+    }
   ],
   "publications": [
     {
@@ -27,6 +42,107 @@
       "title": "SpeeDiff: Scalable Pixel-Anchored End-to-End Latent Diffusion Model",
       "venue": "CVPR 2026",
       "url": "https://media.eventhosts.cc/Conferences/CVPR2026/CVPR_main_conf_2026_15.pdf"
+    }
+  ],
+  "excluded_records": [
+    {
+      "key": "acmmm/2025/02d7f51ef54209f59f9c28ba",
+      "title": "SAGE: A Visual Language Model for Anomaly Detection via Fact Enhancement and Entropy-aware Alignment",
+      "verified_at": "2026-12-02",
+      "verification_urls": [
+        "https://doi.org/10.1145/3746027.3755725",
+        "https://orcid.org/0000-0003-1283-1672",
+        "https://yang-song.net/"
+      ],
+      "publisher_source_sha256": "98029695064df6e64e809af2ceaebce8bf84f2f6698a45c825d3d1114c87ff7f"
+    },
+    {
+      "key": "acmmm/2025/2b105ac5450c8b0dbcd9f58c",
+      "title": "LLaPa: A Vision-Language Model Framework for Counterfactual-Aware Procedural Planning",
+      "verified_at": "2026-12-02",
+      "verification_urls": [
+        "https://doi.org/10.1145/3746027.3755724",
+        "https://orcid.org/0000-0003-1283-1672",
+        "https://yang-song.net/"
+      ],
+      "publisher_source_sha256": "72bc165b1b707ddf782210e3828db0d06ac72eb519dcba44c77eccf926b02552"
+    },
+    {
+      "key": "acmmm/2025/4d5e841a5d593ec90c9eab21",
+      "title": "DynFed: Adaptive Federated Learning via Quantization-Aware Knowledge Distillation",
+      "verified_at": "2026-12-02",
+      "verification_urls": [
+        "https://doi.org/10.1145/3746027.3755451",
+        "https://orcid.org/0000-0002-5385-1402",
+        "https://yang-song.net/"
+      ],
+      "publisher_source_sha256": "72bc165b1b707ddf782210e3828db0d06ac72eb519dcba44c77eccf926b02552"
+    },
+    {
+      "key": "pr/2026/3ce7b8bbf8efdc300e0f9794",
+      "title": "Curvi-Tracker: Curvilinear structure segmentation refinement by iterative tracking",
+      "verified_at": "2026-12-02",
+      "verification_urls": [
+        "https://doi.org/10.1016/j.patcog.2025.112797",
+        "https://orcid.org/0000-0003-1283-1672",
+        "https://yang-song.net/"
+      ],
+      "publisher_source_sha256": "a30135433545fd46d89f937b4c0abdd20e7c8ac524c13b590456fd6db468b2db"
+    },
+    {
+      "key": "pr/2026/4e5b48dd5fdbca264efc2092",
+      "title": "Noise-aware cross attention for image manipulation localization",
+      "verified_at": "2026-12-02",
+      "verification_urls": [
+        "https://doi.org/10.1016/j.patcog.2026.113164",
+        "https://orcid.org/0000-0003-1283-1672",
+        "https://yang-song.net/"
+      ],
+      "publisher_source_sha256": "f0d78c2a74ef76aee7c79173a7999ba4dfccf20d9c4191a68ee578c476101565"
+    },
+    {
+      "key": "tcsvt/2026/c7d62e9d95b3474de81f8053",
+      "title": "UPhy-Diff: A Text-Guided Multimodal Physical Diffusion Model for Underwater Image Enhancement",
+      "verified_at": "2026-12-02",
+      "verification_urls": [
+        "https://doi.org/10.1109/tcsvt.2026.3700657",
+        "https://orcid.org/0000-0002-9477-567X",
+        "https://yang-song.net/"
+      ],
+      "publisher_source_sha256": "b8ccf159a24c6a70912edd6dfa1843e379ef3323f698e80c00a4bc04473ce90a"
+    },
+    {
+      "key": "tmm/2025/c54c59171f760267d499bb7a",
+      "title": "Exploring Multi-Feature Relationship in Retinex Decomposition for Low-Light Image Enhancement",
+      "verified_at": "2026-12-02",
+      "verification_urls": [
+        "https://doi.org/10.1109/tmm.2025.3599099",
+        "https://orcid.org/0000-0003-1283-1672",
+        "https://yang-song.net/"
+      ],
+      "publisher_source_sha256": "323ac6c8654e7d9d6feb00cad72709d20e9f61c07d477e6bc52544b952ca3dcd"
+    },
+    {
+      "key": "tmm/2026/1982f2b2be3e94c7c006ec3f",
+      "title": "DiffW: Multi-Encoder Based on Conditional Diffusion Model for Robust Image Watermarking",
+      "verified_at": "2026-12-02",
+      "verification_urls": [
+        "https://doi.org/10.1109/tmm.2025.3632631",
+        "https://orcid.org/0000-0002-9477-567X",
+        "https://yang-song.net/"
+      ],
+      "publisher_source_sha256": "7d129593b4b793f2d83645c8e5230349af0c60de1e7ed2672f5dd67272b65f84"
+    },
+    {
+      "key": "tpami/2025/da8ce0e6edf98e3f9de9e0ee",
+      "title": "Quasi-Metric Learning for Bilateral Person-Job Fit",
+      "verified_at": "2026-12-02",
+      "verification_urls": [
+        "https://doi.org/10.1109/tpami.2025.3538774",
+        "https://orcid.org/0000-0001-8252-9626",
+        "https://yang-song.net/"
+      ],
+      "publisher_source_sha256": "07af99a1ba349c19525cf635ecb09cd05b1f3145481060f2bd3b63a958a7f6e0"
     }
   ]
 }

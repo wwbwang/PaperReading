@@ -1,5 +1,5 @@
 {
-  "retrieved_at": "2026-11-29T05:54:11.531019+00:00",
+  "retrieved_at": "2026-12-02T08:43:27.287589+00:00",
   "sources": [
     {
       "url": "https://research.polyu.edu.hk/en/persons/lei-zhang-2/",
@@ -707,6 +707,270 @@
         "https://www.ecva.net/papers/eccv_2020/papers_ECCV/papers/123690307.pdf"
       ],
       "publisher_source_sha256": "c8444e184bd3454c336c9dd501008938be562628a3293bb45a503950bab30f86"
+    },
+    {
+      "key": "acmmm/2025/7c5a6acb010ecf30b8491085",
+      "title": "Infrared and Visible Image Fusion with Language-Driven Loss in CLIP Embedding Space",
+      "verified_at": "2026-12-02",
+      "verification_urls": [
+        "https://doi.org/10.1145/3746027.3755182",
+        "https://orcid.org/0009-0008-5858-6899",
+        "https://orcid.org/0000-0002-2078-4215",
+        "https://doi.org/10.1145/3746027.3755120"
+      ],
+      "publisher_source_sha256": "f4bd3d706311042863605b1ea28837dde7341b5670592fdf37df2aab9f39ec72"
+    },
+    {
+      "key": "acmmm/2025/7ea5398a3d71034c2d16051f",
+      "title": "MMESGBench: Pioneering Multimodal Understanding and Complex Reasoning Benchmark for ESG Tasks",
+      "verified_at": "2026-12-02",
+      "verification_urls": [
+        "https://doi.org/10.1145/3746027.3758225",
+        "https://orcid.org/0000-0002-5808-5313",
+        "https://orcid.org/0000-0002-2078-4215",
+        "https://doi.org/10.1145/3746027.3755120"
+      ],
+      "publisher_source_sha256": "98029695064df6e64e809af2ceaebce8bf84f2f6698a45c825d3d1114c87ff7f"
+    },
+    {
+      "key": "acmmm/2025/8cf82c8482e81ad6ed45b293",
+      "title": "Foresail: LLM Sensor Knowledge Empowered Status-guided Network for Multivariate Time-series Classification",
+      "verified_at": "2026-12-02",
+      "verification_urls": [
+        "https://doi.org/10.1145/3746027.3755806",
+        "https://orcid.org/0009-0005-3429-6692",
+        "https://orcid.org/0000-0002-2078-4215",
+        "https://doi.org/10.1145/3746027.3755120"
+      ],
+      "publisher_source_sha256": "f4bd3d706311042863605b1ea28837dde7341b5670592fdf37df2aab9f39ec72"
+    },
+    {
+      "key": "acmmm/2025/b49205f1b7969c6d8b0a74b4",
+      "title": "A Dual-Branch 3D Spatial-Aware Latent Diffusion for Realistic Depth Image Synthesis",
+      "verified_at": "2026-12-02",
+      "verification_urls": [
+        "https://doi.org/10.1145/3746027.3755290",
+        "https://orcid.org/0009-0005-3429-6692",
+        "https://orcid.org/0000-0002-2078-4215",
+        "https://doi.org/10.1145/3746027.3755120"
+      ],
+      "publisher_source_sha256": "f4bd3d706311042863605b1ea28837dde7341b5670592fdf37df2aab9f39ec72"
+    },
+    {
+      "key": "acmmm/2026/158562d9869a7462b0842a07",
+      "title": "Holtercare-Bench: A Multimodal Benchmark for Evaluating Long-Term Dynamic ECG Analysis",
+      "verified_at": "2026-12-02",
+      "verification_urls": [
+        "https://doi.org/10.1145/3767308.3838648",
+        "https://orcid.org/0000-0003-0123-7643",
+        "https://orcid.org/0000-0002-2078-4215",
+        "https://doi.org/10.1145/3746027.3755120"
+      ],
+      "publisher_source_sha256": "13001144d9f719233b09f55f05ea1bfd244e9575442a73d43d6261a88f4acb75"
+    },
+    {
+      "key": "acmmm/2026/20407a104bfd41de7b64d707",
+      "title": "Remember-R1: Mitigating Long-Context Visual Forgetting through Reinforcement Learning",
+      "verified_at": "2026-12-02",
+      "verification_urls": [
+        "https://doi.org/10.1145/3767308.3835536",
+        "https://orcid.org/0000-0002-7528-420X",
+        "https://orcid.org/0000-0002-2078-4215",
+        "https://doi.org/10.1145/3746027.3755120"
+      ],
+      "publisher_source_sha256": "13001144d9f719233b09f55f05ea1bfd244e9575442a73d43d6261a88f4acb75"
+    },
+    {
+      "key": "acmmm/2026/50f2ceef2e0f70e00392ae24",
+      "title": "HeatTok: Enhancing Remote Sensing Image Understanding via Thermodiffusion-based Tokenization",
+      "verified_at": "2026-12-02",
+      "verification_urls": [
+        "https://doi.org/10.1145/3767308.3835640",
+        "https://orcid.org/0000-0002-7528-420X",
+        "https://orcid.org/0000-0002-2078-4215",
+        "https://doi.org/10.1145/3746027.3755120"
+      ],
+      "publisher_source_sha256": "13001144d9f719233b09f55f05ea1bfd244e9575442a73d43d6261a88f4acb75"
+    },
+    {
+      "key": "acmmm/2026/93dc8dd554f217d94967f285",
+      "title": "ScalSelect: Scalable Training-Free Multimodal Data Selection for Efficient Visual Instruction Tuning",
+      "verified_at": "2026-12-02",
+      "verification_urls": [
+        "https://doi.org/10.1145/3767308.3835069",
+        "https://orcid.org/0000-0001-8786-4562",
+        "https://orcid.org/0000-0002-2078-4215",
+        "https://doi.org/10.1145/3746027.3755120"
+      ],
+      "publisher_source_sha256": "0b5ed399900e81de2c78baf77a5e77b07f2bb3caa470272e804e99d6c8fb7d4f"
+    },
+    {
+      "key": "pr/2026/b790cb69437ca3dc1a172b4f",
+      "title": "Push the limit of scene text recognition using character and text length guided text super-resolution",
+      "verified_at": "2026-12-02",
+      "verification_urls": [
+        "https://doi.org/10.1016/j.patcog.2025.112869",
+        "https://orcid.org/0000-0002-7528-420X",
+        "https://orcid.org/0000-0002-2078-4215",
+        "https://doi.org/10.1145/3746027.3755120"
+      ],
+      "publisher_source_sha256": "a30135433545fd46d89f937b4c0abdd20e7c8ac524c13b590456fd6db468b2db"
+    },
+    {
+      "key": "pr/2026/c55f30459ff8358cf952650f",
+      "title": "Category text-guided RGBT tracking with shared-specific feature representation",
+      "verified_at": "2026-12-02",
+      "verification_urls": [
+        "https://doi.org/10.1016/j.patcog.2026.113311",
+        "https://orcid.org/0000-0002-7528-420X",
+        "https://orcid.org/0000-0002-2078-4215",
+        "https://doi.org/10.1145/3746027.3755120"
+      ],
+      "publisher_source_sha256": "f0d78c2a74ef76aee7c79173a7999ba4dfccf20d9c4191a68ee578c476101565"
+    },
+    {
+      "key": "pr/2027/53342cdc15d6985353a15f45",
+      "title": "Cross-Domain Few-Shot Object Detection needs no RPN",
+      "verified_at": "2026-12-02",
+      "verification_urls": [
+        "https://doi.org/10.1016/j.patcog.2026.115170",
+        "https://orcid.org/0000-0002-7528-420X",
+        "https://orcid.org/0000-0002-2078-4215",
+        "https://doi.org/10.1145/3746027.3755120"
+      ],
+      "publisher_source_sha256": "21f5d089fb294d423d0033df5c6a34116a39684c566c028d0b6604d52d520264"
+    },
+    {
+      "key": "tcsvt/2025/2134fc6b6de9115956999b7e",
+      "title": "Spatial–Temporal Federated Learning for Lifelong Person Re-Identification on Distributed Edges",
+      "verified_at": "2026-12-02",
+      "verification_urls": [
+        "https://doi.org/10.1109/tcsvt.2023.3281983",
+        "https://orcid.org/0000-0002-8804-5187",
+        "https://orcid.org/0000-0002-2078-4215",
+        "https://doi.org/10.1145/3746027.3755120"
+      ],
+      "publisher_source_sha256": "4d5ed54a6df595b2e29f482ce2d79cc3eef04c827715e1c4ffe4872016f24b7d"
+    },
+    {
+      "key": "tcsvt/2026/39449ba961f55a78b2c16676",
+      "title": "SCVM3D: A Hybrid Backbone With Sparse Convolutions and Mamba-2 for Voxel-Based 3D Object Detection",
+      "verified_at": "2026-12-02",
+      "verification_urls": [
+        "https://doi.org/10.1109/tcsvt.2026.3712403",
+        "https://orcid.org/0000-0003-1520-9360",
+        "https://orcid.org/0000-0002-2078-4215",
+        "https://doi.org/10.1145/3746027.3755120"
+      ],
+      "publisher_source_sha256": "b8ccf159a24c6a70912edd6dfa1843e379ef3323f698e80c00a4bc04473ce90a"
+    },
+    {
+      "key": "tcsvt/2026/52223d911a5c01cb349b9e7f",
+      "title": "HySaDe-Mamba: A Mamba-Based Network for Hyperspectral Salient Object Detection",
+      "verified_at": "2026-12-02",
+      "verification_urls": [
+        "https://doi.org/10.1109/tcsvt.2025.3625079",
+        "https://orcid.org/0000-0001-5732-2973",
+        "https://orcid.org/0000-0002-2078-4215",
+        "https://doi.org/10.1145/3746027.3755120"
+      ],
+      "publisher_source_sha256": "ab53e28e678801871e621c396a7b2a9027ec9ab4aee1bc1daaf58007ed3ebb0f"
+    },
+    {
+      "key": "tcsvt/2026/7d728247237c79f3a92f3890",
+      "title": "Hyperspectral Image Compression With Spectral-Spatial Coupling and Group-Wise Context Modeling",
+      "verified_at": "2026-12-02",
+      "verification_urls": [
+        "https://doi.org/10.1109/tcsvt.2025.3596061",
+        "https://orcid.org/0000-0002-7528-420X",
+        "https://orcid.org/0000-0002-2078-4215",
+        "https://doi.org/10.1145/3746027.3755120"
+      ],
+      "publisher_source_sha256": "ab53e28e678801871e621c396a7b2a9027ec9ab4aee1bc1daaf58007ed3ebb0f"
+    },
+    {
+      "key": "tcsvt/2026/9e90732167c6ea1641292fef",
+      "title": "Step-by-Step: Per-Timestep Adaptive Bitwidth Search for Diffusion Model Quantization",
+      "verified_at": "2026-12-02",
+      "verification_urls": [
+        "https://doi.org/10.1109/tcsvt.2026.3727483",
+        "https://orcid.org/0000-0002-7528-420X",
+        "https://orcid.org/0000-0002-2078-4215",
+        "https://doi.org/10.1145/3746027.3755120"
+      ],
+      "publisher_source_sha256": "b8ccf159a24c6a70912edd6dfa1843e379ef3323f698e80c00a4bc04473ce90a"
+    },
+    {
+      "key": "tip/2026/17dbd6cde850cbc5943022b2",
+      "title": "Meta-Exploiting Complementary Semantic Consistency for Cross-Domain Few-Shot Learning Promotion",
+      "verified_at": "2026-12-02",
+      "verification_urls": [
+        "https://doi.org/10.1109/tip.2026.3716403",
+        "https://orcid.org/0000-0002-7528-420X",
+        "https://orcid.org/0000-0002-2078-4215",
+        "https://doi.org/10.1145/3746027.3755120"
+      ],
+      "publisher_source_sha256": "beb75481e7743f29705c11c2041d05a3c06f8392e441294223914943c32314e0"
+    },
+    {
+      "key": "tip/2026/7637e458e2ea1583e1cbd3f6",
+      "title": "AnchorSED: A Segmentation Enhanced Detection Framework Based on Sparse Anchor for Multi-View 3D Object Detection",
+      "verified_at": "2026-12-02",
+      "verification_urls": [
+        "https://doi.org/10.1109/tip.2026.3744684",
+        "https://orcid.org/0000-0002-1763-0397",
+        "https://orcid.org/0000-0002-2078-4215",
+        "https://doi.org/10.1145/3746027.3755120"
+      ],
+      "publisher_source_sha256": "beb75481e7743f29705c11c2041d05a3c06f8392e441294223914943c32314e0"
+    },
+    {
+      "key": "tmm/2025/1785e9f6666f00c34e4f5deb",
+      "title": "MCINet: Fusing Low-Light Visible-Infrared Image via Max-Merge Complementary Information",
+      "verified_at": "2026-12-02",
+      "verification_urls": [
+        "https://doi.org/10.1109/tmm.2025.3599042",
+        "https://orcid.org/0000-0002-7528-420X",
+        "https://orcid.org/0000-0002-2078-4215",
+        "https://doi.org/10.1145/3746027.3755120"
+      ],
+      "publisher_source_sha256": "323ac6c8654e7d9d6feb00cad72709d20e9f61c07d477e6bc52544b952ca3dcd"
+    },
+    {
+      "key": "tmm/2025/b0aa03987c805750d8baf35d",
+      "title": "WiViPose: A Video-Aided Wi-Fi Framework for Environment-Independent 3D Human Pose Estimation",
+      "verified_at": "2026-12-02",
+      "verification_urls": [
+        "https://doi.org/10.1109/tmm.2025.3543090",
+        "https://orcid.org/0000-0001-5699-1024",
+        "https://orcid.org/0000-0002-2078-4215",
+        "https://doi.org/10.1145/3746027.3755120"
+      ],
+      "publisher_source_sha256": "323ac6c8654e7d9d6feb00cad72709d20e9f61c07d477e6bc52544b952ca3dcd"
+    },
+    {
+      "key": "tmm/2026/2e922ef9ea408614bd731f66",
+      "title": "Training-Free Zero-Shot Temporal Action Detection With Vision-Language Models",
+      "verified_at": "2026-12-02",
+      "verification_urls": [
+        "https://doi.org/10.1109/tmm.2026.3701531",
+        "https://orcid.org/0000-0001-8749-7459",
+        "https://orcid.org/0000-0002-2078-4215",
+        "https://doi.org/10.1145/3746027.3755120"
+      ],
+      "publisher_source_sha256": "7d129593b4b793f2d83645c8e5230349af0c60de1e7ed2672f5dd67272b65f84"
+    },
+    {
+      "key": "tmm/2026/953f6813a224aa7c9ac7db3c",
+      "title": "MedSora: Optical Flow Representation Alignment Mamba Diffusion Model for Medical Video Generation",
+      "verified_at": "2026-12-02",
+      "verification_urls": [
+        "https://doi.org/10.1109/tmm.2026.3701199",
+        "https://orcid.org/0000-0002-9702-6738",
+        "https://orcid.org/0000-0002-2078-4215",
+        "https://doi.org/10.1145/3746027.3755120"
+      ],
+      "publisher_source_sha256": "7d129593b4b793f2d83645c8e5230349af0c60de1e7ed2672f5dd67272b65f84"
     }
   ]
 }

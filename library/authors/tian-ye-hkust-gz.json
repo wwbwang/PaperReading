@@ -1,5 +1,5 @@
 {
-  "retrieved_at": "2026-11-24T11:37:50.544463+00:00",
+  "retrieved_at": "2026-12-02T08:43:27.287589+00:00",
   "sources": [
     {
       "url": "https://owen718.github.io/pubs/",
@@ -174,6 +174,46 @@
       "title": "Uncertainty-Driven Dynamic Degradation Perceiving and Background Modeling for Efficient Single Image Desnowing",
       "venue": "In ACM MM, Pages 4269–4280, 2023.",
       "url": "https://sites.google.com/site/indexlzhu/publication-list"
+    },
+    {
+      "title": "MovieChat+: Question-Aware Sparse Memory for Long Video Question Answering",
+      "venue": "TPAMI 2026",
+      "url": "https://doi.org/10.1109/tpami.2025.3604614",
+      "verified_at": "2026-12-02",
+      "verification_urls": [
+        "https://doi.org/10.1109/tpami.2025.3604614",
+        "https://orcid.org/0000-0002-8255-2997",
+        "https://doi.org/10.1145/3746027.3754884",
+        "https://sites.google.com/site/indexlzhu/publication-list",
+        "https://owen718.github.io/"
+      ],
+      "publisher_source_sha256": "c8444e184bd3454c336c9dd501008938be562628a3293bb45a503950bab30f86"
+    }
+  ],
+  "excluded_records": [
+    {
+      "key": "acmmm/2026/f555041028c6196391204d60",
+      "title": "PanelLayout: Story-Aware Hierarchical Panel Layout Generation via Synchronized Diffusion",
+      "verified_at": "2026-12-02",
+      "verification_urls": [
+        "https://doi.org/10.1145/3767308.3835438",
+        "https://orcid.org/0009-0005-2010-2105",
+        "https://orcid.org/0000-0002-8255-2997",
+        "https://doi.org/10.1145/3746027.3754884"
+      ],
+      "publisher_source_sha256": "0b5ed399900e81de2c78baf77a5e77b07f2bb3caa470272e804e99d6c8fb7d4f"
+    },
+    {
+      "key": "tmm/2026/0d840e22d75a52fa904c15c0",
+      "title": "TFBF: Temporal-Frequency Bidirectional Fusion for Action Quality Assessment",
+      "verified_at": "2026-12-02",
+      "verification_urls": [
+        "https://doi.org/10.1109/tmm.2026.3712209",
+        "https://orcid.org/0000-0003-0608-8544",
+        "https://orcid.org/0000-0002-8255-2997",
+        "https://doi.org/10.1145/3746027.3754884"
+      ],
+      "publisher_source_sha256": "7d129593b4b793f2d83645c8e5230349af0c60de1e7ed2672f5dd67272b65f84"
     }
   ]
 }

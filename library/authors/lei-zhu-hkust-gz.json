@@ -1,5 +1,5 @@
 {
-  "retrieved_at": "2026-11-24T11:37:50.654296+00:00",
+  "retrieved_at": "2026-12-02T08:43:27.287589+00:00",
   "sources": [
     {
       "url": "https://sites.google.com/site/indexlzhu/publication-list",
@@ -903,6 +903,19 @@
         "https://sites.google.com/site/indexlzhu/home"
       ],
       "publisher_source_sha256": "ab53e28e678801871e621c396a7b2a9027ec9ab4aee1bc1daaf58007ed3ebb0f"
+    },
+    {
+      "title": "Generative Texture Filtering",
+      "venue": "SIGGRAPH 2026",
+      "url": "https://doi.org/10.1145/3799902.3811147",
+      "verified_at": "2026-12-02",
+      "verification_urls": [
+        "https://doi.org/10.1145/3799902.3811147",
+        "https://orcid.org/0000-0003-3871-663X",
+        "https://doi.org/10.1145/3746027.3754884",
+        "https://sites.google.com/site/indexlzhu/publication-list"
+      ],
+      "publisher_source_sha256": "7b75ae1b9ef71fea15069a7ee9ad76d67664886b46603b2c9ce16ce7fc63308a"
     }
   ],
   "excluded_records": [
@@ -1335,6 +1348,31 @@
         "https://orcid.org/0000-0002-2993-7142"
       ],
       "publisher_source_sha256": "c8444e184bd3454c336c9dd501008938be562628a3293bb45a503950bab30f86"
+    },
+    {
+      "key": "pr/2026/cbefb6b536efa0e8a6ad8071",
+      "title": "HAViG: Hierarchical adaptive visual grounding framework for video question answering",
+      "verified_at": "2026-12-02",
+      "verification_urls": [
+        "https://doi.org/10.1016/j.patcog.2026.114178",
+        "https://orcid.org/0000-0002-4569-1429",
+        "https://orcid.org/0000-0003-3871-663X",
+        "https://doi.org/10.1145/3746027.3754884",
+        "https://research-repository.uwa.edu.au/en/publications/havig-hierarchical-adaptive-visual-grounding-framework-for-video-/"
+      ],
+      "publisher_source_sha256": "954faea3f0286ba0208a8823a9c00f9456fd44d70fb6e750dc7e39b4eda3dbf4"
+    },
+    {
+      "key": "tip/2026/11abd0b41d241e014f7f812e",
+      "title": "SuperCL: Superpixel Guided Contrastive Learning for Medical Image Segmentation Pre-Training",
+      "verified_at": "2026-12-02",
+      "verification_urls": [
+        "https://doi.org/10.1109/tip.2026.3657233",
+        "https://orcid.org/0000-0003-0506-4268",
+        "https://orcid.org/0000-0003-3871-663X",
+        "https://doi.org/10.1145/3746027.3754884"
+      ],
+      "publisher_source_sha256": "beb75481e7743f29705c11c2041d05a3c06f8392e441294223914943c32314e0"
     }
   ]
 }

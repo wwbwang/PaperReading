@@ -1,5 +1,5 @@
 {
-  "retrieved_at": "2026-11-29T06:28:24.766734+00:00",
+  "retrieved_at": "2026-12-02T08:43:27.287589+00:00",
   "sources": [
     {
       "url": "https://www.mmlab-ntu.com/person/ccloy/index.html",
@@ -266,6 +266,58 @@
       "title": "Explore In-Context Segmentation via Latent Diffusion Models",
       "venue": "in Proceedings of AAAI Conference on Artificial Intelligence, 2025 (AAAI)",
       "url": "https://www.mmlab-ntu.com/person/ccloy/publication_year.html"
+    },
+    {
+      "title": "SignDPO: Multi-level Direct Preference Optimisation for Skeleton-based Gloss-free Sign Language Translation",
+      "venue": "ACM MM 2026",
+      "url": "https://doi.org/10.1145/3767308.3835728",
+      "verified_at": "2026-12-02",
+      "verification_urls": [
+        "https://doi.org/10.1145/3767308.3835728",
+        "https://orcid.org/0000-0001-5345-1591",
+        "https://doi.org/10.1007/s11263-025-02496-2",
+        "https://www.mmlab-ntu.com/person/ccloy/publication_year.html"
+      ],
+      "publisher_source_sha256": "90de7ef272a7fad75e6eae8eeaba76fcca2dbedaa851188422f84e20826f73fa"
+    },
+    {
+      "title": "DST-Det: Open-Vocabulary Object Detection via Dynamic Self-Training",
+      "venue": "TCSVT 2025",
+      "url": "https://doi.org/10.1109/tcsvt.2024.3520734",
+      "verified_at": "2026-12-02",
+      "verification_urls": [
+        "https://doi.org/10.1109/tcsvt.2024.3520734",
+        "https://orcid.org/0000-0001-5345-1591",
+        "https://doi.org/10.1007/s11263-025-02496-2",
+        "https://www.mmlab-ntu.com/person/ccloy/publication_year.html"
+      ],
+      "publisher_source_sha256": "4d5ed54a6df595b2e29f482ce2d79cc3eef04c827715e1c4ffe4872016f24b7d"
+    },
+    {
+      "title": "Efficient Diffusion Model for Image Restoration by Residual Shifting",
+      "venue": "TPAMI 2025",
+      "url": "https://doi.org/10.1109/tpami.2024.3461721",
+      "verified_at": "2026-12-02",
+      "verification_urls": [
+        "https://doi.org/10.1109/tpami.2024.3461721",
+        "https://orcid.org/0000-0001-5345-1591",
+        "https://doi.org/10.1007/s11263-025-02496-2",
+        "https://www.mmlab-ntu.com/person/ccloy/publication_year.html"
+      ],
+      "publisher_source_sha256": "07af99a1ba349c19525cf635ecb09cd05b1f3145481060f2bd3b63a958a7f6e0"
+    },
+    {
+      "title": "XOV-Action: Toward Generalizable Open-Vocabulary Action Recognition",
+      "venue": "TPAMI 2026",
+      "url": "https://doi.org/10.1109/tpami.2026.3704589",
+      "verified_at": "2026-12-02",
+      "verification_urls": [
+        "https://doi.org/10.1109/tpami.2026.3704589",
+        "https://orcid.org/0000-0001-5345-1591",
+        "https://doi.org/10.1007/s11263-025-02496-2",
+        "https://www.mmlab-ntu.com/person/ccloy/publication_year.html"
+      ],
+      "publisher_source_sha256": "c8444e184bd3454c336c9dd501008938be562628a3293bb45a503950bab30f86"
     }
   ]
 }

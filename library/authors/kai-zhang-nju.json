@@ -1,5 +1,5 @@
 {
-  "retrieved_at": "2026-11-29T05:54:11.531019+00:00",
+  "retrieved_at": "2026-12-02T08:43:27.287589+00:00",
   "sources": [
     {
       "url": "https://njusz.nju.edu.cn/4e/74/c53016a675444/page.htm",
@@ -179,6 +179,225 @@
         "https://doi.org/10.1145/3746278.3759393"
       ],
       "publisher_source_sha256": "c2bc03beb9b7ef401bf3f2980beb3aac790c20e211a8b80a49035b6a0f1930dd"
+    },
+    {
+      "key": "acmmm/2025/29614a016a3ad5a8169575be",
+      "title": "Neural Video Compression with In-Loop Contextual Filtering and Out-of-Loop Reconstruction Enhancement",
+      "verified_at": "2026-12-02",
+      "verification_urls": [
+        "https://doi.org/10.1145/3746027.3755059",
+        "https://orcid.org/0000-0002-4079-1797",
+        "https://orcid.org/0000-0002-6319-3722",
+        "https://doi.org/10.1145/3767308.3835511"
+      ],
+      "publisher_source_sha256": "fc48bb57a5256265195afb66f2210d2a1c06b8a37922fea941afcbd125dc7ac0"
+    },
+    {
+      "key": "acmmm/2025/726f774719dd6190525fff9a",
+      "title": "Counting by Points: Density-Guided Weakly-Supervised Nuclei Segmentation in Histopathological Images",
+      "verified_at": "2026-12-02",
+      "verification_urls": [
+        "https://doi.org/10.1145/3746027.3754883",
+        "https://orcid.org/0000-0002-5826-3765",
+        "https://orcid.org/0000-0002-6319-3722",
+        "https://doi.org/10.1145/3767308.3835511"
+      ],
+      "publisher_source_sha256": "72bc165b1b707ddf782210e3828db0d06ac72eb519dcba44c77eccf926b02552"
+    },
+    {
+      "key": "acmmm/2025/ce5f91f6d629298494c73604",
+      "title": "ComplexBench-Edit: Benchmarking Complex Instruction-Driven Image Editing via Compositional Dependencies",
+      "verified_at": "2026-12-02",
+      "verification_urls": [
+        "https://doi.org/10.1145/3746027.3758301",
+        "https://orcid.org/0000-0001-6297-4423",
+        "https://orcid.org/0000-0002-6319-3722",
+        "https://doi.org/10.1145/3767308.3835511"
+      ],
+      "publisher_source_sha256": "72bc165b1b707ddf782210e3828db0d06ac72eb519dcba44c77eccf926b02552"
+    },
+    {
+      "key": "acmmm/2025/dce56fb86dcc7cbcf6e18a9c",
+      "title": "FLAP: Fully-controllable Audio-driven Portrait Video Generation through 3D head conditioned diffusion model",
+      "verified_at": "2026-12-02",
+      "verification_urls": [
+        "https://doi.org/10.1145/3746027.3755671",
+        "https://orcid.org/0000-0002-5826-3765",
+        "https://orcid.org/0000-0002-6319-3722",
+        "https://doi.org/10.1145/3767308.3835511"
+      ],
+      "publisher_source_sha256": "72bc165b1b707ddf782210e3828db0d06ac72eb519dcba44c77eccf926b02552"
+    },
+    {
+      "key": "pr/2025/95bcb472d21de934017bdd1b",
+      "title": "Spatial–spectral unfolding network with mutual guidance for multispectral and hyperspectral image fusion",
+      "verified_at": "2026-12-02",
+      "verification_urls": [
+        "https://doi.org/10.1016/j.patcog.2024.111277",
+        "https://orcid.org/0000-0002-9218-5916",
+        "https://orcid.org/0000-0002-6319-3722",
+        "https://doi.org/10.1145/3767308.3835511"
+      ],
+      "publisher_source_sha256": "ac59d0b67b4d10f4c3813ca839b85af154c9cffcf013d89fd00f174f95db74c5"
+    },
+    {
+      "key": "pr/2026/3c4f155a192813e2a959532d",
+      "title": "A universal pansharpening network via spatial–spectral contrastive learning",
+      "verified_at": "2026-12-02",
+      "verification_urls": [
+        "https://doi.org/10.1016/j.patcog.2026.113918",
+        "https://orcid.org/0000-0002-9218-5916",
+        "https://orcid.org/0000-0002-6319-3722",
+        "https://doi.org/10.1145/3767308.3835511"
+      ],
+      "publisher_source_sha256": "f0d78c2a74ef76aee7c79173a7999ba4dfccf20d9c4191a68ee578c476101565"
+    },
+    {
+      "key": "pr/2027/de04ab812f2d4286ca2d07f5",
+      "title": "Pseudo-label design as program search: An evolutionary framework for point-supervised nuclei segmentation",
+      "verified_at": "2026-12-02",
+      "verification_urls": [
+        "https://doi.org/10.1016/j.patcog.2026.114975",
+        "https://orcid.org/0000-0002-5826-3765",
+        "https://orcid.org/0000-0002-6319-3722",
+        "https://doi.org/10.1145/3767308.3835511"
+      ],
+      "publisher_source_sha256": "21f5d089fb294d423d0033df5c6a34116a39684c566c028d0b6604d52d520264"
+    },
+    {
+      "key": "tcsvt/2026/4f8e37f4990933668f0a5800",
+      "title": "Dual-Granularity Semantic Uncertainty-Guided Diffusion Model for Infrared and Visible Image Fusion",
+      "verified_at": "2026-12-02",
+      "verification_urls": [
+        "https://doi.org/10.1109/tcsvt.2026.3753499",
+        "https://orcid.org/0000-0002-9218-5916",
+        "https://orcid.org/0000-0002-6319-3722",
+        "https://doi.org/10.1145/3767308.3835511"
+      ],
+      "publisher_source_sha256": "b8ccf159a24c6a70912edd6dfa1843e379ef3323f698e80c00a4bc04473ce90a"
+    },
+    {
+      "key": "tmm/2025/c60674bb0c80ebabcacee1a2",
+      "title": "Texture-Content Dual Guided Network for Visible and Infrared Image Fusion",
+      "verified_at": "2026-12-02",
+      "verification_urls": [
+        "https://doi.org/10.1109/tmm.2024.3521840",
+        "https://orcid.org/0000-0002-9218-5916",
+        "https://orcid.org/0000-0002-6319-3722",
+        "https://doi.org/10.1145/3767308.3835511"
+      ],
+      "publisher_source_sha256": "323ac6c8654e7d9d6feb00cad72709d20e9f61c07d477e6bc52544b952ca3dcd"
+    },
+    {
+      "key": "tmm/2026/9848ebe4a4eb58009222f95b",
+      "title": "JCTH: Joint Intra-Class Compactness and Inter-Class Topology Hashing for Cross-Modal Retrieval",
+      "verified_at": "2026-12-02",
+      "verification_urls": [
+        "https://doi.org/10.1109/tmm.2026.3728666",
+        "https://orcid.org/0009-0009-0342-7927",
+        "https://orcid.org/0000-0002-6319-3722",
+        "https://doi.org/10.1145/3767308.3835511"
+      ],
+      "publisher_source_sha256": "305f7d5ceae19e736f1f71bfaa51e67d8cbd76a31a999100fc124215ab1c1b8c"
+    },
+    {
+      "key": "iclr/2026/pEGnJbmSUy",
+      "title": "Agent Learning via Early Experience",
+      "verified_at": "2026-12-02",
+      "verification_urls": [
+        "https://openreview.net/forum?id=pEGnJbmSUy",
+        "https://drogozhang.github.io/publications/",
+        "https://njusz.nju.edu.cn/4e/74/c53016a675444/page.htm"
+      ],
+      "bibliography_source_sha256": "29c1a0bba2d3f662132471464596ba60f2a0d4edf04575d6bcfa7cd4de03bf50"
+    },
+    {
+      "key": "iclr/2026/cf7qpBwttr",
+      "title": "Scaling Agent Learning via Experience Synthesis",
+      "verified_at": "2026-12-02",
+      "verification_urls": [
+        "https://openreview.net/forum?id=cf7qpBwttr",
+        "https://drogozhang.github.io/publications/",
+        "https://njusz.nju.edu.cn/4e/74/c53016a675444/page.htm"
+      ],
+      "bibliography_source_sha256": "29c1a0bba2d3f662132471464596ba60f2a0d4edf04575d6bcfa7cd4de03bf50"
+    },
+    {
+      "key": "icml/2026/N3dXUHY5dD",
+      "title": "Agent Learning via Early Experience",
+      "verified_at": "2026-12-02",
+      "verification_urls": [
+        "https://openreview.net/forum?id=N3dXUHY5dD",
+        "https://drogozhang.github.io/publications/",
+        "https://njusz.nju.edu.cn/4e/74/c53016a675444/page.htm"
+      ],
+      "bibliography_source_sha256": "29c1a0bba2d3f662132471464596ba60f2a0d4edf04575d6bcfa7cd4de03bf50"
+    },
+    {
+      "key": "cvpr/2025/35071",
+      "title": "CPath-Omni: A Unified Multimodal Foundation Model for Patch and Whole Slide Image Analysis in Computational Pathology",
+      "verified_at": "2026-12-02",
+      "verification_urls": [
+        "https://openaccess.thecvf.com/content/CVPR2025/html/Sun_CPath-Omni_A_Unified_Multimodal_Foundation_Model_for_Patch_and_Whole_CVPR_2025_paper.html",
+        "https://drogozhang.github.io/publications/",
+        "https://njusz.nju.edu.cn/4e/74/c53016a675444/page.htm"
+      ],
+      "bibliography_source_sha256": "29c1a0bba2d3f662132471464596ba60f2a0d4edf04575d6bcfa7cd4de03bf50"
+    },
+    {
+      "key": "iclr/2025/TrVYEZtSQH",
+      "title": "MuirBench: A Comprehensive Benchmark for Robust Multi-image Understanding",
+      "verified_at": "2026-12-02",
+      "verification_urls": [
+        "https://iclr.cc/virtual/2025/poster/29509",
+        "https://drogozhang.github.io/publications/",
+        "https://njusz.nju.edu.cn/4e/74/c53016a675444/page.htm"
+      ],
+      "bibliography_source_sha256": "29c1a0bba2d3f662132471464596ba60f2a0d4edf04575d6bcfa7cd4de03bf50"
+    },
+    {
+      "key": "iclr/2025/rFpZnn11gj",
+      "title": "PathGen-1.6M: 1.6 Million Pathology Image-text Pairs Generation through Multi-agent Collaboration",
+      "verified_at": "2026-12-02",
+      "verification_urls": [
+        "https://iclr.cc/virtual/2025/poster/28208",
+        "https://drogozhang.github.io/publications/",
+        "https://njusz.nju.edu.cn/4e/74/c53016a675444/page.htm"
+      ],
+      "bibliography_source_sha256": "29c1a0bba2d3f662132471464596ba60f2a0d4edf04575d6bcfa7cd4de03bf50"
+    },
+    {
+      "key": "neurips/2025/z9oeQrcNh9",
+      "title": "ARM: Adaptive Reasoning Model",
+      "verified_at": "2026-12-02",
+      "verification_urls": [
+        "https://openreview.net/forum?id=z9oeQrcNh9",
+        "https://drogozhang.github.io/publications/",
+        "https://njusz.nju.edu.cn/4e/74/c53016a675444/page.htm"
+      ],
+      "bibliography_source_sha256": "29c1a0bba2d3f662132471464596ba60f2a0d4edf04575d6bcfa7cd4de03bf50"
+    },
+    {
+      "key": "neurips/2025/XKVhXWkPbp",
+      "title": "CPathAgent: An Agent-based Foundation Model for Interpretable High-Resolution Pathology Image Analysis Mimicking Pathologists' Diagnostic Logic",
+      "verified_at": "2026-12-02",
+      "verification_urls": [
+        "https://openreview.net/forum?id=XKVhXWkPbp",
+        "https://drogozhang.github.io/publications/",
+        "https://njusz.nju.edu.cn/4e/74/c53016a675444/page.htm"
+      ],
+      "bibliography_source_sha256": "29c1a0bba2d3f662132471464596ba60f2a0d4edf04575d6bcfa7cd4de03bf50"
+    },
+    {
+      "key": "neurips/2025/AUaW6DS9si",
+      "title": "Mind2Web 2: Evaluating Agentic Search with Agent-as-a-Judge",
+      "verified_at": "2026-12-02",
+      "verification_urls": [
+        "https://proceedings.neurips.cc/paper_files/paper/2025/hash/fdcec9f5b99aa4fc8f4fb8487802d737-Abstract-Datasets_and_Benchmarks_Track.html",
+        "https://drogozhang.github.io/publications/",
+        "https://njusz.nju.edu.cn/4e/74/c53016a675444/page.htm"
+      ],
+      "bibliography_source_sha256": "29c1a0bba2d3f662132471464596ba60f2a0d4edf04575d6bcfa7cd4de03bf50"
     }
   ]
 }

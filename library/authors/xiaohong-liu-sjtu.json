@@ -1,5 +1,5 @@
 {
-  "retrieved_at": "2026-11-29T06:28:24.766734+00:00",
+  "retrieved_at": "2026-12-02T08:43:27.287589+00:00",
   "sources": [
     {
       "url": "https://www.cs.sjtu.edu.cn/en/jiaoshiml/liuxiaohong.html",
@@ -392,6 +392,136 @@
         "https://neurips.cc/virtual/2026/poster/149069",
         "https://jhc.sjtu.edu.cn/~xiaohongliu/publications/"
       ]
+    },
+    {
+      "title": "Who is a Better Puppeteer: Subjective and Objective Quality Assessment for Generative 3D Animated Human",
+      "venue": "ACM MM 2026",
+      "url": "https://doi.org/10.1145/3767308.3836281",
+      "verified_at": "2026-12-02",
+      "verification_urls": [
+        "https://doi.org/10.1145/3767308.3836281",
+        "https://orcid.org/0000-0001-6377-4730",
+        "https://doi.org/10.1145/3746027.3758239",
+        "https://jhc.sjtu.edu.cn/~xiaohongliu/papers/2025CMCBench.pdf"
+      ],
+      "publisher_source_sha256": "13001144d9f719233b09f55f05ea1bfd244e9575442a73d43d6261a88f4acb75"
+    },
+    {
+      "title": "Parameter-Efficient Fine-Tuning for Pre-Trained Vision Models: A Survey and Benchmark",
+      "venue": "IJCV 2026",
+      "url": "https://doi.org/10.1007/s11263-026-02864-6",
+      "verified_at": "2026-12-02",
+      "verification_urls": [
+        "https://doi.org/10.1007/s11263-026-02864-6",
+        "https://orcid.org/0000-0001-6377-4730",
+        "https://doi.org/10.1145/3746027.3758239",
+        "https://jhc.sjtu.edu.cn/~xiaohongliu/papers/2025CMCBench.pdf"
+      ],
+      "publisher_source_sha256": "cd4a5dd340d96d3f49682103cb2eaaff891f9e5c0befba3bf427cc4021bdafbb"
+    },
+    {
+      "title": "No-Reference Image Quality Assessment: Obtain MOS From Image Quality Score Distribution",
+      "venue": "TCSVT 2025",
+      "url": "https://doi.org/10.1109/tcsvt.2024.3485684",
+      "verified_at": "2026-12-02",
+      "verification_urls": [
+        "https://doi.org/10.1109/tcsvt.2024.3485684",
+        "https://orcid.org/0000-0001-6377-4730",
+        "https://doi.org/10.1145/3746027.3758239",
+        "https://jhc.sjtu.edu.cn/~xiaohongliu/papers/2025CMCBench.pdf"
+      ],
+      "publisher_source_sha256": "4d5ed54a6df595b2e29f482ce2d79cc3eef04c827715e1c4ffe4872016f24b7d"
+    },
+    {
+      "title": "LMVQ: Label-Free Metric-Learning for General AI-Generated Video Quality Assessment",
+      "venue": "TCSVT 2026",
+      "url": "https://doi.org/10.1109/tcsvt.2025.3618655",
+      "verified_at": "2026-12-02",
+      "verification_urls": [
+        "https://doi.org/10.1109/tcsvt.2025.3618655",
+        "https://orcid.org/0000-0001-6377-4730",
+        "https://doi.org/10.1145/3746027.3758239",
+        "https://jhc.sjtu.edu.cn/~xiaohongliu/papers/2025CMCBench.pdf"
+      ],
+      "publisher_source_sha256": "ab53e28e678801871e621c396a7b2a9027ec9ab4aee1bc1daaf58007ed3ebb0f"
+    },
+    {
+      "title": "REF-VLM: Triplet-Based Referring Paradigm for Unified Visual Unit Decoding",
+      "venue": "TCSVT 2026",
+      "url": "https://doi.org/10.1109/tcsvt.2026.3738979",
+      "verified_at": "2026-12-02",
+      "verification_urls": [
+        "https://doi.org/10.1109/tcsvt.2026.3738979",
+        "https://orcid.org/0000-0001-6377-4730",
+        "https://doi.org/10.1145/3746027.3758239",
+        "https://jhc.sjtu.edu.cn/~xiaohongliu/papers/2025CMCBench.pdf"
+      ],
+      "publisher_source_sha256": "b8ccf159a24c6a70912edd6dfa1843e379ef3323f698e80c00a4bc04473ce90a"
+    },
+    {
+      "title": "MISC: Ultra-Low Bitrate Image Semantic Compression Driven by Large Multimodal Model",
+      "venue": "TIP 2025",
+      "url": "https://doi.org/10.1109/tip.2024.3515874",
+      "verified_at": "2026-12-02",
+      "verification_urls": [
+        "https://doi.org/10.1109/tip.2024.3515874",
+        "https://orcid.org/0000-0001-6377-4730",
+        "https://doi.org/10.1145/3746027.3758239",
+        "https://jhc.sjtu.edu.cn/~xiaohongliu/papers/2025CMCBench.pdf"
+      ],
+      "publisher_source_sha256": "c2bc03beb9b7ef401bf3f2980beb3aac790c20e211a8b80a49035b6a0f1930dd"
+    },
+    {
+      "title": "Multi-Dimensional Quality Assessment for Single-Image-to-3D Contents: Dataset and Model",
+      "venue": "TIP 2026",
+      "url": "https://doi.org/10.1109/tip.2026.3705200",
+      "verified_at": "2026-12-02",
+      "verification_urls": [
+        "https://doi.org/10.1109/tip.2026.3705200",
+        "https://orcid.org/0000-0001-6377-4730",
+        "https://doi.org/10.1145/3746027.3758239",
+        "https://jhc.sjtu.edu.cn/~xiaohongliu/papers/2025CMCBench.pdf"
+      ],
+      "publisher_source_sha256": "beb75481e7743f29705c11c2041d05a3c06f8392e441294223914943c32314e0"
+    },
+    {
+      "title": "MotionDreamer: Generating Continuous Intermediate Motions for Complex Motion Interpolation",
+      "venue": "TIP 2026",
+      "url": "https://doi.org/10.1109/tip.2026.3739604",
+      "verified_at": "2026-12-02",
+      "verification_urls": [
+        "https://doi.org/10.1109/tip.2026.3739604",
+        "https://orcid.org/0000-0001-6377-4730",
+        "https://doi.org/10.1145/3746027.3758239",
+        "https://jhc.sjtu.edu.cn/~xiaohongliu/papers/2025CMCBench.pdf"
+      ],
+      "publisher_source_sha256": "beb75481e7743f29705c11c2041d05a3c06f8392e441294223914943c32314e0"
+    },
+    {
+      "title": "Who is a Better Dresser: Your Personal Quality Assessment Agent for Virtual Try-On Digital Humans",
+      "venue": "TMM 2026",
+      "url": "https://doi.org/10.1109/tmm.2026.3705165",
+      "verified_at": "2026-12-02",
+      "verification_urls": [
+        "https://doi.org/10.1109/tmm.2026.3705165",
+        "https://orcid.org/0000-0001-6377-4730",
+        "https://doi.org/10.1145/3746027.3758239",
+        "https://jhc.sjtu.edu.cn/~xiaohongliu/papers/2025CMCBench.pdf"
+      ],
+      "publisher_source_sha256": "7d129593b4b793f2d83645c8e5230349af0c60de1e7ed2672f5dd67272b65f84"
+    },
+    {
+      "title": "Who is a Better Masker: Subjective and Objective Quality Assessment of Face Swap Videos",
+      "venue": "TMM 2026",
+      "url": "https://doi.org/10.1109/tmm.2026.3733224",
+      "verified_at": "2026-12-02",
+      "verification_urls": [
+        "https://doi.org/10.1109/tmm.2026.3733224",
+        "https://orcid.org/0000-0001-6377-4730",
+        "https://doi.org/10.1145/3746027.3758239",
+        "https://jhc.sjtu.edu.cn/~xiaohongliu/papers/2025CMCBench.pdf"
+      ],
+      "publisher_source_sha256": "08ce810541cd2609ac0d4cfb55ebb198f5c8998efc443c48e9e3cd28f3976402"
     }
   ]
 }

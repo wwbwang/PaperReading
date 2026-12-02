@@ -1,5 +1,5 @@
 {
-  "retrieved_at": "2026-11-29T06:08:17.535461+00:00",
+  "retrieved_at": "2026-12-02T08:43:27.287589+00:00",
   "sources": [
     {
       "url": "https://cs.sjtu.edu.cn/en/jiaoshiml/zhangyulun.html",
@@ -575,6 +575,21 @@
         "https://cs.sjtu.edu.cn/en/jiaoshiml/zhangyulun.html"
       ],
       "verification_note": "上海交通大学教师主页链接个人论文目录，该目录的题名、署名与本地公开 ICLR 投稿记录匹配。"
+    }
+  ],
+  "excluded_records": [
+    {
+      "key": "acmmm/2026/98c4cbbe9e393e81ef3f442f",
+      "title": "LightAIR: Lightweight Action Inversion and Riemannian Rectification for Text-based Person Anomaly Search",
+      "verified_at": "2026-12-02",
+      "verification_urls": [
+        "https://doi.org/10.1145/3767308.3835461",
+        "https://orcid.org/0009-0003-1119-7232",
+        "https://orcid.org/0000-0002-2288-5079",
+        "https://doi.org/10.1145/3767308.3835166",
+        "https://rainy-london.github.io/LightAIR/"
+      ],
+      "publisher_source_sha256": "13001144d9f719233b09f55f05ea1bfd244e9575442a73d43d6261a88f4acb75"
     }
   ]
 }

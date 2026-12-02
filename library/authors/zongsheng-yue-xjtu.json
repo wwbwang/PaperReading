@@ -1,5 +1,5 @@
 {
-  "retrieved_at": "2026-11-29T06:28:24.766734+00:00",
+  "retrieved_at": "2026-12-02T08:43:27.287589+00:00",
   "sources": [
     {
       "url": "https://zsyoaoa.github.io/",
@@ -56,6 +56,19 @@
       "title": "Omegance: A Single Parameter for Various Granularities in Diffusion-Based Synthesis",
       "venue": "ICCV 2025",
       "url": "https://openaccess.thecvf.com/content/ICCV2025/html/Hou_Omegance_A_Single_Parameter_for_Various_Granularities_in_Diffusion-Based_Synthesis_ICCV_2025_paper.html"
+    },
+    {
+      "title": "PRISM-IR: Fine-Grained Expert Selection for All-in-One Image Restoration",
+      "venue": "TIP 2026",
+      "url": "https://doi.org/10.1109/tip.2026.3740358",
+      "verified_at": "2026-12-02",
+      "verification_urls": [
+        "https://doi.org/10.1109/tip.2026.3740358",
+        "https://orcid.org/0000-0002-9178-671X",
+        "https://doi.org/10.1109/tpami.2024.3461721",
+        "https://zsyoaoa.github.io/"
+      ],
+      "publisher_source_sha256": "beb75481e7743f29705c11c2041d05a3c06f8392e441294223914943c32314e0"
     }
   ]
 }
