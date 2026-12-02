@@ -31,6 +31,7 @@ class ExternalAbstractTests(unittest.TestCase):
     def test_aaai_links_are_specific_to_individual_poster_abstracts(self):
         for url in ("https://abstracts.societyforscience.org/Home/FullAbstract?ProjectId=25529",
                     "https://pubmed.ncbi.nlm.nih.gov/40056836/",
+                    "https://arxiv.org/abs/2407.17347v1",
                     "https://underline.io/events/473/posters/19638/poster/114429-work-title?tab=abstract"):
             self.assertTrue(valid_reading_url(url))
             self.assertFalse(valid_reading_url(url + "#other"))
@@ -128,6 +129,8 @@ class ExternalAbstractTests(unittest.TestCase):
                 self.assertFalse(valid_reading_url(url.replace("https://", "http://")))
         for url in (
             "https://alphaminers.ai/journal-publications/",
+            "https://arxiv.org/abs/2407.17347",
+            "https://arxiv.org/pdf/2407.17347v1",
             "https://cetinkayakoc.net/docs/j106.pdf#page=0",
             "https://cetinkayakoc.net/docs/j106.pdf?redirect=https://example.org#page=4",
             "https://durham-repository.worktribe.com/output/",

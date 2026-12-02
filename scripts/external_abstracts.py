@@ -12,6 +12,7 @@ READING_HOSTS = {
 }
 ARTICLE_PATHS = {
     "alphaminers.ai": re.compile(r"/wp-content/uploads/[0-9]{4}/[0-9]{2}/[A-Za-z0-9_-]+\.pdf"),
+    "arxiv.org": re.compile(r"/abs/[0-9]{4}\.[0-9]{4,5}v[1-9][0-9]*"),
     "durham-repository.worktribe.com": re.compile(r"/output/[0-9]+(?:/[a-z0-9-]+)?/?"),
     "ieeexplore.ieee.org": re.compile(r"/(?:abstract/)?document/[0-9]+/?"),
     "ink.library.smu.edu.sg": re.compile(r"/sis_research/[0-9]+/?"),
