@@ -378,7 +378,7 @@
     }
   },
   "aaai/2025": {
-    "source": "https://aaai.org/about-aaai/aaai-awards/aaai-conference-paper-awards-and-recognition/",
+    "source": "https://aaai.org/about-aaai/aaai-awards/aaai-25-paper-awards/",
     "groups": {
       "Outstanding Paper": [
         "Every Bit Helps: Achieving the Optimal Distortion with a Few Queries",
@@ -390,6 +390,20 @@
         "Computing Game Symmetries and Equilibria That Respect Them",
         "BindGPT: A Scalable Framework for 3D Molecular Design via Language Modeling and Reinforcement Learning",
         "Eliminating Majority Illusion is Easy"
+      ],
+      "Best Demo": [
+        "Neurosymbolic Reinforcement Learning: Playing MiniHack with Probabilistic Logic Shields",
+        "MerryQuery: A Trustworthy LLM-Powered Tool Providing Personalized Support for Educators and Students"
+      ],
+      "Student Abstract Award": [
+        "Multi-Modal Hand-to-Mouth Gesture Recognition in Activity-Oriented RGB-Thermal Footage (Student Abstract)",
+        "Understanding Unique Behavioral Patterns through Multimodal Analysis of Eye-Hand Coordination in Autistic Children (Student Abstract)"
+      ],
+      "Doctoral Consortium Best Poster": [
+        "Understanding Microtargeting Pattern on Social Media",
+        "Intelligent Clinical Assistant for Personalized Responses and Clinical Summaries",
+        "The Mainstays of Trustworthy Machine Learning",
+        "Multimodal Commonsense Knowledge Distillation for Visual Question Answering (Student Abstract)"
       ]
     }
   },
@@ -468,6 +482,15 @@
         "CAMAR: Continuous Actions Multi-Agent Routing",
         "Preference Elicitation for Step-Wise Explanations in Logic Puzzles",
         "Fractured Glass, Failing Cameras: Simulating PhysicsBased Adversarial Samples for Autonomous Driving Systems"
+      ],
+      "Best Demo": [
+        "Next-Generation Metalens Vision System: Powered by AI and Applied to AI"
+      ],
+      "Best Demo Runner-Up": [
+        "Caption Anything in Video: Fine-grained Object-centric Captioning via Spatiotemporal Multimodal Prompting"
+      ],
+      "Student Abstract Award": [
+        "Cumulant Attention in Vision Transformers (Student Abstract)"
       ]
     }
   }
