@@ -408,5 +408,25 @@
       "url": "https://github.com/WYPetuous/PIT",
       "label": "作者代码"
     }
+  },
+  "f5ed186d4cd5dd64dc7d7c21": {
+    "related_source": {
+      "title": "Rethinking monocular depth embedding for generalized stereo matching",
+      "original_url": "https://doi.org/10.1016/j.patcog.2026.115427",
+      "url": "https://github.com/linliboabc-maker/stereo-matching-digital",
+      "label": "作者代码",
+      "evidence_url": "https://arxiv.org/abs/2607.09284v1",
+      "verified_at": "2026-12-02"
+    }
+  },
+  "3529ded38bf5f261bcfec990": {
+    "related_source": {
+      "title": "Generalized zero-shot skeleton action recognition with compositional motion-attribute primitives",
+      "original_url": "https://doi.org/10.1016/j.patcog.2026.115420",
+      "url": "https://github.com/daf917/gzsl-skeleton",
+      "label": "作者代码",
+      "evidence_url": "https://github.com/daf917/gzsl-skeleton",
+      "verified_at": "2026-12-02"
+    }
   }
 }
