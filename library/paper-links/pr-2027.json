@@ -428,5 +428,17 @@
       "evidence_url": "https://github.com/daf917/gzsl-skeleton",
       "verified_at": "2026-12-02"
     }
+  },
+  "36c59c55e4977995d25da9d7": {
+    "related_source": {
+      "title": "PET-Mamba: Spiral scanning state space model for dynamic PET image denoising",
+      "original_url": "https://doi.org/10.1016/j.patcog.2026.114702",
+      "url": "https://github.com/Kuangxd/PET-Mamba",
+      "label": "作者代码",
+      "evidence_url": "https://www.sciencedirect.com/science/article/abs/pii/S0031320326016663",
+      "verified_at": "2026-12-02",
+      "source_version_url": "https://github.com/Kuangxd/PET-Mamba/blob/4a173d7ab2fa6c7eb7bcfbb943c9adce36b98a9d/README.md",
+      "source_sha256": "bdd4b7978db309609c5eff74f0a5bcc9f70941b30d5d9874eed63ef2d5ff9fb2"
+    }
   }
 }

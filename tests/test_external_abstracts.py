@@ -98,6 +98,8 @@ class ExternalAbstractTests(unittest.TestCase):
 
     def test_publisher_and_institution_links_point_to_specific_articles(self):
         for url in (
+            "https://alphaminers.ai/wp-content/uploads/2025/05/Extremely-fast-graph-integration-for-semi-supervised-learning-via-Gaussian-Pattern-Recognition.pdf",
+            "https://durham-repository.worktribe.com/output/5079568/uncertainty-aware-calibrated-3d-human-motion-forecasting-with-latent-conformal-prediction",
             "https://ieeexplore.ieee.org/abstract/document/11501792",
             "https://ink.library.smu.edu.sg/sis_research/10236/",
             "https://www.sciencedirect.com/science/article/abs/pii/S0031320326017760",
@@ -115,6 +117,8 @@ class ExternalAbstractTests(unittest.TestCase):
                 self.assertFalse(valid_reading_url(url + "?redirect=https://example.org"))
                 self.assertFalse(valid_reading_url(url.replace("https://", "http://")))
         for url in (
+            "https://alphaminers.ai/journal-publications/",
+            "https://durham-repository.worktribe.com/output/",
             "https://ieeexplore.ieee.org/search/",
             "https://ink.library.smu.edu.sg/sis_research/",
             "https://www.sciencedirect.com/science/article/pii/S0141938225002604",

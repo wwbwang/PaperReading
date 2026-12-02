@@ -817,5 +817,17 @@
       "evidence_url": "https://www.cs.uic.edu/~tangw/files/2025_PR_ZhimingZou.pdf",
       "verified_at": "2026-12-02"
     }
+  },
+  "ae9018528b2658520e72415f": {
+    "related_source": {
+      "title": "DiffDark: Multi-prior integration driven diffusion model for low-light image enhancement",
+      "original_url": "https://doi.org/10.1016/j.patcog.2025.111814",
+      "url": "https://github.com/RenzhiHu111/DiffDark",
+      "label": "作者代码",
+      "evidence_url": "https://www.sciencedirect.com/science/article/abs/pii/S0031320325004741",
+      "verified_at": "2026-12-02",
+      "source_version_url": "https://github.com/RenzhiHu111/DiffDark/blob/a063df0b0854620cf2f44e07466180ab9bd7bf71/README.md",
+      "source_sha256": "59f4cc17943c74c2ea9d7bd2b83d2705a18917c388fbb3bed2bbdfb60e142058"
+    }
   }
 }

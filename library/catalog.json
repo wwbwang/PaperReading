@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T09:13:34.612103+00:00",
+  "generated_at": "2026-12-02T09:54:52.224138+00:00",
   "venues": 24,
   "datasets": [
     {
@@ -4777,13 +4777,13 @@
       "status": "available",
       "message": "已缓存公开记录；字段覆盖见下方统计。",
       "abstract_supplement": "library/abstracts/pr-2025.jsonl",
-      "sha256": "e7d4f10382a6d4a124cf931aecd95c9bd6f4c149b1109d024586087a4286fb89",
+      "sha256": "d0cf6d63b2aea19d295469ab0678ade1091dceb6ea853ef5f88b3a805f4440f5",
       "paper_count": 888,
       "preprint_abstract_count": 1,
       "abstract_count": 302,
       "external_abstract_count": 584,
       "author_count": 888,
-      "keyword_count": 8,
+      "keyword_count": 12,
       "scored_count": 0,
       "attempted_sources": [
         "https://api.crossref.org/journals/0031-3203/works?filter=from-pub-date%3A2025-01-01%2Cuntil-pub-date%3A2025-12-31%2Ctype%3Ajournal-article&rows=1000&cursor=%2A",
@@ -4798,7 +4798,7 @@
       ],
       "keyword_supplement": "library/keywords/pr-2025.jsonl",
       "manifest_path": "library/pr/2025/manifest.json",
-      "manifest_sha256": "5998c2792faa71b64f51ad45518b6d1e1dbc4fc54afe7d4b08da1812fa64abf1",
+      "manifest_sha256": "d61525b078345e94a8e8d6e27ac1d9686b94733679cfb9d0a095a25a4a0ee09b",
       "raw_response_count": 9
     },
     {
@@ -4820,13 +4820,13 @@
       "publication_supplement": "library/publications/pr-2026.jsonl",
       "abstract_supplement": "library/abstracts/pr-2026.jsonl",
       "keyword_supplement": "library/keywords/pr-2026.jsonl",
-      "sha256": "ec7d59401f6aa70a40c3a777f0aa6ffe8a6cfa09ffc14655d5e902afaf9686b6",
+      "sha256": "782871a8d6e9f94f9458c98a417b3ef8e05c55445855aa74ab0325ea45fa1205",
       "paper_count": 2596,
       "preprint_abstract_count": 15,
       "abstract_count": 727,
       "external_abstract_count": 1841,
       "author_count": 2596,
-      "keyword_count": 15,
+      "keyword_count": 20,
       "scored_count": 0,
       "attempted_sources": [
         "https://api.crossref.org/journals/0031-3203/works?filter=from-pub-date%3A2026-01-01%2Cuntil-pub-date%3A2026-12-31%2Ctype%3Ajournal-article&rows=1000&cursor=%2A",
@@ -4846,7 +4846,7 @@
         "https://api.openalex.org/works?filter=primary_location.source.issn%3A0031-3203%2Cpublication_year%3A2026&per-page=200&page=9&select=doi%2Cabstract_inverted_index%2Cprimary_location"
       ],
       "manifest_path": "library/pr/2026/manifest.json",
-      "manifest_sha256": "3e065c55a3bdc3f5d9153e2da4dc568cd968784645671c7fede16cfe81f58168",
+      "manifest_sha256": "4ad720539792f797e276845a17df718674d776d17b33e1c5a3919400b605cabe",
       "raw_response_count": 15
     },
     {
@@ -4868,20 +4868,20 @@
       "publication_supplement": "library/publications/pr-2027.jsonl",
       "abstract_supplement": "library/abstracts/pr-2027.jsonl",
       "keyword_supplement": "library/keywords/pr-2027.jsonl",
-      "sha256": "fcad3c7c4ad34b4a9c26fb929edf4dd6f69c93667796575afca4fb400761e4c3",
+      "sha256": "f0ad6b11d818c65ee4621f2327ce8cfe59e121882ab16798c3290a99732b0fbb",
       "paper_count": 688,
       "preprint_abstract_count": 6,
       "abstract_count": 175,
       "external_abstract_count": 502,
       "author_count": 688,
-      "keyword_count": 3,
+      "keyword_count": 9,
       "scored_count": 0,
       "attempted_sources": [
         "https://api.crossref.org/journals/0031-3203/works?filter=from-pub-date%3A2027-01-01%2Cuntil-pub-date%3A2027-12-31%2Ctype%3Ajournal-article&rows=1000&cursor=%2A",
         "https://api.openalex.org/works?filter=primary_location.source.issn%3A0031-3203%2Cpublication_year%3A2027&per-page=200&page=1&select=doi%2Cabstract_inverted_index%2Cprimary_location"
       ],
       "manifest_path": "library/pr/2027/manifest.json",
-      "manifest_sha256": "871bda9cd9af185340635a4296761bb59642fdfac3e6689b59375a7ac8f7b99d",
+      "manifest_sha256": "d6ee502b92004529f71f1c18e432db593f06202e62b6ca1f0fd175a5f7059757",
       "raw_response_count": 2
     },
     {
