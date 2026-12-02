@@ -591,8 +591,8 @@
     "submitted": null,
     "acceptance_list_count": 649,
     "proceedings_count": 635,
-    "scope": "公开名单以完成终稿提交及版权移交为准。已关联的出版 DOI 与 IEEE 在 Crossref 登记的会议论文集逐条一致。参会机构 KDDI 总合研究所报告当届约有 650 篇录取，精确录取总数待核实",
-    "verified_at": "2026-11-29",
+    "scope": "公开名单以完成终稿提交及版权移交为准。已关联的出版 DOI 与 IEEE 在 Crossref 登记的会议论文集逐条一致。参会机构 KDDI 总合研究所报告约 650 篇录取。论文作者 Wataru Ikeda 报告录取率 38.6%，未列统计范围或分母。大会精确录取数和总投稿数待核实",
+    "verified_at": "2026-12-02",
     "sources": [
       {
         "label": "IEEE ICIP 录取名单发布公告及统计口径",
@@ -613,6 +613,10 @@
       {
         "label": "KDDI 总合研究所参会报告（录取约数）",
         "url": "https://www.kddi-research.jp/topics/2026/091801.html"
+      },
+      {
+        "label": "论文作者 Wataru Ikeda 披露的录取率（未列分母）",
+        "url": "https://wataru823.github.io/showcase-en.html#:~:text=Acceptance%2038.6%25"
       }
     ]
   },
