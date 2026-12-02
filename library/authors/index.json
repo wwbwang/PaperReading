@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T22:55:05.273606+00:00",
+  "updated_at": "2026-12-02T23:04:52.960217+00:00",
   "years": [
     2025,
     2026,
@@ -26550,6 +26550,7 @@
           "identity": "candidate",
           "evidence_url": "",
           "paper_url": "https://openreview.net/forum?id=65RYxUOsF9",
+          "arxiv_url": "https://arxiv.org/abs/2612.01004v1",
           "pdf_url": "https://openreview.net/pdf?id=65RYxUOsF9",
           "rating_mean": 4.333333333333333,
           "rating_count": 3,
@@ -56246,6 +56247,7 @@
           "identity": "verified",
           "evidence_url": "https://wanglimin.github.io/publication.html",
           "paper_url": "https://neurips.cc/virtual/2026/poster/152951",
+          "arxiv_url": "https://arxiv.org/abs/2611.32153v1",
           "pdf_url": "https://openreview.net/pdf?id=P9oiEDJVAl",
           "rating_mean": 4.0,
           "rating_count": 3,

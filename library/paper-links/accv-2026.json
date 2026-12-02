@@ -1073,5 +1073,24 @@
       "label": "作者仓库（暂未发布代码）",
       "evidence_url": "https://arxiv.org/abs/2612.01052v1"
     }
+  },
+  "I1uTyC8Uoe": {
+    "arxiv_url": "https://arxiv.org/abs/2612.00873v1",
+    "arxiv_title": "RECAL-Bench: A Unified Benchmark for REalistic, Context Aware Listener’s Reaction Generation",
+    "arxiv_author_roster_hash": "f5966a4a8df0b8bc6a7b9d54e4d8ea0fa9575af622e4b5436df67fd4848ad49b",
+    "source_url": "https://arxiv.org/abs/2612.00873v1",
+    "related_source": {
+      "url": "https://lownish23csz0010.github.io/recal-bench/",
+      "label": "RECAL-Bench 作者项目",
+      "title": "RECAL-Bench: A Unified Benchmark for REalistic, Context Aware Listener’s Reaction Generation",
+      "original_url": "https://openreview.net/forum?id=I1uTyC8Uoe",
+      "source_url": "https://arxiv.org/abs/2612.00873v1"
+    }
+  },
+  "JUzoo6IRif": {
+    "arxiv_url": "https://arxiv.org/abs/2612.00783v1",
+    "arxiv_title": "Label by Looking, Steer by Thinking: Visual Concept Labeling and Intervention",
+    "arxiv_author_roster_hash": "ebeec4aa4f14ad055ae40fd01474c7508c95632ad2dfd35604a0fc6203963262",
+    "source_url": "https://arxiv.org/abs/2612.00783v1"
   }
 }

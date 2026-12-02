@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T22:54:21.207634+00:00",
+  "generated_at": "2026-12-02T23:03:07.333750+00:00",
   "venues": 24,
   "datasets": [
     {
@@ -122,7 +122,7 @@
       "message": "已缓存公开记录；字段覆盖见下方统计。",
       "abstract_supplement": "library/abstracts/accv-2026.jsonl",
       "keyword_supplement": "library/keywords/accv-2026.jsonl",
-      "sha256": "670e291660ff95e0751ddbf482d115d19833071d2411d1d079ffee790c90f5c3",
+      "sha256": "b9ae01b8ab5e03252c8138838fec0e05c5cb54179bc46ee475c097d7675a88d6",
       "paper_count": 378,
       "preprint_abstract_count": 36,
       "abstract_count": 127,
@@ -136,7 +136,7 @@
       ],
       "program_supplement": "library/presentations/accv-2026-papers.jsonl",
       "manifest_path": "library/accv/2026/manifest.json",
-      "manifest_sha256": "4d638a47b3c94f657f5e1e7b9a77f804cb613b388d6c72937b7a62d0831d83fa",
+      "manifest_sha256": "3f78b7b16995016b01350029ae622451a46ce9dd018bcddcf677465a55704dd7",
       "raw_response_count": 2
     },
     {
@@ -4666,7 +4666,7 @@
       "source_label": "Paper Copilot 公开镜像",
       "status": "available",
       "message": "已缓存公开记录；字段覆盖见下方统计。",
-      "sha256": "682190b62d01f11817bd6aefd7ae2895cc0bbf1444a337677d6fc9e1fe791ebd",
+      "sha256": "534ac81a4408533f31f8412a4eb158b39016f1f36997933321e3bc971af05409",
       "paper_count": 9134,
       "abstract_count": 9134,
       "author_count": 9110,
@@ -4678,7 +4678,7 @@
       "external_abstract_count": 0,
       "keyword_supplement": "library/keywords/neurips-2026.jsonl",
       "manifest_path": "library/neurips/2026/manifest.json",
-      "manifest_sha256": "61e613e7bf04a470e50d3e1ff2f8a25a1f6152f1ae61ce9747f7a0218f8c66b5",
+      "manifest_sha256": "6d306fdc6e1ec9e41662f2ebd85b8fe01718e771454127d17e502d75cd868b70",
       "raw_response_count": 1
     },
     {
