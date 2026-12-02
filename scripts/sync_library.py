@@ -112,9 +112,10 @@ def normalize_mathml_title(paper):
 
 
 class Cache:
-    def __init__(self, directory, refresh=False):
+    def __init__(self, directory, refresh=False, *, keep_versions=False):
         self.directory = directory
         self.refresh = refresh
+        self.keep_versions = keep_versions
         directory.mkdir(parents=True, exist_ok=True)
         self.sources = []
         self.attempted_sources = []
@@ -156,7 +157,7 @@ class Cache:
             record = {"url": url, "retrieved_at": now(), "sha256": hashlib.sha256(content).hexdigest(), "bytes": len(content)}
             with (path.parent / ".cache-write.lock").open("ab") as lock:
                 fcntl.flock(lock, fcntl.LOCK_EX)
-                if url.startswith("https://api.crossref.org/"):
+                if self.keep_versions or url.startswith("https://api.crossref.org/"):
                     preserve_previous_source(path, record["sha256"])
                 with tempfile.NamedTemporaryFile(dir=path.parent, prefix=path.name + ".", suffix=".tmp", delete=False) as stream:
                     temporary = Path(stream.name)

@@ -58,7 +58,8 @@ class NeurIPSProgramTests(unittest.TestCase):
             })
             self.assertEqual(data["officialCounts"], {"Poster": 3})
             self.assertIn("主赛道日程共 3 篇，含 1 篇 Oral、1 篇 Spotlight", data["scheduleNote"])
-            self.assertIn("Position 有 1 篇 Oral、0 篇 Spotlight", data["scheduleNote"])
+            self.assertIn("Evaluations and Datasets 日程共 0 篇，含 0 篇 Oral、0 篇 Spotlight", data["scheduleNote"])
+            self.assertIn("Position 日程共 1 篇，含 1 篇 Oral、0 篇 Spotlight", data["scheduleNote"])
             self.assertEqual(data["note"], note)
             built = {"iclr": {}}
             apply_presentations(built, data)

@@ -108,7 +108,7 @@ NeurIPS 2025 新核实了 Datasets and Benchmarks 的 2,328 条审稿、Position
 
 2026-11-28 在 ResearchArcade 公开归档找到了主赛道剩余的 9 条正式审稿。海报 `uih8cWS3JF` 有 4 条，公开拒稿 `FSf9h6t152` 有 5 条。逐条核对会议组、论坛 ID、审稿 note ID、匿名别名、推荐分和置信度。归档中的决定记录不计入审稿。Twice-Told Critiques 的 NeurIPS 文件也命中相同的 9 个审稿 ID，另外抽查了当时已知论坛编号的 19 篇 Creative AI 论文，均未命中。海报论文的同题 workshop 记录仍以独立论坛收录。[ResearchArcade 固定版本](https://huggingface.co/datasets/ulab-ai/ResearchArcade-openreview-reviews/tree/179a53618432789fc26d235fa85cd69a889f5934) · [导入来源和校验值](library/review-coverage/neurips-2025-researcharcade.json) · [Twice-Told 固定版本](https://huggingface.co/datasets/IlyaGusev/twicetold/blob/ea182f9e6518266b665ee16f9a9da2ba1d8ab41d/final/reviews/NeurIPS.parquet)
 
-NeurIPS 2026 本地共收录 9,134 条，其中 24 条属于 Creative AI 独立赛道，另有 2 条评估与数据集赛道的历史记录。12 月 2 日 07:12 UTC 版结构化日程按 OpenReview 论坛编号去重后，主赛道有 7,895 篇、Evaluations and Datasets 有 970 篇、Position 有 137 篇。另有 1 篇主赛道论文仍见于官方单篇页，最新版日程未列出展位。本地另保留 1 条仅见于镜像的主赛道记录，并单列 88 篇受邀期刊展示和 16 篇 MLRC 复现展示。其中 1 条期刊邀请的场次待核实。[官方结构化日程](https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json)
+NeurIPS 2026 本地共收录 9,134 条，其中 24 条属于 Creative AI 独立赛道，另有 2 条评估与数据集赛道的历史记录。12 月 2 日 08:15 UTC 版结构化日程按 OpenReview 论坛编号去重后，主赛道有 7,893 篇、Evaluations and Datasets 有 970 篇、Position 有 137 篇。曾列入官方日程或单篇页、现未出现在结构化日程中的 3 篇主赛道论文仍保留在库中，并另保留 1 条仅见于镜像的主赛道记录。受邀期刊展示 88 篇和 MLRC 复现展示 16 篇分别统计。其中 1 条期刊邀请的场次待核实。[官方结构化日程](https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json)
 
 评估与数据集赛道在 11 月 27 日的官方日程中有 970 篇。另保留两条历史记录：OTel 的 arXiv v2 由作者标注获 Spotlight，曾见于早期日程镜像，新版预印本删去了录取说明且署名有变化；*When the Most Disruptive Messages Are Safe to Prune in Aggregate* 见于 11 月 16 日的 Paper Copilot 镜像，标注为 Poster。两条均未出现在 11 月 27 日的日程，当前录取状态与展示场次待核实。参会机构报告的 971 篇录取与日程快照的差异原因也仍待核实。[OTel 作者版本](https://arxiv.org/abs/2610.07766v2) · [早期日程索引](https://github.com/mohammadi-hadi/neurips/blob/main/data/labels/gone_from_program.json) · [Paper Copilot 固定版本](https://raw.githubusercontent.com/papercopilot/paperlists/54e24b262a44214af4698e569eccab99f4f7ec87/nips/nips2026.json)
 
@@ -128,7 +128,9 @@ Whispers 和 LaughLoop 的作者项目页明确链接到本地记录对应的 Op
 
 12 月 1 日复查评估与数据集及立场论文各一个已知论坛。OpenReview 的公开 notes 请求返回 HTTP 403，未能核验这两个样本的评审。另查到的公开 ReviewArena 归档在 NeurIPS 部分仅覆盖到 2025 年。[ReviewArena 数据说明](https://huggingface.co/datasets/P0u4a/paper_reviews#coverage)
 
-NeurIPS 2025 的 Poster 筛选覆盖 5,703 篇，包括官方日程的 5,639 篇和 Creative AI 正式论文集的 64 篇。Creative AI 研究论文按赛道说明采用海报形式，逐篇展位尚未核实。NeurIPS 2026 的 Poster 筛选覆盖 9,000 篇，其中 8,998 篇在 12 月 2 日 07:12 UTC 版结构化日程列有场次和展位，另有 2 条公开 Creative AI 海报。两条旧日程海报已从 Poster 筛选移除。论文仍在库中，官方单篇页仍可读取。同一论文可同时标为 Poster 与 Oral 或 Spotlight。期刊邀请和复现展示单独统计。[2025 官方日程](https://neurips.cc/static/virtual/data/neurips-2025-orals-posters.json) · [2025 Creative AI 赛道说明](https://neurips.cc/Conferences/2025/CallForCreativeAI) · [2025 Creative AI 正式论文集](https://proceedings.neurips.cc/paper_files/paper/2025) · [2026 官方日程](https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json) · [单篇页 152512](https://neurips.cc/virtual/2026/poster/152512) · [单篇页 150694](https://neurips.cc/virtual/2026/poster/150694)
+NeurIPS 2025 的 Poster 筛选覆盖 5,703 篇，包括官方日程的 5,639 篇和 Creative AI 正式论文集的 64 篇。Creative AI 研究论文按赛道说明采用海报形式，逐篇展位尚未核实。NeurIPS 2026 的 Poster 筛选覆盖 8,998 篇，其中 8,996 篇在 12 月 2 日 08:15 UTC 版结构化日程列有场次和展位，另有 2 条公开 Creative AI 海报。这版日程恢复 1 篇主赛道海报的展位，另有 3 篇在结构化日程中消失，单篇页仍可读取并显示原展位。Poster 筛选随结构化日程更新，原始论文及审稿继续可读。同一论文可同时标为 Poster 与 Oral 或 Spotlight。期刊邀请和复现展示单独统计。[2025 官方日程](https://neurips.cc/static/virtual/data/neurips-2025-orals-posters.json) · [2025 Creative AI 赛道说明](https://neurips.cc/Conferences/2025/CallForCreativeAI) · [2025 Creative AI 正式论文集](https://proceedings.neurips.cc/paper_files/paper/2025) · [2026 官方日程](https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json) · [恢复展位的单篇页](https://neurips.cc/virtual/2026/poster/152512)
+
+刷新 NeurIPS 官方日程时将上一版原始响应按 SHA-256 保存在 `library/neurips/<year>/raw/versions/`。各赛道日程数随结构化日程同步更新，会议录取和投稿统计保留各自的来源口径。
 
 下载上述版本中的对应文件后，可重新导入本地。命令会校验发布文件摘要，保留时间较新的缓存结果。
 

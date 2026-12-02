@@ -133,7 +133,8 @@ def sync_presentation_ids(events, tracks, path, *, creative_posters=()):
 
     updated["scheduleNote"] = (
         f"按官方结构化日程的论坛 ID 合并场次。主赛道日程共 {len(main):,} 篇，含 {counts(main)}。"
-        f"Evaluations and Datasets 有 {counts(datasets)}，Position 有 {counts(position)}。"
+        f"Evaluations and Datasets 日程共 {len(datasets):,} 篇，含 {counts(datasets)}。"
+        f"Position 日程共 {len(position):,} 篇，含 {counts(position)}。"
         f"结构化日程列出 {scheduled_posters:,} 篇有海报场次和展位的研究论文。"
         + (f"另有 {len(detail_only):,} 篇主赛道海报已通过官方单篇页面核对。" if detail_only else "")
     )
@@ -316,4 +317,4 @@ if __name__ == "__main__":
     parser.add_argument("--year", type=int, choices=(2025, 2026), required=True)
     parser.add_argument("--refresh", action="store_true")
     args = parser.parse_args()
-    supplement(args.year, Cache(DATA / "neurips" / str(args.year) / "raw", refresh=args.refresh))
+    supplement(args.year, Cache(DATA / "neurips" / str(args.year) / "raw", refresh=args.refresh, keep_versions=True))

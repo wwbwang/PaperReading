@@ -995,25 +995,27 @@ class LibraryTests(unittest.TestCase):
         self.assertEqual(papers[0]["authors"], ["Official Author"])
         self.assertIsNone(metadata["abstract_enrichment_error"])
 
-    def test_crossref_refresh_keeps_previous_response_addressable_by_digest(self):
+    def test_versioned_refresh_keeps_previous_response_addressable_by_digest(self):
         from contextlib import nullcontext
         from io import BytesIO
 
-        url = "https://api.crossref.org/journals/1057-7149/works"
-        with tempfile.TemporaryDirectory() as tmp:
-            folder = Path(tmp)
-            with patch("scripts.sync_library.build_opener") as opener, patch("scripts.sync_library.time.sleep"):
-                opener.return_value.open.side_effect = [
-                    nullcontext(BytesIO(b'{"message":"previous"}')),
-                    nullcontext(BytesIO(b'{"message":"new"}')),
-                ]
-                cache = Cache(folder)
-                previous = cache.get(url)
-                receipt = cache.sources[0]
-                latest = Cache(folder, refresh=True)
-                self.assertNotEqual(latest.get(url), previous)
-            self.assertEqual(source_bytes(folder, receipt), previous)
-            self.assertEqual(source_bytes(folder, latest.sources[0]), b'{"message":"new"}')
+        urls = [("https://api.crossref.org/journals/1057-7149/works", False),
+                ("https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json", True)]
+        for url, keep_versions in urls:
+            with self.subTest(url=url), tempfile.TemporaryDirectory() as tmp:
+                folder = Path(tmp)
+                with patch("scripts.sync_library.build_opener") as opener, patch("scripts.sync_library.time.sleep"):
+                    opener.return_value.open.side_effect = [
+                        nullcontext(BytesIO(b'{"message":"previous"}')),
+                        nullcontext(BytesIO(b'{"message":"new"}')),
+                    ]
+                    cache = Cache(folder)
+                    previous = cache.get(url)
+                    receipt = cache.sources[0]
+                    latest = Cache(folder, refresh=True, keep_versions=keep_versions)
+                    self.assertNotEqual(latest.get(url), previous)
+                self.assertEqual(source_bytes(folder, receipt), previous)
+                self.assertEqual(source_bytes(folder, latest.sources[0]), b'{"message":"new"}')
 
     def test_metadata_dns_failure_retries_through_configured_proxy(self):
         from io import BytesIO
