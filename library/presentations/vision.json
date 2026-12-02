@@ -17280,18 +17280,26 @@
         "X-JEPA: A Novel Joint Learning Cross-Modal Predictive Alignment Framework for Remote Sensing Image Retrieval",
         "You May Speak Freely: Improving the Fine-Grained Visual Recognition Capabilities of Multimodal Large Language Models with Answer Extraction",
         "Zero-Shot Audio-Visual Editing via Cross-Modal Delta Denoising"
+      ],
+      "Best Paper (Algorithms)": [
+        "Learning from Unknown for Open-Set Test-Time Adaptation"
       ]
     },
     "officialCounts": {
       "Oral": 85,
-      "Poster": 831
+      "Poster": 831,
+      "Best Paper (Applications)": 1,
+      "Best Paper (Algorithms)": 1,
+      "Best Student Paper": 2,
+      "Award Candidate": 13
     },
     "groupSources": {
       "Oral": "https://wacv.thecvf.com/virtual/2026/events/oral",
       "Poster": "https://wacv.thecvf.com/static/virtual/data/wacv-2026-orals-posters.json",
-      "Best Paper (Applications)": "https://github.com/yinmayoo185/SoccernetGSR",
-      "Best Student Paper": "https://mapolinario94.github.io/publications/",
-      "Award Candidate": "https://wacv.thecvf.com/virtual/2026/remarks/1087"
+      "Best Paper (Applications)": "https://www.youtube.com/watch?v=AiPd9G0ItiA&t=1160s",
+      "Best Student Paper": "https://www.youtube.com/watch?v=AiPd9G0ItiA&t=1100s",
+      "Award Candidate": "https://www.youtube.com/watch?v=AiPd9G0ItiA&t=1080s",
+      "Best Paper (Algorithms)": "https://www.youtube.com/watch?v=AiPd9G0ItiA&t=1208s"
     },
     "authoritative": [
       "Oral"
@@ -18129,6 +18137,22 @@
         "ffcad621ed1ab6b42ed7aefc",
         "ffd28d244990eaac4d6c893f",
         "ffda7c8a66c0ef4d27aa7900"
+      ],
+      "Best Paper (Applications)": [
+        "1eafbcff4e967df31e97adc1"
+      ],
+      "Best Paper (Algorithms)": [
+        "8667a64392f3fe97b7ceaf35"
+      ],
+      "Best Student Paper": [
+        "bdf8748916696d3ca2e5b911",
+        "ff85eb6b857c32f6ea76e365"
+      ],
+      "Award Candidate": [
+        "843c00a0f585702dccb398c9",
+        "53b4093350d872d3c2d21a61",
+        "e6344f4dd76ffb2c2a3e76a9",
+        "72e324f0171d267b1ae9aaee"
       ]
     },
     "sources": [
@@ -18138,9 +18162,28 @@
       "https://bmic.bgu.ac.il/deep-image-decomposition-for-medical-imaging-anonymization-and-curation-accepted-to-wacv-2026/",
       "https://www.monash.edu/it/hcc/inclusive-technologies/publications",
       "https://www.linkedin.com/posts/avijit-dasgupta-517717104_great-to-know-that-our-paper-on-driver-intention-activity-7463948534044786688-c668",
-      "https://m1nhengchen.github.io/"
+      "https://m1nhengchen.github.io/",
+      "https://www.youtube.com/watch?v=AiPd9G0ItiA"
     ],
-    "note": "官方日程的海报记录按论文去重后为 831 篇。口头报告与海报标签可以重叠。已据作者或机构公告及 CVF 论文集核对 1 篇应用赛道最佳论文、2 篇最佳学生论文和 4 篇奖项候选。作者公告提及全届 13 篇候选，完整名单与其他获奖结果尚待核实。"
+    "note": "官方日程的海报记录按论文去重后为 831 篇。口头报告与海报标签可以重叠。CVF 颁奖录像确认应用、算法赛道各有 1 篇最佳论文和 1 篇最佳学生论文，逐篇题名和署名均与正式论文集一致。会上公布共有 13 篇奖项候选，目前已按作者或机构公告逐篇核实其中 4 篇。",
+    "groupEvidence": {
+      "Best Paper (Applications)": {
+        "1eafbcff4e967df31e97adc1": "https://www.youtube.com/watch?v=AiPd9G0ItiA&t=1160s"
+      },
+      "Best Paper (Algorithms)": {
+        "8667a64392f3fe97b7ceaf35": "https://www.youtube.com/watch?v=AiPd9G0ItiA&t=1208s"
+      },
+      "Best Student Paper": {
+        "bdf8748916696d3ca2e5b911": "https://www.youtube.com/watch?v=AiPd9G0ItiA&t=1100s",
+        "ff85eb6b857c32f6ea76e365": "https://www.youtube.com/watch?v=AiPd9G0ItiA&t=1140s"
+      },
+      "Award Candidate": {
+        "843c00a0f585702dccb398c9": "https://bmic.bgu.ac.il/deep-image-decomposition-for-medical-imaging-anonymization-and-curation-accepted-to-wacv-2026/",
+        "53b4093350d872d3c2d21a61": "https://www.monash.edu/it/hcc/inclusive-technologies/publications",
+        "e6344f4dd76ffb2c2a3e76a9": "https://www.linkedin.com/posts/avijit-dasgupta-517717104_great-to-know-that-our-paper-on-driver-intention-activity-7463948534044786688-c668",
+        "72e324f0171d267b1ae9aaee": "https://m1nhengchen.github.io/"
+      }
+    }
   },
   "wacv/2027": {
     "source": "https://wacv.thecvf.com/static/virtual/data/wacv-2027-orals-posters.json",
