@@ -866,5 +866,14 @@
     "evidence_url": "https://hydroimaging.github.io/#schedule:~:text=Paper%204258",
     "verified_at": "2026-12-01",
     "verification_note": "官方题名和作者名单与固定版作者稿匹配。作者稿姓名写法差异已逐一核对。"
+  },
+  "51433789d689e588e9d40009": {
+    "arxiv_title": "Task-Adaptive Local Rate Control for Neural Video Coding for Machines",
+    "arxiv_url": "https://arxiv.org/abs/2612.01327v1",
+    "arxiv_author_roster_hash": "520e944a099c63da60c1fd86d8540a0f280d8d6caa40b18e74d5875512d5f8da",
+    "verification_urls": [
+      "https://doi.org/10.1109/icip61757.2026.11630222",
+      "https://arxiv.org/abs/2612.01327v1"
+    ]
   }
 }

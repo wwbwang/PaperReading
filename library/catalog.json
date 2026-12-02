@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T15:43:45.644234+00:00",
+  "generated_at": "2026-12-02T07:23:52.671731+00:00",
   "venues": 24,
   "datasets": [
     {
@@ -121,10 +121,10 @@
       "message": "已缓存公开记录；字段覆盖见下方统计。",
       "abstract_supplement": "library/abstracts/accv-2026.jsonl",
       "keyword_supplement": "library/keywords/accv-2026.jsonl",
-      "sha256": "cdbd8baf525c7f10de744454c6bb8ff0d8931c4e169e46fa83155e0399a605f5",
+      "sha256": "9c338b7737134fa15a59f2e34125e3a07a831bc2d9988d43531072d3474641d0",
       "paper_count": 378,
-      "preprint_abstract_count": 32,
-      "abstract_count": 124,
+      "preprint_abstract_count": 33,
+      "abstract_count": 127,
       "external_abstract_count": 0,
       "author_count": 378,
       "keyword_count": 85,
@@ -135,7 +135,7 @@
       ],
       "program_supplement": "library/presentations/accv-2026-papers.jsonl",
       "manifest_path": "library/accv/2026/manifest.json",
-      "manifest_sha256": "15893b70642e931e724c18fc1de01ae85aa58e0d30ff7d8e73dbba3c5dfddf86",
+      "manifest_sha256": "aa8ca4716b1ae3094c3ee6c9ce69a03fd396c483f7083e0619f59bf039597502",
       "raw_response_count": 2
     },
     {
@@ -3476,7 +3476,7 @@
       ],
       "status": "available",
       "message": "已缓存公开记录；字段覆盖见下方统计。",
-      "sha256": "3d6b8ad94b59469ec96ab185d1efb9b44f1ceb46dd13cd6067ec4d3c5ba3f6d1",
+      "sha256": "f1161572814774597b2246c308497046094f11b93ba81391d800be581056d388",
       "paper_count": 771,
       "abstract_count": 729,
       "author_count": 771,
@@ -3489,7 +3489,7 @@
       "coverage_note": "官网录取名单含 649 篇常规及特别场次论文，含 635 篇已关联出版 DOI 的论文，另有 14 篇按录取名单收录。另单列 30 篇期刊论文展示和 62 条一页摘要。展示类型按官网逐日日程标注。",
       "keyword_supplement": "library/keywords/icip-2026.jsonl",
       "manifest_path": "library/icip/2026/manifest.json",
-      "manifest_sha256": "6a4780379e248df6a0360c81b41f45f982e7123315dabadc4a31f8e8efc66b56",
+      "manifest_sha256": "2e0972c69f7f26a142a7aee1b705ad45fc78a8401faf731ea8513cc603fa0a1d",
       "raw_response_count": 2
     },
     {
@@ -5788,13 +5788,13 @@
       "keyword_count": 0,
       "scored_count": 0,
       "source_label": "会议官方录用名单",
-      "sha256": "475aa2809ae7546f1191a3d52e4ef62fb9987b01d22ecca562b4154a9b16b4d5",
+      "sha256": "53fb624058b4f035d413ccc2812f74832e63330016e65efdbcbfde085fe2f411",
       "program_supplement": "library/presentations/wacv-2027-papers.jsonl",
       "abstract_supplement": "library/abstracts/wacv-2027.jsonl",
       "preprint_abstract_count": 0,
       "external_abstract_count": 0,
       "manifest_path": "library/wacv/2027/manifest.json",
-      "manifest_sha256": "c66282cc39638c1e7ce0c03a2e6c749f6e80f3dc7c7c0919959a59408bcb79e6",
+      "manifest_sha256": "7140deaaf0c4b68d7532cedb14f881e46286ce7e790f31e921b876cac664d184",
       "raw_response_count": 1
     }
   ]

@@ -2653,5 +2653,59 @@
       ],
       "verification_note": "同题，摘要内容、主要署名及作者稿会议年份与官方日程核对。"
     }
+  },
+  "0ed48f16900fbd173886fc34": {
+    "arxiv_title": "HElIOS: Hyperbolic Generalized Category Discovery for Remote Sensing",
+    "arxiv_url": "https://arxiv.org/abs/2612.00689v1",
+    "arxiv_author_roster_hash": "0a882ba5752fe75fb519d01db86ef47be8024737f65ab4461091084ea5c93985",
+    "verification_urls": [
+      "https://wacv.thecvf.com/virtual/2027/poster/2640",
+      "https://arxiv.org/abs/2612.00689v1"
+    ]
+  },
+  "191e318aeae7ddc67dfb937a": {
+    "arxiv_title": "Who Is in the Image? Benchmarking Any Identity Anonymization in Multimodal Large Language Models",
+    "arxiv_url": "https://arxiv.org/abs/2612.01883v1",
+    "arxiv_author_roster_hash": "38a317714a8dcc399d8933d90e397250395f2c5a776b06ab7527f8495617c604",
+    "verification_urls": [
+      "https://wacv.thecvf.com/virtual/2027/poster/1745",
+      "https://arxiv.org/abs/2612.01883v1"
+    ]
+  },
+  "7aaeedb3dcbdd4732fb2bb68": {
+    "arxiv_title": "UniMedMICS: Generalizing Training-free Universal Multimodal In-Context 3D Medical Image Segmentation",
+    "arxiv_url": "https://arxiv.org/abs/2612.01001v1",
+    "arxiv_author_roster_hash": "35f650011604478d978f994437d6a752a7da16e36e468b5dfe7546e0400b6464",
+    "verification_urls": [
+      "https://wacv.thecvf.com/virtual/2027/poster/2517",
+      "https://arxiv.org/abs/2612.01001v1"
+    ]
+  },
+  "a4297e842741d09651b1c7b0": {
+    "arxiv_title": "AgroMap3D: Reliability-Aware Dense Mapping from Agricultural UAV Video",
+    "arxiv_url": "https://arxiv.org/abs/2612.01640v1",
+    "arxiv_author_roster_hash": "0ba50eef185938c4a6b432aebf22297274f14f63cb0b1de209c9a9ee798f7ecd",
+    "verification_urls": [
+      "https://wacv.thecvf.com/virtual/2027/poster/2162",
+      "https://arxiv.org/abs/2612.01640v1"
+    ]
+  },
+  "aa7d97f9df74d6f5de2b01b7": {
+    "arxiv_title": "Adapting Foundation Models for Lesion-Aware Retrieval in 3D Neuroimaging",
+    "arxiv_url": "https://arxiv.org/abs/2612.02201v1",
+    "arxiv_author_roster_hash": "7d601602a65b00e3dc6e7524b740da3a365a51acd95bbb0e05afdd618813aec7",
+    "verification_urls": [
+      "https://wacv.thecvf.com/virtual/2027/poster/1832",
+      "https://arxiv.org/abs/2612.02201v1"
+    ]
+  },
+  "e4981f099efc06ce3cbd7b63": {
+    "arxiv_title": "SemanticStress: A Dose-Controlled Benchmark for Visual-Semantic Grounding",
+    "arxiv_url": "https://arxiv.org/abs/2612.01508v1",
+    "arxiv_author_roster_hash": "3fa44798d87e49da4ab16d1bb134d6f70f38204169dc8a67fcbbf2eefc2322e2",
+    "verification_urls": [
+      "https://wacv.thecvf.com/virtual/2027/poster/2585",
+      "https://arxiv.org/abs/2612.01508v1"
+    ]
   }
 }
