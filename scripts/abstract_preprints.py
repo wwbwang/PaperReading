@@ -1,5 +1,6 @@
 """Resolve author preprint abstracts from a pinned public arXiv metadata snapshot."""
 from collections import defaultdict
+import re
 
 # Cornell's public arXiv metadata, mirrored by Hugging Face librarians.
 SNAPSHOT = 'https://huggingface.co/datasets/librarian-bots/arxiv-metadata-snapshot/tree/c428226b689a0e17db2cd55265133b9eca15d97f'
@@ -28,7 +29,6 @@ def arxiv_versions(ids, fetch, batch_size=30):
     from time import sleep
     from urllib.parse import urlencode
     from xml.etree import ElementTree
-    import re
     ids = sorted(set(ids))
     ns = {'a':'http://www.w3.org/2005/Atom', 'x':'http://arxiv.org/schemas/atom'}
     for offset in range(0, len(ids), batch_size):
@@ -73,7 +73,6 @@ def collect_linked_api(targets, links, fetch, put, title_key, author_keys):
 
 def public_roster(names):
     """A complete author multiset, retaining full names and ignoring name order and punctuation."""
-    import re
     import unicodedata
     if not isinstance(names, (tuple, list)) or not names:
         return ()
@@ -117,11 +116,13 @@ def apply_author_preprints(venue, year, papers, directory=None):
     fields = ('preprint_abstract', 'preprint_source', 'preprint_url')
     for paper in papers:
         entry = data.get(paper['id'])
+        url = entry.get('preprint_url', '') if entry else ''
         valid = (
             entry and not (paper.get('abstract') or '').strip()
             and title_key(paper.get('title') or '') == title_key(entry['title'])
             and all(entry.get(field) for field in fields)
-            and entry['preprint_url'].startswith('https://arxiv.org/abs/')
+            and (url.startswith('https://arxiv.org/abs/')
+                 or re.fullmatch(r'https://openreview\.net/forum\?id=[A-Za-z0-9_-]{10}', url))
             and public_roster(paper.get('authors'))
             and (not entry.get('author_roster_hash') or entry['author_roster_hash'] == roster_signature(paper['authors']))
         )

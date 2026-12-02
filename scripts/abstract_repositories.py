@@ -2,7 +2,9 @@
 from collections import defaultdict
 import json
 import re
+from time import sleep
 from urllib.parse import urlencode
+from xml.etree import ElementTree
 
 
 def openalex_arxiv_ids(work):
@@ -97,6 +99,30 @@ def accv_hal_abstracts(year, papers, fetch, put, title_key):
             put(targets[key][0], abstract, 'HAL 公开存档（会议作者稿，题名与完整署名匹配）', url)
 
 
+def pubmed_abstracts(dois, fetch):
+    api = "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/"
+    params = {"db": "pubmed", "term": " OR ".join(f'"{doi}"[AID]' for doi in dois),
+              "retmode": "json", "retmax": 100, "tool": "paperreading"}
+    search = json.loads(fetch(api + "esearch.fcgi?" + urlencode(params)))["esearchresult"]
+    ids = search["idlist"]
+    if not ids:
+        return
+    sleep(0.35)
+    params = {"db": "pubmed", "id": ",".join(ids), "retmode": "xml", "tool": "paperreading"}
+    articles = ElementTree.fromstring(fetch(api + "efetch.fcgi?" + urlencode(params)))
+    for record in articles.findall("PubmedArticle"):
+        article = record.find("MedlineCitation/Article")
+        pmid = record.findtext("MedlineCitation/PMID", "")
+        doi = record.findtext("PubmedData/ArticleIdList/ArticleId[@IdType='doi']", "")
+        if article is None or pmid not in ids or not doi:
+            continue
+        title = article.find("ArticleTitle")
+        if title is None:
+            continue
+        sections = ["".join(part.itertext()).strip() for part in article.findall("Abstract/AbstractText")]
+        yield doi, ["".join(title.itertext())], ["\n\n".join(filter(None, sections))], f"https://pubmed.ncbi.nlm.nih.gov/{pmid}/"
+
+
 def archive_abstracts(targets, fetch, put, title_key, plain, archive):
     """Get labelled abstracts from records matching a DOI or an ACCV program entry."""
     if archive == 'hal':
@@ -127,6 +153,11 @@ def archive_abstracts(targets, fetch, put, title_key, plain, archive):
             matches = [(r.get('doi'), [r.get('title')], [r.get('abstractText')],
                         f"https://europepmc.org/article/{r['source']}/{r['id']}") for r in records]
             source = 'Europe PMC（按出版 DOI 和题名匹配）'
+        elif archive == 'pubmed':
+            if offset:
+                sleep(0.35)
+            matches = pubmed_abstracts(batch, fetch)
+            source = 'PubMed（按出版 DOI 和题名匹配）'
         else:
             raise ValueError(archive)
         for doi, titles, abstracts, url in matches:

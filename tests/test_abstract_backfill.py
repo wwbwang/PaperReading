@@ -175,6 +175,29 @@ class AbstractBackfillTests(unittest.TestCase):
                 if matches:
                     self.assertEqual(matches[0][-1], 'https://hal.science/hal-1234v2')
 
+    def test_pubmed_abstract_requires_publication_doi_and_title(self):
+        from scripts.abstract_backfill import title_key
+        from scripts.abstract_repositories import archive_abstracts
+        doi = '10.1109/tpami.test'
+        paper = {'title': 'Example Model', 'doi': doi}
+        text = 'This is the abstract of the indexed article. ' * 5
+        article = f"""<PubmedArticleSet><PubmedArticle><MedlineCitation><PMID>789</PMID>
+            <Article><ArticleTitle>Example <i>Model</i>.</ArticleTitle>
+            <Abstract><AbstractText>{text}</AbstractText></Abstract></Article>
+            </MedlineCitation><PubmedData><ArticleIdList>
+            <ArticleId IdType="doi">{doi}</ArticleId>
+            </ArticleIdList></PubmedData></PubmedArticle></PubmedArticleSet>"""
+        for candidate, expected in [(paper, 1), (dict(paper, title='Other model'), 0),
+                                    (dict(paper, doi='10.1109/tpami.other'), 0)]:
+            responses = iter([json.dumps({'esearchresult': {'idlist': ['789']}}), article])
+            matches = []
+            archive_abstracts({('tpami', 2026): [candidate]}, lambda url: next(responses),
+                              lambda *args: matches.append(args), title_key, abstract_text, 'pubmed')
+            self.assertEqual(len(matches), expected)
+            if matches:
+                self.assertEqual(matches[0][1], text.strip())
+                self.assertEqual(matches[0][-1], 'https://pubmed.ncbi.nlm.nih.gov/789/')
+
     def test_bmvc_review_and_final_titles_share_submission_id(self):
         entry = self.sample('bmvc-2026', id='bmvc-2026-9', title='Original title',
                             abstract_url='https://bmvc2026.bmva.org/proceedings/papers/paper_00009/')

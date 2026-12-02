@@ -330,7 +330,7 @@ def save(directory, collected):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     defaults = ['programs', 'siggraph', 'openalex', 'openaire', 'hal', 'europepmc', 'repositories', 'linked-arxiv']
-    parser.add_argument('--sources', nargs='+', choices=[*defaults, 'ieee'], default=defaults,
+    parser.add_argument('--sources', nargs='+', choices=[*defaults, 'pubmed', 'ieee'], default=defaults,
                         help='The repositories source requires beautifulsoup4')
     parser.add_argument('--arxiv-directory', type=Path, help='Optional local arXiv metadata parquet snapshot (see scripts/abstract_preprints.py); requires pyarrow')
     parser.add_argument('--cache', type=Path, default=ROOT / '.runtime/abstract-sources')
@@ -367,8 +367,9 @@ def main():
             elif source == 'repositories':
                 repository_abstracts(targets, lambda url: acquire(url, args.cache), lambda url: acquire(url, args.cache, 3_000_000),
                                      put, title_key, abstract_text)
-            elif source in ('hal', 'europepmc'):
-                archive_abstracts(targets, lambda url: acquire(url, args.cache), put, title_key, abstract_text, source)
+            elif source in ('hal', 'europepmc', 'pubmed'):
+                archive_abstracts(targets, lambda url: acquire(url, args.cache, refresh=source == 'pubmed'),
+                                  put, title_key, abstract_text, source)
             elif source == 'openalex':
                 from_openalex(targets, args.cache, put)
             elif source == 'siggraph':
