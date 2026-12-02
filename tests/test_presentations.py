@@ -2,14 +2,45 @@ import json
 import tempfile
 import unittest
 from pathlib import Path
-from unittest.mock import patch
+from types import SimpleNamespace
+from unittest.mock import MagicMock, patch
 
 from scripts.abstract_preprints import roster_signature
 from scripts.build_library import apply_presentations
+from scripts.sync_aaai_posters import match_posters, schedule_rows
 from scripts.sync_library import base, sync_one
 
 
 class PresentationTests(unittest.TestCase):
+    def test_aaai_poster_pdf_continuation_page_keeps_first_row(self):
+        page_one = MagicMock()
+        table_one = MagicMock()
+        page_one.find_tables.return_value.tables = [table_one]
+        table_one.extract.return_value = [
+            ["Date", "Board", "Paper Title", "Authors"],
+            ["Jan 22", "1", "First paper", "Alice A; Bob B"],
+        ]
+        page_two = MagicMock()
+        table_two = MagicMock()
+        page_two.find_tables.return_value.tables = [table_two]
+        table_two.extract.return_value = [["Jan 23", "2", "Continued paper", "Carol C"]]
+        document = MagicMock()
+        document.__enter__.return_value = [page_one, page_two]
+        with patch.dict("sys.modules", {"pymupdf": SimpleNamespace(open=MagicMock(return_value=document))}):
+            rows = [(title, [name.strip() for name in authors]) for title, authors in schedule_rows(b"PDF")]
+        self.assertEqual(rows, [("First paper", ["Alice A", "Bob B"]), ("Continued paper", ["Carol C"])])
+
+    def test_aaai_poster_matches_title_and_published_authors(self):
+        papers = [
+            {"id": "verified", "title": "New Title", "title_aliases": ["Schedule Title"],
+             "authors": ["José Díaz", "Yan Li"]},
+            {"id": "other", "title": "Schedule Title", "authors": ["José Díaz", "Lee Wang"]},
+            {"id": "missing", "title": "No promotion", "authors": ["Yan Li"]},
+        ]
+        self.assertEqual(match_posters(papers, [("Schedule\nTitle", ["Jose Diaz", "YanLi"])]), {"verified"})
+        self.assertFalse(match_posters(papers, [("Schedule Title", ["Jose Diaz"]), ("Novel title", ["Yan Li"])]))
+        self.assertFalse(match_posters(papers, [("Schedule Title", ["Jose Diaz", "YanLi", "Lee Wang"])]))
+
     def test_verified_publication_authors_enable_preprint_on_first_sync(self):
         with tempfile.TemporaryDirectory() as tmp, patch("scripts.sync_library.DATA", Path(tmp)):
             directory = Path(tmp) / "icassp/2026"
