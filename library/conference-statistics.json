@@ -624,7 +624,8 @@
     "accepted": 3145,
     "submitted": 6947,
     "participant_reported_submissions": true,
-    "scope": "ICASSP 2025 海得拉巴大会的投稿与录取数，两家参会发文团队的会后报告数字一致。论文库另按 IEEE 出版 DOI 收录 3,306 篇文章，暂无法逐篇对应到会后报告的录取统计。",
+    "excluded_program_types": ["卫星工作坊 · 独立论文集"],
+    "scope": "ICASSP 2025 海得拉巴大会的投稿与录取数，两家参会发文团队的会后报告数字一致。论文库按 IEEE 出版 DOI 收录主会 3,306 篇，暂无法逐篇对应到会后报告的录取统计。ICASSPW 独立论文集的 64 篇单列。",
     "verified_at": "2026-11-27",
     "sources": [
       {
@@ -638,6 +639,10 @@
       {
         "label": "IEEE ICASSP 2025 论文集",
         "url": "https://ieeexplore.ieee.org/xpl/conhome/10887540/proceeding"
+      },
+      {
+        "label": "IEEE ICASSPW 2025 独立论文集目录",
+        "url": "https://www.proceedings.com/content/080/080468webtoc.pdf"
       }
     ]
   },
