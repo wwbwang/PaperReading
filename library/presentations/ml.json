@@ -80440,7 +80440,7 @@
   },
   "neurips/2026": {
     "source": "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
-    "scheduleNote": "按官方结构化日程的论坛 ID 合并场次。主赛道日程共 7,895 篇，含 113 篇 Oral、290 篇 Spotlight。Evaluations and Datasets 日程共 970 篇，含 15 篇 Oral、32 篇 Spotlight。Position 日程共 137 篇，含 5 篇 Oral、11 篇 Spotlight。结构化日程列出 8,998 篇有海报场次和展位的研究论文。",
+    "scheduleNote": "按官方结构化日程的论坛 ID 合并场次。主赛道日程共 7,894 篇，含 113 篇 Oral、291 篇 Spotlight。Evaluations and Datasets 日程共 970 篇，含 15 篇 Oral、32 篇 Spotlight。Position 日程共 137 篇，含 5 篇 Oral、11 篇 Spotlight。结构化日程列出 8,997 篇有海报场次和展位的研究论文。",
     "mainPosterPages": {
       "1NNDe1C284": "https://neurips.cc/virtual/2026/poster/155984",
       "82yEbCFK30": "https://neurips.cc/virtual/2026/poster/155141",
@@ -80848,6 +80848,7 @@
         "Uncertainty-Aware Probabilistic Constrained Clustering from Entangled Pairwise Supervision",
         "Uncovering and Shaping the Latent Representation of 3D Scene Topology in Vision-Language Models",
         "Understanding Sample Efficiency in Predictive Coding",
+        "UniReFP: Robust Unified Fingerprinting for Vision Models against Cross-Task Repurposing Attacks",
         "Unified Forensic Preference Learning for Generalizable Synthetic Image Detection",
         "Unlearning That Lasts: Utility-Preserving, Robust, and Almost Irreversible Forgetting in LLMs",
         "VLSplat: Vision-Language Guided Object-Centric 3D Gaussian Splatting via Scene Graph",
@@ -81435,6 +81436,7 @@
         "tDL6QlELOi",
         "tMbUp1FMia",
         "tS7YfNAPfZ",
+        "tUpjSYWqa1",
         "tUtERl6Jq6",
         "taklyDq3WJ",
         "tin36Zr1Ue",
@@ -83845,7 +83847,6 @@
         "GgBCKP1QOb",
         "GgJJI06sBX",
         "GgN3oK68Eu",
-        "GgTOMpnG1o",
         "Ggocm0VXS9",
         "GgruvAw5m1",
         "Gi4Lt0IJph",
@@ -87406,7 +87407,6 @@
         "ejeR3w4yxG",
         "ejpcbuLKfg",
         "ejx2oNUnIp",
-        "ek5KY0D3CL",
         "ekD79mlpR7",
         "ekOExPyuZS",
         "ekcAe9KkIt",
@@ -89500,6 +89500,7 @@
         "tTROr3ucO0",
         "tTrgBMBN77",
         "tUbhxJCUrN",
+        "tUpjSYWqa1",
         "tUtERl6Jq6",
         "tV0S5T2Cz8",
         "tVZohLsVHC",
@@ -90479,7 +90480,7 @@
     },
     "verified_at": "2026-12-02",
     "officialCounts": {
-      "Poster": 9000
+      "Poster": 8999
     },
     "mainOralPages": {
       "MHeZHmPRnt": "https://neurips.cc/virtual/2026/loc/paris/oral/153301"
@@ -92856,7 +92857,6 @@
         "GgBCKP1QOb": "https://neurips.cc/virtual/2026/poster/140094",
         "GgJJI06sBX": "https://neurips.cc/virtual/2026/poster/154039",
         "GgN3oK68Eu": "https://neurips.cc/virtual/2026/poster/140093",
-        "GgTOMpnG1o": "https://neurips.cc/virtual/2026/poster/154038",
         "Ggocm0VXS9": "https://neurips.cc/virtual/2026/poster/154037",
         "GgruvAw5m1": "https://neurips.cc/virtual/2026/poster/154036",
         "Gi4Lt0IJph": "https://neurips.cc/virtual/2026/poster/154035",
@@ -96417,7 +96417,6 @@
         "ejeR3w4yxG": "https://neurips.cc/virtual/2026/poster/150876",
         "ejpcbuLKfg": "https://neurips.cc/virtual/2026/poster/150875",
         "ejx2oNUnIp": "https://neurips.cc/virtual/2026/poster/139202",
-        "ek5KY0D3CL": "https://neurips.cc/virtual/2026/poster/150874",
         "ekD79mlpR7": "https://neurips.cc/virtual/2026/poster/150873",
         "ekOExPyuZS": "https://neurips.cc/virtual/2026/poster/150872",
         "ekcAe9KkIt": "https://neurips.cc/virtual/2026/poster/150871",
@@ -98511,6 +98510,7 @@
         "tTROr3ucO0": "https://neurips.cc/virtual/2026/poster/149014",
         "tTrgBMBN77": "https://neurips.cc/virtual/2026/poster/149013",
         "tUbhxJCUrN": "https://neurips.cc/virtual/2026/poster/149012",
+        "tUpjSYWqa1": "https://neurips.cc/virtual/2026/poster/149011",
         "tUtERl6Jq6": "https://neurips.cc/virtual/2026/poster/149010",
         "tV0S5T2Cz8": "https://neurips.cc/virtual/2026/poster/138968",
         "tVZohLsVHC": "https://neurips.cc/virtual/2026/poster/149009",
@@ -99918,6 +99918,7 @@
         "tDL6QlELOi": "https://neurips.cc/virtual/2026/poster/149055",
         "tMbUp1FMia": "https://neurips.cc/virtual/2026/poster/149029",
         "tS7YfNAPfZ": "https://neurips.cc/virtual/2026/poster/149019",
+        "tUpjSYWqa1": "https://neurips.cc/virtual/2026/poster/149011",
         "tUtERl6Jq6": "https://neurips.cc/virtual/2026/poster/149010",
         "taklyDq3WJ": "https://neurips.cc/virtual/2026/poster/148995",
         "tin36Zr1Ue": "https://neurips.cc/virtual/2026/poster/148982",

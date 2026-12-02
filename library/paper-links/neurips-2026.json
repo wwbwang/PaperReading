@@ -4171,7 +4171,11 @@
       "url": "https://yuhongwei22.github.io/onehrl-site/",
       "label": "官方日程列出的资源",
       "evidence_url": "https://neurips.cc/virtual/2026/poster/148710"
-    }
+    },
+    "arxiv_url": "https://arxiv.org/abs/2611.33857v1",
+    "arxiv_title": "Hybrid Reinforcement Learning for One-step Degraded Infrared and Visible Image Fusion",
+    "arxiv_author_roster_hash": "66b6634672a45db794a1c21435900537e1884dec29e6d9a3239587c6f3c69e11",
+    "source_url": "https://arxiv.org/abs/2611.33857v1"
   },
   "dSbq1BWqRS": {
     "schedule_url": "https://neurips.cc/virtual/2026/poster/151036",
@@ -13224,7 +13228,14 @@
     "arxiv_url": "https://arxiv.org/abs/2605.19932v1",
     "arxiv_title": "PEEK: Context Map as an Orientation Cache for Long-Context LLM Agents",
     "arxiv_author_roster_hash": "276961fe6cb070d2226ecb4a8d8e2032c31553e4764416480e6b7a732aa9d8fb",
-    "source_url": "https://api.datacite.org/dois/10.48550/arxiv.2605.19932"
+    "source_url": "https://api.datacite.org/dois/10.48550/arxiv.2605.19932",
+    "related_source": {
+      "title": "PEEK: Context Map as an Orientation Cache for Long-Context LLM Agents",
+      "original_url": "https://neurips.cc/virtual/2026/poster/154336",
+      "url": "https://neurips.cc/media/PosterPDFs/NeurIPS%202026/154336.png",
+      "label": "NeurIPS 官方海报",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/154336"
+    }
   },
   "EOUyLpw8l7": {
     "arxiv_url": "https://arxiv.org/abs/2603.00496v2",
@@ -15368,7 +15379,14 @@
     "arxiv_url": "https://arxiv.org/abs/2611.18693v1",
     "arxiv_title": "Swarm Shepherd: Securing Multi-Agent Ecosystems Against Persistent Latent Compromise",
     "arxiv_author_roster_hash": "2c434ed6e56ecb948f05a3a275a34e723b98ea5a86b3a4c0fdc0b1f941bc2f30",
-    "source_url": "https://api.datacite.org/dois/10.48550/arxiv.2611.18693"
+    "source_url": "https://api.datacite.org/dois/10.48550/arxiv.2611.18693",
+    "related_source": {
+      "title": "Swarm Shepherd: Securing Multi-Agent Ecosystems Against Persistent Latent Compromise",
+      "original_url": "https://openreview.net/forum?id=HUYSBrE6dV",
+      "url": "https://neurips.cc/media/PosterPDFs/NeurIPS%202026/153934.png",
+      "label": "NeurIPS 官方海报",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/153934"
+    }
   },
   "HUYwkuQIwd": {
     "arxiv_url": "https://arxiv.org/abs/2604.24957v3",
@@ -23006,7 +23024,14 @@
     "arxiv_url": "https://arxiv.org/abs/2605.23628v2",
     "arxiv_title": "How Hard Is It to Rig a Benchmark? A Social Choice Analysis of Leaderboard Robustness",
     "arxiv_author_roster_hash": "04896ca5f4ebd09f03bd93ccb18448bfcfc37ea35db7aad821bbffd8c65f5567",
-    "source_url": "https://api.datacite.org/dois/10.48550/arxiv.2605.23628"
+    "source_url": "https://api.datacite.org/dois/10.48550/arxiv.2605.23628",
+    "related_source": {
+      "title": "How Hard Is It to Rig a Benchmark? A Social Choice Analysis of Leaderboard Robustness",
+      "original_url": "https://neurips.cc/virtual/2026/poster/152232",
+      "url": "https://neurips.cc/media/PosterPDFs/NeurIPS%202026/152232.png",
+      "label": "NeurIPS 官方海报",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/152232"
+    }
   },
   "UbCFFQ9TmZ": {
     "arxiv_url": "https://arxiv.org/abs/2603.07233v3",
@@ -23996,7 +24021,14 @@
     "arxiv_url": "https://arxiv.org/abs/2605.18607v1",
     "arxiv_title": "Forecasting Downstream Performance of LLMs With Proxy Metrics",
     "arxiv_author_roster_hash": "97ed9ae7320ab01797980c602b6f84217bf46c808e2e789c8e452f91b46f948e",
-    "source_url": "https://api.datacite.org/dois/10.48550/arxiv.2605.18607"
+    "source_url": "https://api.datacite.org/dois/10.48550/arxiv.2605.18607",
+    "related_source": {
+      "title": "Forecasting Downstream Performance of LLMs With Proxy Metrics",
+      "original_url": "https://neurips.cc/virtual/2026/poster/152033",
+      "url": "https://neurips.cc/media/PosterPDFs/NeurIPS%202026/152033.png",
+      "label": "NeurIPS 官方海报",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/152033"
+    }
   },
   "W3LmdJrHns": {
     "arxiv_url": "https://arxiv.org/abs/2607.18256v2",
@@ -26466,7 +26498,14 @@
     "arxiv_url": "https://arxiv.org/abs/2611.14572v1",
     "arxiv_title": "Strategic Causal Policy Learning with Manipulable Eligibility",
     "arxiv_author_roster_hash": "d1ba36df25a53c9176956da085dc5ca041b9a001add2f13e6244a67c038b44fe",
-    "source_url": "https://api.datacite.org/dois/10.48550/arxiv.2611.14572"
+    "source_url": "https://api.datacite.org/dois/10.48550/arxiv.2611.14572",
+    "related_source": {
+      "title": "Strategic Causal Policy Learning with Manipulable Eligibility",
+      "original_url": "https://neurips.cc/virtual/2026/poster/151459",
+      "url": "https://neurips.cc/media/PosterPDFs/NeurIPS%202026/151459.png",
+      "label": "NeurIPS 官方海报",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/151459"
+    }
   },
   "aUiKcKSG3t": {
     "arxiv_url": "https://arxiv.org/abs/2611.22179v1",
@@ -26995,7 +27034,14 @@
     "arxiv_url": "https://arxiv.org/abs/2605.07120v1",
     "arxiv_title": "When Symbol Names Should Not Matter: A Logistic Theory of Fresh-Symbol Classification",
     "arxiv_author_roster_hash": "96887e4f1e4b09599262dccc534e4f988190cfc6bd7fcfd68f738fdcd942c12a",
-    "source_url": "https://api.datacite.org/dois/10.48550/arxiv.2605.07120"
+    "source_url": "https://api.datacite.org/dois/10.48550/arxiv.2605.07120",
+    "related_source": {
+      "title": "When Symbol Names Should Not Matter: A Logistic Theory of Fresh-Symbol Classification",
+      "original_url": "https://neurips.cc/virtual/2026/poster/151337",
+      "url": "https://neurips.cc/media/neurips-2026/Slides/151337.pdf",
+      "label": "NeurIPS 官方幻灯片",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/151337"
+    }
   },
   "bJbfVJRNJX": {
     "arxiv_url": "https://arxiv.org/abs/2605.07461v2",
@@ -38259,7 +38305,14 @@
     "arxiv_url": "https://arxiv.org/abs/2611.25555v1",
     "arxiv_title": "UniReFP: Robust Unified Fingerprinting for Vision Models against Cross-Task Repurposing Attacks",
     "arxiv_author_roster_hash": "b7152c0af79c165af44825ca43c8a776949976a16d6af3180fd39085c6e324ac",
-    "source_url": "https://api.datacite.org/dois/10.48550/arxiv.2611.25555"
+    "source_url": "https://api.datacite.org/dois/10.48550/arxiv.2611.25555",
+    "related_source": {
+      "title": "UniReFP: Robust Unified Fingerprinting for Vision Models against Cross-Task Repurposing Attacks",
+      "original_url": "https://neurips.cc/virtual/2026/poster/149011",
+      "url": "https://neurips.cc/media/PosterPDFs/NeurIPS%202026/149011.png",
+      "label": "NeurIPS 官方海报",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/149011"
+    }
   },
   "tUtERl6Jq6": {
     "arxiv_url": "https://arxiv.org/abs/2611.14498v2",
@@ -42685,7 +42738,11 @@
       "url": "https://matt-v50.github.io/Warp-2DGS/",
       "label": "官方日程列出的资源",
       "evidence_url": "https://neurips.cc/virtual/2026/poster/153737"
-    }
+    },
+    "arxiv_url": "https://arxiv.org/abs/2611.40152v1",
+    "arxiv_title": "Warp-2DGS: Learnable Warped Kernels for 2D Gaussian Splatting",
+    "arxiv_author_roster_hash": "216ffcf25c28fd5c8726113028e27b370fb13875a7f7fc6e5fe3e5943cf2e542",
+    "source_url": "https://arxiv.org/abs/2611.40152v1"
   },
   "IzIr9M08Fo": {
     "related_source": {
@@ -43018,7 +43075,11 @@
       "url": "https://ethz-vlg.github.io/scaffold3d",
       "label": "官方日程列出的资源",
       "evidence_url": "https://neurips.cc/virtual/2026/poster/148928"
-    }
+    },
+    "arxiv_url": "https://arxiv.org/abs/2611.41905v1",
+    "arxiv_title": "Scaffold3D: SfM-Conditioned Pointmap Prediction for Multi-View 3D Reconstruction",
+    "arxiv_author_roster_hash": "786a78e83d43a61e2d3c47857fcce3b3ac8955abeb86fc5a89d279eebe0be24c",
+    "source_url": "https://arxiv.org/abs/2611.41905v1"
   },
   "kmyCsFfuCm": {
     "related_source": {
@@ -44314,7 +44375,11 @@
       "url": "https://github.com/AMAP-ML/DriveStreamBench",
       "label": "官方日程列出的资源",
       "evidence_url": "https://neurips.cc/virtual/2026/poster/139662"
-    }
+    },
+    "arxiv_url": "https://arxiv.org/abs/2611.40972v1",
+    "arxiv_title": "DriveStreamBench: Evaluating User-Conditioned Watch-and-Notify in Streaming Driving Video",
+    "arxiv_author_roster_hash": "5da2392035557f2f4d87d4df0788897fd1c6df1751d0b8497a102dfe9919cd84",
+    "source_url": "https://arxiv.org/abs/2611.40972v1"
   },
   "kXgdaUrvBN": {
     "related_source": {
@@ -45808,7 +45873,11 @@
       "url": "https://dyfcalid.github.io/Lost-on-Campus/",
       "label": "官方日程列出的资源",
       "evidence_url": "https://neurips.cc/virtual/2026/poster/139093"
-    }
+    },
+    "arxiv_url": "https://arxiv.org/abs/2611.33145v1",
+    "arxiv_title": "Lost on Campus: Evaluating Embodied Spatial Reasoning of Vision-Language Models in the Wild",
+    "arxiv_author_roster_hash": "3325db27feb018b54c6c6fe2365d7be6d247af8e3ab13b7f72eafcc223a5d037",
+    "source_url": "https://arxiv.org/abs/2611.33145v1"
   },
   "YBhF7eTE3o": {
     "related_source": {
@@ -45826,7 +45895,11 @@
       "url": "https://tohoku-nlp.github.io/OrigamiTrace/",
       "label": "官方日程列出的资源",
       "evidence_url": "https://neurips.cc/virtual/2026/poster/139109"
-    }
+    },
+    "arxiv_url": "https://arxiv.org/abs/2611.36124v1",
+    "arxiv_title": "Origami as a Real-Image Benchmark for Procedural State-Transition Reasoning",
+    "arxiv_author_roster_hash": "a70945495b185a7dd56b2c23e840d13e6c899da5230a2960896964ffb022bba3",
+    "source_url": "https://arxiv.org/abs/2611.36124v1"
   },
   "lb5EY9x2CQ": {
     "related_source": {
@@ -46348,7 +46421,11 @@
       "url": "https://github.com/lsy-2003/SAST",
       "label": "官方日程列出的资源",
       "evidence_url": "https://neurips.cc/virtual/2026/poster/149173"
-    }
+    },
+    "arxiv_url": "https://arxiv.org/abs/2611.40942v1",
+    "arxiv_title": "Stability-Aware Self-Training for CLIP under Cross-Modal Anchoring Mismatch",
+    "arxiv_author_roster_hash": "e6c87968f3d5276f81716478c16958f69a3c413061ef85884c2601e0d3446ea7",
+    "source_url": "https://arxiv.org/abs/2611.40942v1"
   },
   "a4PqqhFMnJ": {
     "related_source": {
@@ -48931,7 +49008,11 @@
       "url": "https://venite-xjc.github.io/Stable3R-page/",
       "label": "官方日程列出的资源",
       "evidence_url": "https://neurips.cc/virtual/2026/poster/154907"
-    }
+    },
+    "arxiv_url": "https://arxiv.org/abs/2611.41722v1",
+    "arxiv_title": "Stable3R: Streaming 3D Reconstruction with Stable Geometric References",
+    "arxiv_author_roster_hash": "0e8a8edd9a359a8512153f810e72420770a89b8fd3287aa8ecf748fb511a4946",
+    "source_url": "https://arxiv.org/abs/2611.41722v1"
   },
   "tAEzLKXmQK": {
     "related_source": {
@@ -49480,7 +49561,11 @@
       "url": "https://dhk1349.github.io/cose/",
       "label": "官方日程列出的资源",
       "evidence_url": "https://neurips.cc/virtual/2026/poster/149203"
-    }
+    },
+    "arxiv_url": "https://arxiv.org/abs/2611.35672v1",
+    "arxiv_title": "You CAN Teach an Old Model New Tricks: Domain Adaptation via Complementary Subspace Expansion",
+    "arxiv_author_roster_hash": "c994b5c05df240c87fc2850c5f428c312eb91930576c817770149497f5396f02",
+    "source_url": "https://arxiv.org/abs/2611.35672v1"
   },
   "WJ6PzoECZO": {
     "related_source": {
@@ -49660,7 +49745,11 @@
       "url": "https://huggingface.co/datasets/sidgairo18/strange-bench",
       "label": "官方日程列出的资源",
       "evidence_url": "https://neurips.cc/virtual/2026/poster/139618"
-    }
+    },
+    "arxiv_url": "https://arxiv.org/abs/2611.34881v1",
+    "arxiv_title": "Stranger Things: When Objects Appear Without Their Typical Neighbors",
+    "arxiv_author_roster_hash": "bc83972839f5c60585c38ef03692e9023357efd327a426d74229e47e0df4c2c8",
+    "source_url": "https://arxiv.org/abs/2611.34881v1"
   },
   "9HngFyf11P": {
     "related_source": {
@@ -53431,7 +53520,11 @@
       "url": "https://dreamer-hsx.github.io/c2ft-project/",
       "label": "官方日程列出的资源",
       "evidence_url": "https://neurips.cc/virtual/2026/poster/151433"
-    }
+    },
+    "arxiv_url": "https://arxiv.org/abs/2611.41501v1",
+    "arxiv_title": "C2FT: Enhancing Fine-Grained Perception in MLLMs via Confuse-then-Contrast Fine-Tuning",
+    "arxiv_author_roster_hash": "f0a21dc3ce1a5e1990728bb4a4619ab6cc6acd35f40f5dc8dc756bf1680c259e",
+    "source_url": "https://arxiv.org/abs/2611.41501v1"
   },
   "cWMcK8uzFF": {
     "related_source": {
@@ -53458,7 +53551,11 @@
       "url": "https://itaybenou.github.io/LG-SAE/",
       "label": "官方日程列出的资源",
       "evidence_url": "https://neurips.cc/virtual/2026/poster/151172"
-    }
+    },
+    "arxiv_url": "https://arxiv.org/abs/2611.36612v1",
+    "arxiv_title": "Local–Global Sparse Autoencoders for Multiscale Interpretability in Vision Models",
+    "arxiv_author_roster_hash": "f02f22fc6a232b274b1d6f5e6e4fc76149e78ac29002962e3b5663473021421e",
+    "source_url": "https://arxiv.org/abs/2611.36612v1"
   },
   "0AcunXOaV1": {
     "related_source": {
@@ -53989,7 +54086,11 @@
       "url": "https://sinamalakouti.github.io/CulturalVectors/",
       "label": "官方日程列出的资源",
       "evidence_url": "https://neurips.cc/virtual/2026/poster/155934"
-    }
+    },
+    "arxiv_url": "https://arxiv.org/abs/2611.40086v1",
+    "arxiv_title": "Learning Cultural Vectors for Cross-Cultural Generation",
+    "arxiv_author_roster_hash": "dfc856f334910f60e6c1d7e860a166266cf8ae42ae7e0f5c24bfe801f95d032a",
+    "source_url": "https://arxiv.org/abs/2611.40086v1"
   },
   "YBJkwSJVbo": {
     "related_source": {
@@ -54502,7 +54603,11 @@
       "url": "https://github.com/WZDTHU/VUM",
       "label": "官方日程列出的资源",
       "evidence_url": "https://neurips.cc/virtual/2026/poster/152296"
-    }
+    },
+    "arxiv_url": "https://arxiv.org/abs/2611.40327v1",
+    "arxiv_title": "VUM: Visual Unified Model for Image Generation and Perception",
+    "arxiv_author_roster_hash": "2fe8f05da95b7d243bc471002b577451280837de73da4101e73acedd29b2f0e8",
+    "source_url": "https://arxiv.org/abs/2611.40327v1"
   },
   "Wq7CPxqQ2B": {
     "related_source": {
@@ -55006,7 +55111,11 @@
       "url": "https://weiqi-zhang.github.io/TESLA",
       "label": "官方日程列出的资源",
       "evidence_url": "https://neurips.cc/virtual/2026/poster/152766"
-    }
+    },
+    "arxiv_url": "https://arxiv.org/abs/2611.37387v1",
+    "arxiv_title": "TESLA: Native 4D Gaussian Splatting Generation with Temporally Structured Latents",
+    "arxiv_author_roster_hash": "1ce1b43a43b9a05caebdf2b795266c6fc33b0de0502b57628cc50223dde6ef4f",
+    "source_url": "https://arxiv.org/abs/2611.37387v1"
   },
   "QWQDuX9NHf": {
     "related_source": {
@@ -55123,7 +55232,11 @@
       "url": "https://yejun2.github.io/Mixture-of-Hierarchical-Experts/",
       "label": "官方日程列出的资源",
       "evidence_url": "https://neurips.cc/virtual/2026/poster/149639"
-    }
+    },
+    "arxiv_url": "https://arxiv.org/abs/2612.01271v1",
+    "arxiv_title": "Mixture-of-Hierarchical Experts: Optimized Mamba Architecture for Vision Diffusion",
+    "arxiv_author_roster_hash": "5b270c8e1a334017981f535333a98bd014a174f2de1e78a44243bff4b7486a03",
+    "source_url": "https://arxiv.org/abs/2612.01271v1"
   },
   "PoLjtyYc3T": {
     "related_source": {
@@ -55906,7 +56019,11 @@
       "url": "https://serchirag.github.io/chamfer/",
       "label": "官方日程列出的资源",
       "evidence_url": "https://neurips.cc/virtual/2026/poster/139594"
-    }
+    },
+    "arxiv_url": "https://arxiv.org/abs/2611.40442v1",
+    "arxiv_title": "The Fault in Our Metrics: Revisiting Generative Model Evaluation with Chamfer Distance",
+    "arxiv_author_roster_hash": "77b9ce55bbc01e0ca5a4a3d34a2e30d408ab0bfbc4734a12c65321641438a087",
+    "source_url": "https://arxiv.org/abs/2611.40442v1"
   },
   "EvaVcjvUjx": {
     "related_source": {
@@ -56734,7 +56851,11 @@
       "url": "https://romodataset.github.io/romo-hands/",
       "label": "官方日程列出的资源",
       "evidence_url": "https://neurips.cc/virtual/2026/poster/150930"
-    }
+    },
+    "arxiv_url": "https://arxiv.org/abs/2611.31766v1",
+    "arxiv_title": "RoMo Hands: A Large Scale Richly Organized Text to Hand Motion Dataset",
+    "arxiv_author_roster_hash": "38495ae5d1f65c29ff8f1ca38ce1c095210405565d629acd58f6c7fa8ebfd989",
+    "source_url": "https://arxiv.org/abs/2611.31766v1"
   },
   "Kn2Sm9hxX6": {
     "related_source": {
@@ -61840,7 +61961,11 @@
       "url": "https://neurips.cc/media/PosterPDFs/NeurIPS%202026/149531.png",
       "label": "NeurIPS 官方海报",
       "evidence_url": "https://neurips.cc/virtual/2026/poster/149531"
-    }
+    },
+    "arxiv_url": "https://arxiv.org/abs/2612.00753v1",
+    "arxiv_title": "Splatting the Invisible: Geometry and Appearance Scene Completion from Sparse Views",
+    "arxiv_author_roster_hash": "1df6458f71c6c108dc10bd761b14062d2998035f7439ab4ed2d10ce6d7f3e43a",
+    "source_url": "https://arxiv.org/abs/2612.00753v1"
   },
   "mF8mCetv02": {
     "related_source": {
@@ -62119,7 +62244,11 @@
       "url": "https://neurips.cc/media/PosterPDFs/NeurIPS%202026/150311.png",
       "label": "NeurIPS 官方海报",
       "evidence_url": "https://neurips.cc/virtual/2026/poster/150311"
-    }
+    },
+    "arxiv_url": "https://arxiv.org/abs/2611.37574v1",
+    "arxiv_title": "Conformal Cache: Reliable Proxy-Discrepancy Caching for Fast Generative Inference",
+    "arxiv_author_roster_hash": "feb3d4bc3276fa992e74a448bfb347fc6837cfc23634f0a4826f0e33a7db0ed6",
+    "source_url": "https://arxiv.org/abs/2611.37574v1"
   },
   "ziJsDuu8Jd": {
     "related_source": {
@@ -63199,7 +63328,11 @@
       "url": "https://neurips.cc/media/neurips-2026/Slides/151642.pdf",
       "label": "NeurIPS 官方幻灯片",
       "evidence_url": "https://neurips.cc/virtual/2026/poster/151642"
-    }
+    },
+    "arxiv_url": "https://arxiv.org/abs/2612.01552v1",
+    "arxiv_title": "SF-DST: Adapting Vision-Language Models for Anomaly Detection via Asymmetric Modulation and A-LoRA",
+    "arxiv_author_roster_hash": "354662d287f9f945d03ed2505a8668443671b8689fc44d797a5ebeac6afaf5c1",
+    "source_url": "https://arxiv.org/abs/2612.01552v1"
   },
   "pvgnsDCNSi": {
     "related_source": {
@@ -64180,7 +64313,11 @@
       "url": "https://neurips.cc/media/PosterPDFs/NeurIPS%202026/148183.png",
       "label": "NeurIPS 官方海报",
       "evidence_url": "https://neurips.cc/virtual/2026/poster/148183"
-    }
+    },
+    "arxiv_url": "https://arxiv.org/abs/2612.01112v1",
+    "arxiv_title": "VisionCreator-S1: Evolving Visual-Generation Agents via Skill-GRPO Optimization",
+    "arxiv_author_roster_hash": "7936417affdd8e1caabc9122fea04cb296ab7dd65f207bd502d0d2e825f8fdc0",
+    "source_url": "https://arxiv.org/abs/2612.01112v1"
   },
   "aFEmSFmQld": {
     "related_source": {
@@ -66565,7 +66702,11 @@
       "url": "https://neurips.cc/media/PosterPDFs/NeurIPS%202026/148951.png",
       "label": "NeurIPS 官方海报",
       "evidence_url": "https://neurips.cc/virtual/2026/poster/148951"
-    }
+    },
+    "arxiv_url": "https://arxiv.org/abs/2611.39377v1",
+    "arxiv_title": "LLM Is a Good Conditioner: End-to-End Sign Language Video Generation with VQ-Diffusion",
+    "arxiv_author_roster_hash": "c32171147357e1ca61436d9dbb72601940cab20b05fb334165415da3ffbb8d3c",
+    "source_url": "https://arxiv.org/abs/2611.39377v1"
   },
   "quMnHuIS85": {
     "related_source": {
@@ -67690,7 +67831,11 @@
       "url": "https://neurips.cc/media/PosterPDFs/NeurIPS%202026/152951.png",
       "label": "NeurIPS 官方海报",
       "evidence_url": "https://neurips.cc/virtual/2026/poster/152951"
-    }
+    },
+    "arxiv_url": "https://arxiv.org/abs/2611.32153v1",
+    "arxiv_title": "SoccerNarrate: Event-Grounded Streaming Soccer Commentary with Macro-Window Preference Alignment",
+    "arxiv_author_roster_hash": "f608db55d3453aadd6345ce686df38bddb60d9b6468bb5a92047701a5724cb85",
+    "source_url": "https://arxiv.org/abs/2611.32153v1"
   },
   "OuLPTxbP2G": {
     "related_source": {
@@ -69176,5 +69321,128 @@
       "label": "NeurIPS 官方海报",
       "evidence_url": "https://neurips.cc/virtual/2026/poster/151069"
     }
+  },
+  "0JiQIE135s": {
+    "related_source": {
+      "title": "TritonTune: LLM-Guided Multi-Agent Optimization of GPU Kernel Configurations",
+      "original_url": "https://openreview.net/forum?id=0JiQIE135s",
+      "url": "https://neurips.cc/media/PosterPDFs/NeurIPS%202026/156111.png",
+      "label": "NeurIPS 官方海报",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/156111"
+    }
+  },
+  "42tU2vcTxH": {
+    "related_source": {
+      "title": "MarkTune: Improving the Quality-Detectability Trade-off in Model-Embedded LLM Watermarking",
+      "original_url": "https://neurips.cc/virtual/2026/poster/155648",
+      "url": "https://github.com/zhyzmath/MarkTune-LLM-Watermarking",
+      "label": "官方日程列出的资源",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/155648"
+    }
+  },
+  "65RYxUOsF9": {
+    "arxiv_url": "https://arxiv.org/abs/2612.01004v1",
+    "arxiv_title": "Not All Noise Is Harmful: Towards Perception-Aware and Controllable Joint RAW Image Denoising and Demosaicing",
+    "arxiv_author_roster_hash": "e36d18fa769b74fa4ae3c3c2853f90e8ae19fa49322937b05a7c69cb3a49af40",
+    "source_url": "https://arxiv.org/abs/2612.01004v1"
+  },
+  "El13WPr9FG": {
+    "arxiv_url": "https://arxiv.org/abs/2611.31817v1",
+    "arxiv_title": "Compressible Representations: Functional Spines in Deep Neural Networks",
+    "arxiv_author_roster_hash": "c6fd0092d9e984031e6f6fdf5ecf9486ab7471e0de7864bb63873c4371f9cc8e",
+    "source_url": "https://arxiv.org/abs/2611.31817v1"
+  },
+  "L5lQiud81M": {
+    "arxiv_url": "https://arxiv.org/abs/2611.39569v1",
+    "arxiv_title": "LOCO: Local Light-Aware Object Compositing with Spatially Varying Illumination-Augmented Data",
+    "arxiv_author_roster_hash": "c376149ee465a1fd905fe4d1b22eb6cc4ea31446615fe9e2a0aa7fd5e66bfef5",
+    "source_url": "https://arxiv.org/abs/2611.39569v1"
+  },
+  "LbmCSLInX7": {
+    "related_source": {
+      "title": "SLIDERS: Evidence Synthesis with Autonomous Database Reconciliation for Systematic Reviews",
+      "original_url": "https://neurips.cc/virtual/2026/poster/153403",
+      "url": "https://sliders.genie.stanford.edu",
+      "label": "官方日程列出的资源",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/153403"
+    }
+  },
+  "QnZfz1xiAO": {
+    "arxiv_url": "https://arxiv.org/abs/2611.38456v1",
+    "arxiv_title": "Beyond Copy-Paste: How Well Do Subject-Driven Video Models Understand Their Subjects?",
+    "arxiv_author_roster_hash": "dc792d7dfa6c6f32758cbb9a96b1d8f3dbec46eccb5cadc7f9c49622a3a57f50",
+    "source_url": "https://arxiv.org/abs/2611.38456v1"
+  },
+  "Z4eWOG1BJ5": {
+    "arxiv_url": "https://arxiv.org/abs/2603.11396v2",
+    "arxiv_title": "Harnessing Data Asymmetry in Manifold Learning",
+    "arxiv_author_roster_hash": "edffca37f19d0de3bc61bedcfaa2cbdbd4664a1e1fcd04370869a531366610ec",
+    "source_url": "https://arxiv.org/abs/2603.11396v2"
+  },
+  "f2JZzkc3un": {
+    "related_source": {
+      "title": "Learning with Enumeration: Neural-Guided SAT Framework for Cryptographic Key Recovery",
+      "original_url": "https://neurips.cc/virtual/2026/poster/150822",
+      "url": "https://neurips.cc/media/PosterPDFs/NeurIPS%202026/150822.png",
+      "label": "NeurIPS 官方海报",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/150822"
+    }
+  },
+  "fkjPOMuoxA": {
+    "related_source": {
+      "title": "Adaptive Residual Quantization for Memory-Efficient Temporal Action Segmentation",
+      "original_url": "https://neurips.cc/virtual/2026/poster/150739",
+      "url": "https://neurips.cc/media/PosterPDFs/NeurIPS%202026/150739.png",
+      "label": "NeurIPS 官方海报",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/150739"
+    }
+  },
+  "iYqWuTaHph": {
+    "related_source": {
+      "title": "On the Primacy Bias in RLVR Training",
+      "original_url": "https://neurips.cc/virtual/2026/poster/150372",
+      "url": "https://github.com/minhphucng30-UND/Primacy-bias-RLVR",
+      "label": "官方日程列出的资源",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/150372"
+    }
+  },
+  "j5DnkgPGKb": {
+    "related_source": {
+      "title": "Orthogonal Origin Parking: Decoupling Lorentz Manifolds for Robust OOD Generalization",
+      "original_url": "https://neurips.cc/virtual/2026/poster/150309",
+      "url": "https://neurips.cc/media/PosterPDFs/NeurIPS%202026/150309.png",
+      "label": "NeurIPS 官方海报",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/150309"
+    }
+  },
+  "lmm5OfBNv5": {
+    "related_source": {
+      "title": "High-probability Convergence of Gradient Methods under Markovian Stochasticity",
+      "original_url": "https://openreview.net/forum?id=lmm5OfBNv5",
+      "url": "https://neurips.cc/media/PosterPDFs/NeurIPS%202026/149977.png",
+      "label": "NeurIPS 官方海报",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/149977"
+    }
+  },
+  "mwnXqnBf8n": {
+    "arxiv_url": "https://arxiv.org/abs/2611.34128v1",
+    "arxiv_title": "FoundSurface: Feedforward Ray-Based 3D Scene Surface Reconstruction from Unposed Images",
+    "arxiv_author_roster_hash": "1eb70466c9922b1f08a60d215dd597c8ccf85a6dab61a41d155e31563f1d8be4",
+    "source_url": "https://arxiv.org/abs/2611.34128v1"
+  },
+  "oEZBdsQiXZ": {
+    "related_source": {
+      "title": "Minimax Optimal Early-Stopped Gradient Descent for Gaussian Mixture Classification",
+      "original_url": "https://neurips.cc/virtual/2026/poster/149681",
+      "url": "https://neurips.cc/media/neurips-2026/Slides/149681.pdf",
+      "label": "NeurIPS 官方幻灯片",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/149681"
+    }
+  },
+  "yDPx5pQqmV": {
+    "arxiv_url": "https://arxiv.org/abs/2611.33567v1",
+    "arxiv_title": "ProPolar: Progressive Polar Decomposition for  Implicit Neural Representations",
+    "arxiv_author_roster_hash": "b04379b479ff9f946ce92ed3ab44d99cc7710c0b1769a1dc24acd8d1818b9482",
+    "source_url": "https://arxiv.org/abs/2611.33567v1"
   }
 }
