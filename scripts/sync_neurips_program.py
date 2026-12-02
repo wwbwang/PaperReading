@@ -13,7 +13,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from scripts.sync_library import Cache, DATA, base, clean, write_json, write_papers
 from scripts.openreview_tracks import NEURIPS_TRACKS
 from scripts.paper_keywords import public_author_names
-from scripts.paper_links import openreview_id, program_resource_url, valid_forum, verified_links
+from scripts.paper_links import openreview_id, program_presentation_media, program_resource_url, valid_forum, verified_links
 
 PROGRAM_URL = "https://neurips.cc/static/virtual/data/neurips-{}-orals-posters.json"
 
@@ -207,22 +207,6 @@ def record_research_pdf_links(year, papers, events, tracks, source, directory):
     return len(updates)
 
 
-def program_presentation_media(year, event):
-    event_id = str(event["id"])
-    if not event_id.isascii() or not event_id.isdigit():
-        return "", ""
-    suffix = r"(?:_[A-Za-z0-9]+)?"
-    for kind, name, field, path, label in (
-        ("PDF", "Slides", "uri", rf"/media/neurips-{year}/Slides/{event_id}{suffix}\.pdf", "NeurIPS 官方幻灯片"),
-        ("Poster", "Poster", "file", rf"/media/PosterPDFs/NeurIPS%20{year}/{event_id}{suffix}\.png", "NeurIPS 官方海报"),
-    ):
-        matches = {item[field] for item in (event.get("eventmedia") or []) if item.get("visible") is True
-                   and item.get("type") == kind and item.get("name") == name and re.fullmatch(path, item.get(field) or "")}
-        if len(matches) == 1:
-            return "https://neurips.cc" + matches.pop(), label
-    return "", ""
-
-
 def record_program_resources(year, papers, events, tracks, directory):
     """Keep resources linked by the official program to the same forum and title."""
     links = verified_links("neurips", year, directory)
@@ -247,7 +231,8 @@ def record_program_resources(year, papers, events, tracks, directory):
         label = "官方日程列出的资源"
         if (not url or url in existing or urlsplit(url).hostname in
                 {"arxiv.org", "doi.org", "openreview.net", "neurips.cc", "proceedings.neurips.cc"}):
-            url, label = program_presentation_media(year, event)
+            media, label = program_presentation_media("neurips", year, event)
+            url = "https://neurips.cc" + media if media else ""
         if not url or url in existing:
             continue
         record = {"title": paper["title"], "original_url": paper["paper_url"], "url": url,

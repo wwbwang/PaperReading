@@ -25,6 +25,24 @@ class VisionResourceTests(unittest.TestCase):
         self.assertEqual(match([event], papers=(paper, dict(paper, id="duplicate"))), {})
         self.assertEqual(match([event], links={"paper": {"related_source": expected}}), {})
 
+    def test_structured_schedule_uses_only_visible_media_from_the_matched_event(self):
+        paper = {"id": "paper", "title": "Paper", "authors": ["Ana García"], "paper_url": "https://example.org/paper"}
+        slides = {"type": "PDF", "name": "Slides", "visible": True, "uri": "/media/iccv-2025/Slides/42_aBc.pdf"}
+        poster = {"type": "Poster", "name": "Poster", "visible": True, "file": "/media/PosterPDFs/ICCV%202025/42.png"}
+        event = {"id": 42, "name": paper["title"], "authors": [{"fullname": "Ana Garcia"}],
+                 "sourceurl": "thecvf.com/ICCV/2025/Conference", "eventtype": "Poster", "visible": True,
+                 "virtualsite_url": "/virtual/2025/poster/42", "url": paper["paper_url"]}
+
+        def match(media, **changes):
+            return match_resources("iccv", 2025, [paper], [dict(event, eventmedia=media, **changes)], {})
+
+        self.assertEqual(match([slides, poster])["paper"]["url"], "https://iccv.thecvf.com" + slides["uri"])
+        self.assertEqual(match([dict(slides, visible=False), poster])["paper"]["label"], "ICCV 官方海报")
+        self.assertEqual(match([dict(slides, uri="/media/iccv-2025/Slides/420.pdf")]), {})
+        self.assertEqual(match([slides, poster], visible=False), {})
+        self.assertEqual(match([slides, poster], url="https://example.org/project")["paper"]["url"],
+                         "https://example.org/project")
+
     def test_cvpr_media_matches_verified_main_poster_and_prefers_slides(self):
         paper = {"id": "local", "title": "Published title", "title_aliases": ["Schedule title"],
                  "authors": ["Ana García", "Pat Lee"], "paper_url": "https://example.org/paper"}

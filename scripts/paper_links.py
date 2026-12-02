@@ -31,6 +31,25 @@ def program_resource_url(value):
         return ""
 
 
+def program_presentation_media(venue, year, event):
+    """Return the public slide or poster path for this exact program event."""
+    event_id = str(event["id"])
+    if not event_id.isascii() or not event_id.isdigit():
+        return "", ""
+    name = "NeurIPS" if venue == "neurips" else venue.upper()
+    suffix = rf"{event_id}(?:_[A-Za-z0-9]+)?"
+    for kind, media_name, field, pattern, label in (
+        ("PDF", "Slides", "uri", rf"/media/{venue}-{year}/Slides/{suffix}\.pdf", "官方幻灯片"),
+        ("Poster", "Poster", "file", rf"/media/PosterPDFs/{name}%20{year}/{suffix}\.png", "官方海报"),
+    ):
+        paths = {path for media in event.get("eventmedia") or () if media.get("visible") is True
+                 and media.get("type") == kind and media.get("name") == media_name
+                 and isinstance(path := media.get(field), str) and re.fullmatch(pattern, path)}
+        if len(paths) == 1:
+            return paths.pop(), f"{name} {label}"
+    return "", ""
+
+
 def verified_links(venue, year, directory=LINKS):
     path = directory / f"{venue}-{year}.json"
     return json.loads(path.read_text()) if path.is_file() else {}

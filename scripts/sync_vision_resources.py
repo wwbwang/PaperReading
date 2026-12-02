@@ -6,13 +6,14 @@ import json
 from pathlib import Path
 import re
 import sys
+from urllib.parse import urlsplit
 from urllib.request import build_opener
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from scripts.abstract_arxiv_snapshot import latin_roster
 from scripts.abstract_backfill import read_entries, title_key
 from scripts.abstract_preprints import public_roster
-from scripts.paper_links import program_resource_url, verified_links
+from scripts.paper_links import program_presentation_media, program_resource_url, verified_links
 from scripts.sync_library import Cache, DATA, write_json
 
 EDITIONS = ("cvpr/2025", "cvpr/2026", "iccv/2025", "eccv/2026", "wacv/2026", "wacv/2027")
@@ -38,6 +39,7 @@ def paper_lookup(papers):
 
 def match_resources(venue, year, papers, events, links):
     by_reference = paper_lookup(papers)
+    site = schedule_site(venue)
     group = f"thecvf.com/{venue.upper()}/{year}/Conference"
     groups = {group}
     if (venue, year) == ("wacv", 2027):
@@ -48,7 +50,7 @@ def match_resources(venue, year, papers, events, links):
         if event.get("eventtype") != "Poster" or track not in groups or not event.get("visible"):
             continue
         path = f"/virtual/{year}/poster/{event['id']}"
-        if event.get("virtualsite_url") != path or not (url := program_resource_url(event.get("url"))):
+        if event.get("virtualsite_url") != path:
             continue
         roster = latin_roster(public_roster([author.get("fullname") for author in (event.get("authors") or ())]))
         candidates = by_reference[title_key(event["name"]), roster]
@@ -60,11 +62,20 @@ def match_resources(venue, year, papers, events, links):
         existing = known.get("related_source")
         if existing and existing.get("label") not in CVPR_MEDIA_LABELS:
             continue
-        if url in (paper["paper_url"], paper.get("pdf_url"), paper.get("arxiv_url"),
-                   known.get("arxiv_url"), schedule_site(venue) + path):
+        publication_urls = (paper["paper_url"], paper.get("pdf_url"), paper.get("arxiv_url"),
+                            known.get("arxiv_url"), site + path)
+        url = program_resource_url(event.get("url"))
+        label = "官方日程列出的资源"
+        if not url or url in publication_urls or urlsplit(url).hostname in {
+            "arxiv.org", "doi.org", "openreview.net", "openaccess.thecvf.com"}:
+            if existing:
+                continue
+            media, label = program_presentation_media(venue, year, event)
+            url = site + media if media else ""
+        if not url or url in publication_urls:
             continue
         record = {"title": paper["title"], "original_url": paper["paper_url"], "url": url,
-                  "label": "官方日程列出的资源", "evidence_url": schedule_site(venue) + path}
+                  "label": label, "evidence_url": site + path}
         if resources.setdefault(paper_id, record) != record:
             conflicts.add(paper_id)
     return {paper_id: record for paper_id, record in resources.items() if paper_id not in conflicts}
