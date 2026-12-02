@@ -392,6 +392,8 @@ python scripts/build_library.py --venues ijcai ijcv eccv --years 2025 2026
 
 Crossref 期刊同步会核对分页返回的唯一 DOI 数量。刷新同一来源时会保留此前的响应内容，已发布快照继续按清单中的 SHA-256 读取原版本。
 
+北京时间 12 月 3 日，从已核实的固定版 arXiv 作者稿补入 ICIP 2026 的 137 篇、TPAMI 2026 的 23 篇和 ICASSP 2026 的 30 篇的 Keywords 或 Index Terms。论文详情链接到逐篇作者稿，已有出版方关键词优先。安装 `beautifulsoup4` 后，运行 `python -m scripts.collect_arxiv_keywords --editions icip/2026` 可继续核对已关联的稿件，随后用 `python scripts/sync_library.py --apply-local --venues icip --years 2026` 合入快照。采集按 arXiv 公布的 15 秒爬取间隔逐篇进行，遇到 HTTP 429 停止。 [关键词示例](https://arxiv.org/html/2612.01327v1) · [arXiv 爬取规则](https://arxiv.org/robots.txt)
+
 缺失摘要按出版 DOI 和题名核对，每条保留来源链接。运行 `python scripts/abstract_pr.py --editions pr/2026` 可核对大学论文库和公开存档。`python scripts/abstract_semantic_scholar.py --venues pr --years 2025 2026 2027 --exact-doi` 只批查本地缺摘要的 DOI，并缓存每批响应。随后运行 `python scripts/sync_library.py --apply-local` 将补录内容合入论文库。
 
 arXiv 元数据刷新会重新核对自动按题名和作者匹配的记录。已经通过出版 DOI、作者项目页或其他证据独立核实的预印本保留原始关联。11 月 28 日的 Cornell 快照 v314 未为 ACCV 2026 或 Pattern Recognition 2025–2027 补入新摘要。
