@@ -17640,7 +17640,9 @@
     "groupSources": {
       "Oral": "https://iclr.cc/static/virtual/data/iclr-2025-orals-posters.json",
       "Spotlight": "https://iclr.cc/static/virtual/data/iclr-2025-orals-posters.json",
-      "Poster": "https://iclr.cc/static/virtual/data/iclr-2025-orals-posters.json"
+      "Poster": "https://iclr.cc/static/virtual/data/iclr-2025-orals-posters.json",
+      "Outstanding Paper": "https://blog.iclr.cc/2025/04/22/announcing-the-outstanding-paper-awards-at-iclr-2025/",
+      "Honorable Mention": "https://blog.iclr.cc/2025/04/22/announcing-the-outstanding-paper-awards-at-iclr-2025/"
     },
     "groups": {
       "Oral": [],
@@ -21956,7 +21958,8 @@
     ],
     "sources": [
       "https://iclr.cc/static/virtual/data/iclr-2025-orals-posters.json",
-      "https://iclr.cc/Downloads/2025"
+      "https://iclr.cc/Downloads/2025",
+      "https://blog.iclr.cc/2025/04/22/announcing-the-outstanding-paper-awards-at-iclr-2025/"
     ],
     "groupEvidence": {
       "Poster": {
@@ -26260,6 +26263,16 @@
         "ywFOSIT9ik": "https://iclr.cc/virtual/2025/poster/27697",
         "z8sxoCYgmd": "https://iclr.cc/virtual/2025/poster/27689",
         "ztzZDzgfrh": "https://iclr.cc/virtual/2025/poster/27644"
+      },
+      "Outstanding Paper": {
+        "6Mxhg9PtDE": "https://blog.iclr.cc/2025/04/22/announcing-the-outstanding-paper-awards-at-iclr-2025/#:~:text=Safety%20Alignment%20Should%20be%20Made%20More%20Than%20Just%20a%20Few%20Tokens%20Deep.",
+        "HvSytvg3Jh": "https://blog.iclr.cc/2025/04/22/announcing-the-outstanding-paper-awards-at-iclr-2025/#:~:text=AlphaEdit%3A%20Null%2DSpace%20Constrained%20Model%20Editing%20for%20Language%20Models.",
+        "tPNHOoZFl9": "https://blog.iclr.cc/2025/04/22/announcing-the-outstanding-paper-awards-at-iclr-2025/#:~:text=Learning%20Dynamics%20of%20LLM%20Finetuning."
+      },
+      "Honorable Mention": {
+        "HD6bWcj87Y": "https://blog.iclr.cc/2025/04/22/announcing-the-outstanding-paper-awards-at-iclr-2025/#:~:text=Data%20Shapley%20in%20One%20Training%20Run.",
+        "Ha6RTeWMd0": "https://blog.iclr.cc/2025/04/22/announcing-the-outstanding-paper-awards-at-iclr-2025/#:~:text=SAM%202%3A%20Segment%20Anything%20in%20Images%20and%20Videos.",
+        "vo9t20wsmd": "https://blog.iclr.cc/2025/04/22/announcing-the-outstanding-paper-awards-at-iclr-2025/#:~:text=Faster%20Cascades%20via%20Speculative%20Decoding."
       }
     },
     "scheduleSnapshot": {
@@ -26271,10 +26284,12 @@
   },
   "iclr/2026": {
     "source": "https://iclr.cc/static/virtual/data/iclr-2026-orals-posters.json",
-    "note": "本地快照有 5,351 篇主会录取，录取类别为 Oral 的有 224 篇、Poster 的有 5,127 篇。按 OpenReview 论坛核对，官方结构化日程列出 223 篇口头报告和 5,311 篇有时段及展板的海报。另保留 7 篇仅在历史日程存档中有展板的海报。Poster 筛选共 5,318 篇，含 222 篇 Oral。33 篇录取论文尚未核实到展板。",
+    "note": "本地快照有 5,351 篇主会录取，录取类别为 Oral 的有 224 篇、Poster 的有 5,127 篇。按 OpenReview 论坛核对，官方结构化日程列出 223 篇口头报告和 5,311 篇有时段及展板的海报。另有 7 篇海报可打开历史日程存档。Poster 筛选共 5,318 篇，含 222 篇 Oral。33 篇录取论文尚未核实到展板。",
     "groupSources": {
       "Oral": "https://iclr.cc/static/virtual/data/iclr-2026-orals-posters.json",
-      "Poster": "https://iclr.cc/static/virtual/data/iclr-2026-orals-posters.json"
+      "Poster": "https://iclr.cc/static/virtual/data/iclr-2026-orals-posters.json",
+      "Outstanding Paper": "https://blog.iclr.cc/2026/04/23/announcing-the-iclr-2026-outstanding-papers/",
+      "Honorable Mention": "https://blog.iclr.cc/2026/04/23/announcing-the-iclr-2026-outstanding-papers/"
     },
     "groups": {
       "Oral": []
@@ -31833,7 +31848,9 @@
     "sources": [
       "https://iclr.cc/static/virtual/data/iclr-2026-orals-posters.json",
       "https://iclr.cc/virtual/2026/papers.html?layout=mini",
-      "https://raw.githubusercontent.com/naufalso/ICLR-2026-Explorer/627cdcfc16997a512c80fde7610b5a5896340b16/data/iclr2026/papers.csv"
+      "https://raw.githubusercontent.com/naufalso/ICLR-2026-Explorer/627cdcfc16997a512c80fde7610b5a5896340b16/data/iclr2026/papers.csv",
+      "https://blog.iclr.cc/2026/04/23/announcing-the-iclr-2026-outstanding-papers/",
+      "https://cmu-l3.github.io/iclr-2026/#lean-hammer-title"
     ],
     "groupEvidence": {
       "Poster": {
@@ -37147,7 +37164,14 @@
         "B5RBKM4vPY": "https://iclr.cc/virtual/2026/poster/10010974",
         "TD9jC48sts": "https://iclr.cc/virtual/2026/poster/10009336",
         "zPvdG1Va5Q": "https://iclr.cc/virtual/2026/poster/10006457",
-        "KbXl2jfFRn": "https://iclr.cc/virtual/2026/poster/10010113"
+        "KbXl2jfFRn": "https://iclr.cc/virtual/2026/poster/10010113",
+        "CNrU5kGJYG": "/iclr/2026/program.html#event-10010864",
+        "DT7JyQC3MR": "/iclr/2026/program.html#event-10010781",
+        "HQMVRQUEaM": "/iclr/2026/program.html#event-10010393",
+        "LIqsZmk6bY": "/iclr/2026/program.html#event-10010049",
+        "ZgLEEp7AwL": "/iclr/2026/program.html#event-10008784",
+        "ooqnLFagKq": "/iclr/2026/program.html#event-10007372",
+        "yGJrvSU6wK": "/iclr/2026/program.html#event-10006571"
       },
       "Oral": {
         "krGpQzo8Mz": "https://iclr.cc/virtual/2026/oral/10007744",
@@ -37372,7 +37396,15 @@
         "6cEPDGaShH": "https://iclr.cc/virtual/2026/oral/10011364",
         "0jHyEKHDyx": "https://iclr.cc/virtual/2026/oral/10011904",
         "0wSlFpMsGb": "https://iclr.cc/virtual/2026/oral/10011886",
-        "Q3yLIIkt7z": "https://iclr.cc/virtual/2026/oral/10009625"
+        "Q3yLIIkt7z": "https://iclr.cc/virtual/2026/oral/10009625",
+        "m04JJNeRK6": "https://cmu-l3.github.io/iclr-2026/#lean-hammer-title"
+      },
+      "Outstanding Paper": {
+        "VKGTGGcwl6": "https://blog.iclr.cc/2026/04/23/announcing-the-iclr-2026-outstanding-papers/#:~:text=LLMs%20Get%20Lost%20In%20Multi%2DTurn%20Conversation",
+        "Yxz92UuPLQ": "https://blog.iclr.cc/2026/04/23/announcing-the-iclr-2026-outstanding-papers/#:~:text=Transformers%20are%20Inherently%20Succinct"
+      },
+      "Honorable Mention": {
+        "yRtgZ1K8hO": "https://blog.iclr.cc/2026/04/23/announcing-the-iclr-2026-outstanding-papers/#:~:text=The%20Polar%20Express%3A%20Optimal%20Matrix%20Sign%20Methods%20and%20their%20Application%20to%20the%20Muon%20Algorithm"
       }
     },
     "scheduleSnapshot": {
@@ -37392,7 +37424,9 @@
     "groupSources": {
       "Oral": "https://icml.cc/static/virtual/data/icml-2025-orals-posters.json",
       "Spotlight": "https://icml.cc/static/virtual/data/icml-2025-orals-posters.json",
-      "Poster": "https://icml.cc/static/virtual/data/icml-2025-orals-posters.json"
+      "Poster": "https://icml.cc/static/virtual/data/icml-2025-orals-posters.json",
+      "Outstanding Paper": "https://icml.cc/virtual/2025/awards_detail",
+      "Outstanding Position Paper": "https://icml.cc/virtual/2025/awards_detail"
     },
     "groups": {
       "Oral": [],
@@ -44943,8 +44977,23 @@
         "zy7Jw91tdh": "https://icml.cc/virtual/2025/poster/43445",
         "zy7VeNtSLM": "https://icml.cc/virtual/2025/poster/43444",
         "zydNWJzoVd": "https://icml.cc/virtual/2025/poster/43443"
+      },
+      "Outstanding Paper": {
+        "26JsumCG0z": "https://icml.cc/virtual/2025/awards_detail#event-46605",
+        "DjJmre5IkP": "https://icml.cc/virtual/2025/awards_detail#event-45990",
+        "DmH4HHVb3y": "https://icml.cc/virtual/2025/awards_detail#event-45988",
+        "Hi0SyHMmkd": "https://icml.cc/virtual/2025/awards_detail#event-45769",
+        "PNmkjIzHB7": "https://icml.cc/virtual/2025/awards_detail#event-45390",
+        "mBstuGUaXo": "https://icml.cc/virtual/2025/awards_detail#event-44169"
+      },
+      "Outstanding Position Paper": {
+        "CA9NxmmUG5": "https://icml.cc/virtual/2025/awards_detail#event-40166",
+        "l8QemUZaIA": "https://icml.cc/virtual/2025/awards_detail#event-40108"
       }
-    }
+    },
+    "sources": [
+      "https://icml.cc/virtual/2025/awards_detail"
+    ]
   },
   "icml/2026": {
     "source": "https://icml.cc/static/virtual/data/icml-2026-orals-posters.json",
@@ -44952,7 +45001,11 @@
     "groupSources": {
       "Oral": "https://icml.cc/static/virtual/data/icml-2026-orals-posters.json",
       "Spotlight": "https://icml.cc/static/virtual/data/icml-2026-orals-posters.json",
-      "Poster": "https://icml.cc/static/virtual/data/icml-2026-orals-posters.json"
+      "Poster": "https://icml.cc/static/virtual/data/icml-2026-orals-posters.json",
+      "Honorable Mention": "https://blog.icml.cc/2026/07/05/announcing-the-icml-2026-awards/",
+      "Outstanding Paper": "https://blog.icml.cc/2026/07/05/announcing-the-icml-2026-awards/",
+      "Outstanding Position Paper": "https://blog.icml.cc/2026/07/05/announcing-the-icml-2026-awards/",
+      "Outstanding Position Paper Honorable Mention": "https://blog.icml.cc/2026/07/05/announcing-the-icml-2026-awards/"
     },
     "groups": {
       "Oral": [],
@@ -44961,7 +45014,8 @@
     "sources": [
       "https://icml.cc/static/virtual/data/icml-2026-orals-posters.json",
       "https://proceedings.mlr.press/v306/",
-      "https://icml.cc/public/JournalToConference"
+      "https://icml.cc/public/JournalToConference",
+      "https://blog.icml.cc/2026/07/05/announcing-the-icml-2026-awards/"
     ],
     "groupIds": {
       "Oral": [
@@ -58200,6 +58254,23 @@
         "zvkcVWBmcF": "https://icml.cc/virtual/2026/poster/60474",
         "zxJXgfCm63": "https://icml.cc/virtual/2026/poster/60473",
         "zyMvoKYWMZ": "https://icml.cc/virtual/2026/poster/60472"
+      },
+      "Honorable Mention": {
+        "5nNNVY8NW4": "https://blog.icml.cc/2026/07/05/announcing-the-icml-2026-awards/#:~:text=To%20Grok%20Grokking%3A%20Provable%20Grokking%20in%20Ridge%20Regression",
+        "bA6BgSbaUi": "https://blog.icml.cc/2026/07/05/announcing-the-icml-2026-awards/#:~:text=How%20much%20can%20language%20models%20memorize%3F",
+        "iPjuUQbkfl": "https://blog.icml.cc/2026/07/05/announcing-the-icml-2026-awards/#:~:text=A%20Random%20Matrix%20Perspective%20on%20the%20Consistency%20of%20Diffusion%20Models",
+        "wrGSN9kAVD": "https://blog.icml.cc/2026/07/05/announcing-the-icml-2026-awards/#:~:text=The%20Obfuscation%20Atlas%3A%20Mapping%20Where%20Honesty%20Emerges%20in%20RLVR%20with%20Deception%20Probes",
+        "zAl9heLw4q": "https://blog.icml.cc/2026/07/05/announcing-the-icml-2026-awards/#:~:text=Motion%20Attribution%20for%20Video%20Generation"
+      },
+      "Outstanding Paper": {
+        "GW3umRqsZZ": "https://blog.icml.cc/2026/07/05/announcing-the-icml-2026-awards/#:~:text=High%2DAccuracy%20Sampling%20for%20Diffusion%20Models%20and%20Log%2DConcave%20Distributions",
+        "kpgURPRMGf": "https://blog.icml.cc/2026/07/05/announcing-the-icml-2026-awards/#:~:text=The%20Flexibility%20Trap%3A%20Rethinking%20the%20Value%20of%20Arbitrary%20Order%20in%20Diffusion%20Language%20Models"
+      },
+      "Outstanding Position Paper": {
+        "dy2HwmOvFX": "https://blog.icml.cc/2026/07/05/announcing-the-icml-2026-awards/#:~:text=Position%3A%20The%20Alignment%20Community%20is%20Unintentionally%20Building%20a%20Censor%E2%80%99s%20Toolkit"
+      },
+      "Outstanding Position Paper Honorable Mention": {
+        "mLhZzo7BIb": "https://blog.icml.cc/2026/07/05/announcing-the-icml-2026-awards/#:~:text=Position%3A%20AI%2FML%20Deepfake%20Research%20is%20Misaligned%20with%20AI%20Generated%20Non%2DConsensual%20Intimate%20Imagery%20%28AIG%2DNCII%29"
       }
     }
   },
@@ -63288,6 +63359,11 @@
         "fd1622e2aa7ef8935a4b8570": "https://2025.ijcai.org/guangzhou-main-track-accepted-papers/#:~:text=Device%2DCloud%20Collaborative%20Correction%20for%20On%2DDevice%20Recommendation",
         "fd6c83513808352cd35a5bcb": "https://2025.ijcai.org/special-track-on-ai4tech-ai-enabling-critical-technologies-papers/#:~:text=CogTwin%3A%20A%20Hybrid%20Cognitive%20Architecture%20Framework%20for%20Adaptable%20and%20Cognitive%20Digital%20Twins",
         "ffcfcd2803256cdb77388816": "https://2025.ijcai.org/montreal-main-track-accepted-papers/#:~:text=Escaping%20Saddle%20Point%20Efficiently%20in%20Minimax%20and%20Bilevel%20Optimizations"
+      },
+      "Distinguished Paper": {
+        "1037a8fd85b5eba945f97917": "https://aihub.org/2025/08/20/congratulations-to-the-ijcai2025-distinguished-paper-award-winners/#:~:text=Combining%20MORL%20with%20Restraining%20Bolts%20to%20Learn%20Normative%20Behaviour",
+        "ac15bd6795e11be2f8c207b5": "https://aihub.org/2025/08/20/congratulations-to-the-ijcai2025-distinguished-paper-award-winners/#:~:text=Boost%20Embodied%20AI%20Models%20with%20Robust%20Compression%20Boundary",
+        "c9351c341e6a96c924b75a6a": "https://aihub.org/2025/08/20/congratulations-to-the-ijcai2025-distinguished-paper-award-winners/#:~:text=Speeding%20Up%20Hyper%2DHeuristics%20With%20Markov%2DChain%20Operator%20Selection%20and%20the%20Only%2DWorsening%20Acceptance%20Operator"
       }
     }
   },
@@ -67067,6 +67143,11 @@
         "ff05dca4af1c0fbec671bf76": "https://2026.ijcai.org/accepted-papers/#:~:text=GMENet%3A%20Generative%20Mixture%20of%20Experts%20Network%20for%20Multi%2DCenter%20Glioma%20Diagnosis%20with%20Incomplete%20Imaging%20Sequences",
         "ff95f4ebb1a82fb2f17a0c8c": "https://2026.ijcai.org/accepted-papers/#:~:text=What%20Affects%20the%20Stability%20of%20Tool%20Learning%3F%20An%20Empirical%20Study%20on%20the%20Robustness%20of%20Tool%20Learning%20Frameworks",
         "ffafe16a7aeeb9aadd83bc40": "https://2026.ijcai.org/accepted-papers/#:~:text=Band%20Together%3A%20Untargeted%20Adversarial%20Training%20with%20Multimodal%20Coordination%20Against%20Evasion%2DBased%20Promotion%20Attacks"
+      },
+      "Distinguished Paper": {
+        "d01a5ca268a3ff9cc2a223f4": "https://2026.ijcai.org/press/#:~:text=Approximate%20Strategyproofness%20in%20Approval%2Dbased%20Budget%20Division",
+        "d82981e07b2b5d2ff7b447f2": "https://2026.ijcai.org/press/#:~:text=StreamTimer%3A%20Efficient%20Inference%20for%20Long%2DContext%20Time%20Series%20Transformers",
+        "f13d56c6c3488ecd58351d71": "https://2026.ijcai.org/press/#:~:text=Tuple%20Inconsistency%20Measures%3A%20Toward%20Explaining%20Query%20Answers"
       }
     }
   },
@@ -67085,13 +67166,16 @@
       "https://neurips.cc/virtual/2025/loc/san-diego/session/129141",
       "https://neurips.cc/virtual/2025/loc/san-diego/session/129142",
       "https://neurips.cc/virtual/2025/panel/128225",
-      "https://neurips.cc/virtual/2025/panel/128226"
+      "https://neurips.cc/virtual/2025/panel/128226",
+      "https://media.neurips.cc/Conferences/NeurIPS2025/press/NeurIPS2025-Fact_Sheet.pdf"
     ],
     "groupSources": {
       "Journal Presentation": "https://blog.neurips.cc/2025/10/22/bridging-journals-and-the-neurips-community-journal-track-at-neurips-2025/",
       "Oral": "https://neurips.cc/static/virtual/data/neurips-2025-orals-posters.json",
       "Spotlight": "https://neurips.cc/static/virtual/data/neurips-2025-orals-posters.json",
-      "Poster": "https://neurips.cc/static/virtual/data/neurips-2025-orals-posters.json"
+      "Poster": "https://neurips.cc/static/virtual/data/neurips-2025-orals-posters.json",
+      "Best Paper": "https://media.neurips.cc/Conferences/NeurIPS2025/press/NeurIPS2025-Fact_Sheet.pdf#page=6",
+      "Runner-Up": "https://media.neurips.cc/Conferences/NeurIPS2025/press/NeurIPS2025-Fact_Sheet.pdf#page=6"
     },
     "groups": {
       "Spotlight": [
@@ -80269,6 +80353,17 @@
         "journal-122021": "https://neurips.cc/virtual/2025/poster/122021",
         "journal-122022": "https://neurips.cc/virtual/2025/poster/122022",
         "journal-122023": "https://neurips.cc/virtual/2025/poster/122023"
+      },
+      "Best Paper": {
+        "1b7whO4SfY": "https://media.neurips.cc/Conferences/NeurIPS2025/press/NeurIPS2025-Fact_Sheet.pdf#page=6",
+        "BSZqpqgqM0": "https://media.neurips.cc/Conferences/NeurIPS2025/press/NeurIPS2025-Fact_Sheet.pdf#page=6",
+        "s0JVsx3bx1": "https://media.neurips.cc/Conferences/NeurIPS2025/press/NeurIPS2025-Fact_Sheet.pdf#page=6",
+        "saDOrrnNTz": "https://media.neurips.cc/Conferences/NeurIPS2025/press/NeurIPS2025-Fact_Sheet.pdf#page=6"
+      },
+      "Runner-Up": {
+        "4OsgYD7em5": "https://media.neurips.cc/Conferences/NeurIPS2025/press/NeurIPS2025-Fact_Sheet.pdf#page=6",
+        "EoebmBe9fG": "https://media.neurips.cc/Conferences/NeurIPS2025/press/NeurIPS2025-Fact_Sheet.pdf#page=6",
+        "knPz7gtjPW": "https://media.neurips.cc/Conferences/NeurIPS2025/press/NeurIPS2025-Fact_Sheet.pdf#page=6"
       }
     }
   },

@@ -7,6 +7,7 @@ import json
 import re
 import sys
 from collections import Counter, defaultdict
+from datetime import datetime
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
@@ -23,6 +24,10 @@ ARCHIVE = (
     "627cdcfc16997a512c80fde7610b5a5896340b16/data/iclr2026/papers.csv"
 )
 ARCHIVE_SHA256 = "4a7f58e95d99cb3d5590b1d5c38bbe6f4fc7ee820187986c56b900392208c8c7"
+# The captured page times agree with the UTC−07:00 schedule timestamps for the same boards.
+ARCHIVE_OFFSET = "-07:00"
+ORAL_ACCEPTANCE_FORUM = "m04JJNeRK6"
+ORAL_ACCEPTANCE_SOURCE = "https://cmu-l3.github.io/iclr-2026/#lean-hammer-title"
 BOARD = re.compile(r"Pavilion [34] (?:P[34]-#|#P[34]-)\d+")
 PAPER_PAGE = re.compile(r"https://iclr\.cc/virtual/2026/poster/\d+")
 POSTER_BOARD = re.compile(r"P[34]-#\d+")
@@ -45,7 +50,7 @@ def match_posters(archive, papers, aliases):
         if url := record.get("schedule_url"):
             by_page[url] = paper_id
 
-    matches = set()
+    matches = {}
     for event in csv.DictReader(io.StringIO(archive.decode("utf-8"))):
         page = event["paper_url"]
         if (event["source_list_url"] != INDEX or event["session_type"] != "Poster"
@@ -58,8 +63,31 @@ def match_posters(archive, papers, aliases):
         if paper_id is None and len(candidates) == 1:
             paper_id = next(iter(candidates))
         if paper_id:
-            matches.add(paper_id)
+            if paper_id in matches:
+                raise ValueError(f"Duplicate ICLR 2026 archived poster for {paper_id}")
+            matches[paper_id] = event
     return matches
+
+
+def archived_poster_program(archived, papers, metadata):
+    sessions, links = [], {}
+    for paper_id, row in sorted(archived.items()):
+        event = int(row["paper_url"].rsplit("/", 1)[1])
+        start, end = (datetime.fromisoformat(f"{row['session_date']}T{row[field]}{ARCHIVE_OFFSET}")
+                      for field in ("session_start", "session_end"))
+        pavilion, board = row["room"].rsplit(" ", 1)
+        sessions.append({
+            "label": "Poster", "code": board,
+            "title": "海报场次", "start": start.isoformat(timespec="minutes"), "end": end.isoformat(timespec="minutes"),
+            "rooms": [pavilion], "papers": [{"event": event, "id": paper_id, "title": papers[paper_id]["title"]}],
+        })
+        links[paper_id] = f"/iclr/2026/program.html#event-{event}"
+    return {
+        "source": INDEX,
+        "archive": {**metadata, "retrieved_at": min((row["scraped_at"] for row in archived.values()),
+                                                    default=metadata["retrieved_at"])},
+        "sessions": sessions,
+    }, links
 
 
 def match_official_schedule(schedule, papers):
@@ -107,7 +135,8 @@ def main():
     directory = DATA / "iclr/2026"
     schedule = Cache(directory / "raw", refresh=args.refresh, keep_versions=True)
     official = schedule.json(SCHEDULE)
-    archive = Cache(directory / "raw").get(ARCHIVE)
+    archive_cache = Cache(directory / "raw")
+    archive = archive_cache.get(ARCHIVE)
     if hashlib.sha256(archive).hexdigest() != ARCHIVE_SHA256:
         raise ValueError("Unexpected ICLR 2026 schedule archive checksum")
     papers = {row["id"]: row for row in rows_from(ROOT / "iclr2026/papers.jsonl")
@@ -116,26 +145,36 @@ def main():
     evidence = match_official_schedule(official, papers)
     if not all(evidence.values()):
         raise ValueError("ICLR 2026 schedule did not match both poster and oral presentations")
-    archived = match_posters(archive, papers, aliases) - evidence["Poster"].keys()
-    matches = evidence["Poster"].keys() | archived
+    official_count = {label: len(links) for label, links in evidence.items()}
+    archived = {key: row for key, row in match_posters(archive, papers, aliases).items()
+                if key not in evidence["Poster"]}
+    program, archive_links = archived_poster_program(archived, papers, archive_cache.sources[-1])
+    evidence["Poster"].update(archive_links)
+    accepted_oral = ORAL_ACCEPTANCE_FORUM in papers and papers[ORAL_ACCEPTANCE_FORUM]["status"] == "Oral"
+    if accepted_oral and ORAL_ACCEPTANCE_FORUM not in evidence["Oral"]:
+        evidence["Oral"][ORAL_ACCEPTANCE_FORUM] = ORAL_ACCEPTANCE_SOURCE
+    matches = evidence["Poster"].keys()
     counts = Counter(row["status"] for row in papers.values())
     with_oral = sum(papers[key]["status"] == "Oral" for key in matches)
     audit_path = DATA / "presentations/ml.json"
     audits = json.loads(audit_path.read_text())
     audit = audits["iclr/2026"]
     audit["groupIds"]["Poster"] = sorted(matches)
-    audit["groupEvidence"] = evidence
+    audit.setdefault("groupEvidence", {}).update(evidence)
     audit["groupSources"]["Poster"] = SCHEDULE
     audit["scheduleSnapshot"] = schedule.sources[-1]
     audit["sources"] = list(dict.fromkeys([*audit.get("sources", []), SCHEDULE, INDEX, ARCHIVE]))
+    if accepted_oral and ORAL_ACCEPTANCE_SOURCE not in audit["sources"]:
+        audit["sources"].append(ORAL_ACCEPTANCE_SOURCE)
     audit["note"] = (
         f"本地快照有 {len(papers):,} 篇主会录取，录取类别为 Oral 的有 {counts['Oral']:,} 篇、"
         f"Poster 的有 {counts['Poster']:,} 篇。按 OpenReview 论坛核对，官方结构化日程列出 "
-        f"{len(evidence['Oral']):,} 篇口头报告和 {len(evidence['Poster']):,} 篇有时段及展板的海报。"
-        f"另保留 {len(archived):,} 篇仅在历史日程存档中有展板的海报。"
+        f"{official_count['Oral']:,} 篇口头报告和 {official_count['Poster']:,} 篇有时段及展板的海报。"
+        f"另有 {len(archived):,} 篇海报可打开历史日程存档。"
         f"Poster 筛选共 {len(matches):,} 篇，含 {with_oral:,} 篇 Oral。"
         f"{len(papers) - len(matches):,} 篇录取论文尚未核实到展板。"
     )
+    write_json(directory / "program-schedule.json", program)
     write_json(audit_path, audits)
     print(f"ICLR 2026: {len(matches):,} assigned posters, including {with_oral:,} Oral papers")
 

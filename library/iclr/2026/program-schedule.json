@@ -1,0 +1,130 @@
+{
+  "source": "https://iclr.cc/virtual/2026/papers.html?layout=mini",
+  "archive": {
+    "url": "https://raw.githubusercontent.com/naufalso/ICLR-2026-Explorer/627cdcfc16997a512c80fde7610b5a5896340b16/data/iclr2026/papers.csv",
+    "retrieved_at": "2026-04-16T08:21:50+00:00",
+    "sha256": "4a7f58e95d99cb3d5590b1d5c38bbe6f4fc7ee820187986c56b900392208c8c7",
+    "bytes": 10712325
+  },
+  "sessions": [
+    {
+      "label": "Poster",
+      "code": "P4-#4002",
+      "title": "海报场次",
+      "start": "2026-04-24T11:15-07:00",
+      "end": "2026-04-24T13:45-07:00",
+      "rooms": [
+        "Pavilion 4"
+      ],
+      "papers": [
+        {
+          "event": 10010864,
+          "id": "CNrU5kGJYG",
+          "title": "TrojanTO: Action-Level Backdoor Attacks Against Trajectory Optimization Models"
+        }
+      ]
+    },
+    {
+      "label": "Poster",
+      "code": "P3-#1424",
+      "title": "海报场次",
+      "start": "2026-04-25T11:15-07:00",
+      "end": "2026-04-25T13:45-07:00",
+      "rooms": [
+        "Pavilion 3"
+      ],
+      "papers": [
+        {
+          "event": 10010781,
+          "id": "DT7JyQC3MR",
+          "title": "Evaluating Memory in LLM Agents via Incremental Multi-Turn Interactions"
+        }
+      ]
+    },
+    {
+      "label": "Poster",
+      "code": "P3-#1625",
+      "title": "海报场次",
+      "start": "2026-04-24T11:15-07:00",
+      "end": "2026-04-24T13:45-07:00",
+      "rooms": [
+        "Pavilion 3"
+      ],
+      "papers": [
+        {
+          "event": 10010393,
+          "id": "HQMVRQUEaM",
+          "title": "Scalable Multilingual Multimodal Machine Translation with Speech-Text Fusion"
+        }
+      ]
+    },
+    {
+      "label": "Poster",
+      "code": "P4-#4516",
+      "title": "海报场次",
+      "start": "2026-04-23T11:15-07:00",
+      "end": "2026-04-23T13:45-07:00",
+      "rooms": [
+        "Pavilion 4"
+      ],
+      "papers": [
+        {
+          "event": 10010049,
+          "id": "LIqsZmk6bY",
+          "title": "Nearly Space-Optimal Graph and Hypergraph Sparsification in Insertion-Only Data Streams"
+        }
+      ]
+    },
+    {
+      "label": "Poster",
+      "code": "P4-#4407",
+      "title": "海报场次",
+      "start": "2026-04-23T06:30-07:00",
+      "end": "2026-04-23T09:00-07:00",
+      "rooms": [
+        "Pavilion 4"
+      ],
+      "papers": [
+        {
+          "event": 10008784,
+          "id": "ZgLEEp7AwL",
+          "title": "Towards Sampling Data Structures for Tensor Products in Turnstile Streams"
+        }
+      ]
+    },
+    {
+      "label": "Poster",
+      "code": "P3-#102",
+      "title": "海报场次",
+      "start": "2026-04-24T06:30-07:00",
+      "end": "2026-04-24T09:00-07:00",
+      "rooms": [
+        "Pavilion 3"
+      ],
+      "papers": [
+        {
+          "event": 10007372,
+          "id": "ooqnLFagKq",
+          "title": "Coarse-to-Fine Learning of Dynamic Causal Structures"
+        }
+      ]
+    },
+    {
+      "label": "Poster",
+      "code": "P4-#4813",
+      "title": "海报场次",
+      "start": "2026-04-23T06:30-07:00",
+      "end": "2026-04-23T09:00-07:00",
+      "rooms": [
+        "Pavilion 4"
+      ],
+      "papers": [
+        {
+          "event": 10006571,
+          "id": "yGJrvSU6wK",
+          "title": "COSMO-INR: Complex Sinusoidal Modulation for Implicit Neural Representations"
+        }
+      ]
+    }
+  ]
+}

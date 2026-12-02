@@ -340,7 +340,9 @@ npm test
 
 ## 多会议、期刊与 Workshop（2025–2027）
 
-ICLR 2026 按论坛 ID 核对官方结构化日程，确认 223 篇有时段的口头报告和 5,311 篇有时段与展板的已录取海报。详情标签直接链接对应场次。另保留历史日程存档中仍可核实展板的 7 篇海报，并沿用 224 篇 Oral 的录取分类。运行 `python scripts/sync_iclr_2026_posters.py --refresh` 可刷新官方来源，后续重新构建 ICLR 2026 页面。 [官方结构化日程](https://iclr.cc/static/virtual/data/iclr-2026-orals-posters.json)
+ICLR 2025／2026、ICML 2025／2026、NeurIPS 2025 和 IJCAI 2025／2026 的 39 个获奖标签补入对应公告。ICLR 按公开论坛 ID 区分发表后调整的题名。ICML 2025 跳转到官方 awards 页的逐篇条目，NeurIPS 2025 跳转到会议 Fact Sheet 的获奖与亚军名单。 [ICLR 2025 获奖公告](https://blog.iclr.cc/2025/04/22/announcing-the-outstanding-paper-awards-at-iclr-2025/) · [ICML 2025 获奖页](https://icml.cc/virtual/2025/awards_detail) · [NeurIPS 获奖名单](https://media.neurips.cc/Conferences/NeurIPS2025/press/NeurIPS2025-Fact_Sheet.pdf#page=6) · [IJCAI 2026 大会报道](https://2026.ijcai.org/press/)
+
+ICLR 2026 按论坛 ID 核对官方结构化日程，确认 223 篇有时段的口头报告和 5,311 篇有时段与展板的已录取海报。详情标签直接链接对应场次。另有 7 篇海报可打开站内历史日程存档，查看当时公布的展板和时段。沿用 224 篇 Oral 的录取分类，其中 1 篇可打开作者团队的报告条目，具体场次待核实。运行 `python scripts/sync_iclr_2026_posters.py --refresh` 可刷新官方来源，后续重新构建 ICLR 2026 页面。 [官方结构化日程](https://iclr.cc/static/virtual/data/iclr-2026-orals-posters.json)
 
 ICLR 2025 的 3,703 篇正式论文均关联官方海报页面，其中 3,678 篇的日程有时段和展板号。213 篇 Oral 的标签直达报告场次，380 篇 Spotlight 的标签可打开官网对应论文。两条撤稿记录保留原状态。可运行 `python scripts/sync_iclr_2025_posters.py --refresh` 刷新并核对来源。 [官方结构化日程](https://iclr.cc/static/virtual/data/iclr-2025-orals-posters.json)
 
