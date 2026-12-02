@@ -509,13 +509,22 @@
     ]
   },
   "bmvc/2026": {
-    "accepted": 406,
+    "accepted": 404,
     "submitted": 1448,
-    "scope": "BMVC 2026 主会官方公布 406 篇录取、1,448 篇投稿。逐篇公开录取名单与论文集均列出相同的 405 个论文编号",
-    "verified_at": "2026-11-27",
+    "proceedings_count": 405,
+    "scope": "BMVA 历年统计列 404 篇录取、1,448 篇投稿，与主会议程中的 25 篇口头报告及 379 篇海报一致。大会录取页正文写 406 篇，逐篇录取名单与论文集均列出相同的 405 个编号。数字差异的原因尚无公开说明",
+    "verified_at": "2026-12-02",
     "sources": [
       {
-        "label": "BMVA 官方录取名单与统计",
+        "label": "BMVA 历年统计（404 篇录取）",
+        "url": "https://www.bmva.org/bmvc/statistics/"
+      },
+      {
+        "label": "大会主会议程（25 篇口头报告、379 篇海报）",
+        "url": "https://bmvc2026.bmva.org/programme/programme/"
+      },
+      {
+        "label": "大会录取页（正文写 406 篇，逐篇名单列 405 篇）",
         "url": "https://bmvc2026.bmva.org/programme/accepted_papers/"
       },
       {
