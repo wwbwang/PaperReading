@@ -574,7 +574,9 @@ ICIP 2026 的最佳学生论文和最佳产业论文各核实 1 篇，另有 2 �
 
 ICIP 2026 详情另列正式论文集的 635 篇，本地 DOI 集合与 IEEE 在 Crossref 登记的会议论文集一致。公开录取名单中仍有 14 篇未关联该论文集的 DOI。 12 月 1 日在作者目录中核对到 Text-Centric Dual-Layer Attention 的题名、全体作者和会议年份，详情补入该目录入口。作者页的 PDF 按钮尚无链接，暂缺摘要。 [作者目录](https://huichen3313.github.io/)[IEEE 论文集登记记录](https://api.crossref.org/works?filter=prefix%3A10.1109%2Ccontainer-title%3A2026+IEEE+International+Conference+on+Image+Processing+%28ICIP%29%2Ctype%3Aproceedings-article&rows=1000&select=DOI%2Ctitle)
 
-ICIP 2026 的 Show & Tell 最佳演示（4518）和两项入围（4513、4526）已按奖项赞助方公告与官方日程核对。4518 和 4513 补入演示记录，署名取官方日程中相互关联的同题报告。4526 沿用关联海报 4380 的书签。演示标签区分获奖和入围，两条新增演示单独统计。[官方日程](https://2026.ieeeicip.org/ieee-icip-2026-daily-program/) · [奖项赞助方公告](https://th.linkedin.com/company/merl)
+ICASSP 2025／2026 和 ICIP 2025 的 17 个获奖标签按正式题名和公开署名关联至大会公布的逐篇条目。ICIP 2026 的两篇仅见于期刊展示录取名单的论文可从标签打开对应名单条目，展示时段待核实。 [ICASSP 2025 获奖公告](https://www.linkedin.com/posts/ieeeicassp_congratulations-to-the-icassp-2025-best-activity-7316447897581936641-__1T) · [ICASSP 2026 获奖公告](https://www.linkedin.com/posts/ieeeicassp_ieee-ieeesps-icassp2026-activity-7459581262651969536-IhVb) · [ICIP 2025 获奖公告](https://www.linkedin.com/posts/ieeeicip_congratulations-to-the-icip-2025-best-activity-7374146976449335297-6hXz) · [ICIP 2026 期刊展示名单](https://2026.ieeeicip.org/list-of-accepted-one-page-abstracts-and-journal-papers/)
+
+ICIP 2026 的 Show & Tell 最佳演示（4518）和两项入围（4513、4526）已按奖项赞助方公告与官方日程核对。4518 和 4513 补入演示记录，署名取官方日程中相互关联的同题报告。4526 沿用关联海报 4380 的书签。演示标签区分获奖和入围，两条新增演示单独统计。[官方日程](https://2026.ieeeicip.org/ieee-icip-2026-daily-program/) · [奖项赞助方公告](https://kr.linkedin.com/company/merl#:~:text=Best%20Show%20%26%20Tell%20Demo%20Award)
 
 「Show & Tell」可筛选全部 30 项官方演示。按日程链接关联到已有论文，标签可打开对应演示场次。「Grand Challenge」收录 17 项含题名、作者和摘要的报告，其中 Urban Elements ReID 6 项、XLPSR 5 项、ClearSAR 4 项、JPEG Trust Watermarking Benchmark 2 项。报告和演示按日程入库，常规及特别场次的录取统计沿用原口径。[ICIP 官方日程](https://2026.ieeeicip.org/ieee-icip-2026-daily-program/) · [挑战赛](https://2026.ieeeicip.org/grand-challenges/)
 

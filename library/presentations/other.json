@@ -6563,7 +6563,10 @@
     "groupSources": {
       "Oral": "https://icassp25.conflux.events/program",
       "Poster": "https://icassp25.conflux.events/program",
-      "Satellite Workshop": "https://doi.org/10.1109/ICASSPW65056.2025"
+      "Satellite Workshop": "https://doi.org/10.1109/ICASSPW65056.2025",
+      "Best Student Paper": "https://www.linkedin.com/posts/ieeeicassp_congratulations-to-the-icassp-2025-best-activity-7316447897581936641-__1T",
+      "Best Paper": "https://www.linkedin.com/posts/ieeeicassp_congratulations-to-the-icassp-2025-best-activity-7316447897581936641-__1T",
+      "Best Industry Paper": "https://www.linkedin.com/posts/ieeeicassp_congratulations-to-the-icassp-2025-best-activity-7316447897581936641-__1T"
     },
     "note": "Oral 按官方日程核对 148 个场次、773 条展示记录，其中 765 篇已与会议论文集对应，8 篇按官方日程收录。Poster 按官方日程核对 352 个场次、2,643 条展示记录，其中 2,536 篇已与会议论文集对应，107 篇按官方日程收录。Poster、Oral 标签优先打开大会海报或幻灯片，其余打开站内保存的官方日程条目。三个 Industry Spotlight 专题为活动场次，无逐篇论文名单。",
     "sources": [
@@ -6580,7 +6583,8 @@
       "https://www.linkedin.com/posts/jung-woo-choi-b95aa11b_icassp25-deftmamba-m2mtse-activity-7314309944101507072-CTzv",
       "https://doi.org/10.1109/ICASSPW65056.2025",
       "https://www.proceedings.com/content/080/080468webtoc.pdf",
-      "https://api.crossref.org/works?filter=prefix%3A10.1109%2Ctype%3Aproceedings-article%2Cfrom-pub-date%3A2025-01-01%2Cuntil-pub-date%3A2025-12-31&query.container-title=2025+IEEE+International+Conference+on+Acoustics%2C+Speech%2C+and+Signal+Processing+Workshops+%28ICASSPW%29&rows=160"
+      "https://api.crossref.org/works?filter=prefix%3A10.1109%2Ctype%3Aproceedings-article%2Cfrom-pub-date%3A2025-01-01%2Cuntil-pub-date%3A2025-12-31&query.container-title=2025+IEEE+International+Conference+on+Acoustics%2C+Speech%2C+and+Signal+Processing+Workshops+%28ICASSPW%29&rows=160",
+      "https://www.linkedin.com/posts/ieeeicassp_congratulations-to-the-icassp-2025-best-activity-7316447897581936641-__1T"
     ],
     "source": "https://icassp25.conflux.events/program",
     "groupIds": {
@@ -13557,6 +13561,19 @@
         "icassp-2025-poster-53831": "https://confcats-event-sessions.s3.amazonaws.com/icassp25/posters/7832024.pdf?VersionId=u2WLXJwPsC2iYtXiFY793wKn.0zqxN.r",
         "icassp-2025-poster-53832": "/icassp/2025/program.html#event-53832",
         "icassp-2025-poster-53833": "/icassp/2025/program.html#event-53833"
+      },
+      "Best Student Paper": {
+        "10bbe8f1db5c8f4056184f60": "https://www.linkedin.com/posts/ieeeicassp_congratulations-to-the-icassp-2025-best-activity-7316447897581936641-__1T#:~:text=Network%20Games%20Induced%20Prior%20for%20Graph%20Topology%20Learning",
+        "217031a42286aac32e1a4434": "https://www.linkedin.com/posts/ieeeicassp_congratulations-to-the-icassp-2025-best-activity-7316447897581936641-__1T#:~:text=Universal%20Training%20of%20Neural%20Networks%20to%20Achieve%20Bayes%20Optimal%20Classification%20Accuracy",
+        "2ec0500e1dae4ad1e25f98e0": "https://www.linkedin.com/posts/ieeeicassp_congratulations-to-the-icassp-2025-best-activity-7316447897581936641-__1T#:~:text=SwapTalk%3A%20Audio%2DDriven%20Talking%20Face%20Generation%20with%20One%2DShot%20Customization%20in%20Latent%20Space",
+        "3bf0416770db5a23d5dfd7c5": "https://www.linkedin.com/posts/ieeeicassp_congratulations-to-the-icassp-2025-best-activity-7316447897581936641-__1T#:~:text=Let%20There%20Be%20Light%3A%20Robust%20Lensless%20Imaging%20Under%20External%20Illumination%20With%20Deep%20Learning",
+        "4079c3bf5761e362aca2b4ea": "https://www.linkedin.com/posts/ieeeicassp_congratulations-to-the-icassp-2025-best-activity-7316447897581936641-__1T#:~:text=Label%2Dconstrained%20Unsupervised%20Domain%20Adaptation%20for%20Semantic%20Segmentation%20with%20Diffusion%20Models"
+      },
+      "Best Paper": {
+        "443cc8a5956ab993bb245ca5": "https://www.linkedin.com/posts/ieeeicassp_congratulations-to-the-icassp-2025-best-activity-7316447897581936641-__1T#:~:text=Bayesian%20Filtering%20on%20Graphs"
+      },
+      "Best Industry Paper": {
+        "b35e842de8e2e4eda5087744": "https://www.linkedin.com/posts/ieeeicassp_congratulations-to-the-icassp-2025-best-activity-7316447897581936641-__1T#:~:text=Efficient%20Streaming%20LLM%20for%20Speech%20Recognition"
       }
     },
     "officialCounts": {
@@ -13572,7 +13589,10 @@
       "Challenge Winner": "https://fchest.github.io/icassp-aad/",
       "Runner-Up": "https://fchest.github.io/icassp-aad/",
       "Challenge Third Place": "https://fchest.github.io/icassp-aad/",
-      "Satellite Workshop": "https://2026.ieeeicassp.org/satellite-workshops/"
+      "Satellite Workshop": "https://2026.ieeeicassp.org/satellite-workshops/",
+      "Best Student Paper": "https://www.linkedin.com/posts/ieeeicassp_ieee-ieeesps-icassp2026-activity-7459581262651969536-IhVb",
+      "Best Paper": "https://www.linkedin.com/posts/ieeeicassp_ieee-ieeesps-icassp2026-activity-7459581262651969536-IhVb",
+      "Best Industry Paper": "https://www.linkedin.com/posts/ieeeicassp_ieee-ieeesps-icassp2026-activity-7459581262651969536-IhVb"
     },
     "note": "官方日程有 148 个口头场次、385 个海报场次，共 880 条 Oral 和 3,788 个海报展位。两个展位对应同一篇正式出版论文，按论文去重后可筛选 3,787 篇 Poster。其中 870 条 Oral 和 3,647 条 Poster 已关联 IEEE 会议论文集，147 条已核实为期刊论文展示，3 条仅按官方日程收录。期刊展示和仅见于日程的记录不计入会议论文集数。 另按 EEG-AAD 官方榜单及对应论文、作者项目资料核实 4 篇报告的挑战赛名次。 卫星工作坊另有 66 条展示，64 篇已对应 IEEE 正式论文集，2 条仅有官方日程。",
     "groupIds": {
@@ -18402,7 +18422,8 @@
       "https://cmsworkshops.com/ICASSP2026/technical_program.php",
       "https://2026.ieeeicassp.org/publishing-and-paper-presentation-options/",
       "https://fchest.github.io/icassp-aad/",
-      "https://2026.ieeeicassp.org/satellite-workshops/"
+      "https://2026.ieeeicassp.org/satellite-workshops/",
+      "https://www.linkedin.com/posts/ieeeicassp_ieee-ieeesps-icassp2026-activity-7459581262651969536-IhVb"
     ],
     "groupEvidence": {
       "Challenge Winner": {
@@ -23303,6 +23324,19 @@
         "icassp-2026-program-19191": "https://cmsworkshops.com/ICASSP2026/view_paper.php?PaperNum=19191",
         "icassp-2026-program-19192": "https://cmsworkshops.com/ICASSP2026/view_paper.php?PaperNum=19192",
         "icassp-2026-program-19237": "https://cmsworkshops.com/ICASSP2026/view_paper.php?PaperNum=19237"
+      },
+      "Best Student Paper": {
+        "4c4a120c1835074a84cdeb85": "https://www.linkedin.com/posts/ieeeicassp_ieee-ieeesps-icassp2026-activity-7459581262651969536-IhVb#:~:text=Conformal%20Inference%20for%20Time%20Series%20Over%20Graphs",
+        "5eb53da90fdbb6e315f55e02": "https://www.linkedin.com/posts/ieeeicassp_ieee-ieeesps-icassp2026-activity-7459581262651969536-IhVb#:~:text=Deep%20Lossless%20Point%20Cloud%20Attribute%20Compression%20via%20EED%20Prediction",
+        "6f2634f9367de36394ed19f0": "https://www.linkedin.com/posts/ieeeicassp_ieee-ieeesps-icassp2026-activity-7459581262651969536-IhVb#:~:text=Improving%20Maximum%20Margin%20Backdoor%20Detection%20by%20Class%20Subspace%20Decorrelation",
+        "871bb23b523909d82635089c": "https://www.linkedin.com/posts/ieeeicassp_ieee-ieeesps-icassp2026-activity-7459581262651969536-IhVb#:~:text=SSVD%2DO%3A%20Parameter%2DEfficient%20Fine%2DTuning%20with%20Structured%20SVD%20for%20Speech%20Recognition",
+        "b116fcb99e0ad85e4f045921": "https://www.linkedin.com/posts/ieeeicassp_ieee-ieeesps-icassp2026-activity-7459581262651969536-IhVb#:~:text=Audio%2Dto%2DScore%20Jazz%20Solo%20Transcription%20with%20the%20Rhythm%20Perceiver"
+      },
+      "Best Paper": {
+        "c5c7f41780766ad2cccae804": "https://www.linkedin.com/posts/ieeeicassp_ieee-ieeesps-icassp2026-activity-7459581262651969536-IhVb#:~:text=The%20Impact%20of%20Antenna%20Spacing%20on%20DOA%20Estimation%20Error%20in%20Dense%20Arrays"
+      },
+      "Best Industry Paper": {
+        "d02b7bad3c340fa686a77a3c": "https://www.linkedin.com/posts/ieeeicassp_ieee-ieeesps-icassp2026-activity-7459581262651969536-IhVb#:~:text=Less%20Redundancy%3A%20Boosting%20Practicality%20of%20Vision%20Language%20Model%20in%20Walking%20Assistants"
       }
     },
     "officialCounts": {
@@ -23536,7 +23570,10 @@
       "Spotlight": "https://cmsworkshops.com/ICIP2025/technical_program.php",
       "Oral": "https://cmsworkshops.com/ICIP2025/technical_program.php",
       "Poster": "https://cmsworkshops.com/ICIP2025/technical_program.php",
-      "Satellite Workshop": "https://doi.org/10.1109/ICIPW68931.2025"
+      "Satellite Workshop": "https://doi.org/10.1109/ICIPW68931.2025",
+      "Best Student Paper": "https://www.linkedin.com/posts/ieeeicip_congratulations-to-the-icip-2025-best-activity-7374146976449335297-6hXz",
+      "Best Paper": "https://www.linkedin.com/posts/ieeeicip_congratulations-to-the-icip-2025-best-activity-7374146976449335297-6hXz",
+      "Best Industry Paper": "https://www.linkedin.com/posts/ieeeicip_congratulations-to-the-icip-2025-best-activity-7374146976449335297-6hXz"
     },
     "note": "官方日程的 12 个 Spotlight 场次共有 36 篇报告，包括 34 篇会议论文和 2 篇期刊论文，均可在 Spotlight 与 Oral 中筛选。常规 Lecture 和已核实的期刊口头报告也计入 Oral。5 月录取名单的 492 个编号含期刊展示及一条占位记录。28 场官方海报日程的 338 条记录均已对应到本地，其中补录的 18 条是已发表的 IEEE 期刊论文在会上的海报展示。期刊论文展示可单独筛选，共 28 篇。IEEE ICIPW 独立论文集另收录 131 篇，按出版 DOI 核对。",
     "sources": [
@@ -23545,7 +23582,8 @@
       "https://cmsworkshops.com/ICIP2025/view_session.php?SessionID=1013",
       "https://cmsworkshops.com/ICIP2025/view_session.php?SessionID=1014",
       "https://cmsworkshops.com/ICIP2025/technical_program.php",
-      "https://researchinnovation.kingston.ac.uk/en/publications/wavit-cdc-wavelet-vision-transformer-with-central-difference-conv-2/"
+      "https://researchinnovation.kingston.ac.uk/en/publications/wavit-cdc-wavelet-vision-transformer-with-central-difference-conv-2/",
+      "https://www.linkedin.com/posts/ieeeicip_congratulations-to-the-icip-2025-best-activity-7374146976449335297-6hXz"
     ],
     "groupIds": {
       "Journal Presentation": [
@@ -24636,6 +24674,15 @@
         "icip-2025-program-2980": "https://cmsworkshops.com/ICIP2025/view_paper.php?PaperNum=2980",
         "icip-2025-program-2981": "https://cmsworkshops.com/ICIP2025/view_paper.php?PaperNum=2981",
         "icip-2025-program-3055": "https://cmsworkshops.com/ICIP2025/view_paper.php?PaperNum=3055"
+      },
+      "Best Student Paper": {
+        "3aa10a1ac59147cef166e591": "https://www.linkedin.com/posts/ieeeicip_congratulations-to-the-icip-2025-best-activity-7374146976449335297-6hXz#:~:text=Pose%2DFree%203D%20Gaussian%20Splatting%20Via%20Shape%2DRay%20Estimation"
+      },
+      "Best Paper": {
+        "4a1e002fffda7fdce4e58390": "https://www.linkedin.com/posts/ieeeicip_congratulations-to-the-icip-2025-best-activity-7374146976449335297-6hXz#:~:text=Quanta%20Diffusion"
+      },
+      "Best Industry Paper": {
+        "f5925a1b2f7e4de4f2d6b81d": "https://www.linkedin.com/posts/ieeeicip_congratulations-to-the-icip-2025-best-activity-7374146976449335297-6hXz#:~:text=A%20Generative%20Face%20Video%20Coding%20Framework%20with%20Disentangled%20and%20Consistent%20Background"
       }
     },
     "officialCounts": {
@@ -24822,12 +24869,12 @@
       ]
     },
     "groupSources": {
-      "Journal Presentation": "https://2026.ieeeicip.org/ieee-icip-2026-daily-program/",
+      "Journal Presentation": "https://2026.ieeeicip.org/list-of-accepted-one-page-abstracts-and-journal-papers/",
       "Oral": "https://2026.ieeeicip.org/ieee-icip-2026-daily-program/",
       "Spotlight": "https://2026.ieeeicip.org/ieee-icip-2026-daily-program/",
       "Best Paper": "https://www.minds.iitb.ac.in/news-details/best-paper-award-at-ieee-icip-2026",
-      "Best Demo": "https://th.linkedin.com/company/merl",
-      "Best Demo Finalist": "https://th.linkedin.com/company/merl",
+      "Best Demo": "https://kr.linkedin.com/company/merl",
+      "Best Demo Finalist": "https://kr.linkedin.com/company/merl",
       "Best Work in Progress Paper": "https://visy.fi/news/visy-at-icip-2026-a-week-for-the-global-imaging-community-in-tampere/",
       "Top 3%": "https://2026.ieeeicip.org/ieee-icip-2026-daily-program/",
       "Poster": "https://2026.ieeeicip.org/ieee-icip-2026-daily-program/",
@@ -26760,7 +26807,16 @@
         "icip-2026-program-4477": "https://2026.ieeeicip.org/ieee-icip-2026-daily-program/#paper-4477",
         "icip-2026-program-4478": "https://2026.ieeeicip.org/ieee-icip-2026-daily-program/#paper-4478",
         "icip-2026-program-4479": "https://2026.ieeeicip.org/ieee-icip-2026-daily-program/#paper-4479",
-        "icip-2026-program-4480": "https://2026.ieeeicip.org/ieee-icip-2026-daily-program/#paper-4480"
+        "icip-2026-program-4480": "https://2026.ieeeicip.org/ieee-icip-2026-daily-program/#paper-4480",
+        "icip-2026-roster-2fcb94dbb4ce564e41": "https://2026.ieeeicip.org/list-of-accepted-one-page-abstracts-and-journal-papers/#:~:text=Oriented%20Teacher%3A%20Exploiting%20Spatial%20Resolution%20Disparity%20to%20Enhance%20Semi%2DSupervised%20Aerial%20Object%20Detection",
+        "icip-2026-roster-d2db43580cb9d2ab43": "https://2026.ieeeicip.org/list-of-accepted-one-page-abstracts-and-journal-papers/#:~:text=Hyperspectral%20Texture%20Metrology%20Based%20on%20Distance%20Measures%20in%20an%20Information%2DTheoretic%20Framework"
+      },
+      "Best Demo Finalist": {
+        "icip-2026-program-4380": "https://kr.linkedin.com/company/merl#:~:text=MPEG%20V%2DDMC%20for%20Real%2DTime%20Face%20Avatar%20Communication",
+        "icip-2026-program-4513": "https://kr.linkedin.com/company/merl#:~:text=An%20Open%2DSource%20V3C%20Framework%20for%20Low%2DLatency%20End%2Dto%2DEnd%20Volumetric%20Video%20Streaming"
+      },
+      "Best Demo": {
+        "icip-2026-program-4518": "https://kr.linkedin.com/company/merl#:~:text=Turning%20Dynamic%203D%20Gaussian%20Splats%20into%20Video%20Streams%20Using%20Video%2DBased%20Implicit%20Representations"
       }
     }
   },
