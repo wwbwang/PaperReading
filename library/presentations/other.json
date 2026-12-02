@@ -11205,6 +11205,7 @@
       "Best Industry Paper Finalist": "https://www.kddi-research.jp/topics/2026/091801.html",
       "Satellite Workshop": "https://2026.ieeeicip.org/satellite-workshops/",
       "Runner-Up": "https://www.ieeecfm.org/",
+      "Challenge Winner": "https://2026.ieeeicip.org/grand-challenges/",
       "Show & Tell": "https://2026.ieeeicip.org/ieee-icip-2026-daily-program/",
       "Grand Challenge": "https://2026.ieeeicip.org/grand-challenges/"
     },
@@ -11982,7 +11983,13 @@
         "icip-2026-cfm-conv2d-cost": "https://www.ieeecfm.org/#:~:text=Runtime%2C%20Power%2C%20and%20Energy%20Estimation%20for%20Conv2D%20Operation%20in%20Learned%20Image%20Compression"
       },
       "Runner-Up": {
-        "icip-2026-cfm-prune-with-confidence": "https://drive.google.com/file/d/1ZUbZLAbvDLCry4xvyrSXaNf5j3orT0D8/view"
+        "icip-2026-cfm-prune-with-confidence": "https://drive.google.com/file/d/1ZUbZLAbvDLCry4xvyrSXaNf5j3orT0D8/view",
+        "icip-2026-challenge-3976": "https://diari.uib.es/w/un-investigador-de-la-uib-obte-el-segon-lloc-en-un-repte-de-l-esa-sobre-intel-ligencia-artificial-i-observacio-de-la-terra-1?p_l_back_url=%2Fhemeroteca%3Fcategory%3D42701732%26category%3D42701736%26category%3D42701740%26category%3D77588678%26delta%3D20&p_l_back_url_title=Hemeroteca"
+      },
+      "Challenge Winner": {
+        "icip-2026-challenge-4004": "https://keti.re.kr/dept/press.php?at=view&idx=148358",
+        "icip-2026-challenge-4060": "https://d-itlab.co.jp/en/news/#:~:text=Urban%20Elements%20ReID%20Challenge%202026",
+        "icip-2026-challenge-4313": "https://it.linkedin.com/in/elena-chiricallo#:~:text=AIC-IBH%20from%20Egypt"
       },
       "Show & Tell": {
         "166aad26dd30a040ba9d3b45": "https://2026.ieeeicip.org/ieee-icip-2026-daily-program/#paper-4503",
