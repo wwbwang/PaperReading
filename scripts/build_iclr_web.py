@@ -180,10 +180,11 @@ const fs = require('node:fs');
 const { brotliCompressSync, constants } = require('node:zlib');
 const input = fs.readFileSync(0);
 fs.writeFileSync(1, brotliCompressSync(input, { params: {
-  [constants.BROTLI_PARAM_QUALITY]: 8,
+  [constants.BROTLI_PARAM_QUALITY]: Number(process.argv[1]),
   [constants.BROTLI_PARAM_SIZE_HINT]: input.length,
 } }));
 """
+LARGE_SNAPSHOT_BYTES = 4 * 1024 * 1024
 
 
 def compress(directory, *, brotli=False):
@@ -193,7 +194,8 @@ def compress(directory, *, brotli=False):
         with path.open("rb") as source:
             source_stat = os.fstat(source.fileno())
             encodings = [".gz"]
-            large_page = source_stat.st_size >= 65536 and (path.suffix == ".html" or path.name.startswith("snapshot."))
+            is_snapshot = path.name.startswith("snapshot.")
+            large_page = source_stat.st_size >= 65536 and (path.suffix == ".html" or is_snapshot)
             if brotli or large_page:
                 encodings.append(".br")
             for suffix in encodings:
@@ -205,7 +207,8 @@ def compress(directory, *, brotli=False):
                     temporary = Path(stream.name)
                     try:
                         if suffix == ".br":
-                            subprocess.run(["node", "-e", BROTLI_COMPRESS], stdin=source, stdout=stream, check=True)
+                            quality = "10" if is_snapshot and source_stat.st_size >= LARGE_SNAPSHOT_BYTES else "8"
+                            subprocess.run(["node", "-e", BROTLI_COMPRESS, quality], stdin=source, stdout=stream, check=True)
                         else:
                             stream.write(gzip.compress(source.read(), compresslevel=6, mtime=0))
                         stream.close()
