@@ -9,6 +9,7 @@ from ssl import SSLEOFError
 from unittest.mock import Mock, patch
 from urllib.error import HTTPError, URLError
 
+from scripts import collect_arxiv_keywords
 from scripts.collect_eccv_keywords import PDFSizeLimit, fetch_manuscript, fetch_prefix, manuscript_keywords
 from scripts.paper_keywords import apply_manuscript_keywords, keyword_search_text, public_author_names
 
@@ -18,6 +19,39 @@ ROOT = Path(__file__).resolve().parents[1]
 
 
 class KeywordTests(unittest.TestCase):
+    def test_arxiv_keywords_require_front_matter_for_the_matching_paper(self):
+        front = '<h1 class="ltx_title_document">Image Restoration</h1>'
+        terms = ('<div class="ltx_keywords"><h6>Index Terms:</h6>'
+                 '<p>Low-light restoration, RGB (red, green, blue), image denoising.</p></div>')
+        body = '<section class="ltx_section"><div class="ltx_keywords">Other work</div></section>'
+        paper = {"title": "General Image Restoration", "title_aliases": ["Image Restoration"]}
+        collect = collect_arxiv_keywords.author_keywords
+        self.assertEqual(collect(f"<article>{front}{terms}{body}</article>", paper),
+                         ["Low-light restoration", "RGB (red, green, blue)", "image denoising"])
+        self.assertEqual(collect(f"<article>{front}{body}</article>", paper), [])
+        self.assertEqual(collect(f"<article>{front}{terms}</article>", {"title": "Another paper"}), [])
+
+    def test_arxiv_keyword_collection_keeps_progress_and_stops_at_rate_limit(self):
+        entry = {"id": "first", "title": "One", "keywords": ["Image restoration"],
+                 "source_url": "https://arxiv.org/html/2611.11111v1"}
+        with tempfile.TemporaryDirectory() as directory:
+            library = Path(directory) / "library"
+            edition = library / "icip/2026"
+            edition.mkdir(parents=True)
+            papers = [{"id": name, "title": title, "arxiv_url": f"https://arxiv.org/abs/{version}"}
+                      for name, title, version in (("first", "One", "2611.11111v1"), ("second", "Two", "2610.11111v1"),
+                                                   ("third", "Three", "2609.11111v1"))]
+            collect_arxiv_keywords.write_papers(edition / "papers.jsonl", papers)
+            module = collect_arxiv_keywords
+            with patch.object(module, "LIBRARY", library), \
+                    patch("sys.argv", ["collect_arxiv_keywords", "--editions", "icip/2026"]), \
+                    patch.object(module, "sleep") as sleep, \
+                    patch.object(module, "collect", side_effect=[("matched", entry), ("http_429", None)]) as scrape:
+                module.main()
+            self.assertEqual(scrape.call_count, 2)
+            self.assertEqual(sleep.call_count, 2)
+            self.assertEqual(module.read_entries(library / "keywords/icip-2026.jsonl"), [entry])
+
     def test_eccv_manuscript_keywords_require_matching_front_matter(self):
         paper = {"title": "Learning and Inference for Trajectory Forecasting", "authors": ["Qiyuan Wu"]}
         header = ("Learning & Inference for\n"
