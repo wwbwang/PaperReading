@@ -4,7 +4,6 @@ import gzip
 import hashlib
 import json
 import re
-import sqlite3
 import unicodedata
 from collections import Counter, defaultdict
 from contextlib import closing
@@ -13,6 +12,7 @@ from pathlib import Path
 from tempfile import NamedTemporaryFile
 
 from scripts.snapshot_abstracts import archived_abstracts
+from scripts.snapshot_indexes import open_search_index
 
 RANKING_FILENAME = "_topic_ranking.json.gz"
 MEMBERSHIP_FILENAME = "_topic_membership.json.gz"
@@ -176,7 +176,7 @@ def topic_index(database_path):
 
 
 def build_topic_index(database_path):
-    with closing(sqlite3.connect(database_path.as_uri() + "?mode=ro", uri=True)) as database:
+    with closing(open_search_index(database_path)) as database:
         # Early snapshots only have the combined search text. Its first line is always the title.
         title = "substr(p.search || char(10), 1, instr(p.search || char(10), char(10)))"
         has_abstracts = database.execute("SELECT 1 FROM sqlite_master WHERE type='table' AND name='abstracts'").fetchone()

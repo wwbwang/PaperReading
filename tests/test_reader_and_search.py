@@ -1,6 +1,7 @@
 import gzip
 import json
 import os
+import shutil
 import sqlite3
 import tempfile
 import threading
@@ -16,6 +17,7 @@ from urllib.request import ProxyHandler, Request, build_opener
 
 from scripts.serve_paperreading import DashboardHandler
 from scripts.search_index import prepare_search_index
+from scripts.snapshot_indexes import archive_index, archive_path
 
 
 class PaperReadingTests(unittest.TestCase):
@@ -76,6 +78,26 @@ class PaperReadingTests(unittest.TestCase):
         with self.client.open(self.url + "/api/search?" + urlencode({**query, **filters})) as response:
             return json.load(response)
 
+    def test_historical_search_reopens_a_losslessly_archived_index(self):
+        revision = "a" * 64
+        folder = self.search_database.parent.with_name(revision)
+        folder.mkdir()
+        path = folder / self.search_database.name
+        shutil.copyfile(self.search_database, path)
+        with closing(sqlite3.connect(path)) as db, db:
+            db.execute("CREATE TABLE metadata(revision TEXT)")
+            db.execute("INSERT INTO metadata VALUES (?)", (revision,))
+            db.execute("CREATE TABLE payload(data BLOB)")
+            db.execute("INSERT INTO payload VALUES (zeroblob(100000))")
+        original = path.read_bytes()
+        self.assertGreater(archive_index(path), 0)
+        self.assertFalse(path.exists())
+        self.assertEqual(gzip.decompress(archive_path(path).read_bytes()), original)
+        self.assertEqual(self.search(revision=revision)["ids"], ["literal"])
+        self.assertEqual(path.read_bytes(), original)
+        with self.assertRaises(HTTPError) as error:
+            self.client.open(self.url + f"/data/iclr/2027/{revision}/_search.sqlite3.gz")
+        self.assertEqual(error.exception.code, 404)
     def test_expansion_extends_literal_results_and_preserves_scope_and_exclusions(self):
         self.assertEqual(self.search()["ids"], ["literal"])
         expanded = self.search(subtopics="1")

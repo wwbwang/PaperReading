@@ -28,6 +28,7 @@ from scripts.review_coverage import live_coverage
 from scripts.paper_keywords import author_search_text, keyword_search_text
 from scripts.paper_topics import summarize_topics, topic_index, topic_key
 from scripts.snapshot_abstracts import archived_abstracts
+from scripts.snapshot_indexes import index_available, open_search_index
 from scripts.search_index import exclude_rows, search_rows
 from scripts.search_subtopics import expand_parent, expansion_candidates, matched_direction, matches_parent
 from scripts.browser_viewer import proxy_browser
@@ -119,7 +120,7 @@ class DashboardHandler(SimpleHTTPRequestHandler):
             self.send_error(400, "Invalid word cloud request")
             return
         path = Path(self.directory) / "data" / venue / str(year) / revision / "_search.sqlite3"
-        if not path.is_file():
+        if not index_available(path):
             self.send_error(409, "Snapshot unavailable; reload the page")
             return
         try:
@@ -144,11 +145,11 @@ class DashboardHandler(SimpleHTTPRequestHandler):
             self.send_error(400, "Invalid paper field request")
             return
         path = Path(self.directory) / "data" / venue / year / revision / "_search.sqlite3"
-        if not path.is_file():
+        if not index_available(path):
             self.send_error(409, "Snapshot unavailable; reload the page")
             return
         try:
-            with closing(sqlite3.connect(path.as_uri() + "?mode=ro", uri=True)) as database:
+            with closing(open_search_index(path)) as database:
                 placeholders = ",".join("?" for _ in ids)
                 keywords = dict(database.execute(f"SELECT id, keywords FROM papers WHERE id IN ({placeholders})", ids))
                 result = {"revision": revision, "keywords": keywords}
@@ -229,11 +230,11 @@ class DashboardHandler(SimpleHTTPRequestHandler):
             self.send_error(400, "Invalid review request")
             return
         database_path = Path(self.directory) / "data" / venue / year / revision / "_search.sqlite3"
-        if not database_path.is_file():
+        if not index_available(database_path):
             self.send_error(409, "Snapshot unavailable; reload the page")
             return
         try:
-            with closing(sqlite3.connect(database_path.as_uri() + "?mode=ro", uri=True)) as database:
+            with closing(open_search_index(database_path)) as database:
                 exists = database.execute("SELECT 1 FROM papers WHERE id = ?", (paper_id,)).fetchone()
             if exists and venue in REVIEW_VENUES:
                 # A retained search revision can include papers removed from the current edition.
@@ -314,7 +315,7 @@ class DashboardHandler(SimpleHTTPRequestHandler):
             self.send_error(400, "Invalid topics")
             return
         path = Path(self.directory) / "data" / values["conference"] / values["year"] / values["revision"] / "_search.sqlite3"
-        if not path.is_file():
+        if not index_available(path):
             self.send_error(409, "Snapshot unavailable; reload the page")
             return
         keyword_query = values.get("keywords", "").strip()
@@ -325,7 +326,7 @@ class DashboardHandler(SimpleHTTPRequestHandler):
         author_terms = list(dict.fromkeys(author_search_text(author_query).split()))
         query = values["q"].strip().lower()
         try:
-            with closing(sqlite3.connect(path.as_uri() + "?mode=ro", uri=True)) as database:
+            with closing(open_search_index(path)) as database:
                 database.execute("BEGIN")
                 if author_query and not database.execute("SELECT 1 FROM authors LIMIT 1").fetchone():
                     self.json_response({"status": "unavailable", "reason": "missing_public_authors",
