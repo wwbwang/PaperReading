@@ -70,6 +70,16 @@ class ArxivSnapshotTests(unittest.TestCase):
                 strong, weak, _ = self.run_scan([paper(authors=authors)], [record])
                 self.assertFalse(strong or weak)
 
+    def test_official_title_alias_matches_without_replacing_the_display_title(self):
+        local = paper(title='Visual Tracking', title_aliases=['A Paper About Visual Tracking'])
+        record = submission(comments='Accepted at ACCV 2026.')
+        strong, weak, _ = self.run_scan([local], [record])
+        self.assertEqual(strong['accv', 2026]['p']['title'], local['title'])
+        self.assertFalse(weak)
+
+        strong, weak, _ = self.run_scan([dict(local, authors=['Jim Chao'])], [record])
+        self.assertFalse(strong or weak)
+
     def run_scan(self, papers, versions, **kwargs):
         return scan({('accv', 2026): papers}, versions, **kwargs)
 

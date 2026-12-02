@@ -198,7 +198,8 @@ def scan(targets, stream, links=None):
     links = links or {}
     for group in targets.values():
         for paper in group:
-            by_title[of_title(paper['title'])].append(paper)
+            for title in {of_title(value) for value in (paper['title'], *paper.get('title_aliases', ()))} - {''}:
+                by_title[title].append(paper)
             doi = (paper.get('doi') or '').lower()
             if doi:
                 by_doi[doi].append(paper)
@@ -246,7 +247,8 @@ def scan(targets, stream, links=None):
         roster = public_roster(named)
         for p in {(p['venue'], p['year'], p['id']): p for p in candidates}.values():
             official = public_roster(p.get('authors'))
-            same_title = bool(title and title == of_title(p['title']))
+            same_title = bool(title and any(title == of_title(value)
+                                           for value in (p['title'], *p.get('title_aliases', ()))))
             same_authors = bool(official and official == roster)
             if same_title and not same_authors and set(official).intersection(roster):
                 spelling = latin_roster(official)
