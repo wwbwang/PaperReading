@@ -8,10 +8,30 @@ from unittest.mock import MagicMock, patch
 from scripts.abstract_preprints import roster_signature
 from scripts.build_library import apply_presentations
 from scripts.sync_aaai_posters import match_posters, schedule_rows
+from scripts.sync_iclr_2026_posters import MAIN_TRACK, match_official_schedule
 from scripts.sync_library import base, sync_one
 
 
 class PresentationTests(unittest.TestCase):
+    def test_iclr_official_schedule_joins_oral_via_poster_even_without_a_board(self):
+        papers = {"abcdefghij": {"status": "Oral"}, "lmnopqrst": {"status": "Poster"}}
+
+        def event(number, kind, forum, **fields):
+            return {"id": number, "event_type": kind, "sourceurl": MAIN_TRACK, "visible": True,
+                    "virtualsite_url": f"/virtual/2026/{kind.lower()}/{number}",
+                    "paper_url": f"https://openreview.net/forum?id={forum}", **fields}
+
+        rows = [
+            event(1, "Poster", "abcdefghij"),
+            event(2, "Oral", "2026-Oral-22526", related_events_ids=[1], starttime="12:00", endtime="12:10"),
+            event(3, "Poster", "lmnopqrst", poster_position="P3-#903", starttime="12:00", endtime="14:00"),
+            event(4, "Poster", "withdrawn1", poster_position="P3-#904", starttime="12:00", endtime="14:00"),
+        ]
+        self.assertEqual(match_official_schedule({"count": 4, "results": rows}, papers), {
+            "Oral": {"abcdefghij": "https://iclr.cc/virtual/2026/oral/2"},
+            "Poster": {"lmnopqrst": "https://iclr.cc/virtual/2026/poster/3"},
+        })
+
     def test_aaai_poster_pdf_continuation_page_keeps_first_row(self):
         page_one = MagicMock()
         table_one = MagicMock()
