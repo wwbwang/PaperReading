@@ -564,6 +564,8 @@ python scripts/author_tracking.py --refresh-profiles
 
 `library/conference-statistics.json` 保存每届会议的核实数字、统计口径、来源和核实日期。缺少官方总投稿数时，首页显示带“收录”标记的本地论文数，详情页的数据来源栏注明收录范围。录取优先使用已核实数字，其次使用标为“本地”的录取记录数。评审结果待定时显示“待定”。只有同口径的录取和投稿数都已核实时才计算录取率。更新官方投稿数后，重新构建对应的会议与年份以同步首页和详情页。
 
+AAAI 2027 主技术赛道暂按作者公开转述的通知统计显示 **5,545 篇录取、42,024 篇全文送审，送审录取率 13.19%**。主页标明「作者披露」，详情列出统计来源与大会通知日程。正式逐篇录取名单仍待会议发布。 [作者 Akshay Vyas](https://akshay25vyas.github.io/#publications) · [作者 Tanjim Ahmed](https://bd.linkedin.com/in/tanjim-ahmed-6a6456279) · [AAAI 官方通知日程](https://aaai.org/conference/aaai/aaai-27/main-technical-track-call/)
+
 ICML 2025 的官方 Fact Sheet 公布主会录取 3,260 篇、录取率约 27%；RIKEN AIP 公告明确分母为 12,107 篇，计算为 26.93%。本地论文目录还收录立场论文、同意公开的拒稿及受邀期刊论文。首页主赛道录取率使用会议统计，论文页显示本地收录范围。
 
 ACM MM 2026 首页采用 ACM 数字图书馆的 1,703 篇录取与 7,220 篇投稿，按该分母计算为 23.59%。详情页同时列出会议历史统计的 7,103 篇送审及对应的 23.98%。AAAI 2025 的 12,957 篇标为「送审」，AAAI 2026 的 23,680 篇标为参会机构报告的有效投稿。AAAI 2026 的正式论文集前言另记载主技术赛道初始投稿近 29,000 篇。大会 AI 评审试点报告列出 22,977 篇进入完整评审阶段的主技术赛道论文，详情并列两种口径。[AAAI 评审试点报告](https://arxiv.org/html/2604.13940v1#S1)[ACM 数字图书馆](https://doi.org/10.1145/3767308.3836624) · [ACM MM 历年统计](https://acmmm.org/index.html) · [AAAI 正式论文集前言](https://ojs.aaai.org/index.php/AAAI/issue/view/713)

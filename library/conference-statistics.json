@@ -335,6 +335,28 @@
       }
     ]
   },
+  "aaai/2027": {
+    "accepted": 5545,
+    "submitted": 42024,
+    "submitted_label": "送审",
+    "author_reported_statistics": true,
+    "scope": "AAAI 2027 主技术赛道的录取和全文送审数由不同论文的作者公开转述。大会公告和逐篇录取名单仍待发布",
+    "verified_at": "2026-12-02",
+    "sources": [
+      {
+        "label": "Akshay Vyas 的公开录取说明",
+        "url": "https://akshay25vyas.github.io/#publications"
+      },
+      {
+        "label": "Tanjim Ahmed 的公开录取说明",
+        "url": "https://bd.linkedin.com/in/tanjim-ahmed-6a6456279"
+      },
+      {
+        "label": "AAAI 主技术赛道官方通知时间",
+        "url": "https://aaai.org/conference/aaai/aaai-27/main-technical-track-call/"
+      }
+    ]
+  },
   "ijcai/2025": {
     "accepted": 1023,
     "submitted": 5806,

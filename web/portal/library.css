@@ -68,7 +68,7 @@ h1,h2,h3,p {margin-top:0}
 .year-card+.year-card {border-top:1px solid var(--border)}
 .year-card:hover {background:var(--soft)}
 .year-heading {font-size:13px;font-weight:600}
-.year-count {font-size:14px;line-height:22px;text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+.year-count {font-size:14px;line-height:22px;text-align:right;overflow-wrap:anywhere;font-variant-numeric:tabular-nums}
 .year-count span {font-size:11px;color:var(--secondary)}
 .year-arrow {font-size:12px;color:var(--secondary)}
 .year-card[data-status=unavailable],.year-card[data-status=not_held] {color:var(--secondary)}

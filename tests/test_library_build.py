@@ -262,6 +262,17 @@ class LibraryBuildTests(unittest.TestCase):
             self.assertIn("公开名单含期刊展示", details)
             self.assertNotIn("录取率", details)
 
+    def test_author_reported_review_counts_are_visible_before_paper_list(self):
+        statistics = {"accepted": 55, "submitted": 420, "submitted_label": "送审",
+                      "author_reported_statistics": True, "scope": "主技术赛道作者披露",
+                      "sources": [{"url": "https://example.com/decisions"}]}
+        entry = {"paperCount": 0, **build.decision_counts([], statistics)}
+        overview, details = build.conference_count_display(entry, "")
+        self.assertIn("<span>录取</span> 55 / <span>送审</span> 420", overview)
+        self.assertIn("作者披露", overview)
+        self.assertIn("主技术赛道作者披露", details)
+        self.assertIn("送审录取率 13.10%", details)
+
     def test_prepare_only_preserves_existing_export_preferences(self):
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)

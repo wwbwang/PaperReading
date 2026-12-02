@@ -131,7 +131,8 @@ def conference_count_display(entry, source, *, public_submissions=None):
     rate_label = "送审录取率" if submitted_label == "送审" else "录取率"
     rate = f"；{rate_label} {100 * admitted / submitted:.2f}%" if admitted is not None and submitted is not None else ""
     participant_source = "；投稿据参会机构" if verified.get("participant_reported_submissions") else ""
-    return (f"<span>录取</span> {accepted} / <span>{html.escape(submitted_label)}</span> {total}",
+    source_label = " <span>（作者披露）</span>" if verified.get("author_reported_statistics") else ""
+    return (f"<span>录取</span> {accepted} / <span>{html.escape(submitted_label)}</span> {total}{source_label}",
             f"录取 {accepted} / {submitted_label} {total}{participant_source}{scope_detail}{rate}")
 
 
@@ -706,7 +707,7 @@ def portal():
             if kind != "journal" and (rows or entry.get("statistics")):
                 public_submissions = notices.get(f"{venue}/{year}", {}).get("public_submissions")
                 text, _ = conference_count_display(entry, meta.get("source", ""), public_submissions=public_submissions)
-            if meta.get("availabilityNotice"):
+            if meta.get("availabilityNotice") and not entry.get("statistics"):
                 text = html.escape(meta["availabilityNotice"]["label"])
             cards.append(f'<a class="year-card" data-year="{year}" data-status="{status}" href="/{venue}/{year}/">'
                          f'<span class="sr-only">{html.escape(label)} </span><span class="year-heading">{year}</span> '

@@ -311,12 +311,19 @@ export function DashboardContent() {
   const coverage = liveCoverage?.venue === venue && liveCoverage.year === year && liveCoverage.data.revision === revision
     ? liveCoverage.data : metadata.reviewCoverage;
   const showCheckedEmpty = coverage?.tracks?.some(track => track.checked_empty > 0);
+  const statisticsLinks = metadata.statisticsSources?.length > 0 && <p>
+    {metadata.statisticsSources.map(({ label, url }, index) => <React.Fragment key={url}>
+      {index > 0 && " · "}<a href={url} target="_blank" rel="noopener noreferrer">{label} ↗</a>
+    </React.Fragment>)}
+  </p>;
   if (metadata.datasetStatus && !["available", "existing"].includes(metadata.datasetStatus)) return <article className="iclr-dashboard">
     {editionNav}
     <Section id="coverage-heading" title={`${metadata.conference} · ${metadata.availabilityNotice?.label ?? (metadata.datasetStatus === "not_held" ? "本年份不举办" : "公开数据暂未取得")}`}>
       {metadata.availabilityNotice
         ? <p>{metadata.availabilityNotice.description} <a href={metadata.availabilityNotice.url} target="_blank" rel="noopener noreferrer">查看来源 ↗</a></p>
         : <p className="iclr-source-note">{metadata.coverageMessage}</p>}
+      {metadata.availabilityNotice && statisticsLinks && <p className="iclr-source-note">{metadata.coverageMessage}</p>}
+      {statisticsLinks}
       {audit?.note && <p>{audit.note} {audit.source && <a href={audit.source} target="_blank" rel="noopener noreferrer">官方日程 ↗</a>}</p>}
       {!metadata.availabilityNotice && <p><a href={metadata.homepage} target="_blank" rel="noopener noreferrer">查看官方网站 ↗</a></p>}
       <p className="iclr-muted">论文快照检查时间：{retrieved}（北京时间）。</p>
@@ -336,11 +343,7 @@ export function DashboardContent() {
       {metadata.coverageMessage && <p>{metadata.coverageMessage}{metadata.coverageNoticeSource && <>
         {" "}<a href={metadata.coverageNoticeSource.url} target="_blank" rel="noopener noreferrer">{metadata.coverageNoticeSource.label} ↗</a>
       </>}</p>}
-      {metadata.statisticsSources?.length > 0 && <p>
-        {metadata.statisticsSources.map(({ label, url }, index) => <React.Fragment key={url}>
-          {index > 0 && " · "}<a href={url} target="_blank" rel="noopener noreferrer">{label} ↗</a>
-        </React.Fragment>)}
-      </p>}
+      {statisticsLinks}
       {recognitionSources.size > 0 && <p>
         奖项与展示来源
         {[...recognitionSources].map(([url, labels]) => <React.Fragment key={url}>
