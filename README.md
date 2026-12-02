@@ -584,6 +584,8 @@ ICIP 2026 的 30 篇期刊展示均已关联出版 DOI。其中 28 篇按官方�
 
 ACM Multimedia 2025、2026 的获奖论文可在「奖项与展示」中筛选。Best Paper、Outstanding Paper 等标签依据各届官网公布的奖项，按论文题名及作者核对。[2025 获奖名单](https://acmmm2025.org/awards/) · [2026 获奖名单](https://2026.acmmm.org/site/awards.html)
 
+ACM Multimedia 2026 的 17 个 Best Paper、75 个 Outstanding Paper 和 1 个 Best Open Source Software 标签可定位到官方获奖表的对应论文。逐篇核对题名和完整署名，姓名倒序或省略中间名的条目按名单复核。[ACM Multimedia 2026 获奖表](https://2026.acmmm.org/site/awards.html)
+
 ACM Multimedia 2026 可筛选全部 1,779 项有编号的海报与 174 项口头报告，标签直达官方场次。海报含主赛道 1,703 项、数据集赛道 50 项、BNI 25 项和复现赛道 1 项。同一篇论文有两种展示时同时显示。优先按题名和完整署名关联，题名或署名不同的条目以官方日程摘要和出版摘要复核。两条日程只列题名的海报按正式论文集中的唯一同题记录关联。可运行 `python scripts/sync_acmmm_2026_presentations.py --refresh` 更新。 [官方技术日程](https://2026.acmmm.org/site/technical-programme.html) · [正式节目册](https://2026.acmmm.org/site/ACMMM2026_Full_Programme.pdf)
 
 NTIRE 2025 的 Oral 筛选收录 14 项具名报告，其中 *Efficient Video Quality Enhancement via Look-up Tables* 和 *SPAN-F* 的题名、报告者和时间来自官方日程，出版状态待核实。两项只计入展示，详情可打开组委会赛报中的 Maqic 和 XiaomiMM 方案。SPAN-F 的署名按日程和赛报附录更正为 Pan Pan。 SPAN-F 另链接作者仓库的口头报告记录，视频会议增强报告链接组委会颁发给两位报告者的挑战赛荣誉提名证书。ReSyn 海报链接列出完整作者的项目页，可从该页打开代码。 [作者仓库](https://github.com/hongyuanyu/SPAN#readme) · [官方证书](https://www.cvlai.net/ntire/2025/NTIRE2025awards_certificates.pdf#page=35) · [ReSyn 项目页](https://yuzhend.github.io/ReSyn.github.io/)[NTIRE 2025 官方日程](https://cvlai.net/ntire/2025/#schedule) · [XiaomiMM 公开名单](https://arxiv.org/html/2504.10686#A1.SSx3)
