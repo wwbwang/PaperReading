@@ -107,22 +107,21 @@ def conference_count_display(entry, source, *, public_submissions=None):
     accepted = f"{admitted:,}" if admitted is not None else "—"
     if (admitted is None or (not verified and admitted == 0)) and entry["pendingDecisionCount"]:
         accepted = "待定"
-    if (submitted is None and collected) or listed is not None:
-        accepted_label = "录取名单" if listed is not None else "录取"
-        if listed is not None:
-            accepted = f"{listed:,}"
+    accepted_label = "录取"
+    if listed is not None and admitted is None:
+        accepted_label, accepted = "录取名单", f"{listed:,}"
+    if submitted is None and (collected or listed is not None):
         label = "本地录取" if not verified and accepted != "待定" else accepted_label
         scope = "镜像收录" if "镜像" in source else "本地收录"
         accepted_scope = f"（{'已核实' if verified else '本地记录'}）" if accepted != "待定" else ""
-        submission = f"官方总投稿 {submitted:,}" if submitted is not None else "官方总投稿仍待核实"
-        info = f"{accepted_label} {accepted}{accepted_scope} / {scope} {collected:,}；{submission}"
+        info = f"{accepted_label} {accepted}{accepted_scope} / {scope} {collected:,}；官方总投稿仍待核实"
         info += scope_detail
-        if submitted is None and public_submissions:
+        if public_submissions:
             count = public_submissions["count"]
             snapshot_label = public_submissions.get("label", "公开投稿")
             info += f"；{public_submissions['checked_at']} 核对的{snapshot_label} {count:,}"
             return f"<span>{label}</span> {accepted} · <span>{html.escape(snapshot_label)}</span> {count:,}", info
-        if verified and listed is None and submitted is None and admitted == collected:
+        if verified and listed is None and admitted == collected:
             return f"<span>{label}</span> {accepted} · <span>总投稿待核实</span>", info
         return f"<span>{label}</span> {accepted} · <span>收录</span> {collected:,}", info
 
@@ -130,10 +129,16 @@ def conference_count_display(entry, source, *, public_submissions=None):
     submitted_label = verified.get("submitted_label", "总投稿")
     rate_label = "送审录取率" if submitted_label == "送审" else "录取率"
     rate = f"；{rate_label} {100 * admitted / submitted:.2f}%" if admitted is not None and submitted is not None else ""
-    participant_source = "；投稿据参会机构" if verified.get("participant_reported_submissions") else ""
-    source_label = " <span>（作者披露）</span>" if verified.get("author_reported_statistics") else ""
-    return (f"<span>录取</span> {accepted} / <span>{html.escape(submitted_label)}</span> {total}{source_label}",
-            f"录取 {accepted} / {submitted_label} {total}{participant_source}{scope_detail}{rate}")
+    participant_reported = verified.get("participant_reported_submissions")
+    participant_source = "；投稿据参会机构" if participant_reported else ""
+    source_label = ""
+    if verified.get("author_reported_statistics"):
+        source_label = " <span>（作者披露）</span>"
+    elif participant_reported:
+        source_label = " <span>（参会机构披露）</span>"
+    separator = " · " if accepted_label == "录取名单" else " / "
+    return (f"<span>{accepted_label}</span> {accepted}{separator}<span>{html.escape(submitted_label)}</span> {total}{source_label}",
+            f"{accepted_label} {accepted}{separator}{submitted_label} {total}{participant_source}{scope_detail}{rate}")
 
 
 def write_json(path, value):

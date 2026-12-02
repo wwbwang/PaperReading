@@ -313,8 +313,18 @@ class LibraryBuildTests(unittest.TestCase):
             self.assertEqual(entry["acceptanceListCount"], 4589)
             overview, details = build.conference_count_display(entry, "出版记录")
             self.assertIn("<span>录取名单</span> 4,589", overview)
+            if submitted is not None:
+                self.assertIn(" · <span>总投稿</span> 11,200", overview)
             self.assertIn("公开名单含期刊展示", details)
             self.assertNotIn("录取率", details)
+
+    def test_confirmed_totals_take_precedence_over_a_supplementary_roster(self):
+        statistics = {"accepted": 20, "submitted": 100, "acceptance_list_count": 18,
+                      "scope": "主赛道", "sources": [{"url": "https://example.com/stats"}]}
+        entry = {"paperCount": 18, **build.decision_counts([], statistics)}
+        overview, details = build.conference_count_display(entry, "出版记录")
+        self.assertEqual(overview, "<span>录取</span> 20 / <span>总投稿</span> 100")
+        self.assertIn("录取率 20.00%", details)
 
     def test_author_reported_review_counts_are_visible_before_paper_list(self):
         statistics = {"accepted": 55, "submitted": 420, "submitted_label": "送审",
@@ -427,6 +437,7 @@ class LibraryBuildTests(unittest.TestCase):
                     entry = {"paperCount": 2, **build.decision_counts([], stats)}
                     label, scope = build.conference_count_display(entry, "")
                     self.assertIn("<span>录取</span> 7 / <span>总投稿</span> 21", label)
+                    self.assertIn("参会机构披露", label)
                     self.assertIn("投稿据参会机构", scope)
                     self.assertEqual(fresh["iclr"]["coverageMessage"], f"{scope}。 {notice['description']}")
                 elif reviewed_stats:
