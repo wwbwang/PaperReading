@@ -11,7 +11,7 @@ from scripts.abstract_backfill import read_entries, title_key
 from scripts.paper_links import openreview_id, program_presentation_media, valid_forum, verified_links
 from scripts.sync_library import Cache, DATA, ROOT, apply_program_titles, write_json
 
-EDITIONS = ("iclr/2026", "icml/2025", "icml/2026")
+EDITIONS = ("iclr/2025", "iclr/2026", "icml/2025", "icml/2026")
 RESEARCH_STATUSES = {"Oral", "Spotlight", "Poster", "Poster (program only)"}
 POSTER_TYPES = {"Poster", "Oral Poster", "Spotlight Poster"}
 
@@ -21,6 +21,18 @@ def schedule_event(event, year):
     event_type = "oral" if kind == "Oral" else "poster"
     return (kind in POSTER_TYPES | {"Oral"} and event.get("visible") is True
             and event.get("virtualsite_url") == f"/virtual/{year}/{event_type}/{event['id']}")
+
+
+def presentation_identity(event, relevant):
+    # Some oral event pages use a synthetic ID; the linked poster uses the submission ID.
+    records = [event]
+    if event["event_type"] == "Oral":
+        records.extend(peer for related_id in event.get("related_events_ids") or ()
+                       if (peer := relevant.get(related_id)) and peer["event_type"] in POSTER_TYPES
+                       and peer.get("sourceurl") == event.get("sourceurl"))
+    forums = {forum for row in records if valid_forum(forum := openreview_id(row.get("paper_url")))}
+    forum = forums.pop() if len(forums) == 1 else ""
+    return forum, {title_key(row["name"]) for row in records}
 
 
 def match_resources(venue, year, papers, events, links):
@@ -54,22 +66,13 @@ def match_resources(venue, year, papers, events, links):
         page = site + event["virtualsite_url"]
         track = event.get("sourceurl")
         if track in tracks:
-            forum = openreview_id(event.get("paper_url"))
-            forums = {forum} if valid_forum(forum) else set()
-            if event["event_type"] == "Oral":
-                # Some oral event pages use a synthetic ID; the linked poster uses the submission ID.
-                for related_id in event.get("related_events_ids") or ():
-                    peer = relevant.get(related_id)
-                    if peer and peer["event_type"] in POSTER_TYPES and peer.get("sourceurl") == track:
-                        if valid_forum(peer_forum := openreview_id(peer.get("paper_url"))):
-                            forums.add(peer_forum)
-            if len(forums) != 1:
-                continue
-            candidates = by_forum[forums.pop()]
+            forum, event_titles = presentation_identity(event, relevant)
+            candidates = by_forum.get(forum, ())
         else:
             candidates = by_journal_url.get(page) or by_journal_url.get(event.get("paper_url"), ())
+            event_titles = {title_key(event["name"])}
         matches = [paper for paper in candidates
-                   if title_key(event["name"]) in map(title_key, (paper["title"], *paper.get("title_aliases", ())))]
+                   if event_titles.intersection(map(title_key, (paper["title"], *paper.get("title_aliases", ()))))]
         if len(matches) != 1:
             continue
         paper, = matches
@@ -98,11 +101,11 @@ def sync(edition, *, refresh=False):
     events = schedule["results"]
     if not events or schedule.get("next") or len(events) != schedule["count"]:
         raise ValueError(f"Incomplete official schedule for {edition}")
-    paper_file = (ROOT / f"iclr{year}" if venue == "iclr" else folder) / "papers.jsonl"
+    paper_file = (ROOT / "iclr2026" if edition == "iclr/2026" else folder) / "papers.jsonl"
     papers = read_entries(paper_file)
     if not papers:
         raise ValueError(f"No local paper snapshot for {edition}")
-    if venue == "iclr":
+    if edition == "iclr/2026":
         apply_program_titles(folder, papers)
     links = verified_links(venue, year)
     resources = match_resources(venue, year, papers, events, links)

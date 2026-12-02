@@ -1,64 +1,85 @@
-"""Match ICLR 2025 poster pages to published main-conference papers."""
-import hashlib
+"""Verify ICLR 2025 presentation links against the official conference schedule."""
+import argparse
 import json
 import re
 import sys
 from pathlib import Path
+from urllib.request import build_opener
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
-from scripts.paper_links import openreview_id
+from scripts.abstract_backfill import read_entries, title_key
 from scripts.sync_library import DATA, Cache, write_json
+from scripts.sync_ml_resources import presentation_identity, schedule_event
 
-INDEX = "https://iclr2025.vizhub.ai/"
-ARCHIVE = INDEX + "data/iclr_2025_v1_enriched.json"
-DOWNLOADS = "https://iclr.cc/Downloads/2025"
-SHA256 = "9048b3e0cf1599dc798faa2cb553fc2b53ba22c3d67c6afa7725257887e3ab2c"
-POSTER_PAGE = re.compile(r"/virtual/2025/poster/\d+")
-# These entries are listed by title in the official downloads directory.
-ADDITIONAL_PAGES = {
-    "hJVdwBpWjt": "/virtual/2025/poster/28770",
-    "rDLgnYLM5b": "/virtual/2025/poster/28211",
-    "wgDB1QuxIA": "/virtual/2025/poster/27830",
-}
+SITE = "https://iclr.cc"
+SCHEDULE = SITE + "/static/virtual/data/iclr-2025-orals-posters.json"
+MAIN_TRACK = "https://openreview.net/group?id=ICLR.cc/2025/Conference"
+
+
+def match_schedule(papers, schedule):
+    if schedule.get("next") or schedule["count"] != len(schedule["results"]):
+        raise ValueError("Incomplete official ICLR 2025 schedule")
+    published = {paper["id"]: paper for paper in papers if paper["status"] in {"Poster", "Oral", "Spotlight"}}
+    events = {event["id"]: event for event in schedule["results"]
+              if event.get("sourceurl") == MAIN_TRACK and event.get("event_type") in {"Poster", "Oral"}
+              and schedule_event(event, 2025)}
+    evidence = {label: {} for label in ("Poster", "Oral", "Spotlight")}
+    assigned_boards = set()
+    for event in events.values():
+        forum, event_titles = presentation_identity(event, events)
+        paper = published.get(forum)
+        if not paper:
+            continue
+        if not event_titles.intersection(map(title_key, (paper["title"], *paper.get("title_aliases", ())))):
+            raise ValueError(f"Title mismatch for ICLR 2025 forum {forum}")
+        kind = event["event_type"]
+        if kind == "Oral" and not (paper["status"] == "Oral" and event.get("starttime") and event.get("endtime")):
+            raise ValueError(f"Unconfirmed ICLR 2025 oral slot for {forum}")
+        if forum in evidence[kind]:
+            raise ValueError(f"Repeated ICLR 2025 {kind} listing for {forum}")
+        url = SITE + event["virtualsite_url"]
+        evidence[kind][forum] = url
+        if kind != "Poster":
+            continue
+        if (paper["status"] == "Spotlight" and event.get("decision") == "Accept (Spotlight)"):
+            evidence["Spotlight"][forum] = url
+        if (re.fullmatch(r"#[1-9][0-9]*", event.get("poster_position") or "")
+                and all(event.get(field) for field in ("session", "starttime", "endtime"))):
+            assigned_boards.add(forum)
+    expected = {label: {key for key, paper in published.items() if paper["status"] == label}
+                for label in ("Oral", "Spotlight")}
+    expected["Poster"] = published.keys()
+    if not published or any(evidence[label].keys() != ids for label, ids in expected.items()):
+        raise ValueError("Official schedule does not cover the published ICLR 2025 records")
+    return evidence, assigned_boards
 
 
 def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--refresh", action="store_true")
+    args = parser.parse_args()
     directory = DATA / "iclr/2025"
-    archive = Cache(directory / "raw").get(ARCHIVE)
-    if hashlib.sha256(archive).hexdigest() != SHA256:
-        raise ValueError("Unexpected ICLR 2025 poster index checksum")
-    with (directory / "papers.jsonl").open() as stream:
-        published = {row["id"] for row in map(json.loads, stream)
-                     if row["status"] in {"Poster", "Spotlight", "Oral"}}
-    pages = {}
-    for record in json.loads(archive):
-        paper_id = openreview_id(record.get("paper_url"))
-        page = record.get("vs_url") or ""
-        if paper_id in published and POSTER_PAGE.fullmatch(page):
-            if paper_id in pages:
-                raise ValueError(f"Duplicate ICLR 2025 poster for {paper_id}")
-            pages[paper_id] = page
-    for paper_id, page in ADDITIONAL_PAGES.items():
-        if paper_id in published and pages.setdefault(paper_id, page) != page:
-            raise ValueError(f"Conflicting ICLR 2025 poster pages for {paper_id}")
-    if pages.keys() != published or len(set(pages.values())) != len(pages):
-        raise ValueError("Incomplete or invalid ICLR 2025 poster page mapping")
+    cache = Cache(directory / "raw", refresh=args.refresh, keep_versions=True, opener=build_opener())
+    evidence, boards = match_schedule(read_entries(directory / "papers.jsonl"), cache.json(SCHEDULE))
     path = DATA / "presentations/ml.json"
     audits = json.loads(path.read_text())
     audit = audits["iclr/2025"]
-    oral = len(set(audit["groupIds"]["Oral"]) & pages.keys())
-    spotlight = len(set(audit["groupIds"]["Spotlight"]) & pages.keys())
-    audit["groupIds"]["Poster"] = sorted(pages)
-    audit["groupSources"]["Poster"] = DOWNLOADS
-    audit["sources"] = list(dict.fromkeys([*audit.get("sources", []), audit["source"], INDEX, ARCHIVE, DOWNLOADS]))
-    audit["note"] = audit["note"].split(" Poster 筛选", 1)[0] + (
-        f" Poster 筛选按官方海报页面、公开索引和 OpenReview 论坛编号核对，共 {len(pages):,} 篇，"
-        f"含 {oral:,} 篇 Oral 和 {spotlight:,} 篇 Spotlight。"
-        "此处统计官网的海报页面，现场展板待独立核实。"
+    for label, items in evidence.items():
+        audit["groupIds"][label] = sorted(items)
+        audit["groupSources"][label] = SCHEDULE
+    audit["groupEvidence"] = {label: dict(sorted(items.items())) for label, items in evidence.items()}
+    audit["scheduleSnapshot"] = cache.sources[-1]
+    audit["sources"] = [SCHEDULE, SITE + "/Downloads/2025"]
+    audit["note"] = (
+        f"主会 {len(evidence['Poster']):,} 篇正式论文均关联官方海报页面，"
+        f"其中 {len(boards):,} 篇有展示时段和展板号。"
+        f"已逐篇核对 {len(evidence['Oral']):,} 篇 Oral 和 {len(evidence['Spotlight']):,} 篇 Spotlight。"
+        "官方日程另保留两条撤稿记录，已单独处理。"
     )
     write_json(path, audits)
-    print(f"ICLR 2025: {len(pages):,} poster pages, including {oral:,} Oral and {spotlight:,} Spotlight")
+    print(f"ICLR 2025: {len(evidence['Poster']):,} poster pages, {len(boards):,} assigned poster boards, "
+          f"{len(evidence['Oral']):,} oral slots and {len(evidence['Spotlight']):,} spotlights")
 
 
 if __name__ == "__main__":

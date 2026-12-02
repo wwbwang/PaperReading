@@ -1,5 +1,6 @@
 import unittest
 
+from scripts.sync_iclr_2025_posters import MAIN_TRACK, match_schedule
 from scripts.sync_ml_resources import match_resources
 
 
@@ -46,3 +47,17 @@ class OfficialMLResourcesTests(unittest.TestCase):
         self.assertEqual(sources[paper["id"]]["original_url"], paper["paper_url"])
         record["status"] = "Retracted Acceptance"
         self.assertEqual(match_resources("icml", 2025, [paper], [event], {paper["id"]: record}), {})
+
+    def test_iclr_2025_attaches_oral_and_poster_evidence_for_the_same_forum(self):
+        poster = dict(self.poster, sourceurl=MAIN_TRACK, virtualsite_url="/virtual/2025/poster/123",
+                      session="Poster Session 4", starttime="09:00", endtime="11:30", poster_position="#123")
+        oral = dict(self.oral, name="Earlier title in the oral schedule", sourceurl=MAIN_TRACK,
+                    virtualsite_url="/virtual/2025/oral/456", starttime="10:00", endtime="10:12")
+        withdrawn = "abcdef0124"
+        events = [poster, oral, dict(poster, id=789, paper_url=f"https://openreview.net/forum?id={withdrawn}",
+                                     virtualsite_url="/virtual/2025/poster/789")]
+        papers = [self.paper, dict(self.paper, id=withdrawn, status="Withdraw")]
+        evidence, assigned = match_schedule(papers, {"count": 3, "results": events, "next": None})
+        self.assertEqual(assigned, {self.paper["id"]})
+        self.assertEqual(evidence["Poster"], {self.paper["id"]: "https://iclr.cc/virtual/2025/poster/123"})
+        self.assertEqual(evidence["Oral"], {self.paper["id"]: "https://iclr.cc/virtual/2025/oral/456"})
