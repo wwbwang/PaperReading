@@ -9,6 +9,8 @@ function ReviewNotes({ notes, snapshotRating }) {
       && <p className="iclr-muted">公开审稿原文评分 {note.rating} · 快照评分 {snapshotRating}</p>}
     {note.sections.map(section => <section key={section.field}><h4>{section.label}</h4><AbstractText text={section.text} className="iclr-review-rich-text" fallback="" reflow={false} /></section>)}
     <a href={note.url} target="_blank" rel="noopener noreferrer">查看评价原始页面 ↗</a>
+    {note.archive_url && <> · <a href={note.archive_url} target="_blank" rel="noopener noreferrer">公开归档 ↗</a>
+      {note.archive_retrieved_at && ` · ${note.archive_retrieved_at.slice(0, 10)}`}</>}
     {note.license === "CC-BY-4.0" && <> · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">CC BY 4.0</a></>}
   </div>);
 }
