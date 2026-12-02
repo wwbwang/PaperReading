@@ -560,6 +560,10 @@ PDF 开头不足以解析前两页时，可加 `--complete` 抓取并验证大�
 
 IEEE 出版登记的标题有时用 HTML 标签和换行标记缩写、上标和下标。同步时保留符号并复原单词，旧标题和普通数字写法可继续搜索。12 月 2 日用各届清单中已核验的 Crossref 原始响应修正 12 个年份页面的 113 个标题。StarVid 里的 SynTactic 拼法按出版页核对后单独记录。[H₂OT 出版登记](https://api.crossref.org/works/10.1109/tpami.2025.3608284) · [StarVid 出版页](https://doi.org/10.1109/tmm.2026.3668668)
 
+12 月 2 日通过 PubMed 的公开 E-utilities 按出版 DOI 和题名补入 TPAMI 2026 的 7 篇正式摘要及 TIP 2026 的 1 篇。TIP 的另一篇使用核对完整署名的固定 arXiv 作者稿，FuseAgent 使用本站已保存的 ICLR 2026 公开投稿版，详情注明期刊版增列一位作者。两篇均单独标明作者稿来源。TPAMI 和 TIP 2026 的研究条目现均可在站内阅读正式摘要或作者稿摘要，TCSVT 2026 仍有 8 篇缺可读摘要。可用 `python scripts/abstract_backfill.py --sources pubmed --editions tpami/2026 tip/2026 tcsvt/2026` 复查。[OmniIR 正式摘要](https://pubmed.ncbi.nlm.nih.gov/43117853/) · [TIP 作者稿](https://arxiv.org/abs/2506.19893v2) · [FuseAgent 公开投稿](https://openreview.net/forum?id=FUiOZXchu5)
+
+同批核对 5 个固定 arXiv 版本，LoRetta 另附作者代码。正式题名和署名沿用出版登记，作者版本和少量姓名拼写差异记录于 `library/paper-links/`。[LoRetta 作者稿](https://arxiv.org/abs/2608.04106v1) · [作者代码](https://github.com/yusiwei77-star/LoRetta)
+
 ## 首页与作者跟踪
 
 首页以紧凑卡片提供 24 个来源的入口，支持类型、年份及来源名称筛选；手机端自动改为单列。`/authors/` 支持按作者浏览，并按论文标题、年份、来源、身份核实状态和未读筛选。关注名单中的新作者默认关注，浏览器保留已读记录和已有作者的关注选择。
