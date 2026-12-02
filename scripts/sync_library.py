@@ -233,7 +233,7 @@ def repair_mirror_links(venue, year, papers):
             if roster:
                 verified_arxiv = ((not doi or verified_doi)
                                   and source.get("arxiv_title") in (updated.get("title", paper["title"]),
-                                                                     *paper.get("title_aliases", ()))
+                                                                     *updated.get("title_aliases", paper.get("title_aliases", ())))
                                   and roster == roster_signature(updated.get("authors", paper.get("authors"))))
             if verified_arxiv:
                 updated["arxiv_url"] = arxiv

@@ -757,7 +757,7 @@ def portal():
     publish_asset(WEB / "src/content/shared/reading-group-menu.mjs", author_assets / "reading-group-menu.mjs")
     write_json(WEB / "dist/catalog.json", {"title": "PaperReading", "datasets": entries})
     refresh_daily_feed(ROOT / "library", WEB / "dist", datetime.now(timezone.utc).date())
-    build_tracking(WEB / "dist", datasets)
+    build_tracking(WEB / "dist", datasets, paper_aliases=aliases)
     # Each edition compresses its own build and data. The portal owns only these entries.
     for path in (WEB / "dist").iterdir():
         if path.is_file() or path.name in {"authors", "reading-list", "daily-papers", "author-assets"}:

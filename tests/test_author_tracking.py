@@ -124,6 +124,11 @@ class AuthorTrackingTests(unittest.TestCase):
             corrected = build_tracking(dist, [(meta, rows)], directory)["authors"][0]
             self.assertEqual((corrected["verifiedCount"], corrected["candidateCount"]), (1, 0))
             self.assertEqual(corrected["papers"][0]["id"], "public")
+            moved = build_tracking(dist, [(dict(meta, year=2026), [rows[0]])], directory,
+                                   paper_aliases={"cvpr/2025/public": "cvpr/2026/public"})
+            paper, = moved["authors"][0]["papers"]
+            self.assertEqual(paper["key"], "cvpr/2026/public")
+            self.assertEqual(paper["first_seen"], first_seen["cvpr/2025/public"])
 
 
 if __name__ == "__main__":

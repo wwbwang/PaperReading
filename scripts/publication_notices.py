@@ -21,6 +21,8 @@ def publication_notice_status(venue, title):
     title = title.strip().casefold()
     if venue == "tcsvt":
         return "Correction Notice" if title.startswith("corrections to ") else ""
+    if venue == "tpami":
+        return "Editorial" if title.startswith("editorial:") else ""
     if venue != "pr":
         return ""
     return next((status for prefix, status in PR_NOTICE_STATUSES.items() if title.startswith(prefix)), "")

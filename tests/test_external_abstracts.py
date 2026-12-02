@@ -195,6 +195,13 @@ class ExternalAbstractTests(unittest.TestCase):
         self.assertEqual(correction, {**self.paper, "title": 'Corrections to "A Paper"', "status": "Correction Notice"})
         self.assertEqual(research["status"], "Published")
 
+    def test_tpami_editorials_are_distinguished_from_research_articles(self):
+        editorial = {**self.paper, "title": "Editorial: Introduction to the Special Section on 3-D Vision"}
+        research = {**self.paper, "title": "An Editorial Style Detection Method"}
+        self.assertEqual(apply_publication_notices("tpami", [editorial, research]), 1)
+        self.assertEqual(editorial["status"], "Editorial")
+        self.assertEqual(research["status"], "Published")
+
     def test_verified_journal_notices_require_matching_year_id_title_and_doi(self):
         note = {**self.entry, "venue": "ijcv", "title": self.paper["title"], "publication_type": "Guest Editorial"}
         (self.root / "ijcv-publisher-notices.jsonl").write_text(json.dumps(note) + "\n")

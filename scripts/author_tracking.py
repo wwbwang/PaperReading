@@ -141,13 +141,14 @@ def safe_url(value):
     return value if isinstance(value, str) and urlsplit(value).scheme in {"http", "https"} else ""
 
 
-def build_tracking(dist, datasets, directory=None):
+def build_tracking(dist, datasets, directory=None, *, paper_aliases=None):
     directory = directory or ROOT / "library/authors"
     profiles = json.loads((directory / "watchlist.json").read_text())["authors"]
     output = directory / "index.json"
     previous = json.loads(output.read_text()) if output.exists() else {"authors": []}
     old = {a["id"]: a for a in previous["authors"]}
     updated = datetime.now(timezone.utc).isoformat()
+    paper_aliases = paper_aliases or {}
     result, evidence, exclusions, first_seen, owners = {}, {}, {}, {}, {}
     coverage = []
     for profile in profiles:
@@ -159,7 +160,11 @@ def build_tracking(dist, datasets, directory=None):
         evidence[profile_id] = {title_key(p["title"]): p for p in bibliography["publications"]}
         exclusions[profile_id] = {entry["key"]: title_key(entry["title"])
                                   for entry in bibliography.get("excluded_records", [])}
-        first_seen[profile_id] = {p["key"]: p["first_seen"] for p in old.get(profile_id, {}).get("papers", [])}
+        seen = {p["key"]: p["first_seen"] for p in old.get(profile_id, {}).get("papers", [])}
+        for source, date in tuple(seen.items()):
+            if destination := paper_aliases.get(source):
+                seen[destination] = min(date, seen.get(destination, date))
+        first_seen[profile_id] = seen
         result[profile_id] = {**profile, "evidence_retrieved_at": bibliography["retrieved_at"],
                               "verifiedCount": 0, "candidateCount": 0, "papers": [], "coverage": coverage}
         for name in map(keyword_search_text, profile["aliases"]):

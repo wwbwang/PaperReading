@@ -746,6 +746,20 @@ class LibraryTests(unittest.TestCase):
         for featured in audit["icml/2025"]["groupIds"].values():
             self.assertTrue(ids.isdisjoint(featured))
 
+    def test_verified_journal_title_alias_restores_author_version_on_first_refresh(self):
+        doi = "10.1109/tpami.2025.3600465"
+        paper = dict(base("tpami", 2026, "paper", "Toward Dynamic Reconstruction", f"https://doi.org/{doi}"),
+                     doi=doi, authors=["First Author", "Second Author"])
+        alias = "Towards Dynamic Reconstruction"
+        arxiv_url = "https://arxiv.org/abs/2501.00123v1"
+        link = {"doi": doi, "published_title": alias, "arxiv_title": alias, "arxiv_url": arxiv_url,
+                "arxiv_author_roster_hash": sync.roster_signature(paper["authors"])}
+        with patch.object(sync, "verified_links", return_value={"paper": link}):
+            self.assertEqual(sync.repair_mirror_links("tpami", 2026, [paper]), 1)
+            self.assertEqual(sync.repair_mirror_links("tpami", 2026, [paper]), 0)
+        self.assertEqual(paper["title_aliases"], [alias])
+        self.assertEqual(paper["arxiv_url"], arxiv_url)
+
     def test_proceedings_only_never_imply_a_submission_total_or_acceptance_rate(self):
         self.assertEqual(decision_counts([{"status": "Published"}, {"status": "Accepted"}]),
                          {"acceptedPaperCount": 2, "pendingDecisionCount": 0, "totalPaperCount": None})
