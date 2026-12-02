@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T19:15:09.882170+00:00",
+  "generated_at": "2026-12-02T19:46:56.090054+00:00",
   "venues": 24,
   "datasets": [
     {
@@ -4917,7 +4917,7 @@
       "status": "available",
       "message": "已缓存公开记录；字段覆盖见下方统计。",
       "coverage_note": "仅收录 Technical Papers；不含独立 Posters、受邀 TOG 论文展示或 SIGGRAPH Asia。日程 Description 可能为短简介；未核实 Journal / Conference 两轨的完整覆盖，未取得公开审稿评分。",
-      "sha256": "b2297e471732a9d48d1f14871d203541ba6374c9c371bea9e1552608289fbe62",
+      "sha256": "2b25f487d0247c036ed60962bfeeba8d3d2689d9d18365fb7636c079841b5088",
       "paper_count": 306,
       "abstract_count": 306,
       "author_count": 306,
@@ -4930,7 +4930,7 @@
       "preprint_abstract_count": 0,
       "external_abstract_count": 0,
       "manifest_path": "library/siggraph/2025/manifest.json",
-      "manifest_sha256": "13b33cce7556a02323a52840396ba98bb2f9e8c0779fd60120b562d3d2336183",
+      "manifest_sha256": "759840d7e1b0f99b8fed4e1b36ef837f7081fac5c065b5113ea15aec43764c87",
       "raw_response_count": 1
     },
     {

@@ -354,6 +354,8 @@ SIGGRAPH 2026 新增 96 篇论文的 arXiv 作者稿入口，包括 68 篇 Confe
 
 SIGGRAPH 2025 的 306 篇记录已与 ACM 正式出版记录逐篇关联，包含 Conference Papers 174 篇和 TOG 44(4) 132 篇。逐篇链接与公开署名记录在 `library/paper-links/siggraph-*.json`，PDF 链接使用 ACM 在 Crossref 登记的正式出版版本，arXiv 链接经过出版 DOI 或题名与署名核对。两届 Best Paper 和 Honorable Mention 按官方获奖名单标注，来源响应保存在本地 `library/raw/siggraph-publications/`。[SIGGRAPH 2025 获奖名单](https://blog.siggraph.org/2025/06/siggraph-2025-technical-papers-awards-best-papers-honorable-mentions-and-test-of-time.html/) · [SIGGRAPH 2026 获奖名单](https://blog.siggraph.org/2026/05/siggraph-2026-technical-papers-awards-best-papers-honorable-mentions-and-test-of-time.html/)
 
+两届共 633 个口头报告标签已按报告编号、场次和题名核对至逐篇官方日程。2025 年改用主办方公开档案，2026 年的 18 篇延期报告直达 SIGGRAPH Asia 场次。29 个获奖标签可定位至官方公告的对应条目。Hybrid Tours 的完整题名按 ACM 的 DOI 登记修正，原题名仍可搜索。[2025 官方日程档案](https://s2025schedule.siggraph.org/search-program/) · [2026 官方日程](https://s2026.conference-schedule.org/search-program/) · [ACM 出版记录](https://doi.org/10.1145/3731423)
+
 ```bash
 # 首次采集或继续未完成的来源；已有原始响应会经校验后复用。
 python scripts/sync_library.py
