@@ -34611,7 +34611,7 @@
       "https://m1nhengchen.github.io/",
       "https://www.youtube.com/watch?v=AiPd9G0ItiA"
     ],
-    "note": "官方日程的海报记录按论文去重后为 831 篇。口头报告与海报标签可以重叠。CVF 颁奖录像确认应用、算法赛道各有 1 篇最佳论文和 1 篇最佳学生论文，逐篇题名和署名均与正式论文集一致。会上公布共有 13 篇奖项候选，目前已按作者或机构公告逐篇核实其中 4 篇。",
+    "note": "官方日程的海报记录按论文去重后为 831 篇。口头报告与海报标签可以重叠。CVF 颁奖录像确认应用、算法赛道各有 1 篇最佳论文和 1 篇最佳学生论文，逐篇题名和署名均与正式论文集一致。会上公布共有 13 篇奖项候选，本站按作者或机构公告与 CVF 正式论文逐篇核实并标注 10 篇候选，单列已核实的获奖标签。",
     "groupEvidence": {
       "Best Paper (Applications)": {
         "1eafbcff4e967df31e97adc1": "https://www.youtube.com/watch?v=AiPd9G0ItiA&t=1160s"
@@ -34624,10 +34624,16 @@
         "ff85eb6b857c32f6ea76e365": "https://www.youtube.com/watch?v=AiPd9G0ItiA&t=1140s"
       },
       "Award Candidate": {
-        "843c00a0f585702dccb398c9": "https://bmic.bgu.ac.il/deep-image-decomposition-for-medical-imaging-anonymization-and-curation-accepted-to-wacv-2026/",
+        "0e46f496143d398732f6809e": "https://chensun.me/",
+        "2a3a1ae37a8343b3294c5dd9": "https://shengfenghe.github.io/publications",
         "53b4093350d872d3c2d21a61": "https://www.monash.edu/it/hcc/inclusive-technologies/publications",
+        "54e88afb9643d5a664ab8a8d": "https://arking1995.github.io/",
+        "567ff670ae663373c3311e3c": "https://github.com/cv-stuttgart/Muun-RAFT",
+        "72e324f0171d267b1ae9aaee": "https://m1nhengchen.github.io/",
+        "843c00a0f585702dccb398c9": "https://bmic.bgu.ac.il/deep-image-decomposition-for-medical-imaging-anonymization-and-curation-accepted-to-wacv-2026/",
+        "c7e8f13a43f6169fb22043d3": "https://atakan-topaloglu.github.io/",
         "e6344f4dd76ffb2c2a3e76a9": "https://www.linkedin.com/posts/avijit-dasgupta-517717104_great-to-know-that-our-paper-on-driver-intention-activity-7463948534044786688-c668",
-        "72e324f0171d267b1ae9aaee": "https://m1nhengchen.github.io/"
+        "f42bbeb88b945dd3deefd825": "https://gcl-inha.github.io/publications/"
       },
       "Poster": {
         "00170a1118a27bbe926b99f8": "https://wacv.thecvf.com/virtual/2026/poster/522",
