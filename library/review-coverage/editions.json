@@ -2,10 +2,10 @@
   "checked_at": "2026-12-02",
   "measure": "按届次及论文 ID 计数。会议审稿覆盖数使用可追溯的公开评审段落。受邀期刊展示、MLRC 复现展示与仅日程收录的演示另计。",
   "totals": {
-    "papers": 156075,
+    "papers": 156078,
     "with_text": 96232,
     "checked_empty": 2481,
-    "without_verified_result": 56935,
+    "without_verified_result": 56938,
     "review_notes": 338371,
     "journal_presentations": 409,
     "demo_presentations": 2,
@@ -13,10 +13,10 @@
   },
   "by_policy": {
     "confidential_process": {
-      "papers": 13298,
+      "papers": 13301,
       "with_text": 0,
       "checked_empty": 0,
-      "without_verified_result": 13298,
+      "without_verified_result": 13301,
       "review_notes": 0
     },
     "no_snapshot": {
@@ -995,13 +995,13 @@
         "label": "官方规定审稿流程保密。尚未核实决定后由会议或出版方统一公开评审。",
         "url": "https://www.elsevier.com/about/policies-and-standards/publishing-ethics"
       },
-      "papers": 2596,
+      "papers": 2595,
       "with_text": 0,
       "checked_empty": 0,
-      "without_verified_result": 2596,
+      "without_verified_result": 2595,
       "review_notes": 0,
       "publisher_metadata": {
-        "examined_local_dois": 2596,
+        "examined_local_dois": 2595,
         "article_review_links": {}
       }
     },
@@ -1014,13 +1014,13 @@
         "label": "官方规定审稿流程保密。尚未核实决定后由会议或出版方统一公开评审。",
         "url": "https://www.elsevier.com/about/policies-and-standards/publishing-ethics"
       },
-      "papers": 688,
+      "papers": 692,
       "with_text": 0,
       "checked_empty": 0,
-      "without_verified_result": 688,
+      "without_verified_result": 692,
       "review_notes": 0,
       "publisher_metadata": {
-        "examined_local_dois": 688,
+        "examined_local_dois": 692,
         "article_review_links": {}
       }
     },
