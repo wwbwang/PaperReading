@@ -120,10 +120,11 @@ def normalize_mathml_title(paper):
 
 
 class Cache:
-    def __init__(self, directory, refresh=False, *, keep_versions=False):
+    def __init__(self, directory, refresh=False, *, keep_versions=False, opener=None):
         self.directory = directory
         self.refresh = refresh
         self.keep_versions = keep_versions
+        self.opener = opener
         directory.mkdir(parents=True, exist_ok=True)
         self.sources = []
         self.attempted_sources = []
@@ -139,8 +140,8 @@ class Cache:
             if hashlib.sha256(content).hexdigest() != record["sha256"]:
                 raise ValueError("Raw cache checksum mismatch")
         else:
-            opener = build_opener(ProxyHandler({}))
-            using_proxy = False
+            opener = self.opener or build_opener(ProxyHandler({}))
+            using_proxy = self.opener is not None
             for attempt in range(3):
                 try:
                     if url.startswith("https://api.crossref.org/"):

@@ -13,7 +13,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from scripts.sync_library import Cache, DATA, base, clean, write_json, write_papers
 from scripts.openreview_tracks import NEURIPS_TRACKS
 from scripts.paper_keywords import public_author_names
-from scripts.paper_links import openreview_id, valid_forum, verified_links
+from scripts.paper_links import openreview_id, program_resource_url, valid_forum, verified_links
 
 PROGRAM_URL = "https://neurips.cc/static/virtual/data/neurips-{}-orals-posters.json"
 
@@ -225,16 +225,9 @@ def record_program_resources(year, papers, events, tracks, directory):
         titles = (paper["title"], *paper.get("title_aliases", ()))
         if path != f"/virtual/{year}/poster/{event['id']}" or title_key(event["name"]) not in map(title_key, titles):
             continue
-        url = (event.get("url") or "").strip()
-        if not url.startswith("https://") or re.search(r"[\s\\\x00-\x1f\x7f]", url):
+        if not (url := program_resource_url(event.get("url"))):
             continue
-        try:
-            parsed = urlsplit(url)
-            if not parsed.hostname or parsed.username is not None:
-                continue
-        except ValueError:
-            continue
-        if parsed.hostname in {"arxiv.org", "doi.org", "openreview.net", "neurips.cc", "proceedings.neurips.cc"}:
+        if urlsplit(url).hostname in {"arxiv.org", "doi.org", "openreview.net", "neurips.cc", "proceedings.neurips.cc"}:
             continue
         existing = [paper.get(field) for field in ("paper_url", "pdf_url", "program_url", "arxiv_url")]
         if url in existing or url == links.get(forum, {}).get("arxiv_url"):

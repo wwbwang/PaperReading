@@ -18,6 +18,19 @@ def openreview_id(url):
     return parse_qs(parsed.query).get("id", [""])[0]
 
 
+def program_resource_url(value):
+    if not isinstance(value, str):
+        return ""
+    url = value.strip()
+    if not url.startswith("https://") or re.search(r"[\s\\\x00-\x1f\x7f]", url):
+        return ""
+    try:
+        parsed = urlsplit(url)
+        return url if parsed.hostname and parsed.username is None else ""
+    except ValueError:
+        return ""
+
+
 def verified_links(venue, year, directory=LINKS):
     path = directory / f"{venue}-{year}.json"
     return json.loads(path.read_text()) if path.is_file() else {}
