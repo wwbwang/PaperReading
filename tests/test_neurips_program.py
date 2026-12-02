@@ -7,12 +7,35 @@ from unittest.mock import Mock, patch
 from scripts.build_library import apply_presentations
 from scripts.sync_neurips_program import (
     creative_publications, journal_paper_links, presenting_journal, reconcile_titles,
-    record_research_pdf_links, supplement, sync_presentation_ids,
+    record_program_resources, record_research_pdf_links, supplement, sync_presentation_ids,
 )
 from scripts.sync_library import apply_program_titles, merge_program_papers, repair_mirror_links
 
 
 class NeurIPSProgramTests(unittest.TestCase):
+    def test_resources_require_unambiguous_official_forum_and_preserve_curated_links(self):
+        forum = "abcDef1234"
+        url = f"https://openreview.net/forum?id={forum}"
+        paper = {"id": forum, "title": "Current title", "title_aliases": ["Submitted title"], "paper_url": url}
+        event = {"id": 10, "visible": True, "eventtype": "Poster", "name": "Submitted title",
+                 "sourceurl": "main", "virtualsite_url": "/virtual/2026/poster/10",
+                 "paper_url": url, "url": "https://github.com/author/project"}
+        with tempfile.TemporaryDirectory() as folder:
+            directory = Path(folder)
+            for events in [[dict(event, name="Different title")], [dict(event, sourceurl="workshop")],
+                           [dict(event, url="https://user@example.org")],
+                           [event, dict(event, url="https://example.org/different-project")]]:
+                self.assertEqual(record_program_resources(2026, [paper], events, {"main"}, directory), 0)
+            self.assertEqual(record_program_resources(2026, [paper], [event], {"main"}, directory), 1)
+            path = directory / "neurips-2026.json"
+            payload = json.loads(path.read_text())
+            self.assertEqual(payload[forum]["related_source"]["url"], event["url"])
+            self.assertEqual(payload[forum]["related_source"]["evidence_url"],
+                             "https://neurips.cc/virtual/2026/poster/10")
+            self.assertEqual(record_program_resources(2026, [paper], [dict(event, url="https://example.org/new")],
+                                                      {"main"}, directory), 0)
+            self.assertEqual(json.loads(path.read_text()), payload)
+
     def test_program_links_identify_specific_journal_articles(self):
         jmlr = "https://jmlr.org/papers/v27/25-0639.html"
         self.assertEqual(journal_paper_links("JMLR", jmlr), {"paper_url": jmlr})
@@ -75,12 +98,19 @@ class NeurIPSProgramTests(unittest.TestCase):
                 "a09876bcde": "https://neurips.cc/virtual/2026/poster/100",
                 "01234abcde": "https://neurips.cc/virtual/2026/poster/101",
             }
+            refreshed["mainOralPages"] = {"a09876bcde": "https://neurips.cc/virtual/2026/oral/100"}
             path.write_text(json.dumps({"neurips/2026": refreshed}))
             sync_presentation_ids([event, dict(spotlight, poster_position=None)],
                                   {"main": "Main Conference Track"}, path, creative_posters={"creative01"})
             refreshed = json.loads(path.read_text())["neurips/2026"]
             self.assertEqual(refreshed["groupIds"]["Poster"], ["a09876bcde", "abcdefghij", "creative01"])
+            self.assertEqual(refreshed["groupIds"]["Oral"], ["a09876bcde", "abcdefghij"])
+            self.assertEqual(refreshed["groupEvidence"]["Oral"], refreshed["mainOralPages"])
             self.assertIn("另有 1 篇主赛道海报已通过官方单篇页面核对", refreshed["scheduleNote"])
+            sync_presentation_ids([event, spotlight, poster], {"main": "Main Conference Track"}, path)
+            refreshed = json.loads(path.read_text())["neurips/2026"]
+            self.assertEqual(refreshed["groupIds"]["Oral"], ["abcdefghij"])
+            self.assertEqual(refreshed["groupEvidence"]["Oral"], {})
 
     def test_renamed_paper_requires_matching_forum_and_program(self):
         track = "https://openreview.net/group?id=NeurIPS.cc/2026/Conference"

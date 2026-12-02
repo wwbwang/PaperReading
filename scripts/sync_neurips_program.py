@@ -7,6 +7,7 @@ import re
 import sys
 import unicodedata
 from pathlib import Path
+from urllib.parse import urlsplit
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from scripts.sync_library import Cache, DATA, base, clean, write_json, write_papers
@@ -117,13 +118,19 @@ def sync_presentation_ids(events, tracks, path, *, creative_posters=()):
     if not all(names.values()) or forums["Oral"] & forums["Spotlight"]:
         raise ValueError("Incomplete or conflicting NeurIPS presentation labels")
     scheduled_posters = len(forums["Poster"])
-    detail_only = set(edition.get("mainPosterPages", {})).difference(*track_forums.values())
-    forums["Poster"].update(detail_only, creative_posters)
+    detail_only = {label: {forum: url for forum, url in edition.get(f"main{label}Pages", {}).items()
+                           if not any(forum in ids for ids in track_forums.values())}
+                   for label in ("Poster", "Oral")}
+    for label, pages in detail_only.items():
+        forums[label].update(pages)
+    forums["Poster"].update(creative_posters)
     fields = {"groups": names, "groupIds": forums}
     updated = {field: {**edition[field], **{label: sorted(values) for label, values in groups.items()}}
                for field, groups in fields.items()}
     updated["groupSources"] = {**edition.get("groupSources", {}), "Poster": PROGRAM_URL.format(2026)}
     updated["officialCounts"] = {**edition.get("officialCounts", {}), "Poster": len(forums["Poster"])}
+    if any(detail_only.values()) or "groupEvidence" in edition:
+        updated["groupEvidence"] = {**edition.get("groupEvidence", {}), **detail_only}
     main = track_forums["Main Conference Track"]
     datasets = track_forums["Evaluations and Datasets Track"]
     position = track_forums["Position Paper Track"]
@@ -136,7 +143,8 @@ def sync_presentation_ids(events, tracks, path, *, creative_posters=()):
         f"Evaluations and Datasets 日程共 {len(datasets):,} 篇，含 {counts(datasets)}。"
         f"Position 日程共 {len(position):,} 篇，含 {counts(position)}。"
         f"结构化日程列出 {scheduled_posters:,} 篇有海报场次和展位的研究论文。"
-        + (f"另有 {len(detail_only):,} 篇主赛道海报已通过官方单篇页面核对。" if detail_only else "")
+        + (f"另有 {len(detail_only['Poster']):,} 篇主赛道海报已通过官方单篇页面核对。" if detail_only["Poster"] else "")
+        + (f"另有 {len(detail_only['Oral']):,} 篇主赛道口头报告已通过官方单篇页面核对。" if detail_only["Oral"] else "")
     )
     if any(edition.get(field) != values for field, values in updated.items()):
         edition.update(updated)
@@ -197,6 +205,51 @@ def record_research_pdf_links(year, papers, events, tracks, source, directory):
     if updates:
         write_json(directory / f"neurips-{year}.json", {**verified, **updates})
     return len(updates)
+
+
+def record_program_resources(year, papers, events, tracks, directory):
+    """Keep resources linked by the official program to the same forum and title."""
+    links = verified_links("neurips", year, directory)
+    by_id = {paper["id"]: paper for paper in papers}
+    resources = {}
+    conflicts = set()
+    for event in events:
+        if (event.get("eventtype") != "Poster" or not event.get("visible")
+                or event.get("sourceurl") not in tracks):
+            continue
+        forum = openreview_id(event.get("paper_url"))
+        paper = by_id.get(forum)
+        if not paper or not valid_forum(forum) or links.get(forum, {}).get("related_source"):
+            continue
+        path = event.get("virtualsite_url")
+        titles = (paper["title"], *paper.get("title_aliases", ()))
+        if path != f"/virtual/{year}/poster/{event['id']}" or title_key(event["name"]) not in map(title_key, titles):
+            continue
+        url = (event.get("url") or "").strip()
+        if not url.startswith("https://") or re.search(r"[\s\\\x00-\x1f\x7f]", url):
+            continue
+        try:
+            parsed = urlsplit(url)
+            if not parsed.hostname or parsed.username is not None:
+                continue
+        except ValueError:
+            continue
+        if parsed.hostname in {"arxiv.org", "doi.org", "openreview.net", "neurips.cc", "proceedings.neurips.cc"}:
+            continue
+        existing = [paper.get(field) for field in ("paper_url", "pdf_url", "program_url", "arxiv_url")]
+        if url in existing or url == links.get(forum, {}).get("arxiv_url"):
+            continue
+        record = {"title": paper["title"], "original_url": paper["paper_url"], "url": url,
+                  "label": "官方日程列出的资源", "evidence_url": "https://neurips.cc" + path}
+        if resources.setdefault(forum, record) != record:
+            conflicts.add(forum)
+    for forum in conflicts:
+        del resources[forum]
+    if resources:
+        for forum, record in resources.items():
+            links.setdefault(forum, {})["related_source"] = record
+        write_json(directory / f"neurips-{year}.json", links)
+    return len(resources)
 
 
 def supplement(year, cache):
@@ -310,6 +363,10 @@ def supplement(year, cache):
         destination.parent.mkdir(parents=True, exist_ok=True)
         write_papers(destination, previous)
     record_research_pdf_links(year, local, events, tracks, source, DATA / "paper-links")
+    if year == 2026:
+        count = record_program_resources(year, [*previous, *local], events, tracks, DATA / "paper-links")
+        if count:
+            print(f"NeurIPS {year}: added {count:,} official program resources", flush=True)
 
 
 if __name__ == "__main__":
