@@ -9,6 +9,7 @@ from urllib.error import HTTPError, URLError
 
 from scripts import sync_library as sync
 from scripts import metadata_http
+from scripts.reconcile_journal_years import ALIAS_FILE, reconcile
 from scripts.paper_venues import VENUES, YEARS, not_held, valid_dataset
 from scripts.raw_sources import source_bytes
 from scripts.sync_library import (
@@ -19,6 +20,38 @@ from scripts.build_library import conference_count_display, decision_counts, sna
 
 
 class LibraryTests(unittest.TestCase):
+    def test_reconcile_journal_years_uses_newer_verified_deposit_and_preserves_reading_material(self):
+        with tempfile.TemporaryDirectory() as directory:
+            data = Path(directory) / "library"
+            url = "https://api.crossref.org/journals/0031-3203/works?cursor=%2A"
+            rows = {
+                year: [dict(DOI=f"10.1016/j.patcog.{i}", title=[f"Paper {i}"],
+                            published={"date-parts": [[year]]}, deposited={"timestamp": stamp},
+                            author=[{"given": "Example", "family": "Researcher"}])
+                       for i, stamp in enumerate(stamps, 1)]
+                for year, stamps in ((2026, [10, 10, 20]), (2027, [20, 20, 15]))
+            }
+            for year, articles in rows.items():
+                folder = data / "pr" / str(year)
+                (folder / "raw").mkdir(parents=True)
+                papers = [crossref_paper(article, "pr", year) for article in articles]
+                if year == 2026:
+                    papers[1]["abstract"] = "Abstract only available in the earlier snapshot."
+                raw = json.dumps({"message": {"items": articles}}).encode()
+                (folder / "raw" / hashlib.sha256(url.encode()).hexdigest()).write_bytes(raw)
+                sync.write_json(folder / "manifest.json", {
+                    "venue": "pr", "year": year, "status": "available", "paper_count": len(articles),
+                    "sha256": sync.write_papers(folder / "papers.jsonl", papers),
+                    "sources": [{"url": url, "sha256": hashlib.sha256(raw).hexdigest()}],
+                })
+            with patch.multiple(sync, ROOT=Path(directory), DATA=data), patch.object(sync, "build_report", return_value={}):
+                self.assertEqual(reconcile("pr", 2026, 2027), ["10.1016/j.patcog.1"])
+                self.assertEqual(reconcile("pr", 2026, 2027), [])
+            remaining = {p["doi"] for p in map(json.loads, (data / "pr/2026/papers.jsonl").read_text().splitlines())}
+            self.assertEqual(remaining, {"10.1016/j.patcog.2", "10.1016/j.patcog.3"})
+            alias = json.loads((data / ALIAS_FILE).read_text())
+            self.assertEqual((alias["year"], alias["canonical_year"], alias["id"]), (2026, 2027, alias["canonical_id"]))
+
     def test_publishing_catalog_reconciles_coverage_after_a_journal_changes_year(self):
         policies = (sync.DATA / "review-coverage/policy-sources.json").read_text()
         paper = {"id": "paper", "status": "Published"}
