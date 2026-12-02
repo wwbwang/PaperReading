@@ -450,6 +450,8 @@ WACV 2026 的四项主会论文奖已按 CVF 官方颁奖录像逐篇核实。�
 
 CVPR 2025 和 2026 的主会六场海报分别核对 2,871 篇和 4,068 篇，均可按 Poster 筛选。2026 年有 42 个日程题名与出版题名不同，按完整署名或官方海报页面的 CVF 论文链接核对。列表显示出版题名，搜索也匹配这 42 个日程题名。逐篇对应关系保存在 `library/cvpr/2026/program-titles.jsonl`。Findings 单独举办，海报计数采用主会日程口径。[CVPR 2025 官方日程](https://cvpr.thecvf.com/Conferences/2025/AcceptedPapers) · [CVPR 2026 官方日程](https://cvpr.thecvf.com/Conferences/2026/Schedule?type=Poster)
 
+CVPR 2026 主会手册概览写 578 篇 Highlight。逐篇复核六场海报，包括题名缩写和跨页续行，扣除六处图例后有 576 个论文标记，与站内 Highlight 筛选逐条一致。官网 Highlight 名单只列其中 575 篇。手册概览多出的两篇尚无可对应的逐篇记录。[手册概览](https://media.eventhosts.cc/Conferences/CVPR2026/CVPR_main_conf_2026_15.pdf#page=3) · [手册逐篇日程](https://media.eventhosts.cc/Conferences/CVPR2026/CVPR_main_conf_2026_15.pdf#page=20) · [官网 Highlight 名单](https://cvpr.thecvf.com/virtual/2026/events/Highlights2026)
+
 CVPR 2026 另收录 CVF Findings 独立论文集的 941 篇，均有官方摘要、作者、论文页和 PDF 链接，可按 Findings 状态筛选。主会录取统计采用组委会公布的 4,089／16,092。RVLF 在 CVF 目录中的论文页返回 404，本站已按官方页面的题名、完整署名和页码关联至可用版本，PDF 沿用目录中可用的链接。[Findings 官方目录](https://openaccess.thecvf.com/CVPR2026_findings?day=all) · [RVLF 正式论文页](https://openaccess.thecvf.com/content/CVPR2026F/html/Rao_FVLF_A_Reinforcing_Vision-Language_Framework_for_Gloss-Free_Sign_Language_Translation_CVPRF_2026_paper.html)
 
 WACV 2025 的五场海报与 929 篇 CVF 正式论文逐篇核对，包含现场和线上展示。海报标签按论文 ID 去重，口头报告可以同时标为 Oral 和 Poster。程序册第五场第 152 号的 CRAFT 副标题与署名冲突，以完整署名对应的 CVF 正式论文为准。[官方程序册](https://wacv2025.thecvf.com/wp-content/uploads/2025/02/WACV-2025-Program.pdf) · [第 152 号对应论文](https://openaccess.thecvf.com/content/WACV2025/html/Karunanayake_CRAFT_Class_Ranking_Aware_Fine-Tuning_for_Enhanced_Out-of-Distribution_Detection_WACV_2025_paper.html)
