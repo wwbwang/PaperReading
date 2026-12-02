@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T19:03:15.895610+00:00",
+  "generated_at": "2026-12-02T19:15:09.882170+00:00",
   "venues": 24,
   "datasets": [
     {
@@ -18,7 +18,7 @@
       "abstract_enriched_count": 0,
       "status": "available",
       "message": "已缓存公开记录；字段覆盖见下方统计。",
-      "sha256": "33e9fb8856ee90742b9c2d629ddbeb3b4389dd874feb5973a6d33694a6d427e5",
+      "sha256": "409d81354022001104edc94418e4b012cb7283c68049a3f2ac71ab57b0e3a658",
       "paper_count": 3495,
       "abstract_count": 3486,
       "author_count": 3495,
@@ -26,9 +26,9 @@
       "scored_count": 0,
       "program_supplement": "library/presentations/aaai-2025-papers.jsonl",
       "preprint_abstract_count": 1,
-      "external_abstract_count": 4,
+      "external_abstract_count": 7,
       "manifest_path": "library/aaai/2025/manifest.json",
-      "manifest_sha256": "fadc85bc6da5a638b796aa12e0ce7ac732c325c7b8a3afa862f30f2c44039474",
+      "manifest_sha256": "b0cee88741834ae18aac848aa2f47dd86d8f329018e7dd92db017bba432313e1",
       "raw_response_count": 4
     },
     {
