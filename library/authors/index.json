@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T12:24:16.921024+00:00",
+  "updated_at": "2026-12-02T12:49:12.119911+00:00",
   "years": [
     2025,
     2026,
@@ -978,15 +978,15 @@
           "venue": "tpami",
           "year": 2026,
           "status": "available",
-          "papers": 1256,
-          "publicAuthorPapers": 1256
+          "papers": 1356,
+          "publicAuthorPapers": 1356
         },
         {
           "venue": "tpami",
           "year": 2025,
           "status": "available",
-          "papers": 821,
-          "publicAuthorPapers": 821
+          "papers": 778,
+          "publicAuthorPapers": 778
         },
         {
           "venue": "siggraph",
@@ -1083,8 +1083,8 @@
           "venue": "ijcv",
           "year": 2026,
           "status": "available",
-          "papers": 500,
-          "publicAuthorPapers": 499
+          "papers": 514,
+          "publicAuthorPapers": 513
         },
         {
           "venue": "ijcv",
@@ -1104,8 +1104,8 @@
           "venue": "tip",
           "year": 2026,
           "status": "available",
-          "papers": 834,
-          "publicAuthorPapers": 834
+          "papers": 862,
+          "publicAuthorPapers": 862
         },
         {
           "venue": "tip",
@@ -1188,8 +1188,8 @@
           "venue": "tcsvt",
           "year": 2026,
           "status": "available",
-          "papers": 1624,
-          "publicAuthorPapers": 1624
+          "papers": 1675,
+          "publicAuthorPapers": 1675
         },
         {
           "venue": "tcsvt",
@@ -1293,8 +1293,8 @@
           "venue": "tci",
           "year": 2026,
           "status": "available",
-          "papers": 146,
-          "publicAuthorPapers": 146
+          "papers": 147,
+          "publicAuthorPapers": 147
         },
         {
           "venue": "tci",
@@ -1975,15 +1975,15 @@
           "venue": "tpami",
           "year": 2026,
           "status": "available",
-          "papers": 1256,
-          "publicAuthorPapers": 1256
+          "papers": 1356,
+          "publicAuthorPapers": 1356
         },
         {
           "venue": "tpami",
           "year": 2025,
           "status": "available",
-          "papers": 821,
-          "publicAuthorPapers": 821
+          "papers": 778,
+          "publicAuthorPapers": 778
         },
         {
           "venue": "siggraph",
@@ -2080,8 +2080,8 @@
           "venue": "ijcv",
           "year": 2026,
           "status": "available",
-          "papers": 500,
-          "publicAuthorPapers": 499
+          "papers": 514,
+          "publicAuthorPapers": 513
         },
         {
           "venue": "ijcv",
@@ -2101,8 +2101,8 @@
           "venue": "tip",
           "year": 2026,
           "status": "available",
-          "papers": 834,
-          "publicAuthorPapers": 834
+          "papers": 862,
+          "publicAuthorPapers": 862
         },
         {
           "venue": "tip",
@@ -2185,8 +2185,8 @@
           "venue": "tcsvt",
           "year": 2026,
           "status": "available",
-          "papers": 1624,
-          "publicAuthorPapers": 1624
+          "papers": 1675,
+          "publicAuthorPapers": 1675
         },
         {
           "venue": "tcsvt",
@@ -2290,8 +2290,8 @@
           "venue": "tci",
           "year": 2026,
           "status": "available",
-          "papers": 146,
-          "publicAuthorPapers": 146
+          "papers": 147,
+          "publicAuthorPapers": 147
         },
         {
           "venue": "tci",
@@ -3344,15 +3344,15 @@
           "venue": "tpami",
           "year": 2026,
           "status": "available",
-          "papers": 1256,
-          "publicAuthorPapers": 1256
+          "papers": 1356,
+          "publicAuthorPapers": 1356
         },
         {
           "venue": "tpami",
           "year": 2025,
           "status": "available",
-          "papers": 821,
-          "publicAuthorPapers": 821
+          "papers": 778,
+          "publicAuthorPapers": 778
         },
         {
           "venue": "siggraph",
@@ -3449,8 +3449,8 @@
           "venue": "ijcv",
           "year": 2026,
           "status": "available",
-          "papers": 500,
-          "publicAuthorPapers": 499
+          "papers": 514,
+          "publicAuthorPapers": 513
         },
         {
           "venue": "ijcv",
@@ -3470,8 +3470,8 @@
           "venue": "tip",
           "year": 2026,
           "status": "available",
-          "papers": 834,
-          "publicAuthorPapers": 834
+          "papers": 862,
+          "publicAuthorPapers": 862
         },
         {
           "venue": "tip",
@@ -3554,8 +3554,8 @@
           "venue": "tcsvt",
           "year": 2026,
           "status": "available",
-          "papers": 1624,
-          "publicAuthorPapers": 1624
+          "papers": 1675,
+          "publicAuthorPapers": 1675
         },
         {
           "venue": "tcsvt",
@@ -3659,8 +3659,8 @@
           "venue": "tci",
           "year": 2026,
           "status": "available",
-          "papers": 146,
-          "publicAuthorPapers": 146
+          "papers": 147,
+          "publicAuthorPapers": 147
         },
         {
           "venue": "tci",
@@ -4092,15 +4092,15 @@
           "venue": "tpami",
           "year": 2026,
           "status": "available",
-          "papers": 1256,
-          "publicAuthorPapers": 1256
+          "papers": 1356,
+          "publicAuthorPapers": 1356
         },
         {
           "venue": "tpami",
           "year": 2025,
           "status": "available",
-          "papers": 821,
-          "publicAuthorPapers": 821
+          "papers": 778,
+          "publicAuthorPapers": 778
         },
         {
           "venue": "siggraph",
@@ -4197,8 +4197,8 @@
           "venue": "ijcv",
           "year": 2026,
           "status": "available",
-          "papers": 500,
-          "publicAuthorPapers": 499
+          "papers": 514,
+          "publicAuthorPapers": 513
         },
         {
           "venue": "ijcv",
@@ -4218,8 +4218,8 @@
           "venue": "tip",
           "year": 2026,
           "status": "available",
-          "papers": 834,
-          "publicAuthorPapers": 834
+          "papers": 862,
+          "publicAuthorPapers": 862
         },
         {
           "venue": "tip",
@@ -4302,8 +4302,8 @@
           "venue": "tcsvt",
           "year": 2026,
           "status": "available",
-          "papers": 1624,
-          "publicAuthorPapers": 1624
+          "papers": 1675,
+          "publicAuthorPapers": 1675
         },
         {
           "venue": "tcsvt",
@@ -4407,8 +4407,8 @@
           "venue": "tci",
           "year": 2026,
           "status": "available",
-          "papers": 146,
-          "publicAuthorPapers": 146
+          "papers": 147,
+          "publicAuthorPapers": 147
         },
         {
           "venue": "tci",
@@ -5109,15 +5109,15 @@
           "venue": "tpami",
           "year": 2026,
           "status": "available",
-          "papers": 1256,
-          "publicAuthorPapers": 1256
+          "papers": 1356,
+          "publicAuthorPapers": 1356
         },
         {
           "venue": "tpami",
           "year": 2025,
           "status": "available",
-          "papers": 821,
-          "publicAuthorPapers": 821
+          "papers": 778,
+          "publicAuthorPapers": 778
         },
         {
           "venue": "siggraph",
@@ -5214,8 +5214,8 @@
           "venue": "ijcv",
           "year": 2026,
           "status": "available",
-          "papers": 500,
-          "publicAuthorPapers": 499
+          "papers": 514,
+          "publicAuthorPapers": 513
         },
         {
           "venue": "ijcv",
@@ -5235,8 +5235,8 @@
           "venue": "tip",
           "year": 2026,
           "status": "available",
-          "papers": 834,
-          "publicAuthorPapers": 834
+          "papers": 862,
+          "publicAuthorPapers": 862
         },
         {
           "venue": "tip",
@@ -5319,8 +5319,8 @@
           "venue": "tcsvt",
           "year": 2026,
           "status": "available",
-          "papers": 1624,
-          "publicAuthorPapers": 1624
+          "papers": 1675,
+          "publicAuthorPapers": 1675
         },
         {
           "venue": "tcsvt",
@@ -5424,8 +5424,8 @@
           "venue": "tci",
           "year": 2026,
           "status": "available",
-          "papers": 146,
-          "publicAuthorPapers": 146
+          "papers": 147,
+          "publicAuthorPapers": 147
         },
         {
           "venue": "tci",
@@ -5780,15 +5780,15 @@
           "venue": "tpami",
           "year": 2026,
           "status": "available",
-          "papers": 1256,
-          "publicAuthorPapers": 1256
+          "papers": 1356,
+          "publicAuthorPapers": 1356
         },
         {
           "venue": "tpami",
           "year": 2025,
           "status": "available",
-          "papers": 821,
-          "publicAuthorPapers": 821
+          "papers": 778,
+          "publicAuthorPapers": 778
         },
         {
           "venue": "siggraph",
@@ -5885,8 +5885,8 @@
           "venue": "ijcv",
           "year": 2026,
           "status": "available",
-          "papers": 500,
-          "publicAuthorPapers": 499
+          "papers": 514,
+          "publicAuthorPapers": 513
         },
         {
           "venue": "ijcv",
@@ -5906,8 +5906,8 @@
           "venue": "tip",
           "year": 2026,
           "status": "available",
-          "papers": 834,
-          "publicAuthorPapers": 834
+          "papers": 862,
+          "publicAuthorPapers": 862
         },
         {
           "venue": "tip",
@@ -5990,8 +5990,8 @@
           "venue": "tcsvt",
           "year": 2026,
           "status": "available",
-          "papers": 1624,
-          "publicAuthorPapers": 1624
+          "papers": 1675,
+          "publicAuthorPapers": 1675
         },
         {
           "venue": "tcsvt",
@@ -6095,8 +6095,8 @@
           "venue": "tci",
           "year": 2026,
           "status": "available",
-          "papers": 146,
-          "publicAuthorPapers": 146
+          "papers": 147,
+          "publicAuthorPapers": 147
         },
         {
           "venue": "tci",
@@ -6500,15 +6500,15 @@
           "venue": "tpami",
           "year": 2026,
           "status": "available",
-          "papers": 1256,
-          "publicAuthorPapers": 1256
+          "papers": 1356,
+          "publicAuthorPapers": 1356
         },
         {
           "venue": "tpami",
           "year": 2025,
           "status": "available",
-          "papers": 821,
-          "publicAuthorPapers": 821
+          "papers": 778,
+          "publicAuthorPapers": 778
         },
         {
           "venue": "siggraph",
@@ -6605,8 +6605,8 @@
           "venue": "ijcv",
           "year": 2026,
           "status": "available",
-          "papers": 500,
-          "publicAuthorPapers": 499
+          "papers": 514,
+          "publicAuthorPapers": 513
         },
         {
           "venue": "ijcv",
@@ -6626,8 +6626,8 @@
           "venue": "tip",
           "year": 2026,
           "status": "available",
-          "papers": 834,
-          "publicAuthorPapers": 834
+          "papers": 862,
+          "publicAuthorPapers": 862
         },
         {
           "venue": "tip",
@@ -6710,8 +6710,8 @@
           "venue": "tcsvt",
           "year": 2026,
           "status": "available",
-          "papers": 1624,
-          "publicAuthorPapers": 1624
+          "papers": 1675,
+          "publicAuthorPapers": 1675
         },
         {
           "venue": "tcsvt",
@@ -6815,8 +6815,8 @@
           "venue": "tci",
           "year": 2026,
           "status": "available",
-          "papers": 146,
-          "publicAuthorPapers": 146
+          "papers": 147,
+          "publicAuthorPapers": 147
         },
         {
           "venue": "tci",
@@ -7275,15 +7275,15 @@
           "venue": "tpami",
           "year": 2026,
           "status": "available",
-          "papers": 1256,
-          "publicAuthorPapers": 1256
+          "papers": 1356,
+          "publicAuthorPapers": 1356
         },
         {
           "venue": "tpami",
           "year": 2025,
           "status": "available",
-          "papers": 821,
-          "publicAuthorPapers": 821
+          "papers": 778,
+          "publicAuthorPapers": 778
         },
         {
           "venue": "siggraph",
@@ -7380,8 +7380,8 @@
           "venue": "ijcv",
           "year": 2026,
           "status": "available",
-          "papers": 500,
-          "publicAuthorPapers": 499
+          "papers": 514,
+          "publicAuthorPapers": 513
         },
         {
           "venue": "ijcv",
@@ -7401,8 +7401,8 @@
           "venue": "tip",
           "year": 2026,
           "status": "available",
-          "papers": 834,
-          "publicAuthorPapers": 834
+          "papers": 862,
+          "publicAuthorPapers": 862
         },
         {
           "venue": "tip",
@@ -7485,8 +7485,8 @@
           "venue": "tcsvt",
           "year": 2026,
           "status": "available",
-          "papers": 1624,
-          "publicAuthorPapers": 1624
+          "papers": 1675,
+          "publicAuthorPapers": 1675
         },
         {
           "venue": "tcsvt",
@@ -7590,8 +7590,8 @@
           "venue": "tci",
           "year": 2026,
           "status": "available",
-          "papers": 146,
-          "publicAuthorPapers": 146
+          "papers": 147,
+          "publicAuthorPapers": 147
         },
         {
           "venue": "tci",
@@ -7709,7 +7709,7 @@
       "publication_sources": {},
       "evidence_retrieved_at": "2026-12-01T11:57:54.272462+00:00",
       "verifiedCount": 45,
-      "candidateCount": 12,
+      "candidateCount": 13,
       "papers": [
         {
           "key": "cvpr/2026/5a33f8fe4d6f73302a2dfcf7",
@@ -8592,6 +8592,32 @@
           "first_seen": "2026-11-18T03:05:07.745498+00:00"
         },
         {
+          "key": "ijcv/2026/209f13ff29f2e17699380888",
+          "id": "209f13ff29f2e17699380888",
+          "title": "Any2Caption: Interpreting Any Condition to Dense Caption for Enhancing Controllable Video Generation",
+          "venue": "ijcv",
+          "venueLabel": "IJCV",
+          "year": 2026,
+          "status": "Published",
+          "authors": [
+            "Shengqiong Wu",
+            "Weicai Ye",
+            "Jiahao Wang",
+            "Quande Liu",
+            "Xintao Wang",
+            "Shuicheng Yan",
+            "Hao Fei",
+            "Tat-seng Chua"
+          ],
+          "identity": "candidate",
+          "evidence_url": "",
+          "paper_url": "https://doi.org/10.1007/s11263-026-03121-6",
+          "pdf_url": "https://link.springer.com/content/pdf/10.1007/s11263-026-03121-6.pdf",
+          "rating_mean": null,
+          "rating_count": 0,
+          "first_seen": "2026-12-02T12:49:12.119911+00:00"
+        },
+        {
           "key": "neurips/2026/lGpA57MjjA",
           "id": "lGpA57MjjA",
           "title": "AnchorWorld: Embodied Egocentric World Simulation with View-based Evolution Customization",
@@ -9381,15 +9407,15 @@
           "venue": "tpami",
           "year": 2026,
           "status": "available",
-          "papers": 1256,
-          "publicAuthorPapers": 1256
+          "papers": 1356,
+          "publicAuthorPapers": 1356
         },
         {
           "venue": "tpami",
           "year": 2025,
           "status": "available",
-          "papers": 821,
-          "publicAuthorPapers": 821
+          "papers": 778,
+          "publicAuthorPapers": 778
         },
         {
           "venue": "siggraph",
@@ -9486,8 +9512,8 @@
           "venue": "ijcv",
           "year": 2026,
           "status": "available",
-          "papers": 500,
-          "publicAuthorPapers": 499
+          "papers": 514,
+          "publicAuthorPapers": 513
         },
         {
           "venue": "ijcv",
@@ -9507,8 +9533,8 @@
           "venue": "tip",
           "year": 2026,
           "status": "available",
-          "papers": 834,
-          "publicAuthorPapers": 834
+          "papers": 862,
+          "publicAuthorPapers": 862
         },
         {
           "venue": "tip",
@@ -9591,8 +9617,8 @@
           "venue": "tcsvt",
           "year": 2026,
           "status": "available",
-          "papers": 1624,
-          "publicAuthorPapers": 1624
+          "papers": 1675,
+          "publicAuthorPapers": 1675
         },
         {
           "venue": "tcsvt",
@@ -9696,8 +9722,8 @@
           "venue": "tci",
           "year": 2026,
           "status": "available",
-          "papers": 146,
-          "publicAuthorPapers": 146
+          "papers": 147,
+          "publicAuthorPapers": 147
         },
         {
           "venue": "tci",
@@ -10237,15 +10263,15 @@
           "venue": "tpami",
           "year": 2026,
           "status": "available",
-          "papers": 1256,
-          "publicAuthorPapers": 1256
+          "papers": 1356,
+          "publicAuthorPapers": 1356
         },
         {
           "venue": "tpami",
           "year": 2025,
           "status": "available",
-          "papers": 821,
-          "publicAuthorPapers": 821
+          "papers": 778,
+          "publicAuthorPapers": 778
         },
         {
           "venue": "siggraph",
@@ -10342,8 +10368,8 @@
           "venue": "ijcv",
           "year": 2026,
           "status": "available",
-          "papers": 500,
-          "publicAuthorPapers": 499
+          "papers": 514,
+          "publicAuthorPapers": 513
         },
         {
           "venue": "ijcv",
@@ -10363,8 +10389,8 @@
           "venue": "tip",
           "year": 2026,
           "status": "available",
-          "papers": 834,
-          "publicAuthorPapers": 834
+          "papers": 862,
+          "publicAuthorPapers": 862
         },
         {
           "venue": "tip",
@@ -10447,8 +10473,8 @@
           "venue": "tcsvt",
           "year": 2026,
           "status": "available",
-          "papers": 1624,
-          "publicAuthorPapers": 1624
+          "papers": 1675,
+          "publicAuthorPapers": 1675
         },
         {
           "venue": "tcsvt",
@@ -10552,8 +10578,8 @@
           "venue": "tci",
           "year": 2026,
           "status": "available",
-          "papers": 146,
-          "publicAuthorPapers": 146
+          "papers": 147,
+          "publicAuthorPapers": 147
         },
         {
           "venue": "tci",
@@ -12512,15 +12538,15 @@
           "venue": "tpami",
           "year": 2026,
           "status": "available",
-          "papers": 1256,
-          "publicAuthorPapers": 1256
+          "papers": 1356,
+          "publicAuthorPapers": 1356
         },
         {
           "venue": "tpami",
           "year": 2025,
           "status": "available",
-          "papers": 821,
-          "publicAuthorPapers": 821
+          "papers": 778,
+          "publicAuthorPapers": 778
         },
         {
           "venue": "siggraph",
@@ -12617,8 +12643,8 @@
           "venue": "ijcv",
           "year": 2026,
           "status": "available",
-          "papers": 500,
-          "publicAuthorPapers": 499
+          "papers": 514,
+          "publicAuthorPapers": 513
         },
         {
           "venue": "ijcv",
@@ -12638,8 +12664,8 @@
           "venue": "tip",
           "year": 2026,
           "status": "available",
-          "papers": 834,
-          "publicAuthorPapers": 834
+          "papers": 862,
+          "publicAuthorPapers": 862
         },
         {
           "venue": "tip",
@@ -12722,8 +12748,8 @@
           "venue": "tcsvt",
           "year": 2026,
           "status": "available",
-          "papers": 1624,
-          "publicAuthorPapers": 1624
+          "papers": 1675,
+          "publicAuthorPapers": 1675
         },
         {
           "venue": "tcsvt",
@@ -12827,8 +12853,8 @@
           "venue": "tci",
           "year": 2026,
           "status": "available",
-          "papers": 146,
-          "publicAuthorPapers": 146
+          "papers": 147,
+          "publicAuthorPapers": 147
         },
         {
           "venue": "tci",
@@ -15340,15 +15366,15 @@
           "venue": "tpami",
           "year": 2026,
           "status": "available",
-          "papers": 1256,
-          "publicAuthorPapers": 1256
+          "papers": 1356,
+          "publicAuthorPapers": 1356
         },
         {
           "venue": "tpami",
           "year": 2025,
           "status": "available",
-          "papers": 821,
-          "publicAuthorPapers": 821
+          "papers": 778,
+          "publicAuthorPapers": 778
         },
         {
           "venue": "siggraph",
@@ -15445,8 +15471,8 @@
           "venue": "ijcv",
           "year": 2026,
           "status": "available",
-          "papers": 500,
-          "publicAuthorPapers": 499
+          "papers": 514,
+          "publicAuthorPapers": 513
         },
         {
           "venue": "ijcv",
@@ -15466,8 +15492,8 @@
           "venue": "tip",
           "year": 2026,
           "status": "available",
-          "papers": 834,
-          "publicAuthorPapers": 834
+          "papers": 862,
+          "publicAuthorPapers": 862
         },
         {
           "venue": "tip",
@@ -15550,8 +15576,8 @@
           "venue": "tcsvt",
           "year": 2026,
           "status": "available",
-          "papers": 1624,
-          "publicAuthorPapers": 1624
+          "papers": 1675,
+          "publicAuthorPapers": 1675
         },
         {
           "venue": "tcsvt",
@@ -15655,8 +15681,8 @@
           "venue": "tci",
           "year": 2026,
           "status": "available",
-          "papers": 146,
-          "publicAuthorPapers": 146
+          "papers": 147,
+          "publicAuthorPapers": 147
         },
         {
           "venue": "tci",
@@ -15943,15 +15969,15 @@
           "venue": "tpami",
           "year": 2026,
           "status": "available",
-          "papers": 1256,
-          "publicAuthorPapers": 1256
+          "papers": 1356,
+          "publicAuthorPapers": 1356
         },
         {
           "venue": "tpami",
           "year": 2025,
           "status": "available",
-          "papers": 821,
-          "publicAuthorPapers": 821
+          "papers": 778,
+          "publicAuthorPapers": 778
         },
         {
           "venue": "siggraph",
@@ -16048,8 +16074,8 @@
           "venue": "ijcv",
           "year": 2026,
           "status": "available",
-          "papers": 500,
-          "publicAuthorPapers": 499
+          "papers": 514,
+          "publicAuthorPapers": 513
         },
         {
           "venue": "ijcv",
@@ -16069,8 +16095,8 @@
           "venue": "tip",
           "year": 2026,
           "status": "available",
-          "papers": 834,
-          "publicAuthorPapers": 834
+          "papers": 862,
+          "publicAuthorPapers": 862
         },
         {
           "venue": "tip",
@@ -16153,8 +16179,8 @@
           "venue": "tcsvt",
           "year": 2026,
           "status": "available",
-          "papers": 1624,
-          "publicAuthorPapers": 1624
+          "papers": 1675,
+          "publicAuthorPapers": 1675
         },
         {
           "venue": "tcsvt",
@@ -16258,8 +16284,8 @@
           "venue": "tci",
           "year": 2026,
           "status": "available",
-          "papers": 146,
-          "publicAuthorPapers": 146
+          "papers": 147,
+          "publicAuthorPapers": 147
         },
         {
           "venue": "tci",
@@ -16377,7 +16403,7 @@
       "publication_sources": {},
       "evidence_retrieved_at": "2026-12-02T08:43:27.287589+00:00",
       "verifiedCount": 4,
-      "candidateCount": 58,
+      "candidateCount": 59,
       "papers": [
         {
           "key": "pr/2027/87e40e3539688ca232c8c1e5",
@@ -17166,6 +17192,30 @@
           "rating_mean": null,
           "rating_count": 0,
           "first_seen": "2026-11-28T06:37:31.282827+00:00"
+        },
+        {
+          "key": "tcsvt/2026/80a45b97dd1dc339b04f5763",
+          "id": "80a45b97dd1dc339b04f5763",
+          "title": "RPSCCM: A Progressive State Collaborative Compensation Method for Robust Multispectral and Hyperspectral Image Fusion",
+          "venue": "tcsvt",
+          "venueLabel": "TCSVT",
+          "year": 2026,
+          "status": "Published",
+          "authors": [
+            "Ting Luo",
+            "Ruiwang Cao",
+            "Jiangtao Huang",
+            "Yang Song",
+            "Zhouyan He",
+            "Leyuan Fang"
+          ],
+          "identity": "candidate",
+          "evidence_url": "",
+          "paper_url": "https://doi.org/10.1109/tcsvt.2026.3755749",
+          "pdf_url": "",
+          "rating_mean": null,
+          "rating_count": 0,
+          "first_seen": "2026-12-02T12:49:12.119911+00:00"
         },
         {
           "key": "aaai/2025/a6bffa83f0d453695ec43a54",
@@ -18044,15 +18094,15 @@
           "venue": "tpami",
           "year": 2026,
           "status": "available",
-          "papers": 1256,
-          "publicAuthorPapers": 1256
+          "papers": 1356,
+          "publicAuthorPapers": 1356
         },
         {
           "venue": "tpami",
           "year": 2025,
           "status": "available",
-          "papers": 821,
-          "publicAuthorPapers": 821
+          "papers": 778,
+          "publicAuthorPapers": 778
         },
         {
           "venue": "siggraph",
@@ -18149,8 +18199,8 @@
           "venue": "ijcv",
           "year": 2026,
           "status": "available",
-          "papers": 500,
-          "publicAuthorPapers": 499
+          "papers": 514,
+          "publicAuthorPapers": 513
         },
         {
           "venue": "ijcv",
@@ -18170,8 +18220,8 @@
           "venue": "tip",
           "year": 2026,
           "status": "available",
-          "papers": 834,
-          "publicAuthorPapers": 834
+          "papers": 862,
+          "publicAuthorPapers": 862
         },
         {
           "venue": "tip",
@@ -18254,8 +18304,8 @@
           "venue": "tcsvt",
           "year": 2026,
           "status": "available",
-          "papers": 1624,
-          "publicAuthorPapers": 1624
+          "papers": 1675,
+          "publicAuthorPapers": 1675
         },
         {
           "venue": "tcsvt",
@@ -18359,8 +18409,8 @@
           "venue": "tci",
           "year": 2026,
           "status": "available",
-          "papers": 146,
-          "publicAuthorPapers": 146
+          "papers": 147,
+          "publicAuthorPapers": 147
         },
         {
           "venue": "tci",
@@ -21894,6 +21944,31 @@
           "first_seen": "2026-11-29T05:53:24.825916+00:00"
         },
         {
+          "key": "tpami/2026/33d70fa05e15ecd7ed9a81d5",
+          "id": "33d70fa05e15ecd7ed9a81d5",
+          "title": "DreamWaltz-G: Expressive 3D Gaussian Avatars From Skeleton-Guided 2D Diffusion",
+          "venue": "tpami",
+          "venueLabel": "TPAMI",
+          "year": 2026,
+          "status": "Published",
+          "authors": [
+            "Yukun Huang",
+            "Jianan Wang",
+            "Ailing Zeng",
+            "Zheng-Jun Zha",
+            "Lei Zhang",
+            "Xihui Liu"
+          ],
+          "identity": "candidate",
+          "evidence_url": "",
+          "paper_url": "https://doi.org/10.1109/tpami.2025.3586284",
+          "arxiv_url": "https://arxiv.org/abs/2409.17145v1",
+          "pdf_url": "",
+          "rating_mean": null,
+          "rating_count": 0,
+          "first_seen": "2026-11-29T05:53:24.825916+00:00"
+        },
+        {
           "key": "tpami/2026/54352ed0b51332b39a3e278d",
           "id": "54352ed0b51332b39a3e278d",
           "title": "Good Performance Estimation Strategies are All You Need in Neural Architecture Search",
@@ -21915,6 +21990,32 @@
           "identity": "candidate",
           "evidence_url": "",
           "paper_url": "https://doi.org/10.1109/tpami.2025.3629288",
+          "pdf_url": "",
+          "rating_mean": null,
+          "rating_count": 0,
+          "first_seen": "2026-11-29T05:53:24.825916+00:00"
+        },
+        {
+          "key": "tpami/2026/dea6b6a3b77874ed80f68c7e",
+          "id": "dea6b6a3b77874ed80f68c7e",
+          "title": "MotionLLM: Understanding Human Behaviors From Human Motions and Videos",
+          "venue": "tpami",
+          "venueLabel": "TPAMI",
+          "year": 2026,
+          "status": "Published",
+          "authors": [
+            "Ling-Hao Chen",
+            "Shunlin Lu",
+            "Ailing Zeng",
+            "Hao Zhang",
+            "Benyou Wang",
+            "Ruimao Zhang",
+            "Lei Zhang"
+          ],
+          "identity": "candidate",
+          "evidence_url": "",
+          "paper_url": "https://doi.org/10.1109/tpami.2025.3627546",
+          "arxiv_url": "https://arxiv.org/abs/2405.20340v1",
           "pdf_url": "",
           "rating_mean": null,
           "rating_count": 0,
@@ -24327,57 +24428,6 @@
           "rating_mean": null,
           "rating_count": 0,
           "first_seen": "2026-11-29T05:53:24.825916+00:00"
-        },
-        {
-          "key": "tpami/2025/33d70fa05e15ecd7ed9a81d5",
-          "id": "33d70fa05e15ecd7ed9a81d5",
-          "title": "DreamWaltz-G: Expressive 3D Gaussian Avatars from Skeleton-Guided 2D Diffusion",
-          "venue": "tpami",
-          "venueLabel": "TPAMI",
-          "year": 2025,
-          "status": "Published",
-          "authors": [
-            "Yukun Huang",
-            "Jianan Wang",
-            "Ailing Zeng",
-            "Zheng-Jun Zha",
-            "Lei Zhang",
-            "Xihui Liu"
-          ],
-          "identity": "candidate",
-          "evidence_url": "",
-          "paper_url": "https://doi.org/10.1109/tpami.2025.3586284",
-          "arxiv_url": "https://arxiv.org/abs/2409.17145v1",
-          "pdf_url": "",
-          "rating_mean": null,
-          "rating_count": 0,
-          "first_seen": "2026-11-29T05:53:24.825916+00:00"
-        },
-        {
-          "key": "tpami/2025/dea6b6a3b77874ed80f68c7e",
-          "id": "dea6b6a3b77874ed80f68c7e",
-          "title": "MotionLLM: Understanding Human Behaviors from Human Motions and Videos",
-          "venue": "tpami",
-          "venueLabel": "TPAMI",
-          "year": 2025,
-          "status": "Published",
-          "authors": [
-            "Ling-Hao Chen",
-            "Shunlin Lu",
-            "Ailing Zeng",
-            "Hao Zhang",
-            "Benyou Wang",
-            "Ruimao Zhang",
-            "Lei Zhang"
-          ],
-          "identity": "candidate",
-          "evidence_url": "",
-          "paper_url": "https://doi.org/10.1109/tpami.2025.3627546",
-          "arxiv_url": "https://arxiv.org/abs/2405.20340v1",
-          "pdf_url": "",
-          "rating_mean": null,
-          "rating_count": 0,
-          "first_seen": "2026-11-29T05:53:24.825916+00:00"
         }
       ],
       "coverage": [
@@ -24476,15 +24526,15 @@
           "venue": "tpami",
           "year": 2026,
           "status": "available",
-          "papers": 1256,
-          "publicAuthorPapers": 1256
+          "papers": 1356,
+          "publicAuthorPapers": 1356
         },
         {
           "venue": "tpami",
           "year": 2025,
           "status": "available",
-          "papers": 821,
-          "publicAuthorPapers": 821
+          "papers": 778,
+          "publicAuthorPapers": 778
         },
         {
           "venue": "siggraph",
@@ -24581,8 +24631,8 @@
           "venue": "ijcv",
           "year": 2026,
           "status": "available",
-          "papers": 500,
-          "publicAuthorPapers": 499
+          "papers": 514,
+          "publicAuthorPapers": 513
         },
         {
           "venue": "ijcv",
@@ -24602,8 +24652,8 @@
           "venue": "tip",
           "year": 2026,
           "status": "available",
-          "papers": 834,
-          "publicAuthorPapers": 834
+          "papers": 862,
+          "publicAuthorPapers": 862
         },
         {
           "venue": "tip",
@@ -24686,8 +24736,8 @@
           "venue": "tcsvt",
           "year": 2026,
           "status": "available",
-          "papers": 1624,
-          "publicAuthorPapers": 1624
+          "papers": 1675,
+          "publicAuthorPapers": 1675
         },
         {
           "venue": "tcsvt",
@@ -24791,8 +24841,8 @@
           "venue": "tci",
           "year": 2026,
           "status": "available",
-          "papers": 146,
-          "publicAuthorPapers": 146
+          "papers": 147,
+          "publicAuthorPapers": 147
         },
         {
           "venue": "tci",
@@ -28602,15 +28652,15 @@
           "venue": "tpami",
           "year": 2026,
           "status": "available",
-          "papers": 1256,
-          "publicAuthorPapers": 1256
+          "papers": 1356,
+          "publicAuthorPapers": 1356
         },
         {
           "venue": "tpami",
           "year": 2025,
           "status": "available",
-          "papers": 821,
-          "publicAuthorPapers": 821
+          "papers": 778,
+          "publicAuthorPapers": 778
         },
         {
           "venue": "siggraph",
@@ -28707,8 +28757,8 @@
           "venue": "ijcv",
           "year": 2026,
           "status": "available",
-          "papers": 500,
-          "publicAuthorPapers": 499
+          "papers": 514,
+          "publicAuthorPapers": 513
         },
         {
           "venue": "ijcv",
@@ -28728,8 +28778,8 @@
           "venue": "tip",
           "year": 2026,
           "status": "available",
-          "papers": 834,
-          "publicAuthorPapers": 834
+          "papers": 862,
+          "publicAuthorPapers": 862
         },
         {
           "venue": "tip",
@@ -28812,8 +28862,8 @@
           "venue": "tcsvt",
           "year": 2026,
           "status": "available",
-          "papers": 1624,
-          "publicAuthorPapers": 1624
+          "papers": 1675,
+          "publicAuthorPapers": 1675
         },
         {
           "venue": "tcsvt",
@@ -28917,8 +28967,8 @@
           "venue": "tci",
           "year": 2026,
           "status": "available",
-          "papers": 146,
-          "publicAuthorPapers": 146
+          "papers": 147,
+          "publicAuthorPapers": 147
         },
         {
           "venue": "tci",
@@ -29037,7 +29087,7 @@
       "publication_sources": {},
       "evidence_retrieved_at": "2026-12-02T08:43:27.287589+00:00",
       "verifiedCount": 74,
-      "candidateCount": 43,
+      "candidateCount": 44,
       "papers": [
         {
           "key": "aaai/2026/271dd40764977dcb141a85d9",
@@ -30940,6 +30990,30 @@
           "first_seen": "2026-11-29T06:08:18.283107+00:00"
         },
         {
+          "key": "tpami/2026/14f5b722293d1719930ba035",
+          "id": "14f5b722293d1719930ba035",
+          "title": "Information-Shared Transformer for Efficient Image Super-Resolution",
+          "venue": "tpami",
+          "venueLabel": "TPAMI",
+          "year": 2026,
+          "status": "Published",
+          "authors": [
+            "Hesong Li",
+            "Ying Fu",
+            "Debin Zhang",
+            "Xin Yuan",
+            "Yong Guo",
+            "Yulun Zhang"
+          ],
+          "identity": "candidate",
+          "evidence_url": "",
+          "paper_url": "https://doi.org/10.1109/tpami.2026.3757264",
+          "pdf_url": "",
+          "rating_mean": null,
+          "rating_count": 0,
+          "first_seen": "2026-12-02T12:49:12.119911+00:00"
+        },
+        {
           "key": "tpami/2026/25f0a4c9c1c708fe8abfcbfa",
           "id": "25f0a4c9c1c708fe8abfcbfa",
           "title": "Learning From Each Other: Generalized Federated Incremental Semantic Segmentation",
@@ -32739,15 +32813,15 @@
           "venue": "tpami",
           "year": 2026,
           "status": "available",
-          "papers": 1256,
-          "publicAuthorPapers": 1256
+          "papers": 1356,
+          "publicAuthorPapers": 1356
         },
         {
           "venue": "tpami",
           "year": 2025,
           "status": "available",
-          "papers": 821,
-          "publicAuthorPapers": 821
+          "papers": 778,
+          "publicAuthorPapers": 778
         },
         {
           "venue": "siggraph",
@@ -32844,8 +32918,8 @@
           "venue": "ijcv",
           "year": 2026,
           "status": "available",
-          "papers": 500,
-          "publicAuthorPapers": 499
+          "papers": 514,
+          "publicAuthorPapers": 513
         },
         {
           "venue": "ijcv",
@@ -32865,8 +32939,8 @@
           "venue": "tip",
           "year": 2026,
           "status": "available",
-          "papers": 834,
-          "publicAuthorPapers": 834
+          "papers": 862,
+          "publicAuthorPapers": 862
         },
         {
           "venue": "tip",
@@ -32949,8 +33023,8 @@
           "venue": "tcsvt",
           "year": 2026,
           "status": "available",
-          "papers": 1624,
-          "publicAuthorPapers": 1624
+          "papers": 1675,
+          "publicAuthorPapers": 1675
         },
         {
           "venue": "tcsvt",
@@ -33054,8 +33128,8 @@
           "venue": "tci",
           "year": 2026,
           "status": "available",
-          "papers": 146,
-          "publicAuthorPapers": 146
+          "papers": 147,
+          "publicAuthorPapers": 147
         },
         {
           "venue": "tci",
@@ -33436,15 +33510,15 @@
           "venue": "tpami",
           "year": 2026,
           "status": "available",
-          "papers": 1256,
-          "publicAuthorPapers": 1256
+          "papers": 1356,
+          "publicAuthorPapers": 1356
         },
         {
           "venue": "tpami",
           "year": 2025,
           "status": "available",
-          "papers": 821,
-          "publicAuthorPapers": 821
+          "papers": 778,
+          "publicAuthorPapers": 778
         },
         {
           "venue": "siggraph",
@@ -33541,8 +33615,8 @@
           "venue": "ijcv",
           "year": 2026,
           "status": "available",
-          "papers": 500,
-          "publicAuthorPapers": 499
+          "papers": 514,
+          "publicAuthorPapers": 513
         },
         {
           "venue": "ijcv",
@@ -33562,8 +33636,8 @@
           "venue": "tip",
           "year": 2026,
           "status": "available",
-          "papers": 834,
-          "publicAuthorPapers": 834
+          "papers": 862,
+          "publicAuthorPapers": 862
         },
         {
           "venue": "tip",
@@ -33646,8 +33720,8 @@
           "venue": "tcsvt",
           "year": 2026,
           "status": "available",
-          "papers": 1624,
-          "publicAuthorPapers": 1624
+          "papers": 1675,
+          "publicAuthorPapers": 1675
         },
         {
           "venue": "tcsvt",
@@ -33751,8 +33825,8 @@
           "venue": "tci",
           "year": 2026,
           "status": "available",
-          "papers": 146,
-          "publicAuthorPapers": 146
+          "papers": 147,
+          "publicAuthorPapers": 147
         },
         {
           "venue": "tci",
@@ -36851,15 +36925,15 @@
           "venue": "tpami",
           "year": 2026,
           "status": "available",
-          "papers": 1256,
-          "publicAuthorPapers": 1256
+          "papers": 1356,
+          "publicAuthorPapers": 1356
         },
         {
           "venue": "tpami",
           "year": 2025,
           "status": "available",
-          "papers": 821,
-          "publicAuthorPapers": 821
+          "papers": 778,
+          "publicAuthorPapers": 778
         },
         {
           "venue": "siggraph",
@@ -36956,8 +37030,8 @@
           "venue": "ijcv",
           "year": 2026,
           "status": "available",
-          "papers": 500,
-          "publicAuthorPapers": 499
+          "papers": 514,
+          "publicAuthorPapers": 513
         },
         {
           "venue": "ijcv",
@@ -36977,8 +37051,8 @@
           "venue": "tip",
           "year": 2026,
           "status": "available",
-          "papers": 834,
-          "publicAuthorPapers": 834
+          "papers": 862,
+          "publicAuthorPapers": 862
         },
         {
           "venue": "tip",
@@ -37061,8 +37135,8 @@
           "venue": "tcsvt",
           "year": 2026,
           "status": "available",
-          "papers": 1624,
-          "publicAuthorPapers": 1624
+          "papers": 1675,
+          "publicAuthorPapers": 1675
         },
         {
           "venue": "tcsvt",
@@ -37166,8 +37240,8 @@
           "venue": "tci",
           "year": 2026,
           "status": "available",
-          "papers": 146,
-          "publicAuthorPapers": 146
+          "papers": 147,
+          "publicAuthorPapers": 147
         },
         {
           "venue": "tci",
@@ -37599,15 +37673,15 @@
           "venue": "tpami",
           "year": 2026,
           "status": "available",
-          "papers": 1256,
-          "publicAuthorPapers": 1256
+          "papers": 1356,
+          "publicAuthorPapers": 1356
         },
         {
           "venue": "tpami",
           "year": 2025,
           "status": "available",
-          "papers": 821,
-          "publicAuthorPapers": 821
+          "papers": 778,
+          "publicAuthorPapers": 778
         },
         {
           "venue": "siggraph",
@@ -37704,8 +37778,8 @@
           "venue": "ijcv",
           "year": 2026,
           "status": "available",
-          "papers": 500,
-          "publicAuthorPapers": 499
+          "papers": 514,
+          "publicAuthorPapers": 513
         },
         {
           "venue": "ijcv",
@@ -37725,8 +37799,8 @@
           "venue": "tip",
           "year": 2026,
           "status": "available",
-          "papers": 834,
-          "publicAuthorPapers": 834
+          "papers": 862,
+          "publicAuthorPapers": 862
         },
         {
           "venue": "tip",
@@ -37809,8 +37883,8 @@
           "venue": "tcsvt",
           "year": 2026,
           "status": "available",
-          "papers": 1624,
-          "publicAuthorPapers": 1624
+          "papers": 1675,
+          "publicAuthorPapers": 1675
         },
         {
           "venue": "tcsvt",
@@ -37914,8 +37988,8 @@
           "venue": "tci",
           "year": 2026,
           "status": "available",
-          "papers": 146,
-          "publicAuthorPapers": 146
+          "papers": 147,
+          "publicAuthorPapers": 147
         },
         {
           "venue": "tci",
@@ -38599,15 +38673,15 @@
           "venue": "tpami",
           "year": 2026,
           "status": "available",
-          "papers": 1256,
-          "publicAuthorPapers": 1256
+          "papers": 1356,
+          "publicAuthorPapers": 1356
         },
         {
           "venue": "tpami",
           "year": 2025,
           "status": "available",
-          "papers": 821,
-          "publicAuthorPapers": 821
+          "papers": 778,
+          "publicAuthorPapers": 778
         },
         {
           "venue": "siggraph",
@@ -38704,8 +38778,8 @@
           "venue": "ijcv",
           "year": 2026,
           "status": "available",
-          "papers": 500,
-          "publicAuthorPapers": 499
+          "papers": 514,
+          "publicAuthorPapers": 513
         },
         {
           "venue": "ijcv",
@@ -38725,8 +38799,8 @@
           "venue": "tip",
           "year": 2026,
           "status": "available",
-          "papers": 834,
-          "publicAuthorPapers": 834
+          "papers": 862,
+          "publicAuthorPapers": 862
         },
         {
           "venue": "tip",
@@ -38809,8 +38883,8 @@
           "venue": "tcsvt",
           "year": 2026,
           "status": "available",
-          "papers": 1624,
-          "publicAuthorPapers": 1624
+          "papers": 1675,
+          "publicAuthorPapers": 1675
         },
         {
           "venue": "tcsvt",
@@ -38914,8 +38988,8 @@
           "venue": "tci",
           "year": 2026,
           "status": "available",
-          "papers": 146,
-          "publicAuthorPapers": 146
+          "papers": 147,
+          "publicAuthorPapers": 147
         },
         {
           "venue": "tci",
@@ -42039,15 +42113,15 @@
           "venue": "tpami",
           "year": 2026,
           "status": "available",
-          "papers": 1256,
-          "publicAuthorPapers": 1256
+          "papers": 1356,
+          "publicAuthorPapers": 1356
         },
         {
           "venue": "tpami",
           "year": 2025,
           "status": "available",
-          "papers": 821,
-          "publicAuthorPapers": 821
+          "papers": 778,
+          "publicAuthorPapers": 778
         },
         {
           "venue": "siggraph",
@@ -42144,8 +42218,8 @@
           "venue": "ijcv",
           "year": 2026,
           "status": "available",
-          "papers": 500,
-          "publicAuthorPapers": 499
+          "papers": 514,
+          "publicAuthorPapers": 513
         },
         {
           "venue": "ijcv",
@@ -42165,8 +42239,8 @@
           "venue": "tip",
           "year": 2026,
           "status": "available",
-          "papers": 834,
-          "publicAuthorPapers": 834
+          "papers": 862,
+          "publicAuthorPapers": 862
         },
         {
           "venue": "tip",
@@ -42249,8 +42323,8 @@
           "venue": "tcsvt",
           "year": 2026,
           "status": "available",
-          "papers": 1624,
-          "publicAuthorPapers": 1624
+          "papers": 1675,
+          "publicAuthorPapers": 1675
         },
         {
           "venue": "tcsvt",
@@ -42354,8 +42428,8 @@
           "venue": "tci",
           "year": 2026,
           "status": "available",
-          "papers": 146,
-          "publicAuthorPapers": 146
+          "papers": 147,
+          "publicAuthorPapers": 147
         },
         {
           "venue": "tci",
@@ -48908,15 +48982,15 @@
           "venue": "tpami",
           "year": 2026,
           "status": "available",
-          "papers": 1256,
-          "publicAuthorPapers": 1256
+          "papers": 1356,
+          "publicAuthorPapers": 1356
         },
         {
           "venue": "tpami",
           "year": 2025,
           "status": "available",
-          "papers": 821,
-          "publicAuthorPapers": 821
+          "papers": 778,
+          "publicAuthorPapers": 778
         },
         {
           "venue": "siggraph",
@@ -49013,8 +49087,8 @@
           "venue": "ijcv",
           "year": 2026,
           "status": "available",
-          "papers": 500,
-          "publicAuthorPapers": 499
+          "papers": 514,
+          "publicAuthorPapers": 513
         },
         {
           "venue": "ijcv",
@@ -49034,8 +49108,8 @@
           "venue": "tip",
           "year": 2026,
           "status": "available",
-          "papers": 834,
-          "publicAuthorPapers": 834
+          "papers": 862,
+          "publicAuthorPapers": 862
         },
         {
           "venue": "tip",
@@ -49118,8 +49192,8 @@
           "venue": "tcsvt",
           "year": 2026,
           "status": "available",
-          "papers": 1624,
-          "publicAuthorPapers": 1624
+          "papers": 1675,
+          "publicAuthorPapers": 1675
         },
         {
           "venue": "tcsvt",
@@ -49223,8 +49297,8 @@
           "venue": "tci",
           "year": 2026,
           "status": "available",
-          "papers": 146,
-          "publicAuthorPapers": 146
+          "papers": 147,
+          "publicAuthorPapers": 147
         },
         {
           "venue": "tci",
@@ -50695,15 +50769,15 @@
           "venue": "tpami",
           "year": 2026,
           "status": "available",
-          "papers": 1256,
-          "publicAuthorPapers": 1256
+          "papers": 1356,
+          "publicAuthorPapers": 1356
         },
         {
           "venue": "tpami",
           "year": 2025,
           "status": "available",
-          "papers": 821,
-          "publicAuthorPapers": 821
+          "papers": 778,
+          "publicAuthorPapers": 778
         },
         {
           "venue": "siggraph",
@@ -50800,8 +50874,8 @@
           "venue": "ijcv",
           "year": 2026,
           "status": "available",
-          "papers": 500,
-          "publicAuthorPapers": 499
+          "papers": 514,
+          "publicAuthorPapers": 513
         },
         {
           "venue": "ijcv",
@@ -50821,8 +50895,8 @@
           "venue": "tip",
           "year": 2026,
           "status": "available",
-          "papers": 834,
-          "publicAuthorPapers": 834
+          "papers": 862,
+          "publicAuthorPapers": 862
         },
         {
           "venue": "tip",
@@ -50905,8 +50979,8 @@
           "venue": "tcsvt",
           "year": 2026,
           "status": "available",
-          "papers": 1624,
-          "publicAuthorPapers": 1624
+          "papers": 1675,
+          "publicAuthorPapers": 1675
         },
         {
           "venue": "tcsvt",
@@ -51010,8 +51084,8 @@
           "venue": "tci",
           "year": 2026,
           "status": "available",
-          "papers": 146,
-          "publicAuthorPapers": 146
+          "papers": 147,
+          "publicAuthorPapers": 147
         },
         {
           "venue": "tci",
@@ -51130,7 +51204,7 @@
       "publication_sources": {},
       "evidence_retrieved_at": "2026-11-29T06:41:32.888615+00:00",
       "verifiedCount": 84,
-      "candidateCount": 37,
+      "candidateCount": 38,
       "papers": [
         {
           "key": "pr/2027/646e8307fecc019b19ebf248",
@@ -52854,6 +52928,86 @@
           "first_seen": "2026-11-29T06:41:38.312096+00:00"
         },
         {
+          "key": "tpami/2026/6879f94e85007fb72f849a7e",
+          "id": "6879f94e85007fb72f849a7e",
+          "title": "GetMesh: A Controllable Model for High-Quality Mesh Generation and Manipulation",
+          "venue": "tpami",
+          "venueLabel": "TPAMI",
+          "year": 2026,
+          "status": "Published",
+          "authors": [
+            "Ben Fei",
+            "Jinyi Wang",
+            "Lei Bai",
+            "Keyi Liu",
+            "Xudong Xu",
+            "Weidong Yang",
+            "Ya Zhang",
+            "Ying He",
+            "Dahua Lin",
+            "Zhaoyang Lyu",
+            "Bo Dai"
+          ],
+          "identity": "verified",
+          "evidence_url": "https://doi.org/10.1109/tpami.2025.3594478",
+          "paper_url": "https://doi.org/10.1109/tpami.2025.3594478",
+          "pdf_url": "",
+          "rating_mean": null,
+          "rating_count": 0,
+          "first_seen": "2026-11-29T06:41:38.312096+00:00"
+        },
+        {
+          "key": "tpami/2026/b4ddd49c4c81ed6b1aaefb45",
+          "id": "b4ddd49c4c81ed6b1aaefb45",
+          "title": "GPT4Point++: Advancing Unified Point-Language Understanding and Generation",
+          "venue": "tpami",
+          "venueLabel": "TPAMI",
+          "year": 2026,
+          "status": "Published",
+          "authors": [
+            "Zhangyang Qi",
+            "Ye Fang",
+            "Zeyi Sun",
+            "Xiaoyang Wu",
+            "Tong Wu",
+            "Jiaqi Wang",
+            "Dahua Lin",
+            "Hengshuang Zhao"
+          ],
+          "identity": "verified",
+          "evidence_url": "https://doi.org/10.1109/tpami.2025.3597938",
+          "paper_url": "https://doi.org/10.1109/tpami.2025.3597938",
+          "pdf_url": "",
+          "rating_mean": null,
+          "rating_count": 0,
+          "first_seen": "2026-11-29T06:41:38.312096+00:00"
+        },
+        {
+          "key": "tpami/2026/07beb7110dc17cdd7b5eb005",
+          "id": "07beb7110dc17cdd7b5eb005",
+          "title": "PointLLM-V2: Empowering Large Language Models to Better Understand Point Clouds",
+          "venue": "tpami",
+          "venueLabel": "TPAMI",
+          "year": 2026,
+          "status": "Published",
+          "authors": [
+            "Runsen Xu",
+            "Shuai Yang",
+            "Xiaolong Wang",
+            "Tai Wang",
+            "Yilun Chen",
+            "Jiangmiao Pang",
+            "Dahua Lin"
+          ],
+          "identity": "verified",
+          "evidence_url": "https://doi.org/10.1109/tpami.2025.3590784",
+          "paper_url": "https://doi.org/10.1109/tpami.2025.3590784",
+          "pdf_url": "",
+          "rating_mean": null,
+          "rating_count": 0,
+          "first_seen": "2026-11-29T06:41:38.312096+00:00"
+        },
+        {
           "key": "tpami/2026/f1d038cf0bf2b19712ab9697",
           "id": "f1d038cf0bf2b19712ab9697",
           "title": "Revisiting InternVL: A Systematic Technical Framework for Building Powerful Open-Source Vision-Language Models",
@@ -52922,6 +53076,32 @@
           "rating_mean": null,
           "rating_count": 0,
           "first_seen": "2026-11-29T06:41:38.312096+00:00"
+        },
+        {
+          "key": "tpami/2026/ae32c6e10a7794fce2c5ad00",
+          "id": "ae32c6e10a7794fce2c5ad00",
+          "title": "Visual-RFT++: Extending Visual Reinforcement Fine-Tuning to Multimodal Tool Use",
+          "venue": "tpami",
+          "venueLabel": "TPAMI",
+          "year": 2026,
+          "status": "Published",
+          "authors": [
+            "Ziyu Liu",
+            "Zeyi Sun",
+            "Xiaoyi Dong",
+            "Yuhang Cao",
+            "Haodong Duan",
+            "Dahua Lin",
+            "Jiaqi Wang",
+            "Yuhang Zang"
+          ],
+          "identity": "candidate",
+          "evidence_url": "",
+          "paper_url": "https://doi.org/10.1109/tpami.2026.3757374",
+          "pdf_url": "",
+          "rating_mean": null,
+          "rating_count": 0,
+          "first_seen": "2026-12-02T12:49:12.119911+00:00"
         },
         {
           "key": "aaai/2025/3685686a65be5d7154a11e9d",
@@ -54503,86 +54683,6 @@
           "rating_mean": null,
           "rating_count": 0,
           "first_seen": "2026-11-29T06:41:38.312096+00:00"
-        },
-        {
-          "key": "tpami/2025/6879f94e85007fb72f849a7e",
-          "id": "6879f94e85007fb72f849a7e",
-          "title": "GetMesh: A Controllable Model for High-quality Mesh Generation and Manipulation",
-          "venue": "tpami",
-          "venueLabel": "TPAMI",
-          "year": 2025,
-          "status": "Published",
-          "authors": [
-            "Ben Fei",
-            "Jinyi Wang",
-            "Lei Bai",
-            "Keyi Liu",
-            "Xudong Xu",
-            "Weidong Yang",
-            "Ya Zhang",
-            "Ying He",
-            "Dahua Lin",
-            "Zhaoyang Lyu",
-            "Bo Dai"
-          ],
-          "identity": "verified",
-          "evidence_url": "https://doi.org/10.1109/tpami.2025.3594478",
-          "paper_url": "https://doi.org/10.1109/tpami.2025.3594478",
-          "pdf_url": "",
-          "rating_mean": null,
-          "rating_count": 0,
-          "first_seen": "2026-11-29T06:41:38.312096+00:00"
-        },
-        {
-          "key": "tpami/2025/b4ddd49c4c81ed6b1aaefb45",
-          "id": "b4ddd49c4c81ed6b1aaefb45",
-          "title": "GPT4Point++: Advancing Unified Point-Language Understanding and Generation",
-          "venue": "tpami",
-          "venueLabel": "TPAMI",
-          "year": 2025,
-          "status": "Published",
-          "authors": [
-            "Zhangyang Qi",
-            "Ye Fang",
-            "Zeyi Sun",
-            "Xiaoyang Wu",
-            "Tong Wu",
-            "Jiaqi Wang",
-            "Dahua Lin",
-            "Hengshuang Zhao"
-          ],
-          "identity": "verified",
-          "evidence_url": "https://doi.org/10.1109/tpami.2025.3597938",
-          "paper_url": "https://doi.org/10.1109/tpami.2025.3597938",
-          "pdf_url": "",
-          "rating_mean": null,
-          "rating_count": 0,
-          "first_seen": "2026-11-29T06:41:38.312096+00:00"
-        },
-        {
-          "key": "tpami/2025/07beb7110dc17cdd7b5eb005",
-          "id": "07beb7110dc17cdd7b5eb005",
-          "title": "PointLLM-V2: Empowering Large Language Models to Better Understand Point Clouds",
-          "venue": "tpami",
-          "venueLabel": "TPAMI",
-          "year": 2025,
-          "status": "Published",
-          "authors": [
-            "Runsen Xu",
-            "Shuai Yang",
-            "Xiaolong Wang",
-            "Tai Wang",
-            "Yilun Chen",
-            "Jiangmiao Pang",
-            "Dahua Lin"
-          ],
-          "identity": "verified",
-          "evidence_url": "https://doi.org/10.1109/tpami.2025.3590784",
-          "paper_url": "https://doi.org/10.1109/tpami.2025.3590784",
-          "pdf_url": "",
-          "rating_mean": null,
-          "rating_count": 0,
-          "first_seen": "2026-11-29T06:41:38.312096+00:00"
         }
       ],
       "coverage": [
@@ -54681,15 +54781,15 @@
           "venue": "tpami",
           "year": 2026,
           "status": "available",
-          "papers": 1256,
-          "publicAuthorPapers": 1256
+          "papers": 1356,
+          "publicAuthorPapers": 1356
         },
         {
           "venue": "tpami",
           "year": 2025,
           "status": "available",
-          "papers": 821,
-          "publicAuthorPapers": 821
+          "papers": 778,
+          "publicAuthorPapers": 778
         },
         {
           "venue": "siggraph",
@@ -54786,8 +54886,8 @@
           "venue": "ijcv",
           "year": 2026,
           "status": "available",
-          "papers": 500,
-          "publicAuthorPapers": 499
+          "papers": 514,
+          "publicAuthorPapers": 513
         },
         {
           "venue": "ijcv",
@@ -54807,8 +54907,8 @@
           "venue": "tip",
           "year": 2026,
           "status": "available",
-          "papers": 834,
-          "publicAuthorPapers": 834
+          "papers": 862,
+          "publicAuthorPapers": 862
         },
         {
           "venue": "tip",
@@ -54891,8 +54991,8 @@
           "venue": "tcsvt",
           "year": 2026,
           "status": "available",
-          "papers": 1624,
-          "publicAuthorPapers": 1624
+          "papers": 1675,
+          "publicAuthorPapers": 1675
         },
         {
           "venue": "tcsvt",
@@ -54996,8 +55096,8 @@
           "venue": "tci",
           "year": 2026,
           "status": "available",
-          "papers": 146,
-          "publicAuthorPapers": 146
+          "papers": 147,
+          "publicAuthorPapers": 147
         },
         {
           "venue": "tci",
@@ -57652,15 +57752,15 @@
           "venue": "tpami",
           "year": 2026,
           "status": "available",
-          "papers": 1256,
-          "publicAuthorPapers": 1256
+          "papers": 1356,
+          "publicAuthorPapers": 1356
         },
         {
           "venue": "tpami",
           "year": 2025,
           "status": "available",
-          "papers": 821,
-          "publicAuthorPapers": 821
+          "papers": 778,
+          "publicAuthorPapers": 778
         },
         {
           "venue": "siggraph",
@@ -57757,8 +57857,8 @@
           "venue": "ijcv",
           "year": 2026,
           "status": "available",
-          "papers": 500,
-          "publicAuthorPapers": 499
+          "papers": 514,
+          "publicAuthorPapers": 513
         },
         {
           "venue": "ijcv",
@@ -57778,8 +57878,8 @@
           "venue": "tip",
           "year": 2026,
           "status": "available",
-          "papers": 834,
-          "publicAuthorPapers": 834
+          "papers": 862,
+          "publicAuthorPapers": 862
         },
         {
           "venue": "tip",
@@ -57862,8 +57962,8 @@
           "venue": "tcsvt",
           "year": 2026,
           "status": "available",
-          "papers": 1624,
-          "publicAuthorPapers": 1624
+          "papers": 1675,
+          "publicAuthorPapers": 1675
         },
         {
           "venue": "tcsvt",
@@ -57967,8 +58067,8 @@
           "venue": "tci",
           "year": 2026,
           "status": "available",
-          "papers": 146,
-          "publicAuthorPapers": 146
+          "papers": 147,
+          "publicAuthorPapers": 147
         },
         {
           "venue": "tci",
@@ -58625,15 +58725,15 @@
           "venue": "tpami",
           "year": 2026,
           "status": "available",
-          "papers": 1256,
-          "publicAuthorPapers": 1256
+          "papers": 1356,
+          "publicAuthorPapers": 1356
         },
         {
           "venue": "tpami",
           "year": 2025,
           "status": "available",
-          "papers": 821,
-          "publicAuthorPapers": 821
+          "papers": 778,
+          "publicAuthorPapers": 778
         },
         {
           "venue": "siggraph",
@@ -58730,8 +58830,8 @@
           "venue": "ijcv",
           "year": 2026,
           "status": "available",
-          "papers": 500,
-          "publicAuthorPapers": 499
+          "papers": 514,
+          "publicAuthorPapers": 513
         },
         {
           "venue": "ijcv",
@@ -58751,8 +58851,8 @@
           "venue": "tip",
           "year": 2026,
           "status": "available",
-          "papers": 834,
-          "publicAuthorPapers": 834
+          "papers": 862,
+          "publicAuthorPapers": 862
         },
         {
           "venue": "tip",
@@ -58835,8 +58935,8 @@
           "venue": "tcsvt",
           "year": 2026,
           "status": "available",
-          "papers": 1624,
-          "publicAuthorPapers": 1624
+          "papers": 1675,
+          "publicAuthorPapers": 1675
         },
         {
           "venue": "tcsvt",
@@ -58940,8 +59040,8 @@
           "venue": "tci",
           "year": 2026,
           "status": "available",
-          "papers": 146,
-          "publicAuthorPapers": 146
+          "papers": 147,
+          "publicAuthorPapers": 147
         },
         {
           "venue": "tci",

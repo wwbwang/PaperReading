@@ -554,6 +554,10 @@ PDF 开头不足以解析前两页时，可加 `--complete` 抓取并验证大�
 
 同批为 CVPR、ICLR、TPAMI、TCSVT、ECCV 和 Pattern Recognition 的 10 篇图像复原及相关论文核对作者仓库。SLER-IR 的仓库目前列出发布计划，详情标注代码待发布。ICIP 2026 压缩计算报告的相关入口已直达慕尼黑工大单篇书目及 BibTeX。[作者论文目录](https://chaoren88.github.io/) · [SLER-IR 作者仓库](https://github.com/PSR666/SLER-IR) · [慕尼黑工大存档](https://mediatum.ub.tum.de/1857357)
 
+12 月 2 日复核出版方在 Crossref 登记的正式年份，TPAMI、TIP、TCI、IJCV 和 TCSVT 的六个年份快照合计增加 151 条收录记录。TPAMI 有 43 篇改归 2026 年，按 DOI 和完整署名迁移；旧书签跳转到正式年份，并保留 43 篇已有摘要、20 个已核实的 arXiv 入口及作者跟踪日期。目录、审稿人名单等刊务记录未计入收录。[DyCrowd 正式出版登记](https://api.crossref.org/works/10.1109/tpami.2025.3600465) · [逐条迁移记录](library/presentations/excluded-publication-records.jsonl)
+
+同时补入 IJCV 2026 的 10 篇 Springer 摘要、TPAMI 2026 的 5 篇以及 TIP 2026 的 1 篇 OpenAIRE 摘要。IJCV 2026 的 514 条记录中，6 条为无摘要的出版通知。TPAMI 2026 的 7 篇、TIP 2026 的 2 篇及 TCSVT 2026 的 9 篇研究条目仍缺可核实的摘要来源。[逐届覆盖](library/catalog.json)
+
 ## 首页与作者跟踪
 
 首页以紧凑卡片提供 24 个来源的入口，支持类型、年份及来源名称筛选；手机端自动改为单列。`/authors/` 支持按作者浏览，并按论文标题、年份、来源、身份核实状态和未读筛选。关注名单中的新作者默认关注，浏览器保留已读记录和已有作者的关注选择。

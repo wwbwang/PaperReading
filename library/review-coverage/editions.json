@@ -2,10 +2,10 @@
   "checked_at": "2026-12-02",
   "measure": "按届次及论文 ID 计数。会议审稿覆盖数使用可追溯的公开评审段落。受邀期刊展示、MLRC 复现展示与仅日程收录的演示另计。",
   "totals": {
-    "papers": 155859,
+    "papers": 156010,
     "with_text": 96232,
     "checked_empty": 2481,
-    "without_verified_result": 56720,
+    "without_verified_result": 56871,
     "review_notes": 338371,
     "journal_presentations": 408,
     "demo_presentations": 2,
@@ -27,10 +27,10 @@
       "review_notes": 0
     },
     "release_unconfirmed": {
-      "papers": 25421,
+      "papers": 25572,
       "with_text": 0,
       "checked_empty": 0,
-      "without_verified_result": 25215,
+      "without_verified_result": 25366,
       "review_notes": 0,
       "journal_presentations": 204,
       "demo_presentations": 2
@@ -747,13 +747,13 @@
         "label": "公开资料介绍了论文或评审流程，尚未核实面向公众的逐篇审稿正文来源。",
         "url": "https://link.springer.com/journal/11263"
       },
-      "papers": 500,
+      "papers": 514,
       "with_text": 0,
       "checked_empty": 0,
-      "without_verified_result": 500,
+      "without_verified_result": 514,
       "review_notes": 0,
       "publisher_metadata": {
-        "examined_local_dois": 500,
+        "examined_local_dois": 514,
         "article_review_links": {}
       }
     },
@@ -1105,13 +1105,13 @@
         "label": "公开资料介绍了论文或评审流程，尚未核实面向公众的逐篇审稿正文来源。",
         "url": "https://journals.ieeeauthorcenter.ieee.org/submit-your-article-for-peer-review/about-the-peer-review-process/"
       },
-      "papers": 146,
+      "papers": 147,
       "with_text": 0,
       "checked_empty": 0,
-      "without_verified_result": 146,
+      "without_verified_result": 147,
       "review_notes": 0,
       "publisher_metadata": {
-        "examined_local_dois": 146,
+        "examined_local_dois": 147,
         "article_review_links": {}
       }
     },
@@ -1158,13 +1158,13 @@
         "label": "公开资料介绍了论文或评审流程，尚未核实面向公众的逐篇审稿正文来源。",
         "url": "https://journals.ieeeauthorcenter.ieee.org/submit-your-article-for-peer-review/about-the-peer-review-process/"
       },
-      "papers": 1624,
+      "papers": 1675,
       "with_text": 0,
       "checked_empty": 0,
-      "without_verified_result": 1624,
+      "without_verified_result": 1675,
       "review_notes": 0,
       "publisher_metadata": {
-        "examined_local_dois": 1624,
+        "examined_local_dois": 1675,
         "article_review_links": {}
       }
     },
@@ -1211,13 +1211,13 @@
         "label": "公开资料介绍了论文或评审流程，尚未核实面向公众的逐篇审稿正文来源。",
         "url": "https://journals.ieeeauthorcenter.ieee.org/submit-your-article-for-peer-review/about-the-peer-review-process/"
       },
-      "papers": 834,
+      "papers": 862,
       "with_text": 0,
       "checked_empty": 0,
-      "without_verified_result": 834,
+      "without_verified_result": 862,
       "review_notes": 0,
       "publisher_metadata": {
-        "examined_local_dois": 834,
+        "examined_local_dois": 862,
         "article_review_links": {}
       }
     },
@@ -1298,13 +1298,13 @@
         "label": "公开资料介绍了论文或评审流程，尚未核实面向公众的逐篇审稿正文来源。",
         "url": "https://journals.ieeeauthorcenter.ieee.org/submit-your-article-for-peer-review/about-the-peer-review-process/"
       },
-      "papers": 821,
+      "papers": 778,
       "with_text": 0,
       "checked_empty": 0,
-      "without_verified_result": 821,
+      "without_verified_result": 778,
       "review_notes": 0,
       "publisher_metadata": {
-        "examined_local_dois": 821,
+        "examined_local_dois": 778,
         "article_review_links": {}
       }
     },
@@ -1317,13 +1317,13 @@
         "label": "公开资料介绍了论文或评审流程，尚未核实面向公众的逐篇审稿正文来源。",
         "url": "https://journals.ieeeauthorcenter.ieee.org/submit-your-article-for-peer-review/about-the-peer-review-process/"
       },
-      "papers": 1256,
+      "papers": 1356,
       "with_text": 0,
       "checked_empty": 0,
-      "without_verified_result": 1256,
+      "without_verified_result": 1356,
       "review_notes": 0,
       "publisher_metadata": {
-        "examined_local_dois": 1256,
+        "examined_local_dois": 1356,
         "article_review_links": {}
       }
     },
