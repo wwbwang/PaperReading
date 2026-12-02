@@ -29,14 +29,23 @@ class LibraryTests(unittest.TestCase):
                             published={"date-parts": [[year]]}, deposited={"timestamp": stamp},
                             author=[{"given": "Example", "family": "Researcher"}])
                        for i, stamp in enumerate(stamps, 1)]
-                for year, stamps in ((2026, [10, 10, 20]), (2027, [20, 20, 15]))
+                for year, stamps in ((2026, [10, 10, 20, 10]), (2027, [20, 20, 15, 20]))
             }
+            link_directory = data / "paper-links"
+            link_directory.mkdir(parents=True)
             for year, articles in rows.items():
                 folder = data / "pr" / str(year)
                 (folder / "raw").mkdir(parents=True)
                 papers = [crossref_paper(article, "pr", year) for article in articles]
                 if year == 2026:
                     papers[1]["abstract"] = "Abstract only available in the earlier snapshot."
+                    paper = papers[3]
+                    reading_link = {"related_source": {
+                        "original_url": paper["paper_url"], "title": paper["title"],
+                        "url": "https://example.org/project", "label": "Author project",
+                    }}
+                    link_records = {paper["id"]: reading_link}
+                    write_json(link_directory / "pr-2026.json", link_records)
                 raw = json.dumps({"message": {"items": articles}}).encode()
                 (folder / "raw" / hashlib.sha256(url.encode()).hexdigest()).write_bytes(raw)
                 sync.write_json(folder / "manifest.json", {
@@ -47,10 +56,14 @@ class LibraryTests(unittest.TestCase):
             with patch.multiple(sync, ROOT=Path(directory), DATA=data), patch.object(sync, "build_report", return_value={}):
                 self.assertEqual(reconcile("pr", 2026, 2027), ["10.1016/j.patcog.1"])
                 self.assertEqual(reconcile("pr", 2026, 2027), [])
+                write_json(link_directory / "pr-2027.json", link_records)
+                self.assertEqual(reconcile("pr", 2026, 2027), ["10.1016/j.patcog.4"])
             remaining = {p["doi"] for p in map(json.loads, (data / "pr/2026/papers.jsonl").read_text().splitlines())}
             self.assertEqual(remaining, {"10.1016/j.patcog.2", "10.1016/j.patcog.3"})
-            alias = json.loads((data / ALIAS_FILE).read_text())
-            self.assertEqual((alias["year"], alias["canonical_year"], alias["id"]), (2026, 2027, alias["canonical_id"]))
+            aliases = [json.loads(line) for line in (data / ALIAS_FILE).read_text().splitlines()]
+            self.assertEqual({alias["doi"] for alias in aliases}, {"10.1016/j.patcog.1", "10.1016/j.patcog.4"})
+            for alias in aliases:
+                self.assertEqual((alias["year"], alias["canonical_year"], alias["id"]), (2026, 2027, alias["canonical_id"]))
 
     def test_publishing_catalog_reconciles_coverage_after_a_journal_changes_year(self):
         policies = (sync.DATA / "review-coverage/policy-sources.json").read_text()

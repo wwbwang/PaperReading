@@ -9,6 +9,7 @@ import tempfile
 from scripts import sync_library as sync
 from scripts.abstract_preprints import public_roster
 from scripts.paper_keywords import keyword_search_text
+from scripts.paper_links import matched_related_source, verified_links
 from scripts.paper_venues import ISSNS, VENUES, YEARS
 from scripts.raw_sources import source_bytes
 
@@ -49,7 +50,7 @@ def deposits(directory, manifest, dois, venue):
 
 
 def keeps_reading_material(previous, current):
-    for field in ("abstract", "arxiv_url", "pdf_url", "keywords", "related_source"):
+    for field in ("abstract", "arxiv_url", "pdf_url", "keywords"):
         if previous.get(field) and not current.get(field):
             return False
     if previous.get("preprint_abstract") and not (current.get("abstract") or current.get("preprint_abstract")):
@@ -66,6 +67,9 @@ def reconcile(venue, from_year, to_year):
         return []
     earlier = deposits(old_dir, old_manifest, duplicates, venue)
     later = deposits(new_dir, new_manifest, duplicates, venue)
+    link_directory = sync.DATA / "paper-links"
+    old_links = verified_links(venue, from_year, link_directory)
+    new_links = verified_links(venue, to_year, link_directory)
     path = sync.DATA / ALIAS_FILE
     saved = path.read_text() if path.is_file() else ""
     aliases = {(row["venue"], row["year"], row["id"]): row for row in map(json.loads, saved.splitlines())}
@@ -81,7 +85,10 @@ def reconcile(venue, from_year, to_year):
                          and later[doi][0] == current.get("publication_date")
                          and earlier[doi][0][0] == from_year and later[doi][0][0] == to_year
                          and later[doi][1] > earlier[doi][1])
-        if not identity_matches or not year_verified or not keeps_reading_material(previous, current):
+        old_source = matched_related_source(previous, old_links.get(previous["id"], {}))
+        new_source = matched_related_source(current, new_links.get(current["id"], {}))
+        keeps_source = not old_source or old_source["url"] == (new_source or {}).get("url")
+        if not identity_matches or not year_verified or not keeps_source or not keeps_reading_material(previous, current):
             print(f"Unresolved publication year for {doi}")
             continue
         source_id, target_id = (venue, from_year, previous["id"]), (venue, to_year, current["id"])
