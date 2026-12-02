@@ -464,6 +464,8 @@ IJCAI 的关键词取自官方论文详情的 Keywords 字段，保留完整的�
 
 AAAI 2025 和 2026 的 Poster 标签按大会官网发布的 PDF 日程核对。2025 年的 2,210 行含 3 行重复，去重后收录 2,207 条，其中 2,198 条已关联正式出版。2026 年收录 4,650 条，其中 4,644 条已关联正式出版。其余 15 条标为「仅日程收录」，题名与署名链接到具体 PDF 页，独立出版状态待核实，主技术赛道录取统计沿用原口径。M2PA 的 ACL Findings 版本、GazeLink 的 ISEF 摘要等作为独立来源链接。运行 `python scripts/sync_aaai_posters.py --year 2025` 或 `--year 2026` 可复核，提取 PDF 表格需要 PyMuPDF。[AAAI 2025 海报日程](https://aaai.org/conference/aaai/aaai-25/main-technical-track/) · [AAAI 2026 海报日程](https://aaai.org/conference/aaai/aaai-26/aaai-26-know-before-you-go/#poster-board-display-locations) · [逐篇核对记录](library/presentations/aaai-poster-matches.jsonl)
 
+12 月 2 日为 6 条仅见于 AAAI 海报日程的记录补入摘要来源。StegaVision 的完整摘要取自标注 AAAI-25 Student Abstract 的 CC BY 4.0 作者稿。其他 5 条提供逐篇摘要入口，含两条 AAAI 线上会场摘要、两条 ISEF 项目摘要以及 Deep Radon Prior 的期刊版摘要。作者栏继续使用 AAAI 官方日程署名。[StegaVision 作者稿](https://arxiv.org/abs/2411.05838v1) · [线上本科生海报会场](https://underline.io/events/473/posters/19638) · [Deep Radon Prior 期刊版](https://pubmed.ncbi.nlm.nih.gov/40056836/)
+
 AAAI 2025 的演示奖、学生摘要奖、博士生论坛海报奖，以及 AAAI 2026 的最佳演示、演示亚军和学生摘要奖按官方名单标注。论文可同时保留展示与奖项标签。[AAAI 2025 获奖名单](https://aaai.org/about-aaai/aaai-awards/aaai-25-paper-awards/) · [AAAI 2026 获奖名单](https://aaai.org/about-aaai/aaai-awards/aaai-conference-paper-awards-and-recognition/)
 
 AAAI 已将一篇 2025 论文的出版题名标注为撤回，Crossref 同一 DOI 也记录了撤回事件。站内显示「已撤回（出版后）」，历史海报标签和论文入口保留。[Crossref 出版记录](https://api.crossref.org/works/10.1609/aaai.v39i8.32924)
@@ -474,7 +476,9 @@ ICIP 2025 的 28 场官方海报日程共 338 条展示记录，均可在「奖�
 
 ICIP 2025 另收录 IEEE ICIPW 独立论文集的 131 篇文章。IEEE 在 Crossref 登记 138 条，剔除封面、目录和作者索引等 7 条资料。摘要按出版 DOI 和题名与 OpenAlex 逐篇核对。工作坊可在「奖项与展示」中筛选，主会录取统计沿用普通论文赛道口径。[IEEE 工作坊出版登记](https://api.crossref.org/works?filter=prefix%3A10.1109%2Ccontainer-title%3A2025+IEEE+International+Conference+on+Image+Processing+Workshops+%28ICIPW%29%2Ctype%3Aproceedings-article&rows=250)
 
-ICIP 2026 另收录 HydroImaging 日程列出编号及完整署名的 12 项口头报告。工作坊页标题写有 14 篇，另 2 篇没有可逐篇核对的公开条目。已收录条目附日程入口，出版信息和摘要仍待核实。[HydroImaging 官方日程](https://hydroimaging.github.io/#schedule)
+ICIP 2026 的 HydroImaging 工作坊页面列出 12 项具名报告。补入主会逐日日程中的 4355 和 4362 后，已核对到 14 项，均有正式公开署名和日程编号。正式出版状态按逐篇出版记录核对。[HydroImaging 官方日程](https://hydroimaging.github.io/#schedule)
+
+12 月 2 日从 ICIP 官方逐日日程新增 117 条卫星工作坊研究报告及摘要，按报告编号去重并保留正式公开署名。另为 19 条已有记录补入日程摘要，其中 16 条此前没有可读摘要。录取统计沿用常规与特别场次口径。运行 `python -m scripts.sync_icip_workshops` 可补入新日程记录，`python scripts/abstract_backfill.py --editions icip/2026 --sources programs` 可复查已有条目的摘要。[ICIP 官方逐日日程](https://2026.ieeeicip.org/ieee-icip-2026-daily-program/)
 
 12 月 1 日再补入三篇工作坊摘要。HydroImaging 的两篇按编号、题名和作者核对至固定版本的 arXiv 作者稿，时间分辨成像的第 4128 号报告补入 Heriot-Watt 大学知识库摘要。三份作者稿均标注 CC BY 4.0。HydroImaging 第 3956 号报告可另打开纽卡斯尔大学论文记录，摘要和全文仍待公开。 [HydroImaging 官方日程](https://hydroimaging.github.io/#schedule) · [野火检测作者稿](https://arxiv.org/abs/2606.10174v3) · [Hydro-Dataset 作者稿](https://arxiv.org/abs/2611.10992v1) · [Heriot-Watt 大学知识库](https://researchportal.hw.ac.uk/en/publications/generative-point-cloud-priors-for-deblurring-and-super-resolution/) · [纽卡斯尔大学论文记录](https://eprints.ncl.ac.uk/312762)
 

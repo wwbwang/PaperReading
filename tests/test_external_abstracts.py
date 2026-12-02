@@ -28,6 +28,15 @@ class ExternalAbstractTests(unittest.TestCase):
         self.source.write_text(json.dumps({**self.entry, **changes}) + "\n")
         return apply_external_abstracts("pr", 2025, [self.paper], self.root)
 
+    def test_aaai_links_are_specific_to_individual_poster_abstracts(self):
+        for url in ("https://abstracts.societyforscience.org/Home/FullAbstract?ProjectId=25529",
+                    "https://pubmed.ncbi.nlm.nih.gov/40056836/",
+                    "https://underline.io/events/473/posters/19638/poster/114429-work-title?tab=abstract"):
+            self.assertTrue(valid_reading_url(url))
+            self.assertFalse(valid_reading_url(url + "#other"))
+        self.assertFalse(valid_reading_url("https://underline.io/events/473/posters/19638"))
+        self.assertFalse(valid_reading_url("https://abstracts.societyforscience.org/Home/FullAbstract?ProjectId=25529&Other=1"))
+
     def test_stale_and_untrusted_links_are_removed(self):
         for change in ({"doi": "10.1234/unrelated"}, {"title": "Another title"}, {"year": 2026},
                        {"abstract_url": "javascript:alert(1)"}, {"abstract_url": "https://ir.pku.edu.cn@other.edu/1"},

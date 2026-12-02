@@ -23,6 +23,7 @@ ARTICLE_PATHS = {
     "research.polyu.edu.hk": re.compile(r"/en/publications/[a-z0-9-]+/?"),
     "www.cs.uic.edu": re.compile(r"/~[a-zA-Z0-9_-]+/files/[a-zA-Z0-9_.-]+\.pdf"),
     "pure.seoultech.ac.kr": re.compile(r"/en/publications/[a-z0-9-]+/?"),
+    "pubmed.ncbi.nlm.nih.gov": re.compile(r"/[1-9][0-9]*/?"),
     "www.scilit.com": re.compile(r"/publications/[a-f0-9]{32}/?"),
     "strathprints.strath.ac.uk": re.compile(r"/(?:id/eprint/)?[0-9]+/?"),
     "irislab.cau.ac.kr": re.compile(r"/[0-9]{4}/[0-9]{2}/[0-9]{2}/[a-z0-9-]+\.html"),
@@ -75,6 +76,12 @@ def valid_reading_url(url):
         return False
     if parts.netloc in READING_HOSTS:
         return bool(parts.path.strip("/"))
+    if parts.netloc == "abstracts.societyforscience.org":
+        return (parts.path == "/Home/FullAbstract" and not parts.fragment
+                and re.fullmatch(r"ProjectId=[1-9][0-9]*", parts.query) is not None)
+    if parts.netloc == "underline.io":
+        return (parts.query == "tab=abstract" and not parts.fragment
+                and re.fullmatch(r"/events/[0-9]+/posters/[0-9]+/poster/[0-9]+-[a-z0-9-]+", parts.path) is not None)
     if parts.netloc == "xzhang9308.github.io":
         return (parts.path == "/publications/" and not parts.query
                 and re.fullmatch(r"[a-z]+[0-9]{4}[a-z0-9]+", parts.fragment) is not None)
