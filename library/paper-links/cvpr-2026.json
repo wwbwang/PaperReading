@@ -2553,7 +2553,14 @@
   "2bd1af2c15ecd6e353960419": {
     "arxiv_url": "https://arxiv.org/abs/2603.06213v1",
     "arxiv_title": "Cut to the Chase: Training-free Multimodal Summarization via Chain-of-Events",
-    "arxiv_author_roster_hash": "ebbf29ddc05508b1373875df05eef5a05b6e3f8d346638557a16b795b74c361e"
+    "arxiv_author_roster_hash": "ebbf29ddc05508b1373875df05eef5a05b6e3f8d346638557a16b795b74c361e",
+    "related_source": {
+      "title": "Cut to the Chase: Training-free Multimodal Summarization via Chain-of-Events",
+      "original_url": "https://openaccess.thecvf.com/content/CVPR2026/html/You_Cut_to_the_Chase_Training-free_Multimodal_Summarization_via_Chain-of-Events_CVPR_2026_paper.html",
+      "url": "https://github.com/youxiaoxing/CoE",
+      "label": "官方日程列出的资源",
+      "evidence_url": "https://cvpr.thecvf.com/virtual/2026/poster/39255"
+    }
   },
   "2bd5e17f6ee4698279d0e04a": {
     "arxiv_url": "https://arxiv.org/abs/2602.17535v1",
@@ -2918,7 +2925,14 @@
   "333d69b2d55d9243b7ea3556": {
     "arxiv_url": "https://arxiv.org/abs/2603.21386v1",
     "arxiv_title": "Mitigating Objectness Bias and Region-to-Text Misalignment for Open-Vocabulary Panoptic Segmentation",
-    "arxiv_author_roster_hash": "5d2e8ba04fed6815d0df634bdcdd649fa7731e2fd59ec3b1b3ccf31d2464466c"
+    "arxiv_author_roster_hash": "5d2e8ba04fed6815d0df634bdcdd649fa7731e2fd59ec3b1b3ccf31d2464466c",
+    "related_source": {
+      "title": "Mitigating Objectness Bias and Region-to-Text Misalignment for Open-Vocabulary Panoptic Segmentation",
+      "original_url": "https://openaccess.thecvf.com/content/CVPR2026/html/Kormushev_Mitigating_Objectness_Bias_and_Region-to-Text_Misalignment_for_Open-Vocabulary_Panoptic_Segmentation_CVPR_2026_paper.html",
+      "url": "https://nickormushev.github.io/OVRCOAT/",
+      "label": "官方日程列出的资源",
+      "evidence_url": "https://cvpr.thecvf.com/virtual/2026/poster/36820"
+    }
   },
   "334f61029adb75b2ea0a35e8": {
     "arxiv_url": "https://arxiv.org/abs/2606.01819v1",
@@ -3278,7 +3292,14 @@
   "39321d8905c77011b073e976": {
     "arxiv_url": "https://arxiv.org/abs/2603.25275v1",
     "arxiv_title": "V2U4Real: A Real-world Large-scale Dataset for Vehicle-to-UAV Cooperative Perception",
-    "arxiv_author_roster_hash": "53337300a71420b8d6457ddd3cdcc889d753b9d765f61a96e1ae4288f5953510"
+    "arxiv_author_roster_hash": "53337300a71420b8d6457ddd3cdcc889d753b9d765f61a96e1ae4288f5953510",
+    "related_source": {
+      "title": "V2U4Real: A Real-world Large-scale Dataset for Vehicle-to-UAV Cooperative Perception",
+      "original_url": "https://openaccess.thecvf.com/content/CVPR2026/html/Li_V2U4Real_A_Real-world_Large-scale_Dataset_for_Vehicle-to-UAV_Cooperative_Perception_CVPR_2026_paper.html",
+      "url": "https://github.com/VjiaLi/V2U4Real",
+      "label": "官方日程列出的资源",
+      "evidence_url": "https://cvpr.thecvf.com/virtual/2026/poster/36887"
+    }
   },
   "39401a1a092fc8ce026fd38e": {
     "arxiv_url": "https://arxiv.org/abs/2512.22522v3",
@@ -3328,7 +3349,14 @@
   "3a966984b11650c2d04772c0": {
     "arxiv_url": "https://arxiv.org/abs/2503.07516v5",
     "arxiv_title": "Rethinking Two-Stage Referring-by-Tracking in Referring Multi-Object Tracking: Make it Strong Again",
-    "arxiv_author_roster_hash": "5ef317ee8662b0daa8aa4bcdce07cc63deb2973b438a72671076e47803e53e54"
+    "arxiv_author_roster_hash": "5ef317ee8662b0daa8aa4bcdce07cc63deb2973b438a72671076e47803e53e54",
+    "related_source": {
+      "title": "Rethinking Two-Stage Referring-by-Tracking in Referring Multi-Object Tracking: Make it Strong Again",
+      "original_url": "https://openaccess.thecvf.com/content/CVPR2026/html/Li_Rethinking_Two-Stage_Referring-by-Tracking_in_Referring_Multi-Object_Tracking_Make_it_Strong_CVPR_2026_paper.html",
+      "url": "https://github.com/buptLwz/FlexHook",
+      "label": "官方日程列出的资源",
+      "evidence_url": "https://cvpr.thecvf.com/virtual/2026/poster/39675"
+    }
   },
   "3add5e9fd2e680e8caaa7524": {
     "authors": [
@@ -4393,7 +4421,14 @@
   "4ec0b012273c49b3a78b7976": {
     "arxiv_url": "https://arxiv.org/abs/2603.25209v1",
     "arxiv_title": "Free-Lunch Long Video Generation via Layer-Adaptive O.O.D Correction",
-    "arxiv_author_roster_hash": "09a4eca3d3958f78df42d67c0853caff2dbcbf39e2d2d2d3e085838afa72cd3d"
+    "arxiv_author_roster_hash": "09a4eca3d3958f78df42d67c0853caff2dbcbf39e2d2d2d3e085838afa72cd3d",
+    "related_source": {
+      "title": "Free-Lunch Long Video Generation via Layer-Adaptive O.O.D Correction",
+      "original_url": "https://openaccess.thecvf.com/content/CVPR2026/html/Tian_Free-Lunch_Long_Video_Generation_via_Layer-Adaptive_O.O.D_Correction_CVPR_2026_paper.html",
+      "url": "https://github.com/Westlake-AGI-Lab/FreeLOC",
+      "label": "官方日程列出的资源",
+      "evidence_url": "https://cvpr.thecvf.com/virtual/2026/poster/36880"
+    }
   },
   "4f02d1e0183b4ad17459e61c": {
     "arxiv_url": "https://arxiv.org/abs/2605.11435v1",
@@ -4613,7 +4648,14 @@
   "54281d2d12d9e82c663113c1": {
     "arxiv_url": "https://arxiv.org/abs/2604.24885v1",
     "arxiv_title": "VibeToken: Scaling 1D Image Tokenizers and Autoregressive Models for Dynamic Resolution Generations",
-    "arxiv_author_roster_hash": "aa3c9dcf182001c44c87a04625607e175b1b0402a663a091b01beaa1d285292e"
+    "arxiv_author_roster_hash": "aa3c9dcf182001c44c87a04625607e175b1b0402a663a091b01beaa1d285292e",
+    "related_source": {
+      "title": "VibeToken: Scaling 1D Image Tokenizers and Autoregressive Models for Dynamic Resolution Generations",
+      "original_url": "https://openaccess.thecvf.com/content/CVPR2026/html/Patel_VibeToken_Scaling_1D_Image_Tokenizers_and_Autoregressive_Models_for_Dynamic_CVPR_2026_paper.html",
+      "url": "https://github.com/SonyResearch/VibeToken",
+      "label": "官方日程列出的资源",
+      "evidence_url": "https://cvpr.thecvf.com/virtual/2026/poster/37635"
+    }
   },
   "5450738244d23996ff0df102": {
     "arxiv_url": "https://arxiv.org/abs/2601.04033v2",
@@ -4703,7 +4745,14 @@
   "55924512b5692421603e1f3d": {
     "arxiv_url": "https://arxiv.org/abs/2602.21952v1",
     "arxiv_title": "MindDriver: Introducing Progressive Multimodal Reasoning for Autonomous Driving",
-    "arxiv_author_roster_hash": "49e9c10ff046035b8cd1ae5417d6e6e60bc229f62cba58da95f51ae6868d4f2e"
+    "arxiv_author_roster_hash": "49e9c10ff046035b8cd1ae5417d6e6e60bc229f62cba58da95f51ae6868d4f2e",
+    "related_source": {
+      "title": "MindDriver: Introducing Progressive Multimodal Reasoning for Autonomous Driving",
+      "original_url": "https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_MindDriver_Introducing_Progressive_Multimodal_Reasoning_for_Autonomous_Driving_CVPR_2026_paper.html",
+      "url": "https://github.com/hotdogcheesewhite/MindDriver",
+      "label": "官方日程列出的资源",
+      "evidence_url": "https://cvpr.thecvf.com/virtual/2026/poster/38482"
+    }
   },
   "55985e4af48d04a950c30c37": {
     "arxiv_url": "https://arxiv.org/abs/2604.01777v1",
@@ -5862,7 +5911,14 @@
   "6b6b518b8d3c958f24294576": {
     "arxiv_url": "https://arxiv.org/abs/2603.11525v1",
     "arxiv_title": "MDS-VQA: Model-Informed Data Selection for Video Quality Assessment",
-    "arxiv_author_roster_hash": "478963f255193686fd0ffc1aa38b7f1298402d8a95ec05f253181a23d118653f"
+    "arxiv_author_roster_hash": "478963f255193686fd0ffc1aa38b7f1298402d8a95ec05f253181a23d118653f",
+    "related_source": {
+      "title": "MDS-VQA: Model-Informed Data Selection for Video Quality Assessment",
+      "original_url": "https://openaccess.thecvf.com/content/CVPR2026/html/Zou_MDS-VQA_Model-Informed_Data_Selection_for_Video_Quality_Assessment_CVPR_2026_paper.html",
+      "url": "https://github.com/Multimedia-Analytics-Laboratory/MDS-VQA",
+      "label": "官方日程列出的资源",
+      "evidence_url": "https://cvpr.thecvf.com/virtual/2026/poster/36786"
+    }
   },
   "6b896a50fd8b75ebe21607ca": {
     "arxiv_url": "https://arxiv.org/abs/2603.24030v1",
@@ -8915,7 +8971,14 @@
   "a4533a79d1a62ba12eafcc36": {
     "arxiv_url": "https://arxiv.org/abs/2601.05138v2",
     "arxiv_title": "VerseCrafter: Dynamic Realistic Video World Model with 4D Geometric Control",
-    "arxiv_author_roster_hash": "ddc34203bdf3ca54903b0eeb0e2afc156a5d58649c6afce3e247cfa4fb7475e0"
+    "arxiv_author_roster_hash": "ddc34203bdf3ca54903b0eeb0e2afc156a5d58649c6afce3e247cfa4fb7475e0",
+    "related_source": {
+      "title": "VerseCrafter: Dynamic Realistic Video World Model with 4D Geometric Control",
+      "original_url": "https://openaccess.thecvf.com/content/CVPR2026/html/Zheng_VerseCrafter_Dynamic_Realistic_Video_World_Model_with_4D_Geometric_Control_CVPR_2026_paper.html",
+      "url": "https://sixiaozheng.github.io/VerseCrafter_page/",
+      "label": "官方日程列出的资源",
+      "evidence_url": "https://cvpr.thecvf.com/virtual/2026/poster/37385"
+    }
   },
   "a49563e6d339a13402b16e0c": {
     "arxiv_url": "https://arxiv.org/abs/2604.01561v1",
@@ -9524,7 +9587,14 @@
   "aeab7e69009ef34a5bc1119d": {
     "arxiv_url": "https://arxiv.org/abs/2512.03182v1",
     "arxiv_title": "Drainage: A Unifying Framework for Addressing Class Uncertainty",
-    "arxiv_author_roster_hash": "2bf39c8ad898954b6bc40f7f367cd32dca80ff0ea0060cf225c4e0163f053755"
+    "arxiv_author_roster_hash": "2bf39c8ad898954b6bc40f7f367cd32dca80ff0ea0060cf225c4e0163f053755",
+    "related_source": {
+      "title": "Drainage: A Unifying Framework for Addressing Class Uncertainty",
+      "original_url": "https://openaccess.thecvf.com/content/CVPR2026/html/Taha_Drainage_A_Unifying_Framework_for_Addressing_Class_Uncertainty_CVPR_2026_paper.html",
+      "url": "https://github.com/ZKI-PH-ImageAnalysis/Drainage",
+      "label": "官方日程列出的资源",
+      "evidence_url": "https://cvpr.thecvf.com/virtual/2026/poster/39457"
+    }
   },
   "af042c76c88ebc8896fb3bd7": {
     "arxiv_url": "https://arxiv.org/abs/2602.20792v3",
@@ -10463,7 +10533,14 @@
   "beb4ffaa5f0e4e526b31176f": {
     "arxiv_url": "https://arxiv.org/abs/2602.22625v2",
     "arxiv_title": "DiffBMP: Differentiable Rendering with Bitmap Primitives",
-    "arxiv_author_roster_hash": "743c5e4b16438b9276132530562d856d6a46c377dd73abe9f6964f434c1beba5"
+    "arxiv_author_roster_hash": "743c5e4b16438b9276132530562d856d6a46c377dd73abe9f6964f434c1beba5",
+    "related_source": {
+      "title": "DiffBMP: Differentiable Rendering with Bitmap Primitives",
+      "original_url": "https://openaccess.thecvf.com/content/CVPR2026/html/Hong_DiffBMP_Differentiable_Rendering_with_Bitmap_Primitives_CVPR_2026_paper.html",
+      "url": "https://diffbmp.com/",
+      "label": "官方日程列出的资源",
+      "evidence_url": "https://cvpr.thecvf.com/virtual/2026/poster/37535"
+    }
   },
   "bebb15b43bcf9b3afc6a9a65": {
     "arxiv_url": "https://arxiv.org/abs/2602.20989v3",
@@ -11531,7 +11608,14 @@
   "d2d7fd1c934964276fce9b43": {
     "arxiv_url": "https://arxiv.org/abs/2602.18887v2",
     "arxiv_title": "SafeDrive: Fine-Grained Safety Reasoning for End-to-End Driving in a Sparse World",
-    "arxiv_author_roster_hash": "6a8c2a2223b44f4a9ad1a6bf6e0cae2b1369f13dfcfb278db78d0aa7549cfcf4"
+    "arxiv_author_roster_hash": "6a8c2a2223b44f4a9ad1a6bf6e0cae2b1369f13dfcfb278db78d0aa7549cfcf4",
+    "related_source": {
+      "title": "SafeDrive: Fine-Grained Safety Reasoning for End-to-End Driving in a Sparse World",
+      "original_url": "https://openaccess.thecvf.com/content/CVPR2026/html/Kim_SafeDrive_Fine-Grained_Safety_Reasoning_for_End-to-End_Driving_in_a_Sparse_CVPR_2026_paper.html",
+      "url": "https://spa-junghokim.github.io/SafeDrive-Page/",
+      "label": "官方日程列出的资源",
+      "evidence_url": "https://cvpr.thecvf.com/virtual/2026/poster/39705"
+    }
   },
   "d2e041c5515bc90725c78903": {
     "arxiv_url": "https://arxiv.org/abs/2507.02803v3",
@@ -14018,5 +14102,68 @@
     "arxiv_url": "https://arxiv.org/abs/2511.03571v2",
     "arxiv_title": "OneOcc: Semantic Occupancy Prediction for Legged Robots with a Single Panoramic Camera",
     "arxiv_author_roster_hash": "1a74d81293aa3f105df22da353be8a598c5995c13618baeb3f07e9dd96ee5809"
+  },
+  "22a7cbca1357257659c4e07c": {
+    "related_source": {
+      "title": "X-band Radar Non-Line-of-Sight Imaging",
+      "original_url": "https://openaccess.thecvf.com/content/CVPR2026/html/Du_X-band_Radar_Non-Line-of-Sight_Imaging_CVPR_2026_paper.html",
+      "url": "https://princeton-computational-imaging.github.io/XBandNlos/",
+      "label": "官方日程列出的资源",
+      "evidence_url": "https://cvpr.thecvf.com/virtual/2026/poster/38523"
+    }
+  },
+  "277efc22691963750762b1cf": {
+    "related_source": {
+      "title": "Point4Cast: Streaming Dynamic Scene Reconstruction and Forecasting",
+      "original_url": "https://openaccess.thecvf.com/content/CVPR2026/html/Liu_Point4Cast_Streaming_Dynamic_Scene_Reconstruction_and_Forecasting_CVPR_2026_paper.html",
+      "url": "https://merl.com/research/highlights/point4cast",
+      "label": "官方日程列出的资源",
+      "evidence_url": "https://cvpr.thecvf.com/virtual/2026/poster/37067"
+    }
+  },
+  "9efa1d9043d8006634a80eae": {
+    "related_source": {
+      "title": "OpenVO: Open-World Visual Odometry with Temporal Dynamics Awareness",
+      "original_url": "https://openaccess.thecvf.com/content/CVPR2026/html/Nguyen_OpenVO_Open-World_Visual_Odometry_with_Temporal_Dynamics_Awareness_CVPR_2026_paper.html",
+      "url": "https://openvo.github.io/",
+      "label": "官方日程列出的资源",
+      "evidence_url": "https://cvpr.thecvf.com/virtual/2026/poster/36944"
+    }
+  },
+  "3f75ab493929dbdb1e24aa69": {
+    "related_source": {
+      "title": "LNEM: Lunar Neural Elevation Model",
+      "original_url": "https://openaccess.thecvf.com/content/CVPR2026/html/Lee_LNEM_Lunar_Neural_Elevation_Model_CVPR_2026_paper.html",
+      "url": "https://viewlab-group.github.io/LNEM/",
+      "label": "官方日程列出的资源",
+      "evidence_url": "https://cvpr.thecvf.com/virtual/2026/poster/38574"
+    }
+  },
+  "c4ed4ab303c38f4957147b62": {
+    "related_source": {
+      "title": "TimeBridge: Self-Supervised Video Representation Learning via Start-End Joint Embedding and In-Between Frame Prediction",
+      "original_url": "https://openaccess.thecvf.com/content/CVPR2026/html/Wang_TimeBridge_Self-Supervised_Video_Representation_Learning_via_Start-End_Joint_Embedding_and_CVPR_2026_paper.html",
+      "url": "https://heisen-wang.github.io/timebridge.github.io/",
+      "label": "官方日程列出的资源",
+      "evidence_url": "https://cvpr.thecvf.com/virtual/2026/poster/38530"
+    }
+  },
+  "c9415e059bbb908dc14bf668": {
+    "related_source": {
+      "title": "SliderEdit: Continuous Image Editing with Fine-Grained Instruction Control",
+      "original_url": "https://openaccess.thecvf.com/content/CVPR2026/html/Zarei_SliderEdit_Continuous_Image_Editing_with_Fine-Grained_Instruction_Control_CVPR_2026_paper.html",
+      "url": "https://armanzarei.github.io/SliderEdit/",
+      "label": "官方日程列出的资源",
+      "evidence_url": "https://cvpr.thecvf.com/virtual/2026/poster/37433"
+    }
+  },
+  "53e6ef4b4f242ebd54f856cc": {
+    "related_source": {
+      "title": "Correspondence-Attention Alignment for Multi-View Diffusion Models",
+      "original_url": "https://openaccess.thecvf.com/content/CVPR2026/html/Kwon_Correspondence-Attention_Alignment_for_Multi-View_Diffusion_Models_CVPR_2026_paper.html",
+      "url": "https://cvlab-kaist.github.io/CAMEO/",
+      "label": "官方日程列出的资源",
+      "evidence_url": "https://cvpr.thecvf.com/virtual/2026/poster/36667"
+    }
   }
 }

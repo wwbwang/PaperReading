@@ -388,7 +388,14 @@
   "24e418585259bf1c0c3c6349": {
     "arxiv_url": "https://arxiv.org/abs/2604.07923v3",
     "arxiv_title": "Stitch4D: 4D Urban Reconstruction from Sparse Multi-Location Observations via Spatio-Temporal Interpolation",
-    "arxiv_author_roster_hash": "d2c29a1f03a63aa7504a4e4adad9a1718e228bb1f4a9d2a2c038e1b63a6f3126"
+    "arxiv_author_roster_hash": "d2c29a1f03a63aa7504a4e4adad9a1718e228bb1f4a9d2a2c038e1b63a6f3126",
+    "related_source": {
+      "title": "Stitch4D: 4D Urban Reconstruction from Sparse Multi-Location Observations via Spatio-Temporal Interpolation",
+      "original_url": "https://wacv.thecvf.com/virtual/2027/poster/1949",
+      "url": "https://stitch4d-project-page.vercel.app/",
+      "label": "官方日程列出的资源",
+      "evidence_url": "https://wacv.thecvf.com/virtual/2027/poster/1949"
+    }
   },
   "24eea090bdf15402ccf1388d": {
     "arxiv_url": "https://arxiv.org/abs/2611.03377v1",
@@ -586,7 +593,14 @@
   "3a431832feb0c8eb8601ba08": {
     "arxiv_url": "https://arxiv.org/abs/2610.22606v1",
     "arxiv_title": "Three LiDARs, Twenty-Five Datasets: Cross-Source Generalization in Tree-Species Recognition",
-    "arxiv_author_roster_hash": "34d61f7e9139584c2ff4bfedd6dbe220fd75966faf8d86296ea3545700734a65"
+    "arxiv_author_roster_hash": "34d61f7e9139584c2ff4bfedd6dbe220fd75966faf8d86296ea3545700734a65",
+    "related_source": {
+      "title": "Three LiDARs, Twenty-Five Datasets: Cross-Source Generalization in Tree-Species Recognition",
+      "original_url": "https://wacv.thecvf.com/virtual/2027/poster/1857",
+      "url": "https://www.jaejoonglee.com/wacv27_forspecies20k/",
+      "label": "官方日程列出的资源",
+      "evidence_url": "https://wacv.thecvf.com/virtual/2027/poster/1857"
+    }
   },
   "3b7c3036f8badb189d906a9d": {
     "arxiv_url": "https://arxiv.org/abs/2607.10321v1",
@@ -629,12 +643,26 @@
   "3dd3d622c2ce0ef1f1f98276": {
     "arxiv_url": "https://arxiv.org/abs/2611.10575v1",
     "arxiv_title": "ROLECUE: Diagnosing Cross-Lingual Role-Binding Failures in Vision-Language Models",
-    "arxiv_author_roster_hash": "cc97eff1ae8cdcc2515af35cbac80e563b5f7626ccb2cde020c268f57031c5be"
+    "arxiv_author_roster_hash": "cc97eff1ae8cdcc2515af35cbac80e563b5f7626ccb2cde020c268f57031c5be",
+    "related_source": {
+      "title": "ROLECUE: Diagnosing Cross-Lingual Role-Binding Failures in Vision-Language Models",
+      "original_url": "https://wacv.thecvf.com/virtual/2027/poster/2494",
+      "url": "https://github.com/NiazTahi/ROLECUE",
+      "label": "官方日程列出的资源",
+      "evidence_url": "https://wacv.thecvf.com/virtual/2027/poster/2494"
+    }
   },
   "3e3dd38c4c37c3f8a19eca45": {
     "arxiv_url": "https://arxiv.org/abs/2501.13558v5",
     "arxiv_title": "GoDe: Gaussians on Demand for Backbone-Agnostic Progressive Compression",
-    "arxiv_author_roster_hash": "46f7cf834b67937ba688f1387d9ca2b55fbeed11633e44caa5ad1f0808fba113"
+    "arxiv_author_roster_hash": "46f7cf834b67937ba688f1387d9ca2b55fbeed11633e44caa5ad1f0808fba113",
+    "related_source": {
+      "title": "GoDe: Gaussians on Demand for Backbone-Agnostic Progressive Compression",
+      "original_url": "https://wacv.thecvf.com/virtual/2027/poster/2039",
+      "url": "https://github.com/gaussians-on-demand/GoDe",
+      "label": "官方日程列出的资源",
+      "evidence_url": "https://wacv.thecvf.com/virtual/2027/poster/2039"
+    }
   },
   "3e3f73a82359b7c24dd095cd": {
     "arxiv_url": "https://arxiv.org/abs/2610.36079v1",
@@ -819,7 +847,14 @@
   "551e3650f74611e2d9d7651c": {
     "arxiv_url": "https://arxiv.org/abs/2611.23891v1",
     "arxiv_title": "SixthView: A Benchmark for Hidden-View Reconstruction and 3D Assembly Reasoning",
-    "arxiv_author_roster_hash": "ae1dc410c43338d645d8302cbcc109bc17235967c7c3efb599fc8a84685d3335"
+    "arxiv_author_roster_hash": "ae1dc410c43338d645d8302cbcc109bc17235967c7c3efb599fc8a84685d3335",
+    "related_source": {
+      "title": "SixthView: A Benchmark for Hidden-View Reconstruction and 3D Assembly Reasoning",
+      "original_url": "https://wacv.thecvf.com/virtual/2027/poster/2587",
+      "url": "https://facebookresearch.github.io/sixthview_benchmark/",
+      "label": "官方日程列出的资源",
+      "evidence_url": "https://wacv.thecvf.com/virtual/2027/poster/2587"
+    }
   },
   "5533bf66f129a5a6a5b8721b": {
     "arxiv_url": "https://arxiv.org/abs/2611.09987v1",
@@ -1115,7 +1150,14 @@
   "73a97e9d9cad49f1f3626451": {
     "arxiv_url": "https://arxiv.org/abs/2611.02751v1",
     "arxiv_title": "Pair-Relative Partial Equivariance for Rotation-Robust Keypoint Descriptor Matching",
-    "arxiv_author_roster_hash": "96d3e5dbb7d6564fcfc33dcdd6219aad8bbbcecb3ebf0d8c66c7521c427fb1fb"
+    "arxiv_author_roster_hash": "96d3e5dbb7d6564fcfc33dcdd6219aad8bbbcecb3ebf0d8c66c7521c427fb1fb",
+    "related_source": {
+      "title": "Pair-Relative Partial Equivariance for Rotation-Robust Keypoint Descriptor Matching",
+      "original_url": "https://wacv.thecvf.com/virtual/2027/poster/1680",
+      "url": "https://bluedream1121.github.io/PaSteer-WACV27/",
+      "label": "官方日程列出的资源",
+      "evidence_url": "https://wacv.thecvf.com/virtual/2027/poster/1680"
+    }
   },
   "73d461ece81381cd8268dfd3": {
     "arxiv_url": "https://arxiv.org/abs/2611.09130v1",
@@ -1961,7 +2003,14 @@
   "d3d0dfe218093ce9ccea24e3": {
     "arxiv_url": "https://arxiv.org/abs/2611.03283v1",
     "arxiv_title": "ReVA-HPE: Relative 6DoF Head Pose Estimation with Synthetic Pose Supervision and Personalized Virtual Anchors",
-    "arxiv_author_roster_hash": "0279c04f0c4cd7326f5a15422c0a75da16ea7b496f2962e598cc35e9e2292c02"
+    "arxiv_author_roster_hash": "0279c04f0c4cd7326f5a15422c0a75da16ea7b496f2962e598cc35e9e2292c02",
+    "related_source": {
+      "title": "ReVA-HPE: Relative 6DoF Head Pose Estimation with Synthetic Pose Supervision and Personalized Virtual Anchors",
+      "original_url": "https://wacv.thecvf.com/virtual/2027/poster/2279",
+      "url": "https://vasilikivas.github.io/ReVA-HPE/",
+      "label": "官方日程列出的资源",
+      "evidence_url": "https://wacv.thecvf.com/virtual/2027/poster/2279"
+    }
   },
   "d45f51c95655f3e5e294d3db": {
     "arxiv_url": "https://arxiv.org/abs/2611.10699v1",
@@ -2707,5 +2756,68 @@
       "https://wacv.thecvf.com/virtual/2027/poster/2585",
       "https://arxiv.org/abs/2612.01508v1"
     ]
+  },
+  "6a33561683d6650a44445f15": {
+    "related_source": {
+      "title": "BAR: End-to-End Framework for Human Pose Similarity via Bone-wise Angular Regression",
+      "original_url": "https://wacv.thecvf.com/virtual/2027/poster/1931",
+      "url": "https://prefkim.github.io/BAR/",
+      "label": "官方日程列出的资源",
+      "evidence_url": "https://wacv.thecvf.com/virtual/2027/poster/1931"
+    }
+  },
+  "bb6270f070e68ce86d9369b1": {
+    "related_source": {
+      "title": "RefRoute: Connectivity-Preserving Routing for Part-Level Multi-Reference Composition",
+      "original_url": "https://wacv.thecvf.com/virtual/2027/poster/2424",
+      "url": "https://github.com/IMJeongseon/RefRoute",
+      "label": "官方日程列出的资源",
+      "evidence_url": "https://wacv.thecvf.com/virtual/2027/poster/2424"
+    }
+  },
+  "ba384fa674284ba5b51fe051": {
+    "related_source": {
+      "title": "RadPose: ISAC-based RF 3D Human Pose Estimation",
+      "original_url": "https://wacv.thecvf.com/virtual/2027/poster/1842",
+      "url": "https://geo-zhou.com/projects/2027-radpose/",
+      "label": "官方日程列出的资源",
+      "evidence_url": "https://wacv.thecvf.com/virtual/2027/poster/1842"
+    }
+  },
+  "967f262ed17a3be6f3f84705": {
+    "related_source": {
+      "title": "ANCHOR: Adaptive Non-parametric Continual Hyperspherical Open-set Recognition for Home-Robot Object Recognition",
+      "original_url": "https://wacv.thecvf.com/virtual/2027/poster/2707",
+      "url": "https://ninerishav.github.io/ANCHOR/",
+      "label": "官方日程列出的资源",
+      "evidence_url": "https://wacv.thecvf.com/virtual/2027/poster/2707"
+    }
+  },
+  "651e158a18ae07a9dd1aec3d": {
+    "related_source": {
+      "title": "From Photographs to Segmentation: CAD-Independent 3D Scene Construction for EV Battery Disassembly",
+      "original_url": "https://wacv.thecvf.com/virtual/2027/poster/1991",
+      "url": "https://photo-to-sim.github.io/",
+      "label": "官方日程列出的资源",
+      "evidence_url": "https://wacv.thecvf.com/virtual/2027/poster/1991"
+    }
+  },
+  "c526e7f4dcfe6f4b6955cf03": {
+    "related_source": {
+      "title": "Inferring Vertical Air Flow by Spaceborne Imaging",
+      "original_url": "https://wacv.thecvf.com/virtual/2027/poster/1779",
+      "url": "https://dordanino12.github.io/Inferring-Vertical-Air-Flow/",
+      "label": "官方日程列出的资源",
+      "evidence_url": "https://wacv.thecvf.com/virtual/2027/poster/1779"
+    }
+  },
+  "ca0868a808cccc005e80e198": {
+    "related_source": {
+      "title": "EGODELTA: From Egocentric Scene Change to 3D Attachment Targets for Agricultural Manipulation",
+      "original_url": "https://wacv.thecvf.com/virtual/2027/poster/2196",
+      "url": "https://namhkoh.github.io/WACV2027_EgoDelta/",
+      "label": "官方日程列出的资源",
+      "evidence_url": "https://wacv.thecvf.com/virtual/2027/poster/2196"
+    }
   }
 }
