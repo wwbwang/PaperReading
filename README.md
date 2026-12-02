@@ -328,6 +328,8 @@ npm test
 
 ICLR 2026 按论坛 ID 核对官方结构化日程，确认 223 篇有时段的口头报告和 5,311 篇有时段与展板的已录取海报。详情标签直接链接对应场次。另保留历史日程存档中仍可核实展板的 7 篇海报，并沿用 224 篇 Oral 的录取分类。运行 `python scripts/sync_iclr_2026_posters.py --refresh` 可刷新官方来源，后续重新构建 ICLR 2026 页面。 [官方结构化日程](https://iclr.cc/static/virtual/data/iclr-2026-orals-posters.json)
 
+ICLR 2026、ICML 2025 和 ICML 2026 分别为 3,530、2,105 和 3,353 篇论文关联了公开的官方幻灯片或海报。论文详情和单篇阅读页各显示一个资料入口，有幻灯片时优先显示。按正式论坛 ID 和题名或已核实的题名变体关联。口头报告使用临时编号时，按同赛道关联的海报确认正式论坛 ID。ICML 受邀期刊展示按官方日程或出版链接与题名核对。逐篇证据保存在 `library/paper-links/`。运行 `python scripts/sync_ml_resources.py --refresh` 后重新构建相应届次即可更新。 [ICLR 2026 官方资料](https://iclr.cc/Downloads/2026) · [ICML 2025 官方资料](https://icml.cc/Downloads/2025) · [ICML 2026 官方资料](https://icml.cc/Downloads/2026)
+
 `scripts/paper_venues.py` 维护 24 个来源：ICLR、CVPR、ICCV、ECCV、NeurIPS、ICML、AAAI、IJCAI、WACV、BMVC、ACCV、ACM MM、ICIP、ICASSP、SIGGRAPH；TPAMI、IJCV、TIP、TCSVT、TMM、TCI、Pattern Recognition；NTIRE、AIM。首页提供每个来源的三个年份入口，区分已采集记录、单双年不举办和公开数据暂未取得。
 
 SIGGRAPH 位于 TPAMI 后、ICCV 前，提供 2025–2027 年入口。收录范围为 SIGGRAPH 正式出版的 Technical Papers。遇到仅有日程简介的条目会标明来源。下载记录及原始响应保存在本地 `library/siggraph/<year>/`，可用 `python scripts/sync_library.py --venues siggraph` 更新，再运行 `python scripts/build_library.py --venues siggraph` 构建并更新首页。
