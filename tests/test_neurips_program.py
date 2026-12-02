@@ -45,6 +45,31 @@ class NeurIPSProgramTests(unittest.TestCase):
         self.assertEqual(journal_paper_links("AoS", article.rsplit("/", 1)[0]), {})
         self.assertEqual(journal_paper_links("TMLR", "https://github.com/author/project"), {})
 
+    def test_program_media_requires_visible_same_event_and_prefers_slides(self):
+        forum = "abcDef1234"
+        url = f"https://openreview.net/forum?id={forum}"
+        paper = {"id": forum, "title": "Paper", "paper_url": url}
+        event = {"id": 123, "visible": True, "eventtype": "Poster", "name": "Paper",
+                 "sourceurl": "main", "virtualsite_url": "/virtual/2026/poster/123", "paper_url": url, "url": url}
+        poster = {"visible": True, "type": "Poster", "name": "Poster",
+                  "file": "/media/PosterPDFs/NeurIPS%202026/123.png"}
+        slides = {"visible": True, "type": "PDF", "name": "Slides", "uri": "/media/neurips-2026/Slides/123_aBc.pdf"}
+        with tempfile.TemporaryDirectory() as folder:
+            directory = Path(folder)
+            hidden = [dict(poster, visible=False), dict(slides, uri=slides["uri"].replace("123", "456"))]
+            self.assertEqual(record_program_resources(2026, [paper], [dict(event, eventmedia=hidden)], {"main"}, directory), 0)
+            public = dict(event, eventmedia=[poster, slides])
+            self.assertEqual(record_program_resources(2026, [paper], [public], {"main"}, directory), 1)
+            path = directory / "neurips-2026.json"
+            source = json.loads(path.read_text())[forum]["related_source"]
+            self.assertEqual(source["url"], "https://neurips.cc" + slides["uri"])
+            self.assertEqual(source["label"], "NeurIPS 官方幻灯片")
+            path.unlink()
+            self.assertEqual(record_program_resources(2026, [paper], [dict(public, eventmedia=[poster])],
+                                                      {"main"}, directory), 1)
+            self.assertEqual(json.loads(path.read_text())[forum]["related_source"]["url"],
+                             "https://neurips.cc" + poster["file"])
+
     def test_publisher_feeds_identify_journal_posters_only_for_the_expected_edition(self):
         for url, expected in [
             ("https://api.github.com/repos/JmlrOrg/v25", "JMLR"),

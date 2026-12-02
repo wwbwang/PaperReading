@@ -207,6 +207,22 @@ def record_research_pdf_links(year, papers, events, tracks, source, directory):
     return len(updates)
 
 
+def program_presentation_media(year, event):
+    event_id = str(event["id"])
+    if not event_id.isascii() or not event_id.isdigit():
+        return "", ""
+    suffix = r"(?:_[A-Za-z0-9]+)?"
+    for kind, name, field, path, label in (
+        ("PDF", "Slides", "uri", rf"/media/neurips-{year}/Slides/{event_id}{suffix}\.pdf", "NeurIPS 官方幻灯片"),
+        ("Poster", "Poster", "file", rf"/media/PosterPDFs/NeurIPS%20{year}/{event_id}{suffix}\.png", "NeurIPS 官方海报"),
+    ):
+        matches = {item[field] for item in (event.get("eventmedia") or []) if item.get("visible") is True
+                   and item.get("type") == kind and item.get("name") == name and re.fullmatch(path, item.get(field) or "")}
+        if len(matches) == 1:
+            return "https://neurips.cc" + matches.pop(), label
+    return "", ""
+
+
 def record_program_resources(year, papers, events, tracks, directory):
     """Keep resources linked by the official program to the same forum and title."""
     links = verified_links("neurips", year, directory)
@@ -225,15 +241,17 @@ def record_program_resources(year, papers, events, tracks, directory):
         titles = (paper["title"], *paper.get("title_aliases", ()))
         if path != f"/virtual/{year}/poster/{event['id']}" or title_key(event["name"]) not in map(title_key, titles):
             continue
-        if not (url := program_resource_url(event.get("url"))):
-            continue
-        if urlsplit(url).hostname in {"arxiv.org", "doi.org", "openreview.net", "neurips.cc", "proceedings.neurips.cc"}:
-            continue
         existing = [paper.get(field) for field in ("paper_url", "pdf_url", "program_url", "arxiv_url")]
-        if url in existing or url == links.get(forum, {}).get("arxiv_url"):
+        existing.append(links.get(forum, {}).get("arxiv_url"))
+        url = program_resource_url(event.get("url"))
+        label = "官方日程列出的资源"
+        if (not url or url in existing or urlsplit(url).hostname in
+                {"arxiv.org", "doi.org", "openreview.net", "neurips.cc", "proceedings.neurips.cc"}):
+            url, label = program_presentation_media(year, event)
+        if not url or url in existing:
             continue
         record = {"title": paper["title"], "original_url": paper["paper_url"], "url": url,
-                  "label": "官方日程列出的资源", "evidence_url": "https://neurips.cc" + path}
+                  "label": label, "evidence_url": "https://neurips.cc" + path}
         if resources.setdefault(forum, record) != record:
             conflicts.add(forum)
     for forum in conflicts:
