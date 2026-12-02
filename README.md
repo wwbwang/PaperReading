@@ -392,6 +392,10 @@ python scripts/build_library.py --venues ijcai ijcv eccv --years 2025 2026
 
 Crossref 期刊同步会核对分页返回的唯一 DOI 数量。刷新同一来源时会保留此前的响应内容，已发布快照继续按清单中的 SHA-256 读取原版本。
 
+2026-12-02（UTC）核对期刊新增登记，TPAMI 2026 增至 1,363 条，TIP 2026 增至 870 条。其中 5 篇按题名和完整署名关联了固定版本的作者预印本，读者可打开外部摘要。Pattern Recognition 另有 4 篇从 2026 年提前出版记录转入 2027 年卷期，两年分别收录 2,591 和 696 条。 [Crossref 期刊登记](https://api.crossref.org/journals/0031-3203/works?filter=from-pub-date%3A2027-01-01%2Cuntil-pub-date%3A2027-12-31%2Ctype%3Ajournal-article&rows=1000) · [作者预印本示例](https://arxiv.org/abs/2608.29137v1)
+
+处理期刊发表年份变更时，先刷新新年份，再运行 `python -m scripts.reconcile_journal_years --venue pr --from-year 2026 --to-year 2027`，随后构建两年页面。脚本要求两届快照的 DOI、题名和完整署名相符，且 Crossref 的新出版登记时间晚于原登记。摘要或阅读链接只存在于旧记录时保留两条记录供核对。已确认迁移的记录沿用论文 ID，旧书签与阅读状态归入新年份。
+
 北京时间 12 月 3 日，从已核实的固定版 arXiv 作者稿补入 ICIP 2026 的 137 篇、TPAMI 2026 的 23 篇和 ICASSP 2026 的 30 篇的 Keywords 或 Index Terms。论文详情链接到逐篇作者稿，已有出版方关键词优先。安装 `beautifulsoup4` 后，运行 `python -m scripts.collect_arxiv_keywords --editions icip/2026` 可继续核对已关联的稿件，随后用 `python scripts/sync_library.py --apply-local --venues icip --years 2026` 合入快照。采集按 arXiv 公布的 15 秒爬取间隔逐篇进行，遇到 HTTP 429 停止。 [关键词示例](https://arxiv.org/html/2612.01327v1) · [arXiv 爬取规则](https://arxiv.org/robots.txt)
 
 缺失摘要按出版 DOI 和题名核对，每条保留来源链接。运行 `python scripts/abstract_pr.py --editions pr/2026` 可核对大学论文库和公开存档。`python scripts/abstract_semantic_scholar.py --venues pr --years 2025 2026 2027 --exact-doi` 只批查本地缺摘要的 DOI，并缓存每批响应。随后运行 `python scripts/sync_library.py --apply-local` 将补录内容合入论文库。
