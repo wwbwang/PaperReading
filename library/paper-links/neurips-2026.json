@@ -10984,7 +10984,14 @@
     "arxiv_url": "https://arxiv.org/abs/2605.13190v1",
     "arxiv_title": "N-vium: Mixture-of-Exits Transformer for Accelerated Exact Generation",
     "arxiv_author_roster_hash": "9ee65d8436c41d7bf6d6cfb22593c206331a06e87e9d3a71442d619f7bfbe84b",
-    "source_url": "https://api.datacite.org/dois/10.48550/arxiv.2605.13190"
+    "source_url": "https://api.datacite.org/dois/10.48550/arxiv.2605.13190",
+    "related_source": {
+      "title": "N-vium: Mixture-of-Exits Transformer for Accelerated Exact Generation",
+      "original_url": "https://neurips.cc/virtual/2026/poster/154834",
+      "url": "https://github.com/ETH-DISCO/n-vium",
+      "label": "官方日程列出的资源",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/154834"
+    }
   },
   "AcOoZ44WpN": {
     "arxiv_url": "https://arxiv.org/abs/2611.07431v1",
@@ -29161,7 +29168,14 @@
     "arxiv_url": "https://arxiv.org/abs/2609.04031v1",
     "arxiv_title": "DSAQuant: Denoising-Stage-Aligned Quantization-Aware Training for Video Generation",
     "arxiv_author_roster_hash": "b25ecdd3f8ebf82ae8b9dfc627157bc390765c95a187ae2c5da190b194b7993a",
-    "source_url": "https://api.datacite.org/dois/10.48550/arxiv.2609.04031"
+    "source_url": "https://api.datacite.org/dois/10.48550/arxiv.2609.04031",
+    "related_source": {
+      "title": "DSAQuant: Denoising-Stage-Aligned Quantization-Aware Training for Video Generation",
+      "original_url": "https://neurips.cc/virtual/2026/poster/150894",
+      "url": "https://neurips.cc/media/PosterPDFs/NeurIPS%202026/150894.png",
+      "label": "NeurIPS 官方海报",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/150894"
+    }
   },
   "edcYZi5wbN": {
     "arxiv_url": "https://arxiv.org/abs/2605.08786v4",
@@ -30058,7 +30072,14 @@
     "arxiv_url": "https://arxiv.org/abs/2605.16142v2",
     "arxiv_title": "Property-Guided LLM Program Synthesis for Planning",
     "arxiv_author_roster_hash": "9bce7a474c0b56558173f4e58e0564e1ffbe7f7b6af78fcc266fd3e15f25439b",
-    "source_url": "https://api.datacite.org/dois/10.48550/arxiv.2605.16142"
+    "source_url": "https://api.datacite.org/dois/10.48550/arxiv.2605.16142",
+    "related_source": {
+      "title": "Property-Guided LLM Program Synthesis for Planning",
+      "original_url": "https://neurips.cc/virtual/2026/poster/150731",
+      "url": "https://neurips.cc/media/PosterPDFs/NeurIPS%202026/150731.png",
+      "label": "NeurIPS 官方海报",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/150731"
+    }
   },
   "frpCLd0FIr": {
     "arxiv_url": "https://arxiv.org/abs/2609.30556v1",
@@ -30134,7 +30155,14 @@
     "arxiv_url": "https://arxiv.org/abs/2611.16560v1",
     "arxiv_title": "When and How SignSGD Outperforms SGD: A Functional Scaling Law Perspective",
     "arxiv_author_roster_hash": "5fb787b1aaf7e2f403eed4f154d604ef61e4c1699579f62ed6eb2e07b9ec50cd",
-    "source_url": "https://api.datacite.org/dois/10.48550/arxiv.2611.16560"
+    "source_url": "https://api.datacite.org/dois/10.48550/arxiv.2611.16560",
+    "related_source": {
+      "title": "When and How SignSGD Outperforms SGD: A Functional Scaling Law Perspective",
+      "original_url": "https://neurips.cc/virtual/2026/poster/150706",
+      "url": "https://neurips.cc/media/PosterPDFs/NeurIPS%202026/150706.png",
+      "label": "NeurIPS 官方海报",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/150706"
+    }
   },
   "g80dWNtFDe": {
     "arxiv_url": "https://arxiv.org/abs/2608.00989v2",
@@ -34578,7 +34606,14 @@
     "arxiv_url": "https://arxiv.org/abs/2607.14940v2",
     "arxiv_title": "Causal Inference for Sequential Settings under Interference and Latent Confounding",
     "arxiv_author_roster_hash": "a1b824fb32b3945dbd5d6c076fa7d3ce18ac6a510bc99a8a1d10fb386ccd4236",
-    "source_url": "https://api.datacite.org/dois/10.48550/arxiv.2607.14940"
+    "source_url": "https://api.datacite.org/dois/10.48550/arxiv.2607.14940",
+    "related_source": {
+      "title": "Causal Inference for Sequential Settings under Interference and Latent Confounding",
+      "original_url": "https://neurips.cc/virtual/2026/poster/149757",
+      "url": "https://neurips.cc/media/PosterPDFs/NeurIPS%202026/149757.png",
+      "label": "NeurIPS 官方海报",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/149757"
+    }
   },
   "nbQX2MRjCm": {
     "arxiv_url": "https://arxiv.org/abs/2611.12031v1",
@@ -35156,7 +35191,14 @@
     "arxiv_url": "https://arxiv.org/abs/2610.25966v1",
     "arxiv_title": "Behavioral Probes for Information Flow in LLM Swarms",
     "arxiv_author_roster_hash": "610d54df4c9040eec0dce71c8e77933275e32b35f54045767cdaaec78c86e89d",
-    "source_url": "https://api.datacite.org/dois/10.48550/arxiv.2610.25966"
+    "source_url": "https://api.datacite.org/dois/10.48550/arxiv.2610.25966",
+    "related_source": {
+      "title": "Behavioral Probes for Information Flow in LLM Swarms",
+      "original_url": "https://neurips.cc/virtual/2026/poster/149644",
+      "url": "https://neurips.cc/media/PosterPDFs/NeurIPS%202026/149644.png",
+      "label": "NeurIPS 官方海报",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/149644"
+    }
   },
   "oYnS7HBW5L": {
     "arxiv_url": "https://arxiv.org/abs/2606.04757v2",
@@ -37205,7 +37247,14 @@
     "arxiv_url": "https://arxiv.org/abs/2606.23080v1",
     "arxiv_title": "AudioCALM: Continuous Autoregressive Language Modeling for Universal Audio Generation",
     "arxiv_author_roster_hash": "aca06c99b20106eaf10f8eb606ae588516259e797cb9ee209b75db3db6a6cf84",
-    "source_url": "https://api.datacite.org/dois/10.48550/arxiv.2606.23080"
+    "source_url": "https://api.datacite.org/dois/10.48550/arxiv.2606.23080",
+    "related_source": {
+      "title": "AudioCALM: Continuous Autoregressive Language Modeling for Universal Audio Generation",
+      "original_url": "https://neurips.cc/virtual/2026/poster/149240",
+      "url": "https://neurips.cc/media/PosterPDFs/NeurIPS%202026/149240.png",
+      "label": "NeurIPS 官方海报",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/149240"
+    }
   },
   "rtm9VdoJ3N": {
     "arxiv_url": "https://arxiv.org/abs/2611.19382v1",
@@ -69027,6 +69076,105 @@
       "url": "https://neurips.cc/media/PosterPDFs/NeurIPS%202026/150259.png",
       "label": "NeurIPS 官方海报",
       "evidence_url": "https://neurips.cc/virtual/2026/poster/150259"
+    }
+  },
+  "m5QXsXgA5p": {
+    "related_source": {
+      "title": "Safe, or Simply Incapable? Rethinking Safety Evaluation for Phone-Use Agents",
+      "original_url": "https://openreview.net/forum?id=m5QXsXgA5p",
+      "url": "https://github.com/tangzhy/PhoneSafety",
+      "label": "官方日程列出的资源",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/139084"
+    }
+  },
+  "V35878j7OK": {
+    "related_source": {
+      "title": "Natural Synthesis: Outperforming Reactive Synthesis Tools with Large Reasoning Models",
+      "original_url": "https://neurips.cc/virtual/2026/poster/152164",
+      "url": "https://finkbeiner.groups.cispa.de/natural-synthesis/",
+      "label": "官方日程列出的资源",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/152164"
+    }
+  },
+  "UFTQ6XUIb3": {
+    "related_source": {
+      "title": "Decomposing the modulation of interactions between neuronal populations",
+      "original_url": "https://neurips.cc/virtual/2026/poster/152282",
+      "url": "https://neurips.cc/media/PosterPDFs/NeurIPS%202026/152282.png",
+      "label": "NeurIPS 官方海报",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/152282"
+    }
+  },
+  "55epurix4x": {
+    "related_source": {
+      "title": "More Expressive Feedforward Layers: Part I. Token-Adaptive Mixing of Activations",
+      "original_url": "https://openreview.net/forum?id=55epurix4x",
+      "url": "https://neurips.cc/media/PosterPDFs/NeurIPS%202026/155502.png",
+      "label": "NeurIPS 官方海报",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/155502"
+    }
+  },
+  "xlRlrGTfwT": {
+    "related_source": {
+      "title": "Learning Cost-Efficient Autoscaling for Latency-Constrained Disaggregated LLM Serving",
+      "original_url": "https://neurips.cc/virtual/2026/poster/148443",
+      "url": "https://neurips.cc/media/PosterPDFs/NeurIPS%202026/148443.png",
+      "label": "NeurIPS 官方海报",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/148443"
+    }
+  },
+  "QYZFm5iY4H": {
+    "related_source": {
+      "title": "Beyond Incremental Beam Search for Compositional Explanations of Neurons",
+      "original_url": "https://openreview.net/forum?id=QYZFm5iY4H",
+      "url": "https://neurips.cc/media/PosterPDFs/NeurIPS%202026/152763.png",
+      "label": "NeurIPS 官方海报",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/152763"
+    }
+  },
+  "zcxTKrFsxv": {
+    "related_source": {
+      "title": "DisSparse: Pipelined Top-$p$ Sparse Attention for  Long-Context LLM Serving",
+      "original_url": "https://openreview.net/forum?id=zcxTKrFsxv",
+      "url": "https://neurips.cc/media/neurips-2026/Slides/148193.pdf",
+      "label": "NeurIPS 官方幻灯片",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/148193"
+    }
+  },
+  "9aiPOrUn3v": {
+    "related_source": {
+      "title": "ACQueReLlo: Alignment-Aware Constrained Quantization via Reinforcement Learning for Large Language Models",
+      "original_url": "https://neurips.cc/virtual/2026/poster/154964",
+      "url": "https://neurips.cc/media/PosterPDFs/NeurIPS%202026/154964.png",
+      "label": "NeurIPS 官方海报",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/154964"
+    }
+  },
+  "IWD04rKizN": {
+    "related_source": {
+      "title": "Clean-Label Poisoning for Gradient-Boosted Decision Trees",
+      "original_url": "https://neurips.cc/virtual/2026/poster/153815",
+      "url": "https://neurips.cc/media/PosterPDFs/NeurIPS%202026/153815.png",
+      "label": "NeurIPS 官方海报",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/153815"
+    }
+  },
+  "rwHd9hxvoh": {
+    "related_source": {
+      "title": "VSRo-200: A Romanian Visual Speech Recognition Dataset for Studying Supervision and Multimodal Robustness",
+      "original_url": "https://openreview.net/forum?id=rwHd9hxvoh",
+      "url": "https://github.com/vsro200/vsro200",
+      "label": "官方日程列出的资源",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/138997"
+    }
+  },
+  "dBVxJkzvkA": {
+    "related_source": {
+      "title": "Tail Wags the Model: Generalization and Membership Privacy Trade-offs of Sharpness-Aware Minimization",
+      "original_url": "https://openreview.net/forum?id=dBVxJkzvkA",
+      "url": "https://neurips.cc/media/PosterPDFs/NeurIPS%202026/151069.png",
+      "label": "NeurIPS 官方海报",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/151069"
     }
   }
 }
