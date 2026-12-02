@@ -140,6 +140,10 @@ NeurIPS 2025 的 Poster 筛选覆盖 5,703 篇，包括官方日程的 5,639 篇
 
 刷新 NeurIPS 官方日程时将上一版原始响应按 SHA-256 保存在 `library/neurips/<year>/raw/versions/`。各赛道日程数随结构化日程同步更新，会议录取和投稿统计保留各自的来源口径。
 
+12 月 2 日 14:06 UTC 取回的结构化日程列出 7,895 篇主赛道论文，其中 112 篇 Oral 和 291 篇 Spotlight。评估与数据集及立场论文赛道仍分别为 970 篇和 137 篇。三篇此前只在单篇页核实的主赛道论文重新出现。另有一篇退出结构化列表，但其巴黎海报页仍列出展位 P145，口头报告页仍列出独立场次，两个标签均保留。 [结构化日程](https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json) · [海报详情](https://neurips.cc/virtual/2026/loc/paris/poster/153300) · [口头报告详情](https://neurips.cc/virtual/2026/loc/paris/oral/153301)
+
+同批将官方日程列出的 3,178 个资源链接补到对应论文详情，逐条按 OpenReview 论坛与题名核对，沿用已有人工核实链接。Creative AI 的 Don Qui-CoPilot 和 Exploring Textual Guidance 另提供同题 Workshop 页面及相关作者预印本。OTel 补入作者项目仓库，会议状态沿用原记录。复查公开审稿归档的评估与数据集、立场论文及 Creative AI 样本，暂未取得新的审稿正文。 [Don Qui-CoPilot Workshop](https://aintheself.github.io/papers.html) · [Video-Robin 作者稿](https://arxiv.org/abs/2604.17656v2) · [OTel 作者仓库](https://github.com/farbodtavakkoli/OTel)
+
 下载上述版本中的对应文件后，可重新导入本地。命令会校验发布文件摘要，保留时间较新的缓存结果。
 
 ```sh

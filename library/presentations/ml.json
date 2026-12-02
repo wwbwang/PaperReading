@@ -45784,7 +45784,7 @@
   },
   "neurips/2026": {
     "source": "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
-    "scheduleNote": "按官方结构化日程的论坛 ID 合并场次。主赛道日程共 7,893 篇，含 113 篇 Oral、291 篇 Spotlight。Evaluations and Datasets 日程共 970 篇，含 15 篇 Oral、32 篇 Spotlight。Position 日程共 137 篇，含 5 篇 Oral、11 篇 Spotlight。结构化日程列出 8,996 篇有海报场次和展位的研究论文。另有 3 篇主赛道海报已通过官方单篇页面核对。",
+    "scheduleNote": "按官方结构化日程的论坛 ID 合并场次。主赛道日程共 7,895 篇，含 112 篇 Oral、291 篇 Spotlight。Evaluations and Datasets 日程共 970 篇，含 15 篇 Oral、32 篇 Spotlight。Position 日程共 137 篇，含 5 篇 Oral、11 篇 Spotlight。结构化日程列出 8,998 篇有海报场次和展位的研究论文。另有 1 篇主赛道海报已通过官方单篇页面核对。另有 1 篇主赛道口头报告已通过官方单篇页面核对。",
     "mainPosterPages": {
       "1NNDe1C284": "https://neurips.cc/virtual/2026/poster/155984",
       "82yEbCFK30": "https://neurips.cc/virtual/2026/poster/155141",
@@ -45800,7 +45800,8 @@
       "xDozosGMuJ": "https://neurips.cc/virtual/2026/poster/148527",
       "u8WasX4zQq": "https://neurips.cc/virtual/2026/loc/sydney/poster/148934",
       "M3Ecn7ndl6": "https://neurips.cc/virtual/2026/loc/paris/poster/153344",
-      "44Ctpt6ZWD": "https://neurips.cc/virtual/2026/loc/sydney/poster/155642"
+      "44Ctpt6ZWD": "https://neurips.cc/virtual/2026/loc/sydney/poster/155642",
+      "MHeZHmPRnt": "https://neurips.cc/virtual/2026/loc/paris/poster/153300"
     },
     "note": "Journal Presentation 筛选覆盖官方邀请名单的 88 篇论文，含 1 篇场次待核实，MLRC 复现赛道单列。邀请公告将 DINOv3 列在 JMLR 分组，详情的发表期刊按论文出版版本标为 TMLR。另有 2 条 Creative AI 海报已按官方单篇日程核对。",
     "groupSources": {
@@ -45922,7 +45923,6 @@
         "TransmissiveGS: Residual-Guided Disentangled Gaussian Splatting for Transmissive Scene Reconstruction and Rendering",
         "UECO: A Unified Encoder for Neural Combinatorial Optimization with Iterative Edge-Node Reasoning",
         "Uniform-in-Time Weak Propagation of Chaos in Shallow Neural Networks",
-        "Unifying Goal-Conditioned RL and Unsupervised Skill Learning via Control-Maximization",
         "Unlocking Volition: Proactive Intention Decoding via Interpretable Graph Learning of Multi-Region ECoG",
         "Video Forensic Self-Descriptions: Leveraging Temporally Distributed Forensic Microstructures for Zero-Shot Detection of AI-Generated Videos"
       ],
@@ -55826,6 +55826,17 @@
     "verified_at": "2026-12-02",
     "officialCounts": {
       "Poster": 9001
+    },
+    "mainOralPages": {
+      "MHeZHmPRnt": "https://neurips.cc/virtual/2026/loc/paris/oral/153301"
+    },
+    "groupEvidence": {
+      "Poster": {
+        "MHeZHmPRnt": "https://neurips.cc/virtual/2026/loc/paris/poster/153300"
+      },
+      "Oral": {
+        "MHeZHmPRnt": "https://neurips.cc/virtual/2026/loc/paris/oral/153301"
+      }
     }
   },
   "neurips/2027": {
