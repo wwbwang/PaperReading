@@ -446,6 +446,8 @@ WACV 2027 的历史记录 Sparse Groundings 已关联 ICML 2026 Mechanistic Inte
 
 点云 DCS-Net 的历史记录已关联作者主页列出的 arXiv v4。两版的第一作者、方法名称和摘要内容对应，题名和共同作者名单不同。站内详情单独标注作者稿，并保留旧日程署名和待核实状态。[arXiv v4](https://arxiv.org/abs/2402.02088v4) · [第一作者论文目录](https://gentlefress.github.io/publications/)
 
+12 月 2 日复核三条缺少直接论文链接的 WACV 2027 历史记录。Sparse Groundings 和点云 DCS-Net 可从详情打开上述相关版本。RefractFoam 暂未找到可核实的论文或作者稿入口。
+
 NeurIPS 2026 的 137 篇立场论文中，49 篇已关联 arXiv 版本。新增三篇按完整署名和论文内容复核，其中一篇的 arXiv 页面标记为 ICLR 2026 DL4Code 工作坊版，另一篇是使用不同题名的早期医疗 AI 作者稿。会议摘要、署名、论坛及审稿仍对应 NeurIPS 场次。逐篇依据保存在 `library/paper-links/neurips-2026.json`。[工作坊作者稿](https://arxiv.org/abs/2608.13566v1) · [早期医疗 AI 作者稿](https://arxiv.org/abs/2509.17334v1) · [额外审稿分配作者稿](https://arxiv.org/abs/2602.06078v1)
 
 12 月 2 日为 NeurIPS 2026 主赛道补入 3,827 个固定版本的 arXiv 入口。候选按论坛 ID 与会议记录关联，逐条核对 arXiv 在 DataCite 登记的题名、全体作者和版本，排除出版信息冲突及多篇共用的候选。正式会议的论文与审稿入口各自保留。可用 `python -m scripts.sync_neurips_arxiv_links /path/to/neurips-2026.parquet` 复核。 [候选目录固定版本](https://huggingface.co/datasets/ai-conferences/NeurIPS2026/tree/a8c99e29cf57820539485e02b6e2f91127d616ed/data) · [arXiv DOI 登记示例](https://api.datacite.org/dois/10.48550/arxiv.2605.29761)
@@ -547,6 +549,10 @@ PDF 开头不足以解析前两页时，可加 `--complete` 抓取并验证大�
 期刊刷新时，如同一 DOI 和题名的记录暂时缺少摘要，保留已有正文和来源。Pattern Recognition 卷期重新核对后，论文 `10.1016/j.patcog.2026.115395` 归入 2027 年，原入口跳转到新年份，已读和待读状态随记录转移。[Crossref 出版登记](https://api.crossref.org/works/10.1016/j.patcog.2026.115395)
 
 构建器在独立临时项目中使用规范 Data 编译器，按届发布，保留服务端口和其他来源。新页面保留上一版页面使用的首屏快照，正在加载的旧页面仍能取得数据。重建会检查发布清单中的必需文件。发现摘要分片或搜索索引缺失时，即使来源未变也会补齐。不可用年份展示原因及官方链接。标题、摘要和审稿正文使用本地 KaTeX 渲染行内及独立公式。正文中的粗体、斜体、下划线、上下标和 HTTP(S) 链接按行内样式呈现，支持嵌套。无法解析的公式显示原文。
+
+12 月 2 日按 Crossref 的 IEEE 出版登记刷新 TMM 2026，由 1,564 条增至 1,594 条。新录入论文均有摘要，原记录沿用原 ID。Optimal Brain Connection 的正式题名由 Towards 改为 Toward，按相同 DOI 和完整署名保留旧摘要与搜索别名，并补入 arXiv 作者稿及代码。PSUID 详情也提供作者代码入口。[TMM 出版登记](https://api.crossref.org/journals/1520-9210/works?filter=from-pub-date%3A2026-01-01%2Cuntil-pub-date%3A2026-12-31%2Ctype%3Ajournal-article&rows=0) · [Optimal Brain Connection 作者稿](https://arxiv.org/abs/2508.05521v1) · [PSUID 作者仓库](https://github.com/liux520/PSUID)
+
+同批为 CVPR、ICLR、TPAMI、TCSVT、ECCV 和 Pattern Recognition 的 10 篇图像复原及相关论文核对作者仓库。SLER-IR 的仓库目前列出发布计划，详情标注代码待发布。ICIP 2026 压缩计算报告的相关入口已直达慕尼黑工大单篇书目及 BibTeX。[作者论文目录](https://chaoren88.github.io/) · [SLER-IR 作者仓库](https://github.com/PSR666/SLER-IR) · [慕尼黑工大存档](https://mediatum.ub.tum.de/1857357)
 
 ## 首页与作者跟踪
 

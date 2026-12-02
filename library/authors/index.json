@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T11:09:15.735601+00:00",
+  "updated_at": "2026-12-02T12:24:16.921024+00:00",
   "years": [
     2025,
     2026,
@@ -1167,8 +1167,8 @@
           "venue": "tmm",
           "year": 2026,
           "status": "available",
-          "papers": 1564,
-          "publicAuthorPapers": 1564
+          "papers": 1594,
+          "publicAuthorPapers": 1594
         },
         {
           "venue": "tmm",
@@ -2164,8 +2164,8 @@
           "venue": "tmm",
           "year": 2026,
           "status": "available",
-          "papers": 1564,
-          "publicAuthorPapers": 1564
+          "papers": 1594,
+          "publicAuthorPapers": 1594
         },
         {
           "venue": "tmm",
@@ -3533,8 +3533,8 @@
           "venue": "tmm",
           "year": 2026,
           "status": "available",
-          "papers": 1564,
-          "publicAuthorPapers": 1564
+          "papers": 1594,
+          "publicAuthorPapers": 1594
         },
         {
           "venue": "tmm",
@@ -4281,8 +4281,8 @@
           "venue": "tmm",
           "year": 2026,
           "status": "available",
-          "papers": 1564,
-          "publicAuthorPapers": 1564
+          "papers": 1594,
+          "publicAuthorPapers": 1594
         },
         {
           "venue": "tmm",
@@ -5298,8 +5298,8 @@
           "venue": "tmm",
           "year": 2026,
           "status": "available",
-          "papers": 1564,
-          "publicAuthorPapers": 1564
+          "papers": 1594,
+          "publicAuthorPapers": 1594
         },
         {
           "venue": "tmm",
@@ -5969,8 +5969,8 @@
           "venue": "tmm",
           "year": 2026,
           "status": "available",
-          "papers": 1564,
-          "publicAuthorPapers": 1564
+          "papers": 1594,
+          "publicAuthorPapers": 1594
         },
         {
           "venue": "tmm",
@@ -6689,8 +6689,8 @@
           "venue": "tmm",
           "year": 2026,
           "status": "available",
-          "papers": 1564,
-          "publicAuthorPapers": 1564
+          "papers": 1594,
+          "publicAuthorPapers": 1594
         },
         {
           "venue": "tmm",
@@ -7464,8 +7464,8 @@
           "venue": "tmm",
           "year": 2026,
           "status": "available",
-          "papers": 1564,
-          "publicAuthorPapers": 1564
+          "papers": 1594,
+          "publicAuthorPapers": 1594
         },
         {
           "venue": "tmm",
@@ -9570,8 +9570,8 @@
           "venue": "tmm",
           "year": 2026,
           "status": "available",
-          "papers": 1564,
-          "publicAuthorPapers": 1564
+          "papers": 1594,
+          "publicAuthorPapers": 1594
         },
         {
           "venue": "tmm",
@@ -10426,8 +10426,8 @@
           "venue": "tmm",
           "year": 2026,
           "status": "available",
-          "papers": 1564,
-          "publicAuthorPapers": 1564
+          "papers": 1594,
+          "publicAuthorPapers": 1594
         },
         {
           "venue": "tmm",
@@ -12701,8 +12701,8 @@
           "venue": "tmm",
           "year": 2026,
           "status": "available",
-          "papers": 1564,
-          "publicAuthorPapers": 1564
+          "papers": 1594,
+          "publicAuthorPapers": 1594
         },
         {
           "venue": "tmm",
@@ -12949,7 +12949,7 @@
       },
       "evidence_retrieved_at": "2026-12-02T08:43:27.287589+00:00",
       "verifiedCount": 44,
-      "candidateCount": 45,
+      "candidateCount": 46,
       "papers": [
         {
           "key": "pr/2027/d28db330089c27d3e10c201e",
@@ -14156,6 +14156,32 @@
           "rating_mean": null,
           "rating_count": 0,
           "first_seen": "2026-11-24T11:41:30.588312+00:00"
+        },
+        {
+          "key": "tmm/2026/14c29ee4dc0b930fc005bf76",
+          "id": "14c29ee4dc0b930fc005bf76",
+          "title": "Adaptive Gaussian Prior based Video Moment Localization with Point-Level Annotation",
+          "venue": "tmm",
+          "venueLabel": "TMM",
+          "year": 2026,
+          "status": "Published",
+          "authors": [
+            "Liang Lyu",
+            "Chengyuan Zhang",
+            "Lei Zhu",
+            "Xin Chen",
+            "Lin Yuanbo Wu",
+            "Mohammed Bennamoun",
+            "Farid Boussaid",
+            "Shichao Zhang"
+          ],
+          "identity": "candidate",
+          "evidence_url": "",
+          "paper_url": "https://doi.org/10.1109/tmm.2026.3755600",
+          "pdf_url": "",
+          "rating_mean": null,
+          "rating_count": 0,
+          "first_seen": "2026-12-02T12:24:16.921024+00:00"
         },
         {
           "key": "tmm/2026/2dc2a862a7367a5a38e9751c",
@@ -15503,8 +15529,8 @@
           "venue": "tmm",
           "year": 2026,
           "status": "available",
-          "papers": 1564,
-          "publicAuthorPapers": 1564
+          "papers": 1594,
+          "publicAuthorPapers": 1594
         },
         {
           "venue": "tmm",
@@ -16106,8 +16132,8 @@
           "venue": "tmm",
           "year": 2026,
           "status": "available",
-          "papers": 1564,
-          "publicAuthorPapers": 1564
+          "papers": 1594,
+          "publicAuthorPapers": 1594
         },
         {
           "venue": "tmm",
@@ -18207,8 +18233,8 @@
           "venue": "tmm",
           "year": 2026,
           "status": "available",
-          "papers": 1564,
-          "publicAuthorPapers": 1564
+          "papers": 1594,
+          "publicAuthorPapers": 1594
         },
         {
           "venue": "tmm",
@@ -21821,7 +21847,7 @@
         {
           "key": "tmm/2026/c7104dc3fcf07a61c8694375",
           "id": "c7104dc3fcf07a61c8694375",
-          "title": "CreatiParser: Generative Image Parsing of Raster Graphic Designs into Editable Layers",
+          "title": "CreatiParser: Generative Image Parsing of Raster Graphic Designs Into Editable Layers",
           "venue": "tmm",
           "venueLabel": "TMM",
           "year": 2026,
@@ -21838,7 +21864,6 @@
           "identity": "candidate",
           "evidence_url": "",
           "paper_url": "https://doi.org/10.1109/tmm.2026.3741616",
-          "arxiv_url": "https://arxiv.org/abs/2604.19632v2",
           "pdf_url": "",
           "rating_mean": null,
           "rating_count": 0,
@@ -24640,8 +24665,8 @@
           "venue": "tmm",
           "year": 2026,
           "status": "available",
-          "papers": 1564,
-          "publicAuthorPapers": 1564
+          "papers": 1594,
+          "publicAuthorPapers": 1594
         },
         {
           "venue": "tmm",
@@ -28766,8 +28791,8 @@
           "venue": "tmm",
           "year": 2026,
           "status": "available",
-          "papers": 1564,
-          "publicAuthorPapers": 1564
+          "papers": 1594,
+          "publicAuthorPapers": 1594
         },
         {
           "venue": "tmm",
@@ -32903,8 +32928,8 @@
           "venue": "tmm",
           "year": 2026,
           "status": "available",
-          "papers": 1564,
-          "publicAuthorPapers": 1564
+          "papers": 1594,
+          "publicAuthorPapers": 1594
         },
         {
           "venue": "tmm",
@@ -33600,8 +33625,8 @@
           "venue": "tmm",
           "year": 2026,
           "status": "available",
-          "papers": 1564,
-          "publicAuthorPapers": 1564
+          "papers": 1594,
+          "publicAuthorPapers": 1594
         },
         {
           "venue": "tmm",
@@ -37015,8 +37040,8 @@
           "venue": "tmm",
           "year": 2026,
           "status": "available",
-          "papers": 1564,
-          "publicAuthorPapers": 1564
+          "papers": 1594,
+          "publicAuthorPapers": 1594
         },
         {
           "venue": "tmm",
@@ -37763,8 +37788,8 @@
           "venue": "tmm",
           "year": 2026,
           "status": "available",
-          "papers": 1564,
-          "publicAuthorPapers": 1564
+          "papers": 1594,
+          "publicAuthorPapers": 1594
         },
         {
           "venue": "tmm",
@@ -38763,8 +38788,8 @@
           "venue": "tmm",
           "year": 2026,
           "status": "available",
-          "papers": 1564,
-          "publicAuthorPapers": 1564
+          "papers": 1594,
+          "publicAuthorPapers": 1594
         },
         {
           "venue": "tmm",
@@ -40522,7 +40547,7 @@
         {
           "key": "tmm/2026/eb2ac4ba53dda870ab0460e9",
           "id": "eb2ac4ba53dda870ab0460e9",
-          "title": "Task-Uncertainty-Aware Video Restoration for Time-varying Unknown Degradations",
+          "title": "Task-Uncertainty-Aware Video Restoration for Time-Varying Unknown Degradations",
           "venue": "tmm",
           "venueLabel": "TMM",
           "year": 2026,
@@ -42203,8 +42228,8 @@
           "venue": "tmm",
           "year": 2026,
           "status": "available",
-          "papers": 1564,
-          "publicAuthorPapers": 1564
+          "papers": 1594,
+          "publicAuthorPapers": 1594
         },
         {
           "venue": "tmm",
@@ -49072,8 +49097,8 @@
           "venue": "tmm",
           "year": 2026,
           "status": "available",
-          "papers": 1564,
-          "publicAuthorPapers": 1564
+          "papers": 1594,
+          "publicAuthorPapers": 1594
         },
         {
           "venue": "tmm",
@@ -50859,8 +50884,8 @@
           "venue": "tmm",
           "year": 2026,
           "status": "available",
-          "papers": 1564,
-          "publicAuthorPapers": 1564
+          "papers": 1594,
+          "publicAuthorPapers": 1594
         },
         {
           "venue": "tmm",
@@ -54845,8 +54870,8 @@
           "venue": "tmm",
           "year": 2026,
           "status": "available",
-          "papers": 1564,
-          "publicAuthorPapers": 1564
+          "papers": 1594,
+          "publicAuthorPapers": 1594
         },
         {
           "venue": "tmm",
@@ -57816,8 +57841,8 @@
           "venue": "tmm",
           "year": 2026,
           "status": "available",
-          "papers": 1564,
-          "publicAuthorPapers": 1564
+          "papers": 1594,
+          "publicAuthorPapers": 1594
         },
         {
           "venue": "tmm",
@@ -58789,8 +58814,8 @@
           "venue": "tmm",
           "year": 2026,
           "status": "available",
-          "papers": 1564,
-          "publicAuthorPapers": 1564
+          "papers": 1594,
+          "publicAuthorPapers": 1594
         },
         {
           "venue": "tmm",
