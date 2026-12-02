@@ -277,6 +277,8 @@ python scripts/backup_papers.py restore .runtime/review-backups/paper-snapshots.
 
 2026-12-02 重新打包并在独立目录完整恢复后才替换上述两份备份。论文包的 217 个快照及来源文件与 13:12 UTC 的目录对应，覆盖 156,010 条记录。审稿包通过 213 个文件的校验，7 个 SQLite 数据库合计 98,714 条缓存记录。
 
+同日论文包更新到 19:03 UTC 的目录，恢复验证覆盖 217 个快照及来源文件、156,075 条记录，并逐篇确认 64 篇 ICASSPW 摘要和新补录的 ICIP 期刊展示摘要可恢复。
+
 ## 抓取、更新与运行
 
 抓取和服务脚本使用 Python 3.10+ 标准库；网站构建使用已安装的 Data 仪表盘组件及 Node.js 24。首次构建单篇阅读器时会按 `tools/reader/package-lock.json` 安装依赖，也可先运行 `npm ci --prefix tools/reader`。以下命令在项目根目录执行。抓取器默认年份为 **2027**；网站构建默认同时生成 **2026 和 2027**。
