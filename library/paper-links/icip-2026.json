@@ -741,6 +741,16 @@
     "doi": "10.1109/tci.2026.3668998",
     "source_url": "https://openalex.org/W7133188624"
   },
+  "icip-2026-challenge-4243": {
+    "related_source": {
+      "title": "Pawprint v2024b: A Production-Grade Traditional Image Watermark",
+      "original_url": "https://2026.ieeeicip.org/ieee-icip-2026-daily-program/#paper-4243",
+      "url": "https://trufo.ai/articles/icip-2026-watermarking",
+      "label": "作者论文与演示材料",
+      "verified_at": "2026-12-02",
+      "evidence_url": "https://trufo.ai/resources/pawprint-v2024b-icip-2026-paper.pdf"
+    }
+  },
   "icip-2026-program-4380": {
     "related_source": {
       "title": "MPEG V-DMC FOR REAL-TIME FACE AVATAR COMMUNICATION",
