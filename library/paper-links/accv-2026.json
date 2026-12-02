@@ -122,7 +122,15 @@
       "https://accv2026.org/conference-program/",
       "https://arxiv.org/abs/2607.21219v2",
       "https://www.mikjas.com/dart"
-    ]
+    ],
+    "related_source": {
+      "title": "DART: A Degradation-Aware Recurrent Transformer for Archival Film Restoration",
+      "original_url": "https://openreview.net/forum?id=6t1B7Rs26g",
+      "url": "https://github.com/TytanMikJas/DART-Degradation-Aware-Recurrent-Transformer",
+      "label": "作者代码",
+      "evidence_url": "https://www.mikjas.com/dart",
+      "verified_at": "2026-12-02"
+    }
   },
   "76d72QaVbs": {
     "arxiv_author_roster_hash": "1ba19dad4af06cb6b844f32c3bf4993bf902649881cf329d3a7905a8739991b6",
@@ -594,7 +602,15 @@
     "verification_urls": [
       "https://accv2026.org/conference-program/",
       "https://arxiv.org/abs/2610.20091v1"
-    ]
+    ],
+    "related_source": {
+      "title": "Relation-Transition-Aware Transformer for Video Scene Graph Generation",
+      "original_url": "https://openreview.net/forum?id=fGQZ4Vuryo",
+      "url": "https://github.com/sejong-rcv/RTAformer",
+      "label": "作者项目页（代码待发布）",
+      "evidence_url": "https://arxiv.org/abs/2610.20091v1",
+      "verified_at": "2026-12-02"
+    }
   },
   "fHlAPziONa": {
     "arxiv_url": "https://arxiv.org/abs/2603.12063v2",
@@ -627,7 +643,15 @@
   "iTupkmfq1E": {
     "arxiv_url": "https://arxiv.org/abs/2607.08020v2",
     "arxiv_title": "SAGA: Stable Acceleration Guidance for Autoregressive Video Generation",
-    "arxiv_author_roster_hash": "4c0b47f68d31ba0a41d25df38d25c2871e7d03b67b40b55d041a891e766ef720"
+    "arxiv_author_roster_hash": "4c0b47f68d31ba0a41d25df38d25c2871e7d03b67b40b55d041a891e766ef720",
+    "related_source": {
+      "title": "SAGA: Stable Acceleration Guidance for Autoregressive Video Generation",
+      "original_url": "https://openreview.net/forum?id=iTupkmfq1E",
+      "url": "https://github.com/thanhnhan29/SAGA",
+      "label": "作者代码",
+      "evidence_url": "https://arxiv.org/abs/2607.08020v2",
+      "verified_at": "2026-12-02"
+    }
   },
   "iVPFMdMzmU": {
     "arxiv_url": "https://arxiv.org/abs/2611.22106v1",
@@ -880,5 +904,95 @@
     "arxiv_url": "https://arxiv.org/abs/2611.37076v1",
     "arxiv_title": "MFilter: Pair-Conditioned Keypoint Matchability for Lightweight Sparse Matching",
     "arxiv_author_roster_hash": "d7bc034fb91a1f617e0ba5caf45d63a9015119cf93841c3c24bf9ec41930b387"
+  },
+  "YnKAzee0IB": {
+    "related_source": {
+      "title": "YCB-Ev SD: Synthetic Event-Camera Dataset for 6D Object Pose Estimation",
+      "original_url": "https://openreview.net/forum?id=YnKAzee0IB",
+      "url": "https://huggingface.co/datasets/paroj/ycbev_sd",
+      "label": "作者数据集",
+      "evidence_url": "https://arxiv.org/abs/2511.11344v1",
+      "verified_at": "2026-12-02"
+    }
+  },
+  "6spDdHsbut": {
+    "related_source": {
+      "title": "FreeCOD: Finding Camouflaged Objects without Task-Specific Learning",
+      "original_url": "https://openreview.net/forum?id=6spDdHsbut",
+      "url": "https://zhangqing0329.github.io/#:~:text=FreeCOD%3A%20Finding%20Camouflaged%20Objects",
+      "label": "作者论文目录",
+      "evidence_url": "https://accv2026.org/conference-program/#poster-3:~:text=P3-29",
+      "verified_at": "2026-12-02"
+    }
+  },
+  "l1neKrAyMa": {
+    "related_source": {
+      "title": "UBMNet: Uncertainty-driven Bidirectional Mamba Network for Infrared Small Target Detection",
+      "original_url": "https://openreview.net/forum?id=l1neKrAyMa",
+      "url": "https://zhangqing0329.github.io/#:~:text=UBMNet%3A%20Uncertainty-driven%20bidirectional%20Mamba%20Network",
+      "label": "作者论文目录",
+      "evidence_url": "https://accv2026.org/conference-program/#poster-2:~:text=P2-82",
+      "verified_at": "2026-12-02"
+    }
+  },
+  "YEJfMmjQb5": {
+    "related_source": {
+      "title": "A Transferable Variant Signal That Grocery Retrieval Cannot Reach",
+      "original_url": "https://openreview.net/forum?id=YEJfMmjQb5",
+      "url": "https://egmaminta.github.io/#:~:text=A%20Transferable%20Variant%20Signal%20That%20Grocery%20Retrieval%20Cannot%20Reach",
+      "label": "作者论文目录",
+      "evidence_url": "https://accv2026.org/conference-program/#oral-7:~:text=O7-3",
+      "verified_at": "2026-12-02"
+    }
+  },
+  "hTY1vlZJCj": {
+    "related_source": {
+      "title": "Reflect for Free: Symmetry for Training-Free Point Cloud 3D Anomaly Detection",
+      "original_url": "https://openreview.net/forum?id=hTY1vlZJCj",
+      "url": "https://jhih-ciang.github.io/publications/#:~:text=Reflect%20for%20Free%3A%20Symmetry%20for%20Training-Free",
+      "label": "作者论文目录",
+      "evidence_url": "https://accv2026.org/conference-program/#poster-2:~:text=P2-13",
+      "verified_at": "2026-12-02"
+    }
+  },
+  "dVrD45fZpE": {
+    "related_source": {
+      "title": "Local Gaussian Conditioning and Trust-Region Guidance for Flow Matching",
+      "original_url": "https://openreview.net/forum?id=dVrD45fZpE",
+      "url": "https://github.com/kirkegaardlab/FlowDPS-TR",
+      "label": "作者团队的 FlowDPS 扩展代码",
+      "evidence_url": "https://diku-dk.github.io/image-website/student-projects/",
+      "verified_at": "2026-12-02"
+    }
+  },
+  "UY6X0cTnz7": {
+    "related_source": {
+      "title": "DragVAR: Cache-Consistent Cross-Scale Propagation for Drag Editing in Visual Autoregressive Generators",
+      "original_url": "https://openreview.net/forum?id=UY6X0cTnz7",
+      "url": "https://github.com/Inha-CVAI/DragVAR",
+      "label": "作者项目页（代码待发布）",
+      "evidence_url": "https://imageinfo.inha.ac.kr/publication.html#:~:text=DragVAR%3A%20Cache-Consistent%20Cross-Scale%20Propagation",
+      "verified_at": "2026-12-02"
+    }
+  },
+  "2Bk7u5onQx": {
+    "related_source": {
+      "title": "Rethinking Skip Connections for Medical Image Segmentation under Domain Shift and Corruptions",
+      "original_url": "https://openreview.net/forum?id=2Bk7u5onQx",
+      "url": "https://imageinfo.inha.ac.kr/publication.html#:~:text=Rethinking%20Skip%20Connections%20for%20Medical%20Image%20Segmentation",
+      "label": "作者实验室论文目录",
+      "evidence_url": "https://accv2026.org/conference-program/#poster-3:~:text=P3-39",
+      "verified_at": "2026-12-02"
+    }
+  },
+  "rWOuiHdtiw": {
+    "related_source": {
+      "title": "Detecting Diffusion-Generated DeepFakes via Fine-Scale Realization Artifacts",
+      "original_url": "https://openreview.net/forum?id=rWOuiHdtiw",
+      "url": "https://imageinfo.inha.ac.kr/publication.html#:~:text=Detecting%20Diffusion-Generated%20DeepFakes%20via%20Fine-Scale%20Realization%20Artifacts",
+      "label": "作者实验室论文目录",
+      "evidence_url": "https://accv2026.org/conference-program/#poster-1:~:text=P1-75",
+      "verified_at": "2026-12-02"
+    }
   }
 }
