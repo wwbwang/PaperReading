@@ -93,7 +93,11 @@ for (const file of fs.readdirSync(new URL("presentations/", library)).filter(nam
         }
         for (const [id, url] of Object.entries(evidence)) {
           assert.equal(group?.evidence?.[id], url);
-          assert.match(url, /^https:\/\//);
+          if (edition === "icassp/2025" && url.startsWith("/")) {
+            assert.match(url, /^\/icassp\/2025\/program\.html#event-\d+$/);
+          } else {
+            assert.match(url, /^https:\/\//);
+          }
         }
         assert.match(audit.groupSources[label], /^https?:\/\//);
       }

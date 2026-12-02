@@ -446,6 +446,61 @@ def intact_build(dist, target, fingerprint):
         return False
 
 
+def render_program_archive(edition, label, data, links):
+    source = data["source"]
+    if not source.startswith("https://"):
+        raise ValueError("Expected an HTTPS programme source")
+    original = data["archive"]
+    captured = datetime.fromisoformat(original["retrieved_at"]).date()
+    sessions, known, anchors = [], {}, set()
+    base = f"/{edition}/"
+    for session in data["sessions"]:
+        start, end = (datetime.fromisoformat(session[key]) for key in ("start", "end"))
+        if start.tzinfo is None or end.tzinfo is None or start >= end:
+            raise ValueError("Invalid archived session time")
+        kind = session["label"]
+        title = html.escape(session["code"] + " · " + session["title"])
+        rooms = html.escape("、".join(session["rooms"]))
+        entries = []
+        for paper in session["papers"]:
+            key, event = paper["id"], paper["event"]
+            if not re.fullmatch(r"[A-Za-z0-9_-]{1,100}", key) or type(event) is not int:
+                raise ValueError("Invalid paper or event ID")
+            anchor = f"event-{event}"
+            if (kind, key) in known or anchor in anchors:
+                raise ValueError("Duplicate archived presentation")
+            known[kind, key] = base + f"program.html#{anchor}"
+            anchors.add(anchor)
+            entries.append(f'<li><span class="program-anchor" id="{anchor}"></span>'
+                           f'<a href="{base}?paper={key}">{html.escape(paper["title"])}</a></li>')
+        sessions.append(f'<section><h2>{title}</h2>'
+                        f'<p>{html.escape(kind)} · {start:%Y-%m-%d %H:%M}–{end:%H:%M} '
+                        f'(UTC{start.isoformat()[-6:]}) · {rooms}</p><ul>{"".join(entries)}</ul></section>')
+    if known != links:
+        raise ValueError("Programme archive does not match the published presentation links")
+    heading = html.escape(label) + " · 日程存档"
+    return f"""<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{heading} | PaperReading</title><link rel="stylesheet" href="/library.css">
+<style>
+main {{ padding-bottom: 40px }}
+header {{ margin-bottom: 18px; padding-top: 24px }}
+header a, section a {{ color: var(--accent) }}
+header h1 {{ margin: 10px 0 6px }}
+section {{ position: relative; background: var(--surface); border: 1px solid var(--border); border-radius: 10px; margin: 12px 0; padding: 15px 20px }}
+section h2 {{ font-size: 18px; margin-bottom: 4px }}
+section p, header p {{ color: var(--secondary); margin-bottom: 8px }}
+section ul {{ padding-left: 18px; margin: 0 }}
+section li {{ padding: 5px }}
+.program-anchor {{ position: absolute; inset-block-start: 0; scroll-margin: 20px }}
+section li:has(.program-anchor:target) {{ background: var(--soft); outline: 2px solid var(--accent); border-radius: 4px }}
+</style></head><body><main><header>
+<a href="{base}">← {html.escape(label)}</a>
+<h1>{heading}</h1>
+<p>以下为站内保存的官方展示日程，时间为场次时间。归档于 {captured}。 <a href="{html.escape(source)}">官方日程 ↗</a></p>
+</header>{"".join(sessions)}</main></body></html>"""
+
+
 def build_one(venue, year, project=None, builder=None):
     dist = WEB / "dist"
     target = dist / venue / str(year)
@@ -493,6 +548,14 @@ def build_one(venue, year, project=None, builder=None):
                 raise ValueError(f"Duplicate presentation audit for {edition}")
             recognition = record
     digest.update(json.dumps(recognition, sort_keys=True).encode())
+    program_links = {(label, paper): url for label, evidence in recognition.get("groupEvidence", {}).items()
+                     for paper, url in evidence.items() if url.startswith(f"/{edition}/program.html#")}
+    archive_data = None
+    if program_links:
+        source = ROOT / "library" / edition / "program-schedule.json"
+        raw_archive = source.read_bytes()
+        digest.update(raw_archive)
+        archive_data = json.loads(raw_archive)
     inputs = [*sorted((WEB / "src/content").rglob("*")), Path(__file__), ROOT / "tools/reader/index.mjs",
               ROOT / "scripts/build_iclr_web.py", ROOT / "scripts/paper_keywords.py", ROOT / "scripts/paper_venues.py"]
     inputs.extend(ROOT / "scripts" / name for name in ("abstract_backfill.py", "paper_links.py", "paper_topics.py", "search_index.py",
@@ -585,6 +648,10 @@ def build_one(venue, year, project=None, builder=None):
                 if previous_file.is_file():
                     os.link(previous_file, ready / previous_file.name)
         required = [target / name for name in ("index.html", "_reader.sqlite3", bootstrap)]
+        if archive_data is not None:
+            archive_html = render_program_archive(edition, f"{VENUES[venue][0]} {year}", archive_data, program_links)
+            (ready / "program.html").write_text(archive_html, encoding="utf-8")
+            required.append(target / "program.html")
         if assets.is_dir():
             destination = dist / "data" / venue / str(year) / data["iclr"]["revision"]
             destination.parent.mkdir(parents=True, exist_ok=True)

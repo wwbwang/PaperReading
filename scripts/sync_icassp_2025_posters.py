@@ -3,8 +3,10 @@ import json
 import re
 import sys
 from collections import defaultdict
+from datetime import datetime
 from pathlib import Path
 from urllib.parse import urlsplit
+from zoneinfo import ZoneInfo
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
@@ -14,6 +16,8 @@ from scripts.sync_neurips_program import title_key
 
 PROGRAM = "https://icassp25.conflux.events/program"
 API = "https://icassp25.conflux.events/api/conflux/timeblocks"
+ARCHIVE_PAGE = "/icassp/2025/program.html"
+LOCAL_TIME = ZoneInfo("Asia/Kolkata")
 DOI = re.compile(r"10\.1109/icassp49660\.2025\.(\d+)", re.I)
 DOCUMENT = re.compile(r"https://ieeexplore\.ieee\.org/(?:abstract/)?document/(\d+)/?")
 PROGRAM_IDS = {"Poster": "icassp-2025-poster-", "Oral": "icassp-2025-oral-"}
@@ -72,7 +76,7 @@ def reconcile(label, sessions, by_number, by_title):
         raise ValueError(f"Missing or duplicated ICASSP 2025 {label} events")
     matched = set()
     program_only = []
-    evidence = {}
+    evidence, identities = {}, {}
     for event in events:
         numbers = {link[1] for item in event["links"] or () if (link := DOCUMENT.fullmatch(item["url"] or ""))}
         if number := PROCEEDINGS_NUMBERS.get(event["id"]):
@@ -95,18 +99,35 @@ def reconcile(label, sessions, by_number, by_title):
             matched.add(paper_id)
         if url := presentation_media(label, event):
             evidence[paper_id] = url
+        identities[event["id"]] = paper_id
     if not matched:
         raise ValueError(f"No ICASSP 2025 {label} events matched the proceedings")
     # A file assigned to multiple papers cannot verify any individual entry.
     counts = defaultdict(int)
     for url in evidence.values():
         counts[urlsplit(url).path] += 1
-    return matched, program_only, {paper_id: url for paper_id, url in evidence.items() if counts[urlsplit(url).path] == 1}
+    evidence = {paper_id: url for paper_id, url in evidence.items() if counts[urlsplit(url).path] == 1}
+    return matched, program_only, evidence, identities
+
+
+def archived_sessions(label, sessions, identities, media):
+    """Keep public programme facts for presentations without a unique material link."""
+    for session in sessions:
+        papers = [{"event": event["id"], "id": identities[event["id"]], "title": clean(event["name"])}
+                  for event in session["presentations"] or () if identities[event["id"]] not in media]
+        if not papers:
+            continue
+        start, end = (datetime.fromisoformat(session[field]).astimezone(LOCAL_TIME)
+                      for field in ("start_date", "end_date"))
+        yield {"label": label, "code": session["code"], "title": clean(session["name"]),
+               "start": start.isoformat(timespec="minutes"), "end": end.isoformat(timespec="minutes"),
+               "rooms": [clean(room["name"]) for room in session["rooms"]], "papers": papers}
 
 
 def main():
     directory = DATA / "icassp/2025"
-    archive = Cache(directory / "raw").json(API)
+    cache = Cache(directory / "raw")
+    archive = cache.json(API)
     sessions = [session for day in archive["processedData"]["timeblocksByDay"] for session in day["sessions"]]
     if not archive["success"] or len(sessions) != archive["itemsRetrieved"] or len(sessions) != archive["totalItemsAvailable"]:
         raise ValueError("Incomplete ICASSP 2025 program response")
@@ -134,9 +155,16 @@ def main():
     audit["sources"] = list(dict.fromkeys([PROGRAM, API, *audit.get("sources", [])]))
     supplemental_rows = []
     notes = []
+    fallback_sessions = []
     for label, sessions in schedule.items():
-        matched, program_only, evidence = reconcile(label, sessions, by_number, by_title)
+        matched, program_only, evidence, identities = reconcile(label, sessions, by_number, by_title)
+        fallback = list(archived_sessions(label, sessions, identities, evidence))
+        fallback_sessions.extend(fallback)
+        evidence.update({paper["id"]: f"{ARCHIVE_PAGE}#event-{paper['event']}" for session in fallback
+                         for paper in session["papers"]})
         scheduled_ids = matched | {paper["id"] for paper in program_only}
+        if evidence.keys() != scheduled_ids:
+            raise ValueError(f"Incomplete ICASSP 2025 {label} programme links")
         audit.setdefault("groupIds", {})[label] = sorted(scheduled_ids)
         audit.setdefault("groupEvidence", {})[label] = dict(sorted(evidence.items()))
         audit["groupSources"][label] = PROGRAM
@@ -147,13 +175,15 @@ def main():
             + (f"另保留 {len(additional):,} 篇已核实的论文。" if additional else "")
         )
         supplemental_rows.extend(program_only)
-        print(f"ICASSP 2025 {label}: {len(matched):,} proceedings matches, {len(program_only):,} program-only records, {len(evidence):,} materials")
-    audit["note"] = ("".join(notes) + "带链接的 Poster、Oral 分别打开主办方日程列出的海报和幻灯片。"
+        print(f"ICASSP 2025 {label}: {len(evidence):,} links, {sum(len(s['papers']) for s in fallback):,} archived slots")
+    audit["note"] = ("".join(notes) + "Poster、Oral 标签优先打开大会海报或幻灯片，其余打开站内保存的官方日程条目。"
                      "三个 Industry Spotlight 专题为活动场次，无逐篇论文名单。")
     supplement = DATA / "presentations/icassp-2025-papers.jsonl"
     with supplement.open() as stream:
         existing = [paper for paper in map(json.loads, stream) if not paper["id"].startswith(prefixes)]
     write_papers(supplement, [*existing, *supplemental_rows])
+    write_json(directory / "program-schedule.json", {"source": PROGRAM, "archive": cache.sources[0],
+               "sessions": sorted(fallback_sessions, key=lambda s: (s["start"], s["code"]))})
     write_json(path, audits)
 
 

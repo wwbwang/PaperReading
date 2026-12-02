@@ -18,6 +18,23 @@ from scripts.paper_topics import read_snapshot_ranking
 
 
 class LibraryBuildTests(unittest.TestCase):
+    def test_archived_program_page_has_precise_safe_paper_targets(self):
+        edition = "icassp/2025"
+        data = {"source": "https://icassp25.conflux.events/program",
+                "archive": {"retrieved_at": "2026-11-28T07:47:00+00:00"},
+                "sessions": [{"label": "Poster", "code": "SLP-P2", "title": "Session & Topics",
+                              "start": "2025-04-08T14:00+05:30", "end": "2025-04-08T15:30+05:30",
+                              "rooms": ["Poster 2D"],
+                              "papers": [{"id": "local-paper", "event": 51309, "title": "<script>Example</script>"}]}]}
+        links = {("Poster", "local-paper"): "/icassp/2025/program.html#event-51309"}
+        page = build.render_program_archive(edition, "ICASSP 2025", data, links)
+        self.assertIn('id="event-51309"></span><a href="/icassp/2025/?paper=local-paper"', page)
+        self.assertIn("14:00–15:30 (UTC+05:30) · Poster 2D", page)
+        self.assertIn("&lt;script&gt;Example&lt;/script&gt;", page)
+        self.assertNotIn("<script>", page)
+        with self.assertRaisesRegex(ValueError, "does not match"):
+            build.render_program_archive(edition, "ICASSP 2025", data, {})
+
     def test_iclr_media_updates_the_detail_revision_and_uses_verified_titles(self):
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)

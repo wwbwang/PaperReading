@@ -198,7 +198,7 @@ python scripts/build_library.py --venues neurips --years 2026
 
 ICASSP 2025 补入 IEEE ICASSPW 独立论文集的 64 篇论文。逐篇核对 IEEE 纸本目录与 Crossref 出版方登记的题名和 DOI，剔除封面、目录和索引等 5 条出版附页。会议页面的「Satellite Workshop」可筛选全部 64 篇，每个标签打开对应 DOI。正式署名取自出版方，64 篇均有按 DOI 和题名与 OpenAlex 核对的站内摘要。主会统计沿用 3,145 篇录取和 6,947 篇投稿的会后报告口径。运行 `python scripts/sync_icassp_2025_workshops.py` 可重建这批补充数据。[IEEE 论文集目录](https://www.proceedings.com/content/080/080468webtoc.pdf) · [IEEE 电子论文集](https://doi.org/10.1109/ICASSPW65056.2025)
 
-ICASSP 2025 的 2,167 个 Poster 标签和 620 个 Oral 标签可打开官方日程所列的海报及幻灯片。按 IEEE 文献编号或唯一题名匹配，保留日程中的文件版本。日程同时列出多个文件版本且无法确定使用哪份的条目保留纯文字标签。运行 `python scripts/sync_icassp_2025_posters.py` 可从本地日程快照复核。[ICASSP 2025 官方日程](https://icassp25.conflux.events/program)
+ICASSP 2025 的 2,167 个 Poster 标签和 620 个 Oral 标签可打开官方日程所列的海报及幻灯片。其余 476 个 Poster、153 个 Oral 标签直达本站保存的官方场次条目，显示场次编号、印度当地时段和会场。按 IEEE 文献编号或唯一题名关联论文。若同一报告列有多个资料版本且无法确定版本，链接到日程条目。运行 `python scripts/sync_icassp_2025_posters.py` 可从本地日程快照复核，随后重建该年份页面。[ICASSP 2025 官方日程](https://icassp25.conflux.events/program) · [本站日程存档](http://localhost:8000/icassp/2025/program.html)
 
 ICASSP 2026 首页展示会务承办方报告的 4,750 篇录取，以及组委会访谈公布的约 11,200 篇常规投稿。详情页另列公开录取名单的 4,589 个编号，其中含期刊展示。[会务承办方会后报告](https://www.youtube.com/watch?v=K2qfb_JVn7w) · [IEEE SPS 组委会访谈](https://signalprocessingsociety.org/our-story/news-updates/2026/06/meet-icassp-2026-organizers-ana-isabel-perez-neira-and-xavier-mestre) · [官方录取名单](https://cmsworkshops.com/ICASSP2026/papers/accepted_papers.php)
 
