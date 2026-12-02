@@ -8,6 +8,7 @@ import re
 from scripts.abstract_backfill import title_key
 from scripts.abstract_preprints import public_roster
 from scripts.abstract_programs import ICIP_2026_PROGRAM, icip_2026_program_entries
+from scripts.paper_links import program_resource_url
 from scripts.sync_library import Cache, DATA, base, write_json
 
 
@@ -15,6 +16,7 @@ PROGRAM_ACTIVITY = re.compile(
     r"^(?:invited|keynote|opening|closing|panel|break|introduction|conclusion|welcome|remarks|"
     r"discussion|group discussion|award|q\s*&\s*a)\b|\broundtable discussion\b", re.I
 )
+ICIP_WORKSHOPS = 'https://2026.ieeeicip.org/satellite-workshops/'
 
 
 def new_program_papers(entries, existing, category='workshop'):
@@ -68,10 +70,49 @@ def demo_evidence(entries, papers):
     return {ident: next(iter(urls)) for ident, urls in sorted(matches.items()) if len(urls) == 1}
 
 
+def paper_presentation_evidence(entries, papers):
+    by_url = defaultdict(list)
+    for entry in entries:
+        by_url[entry['url']].append(entry)
+    evidence = defaultdict(dict)
+    status_label = {'Poster': 'Poster', 'Oral': 'Oral', 'Work-in-Progress': 'Poster',
+                    'Journal Presentation': 'Journal Presentation'}
+    for paper in papers:
+        ident, status = paper['id'], paper['status']
+        link = paper.get('program_url') or paper.get('paper_url')
+        if status == 'Satellite Workshop (program only)':
+            if url := program_resource_url(link):
+                evidence['Satellite Workshop'][ident] = url
+            continue
+        if status not in status_label or not link:
+            continue
+        titles = {title_key(title) for title in (paper['title'], *paper.get('title_aliases', ()))}
+        doi = (paper.get('doi') or '').lower()
+        candidates = [entry for entry in by_url[link] if not (entry['demo'] or entry['workshop'] or entry['challenge'])
+                      and (entry['doi'] == doi if doi and entry['doi'] else title_key(entry['title']) in titles)]
+        if len(candidates) != 1:
+            continue
+        entry, = candidates
+        label = status_label[status]
+        if entry['timed'] == (label != 'Poster'):
+            evidence[label][ident] = link
+        if entry['spotlight'] and entry['timed']:
+            evidence['Spotlight'][ident] = link
+        if entry['top_three'] and entry['spotlight'] and entry['timed']:
+            evidence['Top 3%'][ident] = link
+    return evidence
+
+
 def update_presentation_audit(path, entries, papers):
     audit = json.loads(path.read_text())
     edition = audit['icip/2026']
     original = json.dumps(edition)
+    for label, links in paper_presentation_evidence(entries, papers).items():
+        stored = edition['groupEvidence'].get(label, {})
+        edition['groupEvidence'][label] = dict(sorted({**stored, **links}.items()))
+        edition['groupSources'][label] = ICIP_WORKSHOPS if label == 'Satellite Workshop' else ICIP_2026_PROGRAM
+        if label == 'Satellite Workshop':
+            edition['groupIds'][label] = sorted(edition['groupEvidence'][label])
     if demos := demo_evidence(entries, papers):
         edition['groupIds']['Show & Tell'] = sorted(demos)
         edition['groupEvidence']['Show & Tell'] = demos

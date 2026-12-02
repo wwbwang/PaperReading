@@ -15,7 +15,7 @@ ICIP_2026_PROGRAM = 'https://2026.ieeeicip.org/ieee-icip-2026-daily-program/'
 
 def icip_2026_program_entries(markup):
     """Read abstracts, official paper numbers, and author rosters from the daily program."""
-    from bs4 import BeautifulSoup
+    from bs4 import BeautifulSoup, NavigableString
 
     schedule = BeautifulSoup(markup, 'html.parser')
     for item in schedule.select('li[id^="paper-"]'):
@@ -42,10 +42,15 @@ def icip_2026_program_entries(markup):
         label = header.get_text(' ', strip=True) if header else ''
         workshop = label.removeprefix('Satellite Workshop 🛰️').strip() if label.startswith('Satellite Workshop') else ''
         challenge = label.removeprefix('Grand Challenge ⚔️').strip() if label.startswith('Grand Challenge ⚔️') else ''
+        line = title.find_parent(class_='line')
+        markers = {child.strip() for child in line.children if isinstance(child, NavigableString)}
+        markers.update(badge.get_text(' ', strip=True) for badge in line.select('.presentation-badge'))
         yield {'title': title.get_text(' ', strip=True), 'abstract': text, 'authors': authors,
                'number': number[1], 'url': f'{ICIP_2026_PROGRAM}#paper-{number[1]}',
                'doi': '10.1109/icip61757.2026.' + article[1] if article else '',
                'workshop': workshop, 'challenge': challenge, 'demo': label.startswith('Show & Tell Demos '),
+               'timed': bool(line.select_one('.presentation-time')),
+               'spotlight': '🔦 Spotlight' in markers, 'top_three': '🌟 Top 3%' in markers,
                'links': links}
 
 

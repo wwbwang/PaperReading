@@ -10,7 +10,7 @@ from urllib.error import HTTPError, URLError
 
 from scripts.abstract_backfill import abstract_text, acquire, apply_abstracts, load_targets, openalex_abstract, title_key
 from scripts.abstract_programs import ICIP_2026_PROGRAM, collect_icip_2026_abstracts, icip_2026_program_entries
-from scripts.sync_icip_workshops import demo_evidence, new_program_papers
+from scripts.sync_icip_workshops import demo_evidence, new_program_papers, paper_presentation_evidence
 
 
 class AbstractBackfillTests(unittest.TestCase):
@@ -72,6 +72,28 @@ class AbstractBackfillTests(unittest.TestCase):
         report, = new_program_papers(entries, [target], 'challenge')
         self.assertEqual((report['id'], report['status'], report['program_type']),
                          ('icip-2026-challenge-21', 'Grand Challenge (program only)', 'Imaging'))
+
+    def test_icip_presentation_links_keep_verified_overlap_and_workshop_provenance(self):
+        page = '''<li id="paper-21"><div class="line"><b>Typo in programme</b>
+          <span class="presentation-time">09:00–09:15</span>
+          <span class="presentation-badge status-badge">🔦 Spotlight</span>🌟 Top 3%
+          <a class="xplore-link" href="https://ieeexplore.ieee.org/document/11630518">IEEE</a>
+          </div></li>
+          <li id="paper-32"><div class="line"><b>Proceedings poster</b></div></li>'''
+        oral_url = ICIP_2026_PROGRAM + '#paper-21'
+        poster_url = ICIP_2026_PROGRAM + '#paper-32'
+        workshop_url = 'https://example.org/workshops/program#report-61'
+        oral = {'id': 'oral', 'title': 'Canonical title', 'program_url': oral_url, 'status': 'Oral',
+                'doi': '10.1109/icip61757.2026.11630518'}
+        poster = {'id': 'poster', 'title': 'Proceedings poster', 'status': 'Poster', 'program_url': poster_url}
+        workshop = {'id': 'workshop', 'status': 'Satellite Workshop (program only)', 'paper_url': workshop_url}
+        mismatched = dict(poster, id='unrelated', title='Unrelated article')
+        conflicting_doi = dict(oral, id='other', title='Typo in programme', doi='10.1109/icip61757.2026.9999')
+        entries = list(icip_2026_program_entries(page))
+        self.assertEqual(paper_presentation_evidence(entries, [oral, poster, workshop, mismatched, conflicting_doi]), {
+            'Oral': {'oral': oral_url}, 'Spotlight': {'oral': oral_url}, 'Top 3%': {'oral': oral_url},
+            'Poster': {'poster': poster_url}, 'Satellite Workshop': {'workshop': workshop_url},
+        })
 
     def test_single_edition_backfill_only_reads_that_editions_papers(self):
         catalog = [dict(venue=v, year=2026, paper_count=2, abstract_count=1) for v in ('accv', 'icip')]
