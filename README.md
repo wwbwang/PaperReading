@@ -496,6 +496,8 @@ ICIP 2026 详情另列正式论文集的 635 篇，本地 DOI 集合与 IEEE 在
 
 ICIP 2026 的 Show & Tell 最佳演示（4518）和两项入围（4513、4526）已按奖项赞助方公告与官方日程核对。4518 和 4513 补入演示记录，署名取官方日程中相互关联的同题报告。4526 沿用关联海报 4380 的书签。演示标签区分获奖和入围，两条新增演示单独统计。[官方日程](https://2026.ieeeicip.org/ieee-icip-2026-daily-program/) · [奖项赞助方公告](https://th.linkedin.com/company/merl)
 
+「Show & Tell」可筛选全部 30 项官方演示。按日程链接关联到已有论文，标签可打开对应演示场次。「Grand Challenge」收录 17 项含题名、作者和摘要的报告，其中 Urban Elements ReID 6 项、XLPSR 5 项、ClearSAR 4 项、JPEG Trust Watermarking Benchmark 2 项。报告和演示按日程入库，常规及特别场次的录取统计沿用原口径。[ICIP 官方日程](https://2026.ieeeicip.org/ieee-icip-2026-daily-program/) · [挑战赛](https://2026.ieeeicip.org/grand-challenges/)
+
 ICIP 2026 另收录 30 篇期刊论文展示和 62 条一页摘要。其中 28 篇期刊论文在日程中标为 Spotlight，58 条一页摘要排入 Poster，重复的 Show & Tell 展示合并到原记录。这两类单独标注，常规及特别场次录取名单仍按 649 篇展示。[官方名单](https://2026.ieeeicip.org/list-of-accepted-one-page-abstracts-and-journal-papers/) · [官方逐日日程](https://2026.ieeeicip.org/ieee-icip-2026-daily-program/)
 
 ICIP 2026 的 30 篇期刊展示均已关联出版 DOI。其中 28 篇按官方日程的 IEEE Xplore 文章编号及题名核对出版登记，4 篇从同 DOI 的站内期刊记录补入已核实的 arXiv 入口。详情可分别打开期刊论文和会议日程。[官方逐日日程](https://2026.ieeeicip.org/ieee-icip-2026-daily-program/) · [IEEE 出版登记示例](https://api.crossref.org/works/10.1109/tip.2026.3653202)
