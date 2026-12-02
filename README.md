@@ -520,6 +520,8 @@ ICIP 2026 的 HydroImaging 工作坊页面列出 12 项具名报告。补入主�
 
 12 月 2 日从 ICIP 官方逐日日程新增 117 条卫星工作坊研究报告及摘要，按报告编号去重并保留正式公开署名。另为 19 条已有记录补入日程摘要，其中 16 条此前没有可读摘要。录取统计沿用常规与特别场次口径。运行 `python -m scripts.sync_icip_workshops` 可补入新日程记录，`python scripts/abstract_backfill.py --editions icip/2026 --sources programs` 可复查已有条目的摘要。[ICIP 官方逐日日程](https://2026.ieeeicip.org/ieee-icip-2026-daily-program/)
 
+ICIP 2026 的 Satellite Workshop 筛选已覆盖站内全部 145 项工作坊报告。573 项 Poster、119 项 Oral、77 项 Spotlight、18 项 Top 3% 和 28 项期刊展示的标签直达官方日程。另两项期刊展示保留录取名单和正式出版链接。LBDL II 的 4332 号报告可打开作者公开的工作坊稿，按会议报告编号、题名和署名核对。 [ICIP 官方逐日日程](https://2026.ieeeicip.org/ieee-icip-2026-daily-program/) · [作者公开工作坊稿](https://zenodo.org/records/21336890)
+
 12 月 1 日再补入三篇工作坊摘要。HydroImaging 的两篇按编号、题名和作者核对至固定版本的 arXiv 作者稿，时间分辨成像的第 4128 号报告补入 Heriot-Watt 大学知识库摘要。三份作者稿均标注 CC BY 4.0。HydroImaging 第 3956 号报告可另打开纽卡斯尔大学论文记录，摘要和全文仍待公开。 [HydroImaging 官方日程](https://hydroimaging.github.io/#schedule) · [野火检测作者稿](https://arxiv.org/abs/2606.10174v3) · [Hydro-Dataset 作者稿](https://arxiv.org/abs/2611.10992v1) · [Heriot-Watt 大学知识库](https://researchportal.hw.ac.uk/en/publications/generative-point-cloud-priors-for-deblurring-and-super-resolution/) · [纽卡斯尔大学论文记录](https://eprints.ncl.ac.uk/312762)
 
 ICIP 2026 另有四项工作坊报告的公开摘要保存在作者或机构页面。列表和详情直接显示外部摘要入口，覆盖统计将这四条单列。没有出版 DOI 的条目按本地记录 ID、官方日程入口、题名和作者名单核对。 [Strathprints 两项报告](https://strathprints.strath.ac.uk/97419/) · [中央大学 IRIS Lab](https://irislab.cau.ac.kr/2026/06/27/workshop-icipw26.html) · [Xi Zhang 的论文目录](https://xzhang9308.github.io/publications/#zhu2026prunewithconfidence)

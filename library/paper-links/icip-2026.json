@@ -886,5 +886,14 @@
       "https://doi.org/10.1109/icip61757.2026.11630222",
       "https://arxiv.org/abs/2612.01327v1"
     ]
+  },
+  "icip-2026-workshop-4332": {
+    "related_source": {
+      "title": "Collaborative Perception For Autonomous Driving: From Virtual To Real Datasets",
+      "original_url": "https://2026.ieeeicip.org/ieee-icip-2026-daily-program/#paper-4332",
+      "url": "https://zenodo.org/records/21336890",
+      "label": "作者公开工作坊稿（Zenodo）",
+      "evidence_url": "https://event.icip2026.exordo.com/presentation/4332/4332-collaborative-perception-for-autonomous-driving-from-virtual-to-real-datasets"
+    }
   }
 }
