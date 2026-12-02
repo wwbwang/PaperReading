@@ -85,6 +85,9 @@ def valid_reading_url(url):
     if parts.netloc == "xzhang9308.github.io":
         return (parts.path == "/publications/" and not parts.query
                 and re.fullmatch(r"[a-z]+[0-9]{4}[a-z0-9]+", parts.fragment) is not None)
+    if parts.netloc == "cetinkayakoc.net":
+        return (not parts.query and re.fullmatch(r"/docs/j[0-9]+\.pdf", parts.path) is not None
+                and re.fullmatch(r"page=[1-9][0-9]*", parts.fragment) is not None)
     article_path = ARTICLE_PATHS.get(parts.netloc)
     return bool(article_path and not parts.query and not parts.fragment and article_path.fullmatch(parts.path))
 
