@@ -478,6 +478,8 @@ ACM MM 2025 的 752 个 Oral 标签直达官网日程所指定的 Whova 单篇�
 
 CVPR 2026 另收录 CVF Findings 独立论文集的 941 篇，均有官方摘要、作者、论文页和 PDF 链接，可按 Findings 状态筛选。主会录取统计采用组委会公布的 4,089／16,092。RVLF 在 CVF 目录中的论文页返回 404，本站已按官方页面的题名、完整署名和页码关联至可用版本，PDF 沿用目录中可用的链接。[Findings 官方目录](https://openaccess.thecvf.com/CVPR2026_findings?day=all) · [RVLF 正式论文页](https://openaccess.thecvf.com/content/CVPR2026F/html/Rao_FVLF_A_Reinforcing_Vision-Language_Framework_for_Gloss-Free_Sign_Language_Translation_CVPRF_2026_paper.html)
 
+CVPR 2026 的 74 个 Award Candidate 标签按主会手册口头报告清单的奖杯标记核对，点击可跳到该论文在 PDF 中的页码。一篇论文出现在多页时，链接使用首次标注的页码。[CVPR 2026 主会手册](https://media.eventhosts.cc/Conferences/CVPR2026/CVPR_main_conf_2026_15.pdf)
+
 WACV 2025 的五场海报与 929 篇 CVF 正式论文逐篇核对，包含现场和线上展示。海报标签按论文 ID 去重，口头报告可以同时标为 Oral 和 Poster。程序册第五场第 152 号的 CRAFT 副标题与署名冲突，以完整署名对应的 CVF 正式论文为准。[官方程序册](https://wacv2025.thecvf.com/wp-content/uploads/2025/02/WACV-2025-Program.pdf) · [第 152 号对应论文](https://openaccess.thecvf.com/content/WACV2025/html/Karunanayake_CRAFT_Class_Ranking_Aware_Fine-Tuning_for_Enhanced_Out-of-Distribution_Detection_WACV_2025_paper.html)
 
 CVPR 2026 的计算报告项目按 CVF 正式论文集和逐篇获奖公告核实 30 篇论文，含主会和 Findings。8 篇获 Compute Gold Star、23 篇获 Compute Transparency Champion、1 篇获 Efficient CVPR Badge，部分论文获多个奖。MMLandmarks 和 Learning to Refuse 的奖项按作者公开公告与 CVF 正式署名核对。CVPR 开幕投影片列出三类奖项总数分别为 18、172 和 26。详情的奖项标签可打开逐篇证据。港科大公告另核实 DenDiff 获 Transparency Champion，尚未找到与题名和署名对应的正式论文集记录。[CVPR 评奖规则](https://cvpr.thecvf.com/Conferences/2026/ComputeReporting) · [开幕投影片照片](https://hirokatsukataoka.net/temp/presen/260611CVPR2026Report_FinalizedVer.pdf#page=24) · [港科大公告](https://amc.hkust.edu.hk/news/prof-harry-yangs-team-receives-cvpr-2026-compute-transparency-champion-award)
