@@ -79,6 +79,8 @@ export function DetailBody({ paper, metadata, detail }) {
       {detail.arxiv_url && <a href={detail.arxiv_url} target="_blank" rel="noopener noreferrer">arXiv ↗</a>}
       {relatedSource && relatedSource.url !== detail.external_abstract?.url && relatedSource.url !== detail.preprint_url
         && <a href={relatedSource.url} target="_blank" rel="noopener noreferrer">{relatedSource.label} ↗</a>}
+      {detail.presentation_media && detail.presentation_media.url !== relatedSource?.url
+        && <a href={detail.presentation_media.url} target="_blank" rel="noopener noreferrer">{detail.presentation_media.label} ↗</a>}
       <span className="iclr-muted">{paper.id}</span>
     </div>
     {detail.program_type && <p className="iclr-paper-authors"><strong>收录类别</strong> <span>{detail.program_type}</span></p>}

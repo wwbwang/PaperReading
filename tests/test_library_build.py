@@ -283,9 +283,11 @@ class LibraryBuildTests(unittest.TestCase):
             }))
             link = {"title": "Program title", "original_url": program,
                     "url": "https://example.org/project", "label": "作者项目页"}
+            media = {**link, "url": "https://wacv.thecvf.com/media/PosterPDFs/WACV%202027/123.png",
+                     "label": "WACV 官方海报"}
             assets = root / "assets"
             with patch.object(build, "ROOT", root), patch.object(build, "verified_links",
-                    return_value={paper["id"]: {"related_source": link} for paper in papers}):
+                    return_value={paper["id"]: {"related_source": link, "presentation_media": media} for paper in papers}):
                 snapshot = build.snapshot("wacv", 2027, assets)
             for row in snapshot["queries"]["papers"]["rows"]:
                 chunk = json.loads((assets / f"{row['detail_chunk']}.json").read_text())
@@ -294,8 +296,10 @@ class LibraryBuildTests(unittest.TestCase):
                 self.assertNotIn("previous_paper_url", detail)
                 if row["id"] == "verified":
                     self.assertEqual(detail["related_source"], {"url": link["url"], "label": link["label"]})
+                    self.assertEqual(detail["presentation_media"], {"url": media["url"], "label": media["label"]})
                 else:
                     self.assertNotIn("related_source", detail)
+                    self.assertNotIn("presentation_media", detail)
 
     def test_author_abstracts_keep_full_text_and_are_labelled_as_preprints(self):
         from scripts.sync_library import base

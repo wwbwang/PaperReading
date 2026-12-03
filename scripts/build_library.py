@@ -230,6 +230,10 @@ def snapshot(venue, year, assets):
                        if (source := matched_related_source(paper, links.get(paper["id"], {})))}
     if related_sources:
         revision_inputs["related_sources"] = related_sources
+    presentation_media = {paper["id"]: media for paper in papers
+                          if (media := matched_related_source(paper, links.get(paper["id"], {}), field="presentation_media"))}
+    if presentation_media:
+        revision_inputs["presentation_media"] = presentation_media
     keyword_sources = {paper["id"]: url for paper in papers if (url := keyword_source_url(paper))}
     if keyword_sources:
         revision_inputs["keyword_sources"] = keyword_sources
@@ -281,6 +285,8 @@ def snapshot(venue, year, assets):
             detail["doi_url"] = doi_url
         if related := related_sources.get(paper["id"]):
             detail["related_source"] = related
+        if media := presentation_media.get(paper["id"]):
+            detail["presentation_media"] = media
         if paper.get("title_aliases"):
             detail["title_aliases"] = paper["title_aliases"]
         reading_abstract = paper["abstract"] or paper.get("preprint_abstract", "")

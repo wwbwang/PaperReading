@@ -1,7 +1,7 @@
 import unittest
 
 from scripts.sync_vision_presentations import LABELS, match_entries, structured_entries
-from scripts.sync_vision_resources import CVPR_POSTER, CVPR_SLIDES, match_cvpr_media, match_resources
+from scripts.sync_vision_resources import CVPR_POSTER, CVPR_SLIDES, match_cvpr_media, match_presentation_media, match_resources
 from scripts.sync_wacv_2025_presentations import programme_links
 
 
@@ -72,6 +72,13 @@ class VisionResourceTests(unittest.TestCase):
         self.assertEqual(match([slides, poster], visible=False), {})
         self.assertEqual(match([slides, poster], url="https://example.org/project")["paper"]["url"],
                          "https://example.org/project")
+        project = match([slides, poster], url="https://example.org/project")
+        links = {"paper": {"related_source": project["paper"]}}
+        official = match_presentation_media("iccv", 2025, [paper], [dict(event, eventmedia=[slides, poster])], links)
+        self.assertEqual(official["paper"]["url"], "https://iccv.thecvf.com" + slides["uri"])
+        self.assertEqual(links["paper"]["related_source"]["url"], "https://example.org/project")
+        links["paper"]["presentation_media"] = official["paper"]
+        self.assertFalse(match_presentation_media("iccv", 2025, [paper], [dict(event, eventmedia=[poster])], links))
 
     def test_cvpr_media_matches_verified_main_poster_and_prefers_slides(self):
         paper = {"id": "local", "title": "Published title", "title_aliases": ["Schedule title"],

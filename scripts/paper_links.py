@@ -86,8 +86,8 @@ def publication_doi_links(venue, year, papers, directory=LINKS.parent / "publica
     return result
 
 
-def matched_related_source(paper, record):
-    link = record.get("related_source")
+def matched_related_source(paper, record, *, field="related_source"):
+    link = record.get(field)
     if (link and link["original_url"] in (paper.get("paper_url"), paper.get("previous_paper_url"))
             and link["title"] in (paper["title"], *paper.get("title_aliases", ()))):
         return {"url": link["url"], "label": link["label"]}

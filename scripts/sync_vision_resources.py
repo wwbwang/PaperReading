@@ -37,14 +37,13 @@ def paper_lookup(papers):
     return by_reference
 
 
-def match_resources(venue, year, papers, events, links):
+def matching_posters(venue, year, papers, events):
     by_reference = paper_lookup(papers)
     site = schedule_site(venue)
     group = f"thecvf.com/{venue.upper()}/{year}/Conference"
     groups = {group}
     if (venue, year) == ("wacv", 2027):
         groups = {f"{group}_Round_{round}" for round in (1, 2)}
-    resources, conflicts = {}, set()
     for event in events:
         track = (event.get("sourceurl") or "").removeprefix(OPENREVIEW_GROUP)
         if event.get("eventtype") != "Poster" or track not in groups or not event.get("visible"):
@@ -56,14 +55,20 @@ def match_resources(venue, year, papers, events, links):
         candidates = by_reference[title_key(event["name"]), roster]
         if len(candidates) != 1:
             continue
-        paper, = candidates
+        yield candidates[0], event, site + path
+
+
+def match_resources(venue, year, papers, events, links):
+    site = schedule_site(venue)
+    resources, conflicts = {}, set()
+    for paper, event, poster in matching_posters(venue, year, papers, events):
         paper_id = paper["id"]
         known = links.get(paper_id, {})
         existing = known.get("related_source")
         if existing and existing.get("label") not in CVPR_MEDIA_LABELS:
             continue
         publication_urls = (paper["paper_url"], paper.get("pdf_url"), paper.get("arxiv_url"),
-                            known.get("arxiv_url"), site + path)
+                            known.get("arxiv_url"), poster)
         url = program_resource_url(event.get("url"))
         label = "官方日程列出的资源"
         if not url or url in publication_urls or urlsplit(url).hostname in {
@@ -75,10 +80,37 @@ def match_resources(venue, year, papers, events, links):
         if not url or url in publication_urls:
             continue
         record = {"title": paper["title"], "original_url": paper["paper_url"], "url": url,
-                  "label": label, "evidence_url": site + path}
+                  "label": label, "evidence_url": poster}
         if resources.setdefault(paper_id, record) != record:
             conflicts.add(paper_id)
     return {paper_id: record for paper_id, record in resources.items() if paper_id not in conflicts}
+
+
+def has_non_media_resource(link):
+    resource = link.get("related_source")
+    return resource and not resource["label"].endswith((" 官方海报", " 官方幻灯片"))
+
+
+def match_presentation_media(venue, year, papers, events, links):
+    site = schedule_site(venue)
+    media, conflicts = {}, set()
+    for paper, event, poster in matching_posters(venue, year, papers, events):
+        paper_id = paper["id"]
+        current = links.get(paper_id, {})
+        if not has_non_media_resource(current):
+            continue
+        path, label = program_presentation_media(venue, year, event)
+        existing = current.get("presentation_media", {})
+        if not path or site + path == current["related_source"]["url"]:
+            continue
+        if existing.get("label", "").endswith(" 官方幻灯片") and label.endswith(" 官方海报"):
+            continue
+        record = {"title": paper["title"], "original_url": paper["paper_url"], "url": site + path,
+                  "label": label, "evidence_url": poster}
+        if media.setdefault(paper_id, record) != record:
+            conflicts.add(paper_id)
+    return {paper_id: record for paper_id, record in media.items()
+            if paper_id not in conflicts and record != links[paper_id].get("presentation_media")}
 
 
 def match_cvpr_media(papers, markup, links, poster_ids):
@@ -140,17 +172,30 @@ def sync(edition, *, refresh=False):
     resources = match_resources(venue, year, papers, rows, links)
     for paper_id, record in resources.items():
         links.setdefault(paper_id, {})["related_source"] = record
+    secondary_media = match_presentation_media(venue, year, papers, rows, links)
     media = {}
     if edition == "cvpr/2026":
         audit = json.loads((DATA / "presentations/vision.json").read_text())[edition]
         poster_ids = set(audit["groupIds"]["Poster"])
-        media = match_cvpr_media(papers, cache.get(CVPR_POSTER_SCHEDULE), links, poster_ids)
+        markup = cache.get(CVPR_POSTER_SCHEDULE)
+        media = match_cvpr_media(papers, markup, links, poster_ids)
         for paper_id, record in media.items():
             links.setdefault(paper_id, {})["related_source"] = record
+        secondary_papers = [paper for paper in papers if has_non_media_resource(links.get(paper["id"], {}))]
+        existing_media = {paper["id"]: {"related_source": current}
+                          for paper in secondary_papers if (current := secondary_media.get(paper["id"])
+                                                            or links[paper["id"]].get("presentation_media"))}
+        extra_media = match_cvpr_media(secondary_papers, markup, existing_media, poster_ids)
+        secondary_media.update(extra_media)
         print(f"{edition}: {len(media):,} new media links from the public poster schedule", flush=True)
-    if resources or media:
+    secondary_media = {paper_id: record for paper_id, record in secondary_media.items()
+                       if record != links[paper_id].get("presentation_media")}
+    for paper_id, record in secondary_media.items():
+        links[paper_id]["presentation_media"] = record
+    if resources or media or secondary_media:
         write_json(DATA / "paper-links" / f"{venue}-{year}.json", links)
-    print(f"{edition}: {len(resources):,} new resources from {len(rows):,}/{total:,} public schedule records", flush=True)
+    print(f"{edition}: {len(resources):,} new resources and {len(secondary_media):,} additional presentation links "
+          f"from {len(rows):,}/{total:,} public schedule records", flush=True)
 
 
 def main():
