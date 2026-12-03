@@ -4035,7 +4035,14 @@
     "verification_urls": [
       "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
       "https://openreview.net/forum?id=U3GUy7xRmI"
-    ]
+    ],
+    "related_source": {
+      "title": "The Master Key Hypothesis: Unlocking Cross-Model Capability Transfer via Linear Subspace Alignment",
+      "original_url": "https://neurips.cc/virtual/2026/poster/152307",
+      "url": "https://neurips.cc/media/PosterPDFs/NeurIPS%202026/152307.png",
+      "label": "NeurIPS 官方海报",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/152307"
+    }
   },
   "aHGX6FOsYg": {
     "schedule_url": "https://neurips.cc/virtual/2026/poster/151484",
@@ -6948,7 +6955,14 @@
     "arxiv_url": "https://arxiv.org/abs/2606.28228v3",
     "arxiv_title": "Disentangling Continuous-Time Latent Dynamics: Identifiability of Latent SDEs via Diffusion Shifts",
     "arxiv_author_roster_hash": "799cb9f187c4cc049d29e8a9b9950ef2bee6ec8725cf1225a203957db812c4b6",
-    "source_url": "https://api.datacite.org/dois/10.48550/arxiv.2606.28228"
+    "source_url": "https://api.datacite.org/dois/10.48550/arxiv.2606.28228",
+    "related_source": {
+      "title": "Disentangling Continuous-Time Latent Dynamics: Identifiability of Latent SDEs via Diffusion Shifts",
+      "original_url": "https://neurips.cc/virtual/2026/poster/155723",
+      "url": "https://neurips.cc/media/PosterPDFs/NeurIPS%202026/155723.png",
+      "label": "NeurIPS 官方海报",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/155723"
+    }
   },
   "3PbzWjbwZ4": {
     "arxiv_url": "https://arxiv.org/abs/2510.25037v1",
@@ -17456,7 +17470,14 @@
     "arxiv_url": "https://arxiv.org/abs/2602.00449v2",
     "arxiv_title": "Do Latent-CoT Models Think Step-by-Step? A Mechanistic Study on Sequential Reasoning Tasks",
     "arxiv_author_roster_hash": "796c162cf845be66d262448dc83f2ed555599c9a3c2b856258b4d0f442e77d19",
-    "source_url": "https://api.datacite.org/dois/10.48550/arxiv.2602.00449"
+    "source_url": "https://api.datacite.org/dois/10.48550/arxiv.2602.00449",
+    "related_source": {
+      "title": "Do Latent-CoT Models Think Step-by-Step? A Mechanistic Study on Sequential Reasoning Tasks",
+      "original_url": "https://openreview.net/forum?id=LAS8pm4WJ6",
+      "url": "https://neurips.cc/media/PosterPDFs/NeurIPS%202026/153454.png",
+      "label": "NeurIPS 官方海报",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/153454"
+    }
   },
   "LB1dWNecCT": {
     "arxiv_url": "https://arxiv.org/abs/2610.07383v1",
@@ -18292,7 +18313,14 @@
     "arxiv_url": "https://arxiv.org/abs/2605.25395v1",
     "arxiv_title": "EMA-Nesterov: Stabilizing Nesterov's Lookahead for Accelerated Deep Learning Optimization",
     "arxiv_author_roster_hash": "0a9ce978a5f7757409d9464464d730dd77a6c4fcd2190f73d1799359e7130210",
-    "source_url": "https://api.datacite.org/dois/10.48550/arxiv.2605.25395"
+    "source_url": "https://api.datacite.org/dois/10.48550/arxiv.2605.25395",
+    "related_source": {
+      "title": "EMA-Nesterov: Stabilizing Nesterov's Lookahead for Accelerated Deep Learning Optimization",
+      "original_url": "https://neurips.cc/virtual/2026/poster/153273",
+      "url": "https://neurips.cc/media/PosterPDFs/NeurIPS%202026/153273.png",
+      "label": "NeurIPS 官方海报",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/153273"
+    }
   },
   "MWLu2uQdN4": {
     "arxiv_url": "https://arxiv.org/abs/2605.09480v1",
@@ -39854,7 +39882,14 @@
     "arxiv_url": "https://arxiv.org/abs/2606.16241v4",
     "arxiv_title": "Structure-Semantic Co-optimized Latent Diffusion Model for Fast Visual Anagram Synthesis",
     "arxiv_author_roster_hash": "0227246cadb387fd7b5b40cd2e492241110400f94fd994232b0906d835876d62",
-    "source_url": "https://api.datacite.org/dois/10.48550/arxiv.2606.16241"
+    "source_url": "https://api.datacite.org/dois/10.48550/arxiv.2606.16241",
+    "related_source": {
+      "title": "Structure-Semantic Co-optimized Latent Diffusion Model for Fast Visual Anagram Synthesis",
+      "original_url": "https://neurips.cc/virtual/2026/poster/148726",
+      "url": "https://neurips.cc/media/PosterPDFs/NeurIPS%202026/148726.png",
+      "label": "NeurIPS 官方海报",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/148726"
+    }
   },
   "vX3qb5LCF9": {
     "arxiv_url": "https://arxiv.org/abs/2603.14337v3",
@@ -40001,7 +40036,14 @@
     "arxiv_url": "https://arxiv.org/abs/2505.16409v2",
     "arxiv_title": "Retrieval as Exploration: Retriever-Free Retrieval via Corpus-Traversing MCTS",
     "arxiv_author_roster_hash": "3e45e5d8fa1b9e38413d042a72ec078ed08df2cbec6253a9cc9f16fa16eb4d7b",
-    "source_url": "https://api.datacite.org/dois/10.48550/arxiv.2505.16409"
+    "source_url": "https://api.datacite.org/dois/10.48550/arxiv.2505.16409",
+    "related_source": {
+      "title": "Retrieval as Exploration: Retriever-Free Retrieval via Corpus-Traversing MCTS",
+      "original_url": "https://neurips.cc/virtual/2026/poster/148700",
+      "url": "https://neurips.cc/media/PosterPDFs/NeurIPS%202026/148700.png",
+      "label": "NeurIPS 官方海报",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/148700"
+    }
   },
   "viJknQbGQA": {
     "arxiv_url": "https://arxiv.org/abs/2611.21650v1",
@@ -69759,6 +69801,78 @@
       "url": "https://neurips.cc/media/PosterPDFs/NeurIPS%202026/150218.png",
       "label": "NeurIPS 官方海报",
       "evidence_url": "https://neurips.cc/virtual/2026/poster/150218"
+    }
+  },
+  "kEvf2Ms1q9": {
+    "related_source": {
+      "title": "Procedural Refinement by LLM-driven Algorithmic Debugging for ARC-AGI-2",
+      "original_url": "https://openreview.net/forum?id=kEvf2Ms1q9",
+      "url": "https://neurips.cc/media/PosterPDFs/NeurIPS%202026/150157.png",
+      "label": "NeurIPS 官方海报",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/150157"
+    }
+  },
+  "eDvLM8DzS1": {
+    "related_source": {
+      "title": "Are LLM Safety Judges Policy-Invariant? A Three-Principle Stress-Test",
+      "original_url": "https://openreview.net/forum?id=eDvLM8DzS1",
+      "url": "https://neurips.cc/media/PosterPDFs/NeurIPS%202026/139215.png",
+      "label": "NeurIPS 官方海报",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/139215"
+    }
+  },
+  "CZkji2IRik": {
+    "related_source": {
+      "title": "Stochastic Approximation Approach for Decentralized Optimization on Time Varying Random Networks",
+      "original_url": "https://neurips.cc/virtual/2026/poster/154573",
+      "url": "https://neurips.cc/media/PosterPDFs/NeurIPS%202026/154573.png",
+      "label": "NeurIPS 官方海报",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/154573"
+    }
+  },
+  "pf1CbF5JeQ": {
+    "related_source": {
+      "title": "MENDR: Manifold-Embedded Neural Data Representations for Channel-Agnostic EEG Foundation Modeling",
+      "original_url": "https://neurips.cc/virtual/2026/poster/149502",
+      "url": "https://neurips.cc/media/neurips-2026/Slides/149502.pdf",
+      "label": "NeurIPS 官方幻灯片",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/149502"
+    }
+  },
+  "HexbOT3aCq": {
+    "related_source": {
+      "title": "AERO: Adaptive Ensemble-Disagreement Routing for Oracle Feedback in Sample-Efficient Online RLHF",
+      "original_url": "https://openreview.net/forum?id=HexbOT3aCq",
+      "url": "https://neurips.cc/media/PosterPDFs/NeurIPS%202026/153918.png",
+      "label": "NeurIPS 官方海报",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/153918"
+    }
+  },
+  "PszcGoxSmL": {
+    "related_source": {
+      "title": "FEAD: Fine-Grained Epipolar Attention Diffusion for Large-Disparity Light Field Spatial Super-Resolution",
+      "original_url": "https://neurips.cc/virtual/2026/poster/152855",
+      "url": "https://neurips.cc/media/PosterPDFs/NeurIPS%202026/152855.png",
+      "label": "NeurIPS 官方海报",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/152855"
+    }
+  },
+  "3bHKdbo9Qx": {
+    "related_source": {
+      "title": "Beyond Exemplar Selection: Value-Aware Memory Allocation in Replay-Based Continual Learning",
+      "original_url": "https://neurips.cc/virtual/2026/poster/155700",
+      "url": "https://neurips.cc/media/neurips-2026/Slides/155700.pdf",
+      "label": "NeurIPS 官方幻灯片",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/155700"
+    }
+  },
+  "L0HRufAy5B": {
+    "related_source": {
+      "title": "SpikeSTAG: A Dendritic Compartmental Spiking Graph Network for Multivariate Time-Series Forecasting",
+      "original_url": "https://neurips.cc/virtual/2026/poster/153490",
+      "url": "https://neurips.cc/media/PosterPDFs/NeurIPS%202026/153490.png",
+      "label": "NeurIPS 官方海报",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/153490"
     }
   }
 }

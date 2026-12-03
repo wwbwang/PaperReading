@@ -162,6 +162,45 @@ class NeurIPSProgramTests(unittest.TestCase):
             self.assertEqual(refreshed["groupEvidence"]["Oral"], {})
             self.assertNotIn("dataset001", refreshed["groupIds"]["Poster"])
 
+    def test_poster_refresh_checks_former_slots_on_the_individual_pages(self):
+        tracks = {"main": "Main Conference Track", "datasets": "Evaluations and Datasets Track"}
+        main = {"eventtype": "Poster", "sourceurl": "main", "decision": "Accept (Oral)", "name": "Main oral",
+                "paper_url": "https://openreview.net/forum?id=abcdefghij", "visible": True,
+                "session": "Poster Session 1", "poster_position": "#1"}
+        spotlight = dict(main, decision="Accept (Spotlight)", name="Main spotlight",
+                         paper_url="https://openreview.net/forum?id=01234abcde")
+        dataset = dict(main, sourceurl="datasets", decision="Accept (Poster)", poster_position=None,
+                       paper_url="https://openreview.net/forum?id=dataset001")
+        pages = {forum: f"https://neurips.cc/virtual/2026/poster/{event}"
+                 for event, forum in enumerate(("mainlost01", "dataset001", "mainlost02", "mainlost03"), 100)}
+        valid = ('<h1 class="event-title">TITLE</h1><div class="meta-row">'
+                 '<span class="event-type-badge">Poster</span>'
+                 '<span class="meta-pill"><i class="far fa-calendar-alt"></i> Thu, Dec 10 • 5:00 PM</span>'
+                 '<span class="meta-pill"><i class="fas fa-map-marker-alt"></i> Hall 1 #S1720</span></div>')
+        papers = [
+            {"id": "mainlost01", "title": "Updated title", "title_aliases": ["Earlier title"]},
+            {"id": "dataset001", "title": "Dataset", "program_type": tracks["datasets"]},
+            {"id": "mainlost02", "title": "Withdrawn poster"},
+            {"id": "mainlost03", "title": "Unscheduled poster"},
+        ]
+        documents = {
+            pages["mainlost01"]: valid.replace("TITLE", "Earlier title").encode(),
+            pages["dataset001"]: valid.replace("TITLE", "Dataset").encode(),
+            pages["mainlost02"]: valid.replace("TITLE", "Unrelated title").encode(),
+            pages["mainlost03"]: valid.replace("TITLE", "Unscheduled poster").replace("#S1720", "").encode(),
+        }
+        with tempfile.TemporaryDirectory() as folder:
+            path = Path(folder) / "ml.json"
+            path.write_text(json.dumps({"neurips/2026": {"groups": {}, "groupIds": {},
+                                                        "groupEvidence": {"Poster": pages}}}))
+            sync_presentation_ids([main, spotlight, dataset], tracks, path, papers=papers,
+                                  fetch_poster=documents.__getitem__)
+            edition = json.loads(path.read_text())["neurips/2026"]
+            self.assertEqual(edition["mainPosterPages"], {"mainlost01": pages["mainlost01"]})
+            self.assertEqual(edition["datasetPosterPages"], {"dataset001": pages["dataset001"]})
+            self.assertEqual(edition["groupIds"]["Poster"], ["01234abcde", "abcdefghij", "dataset001", "mainlost01"])
+            self.assertEqual(edition["officialCounts"]["Poster"], 4)
+
     def test_renamed_paper_requires_matching_forum_and_program(self):
         track = "https://openreview.net/group?id=NeurIPS.cc/2026/Conference"
         event = {"eventtype": "Poster", "name": "Official title", "sourceurl": track,

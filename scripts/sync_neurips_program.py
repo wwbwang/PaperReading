@@ -8,6 +8,7 @@ import re
 import sys
 import unicodedata
 from pathlib import Path
+from urllib.error import HTTPError
 from urllib.parse import urlsplit
 from urllib.request import build_opener
 
@@ -19,6 +20,11 @@ from scripts.paper_links import openreview_id, program_presentation_media, progr
 
 PRESENTATION_LABELS = ("Oral", "Spotlight", "Poster")
 PROGRAM_URL = "https://neurips.cc/static/virtual/data/neurips-{}-orals-posters.json"
+POSTER_PAGE_FIELDS = {
+    "Main Conference Track": "mainPosterPages",
+    "Evaluations and Datasets Track": "datasetPosterPages",
+    "Position Paper Track": "positionPosterPages",
+}
 
 
 def title_key(title):
@@ -168,7 +174,45 @@ def creative_poster_pages(papers):
             and re.fullmatch(r"https://neurips\.cc/virtual/2026/loc/sydney/[0-9]+", url := p.get("program_url") or "")}
 
 
-def sync_presentation_ids(events, tracks, path, *, creative_posters=(), creative_pages=None):
+def poster_page_has_slot(document, paper):
+    title = re.search(r'<h1 class="event-title"[^>]*>(.*?)</h1>', document, re.S)
+    if not title or title_key(clean(title[1])) not in map(title_key, (paper["title"], *paper.get("title_aliases", ()))):
+        return False
+    header = re.search(r'<div class="meta-row"[^>]*>(.*?)</div>', document, re.S)
+    return bool(header
+                and re.search(r'<span class="event-type-badge"[^>]*>\s*Poster\s*</span>', header[1])
+                and re.search(r'fa-calendar-alt[^>]*></i>\s*[^<]*\b\d{1,2}:\d{2}\b', header[1])
+                and re.search(r'fa-map-marker-alt[^>]*></i>\s*[^<]*#[A-Za-z]?\d+\b', header[1]))
+
+
+def recover_poster_pages(edition, scheduled, papers, fetch):
+    # Earlier editions of the structured feed already matched these pages to forum IDs.
+    # Only consult individual pages for missing slots, and verify title, session time and board.
+    known = {forum: url for field in POSTER_PAGE_FIELDS.values() for forum, url in edition.get(field, {}).items()}
+    candidates = {**edition.get("groupEvidence", {}).get("Poster", {}), **known}
+    verified = {field: {} for field in POSTER_PAGE_FIELDS.values()}
+    for paper in papers:
+        forum = paper["id"]
+        if forum in scheduled or not valid_forum(forum):
+            continue
+        url = candidates.get(forum, "")
+        if not re.fullmatch(r'https://neurips\.cc/virtual/2026/(?:loc/(?:sydney|atlanta|paris)/)?poster/\d+', url):
+            continue
+        field = POSTER_PAGE_FIELDS.get(paper.get("program_type") or "Main Conference Track")
+        if not field:
+            continue
+        try:
+            has_slot = poster_page_has_slot(fetch(url).decode(), paper)
+        except HTTPError as error:
+            if error.code in (404, 410):
+                continue
+            raise
+        if has_slot:
+            verified[field][forum] = url
+    return verified
+
+
+def sync_presentation_ids(events, tracks, path, *, creative_posters=(), creative_pages=None, papers=(), fetch_poster=None):
     if not path.is_file():
         return
     audit = json.loads(path.read_text())
@@ -198,11 +242,18 @@ def sync_presentation_ids(events, tracks, path, *, creative_posters=(), creative
         raise ValueError("Incomplete or conflicting NeurIPS presentation labels")
     scheduled_posters = len(forums["Poster"])
     scheduled_forums = set().union(*track_forums.values())
-    main_pages = {label: {forum: url for forum, url in edition.get(f"main{label}Pages", {}).items()
-                          if forum not in scheduled_forums} for label in ("Poster", "Oral")}
-    dataset_posters = {forum: url for forum, url in edition.get("datasetPosterPages", {}).items()
-                       if forum not in scheduled_forums}
-    detail_only = {**main_pages, "Poster": {**main_pages["Poster"], **dataset_posters}}
+    poster_pages = (
+        recover_poster_pages(edition, forums["Poster"], papers, fetch_poster) if fetch_poster else
+        {field: {forum: url for forum, url in edition.get(field, {}).items() if forum not in scheduled_forums}
+         for field in POSTER_PAGE_FIELDS.values()}
+    )
+    saved_poster_pages = {
+        field: {**{forum: url for forum, url in edition.get(field, {}).items() if forum in forums["Poster"]}, **pages}
+        for field, pages in poster_pages.items() if field in edition or pages
+    }
+    oral_pages = {forum: url for forum, url in edition.get("mainOralPages", {}).items() if forum not in scheduled_forums}
+    detail_only = {"Poster": {forum: url for pages in poster_pages.values() for forum, url in pages.items()},
+                   "Oral": oral_pages}
     for label, pages in detail_only.items():
         forums[label].update(pages)
     forums["Poster"].update(creative_posters)
@@ -211,6 +262,8 @@ def sync_presentation_ids(events, tracks, path, *, creative_posters=(), creative
                for field, groups in fields.items()}
     updated["groupSources"] = {**edition.get("groupSources", {}), "Poster": PROGRAM_URL.format(2026)}
     updated["officialCounts"] = {**edition.get("officialCounts", {}), "Poster": len(forums["Poster"])}
+    if fetch_poster:
+        updated.update(saved_poster_pages)
     evidence = neurips_research_links(events, tracks, 2026)
     for label, pages in detail_only.items():
         evidence[label].update(pages)
@@ -232,9 +285,11 @@ def sync_presentation_ids(events, tracks, path, *, creative_posters=(), creative
         f"Evaluations and Datasets 日程共 {len(datasets):,} 篇，含 {counts(datasets)}。"
         f"Position 日程共 {len(position):,} 篇，含 {counts(position)}。"
         f"结构化日程列出 {scheduled_posters:,} 篇有海报场次和展位的研究论文。"
-        + (f"另有 {len(main_pages['Poster']):,} 篇主赛道海报已通过官方单篇页面核对。" if main_pages["Poster"] else "")
-        + (f"另有 {len(dataset_posters):,} 篇 Evaluations and Datasets 海报已通过官方单篇页面核对。" if dataset_posters else "")
-        + (f"另有 {len(main_pages['Oral']):,} 篇主赛道口头报告已通过官方单篇页面核对。" if main_pages["Oral"] else "")
+        + "".join(f"另有 {len(poster_pages[field]):,} 篇{label}海报已通过官方单篇页面核对。"
+                  for field, label in (("mainPosterPages", "主赛道"), ("datasetPosterPages", " Evaluations and Datasets "),
+                                       ("positionPosterPages", " Position "))
+                  if poster_pages[field])
+        + (f"另有 {len(oral_pages):,} 篇主赛道口头报告已通过官方单篇页面核对。" if oral_pages else "")
     )
     if any(edition.get(field) != values for field, values in updated.items()):
         edition.update(updated)
@@ -364,7 +419,8 @@ def supplement(year, cache):
         creative_posters = {paper["id"] for paper in previous if paper.get("program_type") == "Creative AI Track"
                             and paper["status"] == "Poster" and paper.get("source") == "NeurIPS Creative AI 官方日程"}
         sync_presentation_ids(events, tracks, DATA / "presentations/ml.json",
-                              creative_posters=creative_posters, creative_pages=creative_poster_pages(previous))
+                              creative_posters=creative_posters, creative_pages=creative_poster_pages(previous),
+                              papers=[*previous, *local], fetch_poster=cache.get)
     forums = None
     for event in events:
         track = tracks.get(event["sourceurl"])
