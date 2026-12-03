@@ -1,5 +1,5 @@
 {
-  "retrieved_at": "2026-12-03T10:46:36.097851+00:00",
+  "retrieved_at": "2026-12-03T10:55:00.179915+00:00",
   "sources": [
     {
       "url": "https://research.polyu.edu.hk/en/persons/lei-zhang-2/",
@@ -2023,6 +2023,173 @@
       "identity_evidence": "AAAI 正式论文通讯作者的单位和联系信息对应四川大学人工智能学院张蕾。",
       "publisher_source_sha256": "b4666098d3b62b9ff3f2fde67719009a3e6960beb47939056265fc5d2010b472",
       "key": "aaai/2025/b6faa69a04aa83de06bf0a2c"
+    },
+    {
+      "title": "Benchmarking the Limits of In-Context Reinforcement Learning for Ad-Hoc Teamwork",
+      "url": "https://proceedings.mlr.press/v306/jing26d.html",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=EbkumuY3eW",
+        "https://proceedings.mlr.press/v306/jing26d.html",
+        "https://raw.githubusercontent.com/mlresearch/v306/main/assets/jing26d/jing26d.pdf#page=1",
+        "https://research.polyu.edu.hk/en/persons/lei-zhang-2/"
+      ],
+      "identity_evidence": "PMLR 正式论文将 Lei Zhang 与 Jiaxi Yang 一并署名中国科学院深圳先进技术研究院。",
+      "publisher_source_sha256": "0e26e6ed5095d47facb9a5346e3df420cb2b5cd480c052aa799ba6b4930b58f0",
+      "key": "icml/2026/EbkumuY3eW"
+    },
+    {
+      "title": "Beyond Continuity: Simulation-free Reconstruction of Discrete Branching Dynamics from Single-cell Snapshots",
+      "url": "https://proceedings.mlr.press/v306/ying26b.html",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=IABjbJlinz",
+        "https://proceedings.mlr.press/v306/ying26b.html",
+        "https://raw.githubusercontent.com/mlresearch/v306/main/assets/ying26b/ying26b.pdf#page=1",
+        "https://math.pku.edu.cn/teachers/litj/index.htm",
+        "https://research.polyu.edu.hk/en/persons/lei-zhang-2/"
+      ],
+      "identity_evidence": "PMLR 正式论文的 Lei Zhang 署名北京大学数学科学学院、北京国际数学研究中心和相关机构。北大团队有与同组作者的正式出版记录。",
+      "publisher_source_sha256": "7833f3437aafeb2901157120b51d7eba51a6030251a00dc789a8f7d7e6d41bb3",
+      "key": "icml/2026/IABjbJlinz"
+    },
+    {
+      "title": "Breaking the Block: Preserving Data Continuity to Train Superior SAEs for Instruct Models",
+      "url": "https://proceedings.mlr.press/v306/li26ik.html",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=SjNCl7f2e3",
+        "https://proceedings.mlr.press/v306/li26ik.html",
+        "https://raw.githubusercontent.com/mlresearch/v306/main/assets/li26ik/li26ik.pdf#page=1",
+        "https://research.polyu.edu.hk/en/persons/lei-zhang-2/"
+      ],
+      "identity_evidence": "PMLR 正式论文将 Lei Zhang 署名中国科学院深圳先进技术研究院及中国科学院大学。",
+      "publisher_source_sha256": "ae9a4d23de0da26ee163a2dc7e1dcf60129ff1810e9580773f1c5b8c08ec6d5b",
+      "key": "icml/2026/SjNCl7f2e3"
+    },
+    {
+      "title": "Bringing Code ALIVE: Optimizing Interactive Frontend Mini-Games via Automated Play and Reinforcement Learning at Scale",
+      "url": "https://proceedings.mlr.press/v306/zhang26ca.html",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=lQMenSSNvW",
+        "https://proceedings.mlr.press/v306/zhang26ca.html",
+        "https://raw.githubusercontent.com/mlresearch/v306/main/assets/zhang26ca/zhang26ca.pdf#page=1",
+        "https://research.polyu.edu.hk/en/persons/lei-zhang-2/"
+      ],
+      "identity_evidence": "PMLR 正式论文将 Lei Zhang 与 Jiaxi Yang 一并署名中国科学院深圳先进技术研究院。",
+      "publisher_source_sha256": "9bc9deb02bba6dcc926fb952082b1b6506425ac2b65c6e7d73a85b87bee55738",
+      "key": "icml/2026/lQMenSSNvW"
+    },
+    {
+      "title": "DECO: Decoupled Multimodal Diffusion Transformer for Bimanual Dexterous Manipulation with a Plugin Tactile Adapter",
+      "url": "https://proceedings.mlr.press/v306/li26fs.html",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=4N4BXVWEWg",
+        "https://proceedings.mlr.press/v306/li26fs.html",
+        "https://raw.githubusercontent.com/mlresearch/v306/main/assets/li26fs/li26fs.pdf#page=1",
+        "https://arxiv.org/html/2602.05513v1",
+        "https://research.polyu.edu.hk/en/persons/lei-zhang-2/"
+      ],
+      "identity_evidence": "PMLR 出版署名与团队固定作者稿对应。Lei Zhang 署名北京智源人工智能研究院和中国科学院大学沈阳计算技术研究所。",
+      "publisher_source_sha256": "594b29a2678b2674f45500526b2ca2a7b04164f2ad5b3770fb3306f81115f43f",
+      "key": "icml/2026/4N4BXVWEWg"
+    },
+    {
+      "title": "Implicit Actor Critic Coupling via a Supervised Learning Framework for RLVR",
+      "url": "https://proceedings.mlr.press/v306/li26p.html",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=SmhCeGwSTP",
+        "https://proceedings.mlr.press/v306/li26p.html",
+        "https://raw.githubusercontent.com/mlresearch/v306/main/assets/li26p/li26p.pdf#page=1",
+        "https://research.polyu.edu.hk/en/persons/lei-zhang-2/"
+      ],
+      "identity_evidence": "PMLR 正式论文的 Lei Zhang 署名中国科学院深圳先进技术研究院及中国科学院大学，通讯作者为同团队的 Ze Gong 和 Min Yang。",
+      "publisher_source_sha256": "53542aaab90a987e99d233d7999e70462f4d172f521680cff00ac5f8db76597b",
+      "key": "icml/2026/SmhCeGwSTP"
+    },
+    {
+      "title": "Optimizing Network Simulation: Enhancing Performance Prediction Accuracy via Neural Architecture Search",
+      "url": "https://proceedings.mlr.press/v306/he26bb.html",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=pOF8lTXg3h",
+        "https://proceedings.mlr.press/v306/he26bb.html",
+        "https://raw.githubusercontent.com/mlresearch/v306/main/assets/he26bb/he26bb.pdf#page=1",
+        "https://research.polyu.edu.hk/en/persons/lei-zhang-2/"
+      ],
+      "identity_evidence": "PMLR 正式论文署名编号将 Lei Zhang 列为中国联通。",
+      "publisher_source_sha256": "b4c8600f713e95436eb21a1b716668397b49b503561f492c092514f9c683a541",
+      "key": "icml/2026/pOF8lTXg3h"
+    },
+    {
+      "title": "PlotCraft: Pushing the Limits of LLMs for Complex and Interactive Data Visualization",
+      "url": "https://proceedings.mlr.press/v306/zhang26ii.html",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=RQJjbqIcz0",
+        "https://proceedings.mlr.press/v306/zhang26ii.html",
+        "https://raw.githubusercontent.com/mlresearch/v306/main/assets/zhang26ii/zhang26ii.pdf#page=1",
+        "https://research.polyu.edu.hk/en/persons/lei-zhang-2/"
+      ],
+      "identity_evidence": "PMLR 正式论文首页将 Lei Zhang 与 Jiaxi Yang 一并署名中国科学院深圳先进技术研究院。",
+      "publisher_source_sha256": "10055984f9862aae9af5468bd720e8f8bc6afe924bfa2e77efbf519f22757c19",
+      "key": "icml/2026/RQJjbqIcz0"
+    },
+    {
+      "title": "Scaling Agentic Verifier for Competitive Coding",
+      "url": "https://proceedings.mlr.press/v306/ma26av.html",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=8bHa5wc7X5",
+        "https://proceedings.mlr.press/v306/ma26av.html",
+        "https://raw.githubusercontent.com/mlresearch/v306/main/assets/ma26av/ma26av.pdf#page=1",
+        "https://research.polyu.edu.hk/en/persons/lei-zhang-2/"
+      ],
+      "identity_evidence": "PMLR 正式论文将 Lei Zhang 与 Jiaxi Yang、Binyuan Hui 等人一并署名阿里巴巴 Qwen 团队。",
+      "publisher_source_sha256": "1218f17a965e72dc4414b2d55a543e08884871244023e7e37ae7e47c9b817d8a",
+      "key": "icml/2026/8bHa5wc7X5"
+    },
+    {
+      "title": "Synthesizing Software Engineering Data in a Test-Driven Manner",
+      "url": "https://proceedings.mlr.press/v267/zhang25cn.html",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://icml.cc/virtual/2025/poster/45400",
+        "https://proceedings.mlr.press/v267/zhang25cn.html",
+        "https://raw.githubusercontent.com/mlresearch/v267/main/assets/zhang25cn/zhang25cn.pdf#page=1",
+        "https://research.polyu.edu.hk/en/persons/lei-zhang-2/"
+      ],
+      "identity_evidence": "PMLR 正式论文第一作者 Lei Zhang 署名中国科学院深圳先进技术研究院与中国科学院大学，论文注明在阿里巴巴 Qwen 实习期间完成。",
+      "publisher_source_sha256": "bf4e88e641905d3683ad616f7d77df49b3ba11c92c3ba6fc9455f7d04d41b2c0",
+      "key": "icml/2025/P9DQ2IExgS"
+    },
+    {
+      "title": "PlotCraft: Pushing the Limits of LLMs for Complex and Interactive Data Visualization",
+      "url": "https://proceedings.mlr.press/v306/zhang26ii.html",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=NSjAYTNB11",
+        "https://proceedings.mlr.press/v306/zhang26ii.html",
+        "https://research.polyu.edu.hk/en/persons/lei-zhang-2/"
+      ],
+      "identity_evidence": "ICLR 公开撤回稿与 PMLR 正式论文的题名及全部作者一致，署名排序有调整。正式论文将同名作者与 Jiaxi Yang 一并署名中国科学院深圳先进技术研究院。",
+      "key": "iclr/2026/NSjAYTNB11"
+    },
+    {
+      "title": "SceneMaker: Open-set 3D Scene Generation with Decoupled De-occlusion and Pose Estimation Model",
+      "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Shi_SceneMaker_Open-set_3D_Scene_Generation_with_Decoupled_De-occlusion_and_Pose_CVPR_2026_paper.html",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=Xo1h3mIN9O",
+        "https://openaccess.thecvf.com/content/CVPR2026/html/Shi_SceneMaker_Open-set_3D_Scene_Generation_with_Decoupled_De-occlusion_and_Pose_CVPR_2026_paper.html",
+        "https://github.com/IDEA-Research/SceneMaker",
+        "https://research.polyu.edu.hk/en/persons/lei-zhang-2/"
+      ],
+      "identity_evidence": "ICLR 公开稿与 CVF 正式论文的完整署名一致，正式论文首页及作者项目均将同名者署名 IDEA 研究院。",
+      "key": "iclr/2026/Xo1h3mIN9O"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "retrieved_at": "2026-12-03T10:46:36.097851+00:00",
+  "retrieved_at": "2026-12-03T10:55:00.184447+00:00",
   "sources": [
     {
       "url": "https://owen718.github.io/pubs/",
@@ -369,6 +369,20 @@
         "https://huggingface.co/yetian/activity/papers"
       ],
       "identity_evidence": "作者稿的公开署名将 Ye Tian 列为腾讯 AI Lab，与该作者的公开成果记录一致。"
+    },
+    {
+      "title": "Large Vision-Language Models Get Lost in Attention",
+      "url": "https://proceedings.mlr.press/v306/xi26e.html",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=pt7x2tJm4L",
+        "https://proceedings.mlr.press/v306/xi26e.html",
+        "https://raw.githubusercontent.com/mlresearch/v306/main/assets/xi26e/xi26e.pdf#page=1",
+        "https://owen718.github.io/"
+      ],
+      "identity_evidence": "PMLR 正式论文将通讯作者 Ye Tian 的单位和联系信息列为北京邮电大学。",
+      "publisher_source_sha256": "da448348620dc3cc5273421ca24bd809880cc6d2ce739d4fba73e64feb169ffa",
+      "key": "icml/2026/pt7x2tJm4L"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "retrieved_at": "2026-12-03T10:46:36.097851+00:00",
+  "retrieved_at": "2026-12-03T10:55:00.174841+00:00",
   "sources": [
     {
       "url": "https://njusz.nju.edu.cn/4e/74/c53016a675444/page.htm",
@@ -248,6 +248,19 @@
       ],
       "identity_evidence": "正式论文首页把 Kai Zhang 署名关联至 南京大学。",
       "publisher_source_sha256": "de9435e4d9199ba804c7684d63d71960fce134b239382980a0aa4b8a3d2ab7e4"
+    },
+    {
+      "title": "LUVE : Latent-Cascaded Ultra-High-Resolution Video Generation with Dual Frequency Experts",
+      "url": "https://proceedings.mlr.press/v306/zhao26d.html",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=FjZF2l8ZZF",
+        "https://proceedings.mlr.press/v306/zhao26d.html",
+        "https://arxiv.org/html/2602.11564v1",
+        "https://njusz.nju.edu.cn/4e/74/c53016a675444/page.htm"
+      ],
+      "identity_evidence": "ICML 正式论文与固定版作者稿的题名和全体署名一致。作者稿将 Kai Zhang 与 Jian Yang、Ying Tai 同列为南京大学。",
+      "venue": "ICML 2026"
     }
   ],
   "excluded_records": [
@@ -1133,6 +1146,94 @@
       "identity_evidence": "AAAI 正式论文通讯作者的学校和联系信息对应清华大学深圳国际研究生院张凯。",
       "publisher_source_sha256": "c415077839f5cf253ed716f6e33e4c0bd07b32320aed8a0d318b02a21247aae8",
       "key": "aaai/2025/43dd4b2657a5a6bc682c7e2f"
+    },
+    {
+      "title": "Both Semantics and Reconstruction Matter: Making Representation Encoders Ready for Text-to-Image Generation and Editing",
+      "url": "https://proceedings.mlr.press/v306/zhang26iw.html",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=UmlXZ4t44h",
+        "https://proceedings.mlr.press/v306/zhang26iw.html",
+        "https://raw.githubusercontent.com/mlresearch/v306/main/assets/zhang26iw/zhang26iw.pdf#page=1",
+        "https://kai-46.github.io/website/",
+        "https://njusz.nju.edu.cn/4e/74/c53016a675444/page.htm"
+      ],
+      "identity_evidence": "PMLR 正式论文将 Kai Zhang 列为 Adobe Research。",
+      "publisher_source_sha256": "6ba6f44c2d37d104331808c111e7eb21ad9bd385a001df6869ffef052182c430",
+      "key": "icml/2026/UmlXZ4t44h"
+    },
+    {
+      "title": "What Really Improves Mathematical Reasoning: Structured Reasoning Signals Beyond Pure Code",
+      "url": "https://proceedings.mlr.press/v306/zhao26k.html",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=7EK1E8wxVO",
+        "https://proceedings.mlr.press/v306/zhao26k.html",
+        "https://raw.githubusercontent.com/mlresearch/v306/main/assets/zhao26k/zhao26k.pdf#page=1",
+        "https://cs.ustc.edu.cn/2023/0614/c23240a605918/pagem.htm",
+        "https://njusz.nju.edu.cn/4e/74/c53016a675444/page.htm"
+      ],
+      "identity_evidence": "PMLR 正式论文的通讯作者单位及联系信息与中国科学技术大学认知智能方向张凯的教师档案一致。",
+      "publisher_source_sha256": "97ecb6385fc0e0e7b5e4625ca1a6fa670093fda1c9276fc436ae0f479bbd7fa6",
+      "key": "icml/2026/7EK1E8wxVO"
+    },
+    {
+      "title": "AAAR-1.0: Assessing AI’s Potential to Assist Research",
+      "url": "https://proceedings.mlr.press/v267/lou25c.html",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://icml.cc/virtual/2025/poster/45287",
+        "https://proceedings.mlr.press/v267/lou25c.html",
+        "https://raw.githubusercontent.com/mlresearch/v267/main/assets/lou25c/lou25c.pdf#page=1",
+        "https://renzelou.github.io/AAAR-1.0/",
+        "https://njusz.nju.edu.cn/4e/74/c53016a675444/page.htm"
+      ],
+      "identity_evidence": "PMLR 正式论文及作者项目均将 Kai Zhang 列为俄亥俄州立大学。",
+      "publisher_source_sha256": "eed8e751986baabccec82881c38d28ed7185770d6fdaa2049cc37c0c714418a8",
+      "key": "icml/2025/RHAWcjIyl2"
+    },
+    {
+      "title": "Gaussian Mixture Flow Matching Models",
+      "url": "https://proceedings.mlr.press/v267/chen25cl.html",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://icml.cc/virtual/2025/poster/46040",
+        "https://proceedings.mlr.press/v267/chen25cl.html",
+        "https://raw.githubusercontent.com/mlresearch/v267/main/assets/chen25cl/chen25cl.pdf#page=1",
+        "https://kai-46.github.io/website/",
+        "https://njusz.nju.edu.cn/4e/74/c53016a675444/page.htm"
+      ],
+      "identity_evidence": "PMLR 正式论文署名与作者个人目录一致，Kai Zhang 署名 Adobe Research。",
+      "publisher_source_sha256": "a6d413c110da9d5679f78bd7d15da9d3bf03f243bd23f32d40547637a8a716ac",
+      "key": "icml/2025/CoDoOe6Xab"
+    },
+    {
+      "title": "Adaptive Multiscale Binary Expansion Tests for Independence",
+      "url": "https://proceedings.mlr.press/v306/yang26dt.html",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=4YRxhbbvdH",
+        "https://proceedings.mlr.press/v306/yang26dt.html",
+        "https://raw.githubusercontent.com/mlresearch/v306/main/assets/yang26dt/yang26dt.pdf#page=1",
+        "https://zhangk.web.unc.edu/",
+        "https://njusz.nju.edu.cn/4e/74/c53016a675444/page.htm"
+      ],
+      "identity_evidence": "PMLR 正式论文将 Kai Zhang 署名北卡罗来纳大学教堂山分校统计与运筹学系。",
+      "publisher_source_sha256": "48e8d79b8d895b48e8666e768581dd9afb3011dc230628e64b0dfd5ad1d2b581",
+      "key": "icml/2026/4YRxhbbvdH"
+    },
+    {
+      "title": "Long-LRM: Long-sequence Large Reconstruction Model for Wide-coverage Gaussian Splats",
+      "url": "https://openaccess.thecvf.com/content/ICCV2025/papers/Ziwen_Long-LRM_Long-sequence_Large_Reconstruction_Model_for_Wide-coverage_Gaussian_Splats_ICCV_2025_paper.pdf#page=1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=meOELl7HRf",
+        "https://openaccess.thecvf.com/content/ICCV2025/papers/Ziwen_Long-LRM_Long-sequence_Large_Reconstruction_Model_for_Wide-coverage_Gaussian_Splats_ICCV_2025_paper.pdf#page=1",
+        "https://research.adobe.com/publication/long-lrm-long-sequence-large-reconstruction-model-for-wide-coverage-gaussian-splats/",
+        "https://njusz.nju.edu.cn/4e/74/c53016a675444/page.htm"
+      ],
+      "identity_evidence": "ICLR 旧投稿与 ICCV 正式论文匹配完整题名和署名，个别拼写及顺序有调整。Adobe Research 的论文目录与正式论文均列出该机构的同名者。",
+      "key": "iclr/2025/meOELl7HRf"
     }
   ]
 }

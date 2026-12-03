@@ -1,5 +1,5 @@
 {
-  "retrieved_at": "2026-12-03T07:55:49.571299+00:00",
+  "retrieved_at": "2026-12-03T10:55:00.176844+00:00",
   "sources": [
     {
       "url": "https://cs.nju.edu.cn/2f/cc/c2639a274380/page.htm",
@@ -469,6 +469,20 @@
       ],
       "identity_evidence": "出版方逐篇页面的正式题名和作者单位均匹配，署名 Limin Wang 对应 Nanjing University。",
       "publisher_source_sha256": "af62a913f2bb33386ad0fc192317bff519cf4e0ba7ee8c7034e9069726d948fa"
+    },
+    {
+      "title": "VideoEval: Comprehensive Benchmark Suite for Low-Cost Evaluation of Video Foundation Model",
+      "url": "https://github.com/MCG-NJU/VideoEval",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=wMRFTQwp1d",
+        "https://openreview.net/forum?id=dQCn7wdtPC",
+        "https://github.com/MCG-NJU/VideoEval",
+        "https://arxiv.org/html/2407.06491v1",
+        "https://cs.nju.edu.cn/2f/cc/c2639a274380/page.htm"
+      ],
+      "identity_evidence": "ICLR 2025 撤回记录与 NeurIPS 2025 公开投稿的题名及完整署名均与南京大学 MCG 团队项目及固定作者稿一致。",
+      "venue": "ICLR 2025"
     }
   ]
 }

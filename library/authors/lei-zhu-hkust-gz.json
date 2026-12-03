@@ -1,5 +1,5 @@
 {
-  "retrieved_at": "2026-12-03T10:46:36.097851+00:00",
+  "retrieved_at": "2026-12-03T10:55:00.182511+00:00",
   "sources": [
     {
       "url": "https://sites.google.com/site/indexlzhu/publication-list",
@@ -1653,6 +1653,34 @@
       "identity_evidence": "AAAI 正式论文的 Lei Zhu 署名为北京大学医学技术研究院及生物医学工程系等单位，使用北大学生联系方式。",
       "publisher_source_sha256": "aed7e1a81051e139b9296a611b30e9d88d477b9b3ae611c61ffdc61d9cf343cd",
       "key": "aaai/2025/97eb73f5602202aab2ad11ce"
+    },
+    {
+      "title": "When LLMs Encounter Open-world Graph Learning: A Fresh View on Unlabeled Data Uncertainty",
+      "url": "https://proceedings.mlr.press/v306/wen26e.html",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=yUDykwou3c",
+        "https://proceedings.mlr.press/v306/wen26e.html",
+        "https://raw.githubusercontent.com/mlresearch/v306/main/assets/wen26e/wen26e.pdf#page=1",
+        "https://arxiv.org/abs/2505.05785",
+        "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page/ZHU-Lei/leizhu"
+      ],
+      "identity_evidence": "PMLR 正式论文将 Lei Zhu 与 Guang Zeng 一并署名蚂蚁集团，对应同团队公开图学习成果。",
+      "publisher_source_sha256": "f33b6d999ee21a9f40e5cb7931219b13b8c990c11ebc587bd4d7a0f055a83b17",
+      "key": "icml/2026/yUDykwou3c"
+    },
+    {
+      "title": "When LLMs Encounter Open-world Graph Learning: A Fresh View on Unlabeled Data Uncertainty",
+      "url": "https://proceedings.mlr.press/v306/wen26e.html",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=3Xaw5iEvh9",
+        "https://proceedings.mlr.press/v306/wen26e.html",
+        "https://arxiv.org/abs/2505.05785",
+        "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page/ZHU-Lei/leizhu"
+      ],
+      "identity_evidence": "ICLR 公开撤回稿与 PMLR 正式论文题名一致，出版版增列 Zhihan Zhang。其余署名与旧版对应，Lei Zhu 与 Guang Zeng 的单位均为蚂蚁集团。",
+      "key": "iclr/2026/3Xaw5iEvh9"
     }
   ]
 }

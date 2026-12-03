@@ -1,5 +1,5 @@
 {
-  "retrieved_at": "2026-12-03T10:46:36.097851+00:00",
+  "retrieved_at": "2026-12-03T10:55:00.178287+00:00",
   "sources": [
     {
       "url": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/7e9c2053258b1bdd32ff2654802cd594-Abstract-Conference.html",
@@ -442,6 +442,63 @@
       "identity_evidence": "CVF 正式论文将 Yang Song 的署名单位及联系信息列为中国地质科学院。",
       "publisher_source_sha256": "27542481f18ba59da43d3ee60e8f1bb58c4194c532b12f108d6f34b4d9d2ed3c",
       "key": "cvpr/2025/34989"
+    },
+    {
+      "title": "iLoRA: Bayesian Low-Rank Adaptation with Latent Interaction Graphs for Microbiome Diagnosis",
+      "url": "https://proceedings.mlr.press/v306/song26ad.html",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=7FF8g7hCre",
+        "https://proceedings.mlr.press/v306/song26ad.html",
+        "https://raw.githubusercontent.com/mlresearch/v306/main/assets/song26ad/song26ad.pdf#page=1",
+        "https://yang-song.net/"
+      ],
+      "identity_evidence": "PMLR 正式论文第一作者 Yang Song 的单位为哥本哈根大学公共卫生系。",
+      "publisher_source_sha256": "9012f48f78ae0344dd5aa26dbaf3fcf49fdff6756afe17a216244e48de74f095",
+      "key": "icml/2026/7FF8g7hCre"
+    },
+    {
+      "title": "NEMO: Execution-Aware Optimization Modeling via Autonomous Coding Agents",
+      "url": "https://proceedings.mlr.press/v306/song26z.html",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=1MxluQVepx",
+        "https://proceedings.mlr.press/v306/song26z.html",
+        "https://raw.githubusercontent.com/mlresearch/v306/main/assets/song26z/song26z.pdf#page=1",
+        "https://yang-song.net/"
+      ],
+      "identity_evidence": "PMLR 正式论文首页将 Yang Song 与四位团队成员一并列为 C3 AI。",
+      "publisher_source_sha256": "c303a32c73cd87c7e718d5a1ac96538de5666d837a6c24d79af631f21b1b3b08",
+      "key": "icml/2026/1MxluQVepx"
+    },
+    {
+      "title": "Measuring and Mitigating Post-Hoc Rationalization in Reverse Chain-of-Thought Generation",
+      "url": "https://proceedings.mlr.press/v306/peng26b.html",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=cY0pi9WHvL",
+        "https://proceedings.mlr.press/v306/peng26b.html",
+        "https://raw.githubusercontent.com/mlresearch/v306/main/assets/peng26b/peng26b.pdf#page=1",
+        "https://yang-song.net/"
+      ],
+      "identity_evidence": "PMLR 正式论文通讯作者 Yang Song 署名 BOSS 直聘南北阁实验室，使用该机构联系信息。",
+      "publisher_source_sha256": "d9106b9359f262c23b5e3cf68080d4fc23025d14a0c69db2dfb0d8b768cebd1c",
+      "key": "icml/2026/cY0pi9WHvL"
+    },
+    {
+      "title": "Energy-Based Preference Model Offers Better Offline Alignment than the Bradley-Terry Preference Model",
+      "url": "https://proceedings.mlr.press/v267/hong25i.html",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://icml.cc/virtual/2025/poster/43792",
+        "https://proceedings.mlr.press/v267/hong25i.html",
+        "https://raw.githubusercontent.com/mlresearch/v267/main/assets/hong25i/hong25i.pdf#page=1",
+        "https://ojs.aaai.org/index.php/AAAI/article/download/34558/36713#page=1",
+        "https://yang-song.net/"
+      ],
+      "identity_evidence": "PMLR 正式论文将 Yang Song 署名作业帮，与 Yuzhong Hong、Junwei Bao 和 Hongfei Jiang 的同团队 AAAI 正式论文一致。",
+      "publisher_source_sha256": "810b972b854db53f34d4c436ae4e65cab46acf0d66977fc0b320c90c5c72bde3",
+      "key": "icml/2025/t5QNCIltAn"
     }
   ]
 }

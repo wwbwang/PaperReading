@@ -772,6 +772,8 @@ NeurIPS 2026 的 RipBench 已按正式日程、固定版作者稿与维尔茨堡
 
 同日按正式论文首页、出版 DOI 与作者机构档案新增 4 条已核实关联，排除 25 条同名候选。Tian Ye 新增两篇 AAAI 论文及 TPAMI 的 CoRe²，港理工张磊新增 AAAI 的 SyncNoise。作者跟踪合计 1,007 条已核实、362 条待核实。 [AAAI 去雾论文署名](https://ojs.aaai.org/index.php/AAAI/article/download/32862/35017#page=1) · [CoRe² 出版记录](https://scholars.hkbu.edu.hk/en/publications/improved-and-accelerated-text-to-image-generation-with-collect-re/) · [SyncNoise 正式署名](https://ojs.aaai.org/index.php/AAAI/article/download/32519/34674#page=1)
 
+同日又从 ICML 正式论文、作者团队材料与不同届次的公开署名中核实 8 条关联，排除 25 条同名候选，合计 1,015 条已核实、329 条待核实。QuantDemoire 和 VideoEval 的各届记录沿用各自的署名和决定。InfVSR 与 LUVE 的详情已加入按正式题名和全体署名核对的固定 arXiv 版本。 [InfVSR 正式论文](https://proceedings.mlr.press/v306/zhang26dm.html) · [LUVE 正式论文](https://proceedings.mlr.press/v306/zhao26d.html) · [QuantDemoire 作者稿](https://arxiv.org/abs/2510.04066v3) · [VideoEval 团队项目](https://github.com/MCG-NJU/VideoEval)
+
 ```bash
 # 论文库重建会同步更新作者索引；仅刷新首页及本地作者关联：
 python scripts/build_library.py --portal-only

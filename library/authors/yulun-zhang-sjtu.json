@@ -1,5 +1,5 @@
 {
-  "retrieved_at": "2026-12-03T09:43:32.116122+00:00",
+  "retrieved_at": "2026-12-03T10:55:00.173479+00:00",
   "sources": [
     {
       "url": "https://cs.sjtu.edu.cn/en/jiaoshiml/zhangyulun.html",
@@ -662,6 +662,63 @@
         "https://cs.sjtu.edu.cn/en/jiaoshiml/zhangyulun.html"
       ],
       "identity_evidence": "合作者郑晨的公开履历列出与 OpenReview 完全一致的题名和四位作者，并注明顾津锦为通讯作者。"
+    },
+    {
+      "title": "Fast-SAM3D: 3Dfy Anything in Images but Faster",
+      "url": "https://proceedings.mlr.press/v306/feng26t.html",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=2kKk6W6oOF",
+        "https://proceedings.mlr.press/v306/feng26t.html",
+        "https://raw.githubusercontent.com/mlresearch/v306/main/assets/feng26t/feng26t.pdf#page=1",
+        "https://cs.sjtu.edu.cn/en/jiaoshiml/zhangyulun.html"
+      ],
+      "identity_evidence": "PMLR 正式论文首页列出上海交通大学 Yulun Zhang 的编号和完整署名。",
+      "publisher_source_sha256": "d48c53a9161d28315ec9877b366bc7b3053f698ea3453a891e781d7fa903b1bf",
+      "venue": "ICML 2026"
+    },
+    {
+      "title": "InfVSR: Toward Consistency-Driven Streaming Generative Video Super-Resolution",
+      "url": "https://proceedings.mlr.press/v306/zhang26dm.html",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=CZCXz5cBXR",
+        "https://proceedings.mlr.press/v306/zhang26dm.html",
+        "https://raw.githubusercontent.com/mlresearch/v306/main/assets/zhang26dm/zhang26dm.pdf#page=1",
+        "https://arxiv.org/abs/2510.00948v3",
+        "https://cs.sjtu.edu.cn/en/jiaoshiml/zhangyulun.html"
+      ],
+      "identity_evidence": "PMLR 正式论文首页列出上海交通大学的两位通讯作者 Linghe Kong 和 Yulun Zhang。作者单位、题名和全体署名亦与固定版作者稿一致。",
+      "publisher_source_sha256": "5fe523365750c9b40f2cee78b1bfee78ecd0d42441603db7ed0f8cbf0ef887d5",
+      "venue": "ICML 2026"
+    },
+    {
+      "title": "RUN: Reversible Unfolding Network for Concealed Object Segmentation",
+      "url": "https://proceedings.mlr.press/v267/he25w.html",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://icml.cc/virtual/2025/poster/43768",
+        "https://proceedings.mlr.press/v267/he25w.html",
+        "https://raw.githubusercontent.com/mlresearch/v267/main/assets/he25w/he25w.pdf#page=1",
+        "https://cs.sjtu.edu.cn/en/jiaoshiml/zhangyulun.html"
+      ],
+      "identity_evidence": "PMLR 正式论文首页将 Yulun Zhang 与 Linghe Kong 标注为上海交通大学。",
+      "publisher_source_sha256": "37b0659e61ffb80dc01826427341ffe52c32fbdfa09ef4f15242719b345018ae",
+      "venue": "ICML 2025"
+    },
+    {
+      "title": "QuantDemoire: Quantization with Outlier Aware for Image Demoiréing",
+      "url": "https://arxiv.org/html/2510.04066v1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=ghcnO9J9PI",
+        "https://neurips.cc/virtual/2026/poster/148476",
+        "https://arxiv.org/html/2510.04066v1",
+        "https://arxiv.org/html/2510.04066v3",
+        "https://cs.sjtu.edu.cn/en/jiaoshiml/zhangyulun.html"
+      ],
+      "identity_evidence": "ICLR 2026 与 NeurIPS 2026 记录各有正式公开署名，分别与固定作者稿 v1、v3 的完整署名一致。两版均为上海交通大学 Yulun Zhang 通讯。v3 新增合作者 Kai Liu。",
+      "venue": "ICLR 2026"
     }
   ],
   "excluded_records": [
