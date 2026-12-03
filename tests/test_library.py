@@ -142,6 +142,24 @@ class LibraryTests(unittest.TestCase):
             self.assertEqual(source.read_bytes(), actual)
         self.assertEqual(json.loads(actual), {**paper, "title": "Published title", "title_aliases": ["Submission title"], "pdf_url": pdf})
 
+    def test_proceedings_pdf_keeps_review_forum_from_the_previous_pdf(self):
+        from scripts.sync_library import apply_program_titles
+
+        forum = "Abcdef1234"
+        url = "https://iclr.cc/virtual/2025/poster/42"
+        pdf = "https://proceedings.iclr.cc/paper_files/paper/2025/file/example-Paper-Conference.pdf"
+        paper = dict(base("iclr", 2025, forum, "Conference paper", url),
+                     pdf_url=f"https://openreview.net/pdf?id={forum}")
+        foreign = dict(paper, pdf_url="https://openreview.net/pdf?id=OtherTest1")
+        correction = dict(id=forum, title=paper["title"], program_url=url, aliases=[], pdf_url=pdf)
+        with tempfile.TemporaryDirectory() as folder:
+            directory = Path(folder)
+            (directory / "program-titles.jsonl").write_text(json.dumps(correction) + "\n")
+            apply_program_titles(directory, [paper, foreign])
+            self.assertEqual(apply_program_titles(directory, [paper, foreign]), 0)
+        self.assertEqual((paper["pdf_url"], paper["review_forum_id"]), (pdf, forum))
+        self.assertNotIn("review_forum_id", foreign)
+
     def test_program_author_correction_requires_matching_title_url_and_previous_roster(self):
         url = "https://neurips.cc/virtual/2026/poster/42"
         paper = dict(base("neurips", 2026, "forum-id", "Conference paper", url),

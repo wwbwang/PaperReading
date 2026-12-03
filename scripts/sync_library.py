@@ -309,6 +309,10 @@ def apply_program_titles(directory, papers):
                                                paper["title"], record["title"]] if t != title))
         updated = {"title": title, "title_aliases": aliases}
         if record.get("pdf_url") and not (cvf_wacv and paper.get("pdf_url")):
+            forum = openreview_id(paper.get("pdf_url"))
+            if (forum == paper["id"] and valid_forum(forum)
+                    and not openreview_id(paper.get("paper_url")) and not openreview_id(record["pdf_url"])):
+                updated["review_forum_id"] = forum
             updated["pdf_url"] = record["pdf_url"]
         if any(paper.get(key) != value for key, value in updated.items()):
             paper.update(updated)

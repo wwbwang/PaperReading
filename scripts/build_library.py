@@ -215,6 +215,8 @@ def snapshot(venue, year, assets):
     review_forums = {paper["id"]: forum for paper in papers if (link := links.get(paper["id"], {}))
                      and (forum := link.get("forum_id")) and valid_forum(forum)
                      and paper.get("paper_url") == link.get("publisher_url")}
+    review_forums.update({paper["id"]: paper["review_forum_id"] for paper in papers
+                          if paper.get("review_forum_id") == paper["id"] and valid_forum(paper["id"])})
     revision_inputs = {"manifest": manifest, "schema": schema}
     if review_forums:
         revision_inputs["review_forums"] = review_forums
