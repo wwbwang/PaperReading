@@ -808,6 +808,8 @@ NeurIPS 2025 正式论文首页确认张宇伦、刘笑宏和左旺孟的 8 条�
 
 同日核实张宇伦和刘笑宏的另外 4 条关联，并从港科广朱磊的候选中移除 1 篇由南昌大学朱雷署名的 ECCV 论文。3 条 ICLR 记录继续显示原有拒稿、撤回状态。作者跟踪共 1,060 条已核实、236 条待核实。 [张宇伦机构论文目录](https://cs.sjtu.edu.cn/jiaoshiml/zhangyulun.html) · [AnimateQR 正式署名](https://papers.neurips.cc/paper_files/paper/2025/file/0524ee0a5f7b9f68eebe0b1740479491-Paper-Conference.pdf#page=1) · [ECCV 正式出版记录](https://link.springer.com/chapter/10.1007/978-3-032-37393-9_15)
 
+按正式论文的作者单位、机构档案及改题前后的署名再核实 19 条关联，排除 12 条同名候选，合计 1,079 条已核实、205 条待核实。NTIRE 2025 的三个挑战报告按官方赛报与日程核实组织者身份。ICLR 初稿在其他会议改题发表时，作者跟踪同时保留早期投稿及其原有决定。 [NTIRE 2025 官方日程](https://cvlai.net/ntire/2025/) · [OmniBal 正式论文](https://proceedings.mlr.press/v267/yao25d.html) · [华东师大同名作者档案](https://faculty.ecnu.edu.cn/_s16/zk2/main.psp)
+
 ```bash
 # 论文库重建会同步更新作者索引；仅刷新首页及本地作者关联：
 python scripts/build_library.py --portal-only

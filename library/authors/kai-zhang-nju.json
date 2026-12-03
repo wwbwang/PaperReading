@@ -1,5 +1,5 @@
 {
-  "retrieved_at": "2026-12-03T13:08:31.773417+00:00",
+  "retrieved_at": "2026-12-03T14:17:49.863535+00:00",
   "sources": [
     {
       "url": "https://njusz.nju.edu.cn/4e/74/c53016a675444/page.htm",
@@ -1541,6 +1541,48 @@
       "identity_evidence": "正式论文首页的 Kai Zhang 署复旦大学。复旦大学的张凯在个人论文目录中列出同题论文。",
       "publisher_source_sha256": "3e982343cc52397ec9cd3cdab260180d913389c2c2b72ffe1de26dcb71f8522b",
       "key": "neurips/2025/8z3cOVER4z"
+    },
+    {
+      "title": "Next-ToBE: Probabilistic Next Token-Bag Exploitation for Activating Anticipatory Capacity in LLMs",
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/e4a0d8aef3567f742b0794844d9b5847-Paper-Conference.pdf#page=1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=T8IJojfaOh",
+        "https://proceedings.iclr.cc/paper_files/paper/2026/file/e4a0d8aef3567f742b0794844d9b5847-Paper-Conference.pdf#page=1",
+        "https://faculty.ecnu.edu.cn/_s16/zk2/main.psp",
+        "https://njusz.nju.edu.cn/4e/74/c53016a675444/page.htm"
+      ],
+      "identity_evidence": "ICLR 正式论文首页的通讯作者及华东师范大学教师目录均确认该论文为华东师大张凯的成果。",
+      "key": "iclr/2026/T8IJojfaOh",
+      "publisher_source_sha256": "49afc763851af4e00464b411d9386981f8f2ad468f62951c7d1cc59faafc18eb"
+    },
+    {
+      "title": "P-GenRM: Personalized Generative Reward Model with Test-time User-based Scaling",
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/73bda9a20f6f9f6074ce822e76f126bb-Paper-Conference.pdf#page=1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=hXNApWLBZG",
+        "https://proceedings.iclr.cc/paper_files/paper/2026/file/73bda9a20f6f9f6074ce822e76f126bb-Paper-Conference.pdf#page=1",
+        "https://faculty.ecnu.edu.cn/_s16/zk2/main.psp",
+        "https://njusz.nju.edu.cn/4e/74/c53016a675444/page.htm"
+      ],
+      "identity_evidence": "ICLR 正式论文首页将 Kai Zhang 列为华东师范大学通讯作者，同一题名列在该校张凯的教师目录中。",
+      "key": "iclr/2026/hXNApWLBZG",
+      "publisher_source_sha256": "c2f4825c7a2e327d268940f14551d5ce158bb208e7082c177d2ac2a39c988077"
+    },
+    {
+      "title": "LazyDiT: Lazy Learning for the Acceleration of Diffusion Transformers",
+      "url": "https://ojs.aaai.org/index.php/AAAI/article/download/34248/36403#page=1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://doi.org/10.1609/aaai.v39i19.34248",
+        "https://ojs.aaai.org/index.php/AAAI/article/download/34248/36403#page=1",
+        "https://kai-46.github.io/website/",
+        "https://njusz.nju.edu.cn/4e/74/c53016a675444/page.htm"
+      ],
+      "identity_evidence": "AAAI 正式论文将 Kai Zhang 归入 Adobe Research 作者组，与该机构同名研究者的公开履历相符。",
+      "key": "aaai/2025/9161cd48dac99248c686a867",
+      "publisher_source_sha256": "270b6da8d3556d8ebd959fee7a25b78c248c04d51b4325ec851d92d67d679e92"
     }
   ]
 }

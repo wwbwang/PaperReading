@@ -1,5 +1,5 @@
 {
-  "retrieved_at": "2026-12-03T13:08:31.770246+00:00",
+  "retrieved_at": "2026-12-03T14:17:49.863535+00:00",
   "sources": [
     {
       "url": "https://research.polyu.edu.hk/en/persons/lei-zhang-2/",
@@ -2357,6 +2357,77 @@
       "identity_evidence": "正式论文首页的通讯作者 Lei Zhang 署四川大学机器智能实验室和天府锦城实验室，与四川大学张蕾的教师档案一致。",
       "publisher_source_sha256": "27cbcd7252c9d9c57a061d7aa2fda623a8f741145639df26dd5539dd87e281cd",
       "key": "neurips/2025/VD22PY0fZm"
+    },
+    {
+      "title": "Activation Steering with a Feedback Controller",
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/fa5617c176e76fee83f3f9947fdf9f3f-Paper-Conference.pdf#page=1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=vzkEX2SwFD",
+        "https://proceedings.iclr.cc/paper_files/paper/2026/file/fa5617c176e76fee83f3f9947fdf9f3f-Paper-Conference.pdf#page=1",
+        "https://discovery.nus.edu.sg/5166-lei-zhang",
+        "https://blog.nus.edu.sg/matzhlei/",
+        "https://research.polyu.edu.hk/en/persons/lei-zhang-2/"
+      ],
+      "identity_evidence": "ICLR 正式论文首页列出新加坡国立大学数学系的通讯作者 Lei Zhang，其单位和联系方式与 NUS 教师档案相符。",
+      "key": "iclr/2026/vzkEX2SwFD",
+      "publisher_source_sha256": "cd92e23b1e9258dce951e00764c953a9e7db1bd229c63df78925c0aabec07efd"
+    },
+    {
+      "title": "Rex-Thinker: Grounded Object Referring via Chain-of-Thought Reasoning",
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/f6770316cf8aa1524f6282d6a147dd0d-Paper-Conference.pdf#page=1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=btWHQoSZZ1",
+        "https://proceedings.iclr.cc/paper_files/paper/2026/file/f6770316cf8aa1524f6282d6a147dd0d-Paper-Conference.pdf#page=1",
+        "https://www.idea.edu.cn/lei-zhang-2",
+        "https://research.polyu.edu.hk/en/persons/lei-zhang-2/"
+      ],
+      "identity_evidence": "ICLR 正式论文列 Lei Zhang 为华南理工大学及 IDEA 研究院通讯作者，对应 IDEA 研究院的同名研究人员。",
+      "key": "iclr/2026/btWHQoSZZ1",
+      "publisher_source_sha256": "ffdb60d99e8b67967865b0a934babc30c0df003d2d09b14b7972ef0335ec3518"
+    },
+    {
+      "title": "Training-Free Text-Guided Color Editing with Multi-Modal Diffusion Transformer",
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/59f278de1619bdb6b53fd04e8e0976e0-Paper-Conference.pdf#page=1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=N1DfzTVuUY",
+        "https://proceedings.iclr.cc/paper_files/paper/2026/file/59f278de1619bdb6b53fd04e8e0976e0-Paper-Conference.pdf#page=1",
+        "https://www.idea.edu.cn/lei-zhang-2",
+        "https://research.polyu.edu.hk/en/persons/lei-zhang-2/"
+      ],
+      "identity_evidence": "ICLR 正式论文的作者单位编号将 Lei Zhang 与同组作者列在 IDEA 研究院，同名研究人员对应该院公开档案。",
+      "key": "iclr/2026/N1DfzTVuUY",
+      "publisher_source_sha256": "acd96a55c8a30f35fdec44d4a10e0255c7c564c7b2fede06eb5cc3ca9365fc50"
+    },
+    {
+      "title": "DEEM: Diffusion models serve as the eyes of large language models for image perception",
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2025/file/a8399aace3dfa6dfb8b635117748c561-Paper-Conference.pdf#page=1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://iclr.cc/virtual/2025/poster/28231",
+        "https://proceedings.iclr.cc/paper_files/paper/2025/file/a8399aace3dfa6dfb8b635117748c561-Paper-Conference.pdf#page=1",
+        "https://minyang.ai/",
+        "https://research.polyu.edu.hk/en/persons/lei-zhang-2/"
+      ],
+      "identity_evidence": "ICLR 正式论文将 Lei Zhang 列为中科院深圳先进院及国科大作者，同组作者杨敏的目录列出同一题名和署名。",
+      "key": "iclr/2025/qtWjSboqfe",
+      "publisher_source_sha256": "5e9775f21ee125e1d49ac8ca92226f3903029d08c349b86637d6d638a7b536b7"
+    },
+    {
+      "title": "OpenOmni: Advancing Open-Source Omnimodal Large Language Models with Progressive Multimodal Alignment and Real-time Emotional Speech Synthesis",
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/e92381dba235a8309f08ce46376189a9-Paper-Conference.pdf#page=1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=4iehXI36QG",
+        "https://proceedings.neurips.cc/paper_files/paper/2025/file/e92381dba235a8309f08ce46376189a9-Paper-Conference.pdf#page=1",
+        "https://minyang.ai/",
+        "https://research.polyu.edu.hk/en/persons/lei-zhang-2/"
+      ],
+      "identity_evidence": "NeurIPS 正式论文首页将 Lei Zhang 列为中科院深圳先进院及国科大作者，同组作者杨敏的目录列出同一题名。",
+      "key": "neurips/2025/4iehXI36QG",
+      "publisher_source_sha256": "757473041cf86ffd159cc3f7accfdae7558b0d37c5aad544cf8564f0996ac286"
     }
   ]
 }

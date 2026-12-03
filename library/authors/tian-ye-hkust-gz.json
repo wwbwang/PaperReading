@@ -1,5 +1,5 @@
 {
-  "retrieved_at": "2026-12-03T13:08:31.766114+00:00",
+  "retrieved_at": "2026-12-03T14:17:49.863535+00:00",
   "sources": [
     {
       "url": "https://owen718.github.io/pubs/",
@@ -503,6 +503,50 @@
       "identity_evidence": "正式论文的第一作者 Ye Tian 署哥伦比亚大学生物医学工程系，哥伦比亚大学实验室同时列明同题论文和该作者的身份。",
       "publisher_source_sha256": "75d553525ba14c52bff2785e3559cc50092a2dd2465516eb1b457b63eac887d0",
       "key": "neurips/2025/VN5bMTfSZS"
+    },
+    {
+      "title": "Endowing Interpretability for Neural Cognitive Diagnosis by Efficient Kolmogorov-Arnold Networks",
+      "url": "https://www.ijcai.org/proceedings/2025/0878.pdf#page=1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://www.ijcai.org/proceedings/2025/878",
+        "https://www.ijcai.org/proceedings/2025/0878.pdf#page=1",
+        "https://www.ahu.edu.cn/_t992/2020/0731/c15059a242077/page.htm",
+        "https://owen718.github.io/"
+      ],
+      "identity_evidence": "IJCAI 正式论文首页将 Ye Tian 列为安徽大学计算机科学与技术学院作者，安徽大学公示以中英文署名对应其同名教师。",
+      "key": "ijcai/2025/02f2781c7cf92e5727cd6a39",
+      "publisher_source_sha256": "964c0edc359488c98f519d1b869c7ae7c9c6d622708cfaaec0d022cdd48e38d7"
+    },
+    {
+      "title": "Multi-Agent Collaboration via Evolving Orchestration",
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/f1320d2e2842169c6fc89dcbd80e94d0-Paper-Conference.pdf#page=1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=L0xZPXT3le",
+        "https://proceedings.neurips.cc/paper_files/paper/2025/file/f1320d2e2842169c6fc89dcbd80e94d0-Paper-Conference.pdf#page=1",
+        "https://www.leihan.org/",
+        "https://owen718.github.io/"
+      ],
+      "identity_evidence": "NeurIPS 正式论文列 Ye Tian 为腾讯 Robotics X 作者，合作者韩磊的目录可核对同题、作者组及所属团队。",
+      "key": "neurips/2025/L0xZPXT3le",
+      "publisher_source_sha256": "773759c31179a1dc7705972e134d4b38138f5f2e4a8f476fe703cca90f71f7d6"
+    },
+    {
+      "title": "Co-Evolving LLM Coder and Unit Tester via Reinforcement Learning",
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/d38653cdaa8e992549e1e9e1621610d7-Paper-Conference.pdf#page=1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=wPdBe9zxNr",
+        "https://proceedings.neurips.cc/paper_files/paper/2025/file/d38653cdaa8e992549e1e9e1621610d7-Paper-Conference.pdf#page=1",
+        "https://msalab-pku.github.io/authors/tianye/",
+        "https://tyfeld.github.io/",
+        "https://github.com/Gen-Verse/CURE",
+        "https://owen718.github.io/"
+      ],
+      "identity_evidence": "NeurIPS 正式论文按作者单位编号将 Ye Tian 列在北京大学。北京大学团队档案和同组的公开学术履历确认该同名研究者。",
+      "key": "neurips/2025/wPdBe9zxNr",
+      "publisher_source_sha256": "ff26a59446f6c43914b3db3147cf2ae0b15864ff7559b3a61644ac98c51642af"
     }
   ]
 }

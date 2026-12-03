@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T14:17:12.124420+00:00",
+  "updated_at": "2026-12-03T14:18:01.455042+00:00",
   "years": [
     2025,
     2026,
@@ -10513,9 +10513,9 @@
         "https://owen718.github.io/pubs/": "tian-ye",
         "https://sites.google.com/site/indexlzhu/publication-list": "numbered"
       },
-      "evidence_retrieved_at": "2026-12-03T13:08:31.766114+00:00",
+      "evidence_retrieved_at": "2026-12-03T14:17:49.863535+00:00",
       "verifiedCount": 28,
-      "candidateCount": 23,
+      "candidateCount": 20,
       "papers": [
         {
           "key": "pr/2027/053452a77c0c82096cff77b0",
@@ -11768,86 +11768,6 @@
           "first_seen": "2026-11-24T11:41:30.588312+00:00"
         },
         {
-          "key": "ijcai/2025/02f2781c7cf92e5727cd6a39",
-          "id": "02f2781c7cf92e5727cd6a39",
-          "title": "Endowing Interpretability for Neural Cognitive Diagnosis by Efficient Kolmogorov-Arnold Networks",
-          "venue": "ijcai",
-          "venueLabel": "IJCAI",
-          "year": 2025,
-          "status": "Published",
-          "authors": [
-            "Shangshang Yang",
-            "Linrui Qin",
-            "Xiaoshan Yu",
-            "Ziwen Wang",
-            "Xueming Yan",
-            "Haiping Ma",
-            "Ye Tian"
-          ],
-          "identity": "candidate",
-          "evidence_url": "",
-          "paper_url": "https://www.ijcai.org/proceedings/2025/878",
-          "pdf_url": "https://www.ijcai.org/proceedings/2025/0878.pdf",
-          "rating_mean": null,
-          "rating_count": 0,
-          "first_seen": "2026-11-24T11:41:30.588312+00:00"
-        },
-        {
-          "key": "neurips/2025/wPdBe9zxNr",
-          "id": "wPdBe9zxNr",
-          "title": "Co-Evolving LLM Coder and Unit Tester via Reinforcement Learning",
-          "venue": "neurips",
-          "venueLabel": "NeurIPS",
-          "year": 2025,
-          "status": "Spotlight",
-          "authors": [
-            "Yinjie Wang",
-            "Ling Yang",
-            "Ye Tian",
-            "Ke Shen",
-            "Mengdi Wang"
-          ],
-          "identity": "candidate",
-          "evidence_url": "",
-          "paper_url": "https://openreview.net/forum?id=wPdBe9zxNr",
-          "pdf_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/d38653cdaa8e992549e1e9e1621610d7-Paper-Conference.pdf",
-          "rating_mean": 4.5,
-          "rating_count": 4,
-          "first_seen": "2026-11-24T11:41:30.588312+00:00"
-        },
-        {
-          "key": "neurips/2025/L0xZPXT3le",
-          "id": "L0xZPXT3le",
-          "title": "Multi-Agent Collaboration via Evolving Orchestration",
-          "venue": "neurips",
-          "venueLabel": "NeurIPS",
-          "year": 2025,
-          "status": "Poster",
-          "authors": [
-            "Yufan Dang",
-            "Chen Qian",
-            "Xueheng Luo",
-            "Jingru Fan",
-            "Zihao Xie",
-            "Ruijie Shi",
-            "Weize Chen",
-            "Cheng Yang",
-            "Xiaoyin Che",
-            "Ye Tian",
-            "Xuantang Xiong",
-            "Lei Han",
-            "Zhiyuan Liu",
-            "Maosong Sun"
-          ],
-          "identity": "candidate",
-          "evidence_url": "",
-          "paper_url": "https://openreview.net/forum?id=L0xZPXT3le",
-          "pdf_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/f1320d2e2842169c6fc89dcbd80e94d0-Paper-Conference.pdf",
-          "rating_mean": 4.0,
-          "rating_count": 4,
-          "first_seen": "2026-11-24T11:41:30.588312+00:00"
-        },
-        {
           "key": "neurips/2025/a61AArHrMO",
           "id": "a61AArHrMO",
           "title": "RAM-W600: A Multi-Task Wrist Dataset and Benchmark for Rheumatoid Arthritis",
@@ -12405,9 +12325,9 @@
         "https://sites.google.com/site/indexlzhu/publication-list": "numbered",
         "https://owen718.github.io/pubs/": "tian-ye"
       },
-      "evidence_retrieved_at": "2026-12-03T14:04:13.770241+00:00",
+      "evidence_retrieved_at": "2026-12-03T14:17:49.863535+00:00",
       "verifiedCount": 50,
-      "candidateCount": 18,
+      "candidateCount": 17,
       "papers": [
         {
           "key": "pr/2027/d28db330089c27d3e10c201e",
@@ -14118,29 +14038,6 @@
           "evidence_url": "https://doi.org/10.1109/tcsvt.2025.3563411",
           "paper_url": "https://doi.org/10.1109/tcsvt.2025.3563411",
           "pdf_url": "",
-          "rating_mean": null,
-          "rating_count": 0,
-          "first_seen": "2026-11-24T11:41:30.588312+00:00"
-        },
-        {
-          "key": "wacv/2025/cf956db2e7",
-          "id": "cf956db2e7",
-          "title": "Ad^2mix: Adversarial and Adaptive Mixup for Unsupervised Domain Adaptation",
-          "venue": "wacv",
-          "venueLabel": "WACV",
-          "year": 2025,
-          "status": "Poster",
-          "authors": [
-            "Lei Zhu",
-            "Yanyu Xu",
-            "Yong Liu",
-            "Rick Siow Mong Goh",
-            "Xinxing Xu"
-          ],
-          "identity": "candidate",
-          "evidence_url": "",
-          "paper_url": "https://openaccess.thecvf.com/content/WACV2025/html/Zhu_Ad2mix_Adversarial_and_Adaptive_Mixup_for_Unsupervised_Domain_Adaptation_WACV_2025_paper.html",
-          "pdf_url": "https://openaccess.thecvf.com/content/WACV2025/papers/Zhu_Ad2mix_Adversarial_and_Adaptive_Mixup_for_Unsupervised_Domain_Adaptation_WACV_2025_paper.pdf",
           "rating_mean": null,
           "rating_count": 0,
           "first_seen": "2026-11-24T11:41:30.588312+00:00"
@@ -16546,9 +16443,9 @@
       "publications_url": "https://www4.comp.polyu.edu.hk/~cslzhang/papers.htm",
       "identity_verified_at": "2026-11-29",
       "publication_sources": {},
-      "evidence_retrieved_at": "2026-12-03T13:08:31.770246+00:00",
+      "evidence_retrieved_at": "2026-12-03T14:17:49.863535+00:00",
       "verifiedCount": 81,
-      "candidateCount": 44,
+      "candidateCount": 39,
       "papers": [
         {
           "key": "aaai/2026/6fbb8e6b0344823abd786fec",
@@ -17175,29 +17072,6 @@
           "first_seen": "2026-11-29T05:53:24.825916+00:00"
         },
         {
-          "key": "iclr/2026/vzkEX2SwFD",
-          "id": "vzkEX2SwFD",
-          "title": "Activation Steering with a Feedback Controller",
-          "venue": "iclr",
-          "venueLabel": "ICLR",
-          "year": 2026,
-          "status": "Poster",
-          "authors": [
-            "Dung Viet Nguyen",
-            "Yen Nhi Pham",
-            "Hieu M. Vu",
-            "Lei Zhang",
-            "Tan Minh Nguyen"
-          ],
-          "identity": "candidate",
-          "evidence_url": "",
-          "paper_url": "https://openreview.net/forum?id=vzkEX2SwFD",
-          "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/fa5617c176e76fee83f3f9947fdf9f3f-Paper-Conference.pdf",
-          "rating_mean": 6.0,
-          "rating_count": 3,
-          "first_seen": "2026-11-29T05:53:24.825916+00:00"
-        },
-        {
           "key": "iclr/2026/74M7InKlVs",
           "id": "74M7InKlVs",
           "title": "C$^3$-Bench: Evaluating and Achieving Controllable Code Completion in Code LLM",
@@ -17585,29 +17459,6 @@
           "first_seen": "2026-11-29T05:53:24.825916+00:00"
         },
         {
-          "key": "iclr/2026/btWHQoSZZ1",
-          "id": "btWHQoSZZ1",
-          "title": "Rex-Thinker: Grounded Object Referring via Chain-of-Thought Reasoning",
-          "venue": "iclr",
-          "venueLabel": "ICLR",
-          "year": 2026,
-          "status": "Poster",
-          "authors": [
-            "Qing Jiang",
-            "Xingyu Chen",
-            "Zhaoyang Zeng",
-            "Junzhi Yu",
-            "Lei Zhang"
-          ],
-          "identity": "candidate",
-          "evidence_url": "",
-          "paper_url": "https://openreview.net/forum?id=btWHQoSZZ1",
-          "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/f6770316cf8aa1524f6282d6a147dd0d-Paper-Conference.pdf",
-          "rating_mean": 5.0,
-          "rating_count": 4,
-          "first_seen": "2026-11-29T05:53:24.825916+00:00"
-        },
-        {
           "key": "iclr/2026/vRwuBOxbsJ",
           "id": "vRwuBOxbsJ",
           "title": "Solving Football by Exploiting Equilibrium Structure of 2p0s Differential Games with One-Sided Information",
@@ -17651,34 +17502,6 @@
           "pdf_url": "https://openreview.net/pdf?id=vm8lNKLfuo",
           "rating_mean": 2.5,
           "rating_count": 4,
-          "first_seen": "2026-11-29T05:53:24.825916+00:00"
-        },
-        {
-          "key": "iclr/2026/N1DfzTVuUY",
-          "id": "N1DfzTVuUY",
-          "title": "Training-Free Text-Guided Color Editing with Multi-Modal Diffusion Transformer",
-          "venue": "iclr",
-          "venueLabel": "ICLR",
-          "year": 2026,
-          "status": "Poster",
-          "authors": [
-            "Zixin Yin",
-            "Xili Dai",
-            "Ling-Hao Chen",
-            "Deyu Zhou",
-            "Jianan Wang",
-            "Duomin Wang",
-            "Gang YU",
-            "Lionel Ni",
-            "Lei Zhang",
-            "Heung-Yeung Shum"
-          ],
-          "identity": "candidate",
-          "evidence_url": "",
-          "paper_url": "https://openreview.net/forum?id=N1DfzTVuUY",
-          "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/59f278de1619bdb6b53fd04e8e0976e0-Paper-Conference.pdf",
-          "rating_mean": 4.666666666666667,
-          "rating_count": 3,
           "first_seen": "2026-11-29T05:53:24.825916+00:00"
         },
         {
@@ -18985,37 +18808,6 @@
           "first_seen": "2026-11-29T05:53:24.825916+00:00"
         },
         {
-          "key": "iclr/2025/qtWjSboqfe",
-          "id": "qtWjSboqfe",
-          "title": "DEEM: Diffusion models serve as the eyes of large language models for image perception",
-          "venue": "iclr",
-          "venueLabel": "ICLR",
-          "year": 2025,
-          "status": "Spotlight",
-          "authors": [
-            "Run Luo",
-            "Yunshui Li",
-            "Longze Chen",
-            "Wanwei He",
-            "Ting-En Lin",
-            "Ziqiang Liu",
-            "Lei Zhang",
-            "Zikai Song",
-            "Hamid Rokny",
-            "Xiaobo Xia",
-            "Tongliang Liu",
-            "Binyuan Hui",
-            "Min Yang"
-          ],
-          "identity": "candidate",
-          "evidence_url": "",
-          "paper_url": "https://iclr.cc/virtual/2025/poster/28231",
-          "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2025/file/a8399aace3dfa6dfb8b635117748c561-Paper-Conference.pdf",
-          "rating_mean": 7.2,
-          "rating_count": 5,
-          "first_seen": "2026-11-29T05:53:24.825916+00:00"
-        },
-        {
           "key": "iclr/2025/TsBDfe8Ra5",
           "id": "TsBDfe8Ra5",
           "title": "FreCaS: Efficient Higher-Resolution Image Generation via Frequency-aware Cascaded Sampling",
@@ -19517,37 +19309,6 @@
           "evidence_url": "https://www4.comp.polyu.edu.hk/~cslzhang/papers.htm",
           "paper_url": "https://openreview.net/forum?id=aqtVpWl0gI",
           "pdf_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/fc28053a08f59fccb48b11f2e31e81c7-Paper-Conference.pdf",
-          "rating_mean": 4.25,
-          "rating_count": 4,
-          "first_seen": "2026-11-29T05:53:24.825916+00:00"
-        },
-        {
-          "key": "neurips/2025/4iehXI36QG",
-          "id": "4iehXI36QG",
-          "title": "OpenOmni: Advancing Open-Source Omnimodal Large Language Models with Progressive Multimodal Alignment and Real-time Emotional Speech Synthesis",
-          "venue": "neurips",
-          "venueLabel": "NeurIPS",
-          "year": 2025,
-          "status": "Poster",
-          "authors": [
-            "Run Luo",
-            "Ting-En Lin",
-            "Haonan Zhang",
-            "Yuchuan Wu",
-            "Xiong Liu",
-            "Yongbin Li",
-            "Longze Chen",
-            "Jiaming Li",
-            "Lei Zhang",
-            "Xiaobo Xia",
-            "Hamid Alinejad-Rokny",
-            "Fei Huang",
-            "Min Yang"
-          ],
-          "identity": "candidate",
-          "evidence_url": "",
-          "paper_url": "https://openreview.net/forum?id=4iehXI36QG",
-          "pdf_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/e92381dba235a8309f08ce46376189a9-Paper-Conference.pdf",
           "rating_mean": 4.25,
           "rating_count": 4,
           "first_seen": "2026-11-29T05:53:24.825916+00:00"
@@ -20320,9 +20081,9 @@
       "publications_url": "https://cszn.github.io/",
       "identity_verified_at": "2026-11-29",
       "publication_sources": {},
-      "evidence_retrieved_at": "2026-12-03T13:08:31.773417+00:00",
+      "evidence_retrieved_at": "2026-12-03T14:17:49.863535+00:00",
       "verifiedCount": 30,
-      "candidateCount": 36,
+      "candidateCount": 33,
       "papers": [
         {
           "key": "acmmm/2026/577fa3a4765d3555529ace4d",
@@ -20794,34 +20555,6 @@
           "first_seen": "2026-11-29T05:53:24.825916+00:00"
         },
         {
-          "key": "iclr/2026/T8IJojfaOh",
-          "id": "T8IJojfaOh",
-          "title": "Next-ToBE: Probabilistic Next Token-Bag Exploitation for Activating Anticipatory Capacity in LLMs",
-          "venue": "iclr",
-          "venueLabel": "ICLR",
-          "year": 2026,
-          "status": "Poster",
-          "authors": [
-            "Yihe Liu",
-            "Huibin Wang",
-            "Xianming Hu",
-            "Pinyi Zhang",
-            "Jiahao Xiong",
-            "Chenglin Wang",
-            "Nuoyi Chen",
-            "Hongbo Zhao",
-            "Jie Zhang",
-            "Kai Zhang"
-          ],
-          "identity": "candidate",
-          "evidence_url": "",
-          "paper_url": "https://openreview.net/forum?id=T8IJojfaOh",
-          "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/e4a0d8aef3567f742b0794844d9b5847-Paper-Conference.pdf",
-          "rating_mean": 6.5,
-          "rating_count": 4,
-          "first_seen": "2026-11-29T05:53:24.825916+00:00"
-        },
-        {
           "key": "iclr/2026/fVz0UaZcrE",
           "id": "fVz0UaZcrE",
           "title": "Not All Code Helps: Disentangling the Impact of Code Data on Mathematical Reasoning in Large Language Models",
@@ -20895,34 +20628,6 @@
           "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/93c359aee19c98479ec144ae221ac368-Paper-Conference.pdf",
           "rating_mean": 5.2,
           "rating_count": 5,
-          "first_seen": "2026-11-29T05:53:24.825916+00:00"
-        },
-        {
-          "key": "iclr/2026/hXNApWLBZG",
-          "id": "hXNApWLBZG",
-          "title": "P-GenRM: Personalized Generative Reward Model with Test-time User-based Scaling",
-          "venue": "iclr",
-          "venueLabel": "ICLR",
-          "year": 2026,
-          "status": "Oral",
-          "authors": [
-            "Pinyi Zhang",
-            "Ting-En Lin",
-            "Yuchuan Wu",
-            "Jingyang Chen",
-            "Zongqi Wang",
-            "Hua Yang",
-            "Xu Ze",
-            "Fei Huang",
-            "Yongbin Li",
-            "Kai Zhang"
-          ],
-          "identity": "candidate",
-          "evidence_url": "",
-          "paper_url": "https://openreview.net/forum?id=hXNApWLBZG",
-          "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/73bda9a20f6f9f6074ce822e76f126bb-Paper-Conference.pdf",
-          "rating_mean": 4.666666666666667,
-          "rating_count": 3,
           "first_seen": "2026-11-29T05:53:24.825916+00:00"
         },
         {
@@ -21611,39 +21316,6 @@
           "evidence_url": "https://ojs.aaai.org/index.php/AAAI/article/download/32617/34772#page=1",
           "paper_url": "https://doi.org/10.1609/aaai.v39i6.32617",
           "pdf_url": "https://ojs.aaai.org/index.php/AAAI/article/download/32617/34772",
-          "rating_mean": null,
-          "rating_count": 0,
-          "first_seen": "2026-11-29T05:53:24.825916+00:00"
-        },
-        {
-          "key": "aaai/2025/9161cd48dac99248c686a867",
-          "id": "9161cd48dac99248c686a867",
-          "title": "LazyDiT: Lazy Learning for the Acceleration of Diffusion Transformers",
-          "venue": "aaai",
-          "venueLabel": "AAAI",
-          "year": 2025,
-          "status": "Published",
-          "authors": [
-            "Xuan Shen",
-            "Zhao Song",
-            "Yufa Zhou",
-            "Bo Chen",
-            "Yanyu Li",
-            "Yifan Gong",
-            "Kai Zhang",
-            "Hao Tan",
-            "Jason Kuen",
-            "Henghui Ding",
-            "Zhihao Shu",
-            "Wei Niu",
-            "Pu Zhao",
-            "Yanzhi Wang",
-            "Jiuxiang Gu"
-          ],
-          "identity": "candidate",
-          "evidence_url": "",
-          "paper_url": "https://doi.org/10.1609/aaai.v39i19.34248",
-          "pdf_url": "https://ojs.aaai.org/index.php/AAAI/article/download/34248/36403",
           "rating_mean": null,
           "rating_count": 0,
           "first_seen": "2026-11-29T05:53:24.825916+00:00"

@@ -1,5 +1,5 @@
 {
-  "retrieved_at": "2026-12-03T14:04:13.770241+00:00",
+  "retrieved_at": "2026-12-03T14:17:49.863535+00:00",
   "sources": [
     {
       "url": "https://sites.google.com/site/indexlzhu/publication-list",
@@ -1721,6 +1721,20 @@
       ],
       "identity_evidence": "Springer 的正式记录列南昌大学朱雷为第一及通讯作者。南昌大学个人档案列出相同题名与署名。",
       "key": "eccv/2026/094eaf92ffb5cfd313841611"
+    },
+    {
+      "title": "Ad^2mix: Adversarial and Adaptive Mixup for Unsupervised Domain Adaptation",
+      "url": "https://openaccess.thecvf.com/content/WACV2025/papers/Zhu_Ad2mix_Adversarial_and_Adaptive_Mixup_for_Unsupervised_Domain_Adaptation_WACV_2025_paper.pdf#page=1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openaccess.thecvf.com/content/WACV2025/html/Zhu_Ad2mix_Adversarial_and_Adaptive_Mixup_for_Unsupervised_Domain_Adaptation_WACV_2025_paper.html",
+        "https://openaccess.thecvf.com/content/WACV2025/papers/Zhu_Ad2mix_Adversarial_and_Adaptive_Mixup_for_Unsupervised_Domain_Adaptation_WACV_2025_paper.pdf#page=1",
+        "https://teacher.ncu.edu.cn/publish/093695/",
+        "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page/ZHU-Lei/leizhu"
+      ],
+      "identity_evidence": "WACV 正式论文在 A*STAR 名下列出第一作者 Lei Zhu。南昌大学朱雷的教师目录明确列出该正式题名和作者组。",
+      "key": "wacv/2025/cf956db2e7",
+      "publisher_source_sha256": "92b29227e2b9df19bcb6eeb6b9a439e3043f90130b51d188d5ecf5ba553370e2"
     }
   ]
 }
