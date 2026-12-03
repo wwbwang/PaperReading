@@ -56,6 +56,8 @@ OpenReview 固定版公开投稿归档为 ICML 2025、ICML 2026 和 NeurIPS 2025
 
 重放时运行 `python -m scripts.import_track_reviews icmlpos2025 /path/to/icmlpos2025.jsonl --keywords-only`。其余归档名为 `icmlpos2026`、`neuripsdb2025` 和 `neuripspos2025`。导入前核对固定版 SHA-256、投稿及关键词字段的公开权限、论坛、赛道和题名。随后用 `scripts/sync_library.py --apply-local` 和 `scripts/build_library.py` 更新相应届次。
 
+同一固定版归档还为 NeurIPS 2025 剩余 12 篇主会论文补入关键词，可用归档名 `neurips2025` 重放。另从 JMLR 正式 PDF 的 Keywords 栏为 ICML 2025、ICML 2026 和 NeurIPS 2025 的受邀期刊展示分别补入 8、7 和 13 篇。逐条核对出版页所链接的文章编号、PDF 题名和第一作者，并记录 PDF SHA-256。另有 1 篇受邀展示的 PDF 未见明确关键词栏。安装 `pypdf` 后可运行 `python -m scripts.collect_jmlr_keywords --editions icml/2025 icml/2026 neurips/2025` 复查。 [NeurIPS 主会公开归档](https://huggingface.co/datasets/latkes/ai-research-index-iclr-openreview/blob/4c9e09931a7814d7500630ffd064b74f1c01bcf3/raw/neurips2025.jsonl) · [JMLR 正式 PDF 示例](https://www.jmlr.org/papers/volume26/24-0565/24-0565.pdf)
+
 ## 主题词云
 
 词云统计当前筛选的全部论文。优先使用作者 Keywords，缺失时从标题提出英文候选短语，再在标题和摘要中匹配。每个主题在每篇论文中只计一次，字号随篇数增大。鼠标悬停或键盘聚焦可查看篇数与占比。
