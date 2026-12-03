@@ -284,6 +284,8 @@ def snapshot(venue, year, assets):
             rows[-1]["external_abstract"] = detail["external_abstract"] = paper["external_abstract"]
         if paper.get("program_type"):
             rows[-1]["program_type"] = detail["program_type"] = paper["program_type"]
+        if paper.get("program_topics"):
+            detail["program_topics"] = paper["program_topics"]
         if ((program_url := paper.get("program_url")) and program_url.startswith("https://")
                 and program_url not in (paper["paper_url"], unavailable_url)):
             detail["program_url"] = program_url

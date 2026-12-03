@@ -424,8 +424,9 @@ def siggraph_program(cache, year):
             paper["abstract"] = clean(description[1]) if description else ""
             paper["abstract_source"] = "官方日程 Description（可能是短简介，并非出版全文摘要）"
             keywords = re.search(r'<div class="keyword tag-group-list[^"\n]*">(.*?)(?=<div class="[^"\n]*tag-group-list|</div></div></span>)', page, re.S)
-            paper["keywords"] = ";".join(clean(v) for v in re.findall(
-                r'<div class="program-track [^"]+">(.*?)</div>', keywords[1], re.S)) if keywords else ""
+            if keywords:
+                paper["program_topics"] = [tag for v in re.findall(
+                    r'<div class="program-track [^"]+">(.*?)</div>', keywords[1], re.S) if (tag := clean(v))]
             doi = re.search(r'href="https://doi.org/(10\.[^"]+)"', page)
             if doi:
                 paper.update(program_url=paper["paper_url"], doi=html.unescape(doi[1]).lower(),
@@ -441,6 +442,39 @@ def siggraph_program(cache, year):
             if i % 100 == 0:
                 print(f"siggraph {year}: official descriptions {i}/{len(papers)}", flush=True)
     return rows
+
+
+def migrate_siggraph_program_topics(papers):
+    """Move the schedule's classification tags out of legacy author keyword fields."""
+    changed = 0
+    for paper in papers:
+        if (paper.get("source") == "SIGGRAPH 官方 Technical Papers 日程" and paper.get("keywords")
+                and not (paper.get("program_topics") or paper.get("keywords_source") or paper.get("keywords_url"))):
+            paper["program_topics"] = [tag.strip() for tag in paper["keywords"].split(";") if tag.strip()]
+            paper["keywords"] = ""
+            changed += 1
+    return changed
+
+
+def siggraph_publication_coverage(year, papers):
+    receipt = DATA / "presentations/siggraph-publication-coverage.json"
+    if not receipt.is_file() or not (edition := json.loads(receipt.read_text()).get(str(year))):
+        return {}
+    by_track = defaultdict(list)
+    for paper in papers:
+        by_track[paper.get("program_type")].append((paper.get("doi") or "").casefold())
+    tracks = edition["tracks"]
+    fingerprints = {label: (len(dois), hashlib.sha256("\n".join(sorted(dois)).encode()).hexdigest())
+                    for label, dois in by_track.items()}
+    expected = {label: (track["count"], track["doi_set_sha256"]) for label, track in tracks.items()}
+    if fingerprints != expected:
+        return {"official_coverage_verified": False,
+                "coverage_note": "本地 DOI 名单与已核对的 ACM 出版目录有差异，完整覆盖待核实。"}
+    conference = tracks["Conference Papers"]["count"]
+    journal = tracks["Journal (ACM TOG)"]["count"]
+    return {"official_coverage_verified": True,
+            "coverage_note": f"已逐 DOI 核对 ACM 正式出版目录，含 {conference} 篇 Conference Papers 和 {journal} 篇 ACM TOG。"
+                             "来源为日程简介的摘要附有标注，官方日程主题单列于论文详情。"}
 
 
 def cvf_index(cache, venue, year, url):
@@ -938,7 +972,7 @@ def merge_program_papers(venue, year, rows, path=None):
             elif (same_id.get("abstract_source", "").startswith("官方日程 Description")
                   and same_id.get("program_url") and not same_id.get("abstract_url")):
                 updated["abstract_url"] = same_id["program_url"]
-            for field in ("program_type", "program_url", "challenge_report_url"):
+            for field in ("program_type", "program_url", "program_topics", "challenge_report_url"):
                 if cvf_wacv and paper.get("unavailable_paper_url") and field in {"program_type", "program_url"}:
                     continue
                 if paper.get(field) and paper[field] != same_id.get(field):
@@ -1082,8 +1116,6 @@ def program_metadata(venue, year):
                                    "展示类型按官网逐日日程标注。")
     if (venue, year) == ("ntire", 2026):
         fields["coverage_note"] = "CVF 论文集收录 106 篇。另有 7 条仅见于官方海报日程的记录，单列展示，未计入已发表或已录取论文。"
-    if (venue, year) == ("siggraph", 2026):
-        fields["coverage_note"] = "两条 Technical Papers 出版赛道已逐 DOI 核对。缺出版摘要时展示官方日程简介。"
     return fields
 
 
@@ -1467,12 +1499,13 @@ def sync_one(venue, year, tree, refresh=False, refresh_sources=False):
         has_findings = findings_edition and not refresh_sources and cache.has("https://openaccess.thecvf.com" + findings_edition[0])
         if (supplement.is_file() or publications.is_file() or abstract_path.is_file() or has_keywords
                 or has_preprints or has_external or has_ratings or has_program_edits or exclusions or check_cvf or has_findings
-                or venue == "acmmm" or venue in ISSNS or verified_links(venue, year)):
+                or venue in {"acmmm", "siggraph"} or venue in ISSNS or verified_links(venue, year)):
             path = directory / "papers.jsonl"
             raw = path.read_bytes() if previous.get("paper_count") else b""
             if previous.get("sha256") and hashlib.sha256(raw).hexdigest() != previous["sha256"]:
                 raise ValueError("Normalized paper snapshot checksum mismatch")
             papers = [json.loads(line) for line in raw.splitlines()]
+            program_topic_changes = migrate_siggraph_program_topics(papers) if venue == "siggraph" else 0
             findings_changes, findings_count = (merge_cvf_findings(
                 cache, venue, year, papers, {paper["paper_url"]: paper for paper in papers}, cached_only=True)
                 if has_findings else (False, 0))
@@ -1505,10 +1538,12 @@ def sync_one(venue, year, tree, refresh=False, refresh_sources=False):
                     coverage["sources"].sort(key=lambda source: source["url"])
             if supplement.is_file():
                 coverage.update(program_metadata(venue, year))
+            if venue == "siggraph":
+                coverage.update(siggraph_publication_coverage(year, papers))
             changed = (program_changes or publication_changes or submission_changes or abstract_changes or preprint_changes
                        or external_changes or score_changes or link_changes or title_changes or author_changes or keyword_changes or excluded
                        or cvf_changes or pdf_changes or publisher_abstracts or publication_notices or math_title_changes or ieee_title_changes
-                       or findings_changes)
+                       or findings_changes or program_topic_changes)
             if changed:
                 if publications.is_file():
                     previous["publication_supplement"] = f"library/publications/{publications.name}"
@@ -1645,6 +1680,8 @@ def sync_one(venue, year, tree, refresh=False, refresh_sources=False):
             meta.update(coverage)
         except (OSError, ValueError) as error:
             meta["errors"].append(f"CVF proceedings: {type(error).__name__}: {error}")
+    if venue == "siggraph":
+        meta.update(siggraph_publication_coverage(year, rows))
     for paper in rows:
         if paper["id"] in unique:
             if paper["title"] != unique[paper["id"]]["title"]:

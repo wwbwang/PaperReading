@@ -14,7 +14,8 @@ from scripts.paper_venues import VENUES, YEARS, not_held, valid_dataset
 from scripts.raw_sources import source_bytes
 from scripts.sync_library import (
     Cache, backfill_keywords, base, crossref_paper, cvf, fill_springer_keywords, journal,
-    matches_container, merge_program_papers, mirror, official_list, siggraph_program, springer_keywords, sync_one,
+    matches_container, merge_program_papers, migrate_siggraph_program_topics, mirror, official_list, siggraph_program,
+    siggraph_publication_coverage, springer_keywords, sync_one,
 )
 from scripts.build_library import conference_count_display, decision_counts, snapshot, write_json
 
@@ -558,15 +559,37 @@ class LibraryTests(unittest.TestCase):
         self.assertEqual(len(rows), 1)
         self.assertEqual(rows[0]["title"], "A & B")
         self.assertEqual(rows[0]["abstract"], "Public description.")
-        self.assertEqual(rows[0]["keywords"], "Rendering")
+        self.assertEqual(rows[0]["keywords"], "")
+        self.assertEqual(rows[0]["program_topics"], ["Rendering"])
         self.assertEqual(rows[0]["authors"], ["Alice Li"])
         self.assertIn("id=papers_1&sess=sess1", rows[0]["program_url"])
         self.assertEqual(rows[0]["paper_url"], "https://doi.org/10.1145/REAL")
         self.assertEqual(rows[0]["doi"], "10.1145/real")
         self.assertEqual(rows[0]["ratings"], [])
-
         with self.assertRaisesRegex(ValueError, "No public SIGGRAPH daily program"):
             siggraph_program(Cache(), 2027)
+
+    def test_siggraph_program_topics_migration_keeps_verified_author_keywords(self):
+        legacy = dict(keywords="Rendering;Artificial Intelligence/Machine Learning",
+                      source="SIGGRAPH 官方 Technical Papers 日程")
+        verified = {**legacy, "keywords": "Diffuse shading", "keywords_url": "https://arxiv.org/html/2601.11111v1"}
+        papers = [legacy, verified]
+        self.assertEqual(migrate_siggraph_program_topics(papers), 1)
+        self.assertEqual(legacy["program_topics"], ["Rendering", "Artificial Intelligence/Machine Learning"])
+        self.assertEqual(legacy["keywords"], "")
+        self.assertEqual(verified["keywords"], "Diffuse shading")
+        self.assertEqual(migrate_siggraph_program_topics(papers), 0)
+
+    def test_siggraph_official_coverage_requires_the_exact_published_dois_per_track(self):
+        papers = [dict(program_type=label, doi=doi) for label, doi in
+                  (("Conference Papers", "10.1145/1"), ("Journal (ACM TOG)", "10.1145/2"))]
+        tracks = {row["program_type"]: {"count": 1, "doi_set_sha256": hashlib.sha256(row["doi"].encode()).hexdigest()}
+                  for row in papers}
+        with tempfile.TemporaryDirectory() as directory, patch.object(sync, "DATA", Path(directory)):
+            sync.write_json(sync.DATA / "presentations/siggraph-publication-coverage.json", {"2026": {"tracks": tracks}})
+            self.assertTrue(siggraph_publication_coverage(2026, papers)["official_coverage_verified"])
+            papers[0]["doi"] = "10.1145/3"
+            self.assertFalse(siggraph_publication_coverage(2026, papers)["official_coverage_verified"])
 
     def test_missing_mirror_status_requires_publication_evidence(self):
         class Cache:

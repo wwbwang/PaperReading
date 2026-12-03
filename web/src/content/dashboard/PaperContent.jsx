@@ -80,6 +80,9 @@ export function DetailBody({ paper, metadata, detail }) {
       <span className="iclr-muted">{paper.id}</span>
     </div>
     {detail.program_type && <p className="iclr-paper-authors"><strong>收录类别</strong> <span>{detail.program_type}</span></p>}
+    {detail.program_topics?.length > 0 && <p className="iclr-paper-authors">
+      <strong>官方日程主题</strong> <span>{detail.program_topics.join(" · ")}</span>
+    </p>}
     <p className="iclr-paper-authors"><strong>作者</strong> <span>{detail.authors?.length ? detail.authors.join("；") : "来源未提供作者信息。"}</span></p>
     {detail.keywords_url && <p className="iclr-paper-authors">
       <a className="iclr-abstract-source" href={detail.keywords_url} target="_blank" rel="noopener noreferrer">关键词来源 ↗</a>

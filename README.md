@@ -362,6 +362,8 @@ SIGGRAPH 2026 已逐 DOI 核对 Conference Papers 195 篇和 TOG 45(4) 132 篇�
 
 SIGGRAPH 2026 新增 96 篇论文的 arXiv 作者稿入口，包括 68 篇 Conference Papers 和 28 篇 TOG。先按出版 DOI 找候选，再用 arXiv 原页核对题名、署名及版本。作者稿与正式 DOI 同时展示。[arXiv 关联示例](https://arxiv.org/abs/2602.22960v2)
 
+2026-12-03 重新枚举 ACM 的出版登记，核对 SIGGRAPH 2025 的 174 篇 Conference Papers 和 132 篇 TOG 论文，以及 2026 年的 195 篇 Conference Papers 和 132 篇 TOG 论文。TOG 45(4) 的编者按单独排除。只有本地两轨 DOI 集合与核对记录完全一致，网页才显示官方出版覆盖已核实。2026 年 293 篇论文的日程分类移至论文详情的「官方日程主题」。另从固定版作者稿补入 SIGGRAPH 2026 的 4 篇和 TIP 2026 的 7 篇原始关键词。缺少作者关键词的论文使用标题和摘要提取词云主题。 [逐轨核对记录](library/presentations/siggraph-publication-coverage.json)
+
 SIGGRAPH 2025 的 306 篇记录已与 ACM 正式出版记录逐篇关联，包含 Conference Papers 174 篇和 TOG 44(4) 132 篇。逐篇链接与公开署名记录在 `library/paper-links/siggraph-*.json`，PDF 链接使用 ACM 在 Crossref 登记的正式出版版本，arXiv 链接经过出版 DOI 或题名与署名核对。两届 Best Paper 和 Honorable Mention 按官方获奖名单标注，来源响应保存在本地 `library/raw/siggraph-publications/`。[SIGGRAPH 2025 获奖名单](https://blog.siggraph.org/2025/06/siggraph-2025-technical-papers-awards-best-papers-honorable-mentions-and-test-of-time.html/) · [SIGGRAPH 2026 获奖名单](https://blog.siggraph.org/2026/05/siggraph-2026-technical-papers-awards-best-papers-honorable-mentions-and-test-of-time.html/)
 
 两届共 633 个口头报告标签已按报告编号、场次和题名核对至逐篇官方日程。2025 年改用主办方公开档案，2026 年的 18 篇延期报告直达 SIGGRAPH Asia 场次。29 个获奖标签可定位至官方公告的对应条目。Hybrid Tours 的完整题名按 ACM 的 DOI 登记修正，原题名仍可搜索。[2025 官方日程档案](https://s2025schedule.siggraph.org/search-program/) · [2026 官方日程](https://s2026.conference-schedule.org/search-program/) · [ACM 出版记录](https://doi.org/10.1145/3731423)

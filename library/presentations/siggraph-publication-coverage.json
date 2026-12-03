@@ -1,0 +1,82 @@
+{
+  "2025": {
+    "checked_at": "2026-12-03",
+    "tracks": {
+      "Conference Papers": {
+        "count": 174,
+        "doi_set_sha256": "b46ed645d438ab011296415295b5e30af600942d3d3efb7ee540ed5a58b136ae",
+        "sources": [
+          {
+            "url": "https://api.crossref.org/works?filter=prefix%3A10.1145%2Ctype%3Aproceedings-article%2Cfrom-pub-date%3A2025-07-27%2Cuntil-pub-date%3A2025-07-27&rows=500&select=DOI%2Ctitle&cursor=%2A",
+            "retrieved_at": "2026-12-03T00:06:47.671131+00:00",
+            "sha256": "598778ff26b0ffa66fb70982651bd99fadafe31c6d7e896997bb7d3c9d9900d8",
+            "bytes": 20286
+          }
+        ]
+      },
+      "Journal (ACM TOG)": {
+        "count": 132,
+        "doi_set_sha256": "ffa2c4934f8d401f97f157f5016c8c49cee31d23b405823966476a6d9b0b2b8b",
+        "sources": [
+          {
+            "url": "https://api.crossref.org/journals/0730-0301/works?filter=from-pub-date%3A2025-01-01%2Cuntil-pub-date%3A2025-12-31%2Ctype%3Ajournal-article&rows=500&select=DOI%2Ctitle%2Cvolume%2Cissue&cursor=%2A",
+            "retrieved_at": "2026-12-03T00:06:49.437642+00:00",
+            "sha256": "dde0e5cea3f5a08c224786639cb8898f6f4e32b42d6e1e3328ad0e1eb4f2eccb",
+            "bytes": 38307
+          }
+        ]
+      }
+    }
+  },
+  "2026": {
+    "checked_at": "2026-12-03",
+    "tracks": {
+      "Conference Papers": {
+        "count": 195,
+        "doi_set_sha256": "23d854a27bd86c9a9619ba5158288386d0a972d1f3e8c56720b425b3ccef01fb",
+        "sources": [
+          {
+            "url": "https://api.crossref.org/works?filter=prefix%3A10.1145%2Ctype%3Aproceedings-article%2Cfrom-pub-date%3A2026-07-19%2Cuntil-pub-date%3A2026-07-19&rows=500&select=DOI%2Ctitle&cursor=%2A",
+            "retrieved_at": "2026-12-03T00:06:51.477873+00:00",
+            "sha256": "b4528076b0be6917053f32e8266c8715cffd2284a9c5423ce2c6174ce60e0381",
+            "bytes": 62174
+          },
+          {
+            "url": "https://api.crossref.org/works?filter=prefix%3A10.1145%2Ctype%3Aproceedings-article%2Cfrom-pub-date%3A2026-07-19%2Cuntil-pub-date%3A2026-07-19&rows=500&select=DOI%2Ctitle&cursor=MTc4MzY5MzY5OTAwMCwxMC4xMTQ1JTJGMzgwNTcxMi4zODA5OTg0",
+            "retrieved_at": "2026-12-03T00:06:53.326152+00:00",
+            "sha256": "6d014e6885be360575dc2f6415d164186c8f7ff5b82fe8a8355f3608edafe167",
+            "bytes": 64557
+          },
+          {
+            "url": "https://api.crossref.org/works?filter=prefix%3A10.1145%2Ctype%3Aproceedings-article%2Cfrom-pub-date%3A2026-07-19%2Cuntil-pub-date%3A2026-07-19&rows=500&select=DOI%2Ctitle&cursor=MTc4NDEzNTE4NjAwMCwxMC4xMTQ1JTJGMzgwNTcxMi4zODA5OTQz",
+            "retrieved_at": "2026-12-03T00:06:55.007405+00:00",
+            "sha256": "6d50f7c47419415d925a80a60d7b017744f354bcc9cd1f50f1085238088ae950",
+            "bytes": 29822
+          }
+        ]
+      },
+      "Journal (ACM TOG)": {
+        "count": 132,
+        "doi_set_sha256": "7212d32d552bdd79d19151cb1c844797e61f1b604ddaaa1962b429522a91bbac",
+        "sources": [
+          {
+            "url": "https://api.crossref.org/journals/0730-0301/works?filter=from-pub-date%3A2026-01-01%2Cuntil-pub-date%3A2026-12-31%2Ctype%3Ajournal-article&rows=500&select=DOI%2Ctitle%2Cvolume%2Cissue&cursor=%2A",
+            "retrieved_at": "2026-12-03T00:06:56.793729+00:00",
+            "sha256": "e21e9717c45f2191a315d55310d68d68ab2191481495d205a43c118082fed29b",
+            "bytes": 42045
+          }
+        ],
+        "excluded_publication_notices": [
+          {
+            "DOI": "10.1145/3815597",
+            "title": [
+              "TOG 45(4) Editorial"
+            ],
+            "volume": "45",
+            "issue": "4"
+          }
+        ]
+      }
+    }
+  }
+}

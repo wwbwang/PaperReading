@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T23:46:24.857035+00:00",
+  "generated_at": "2026-12-03T00:08:25.620701+00:00",
   "venues": 24,
   "datasets": [
     {
@@ -4912,12 +4912,12 @@
       "homepage": "https://www.siggraph.org/",
       "retrieved_at": "2026-11-18T02:12:22.550812+00:00",
       "errors": [],
-      "official_coverage_verified": false,
+      "official_coverage_verified": true,
       "review_policy": "仅展示来源提供的公开评分和正文；缺失不计为零分。",
       "source_label": "Paper Copilot 公开镜像",
       "status": "available",
       "message": "已缓存公开记录；字段覆盖见下方统计。",
-      "coverage_note": "仅收录 Technical Papers；不含独立 Posters、受邀 TOG 论文展示或 SIGGRAPH Asia。日程 Description 可能为短简介；未核实 Journal / Conference 两轨的完整覆盖，未取得公开审稿评分。",
+      "coverage_note": "已逐 DOI 核对 ACM 正式出版目录，含 174 篇 Conference Papers 和 132 篇 ACM TOG。来源为日程简介的摘要附有标注，官方日程主题单列于论文详情。",
       "sha256": "2b25f487d0247c036ed60962bfeeba8d3d2689d9d18365fb7636c079841b5088",
       "paper_count": 306,
       "abstract_count": 306,
@@ -4931,7 +4931,7 @@
       "preprint_abstract_count": 0,
       "external_abstract_count": 0,
       "manifest_path": "library/siggraph/2025/manifest.json",
-      "manifest_sha256": "759840d7e1b0f99b8fed4e1b36ef837f7081fac5c065b5113ea15aec43764c87",
+      "manifest_sha256": "e65078acf2e2ca94a5c8362263f7a4209641b5d1049358364be022183a0fabe9",
       "raw_response_count": 1
     },
     {
@@ -4942,17 +4942,17 @@
       "homepage": "https://www.siggraph.org/",
       "retrieved_at": "2026-11-18T02:17:32.426401+00:00",
       "errors": [],
-      "official_coverage_verified": false,
+      "official_coverage_verified": true,
       "review_policy": "仅展示来源提供的公开评分和正文；缺失不计为零分。",
       "source_label": "SIGGRAPH 官方 Technical Papers 日程",
       "status": "available",
       "message": "已缓存公开记录；字段覆盖见下方统计。",
-      "coverage_note": "两条 Technical Papers 出版赛道已逐 DOI 核对。缺出版摘要时展示官方日程简介。",
-      "sha256": "978f8b51755265605590e046db09f61653fc8f2f53f511c4fd39df2bb7735bf6",
+      "coverage_note": "已逐 DOI 核对 ACM 正式出版目录，含 195 篇 Conference Papers 和 132 篇 ACM TOG。来源为日程简介的摘要附有标注，官方日程主题单列于论文详情。",
+      "sha256": "feb61c494191d03caf8f1531b122c86b3b47eb786ee7d54b1807e17167c4011e",
       "paper_count": 327,
       "abstract_count": 327,
       "author_count": 327,
-      "keyword_count": 293,
+      "keyword_count": 4,
       "scored_count": 0,
       "attempted_sources": [
         "https://s2026.conference-schedule.org/",
@@ -5274,8 +5274,9 @@
       "program_supplement": "library/presentations/siggraph-2026-papers.jsonl",
       "preprint_abstract_count": 0,
       "external_abstract_count": 0,
+      "keyword_supplement": "library/keywords/siggraph-2026.jsonl",
       "manifest_path": "library/siggraph/2026/manifest.json",
-      "manifest_sha256": "ddb76ed8df240c37a5fcc896f3504355a3540d1fdf4fd43b4c805915cb5af279",
+      "manifest_sha256": "24d1490e53aea3206cc139c3784ee15c2662c5863bdf57c4a61a86355c96e901",
       "raw_response_count": 315
     },
     {
@@ -5542,13 +5543,13 @@
       "status": "available",
       "message": "已缓存公开记录；字段覆盖见下方统计。",
       "abstract_supplement": "library/abstracts/tip-2026.jsonl",
-      "sha256": "cf719cb283deb5f9639ac73ae48f9e83509c08f8e56ae36fade0a892e05f0707",
+      "sha256": "5637fe2a78ccae4e7b0f7fde7af9c8b584eeade8aeb3a309bc2d6960ab2e5f01",
       "paper_count": 870,
       "preprint_abstract_count": 1,
       "abstract_count": 861,
       "external_abstract_count": 1,
       "author_count": 870,
-      "keyword_count": 0,
+      "keyword_count": 7,
       "scored_count": 0,
       "attempted_sources": [
         "https://api.crossref.org/journals/1057-7149/works?filter=from-pub-date%3A2026-01-01%2Cuntil-pub-date%3A2026-12-31%2Ctype%3Ajournal-article&rows=1000&cursor=%2A",
@@ -5558,8 +5559,9 @@
         "https://api.openalex.org/works?filter=primary_location.source.issn%3A1057-7149%2Cpublication_year%3A2026&per-page=200&page=4&select=doi%2Cabstract_inverted_index%2Cprimary_location",
         "https://api.openalex.org/works?filter=primary_location.source.issn%3A1057-7149%2Cpublication_year%3A2026&per-page=200&page=5&select=doi%2Cabstract_inverted_index%2Cprimary_location"
       ],
+      "keyword_supplement": "library/keywords/tip-2026.jsonl",
       "manifest_path": "library/tip/2026/manifest.json",
-      "manifest_sha256": "089bba75020e86629b823762f02adbe32c3bb2f91df3f29116f1bce3dcda9726",
+      "manifest_sha256": "8a3f03644e25909ee26cad6425e99308c62a1086770b72b27272c8821f4e1759",
       "raw_response_count": 6
     },
     {
