@@ -160,6 +160,28 @@ class LibraryTests(unittest.TestCase):
         self.assertEqual((paper["pdf_url"], paper["review_forum_id"]), (pdf, forum))
         self.assertNotIn("review_forum_id", foreign)
 
+    def test_proceedings_abstract_requires_agreement_on_article_and_pdf(self):
+        from scripts.sync_iclr_proceedings_links import verify_abstract
+
+        page = "https://proceedings.iclr.cc/abstract"
+        pdf = "https://proceedings.iclr.cc/file.pdf"
+        abstract = ("The proposed model estimates depth from a sequence of images using temporal consistency. "
+                    "We compare the estimated depth with calibrated measurements and report the effect of changing "
+                    "the sampling interval, the camera trajectory, and the amount of motion blur in each test case. "
+                    "The results include a separate evaluation for recordings captured outdoors.")
+        paper = {"title": "Depth from video", "abstract": abstract}
+
+        def document(title, text, url=pdf):
+            return (f'<meta name="citation_title" content="{title}">'
+                    f'<meta name="citation_pdf_url" content="{url}">'
+                    f'<p class="paper-abstract">{text}</p>').encode()
+
+        proof = verify_abstract(paper, page, pdf, document(paper["title"], abstract))
+        self.assertEqual(proof["abstract_similarity"], 1.0)
+        self.assertIsNone(verify_abstract(paper, page, pdf, document("Another title", abstract)))
+        self.assertIsNone(verify_abstract(paper, page, pdf, document(paper["title"], abstract, page)))
+        self.assertIsNone(verify_abstract(paper, page, pdf, document(paper["title"], "Short abstract")))
+
     def test_program_author_correction_requires_matching_title_url_and_previous_roster(self):
         url = "https://neurips.cc/virtual/2026/poster/42"
         paper = dict(base("neurips", 2026, "forum-id", "Conference paper", url),

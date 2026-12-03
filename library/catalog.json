@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T12:30:05.341062+00:00",
+  "generated_at": "2026-12-03T12:43:27.055889+00:00",
   "venues": 24,
   "datasets": [
     {
@@ -3530,7 +3530,7 @@
       "source_label": "Paper Copilot 公开镜像",
       "status": "available",
       "message": "已缓存公开记录；字段覆盖见下方统计。",
-      "sha256": "6e8f6d1e5b7297fc1b204575088d0455b7c91b2fc2c8da6f5a566172ab2d9216",
+      "sha256": "f95b55edbebb13cf5cfad3ccd962fe7b7e7f00272d292c17bf425b24034be8de",
       "paper_count": 11672,
       "abstract_count": 11672,
       "author_count": 11672,
@@ -3539,7 +3539,7 @@
       "preprint_abstract_count": 0,
       "external_abstract_count": 0,
       "manifest_path": "library/iclr/2025/manifest.json",
-      "manifest_sha256": "74f4076d0899c200acf27ba7366579f13930384f12c29143174d622575437908",
+      "manifest_sha256": "ef7544ebbc4e4468d4ca76cda97756d6f74be7e88b46386a52a8bdbf240c9018",
       "raw_response_count": 2
     },
     {

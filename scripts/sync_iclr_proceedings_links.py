@@ -2,6 +2,8 @@
 
 import argparse
 from collections import defaultdict
+from concurrent.futures import ThreadPoolExecutor
+from difflib import SequenceMatcher
 from hashlib import sha256
 import json
 from pathlib import Path
@@ -106,10 +108,68 @@ def reconcile(papers, previous, entries, digest):
     return results
 
 
+def verify_abstract(paper, page, pdf, source):
+    document = BeautifulSoup(source, "html.parser")
+    title = document.find("meta", attrs={"name": "citation_title"})
+    citation_pdf = document.find("meta", attrs={"name": "citation_pdf_url"})
+    abstract = document.select_one(".paper-abstract")
+    if not title or not citation_pdf or not abstract or citation_pdf.get("content") != pdf:
+        return None
+    if title_key(title.get("content", "")) != title_key(paper["title"]):
+        return None
+    original = title_key(paper.get("abstract") or "")
+    published = title_key(abstract.get_text(" ", strip=True))
+    if min(len(original), len(published)) < 250:
+        return None
+    match = SequenceMatcher(None, original, published, autojunk=False)
+    if match.quick_ratio() < .95 or (similarity := match.ratio()) < .95:
+        return None
+    return {"pdf_url": pdf, "pdf_evidence_url": page, "pdf_match": "official_abstract",
+            "pdf_evidence_sha256": sha256(source).hexdigest(), "abstract_similarity": round(similarity, 4)}
+
+
+def match_unlinked_abstracts(papers, records, entries, cache, index_digest):
+    existing = {row["pdf_url"] for row in records.values() if row.get("pdf_url")}
+    existing.update(paper["pdf_url"] for paper in papers if paper.get("pdf_url", "").startswith(PUBLISHER))
+    by_title = defaultdict(list)
+    for (title, _), page, pdf in entries.values():
+        by_title[title].append((page, pdf))
+    local = defaultdict(list)
+    for paper in papers:
+        local[title_key(paper["title"])].append(paper)
+    candidates = []
+    for title, rows in local.items():
+        sources = by_title.get(title, ())
+        if len(rows) == len(sources) == 1:
+            paper, (page, pdf) = rows[0], sources[0]
+            row = records.get(paper["id"], {})
+            if (not row.get("pdf_url") and pdf not in existing
+                    and row.get("program_url", paper["paper_url"]) == paper["paper_url"]):
+                candidates.append((paper, page, pdf))
+
+    def check(candidate):
+        paper, page, pdf = candidate
+        try:
+            return paper, verify_abstract(paper, page, pdf, cache.get(page))
+        except OSError as error:
+            print(f"Unable to read {page}: {error}", flush=True)
+            return paper, None
+
+    with ThreadPoolExecutor(max_workers=4) as pool:
+        for paper, proof in pool.map(check, candidates):
+            if proof:
+                row = records.get(paper["id"], {"id": paper["id"], "title": paper["title"], "aliases": [],
+                                                 "program_url": paper["paper_url"]})
+                records[paper["id"]] = {**row, **proof, "evidence_url": row.get("evidence_url", proof["pdf_evidence_url"]),
+                                        "index_sha256": index_digest}
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--years", type=int, choices=(2025, 2026), nargs="+", default=(2025, 2026))
     parser.add_argument("--refresh", action="store_true")
+    parser.add_argument("--verify-unmatched", action="store_true",
+                        help="Match remaining unique titles against individual official abstracts")
     args = parser.parse_args()
     for year in args.years:
         folder = DATA / "iclr" / str(year)
@@ -120,7 +180,10 @@ def main():
         path = folder / "program-titles.jsonl"
         previous = {row["id"]: row for row in map(json.loads, path.read_text().splitlines())} if path.exists() else {}
         papers = list(paper_rows(year))
-        results = reconcile(papers, previous, entries, cache.sources[-1]["sha256"])
+        digest = sha256(content).hexdigest()
+        results = reconcile(papers, previous, entries, digest)
+        if args.verify_unmatched:
+            match_unlinked_abstracts(papers, results, entries, cache, digest)
         before = sum(bool(row.get("pdf_url")) for row in previous.values())
         after = sum(bool(row.get("pdf_url")) for row in results.values())
         if after != before:
