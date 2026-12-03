@@ -65,10 +65,13 @@ class PresentationTests(unittest.TestCase):
             event(3, "Poster", "lmnopqrst", poster_position="P3-#903", starttime="12:00", endtime="14:00"),
             event(4, "Poster", "withdrawn1", poster_position="P3-#904", starttime="12:00", endtime="14:00"),
         ]
-        self.assertEqual(match_official_schedule({"count": 4, "results": rows}, papers), {
+        evidence, pages = match_official_schedule({"count": 4, "results": rows}, papers)
+        self.assertEqual(evidence, {
             "Oral": {"abcdefghij": "https://iclr.cc/virtual/2026/oral/2"},
             "Poster": {"lmnopqrst": "https://iclr.cc/virtual/2026/poster/3"},
         })
+        self.assertEqual(pages, {"abcdefghij": "https://iclr.cc/virtual/2026/poster/1",
+                                 "lmnopqrst": "https://iclr.cc/virtual/2026/poster/3"})
 
     def test_aaai_poster_pdf_continuation_page_keeps_first_row(self):
         page_one = MagicMock()

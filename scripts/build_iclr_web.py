@@ -71,6 +71,10 @@ def snapshot(year=2027, assets=None):
                        if record.get("related_source")}
     if related_sources:
         revision_inputs["related_sources"] = related_sources
+    poster_pages = {paper_id: record["unassigned_poster_url"] for paper_id, record in paper_links.items()
+                    if record.get("unassigned_poster_url")}
+    if poster_pages:
+        revision_inputs["poster_pages"] = poster_pages
     revision = hashlib.sha256(json.dumps(revision_inputs, sort_keys=True).encode()).hexdigest()
     keywords, authors = {}, {}
     if mirror:
@@ -127,6 +131,8 @@ def snapshot(year=2027, assets=None):
             detail["authors"] = paper_authors
             if paper.get("title_aliases"):
                 detail["title_aliases"] = paper["title_aliases"]
+            if poster_page := poster_pages.get(paper["id"]):
+                detail["conference_page_url"] = poster_page
             if related := matched_related_source(paper, paper_links.get(paper["id"], {})):
                 detail["related_source"] = related
             detail["reviews_json"] = json.dumps([

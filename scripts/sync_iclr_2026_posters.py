@@ -12,7 +12,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
-from scripts.paper_links import openreview_id
+from scripts.paper_links import openreview_id, verified_links
 from scripts.sync_library import DATA, ROOT, Cache, write_json
 from scripts.sync_neurips_program import title_key
 
@@ -108,11 +108,17 @@ def match_official_schedule(schedule, papers):
             orals.append(event)
 
     evidence = {"Poster": {}, "Oral": {}}
+    poster_pages = {}
     for event in posters.values():
         forum = openreview_id(event.get("paper_url"))
-        if (forum in papers and POSTER_BOARD.fullmatch(event.get("poster_position") or "")
-                and event.get("starttime") and event.get("endtime")):
-            evidence["Poster"][forum] = "https://iclr.cc" + event["virtualsite_url"]
+        if forum not in papers:
+            continue
+        page = "https://iclr.cc" + event["virtualsite_url"]
+        if forum in poster_pages and poster_pages[forum] != page:
+            raise ValueError(f"Duplicate ICLR 2026 poster page for {forum}")
+        poster_pages[forum] = page
+        if POSTER_BOARD.fullmatch(event.get("poster_position") or "") and event.get("starttime") and event.get("endtime"):
+            evidence["Poster"][forum] = page
 
     for event in orals:
         # Oral events can carry synthetic OpenReview IDs. Their related poster
@@ -125,7 +131,16 @@ def match_official_schedule(schedule, papers):
         forum = candidates.pop()
         if papers[forum]["status"] == "Oral":
             evidence["Oral"][forum] = "https://iclr.cc" + event["virtualsite_url"]
-    return evidence
+    return evidence, poster_pages
+
+
+def write_unassigned_poster_pages(pages, assigned, links):
+    for forum, record in links.items():
+        if forum in assigned or forum not in pages:
+            record.pop("unassigned_poster_url", None)
+    for forum in sorted(pages.keys() - assigned):
+        links.setdefault(forum, {})["unassigned_poster_url"] = pages[forum]
+    write_json(DATA / "paper-links/iclr-2026.json", {forum: record for forum, record in links.items() if record})
 
 
 def main():
@@ -142,7 +157,7 @@ def main():
     papers = {row["id"]: row for row in rows_from(ROOT / "iclr2026/papers.jsonl")
               if row["status"] in {"Oral", "Poster"}}
     aliases = {row["id"]: row for row in rows_from(directory / "program-titles.jsonl")}
-    evidence = match_official_schedule(official, papers)
+    evidence, poster_pages = match_official_schedule(official, papers)
     if not all(evidence.values()):
         raise ValueError("ICLR 2026 schedule did not match both poster and oral presentations")
     official_count = {label: len(links) for label, links in evidence.items()}
@@ -154,6 +169,7 @@ def main():
     if accepted_oral and ORAL_ACCEPTANCE_FORUM not in evidence["Oral"]:
         evidence["Oral"][ORAL_ACCEPTANCE_FORUM] = ORAL_ACCEPTANCE_SOURCE
     matches = evidence["Poster"].keys()
+    write_unassigned_poster_pages(poster_pages, matches, verified_links("iclr", 2026))
     counts = Counter(row["status"] for row in papers.values())
     with_oral = sum(papers[key]["status"] == "Oral" for key in matches)
     audit_path = DATA / "presentations/ml.json"

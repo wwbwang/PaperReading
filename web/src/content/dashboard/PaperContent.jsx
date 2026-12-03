@@ -74,6 +74,7 @@ export function DetailBody({ paper, metadata, detail }) {
       {detail.pdf_url && <a href={detail.pdf_url} target="_blank" rel="noopener noreferrer">论文 PDF ↗</a>}
       {detail.doi_url && <a href={detail.doi_url} target="_blank" rel="noopener noreferrer">出版 DOI ↗</a>}
       {detail.program_url && <a href={detail.program_url} target="_blank" rel="noopener noreferrer">官方日程 ↗</a>}
+      {detail.conference_page_url && <a href={detail.conference_page_url} target="_blank" rel="noopener noreferrer">会议论文页 ↗</a>}
       {detail.challenge_report_url && <a href={detail.challenge_report_url} target="_blank" rel="noopener noreferrer">官方挑战报告 ↗</a>}
       {detail.arxiv_url && <a href={detail.arxiv_url} target="_blank" rel="noopener noreferrer">arXiv ↗</a>}
       {relatedSource && relatedSource.url !== detail.external_abstract?.url && relatedSource.url !== detail.preprint_url
