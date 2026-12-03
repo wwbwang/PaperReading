@@ -36,6 +36,11 @@ class KeywordTests(unittest.TestCase):
             self.assertIsNone(ieee_document_metadata(page, candidate_doi, number, [candidate_title], module.title_key))
         self.assertEqual(module.author_keywords({"keywords": data["keywords"][:2]}), [])
 
+    def test_ieee_keyword_group_splits_semicolons_after_decoding_html(self):
+        groups = [{"type": "Author Keywords", "kwd": ["Event cameras; human pose estimation;", "Noise &amp; blur;"]}]
+        self.assertEqual(collect_ieee_keywords.author_keywords({"keywords": groups}),
+                         ["Event cameras", "human pose estimation", "Noise & blur"])
+
     def test_ieee_keywords_reconcile_a_title_variant_only_with_the_full_ordered_roster(self):
         module = collect_ieee_keywords
         authors = [{"firstName": "Zoë", "lastName": "Nguyen"}, {"firstName": "Alice", "lastName": "Wang"}]

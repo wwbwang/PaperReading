@@ -27,8 +27,11 @@ def author_keywords(data):
               if isinstance(group, dict) and group.get("type") == "Author Keywords"]
     if len(groups) != 1 or not isinstance(groups[0], list):
         return []
-    terms = [" ".join(plain(value).split()) for value in groups[0] if isinstance(value, str)]
-    if len(terms) != len(groups[0]) or not all(0 < len(term) <= 120 and ";" not in term for term in terms):
+    if not all(isinstance(value, str) for value in groups[0]):
+        return []
+    # Some publisher records pack several author terms into one semicolon-separated string.
+    terms = [" ".join(term.split()) for value in groups[0] for term in plain(value).split(";") if term.strip()]
+    if any(len(term) > 120 for term in terms):
         return []
     return list(dict.fromkeys(terms))
 
