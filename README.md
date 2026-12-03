@@ -779,6 +779,8 @@ CVPR 2025 主会和 CVPR 2026 Findings 分两批核对，累计分别补入 71 �
 
 12 月 3 日继续补入 CVPR 2025 主会 30 篇、CVPR 2026 Findings 37 篇、ICCV 2025 主会 36 篇，并首次补入 WACV 2025 主会 40 篇。四届的原始关键词覆盖数分别增至 170、192、104 和 40 篇。 [CVPR 2025 示例](https://ieeexplore.ieee.org/abstract/document/11092406/keywords) · [ICCV 2025 示例](https://ieeexplore.ieee.org/abstract/document/11443310/keywords) · [WACV 2025 示例](https://ieeexplore.ieee.org/abstract/document/10943980/keywords)
 
+同日从 PubMed 的公开记录核对 DOI 和题名，为 Pattern Recognition 2025／2026 补入 3／11 篇、TCI 2025／2026 补入 4／8 篇、TCSVT 2026 补入 1 篇、TMM 2026 补入 2 篇作者关键词。逐篇保存 PMID、出版 DOI、PubMed 原文链接和批次响应 SHA-256。 [PubMed 关键词说明](https://pubmed.ncbi.nlm.nih.gov/help/#other-term-ot) · [TCI 示例](https://pubmed.ncbi.nlm.nih.gov/43022688/) · [Pattern Recognition 示例](https://pubmed.ncbi.nlm.nih.gov/42893336/)
+
 按 CVF 论文入口、IEEE DOI 和作者名单复核后，为 CVPR 2025 主会和 CVPR 2026 Findings 各补入 21 条可搜索的出版题名。OmniPSD 按 IEEE 和作者稿修正显示题名，保留 CVF 的 OminPSD 写法作为别名，并提供固定版作者稿入口。更新题名后可用 `--limit 0` 从已保存的 IEEE 页面重新核对关键词。 [IEEE 出版登记](https://doi.org/10.1109/cvprf71909.2026.00405) · [OmniPSD 作者稿](https://arxiv.org/abs/2512.09247v1)
 
 2026-11-27 核对了 ECCV 2026 收录的 2,835 篇记录。其中 2,374 篇有来源可查的关键词，另外 461 篇的 Springer 章节快照均未列出关键词栏。按会议 PDF 可检索的文本复核了其中 237 篇，232 篇未命中 “Keywords”，另外 5 篇只在正文中提到该词。剩余 224 篇中，223 篇未能检索 PDF，1 篇只有出版页入口。这些记录继续使用题名和摘要生成词云主题。[出版页示例](https://link.springer.com/chapter/10.1007/978-3-032-37211-6_10) · [正文提及关键词的 PDF 示例](https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/9008.pdf)
