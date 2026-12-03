@@ -4461,7 +4461,14 @@
   "Cx5Oy2il67": {
     "arxiv_url": "https://arxiv.org/abs/2608.23642v4",
     "arxiv_title": "AI Agents Push Humans Out of the Loop",
-    "arxiv_author_roster_hash": "1e17b32806a060bb8f9242300514479e000b81068c9ebf75aaf1501f4ede5ffd"
+    "arxiv_author_roster_hash": "1e17b32806a060bb8f9242300514479e000b81068c9ebf75aaf1501f4ede5ffd",
+    "related_source": {
+      "title": "AI Agents Push Humans Out of the Loop",
+      "original_url": "https://openreview.net/forum?id=Cx5Oy2il67",
+      "url": "https://neurips.cc/media/PosterPDFs/NeurIPS%202026/140100.png",
+      "label": "NeurIPS 官方海报",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/140100"
+    }
   },
   "DLek3EUyds": {
     "arxiv_url": "https://arxiv.org/abs/2611.01620v1",
@@ -21289,7 +21296,14 @@
     "arxiv_url": "https://arxiv.org/abs/2611.11744v1",
     "arxiv_title": "Breaking the $\\sqrt{d}$ Communication Barrier in Federated Sampling with Adaptive Hamiltonian Monte Carlo",
     "arxiv_author_roster_hash": "23bd734b2d8dafd51a22a41a9a5f8d426d01b6833c374046ca745a7cd6144cc0",
-    "source_url": "https://api.datacite.org/dois/10.48550/arxiv.2611.11744"
+    "source_url": "https://api.datacite.org/dois/10.48550/arxiv.2611.11744",
+    "related_source": {
+      "title": "Breaking the $\\sqrt{d}$ Communication Barrier in Federated Sampling with Adaptive Hamiltonian Monte Carlo",
+      "original_url": "https://neurips.cc/virtual/2026/poster/152679",
+      "url": "https://neurips.cc/media/PosterPDFs/NeurIPS%202026/152679.png",
+      "label": "NeurIPS 官方海报",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/152679"
+    }
   },
   "RFhvQqW3jD": {
     "arxiv_url": "https://arxiv.org/abs/2609.35695v1",
@@ -72213,6 +72227,24 @@
       "url": "https://neurips.cc/media/PosterPDFs/NeurIPS%202026/154641.png",
       "label": "NeurIPS 官方海报",
       "evidence_url": "https://neurips.cc/virtual/2026/poster/154641"
+    }
+  },
+  "jGvGY7wh7Q": {
+    "related_source": {
+      "title": "EVALUATION CARDS: An Interpretive Layer for AI Evaluation Reporting",
+      "original_url": "https://openreview.net/forum?id=jGvGY7wh7Q",
+      "url": "https://neurips.cc/media/PosterPDFs/NeurIPS%202026/139130.png",
+      "label": "NeurIPS 官方海报",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/139130"
+    }
+  },
+  "N0bv4quGJQ": {
+    "related_source": {
+      "title": "Thinking in Pictures: A Systematic Benchmark for Reasoning-driven Image Generation",
+      "original_url": "https://openreview.net/forum?id=N0bv4quGJQ",
+      "url": "https://neurips.cc/media/neurips-2026/Slides/139488.pdf",
+      "label": "NeurIPS 官方幻灯片",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/139488"
     }
   }
 }
