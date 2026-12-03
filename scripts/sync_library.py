@@ -934,15 +934,26 @@ def merge_program_papers(venue, year, rows, path=None):
             updated = {}
             if doi(same_id) and doi(paper) and doi(same_id) != doi(paper):
                 raise ValueError(f"Conflicting publication DOI: {paper['id']}")
+            siggraph_publication = (venue == "siggraph" and paper.get("source") == "ACM 正式出版记录（Crossref DOI）"
+                                    and doi(paper) and doi(paper) == doi(same_id))
             cvf_wacv = ((venue, year) == ("wacv", 2027) and same_id.get("source") == "CVF 官方公开论文集"
                         and paper.get("source") == "WACV 2027 官方录用名单")
             if title_key(same_id) != key and not (cvf_wacv and paper["title"] in same_id.get("title_aliases", ())):
-                if not prior_title or same_id["title"] != prior_title:
+                verified_earlier_title = siggraph_publication and same_id["title"] in paper.get("title_aliases", ())
+                if same_id["title"] != prior_title and not verified_earlier_title:
                     raise ValueError(f"Conflicting program ID: {paper['id']}")
                 updated["title"] = paper["title"]
             for field in ("authors", "keywords", "abstract", "pdf_url", "doi"):
                 if paper.get(field) and not same_id.get(field):
                     updated[field] = paper[field]
+            if siggraph_publication:
+                if paper.get("authors") and paper["authors"] != same_id.get("authors"):
+                    updated["authors"] = paper["authors"]
+                original_titles = same_id.get("title_aliases", [])
+                aliases = dict.fromkeys([*original_titles, *paper.get("title_aliases", ()), prior_title, same_id["title"]])
+                aliases = [title for title in aliases if title and title != paper["title"]]
+                if aliases != original_titles:
+                    updated["title_aliases"] = aliases
             if ((venue, year) == ("wacv", 2027)
                     and same_id.get("source") == paper.get("source") == "WACV 2027 官方录用名单"
                     and paper.get("authors_source") == "https://wacv.thecvf.com/Conferences/2027/AcceptedPapers"

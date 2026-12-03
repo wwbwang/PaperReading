@@ -580,6 +580,26 @@ class LibraryTests(unittest.TestCase):
         self.assertEqual(verified["keywords"], "Diffuse shading")
         self.assertEqual(migrate_siggraph_program_topics(papers), 0)
 
+    def test_siggraph_uses_the_matching_acm_publication_author_roster(self):
+        doi = "10.1145/1"
+        scheduled = dict(base("siggraph", 2026, "papers_1", "Paper", f"https://doi.org/{doi}"),
+                         doi=doi, authors=["A. Example", "B. Example"], program_topics=["Rendering"])
+        published = dict(scheduled, source="ACM 正式出版记录（Crossref DOI）", authors=["Alice Example"],
+                         title="Published Paper", title_aliases=["Paper"])
+        with tempfile.TemporaryDirectory() as directory:
+            path = Path(directory) / "siggraph-2026.jsonl"
+            sync.write_papers(path, [published])
+            self.assertEqual(merge_program_papers("siggraph", 2026, [scheduled], path), 1)
+            self.assertEqual(scheduled["title"], "Published Paper")
+            self.assertEqual(scheduled["title_aliases"], ["Paper"])
+            self.assertEqual(scheduled["authors"], ["Alice Example"])
+            self.assertEqual(scheduled["program_topics"], ["Rendering"])
+            self.assertEqual(merge_program_papers("siggraph", 2026, [scheduled], path), 0)
+            other = dict(published, doi="10.1145/2")
+            sync.write_papers(path, [other])
+            with self.assertRaisesRegex(ValueError, "Conflicting publication DOI"):
+                merge_program_papers("siggraph", 2026, [scheduled], path)
+
     def test_siggraph_official_coverage_requires_the_exact_published_dois_per_track(self):
         papers = [dict(program_type=label, doi=doi) for label, doi in
                   (("Conference Papers", "10.1145/1"), ("Journal (ACM TOG)", "10.1145/2"))]
