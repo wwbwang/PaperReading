@@ -18,6 +18,23 @@ from scripts.paper_topics import read_snapshot_ranking
 
 
 class LibraryBuildTests(unittest.TestCase):
+    def test_builder_discovers_versioned_plugin_hotfixes(self):
+        with tempfile.TemporaryDirectory() as directory, patch.dict(os.environ, {"CODEX_HOME": directory}):
+            cache = Path(directory) / "plugins/cache/openai-curated-remote/data-analytics"
+
+            def install(version):
+                path = cache / version / "output_formats/html/scripts/data-app.mjs"
+                path.parent.mkdir(parents=True)
+                path.touch()
+                return path
+
+            for version in ("1.2.2", "1.2.3-winfix.1", "1.2.3-winfix.9", "latest"):
+                install(version)
+            latest_hotfix = install("1.2.3-winfix.10")
+            self.assertEqual(iclr.installed_builder(), latest_hotfix)
+            stable = install("1.2.3")
+            self.assertEqual(iclr.installed_builder(), stable)
+
     def test_archived_program_page_has_precise_safe_paper_targets(self):
         edition = "icassp/2025"
         data = {"source": "https://icassp25.conflux.events/program",

@@ -6,6 +6,7 @@ import gzip
 import hashlib
 import json
 import os
+import re
 import shutil
 import sqlite3
 import subprocess
@@ -21,13 +22,20 @@ from scripts.paper_keywords import keyword_search_text, public_author_names
 from scripts.paper_links import matched_related_source, verified_links
 from scripts.sync_library import apply_program_titles
 WEB = ROOT / "web"
+
+
 def installed_builder():
     cache = Path(os.environ.get("CODEX_HOME", Path.home() / ".codex")) / "plugins/cache/openai-curated-remote/data-analytics"
-    scripts = [p for p in cache.glob("*/output_formats/html/scripts/data-app.mjs")
-               if all(n.isdigit() for n in p.parents[3].name.split("."))]
+    scripts = []
+    for path in cache.glob("*/output_formats/html/scripts/data-app.mjs"):
+        version = re.fullmatch(r"(\d+(?:\.\d+)*)(?:-([0-9A-Za-z-]+(?:\.[0-9A-Za-z-]+)*))?", path.parents[3].name)
+        if version:
+            release, suffix = version.groups()
+            parts = tuple((0, int(part)) if part.isdigit() else (1, part) for part in suffix.split(".")) if suffix else ()
+            scripts.append((tuple(map(int, release.split("."))), suffix is None, parts, path))
     if not scripts:
         raise FileNotFoundError("未找到 Data 插件构建器，请安装插件或指定 --plugin-root。")
-    return max(scripts, key=lambda p: tuple(map(int, p.parents[3].name.split("."))))
+    return max(scripts)[-1]
 
 ARTIFACT_IDS = {2026: "dashboard:paperreading-iclr-2026",
                 2027: 'dashboard:f4d4d306-d1e0-4b7f-a31d-63c7e8c00469'}
