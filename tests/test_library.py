@@ -923,17 +923,17 @@ class LibraryTests(unittest.TestCase):
         statistics = json.loads((Path(__file__).resolve().parents[1] / "library/conference-statistics.json").read_text())["icassp/2026"]
         counts = decision_counts([{"status": "Published"}], statistics)
         self.assertIsNone(counts["totalPaperCount"])
-        self.assertEqual(counts["acceptedPaperCount"], 4750)
+        self.assertIsNone(counts["acceptedPaperCount"])
         self.assertEqual(counts["acceptanceListCount"], 4589)
         text, tooltip = conference_count_display({"paperCount": 1, **counts}, "")
-        self.assertEqual(text, "<span>录取</span> 4,750 · <span>常规投稿</span>约 11,200")
-        self.assertIn("录取 4,750", tooltip)
+        self.assertEqual(text, "<span>录取</span> 约 4,800 · <span>常规投稿</span>约 11,200")
+        self.assertIn("录取 约 4,800", tooltip)
         self.assertIn("常规投稿约 11,200", tooltip)
-        self.assertIn("4,589 个唯一编号", tooltip)
+        self.assertIn("4,589 个编号，含已发表期刊论文的会议展示", tooltip)
         self.assertNotIn("录取率", tooltip)
-        approximate_only = {"paperCount": 1, **decision_counts([], {**statistics, "accepted": None})}
-        self.assertEqual(conference_count_display(approximate_only, "")[0],
-                         "<span>录取</span> 约 4,800 · <span>常规投稿</span>约 11,200")
+        with_exact_admissions = {"paperCount": 1, **decision_counts([], {**statistics, "accepted": 4750})}
+        self.assertEqual(conference_count_display(with_exact_admissions, "")[0],
+                         "<span>录取</span> 4,750 · <span>常规投稿</span>约 11,200")
         for value in [{}, {"accepted": True, "submitted": 11200}, {"accepted": 4800, "submitted": 0}]:
             with self.subTest(value=value), self.assertRaises(ValueError):
                 decision_counts([], {**statistics, "approximate_counts": value})
