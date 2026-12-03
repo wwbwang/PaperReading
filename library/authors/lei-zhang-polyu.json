@@ -1,5 +1,5 @@
 {
-  "retrieved_at": "2026-12-03T08:24:58.038343+00:00",
+  "retrieved_at": "2026-12-03T09:02:17.946833+00:00",
   "sources": [
     {
       "url": "https://research.polyu.edu.hk/en/persons/lei-zhang-2/",
@@ -1806,6 +1806,104 @@
       ],
       "publisher_source_sha256": "1d151ab7974d215a2f44f44eb33bf0c4e2f19acbf5a864a21252c02c29c14f89",
       "identity_evidence": "同名作者的公开 ORCID 成果记录与 AAAI 正式题名一致，作者稿核对合作作者。"
+    },
+    {
+      "title": "DeepSenseMoE: Harnessing Power of Time Series Foundation Models for Few-Shot Human Activity Recognition",
+      "url": "https://ojs.aaai.org/index.php/AAAI/article/download/36990/40952#page=1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://doi.org/10.1609/aaai.v40i1.36990",
+        "https://ojs.aaai.org/index.php/AAAI/article/download/36990/40952#page=1",
+        "https://orcid.org/0009-0008-1528-4081"
+      ],
+      "identity_evidence": "正式论文首页将同名作者列为南京师范大学。该校邮箱对应的 ORCID 记录也收录此论文。",
+      "key": "aaai/2026/1691226d0a9ffe1f80ad716a"
+    },
+    {
+      "title": "DualFete: Revisiting Teacher-Student Interactions from a Feedback Perspective for Semi-supervised Medical Image Segmentation",
+      "url": "https://ojs.aaai.org/index.php/AAAI/article/download/40008/43969#page=1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://doi.org/10.1609/aaai.v40i33.40008",
+        "https://ojs.aaai.org/index.php/AAAI/article/download/40008/43969#page=1",
+        "https://ai.scu.edu.cn/info/1237/1185.htm"
+      ],
+      "identity_evidence": "正式论文的通讯作者单位和联系信息对应四川大学导师档案中的张蕾。",
+      "key": "aaai/2026/7335f8c472f85e9fcf05e144"
+    },
+    {
+      "title": "Geometric Correspondence Constrained Pseudo-Label Alignment for Source-Free Domain Adaptive Fundus Image Segmentation",
+      "url": "https://ojs.aaai.org/index.php/AAAI/article/download/42502/46463#page=1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://doi.org/10.1609/aaai.v40i6.42502",
+        "https://ojs.aaai.org/index.php/AAAI/article/download/42502/46463#page=1",
+        "https://ai.scu.edu.cn/info/1237/1185.htm"
+      ],
+      "identity_evidence": "正式论文中的单位和联系信息对应四川大学导师档案中的张蕾。",
+      "key": "aaai/2026/084d32f1e05b25f54f1af60b"
+    },
+    {
+      "title": "JoDiffusion: Jointly Diffusing Image with Pixel-Level Annotations for Semantic Segmentation Promotion",
+      "url": "https://ojs.aaai.org/index.php/AAAI/article/download/37941/41903#page=1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://doi.org/10.1609/aaai.v40i12.37941",
+        "https://ojs.aaai.org/index.php/AAAI/article/download/37941/41903#page=1",
+        "https://sites.google.com/site/leizhanghyperspectral/home"
+      ],
+      "identity_evidence": "正式论文中的通讯作者与西北工业大学计算机学院张磊的个人主页所列单位及联系信息一致。",
+      "key": "aaai/2026/0b2180a2375cb6c3062706b0"
+    },
+    {
+      "title": "Otter: Mitigating Background Distractions of Wide-Angle Few-Shot Action Recognition with Enhanced RWKV",
+      "url": "https://arxiv.org/html/2511.06741v1#A4",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://doi.org/10.1609/aaai.v40i7.37428",
+        "https://arxiv.org/html/2511.06741v1#A4",
+        "https://www.sciencedirect.com/author/57196128116/lei-zhang"
+      ],
+      "identity_evidence": "正式论文的题名及署名与固定版作者稿一致。作者贡献注明 Lei Zhang 来自南京师范大学。",
+      "key": "aaai/2026/75491c477527a08ee81376df"
+    },
+    {
+      "title": "SegDINO3D: 3D Instance Segmentation Empowered by Both Image-Level and Object-Level 2D Features",
+      "url": "https://ojs.aaai.org/index.php/AAAI/article/download/37817/41779#page=1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://doi.org/10.1609/aaai.v40i11.37817",
+        "https://ojs.aaai.org/index.php/AAAI/article/download/37817/41779#page=1",
+        "https://www.idea.edu.cn/lei-zhang-2",
+        "https://github.com/IDEA-Research/SegDINO3D"
+      ],
+      "identity_evidence": "正式论文将通讯作者列在 IDEA 研究院，项目由同一团队发布。",
+      "key": "aaai/2026/50eefdd8db1d32f656f0d09e"
+    },
+    {
+      "title": "Towards Better Code Understanding in Decoder-Only Models with Contrastive Learning",
+      "url": "https://ojs.aaai.org/index.php/AAAI/article/download/40471/44432#page=1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://doi.org/10.1609/aaai.v40i38.40471",
+        "https://ojs.aaai.org/index.php/AAAI/article/download/40471/44432#page=1",
+        "https://www.idea.edu.cn/lei-zhang-2"
+      ],
+      "identity_evidence": "正式论文首页将同名作者和另一位共同作者列在 IDEA 研究院。",
+      "key": "aaai/2026/aa8b3b8a8e842fbd7bef1761"
+    },
+    {
+      "title": "CoCoCo: Improving Text-Guided Video Inpainting for Better Consistency, Controllability and Compatibility",
+      "url": "https://ojs.aaai.org/index.php/AAAI/article/download/33203/35358#page=1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://doi.org/10.1609/aaai.v39i10.33203",
+        "https://ojs.aaai.org/index.php/AAAI/article/download/33203/35358#page=1",
+        "https://cococozibojia.github.io/",
+        "https://www.idea.edu.cn/lei-zhang-2"
+      ],
+      "identity_evidence": "正式论文与作者项目的署名均将同名作者列在 IDEA 研究院。作者项目链接至其独立的学术档案。",
+      "key": "aaai/2025/872cd56e8fa1ea6fbc749fdf"
     }
   ]
 }

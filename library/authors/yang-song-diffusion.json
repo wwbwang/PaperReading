@@ -1,5 +1,5 @@
 {
-  "retrieved_at": "2026-12-03T08:10:41.548954+00:00",
+  "retrieved_at": "2026-12-03T09:02:17.947227+00:00",
   "sources": [
     {
       "url": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/7e9c2053258b1bdd32ff2654802cd594-Abstract-Conference.html",
@@ -335,6 +335,19 @@
       ],
       "identity_evidence": "IEEE DOI 登记中的正式署名 Yang Song 对应 University of New South Wales，附同名者的公开档案或会议官方署名。",
       "publisher_source_sha256": "822bbe734b6f650bf43eab225e477a9de9c134a30fdf812b60ff514b40170cfd"
+    },
+    {
+      "title": "Relative Advantage Debiasing for Watch-Time Prediction in Short-Video Recommendation",
+      "url": "https://ojs.aaai.org/index.php/AAAI/article/download/38555/42517#page=1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://doi.org/10.1609/aaai.v40i18.38555",
+        "https://ojs.aaai.org/index.php/AAAI/article/download/38555/42517#page=1",
+        "https://ai.ruc.edu.cn/uploads/20241223/6187e0ab7717b2651935eb098d67c58b.pdf#page=1",
+        "https://yang-song.net/"
+      ],
+      "identity_evidence": "正式论文将 Yang Song 列在字节跳动，联系方式与其推荐系统论文的正式署名一致。关注作者的主页列有不同的研究任职经历。",
+      "key": "aaai/2026/bbd8a64346a74ee3f2e40488"
     }
   ]
 }

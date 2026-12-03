@@ -1,5 +1,5 @@
 {
-  "retrieved_at": "2026-12-03T08:10:41.551080+00:00",
+  "retrieved_at": "2026-12-03T09:02:17.959536+00:00",
   "sources": [
     {
       "url": "https://homepage.hit.edu.cn/wangmengzuo?lang=zh",
@@ -598,6 +598,95 @@
       ],
       "identity_evidence": "IEEE DOI 登记中的正式署名 Wangmeng Zuo 对应 Harbin Institute of Technology，与所关注作者的院校档案相符。",
       "publisher_source_sha256": "f9663b989c46f436db6d5444b827e5ad48fdcdd253f8444895ac7a3ed6870ddf"
+    },
+    {
+      "title": "Perceptual Quality Assessment of 3D Gaussian Splatting: A Subjective Dataset and Prediction Metric",
+      "url": "https://ojs.aaai.org/index.php/AAAI/article/download/37928/41890#page=1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://doi.org/10.1609/aaai.v40i12.37928",
+        "https://ojs.aaai.org/index.php/AAAI/article/download/37928/41890#page=1",
+        "https://homepage.hit.edu.cn/wangmengzuo?lang=zh"
+      ],
+      "identity_evidence": "正式论文将 Wangmeng Zuo 列在哈尔滨工业大学计算学部。",
+      "venue": "AAAI 2026 正式论文"
+    },
+    {
+      "title": "RefSTAR: Blind Face Image Restoration with Reference Selection, Transfer, and Reconstruction",
+      "url": "https://ojs.aaai.org/index.php/AAAI/article/download/38194/42156#page=1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://doi.org/10.1609/aaai.v40i14.38194",
+        "https://ojs.aaai.org/index.php/AAAI/article/download/38194/42156#page=1",
+        "https://homepage.hit.edu.cn/wangmengzuo?lang=zh",
+        "https://github.com/yinzhicun/RefSTAR"
+      ],
+      "identity_evidence": "正式论文首页将 Wangmeng Zuo 列为哈尔滨工业大学作者，项目的正式引用与出版署名一致。",
+      "venue": "AAAI 2026 正式论文"
+    },
+    {
+      "title": "DreamPhysics: Learning Physics-Based 3D Dynamics with Video Diffusion Priors",
+      "url": "https://www.cs.cityu.edu.hk/~rynson/papers/aaai25a.pdf#page=1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://doi.org/10.1609/aaai.v39i4.32389",
+        "https://www.cs.cityu.edu.hk/~rynson/papers/aaai25a.pdf#page=1",
+        "https://tyhuang0428.github.io/",
+        "https://homepage.hit.edu.cn/wangmengzuo?lang=zh"
+      ],
+      "identity_evidence": "合作者机构托管的会议版列出与正式题名相同的完整署名，Wangmeng Zuo 代表哈尔滨工业大学。",
+      "venue": "AAAI 2025 正式论文"
+    },
+    {
+      "title": "MV-VTON: Multi-View Virtual Try-On with Diffusion Models",
+      "url": "https://hywang2002.github.io/MV-VTON/",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://doi.org/10.1609/aaai.v39i7.32827",
+        "https://hywang2002.github.io/MV-VTON/",
+        "https://github.com/hywang2002/MV-VTON",
+        "https://homepage.hit.edu.cn/wangmengzuo?lang=zh"
+      ],
+      "identity_evidence": "会议正式署名与项目一致。项目将 Wangmeng Zuo 标为哈尔滨工业大学作者。",
+      "venue": "AAAI 2025 正式论文"
+    },
+    {
+      "title": "Rethinking Transformer-Based Blind-Spot Network for Self-Supervised Image Denoising",
+      "url": "https://arxiv.org/html/2404.07846v2",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://doi.org/10.1609/aaai.v39i5.32506",
+        "https://arxiv.org/html/2404.07846v2",
+        "https://aaai.org/wp-content/uploads/2025/02/AAAI-25-Thursday-Poster-Session-2.27.25.pdf#page=7",
+        "https://homepage.hit.edu.cn/wangmengzuo?lang=zh"
+      ],
+      "identity_evidence": "固定版作者稿的题名和三位作者与会议正式记录一致，Wangmeng Zuo 署名为哈尔滨工业大学。",
+      "venue": "AAAI 2025 正式论文"
+    },
+    {
+      "title": "VideoElevator: Elevating Video Generation Quality with Versatile Text-to-Image Diffusion Models",
+      "url": "https://ojs.aaai.org/index.php/AAAI/article/download/33114/35269#page=1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://doi.org/10.1609/aaai.v39i10.33114",
+        "https://ojs.aaai.org/index.php/AAAI/article/download/33114/35269#page=1",
+        "https://homepage.hit.edu.cn/wangmengzuo?lang=zh"
+      ],
+      "identity_evidence": "正式论文首页将通讯作者 Wangmeng Zuo 列在哈尔滨工业大学，联系方式与机构档案对应。",
+      "venue": "AAAI 2025 正式论文"
+    },
+    {
+      "title": "VQA4CIR: Boosting Composed Image Retrieval with Visual Question Answering",
+      "url": "https://arxiv.org/html/2312.12273v1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://doi.org/10.1609/aaai.v39i3.32301",
+        "https://arxiv.org/html/2312.12273v1",
+        "https://aaai.org/wp-content/uploads/2025/02/AAAI-25-Main-Track-Poster-Schedule-2.21.pdf#page=54",
+        "https://homepage.hit.edu.cn/wangmengzuo?lang=zh"
+      ],
+      "identity_evidence": "会议海报名单与正式 DOI 均公开列出 Wangmeng Zuo。作者稿在同一题名下明确列出其哈尔滨工业大学单位，并比正式名单多列一位共同作者。",
+      "venue": "AAAI 2025 正式论文"
     }
   ]
 }

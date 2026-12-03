@@ -754,6 +754,8 @@ IEEE 出版登记的标题有时用 HTML 标签和换行标记缩写、上标和
 
 按会议公开署名和作者项目核实顾津锦的 PromptSR，以及王鑫涛的 EvoSearch 与 VideoSearch Reasoner。VideoSearch Reasoner 的 ICML 正式出版版题名为 VR-Thinker，两处记录各自展示原有决定和署名。ICML 正式题名更新后，刘笑宏的 PRISM 也已与作者目录相连。作者跟踪共 975 条已核实、428 条待核实。[PromptSR 作者项目](https://github.com/zhengchen1999/PromptSR) · [EvoSearch 作者项目](https://tinnerhrhe.github.io/evosearch/) · [VR-Thinker 正式论文集](https://proceedings.mlr.press/v306/wang26ep.html)
 
+按 AAAI 正式 DOI、题名、署名与作者单位核实左旺孟的 7 篇论文，包括 RefSTAR、DreamPhysics 和 VideoElevator。同时从港理工张磊及宋飏的跟踪结果排除 9 条已确认的同名记录。作者跟踪共 982 条已核实、412 条待核实。 [RefSTAR 正式论文](https://ojs.aaai.org/index.php/AAAI/article/download/38194/42156#page=1) · [DreamPhysics 会议版](https://www.cs.cityu.edu.hk/~rynson/papers/aaai25a.pdf#page=1) · [四川大学作者档案](https://ai.scu.edu.cn/info/1237/1185.htm) · [IDEA 作者档案](https://www.idea.edu.cn/lei-zhang-2)
+
 ```bash
 # 论文库重建会同步更新作者索引；仅刷新首页及本地作者关联：
 python scripts/build_library.py --portal-only
