@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T07:53:33.091771+00:00",
+  "generated_at": "2026-12-03T08:09:17.350516+00:00",
   "venues": 24,
   "datasets": [
     {
@@ -5546,11 +5546,11 @@
       "status": "available",
       "message": "已缓存公开记录；字段覆盖见下方统计。",
       "abstract_supplement": "library/abstracts/tip-2026.jsonl",
-      "sha256": "2f04090ed288089a5842573d025ad9571d81e590019c3d7b8d78838b4f077804",
+      "sha256": "bbcbb312c1a62ec7876660103ac6bd203bd9719661c1b5640561c04815a531cb",
       "paper_count": 870,
       "preprint_abstract_count": 1,
-      "abstract_count": 861,
-      "external_abstract_count": 2,
+      "abstract_count": 869,
+      "external_abstract_count": 0,
       "author_count": 870,
       "keyword_count": 7,
       "scored_count": 0,
@@ -5564,7 +5564,7 @@
       ],
       "keyword_supplement": "library/keywords/tip-2026.jsonl",
       "manifest_path": "library/tip/2026/manifest.json",
-      "manifest_sha256": "cc0fb3532293c9ec3fe1417e74a8648dc868b3c88af260eb9a01218266cda60e",
+      "manifest_sha256": "039137ef21558069127909f3c332d5f3d651d55021053700ada53013ebcba1bb",
       "raw_response_count": 6
     },
     {
@@ -5752,11 +5752,11 @@
       "message": "已缓存公开记录；字段覆盖见下方统计。",
       "abstract_supplement": "library/abstracts/tpami-2026.jsonl",
       "keyword_supplement": "library/keywords/tpami-2026.jsonl",
-      "sha256": "4b053a8e7c2718a59bf9b663ae75633a91f6ffc8e772529dc11b174342a694b1",
+      "sha256": "b2fefad317b027bf90ff68ba3b0f43b090af3c3bc466d76db013819e0d572e52",
       "paper_count": 1363,
-      "preprint_abstract_count": 1,
-      "abstract_count": 1354,
-      "external_abstract_count": 4,
+      "preprint_abstract_count": 0,
+      "abstract_count": 1361,
+      "external_abstract_count": 0,
       "author_count": 1363,
       "keyword_count": 23,
       "scored_count": 0,
@@ -5770,7 +5770,7 @@
         "https://api.openalex.org/works?filter=primary_location.source.issn%3A0162-8828%2Cpublication_year%3A2026&per-page=200&page=5&select=doi%2Cabstract_inverted_index%2Cprimary_location"
       ],
       "manifest_path": "library/tpami/2026/manifest.json",
-      "manifest_sha256": "dfb6b98571b84b95aa337efb2f37a05ec89f17e56f630dc09647e4e2d01fa076",
+      "manifest_sha256": "25da34f41d178b183a01b715078573c2741ea283013f2acd7feb2810442aef97",
       "raw_response_count": 7
     },
     {
