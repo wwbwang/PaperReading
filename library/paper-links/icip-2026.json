@@ -801,8 +801,8 @@
       "evidence_url": "https://www.ieeecfm.org/#:~:text=Towards%20Local%20Rate%20Control%20in%20Neural%20Video%20Compression",
       "verified_at": "2026-12-01"
     },
-    "arxiv_url": "https://arxiv.org/abs/2601.14240v1",
-    "arxiv_title": "LRC-DHVC: Towards Local Rate Control in Neural Video Compression",
+    "arxiv_url": "https://arxiv.org/abs/2601.14240v2",
+    "arxiv_title": "Towards Local Rate Control in Neural Video Compression",
     "arxiv_author_roster_hash": "520e944a099c63da60c1fd86d8540a0f280d8d6caa40b18e74d5875512d5f8da"
   },
   "icip-2026-cfm-gic-dlc": {
