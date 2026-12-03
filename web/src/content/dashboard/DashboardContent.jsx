@@ -18,6 +18,14 @@ const number = value => value.toLocaleString("zh-CN");
 const score = value => value === null ? "—" : value.toFixed(2);
 const FUZZY_SCOPES = { all: "全部（标题 + Keywords + 摘要）", both: "标题 + Keywords", keywords: "只查 Keywords", title: "只查标题", abstract: "只查摘要" };
 const TOPIC_MODES = { all: "主题同时包含（与）", any: "主题包含任一项（或）" };
+const REVIEW_POLICY_LABELS = {
+  open_discussion: "公开评审",
+  accepted_and_opt_in: "录取公开 · 拒稿可选公开",
+  not_released: "官方不公开",
+  confidential_process: "评审流程保密",
+  author_disclosure: "允许作者匿名分享",
+  release_unconfirmed: "公开范围待核实",
+};
 
 function PaperDetails({ paper, metadata }) {
   const [detail, setDetail] = useState(null);
@@ -365,16 +373,24 @@ export function DashboardContent() {
         {coverage.latest_text_cache_date && ` · 最新正文缓存 ${coverage.latest_text_cache_date}`}（UTC）</p>}
       {coverage?.tracks?.length > 1 && <div className="iclr-review-tracks">
         <table id="review-coverage-tracks" aria-label="各赛道公开审稿正文覆盖" data-reviewed-rows>
-          <thead><tr><th scope="col">赛道</th><th scope="col">已收录 / 本地论文</th>
+          <thead><tr><th scope="col">赛道</th><th scope="col" className="iclr-review-policy">公开政策</th>
+            <th scope="col">已收录 / 本地论文</th>
             {showCheckedEmpty && <th scope="col">查询时未见公开正文</th>}
-            <th scope="col">待核验</th><th scope="col">审稿条数</th></tr></thead>
-          <tbody>{coverage.tracks.map(track => <tr key={track.label}>
-            <th scope="row">{track.label === "Main Conference Track" ? "主赛道" : track.label}</th>
-            <td>{number(track.with_text)} / {number(track.papers)}</td>
-            {showCheckedEmpty && <td>{number(track.checked_empty)}</td>}
-            <td>{number(track.without_verified_result)}</td>
-            <td>{number(track.review_notes)}</td>
-          </tr>)}</tbody>
+            <th scope="col">尚无核验结果</th><th scope="col">审稿条数</th></tr></thead>
+          <tbody>{coverage.tracks.map(track => {
+            const policy = metadata.reviewPolicy?.tracks?.[track.label] ?? metadata.reviewPolicy;
+            const policyLabel = REVIEW_POLICY_LABELS[policy?.code] ?? policy?.label ?? "—";
+            return <tr key={track.label}>
+              <th scope="row">{track.label === "Main Conference Track" ? "主赛道" : track.label}</th>
+              <td className="iclr-review-policy">{policy?.url
+                ? <a href={policy.url} title={policy.label} target="_blank" rel="noopener noreferrer">{policyLabel} ↗</a>
+                : policyLabel}</td>
+              <td>{number(track.with_text)} / {number(track.papers)}</td>
+              {showCheckedEmpty && <td>{number(track.checked_empty)}</td>}
+              <td>{number(track.without_verified_result)}</td>
+              <td>{number(track.review_notes)}</td>
+            </tr>;
+          })}</tbody>
         </table>
       </div>}
       {audit?.note && <p>{audit.note} {audit.source && <a href={audit.source} target="_blank" rel="noopener noreferrer">官方日程 ↗</a>}</p>}

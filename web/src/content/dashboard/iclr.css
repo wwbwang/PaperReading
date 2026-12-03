@@ -201,7 +201,7 @@
 .iclr-review-tracks {overflow-x:auto;margin:8px 0}
 .iclr-review-tracks table {border-collapse:collapse;font-variant-numeric:tabular-nums}
 .iclr-review-tracks th,.iclr-review-tracks td {padding:4px 16px 4px 0;text-align:right;white-space:nowrap}
-.iclr-review-tracks th:first-child {text-align:left}
+.iclr-review-tracks th:first-child,.iclr-review-tracks .iclr-review-policy {text-align:left}
 .iclr-review-tracks tbody th {font-weight:400}
 .iclr-filters {padding:14px;background:var(--surface);border:1px solid var(--border);border-radius:12px;margin-bottom:8px}
 .iclr-metrics-single {grid-template-columns:minmax(0,1fr)}
