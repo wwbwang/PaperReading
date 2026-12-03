@@ -9,6 +9,7 @@ import sys
 import unicodedata
 from pathlib import Path
 from urllib.parse import urlsplit
+from urllib.request import build_opener
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from scripts.sync_library import Cache, DATA, base, clean, write_json, write_papers
@@ -456,4 +457,6 @@ if __name__ == "__main__":
     parser.add_argument("--year", type=int, choices=(2025, 2026), required=True)
     parser.add_argument("--refresh", action="store_true")
     args = parser.parse_args()
-    supplement(args.year, Cache(DATA / "neurips" / str(args.year) / "raw", refresh=args.refresh, keep_versions=True))
+    cache = Cache(DATA / "neurips" / str(args.year) / "raw", refresh=args.refresh, keep_versions=True,
+                  opener=build_opener())
+    supplement(args.year, cache)
