@@ -604,8 +604,8 @@ def merge_cvf_findings(cache, venue, year, papers, previous, *, cached_only=Fals
     return changed, len(findings)
 
 
-def retain_cvf_program_ids(rows, supplement):
-    """Keep reading and presentation IDs when a program paper gains a CVF record."""
+def retain_program_ids(rows, supplement, *, program_source=None):
+    """Keep reading and presentation IDs when a scheduled paper gains a publication record."""
     def titles(paper):
         return tuple(filter(None, (paper["title"], paper.get("previous_title"))))
 
@@ -615,6 +615,8 @@ def retain_cvf_program_ids(rows, supplement):
     scheduled = defaultdict(list)
     for line in supplement.read_text().splitlines():
         paper = json.loads(line)
+        if program_source and (paper.get("source") != program_source or paper.get("doi")):
+            continue
         authors = roster_signature(paper["authors"])
         if authors:
             for key in {match_key(title) for title in titles(paper)}:
@@ -1710,7 +1712,10 @@ def sync_one(venue, year, tree, refresh=False, refresh_sources=False):
         return
     program_only = not rows
     if (venue, year) == ("wacv", 2027) and meta.get("source_label") == "CVF 官方公开论文集" and supplement.is_file():
-        retain_cvf_program_ids(rows, supplement)
+        retain_program_ids(rows, supplement)
+    if (venue, year) == ("acmmm", 2026) and supplement.is_file():
+        main_proceedings = [paper for paper in rows if re.fullmatch(r"10\.1145/3767308\.\d+", paper.get("doi") or "")]
+        retain_program_ids(main_proceedings, supplement, program_source="ACM MM 2026 官方 Technical Programme")
     if not (venue == "accv" and meta["official_coverage_verified"]) and merge_program_papers(venue, year, rows):
         meta.update(program_metadata(venue, year), status="available")
         if program_only:

@@ -583,10 +583,37 @@ class LibraryTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as folder:
             path = Path(folder) / "program.jsonl"
             path.write_text(json.dumps(previous) + "\n")
-            sync.retain_cvf_program_ids(papers, path)
+            sync.retain_program_ids(papers, path)
             self.assertEqual([p["id"] for p in papers], ["one", "two", "three"])
-            sync.retain_cvf_program_ids(papers[1:], path)
+            sync.retain_program_ids(papers[1:], path)
             self.assertEqual([p["id"] for p in papers], ["one", "stable", "three"])
+
+    def test_acm_proceedings_refresh_keeps_the_scheduled_paper_and_author_manuscript(self):
+        venue, year = "acmmm", 2026
+        program_url = "https://2026.acmmm.org/site/technical-programme.html#entry-session-80"
+        scheduled = dict(base(venue, year, "acmmm-2026-mfp42", "Scheduled paper", program_url),
+                         source="ACM MM 2026 官方 Technical Programme", authors=["Example Author"],
+                         program_url=program_url, status="Accepted")
+        doi = "10.1145/3767308.3836000"
+        published = crossref_paper({"DOI": doi, "title": [scheduled["title"]],
+                                    "author": [{"given": "Example", "family": "Author"}]}, venue, year)
+        arxiv_url = "https://arxiv.org/abs/2601.00001v1"
+        links = {scheduled["id"]: {"arxiv_url": arxiv_url, "arxiv_title": scheduled["title"],
+                                   "arxiv_author_roster_hash": sync.roster_signature(scheduled["authors"])}}
+        with tempfile.TemporaryDirectory() as folder, patch.object(sync, "DATA", Path(folder)), \
+                patch.object(sync, "mirror", return_value=[]), \
+                patch.object(sync, "conference_crossref", return_value=([published], {})), \
+                patch.object(sync, "verified_links", return_value=links):
+            program = Path(folder) / "presentations/acmmm-2026-papers.jsonl"
+            program.parent.mkdir()
+            program.write_text(json.dumps(scheduled) + "\n")
+            sync_one(venue, year, {}, refresh=True)
+            paper = json.loads((Path(folder) / "acmmm/2026/papers.jsonl").read_text())
+            self.assertEqual(paper["id"], scheduled["id"])
+            self.assertEqual((paper["doi"], paper["status"], paper["arxiv_url"]), (doi, "Published", arxiv_url))
+            self.assertEqual(paper["paper_url"], "https://doi.org/" + doi)
+            self.assertEqual(paper["previous_paper_url"], program_url)
+            self.assertEqual(paper["program_url"], program_url)
 
     def test_publication_merge_keeps_verified_preprint_title_searchable(self):
         paper = dict(base("cvpr", 2025, "stable", "Program title", "https://example.com/paper"),
