@@ -1,5 +1,5 @@
 {
-  "retrieved_at": "2026-12-03T10:55:00.178287+00:00",
+  "retrieved_at": "2026-12-03T12:42:49.101596+00:00",
   "sources": [
     {
       "url": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/7e9c2053258b1bdd32ff2654802cd594-Abstract-Conference.html",
@@ -499,6 +499,74 @@
       "identity_evidence": "PMLR 正式论文将 Yang Song 署名作业帮，与 Yuzhong Hong、Junwei Bao 和 Hongfei Jiang 的同团队 AAAI 正式论文一致。",
       "publisher_source_sha256": "810b972b854db53f34d4c436ae4e65cab46acf0d66977fc0b320c90c5c72bde3",
       "key": "icml/2025/t5QNCIltAn"
+    },
+    {
+      "title": "Visual Prompt-Agnostic Evolution",
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/9a645c38d4ec6f94633a35aeb2079596-Paper-Conference.pdf#page=1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=3vmDyYC9Tn",
+        "https://proceedings.iclr.cc/paper_files/paper/2026/file/9a645c38d4ec6f94633a35aeb2079596-Paper-Conference.pdf#page=1",
+        "https://www.unsw.edu.au/staff/yang-song",
+        "https://cgi.cse.unsw.edu.au/~ysong/",
+        "https://yang-song.net/"
+      ],
+      "identity_evidence": "正式论文首页的署名与单位编号将该作者关联至新南威尔士大学。",
+      "publisher_source_sha256": "2c924ec8e3b5abc87de91a6e893c4dfdaa6464a7f23788e7989ebffa27aac812",
+      "key": "iclr/2026/3vmDyYC9Tn"
+    },
+    {
+      "title": "Can a Large Language Model be a Gaslighter?",
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2025/file/0769598fdeb4f23ee86fec1bc0777f44-Paper-Conference.pdf#page=1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://iclr.cc/virtual/2025/poster/32085",
+        "https://proceedings.iclr.cc/paper_files/paper/2025/file/0769598fdeb4f23ee86fec1bc0777f44-Paper-Conference.pdf#page=1",
+        "https://iclr.cc/media/iclr-2025/Slides/32085.pdf#page=1",
+        "https://yang-song.net/"
+      ],
+      "identity_evidence": "正式论文首页的署名与单位编号将该作者关联至新加坡国立大学。",
+      "publisher_source_sha256": "25f9d6a9686d03b8b3ec7b99f28f9f482035d73a73fadaedf0fdbb0d81eefb76",
+      "key": "iclr/2025/RQPSPGpBOP"
+    },
+    {
+      "title": "Mix-CPT: A Domain Adaptation Framework via Decoupling Knowledge Learning and Format Alignment",
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2025/file/cc721384c26c0bdff3ec31a7de31d8d5-Paper-Conference.pdf#page=1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://iclr.cc/virtual/2025/poster/28784",
+        "https://proceedings.iclr.cc/paper_files/paper/2025/file/cc721384c26c0bdff3ec31a7de31d8d5-Paper-Conference.pdf#page=1",
+        "https://yang-song.net/"
+      ],
+      "identity_evidence": "正式论文首页的署名与单位编号将该作者关联至BOSS 直聘南北阁实验室。",
+      "publisher_source_sha256": "3ca557806282f9389f234242d4c7913834d08247ed1000f08f1847dc999c1e0e",
+      "key": "iclr/2025/h1XoHOd19I"
+    },
+    {
+      "title": "RecFlow: An Industrial Full Flow Recommendation Dataset",
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2025/file/647904f8340763f26e62010872751f76-Paper-Conference.pdf#page=1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://iclr.cc/virtual/2025/poster/27909",
+        "https://proceedings.iclr.cc/paper_files/paper/2025/file/647904f8340763f26e62010872751f76-Paper-Conference.pdf#page=1",
+        "https://yang-song.net/"
+      ],
+      "identity_evidence": "正式论文首页的署名与单位编号将该作者关联至快手科技。",
+      "publisher_source_sha256": "3743f139a7d34fa44c4d41d92273fc7258087796c6b03cfd306346532e12fc60",
+      "key": "iclr/2025/vVHc8bGRns"
+    },
+    {
+      "title": "ReDeEP: Detecting Hallucination in Retrieval-Augmented Generation via Mechanistic Interpretability",
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2025/file/7daf60e805e596c3bd1e843e72ea5560-Paper-Conference.pdf#page=1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://iclr.cc/virtual/2025/poster/27644",
+        "https://proceedings.iclr.cc/paper_files/paper/2025/file/7daf60e805e596c3bd1e843e72ea5560-Paper-Conference.pdf#page=1",
+        "https://yang-song.net/"
+      ],
+      "identity_evidence": "正式论文首页的署名与单位编号将该作者关联至快手科技。",
+      "publisher_source_sha256": "cb18f3d21d8bff994b8e26b9f85392f26653ab8c48d33629807d6682650e4479",
+      "key": "iclr/2025/ztzZDzgfrh"
     }
   ]
 }

@@ -392,6 +392,8 @@ ICLR 2025 的 3,703 篇正式论文均关联官方海报页面，其中 3,678 �
 
 12 月 3 日按正式论文集补入 ICLR 2025 和 2026 的 3,607 与 5,230 条 PDF 关联。优先核对题名和完整作者名单。若有中间名或拼法变化，只关联在该届两份目录中题名均唯一且多数署名一致的论文。每条保存目录 SHA-256、匹配规则和正式论文页。论文详情的 PDF 直达正式论文集，历史评分和审稿意见仍按 OpenReview 论坛 ID 读取。可运行 `python -m scripts.sync_iclr_proceedings_links --refresh` 复查，随后同步 ICLR 2025 本地快照并构建对应年份。 [ICLR 2025 正式论文集](https://proceedings.iclr.cc/paper_files/paper/2025) · [ICLR 2026 正式论文集](https://proceedings.iclr.cc/paper_files/paper/2026)
 
+同日复核两届余下 198 个入口。196 条按两边唯一题名、正式页面登记的 PDF 和规范化摘要核对，摘要文本相似度至少为 95%。另两条分别按正式 PDF 首页，以及正式题名、署名和作者项目中的 OpenReview 论坛链接核对。两届 3,703 与 5,351 篇录取论文均已关联独立的正式 PDF。可用 `python -m scripts.sync_iclr_proceedings_links --verify-unmatched` 核对剩余唯一题名。 [2025 正式论文首页](https://proceedings.iclr.cc/paper_files/paper/2025/file/4f7b1f51ef415f09e171f632172284ff-Paper-Conference.pdf#page=1) · [2026 作者项目与会议引用](https://github.com/Peter-Blohm/logic_diffusion#citation)
+
 ICLR 2025／2026 和 ICML 2025／2026 分别为 2,702／3,530 和 2,105／3,353 篇论文关联了公开的官方幻灯片或海报。论文详情和单篇阅读页各显示一个资料入口，有幻灯片时优先显示。按正式论坛 ID 和题名或已核实的题名变体关联。口头报告使用临时编号时，按同赛道关联的海报确认正式论坛 ID。ICML 受邀期刊展示按官方日程或出版链接与题名核对。逐篇证据保存在 `library/paper-links/`。运行 `python scripts/sync_ml_resources.py --refresh` 后重新构建相应届次即可更新。 [ICLR 2025 官方资料](https://iclr.cc/Downloads/2025) · [ICLR 2026 官方资料](https://iclr.cc/Downloads/2026) · [ICML 2025 官方资料](https://icml.cc/Downloads/2025) · [ICML 2026 官方资料](https://icml.cc/Downloads/2026)
 
 `scripts/paper_venues.py` 维护 24 个来源：ICLR、CVPR、ICCV、ECCV、NeurIPS、ICML、AAAI、IJCAI、WACV、BMVC、ACCV、ACM MM、ICIP、ICASSP、SIGGRAPH；TPAMI、IJCV、TIP、TCSVT、TMM、TCI、Pattern Recognition；NTIRE、AIM。首页提供每个来源的三个年份入口，区分已采集记录、单双年不举办和公开数据暂未取得。
@@ -789,6 +791,8 @@ NeurIPS 2026 的 RipBench 已按正式日程、固定版作者稿与维尔茨堡
 同日又从 ICML 正式论文、作者团队材料与不同届次的公开署名中核实 8 条关联，排除 25 条同名候选，合计 1,015 条已核实、329 条待核实。QuantDemoire 和 VideoEval 的各届记录沿用各自的署名和决定。InfVSR 与 LUVE 的详情已加入按正式题名和全体署名核对的固定 arXiv 版本。 [InfVSR 正式论文](https://proceedings.mlr.press/v306/zhang26dm.html) · [LUVE 正式论文](https://proceedings.mlr.press/v306/zhao26d.html) · [QuantDemoire 作者稿](https://arxiv.org/abs/2510.04066v3) · [VideoEval 团队项目](https://github.com/MCG-NJU/VideoEval)
 
 12 月 3 日按正式论文首页、公开署名和机构档案，核实张宇伦、左旺孟、刘笑宏、Tian Ye 和林达华的 27 条论文关联，排除 4 条同名候选。作者跟踪共 1,042 条已核实、298 条待核实。张宇伦的 19 条包括 3 项 NTIRE 组委会报告；VividFace 保留 ICLR 撤回状态。MinerU2.5-Pro 采用 NeurIPS 日程题名，林达华的上海人工智能实验室署名通过固定作者稿及 ORCID 记录核实。 [Grounding-IQA 作者项目](https://zheng-chen.cn/Grounding-IQA/) · [LoViC 正式论文](https://openaccess.thecvf.com/content/CVPR2026F/papers/Jiang_LoViC_Efficient_Long_Video_Generation_with_Context_Compression_CVPRF_2026_paper.pdf#page=1) · [Tian Ye 正式署名](https://openaccess.thecvf.com/content/ICCV2025/papers/Xu_Bringing_RNNs_Back_to_Efficient_Open-Ended_Video_Understanding_ICCV_2025_paper.pdf#page=1) · [林达华 ORCID](https://orcid.org/0000-0002-8865-7896)
+
+同日又核实南京大学张凯的 6 条关联，并从张凯、香港理工大学张磊、港科广 Tian Ye 和宋飏的跟踪档案移除 31 条同名候选。逐篇保留正式署名、单位和核验来源。MFSR 沿用会议的撤稿状态。 [南京大学张凯档案](https://njusz.nju.edu.cn/4e/74/c53016a675444/page.htm) · [ICLR 正式论文首页](https://proceedings.iclr.cc/paper_files/paper/2026/file/93c359aee19c98479ec144ae221ac368-Paper-Conference.pdf#page=1) · [卡内基梅隆大学同名作者学位论文](https://ml.cmu.edu/research/phd-dissertation-pdfs/tye2_phd_ml_2025.pdf#page=1)
 
 ```bash
 # 论文库重建会同步更新作者索引；仅刷新首页及本地作者关联：

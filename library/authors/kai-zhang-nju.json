@@ -1,5 +1,5 @@
 {
-  "retrieved_at": "2026-12-03T10:55:00.174841+00:00",
+  "retrieved_at": "2026-12-03T12:42:49.120796+00:00",
   "sources": [
     {
       "url": "https://njusz.nju.edu.cn/4e/74/c53016a675444/page.htm",
@@ -261,6 +261,78 @@
       ],
       "identity_evidence": "ICML 正式论文与固定版作者稿的题名和全体署名一致。作者稿将 Kai Zhang 与 Jian Yang、Ying Tai 同列为南京大学。",
       "venue": "ICML 2026"
+    },
+    {
+      "title": "One-Step Flow for Image Super-Resolution with Tunable Fidelity-Realism Trade-offs",
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/93c359aee19c98479ec144ae221ac368-Paper-Conference.pdf#page=1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=5iaeagjfjK",
+        "https://proceedings.iclr.cc/paper_files/paper/2026/file/93c359aee19c98479ec144ae221ac368-Paper-Conference.pdf#page=1",
+        "https://wrqcodedoge.github.io/",
+        "https://njusz.nju.edu.cn/4e/74/c53016a675444/page.htm"
+      ],
+      "identity_evidence": "正式论文首页的署名与单位编号将该作者关联至南京大学。",
+      "publisher_source_sha256": "8c3f81855229840408c1b187b296729e320ef94fc8a3fbecaab1679ddab35b7a"
+    },
+    {
+      "title": "Post-Training Quantization for Video Matting",
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/65e876f6a98c6799d0b3145966dd73e2-Paper-Conference.pdf#page=1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=XAXT7A8EWh",
+        "https://proceedings.iclr.cc/paper_files/paper/2026/file/65e876f6a98c6799d0b3145966dd73e2-Paper-Conference.pdf#page=1",
+        "https://htqin.github.io/",
+        "https://njusz.nju.edu.cn/4e/74/c53016a675444/page.htm"
+      ],
+      "identity_evidence": "正式论文首页的署名与单位编号将该作者关联至南京大学。",
+      "publisher_source_sha256": "b3810d33d5fc542f5d41d8292bb9df76af8bcd2488cdeffd4d98444472b5b0be"
+    },
+    {
+      "title": "A Unified Solution to Video Fusion: From Multi-Frame Learning to Benchmarking",
+      "url": "https://papers.nips.cc/paper_files/paper/2025/file/baaa7b5b5bbaadca5023e1ab909b8af5-Paper-Conference.pdf#page=1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=nlQRra0OLH",
+        "https://papers.nips.cc/paper_files/paper/2025/file/baaa7b5b5bbaadca5023e1ab909b8af5-Paper-Conference.pdf#page=1",
+        "https://github.com/Zhaozixiang1228/VF-Bench",
+        "https://njusz.nju.edu.cn/4e/74/c53016a675444/page.htm"
+      ],
+      "identity_evidence": "NeurIPS 正式论文首页的第四个单位为南京大学，作者项目页以相同题名及署名核对同一篇论文。"
+    },
+    {
+      "title": "Noise-Started One-Step Image Super-Resolution via LR-Conditioned SplitMeanFlow and GAN Refinement",
+      "url": "https://arxiv.org/html/2605.09328v1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://neurips.cc/virtual/2026/poster/150670",
+        "https://arxiv.org/html/2605.09328v1",
+        "https://github.com/wzhu121/SMFSR",
+        "https://njusz.nju.edu.cn/4e/74/c53016a675444/page.htm"
+      ],
+      "identity_evidence": "NeurIPS 正式日程的题名及六位作者与作者项目和固定版本对应，作者稿将 Kai Zhang 列为南京大学。"
+    },
+    {
+      "title": "Not All Noise Is Harmful: Towards Perception-Aware and Controllable Joint RAW Image Denoising and Demosaicing",
+      "url": "https://arxiv.org/html/2612.01004v1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=65RYxUOsF9",
+        "https://arxiv.org/html/2612.01004v1",
+        "https://njusz.nju.edu.cn/4e/74/c53016a675444/page.htm"
+      ],
+      "identity_evidence": "题名和全体署名与会议公开记录一致，作者稿将 Kai Zhang 列为南京大学。"
+    },
+    {
+      "title": "MFSR: MeanFlow Distillation for One Step Real-World Image Super Resolution",
+      "url": "https://wrqcodedoge.github.io/mfsr.github.io/",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=qDg8KNq0Fm",
+        "https://wrqcodedoge.github.io/mfsr.github.io/",
+        "https://njusz.nju.edu.cn/4e/74/c53016a675444/page.htm"
+      ],
+      "identity_evidence": "会议公开撤稿记录的题名与六位作者均与作者项目一致，项目将 Kai Zhang 列为南京大学。论文保留撤稿状态。"
     }
   ],
   "excluded_records": [
@@ -1234,6 +1306,170 @@
       ],
       "identity_evidence": "ICLR 旧投稿与 ICCV 正式论文匹配完整题名和署名，个别拼写及顺序有调整。Adobe Research 的论文目录与正式论文均列出该机构的同名者。",
       "key": "iclr/2025/meOELl7HRf"
+    },
+    {
+      "title": "Aligning Visual Foundation Encoders to Tokenizers for Diffusion Models",
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/c7138635035501eb71b0adf6ddc319d6-Paper-Conference.pdf#page=1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=ajnBafpqmE",
+        "https://proceedings.iclr.cc/paper_files/paper/2026/file/c7138635035501eb71b0adf6ddc319d6-Paper-Conference.pdf#page=1",
+        "https://aligntok.github.io/",
+        "https://kai-46.github.io/website/",
+        "https://njusz.nju.edu.cn/4e/74/c53016a675444/page.htm"
+      ],
+      "identity_evidence": "正式论文首页的署名与单位编号将该作者关联至Adobe Research。",
+      "publisher_source_sha256": "9bad36e3e86468056b4d69a5ae2c7a2c1ae68df0e70b3ce3f2ca59b3d61f71e8",
+      "key": "iclr/2026/ajnBafpqmE"
+    },
+    {
+      "title": "Test-Time Training Done Right",
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/ffbfff81fb78e4bb558273b91e12e318-Paper-Conference.pdf#page=1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=Tb9qAxT3xv",
+        "https://proceedings.iclr.cc/paper_files/paper/2026/file/ffbfff81fb78e4bb558273b91e12e318-Paper-Conference.pdf#page=1",
+        "https://kai-46.github.io/website/",
+        "https://njusz.nju.edu.cn/4e/74/c53016a675444/page.htm"
+      ],
+      "identity_evidence": "正式论文首页的署名与单位编号将该作者关联至Adobe Research。",
+      "publisher_source_sha256": "ea4cc703d8fcb645fc1f7127d275f258b6243dad1153bfa6d5aee2b8bf4e7646",
+      "key": "iclr/2026/Tb9qAxT3xv"
+    },
+    {
+      "title": "LVSM: A Large View Synthesis Model with Minimal 3D Inductive Bias",
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2025/file/9676c5283df26cabca412ca66b164a7d-Paper-Conference.pdf#page=1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://iclr.cc/virtual/2025/poster/29689",
+        "https://proceedings.iclr.cc/paper_files/paper/2025/file/9676c5283df26cabca412ca66b164a7d-Paper-Conference.pdf#page=1",
+        "https://kai-46.github.io/website/",
+        "https://njusz.nju.edu.cn/4e/74/c53016a675444/page.htm"
+      ],
+      "identity_evidence": "正式论文首页的署名与单位编号将该作者关联至Adobe Research。",
+      "publisher_source_sha256": "25b61636713e2056c661921ab81bd57b2c3552a749cacbb9bea3a533b0d82eed",
+      "key": "iclr/2025/QQBPWtvtcn"
+    },
+    {
+      "title": "RelitLRM: Generative Relightable Radiance for Large Reconstruction Models",
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2025/file/1e35343fa4578530a36e4b7242658809-Paper-Conference.pdf#page=1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://iclr.cc/virtual/2025/poster/31081",
+        "https://proceedings.iclr.cc/paper_files/paper/2025/file/1e35343fa4578530a36e4b7242658809-Paper-Conference.pdf#page=1",
+        "https://kai-46.github.io/website/",
+        "https://njusz.nju.edu.cn/4e/74/c53016a675444/page.htm"
+      ],
+      "identity_evidence": "正式论文首页的署名与单位编号将该作者关联至Adobe Research。",
+      "publisher_source_sha256": "0a6a1ffbc12de5de556a79ae3e99474b3dc59ec348ae26b52c1eff1c1e79206e",
+      "key": "iclr/2025/3Oli4u6q3p"
+    },
+    {
+      "title": "AssoMem: Scalable Memory QA with Multi-Signal Associative Retrieval",
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/a921f335253add9996d5175ad30896ec-Paper-Conference.pdf#page=1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=ZCjWUBwCwE",
+        "https://proceedings.iclr.cc/paper_files/paper/2026/file/a921f335253add9996d5175ad30896ec-Paper-Conference.pdf#page=1",
+        "https://njusz.nju.edu.cn/4e/74/c53016a675444/page.htm"
+      ],
+      "identity_evidence": "正式论文首页的署名与单位编号将该作者关联至伍斯特理工学院与 Meta Reality Labs。",
+      "publisher_source_sha256": "fec2ffd0f26ef3e2744bfb79d51df995b47cf8bad1957776288f60fa46db2fd4",
+      "key": "iclr/2026/ZCjWUBwCwE"
+    },
+    {
+      "title": "EIP: Weighted Ranking of LLMs by Quantifying Question Difficulty",
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/c743a5f928c4640798b3b0c27b2bc157-Paper-Conference.pdf#page=1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=jnX5GJIoYt",
+        "https://proceedings.iclr.cc/paper_files/paper/2026/file/c743a5f928c4640798b3b0c27b2bc157-Paper-Conference.pdf#page=1",
+        "https://profiles.stanford.edu/388384?tab=bio",
+        "https://cap.stanford.edu/profiles/frdActionServlet?choiceId=printerprofile&profileId=388384&profileversion=full#page=2",
+        "https://njusz.nju.edu.cn/4e/74/c53016a675444/page.htm"
+      ],
+      "identity_evidence": "正式论文首页的署名与单位编号将该作者关联至里海大学。",
+      "publisher_source_sha256": "dff76b51efca0781ee538a60d1131ca6d115e8dfcf6a2422d5e9a0203238f368",
+      "key": "iclr/2026/jnX5GJIoYt"
+    },
+    {
+      "title": "Learning Dynamics Feature Representation via Policy Attention for Dynamic Path Planning in Urban Road Networks",
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/4c0e860ebd4bbdb19747a29321411604-Paper-Conference.pdf#page=1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=1E4Bltg6Xb",
+        "https://proceedings.iclr.cc/paper_files/paper/2026/file/4c0e860ebd4bbdb19747a29321411604-Paper-Conference.pdf#page=1",
+        "https://njusz.nju.edu.cn/4e/74/c53016a675444/page.htm"
+      ],
+      "identity_evidence": "正式论文首页的署名与单位编号将该作者关联至南京航空航天大学。",
+      "publisher_source_sha256": "20a62e4c1cab8d4715259948ffd4587e1729418cf2c7a61d096efc6c0f330e65",
+      "key": "iclr/2026/1E4Bltg6Xb"
+    },
+    {
+      "title": "LightCtrl: Training-free Controllable Video Relighting",
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/965c12cca3be6c46a980fe8fd87a559c-Paper-Conference.pdf#page=1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=5ft8vd9rwc",
+        "https://proceedings.iclr.cc/paper_files/paper/2026/file/965c12cca3be6c46a980fe8fd87a559c-Paper-Conference.pdf#page=1",
+        "https://njusz.nju.edu.cn/4e/74/c53016a675444/page.htm"
+      ],
+      "identity_evidence": "正式论文首页的署名与单位编号将该作者关联至清华大学。",
+      "publisher_source_sha256": "3ce88d9c091352b97f5cdc65b7cdb756899d88dc4aa63f191d68550132364fd9",
+      "key": "iclr/2026/5ft8vd9rwc"
+    },
+    {
+      "title": "Pruning Long Chain-of-Thought of Large Reasoning Models via Small-Scale Preference Optimization",
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/bdabb5d4262bcfb6a1d529d690a6c82b-Paper-Conference.pdf#page=1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=8xSU8Oscvg",
+        "https://proceedings.iclr.cc/paper_files/paper/2026/file/bdabb5d4262bcfb6a1d529d690a6c82b-Paper-Conference.pdf#page=1",
+        "https://njusz.nju.edu.cn/4e/74/c53016a675444/page.htm"
+      ],
+      "identity_evidence": "正式论文首页的署名与单位编号将该作者关联至中国科学技术大学。",
+      "publisher_source_sha256": "2602bcf903c95d835f1233bda77a632804a83bb12e0372b7e846a0dd3b93bd3e",
+      "key": "iclr/2026/8xSU8Oscvg"
+    },
+    {
+      "title": "Unified Parameter-Efficient Unlearning for LLMs",
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2025/file/8d537430e55a283a97e9b6e682e994a3-Paper-Conference.pdf#page=1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://iclr.cc/virtual/2025/poster/27670",
+        "https://proceedings.iclr.cc/paper_files/paper/2025/file/8d537430e55a283a97e9b6e682e994a3-Paper-Conference.pdf#page=1",
+        "https://xiangwang1223.github.io/",
+        "https://njusz.nju.edu.cn/4e/74/c53016a675444/page.htm"
+      ],
+      "identity_evidence": "正式论文首页的署名与单位编号将该作者关联至中国科学技术大学。",
+      "publisher_source_sha256": "26333a1ac9d31e8a8279b3bdb43ef3a626cfd07d6e190ce81fbd6eb0c75560cd",
+      "key": "iclr/2025/zONMuIVCAT"
+    },
+    {
+      "title": "Unveiling the Magic of Code Reasoning through Hypothesis Decomposition and Amendment",
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2025/file/eeffa70bcbbd43f6bd067edebc6595e8-Paper-Conference.pdf#page=1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://iclr.cc/virtual/2025/poster/28593",
+        "https://proceedings.iclr.cc/paper_files/paper/2025/file/eeffa70bcbbd43f6bd067edebc6595e8-Paper-Conference.pdf#page=1",
+        "https://njusz.nju.edu.cn/4e/74/c53016a675444/page.htm"
+      ],
+      "identity_evidence": "正式论文首页的署名与单位编号将该作者关联至中国科学技术大学。",
+      "publisher_source_sha256": "907869ae6cb11bc6848402ee84ec0ee586f50efa1b683a24978ef3f912257682",
+      "key": "iclr/2025/kN25ggeq1J"
+    },
+    {
+      "title": "Toward Generalizable Deblurring: Leveraging Massive Blur Priors with Linear Attention for Real-World Scenarios",
+      "url": "https://arxiv.org/html/2601.06525v1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=OFk9jdUgdc",
+        "https://arxiv.org/html/2601.06525v1",
+        "https://lyh-18.github.io/",
+        "https://njusz.nju.edu.cn/4e/74/c53016a675444/page.htm"
+      ],
+      "identity_evidence": "会议公开题名及完整署名与固定版作者稿相同。作者稿将同名作者的单位和机构联系信息列为清华大学。",
+      "key": "iclr/2026/OFk9jdUgdc"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "retrieved_at": "2026-12-03T10:55:00.179915+00:00",
+  "retrieved_at": "2026-12-03T12:42:49.109809+00:00",
   "sources": [
     {
       "url": "https://research.polyu.edu.hk/en/persons/lei-zhang-2/",
@@ -2190,6 +2190,117 @@
       ],
       "identity_evidence": "ICLR 公开稿与 CVF 正式论文的完整署名一致，正式论文首页及作者项目均将同名者署名 IDEA 研究院。",
       "key": "iclr/2026/Xo1h3mIN9O"
+    },
+    {
+      "title": "Continuous-Time Value Iteration for Multi-Agent Reinforcement Learning",
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/979d5a0ecc2cc3653928c5b793fc416b-Paper-Conference.pdf#page=1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=7N0ugLE17t",
+        "https://proceedings.iclr.cc/paper_files/paper/2026/file/979d5a0ecc2cc3653928c5b793fc416b-Paper-Conference.pdf#page=1",
+        "https://research.polyu.edu.hk/en/persons/lei-zhang-2/"
+      ],
+      "identity_evidence": "正式论文首页的署名与单位编号将该作者关联至普渡大学。",
+      "publisher_source_sha256": "0abcb8299b77e815a07e712c797bf9991e7398023bcf07311bb04ba2cb017e3e",
+      "key": "iclr/2026/7N0ugLE17t"
+    },
+    {
+      "title": "Safe Continuous-time Multi-Agent Reinforcement Learning via Epigraph Form",
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/150398ac1ba98266532afa20c3eaf303-Paper-Conference.pdf#page=1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=U6z5Y1htbe",
+        "https://proceedings.iclr.cc/paper_files/paper/2026/file/150398ac1ba98266532afa20c3eaf303-Paper-Conference.pdf#page=1",
+        "https://research.polyu.edu.hk/en/persons/lei-zhang-2/"
+      ],
+      "identity_evidence": "正式论文首页的署名与单位编号将该作者关联至普渡大学。",
+      "publisher_source_sha256": "e02263bba7ac2e3ff3dd6662692bab07ce966b1a1a84ec40614725d13e270749",
+      "key": "iclr/2026/U6z5Y1htbe"
+    },
+    {
+      "title": "Enhancing Persona Following at Decoding Time via Dynamic Importance Estimation for Role-Playing Agents",
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/676fef7f73eac26b8e37c4ef528c504a-Paper-Conference.pdf#page=1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=lVE8H8QNcx",
+        "https://proceedings.iclr.cc/paper_files/paper/2026/file/676fef7f73eac26b8e37c4ef528c504a-Paper-Conference.pdf#page=1",
+        "https://research.polyu.edu.hk/en/persons/lei-zhang-2/"
+      ],
+      "identity_evidence": "正式论文首页的署名与单位编号将该作者关联至中国科学技术大学。",
+      "publisher_source_sha256": "469a8e2465e361e28c4635be4e05771da45b81ec4de7c0775bd88de0d0462ff7",
+      "key": "iclr/2026/lVE8H8QNcx"
+    },
+    {
+      "title": "OVSeg3R: Learn Open-vocabulary Instance Segmentation from 2D via 3D Reconstruction",
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/c5169260ef32d1bd3597c14d8c89b034-Paper-Conference.pdf#page=1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=rIMOXvaLAe",
+        "https://proceedings.iclr.cc/paper_files/paper/2026/file/c5169260ef32d1bd3597c14d8c89b034-Paper-Conference.pdf#page=1",
+        "https://www2.scut.edu.cn/gzic_en/2025/0711/c44985a602883/page.htm",
+        "https://lhy-hongyangli.github.io/",
+        "https://research.polyu.edu.hk/en/persons/lei-zhang-2/"
+      ],
+      "identity_evidence": "正式论文首页的署名与单位编号将该作者关联至华南理工大学与 IDEA 研究院。",
+      "publisher_source_sha256": "82153fb0dba88b81a7591a842d74d2fa296b811db576a2483de9cbc7e54504ec",
+      "key": "iclr/2026/rIMOXvaLAe"
+    },
+    {
+      "title": "TAPTRv3: Spatial and Temporal Context Foster Robust Tracking of Any Point in Long Video",
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/29906cbd165b78991da2c4dbabc2a04b-Paper-Conference.pdf#page=1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=N3WAcxTX6J",
+        "https://proceedings.iclr.cc/paper_files/paper/2026/file/29906cbd165b78991da2c4dbabc2a04b-Paper-Conference.pdf#page=1",
+        "https://www.leizhang.org/",
+        "https://lhy-hongyangli.github.io/",
+        "https://research.polyu.edu.hk/en/persons/lei-zhang-2/"
+      ],
+      "identity_evidence": "正式论文首页的署名与单位编号将该作者关联至IDEA 研究院。",
+      "publisher_source_sha256": "28b45c608ef8f66294823aaa00ab34fec89ffb0e1190954939ab82f6e4c27983",
+      "key": "iclr/2026/N3WAcxTX6J"
+    },
+    {
+      "title": "Representation Alignment for Diffusion Transformers without External Components",
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/201e691e8a0940291dc591eb0439a789-Paper-Conference.pdf#page=1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=ds5w2xth93",
+        "https://proceedings.iclr.cc/paper_files/paper/2026/file/201e691e8a0940291dc591eb0439a789-Paper-Conference.pdf#page=1",
+        "https://vvvvvjdy.github.io/sra/",
+        "https://research.polyu.edu.hk/en/persons/lei-zhang-2/"
+      ],
+      "identity_evidence": "正式论文首页的署名与单位编号将该作者关联至西北工业大学。",
+      "publisher_source_sha256": "d4e4b1dcf2d76235b7eda6447d3c89b67066913e5caf7b48ea0f136d31163fcb",
+      "key": "iclr/2026/ds5w2xth93"
+    },
+    {
+      "title": "SWE-RM: Execution-free Feedback for Software Engineering Agents",
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/e7feb9dbd9a94b6c552fc403fcebf2ef-Paper-Conference.pdf#page=1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=H9wMe1G76j",
+        "https://proceedings.iclr.cc/paper_files/paper/2026/file/e7feb9dbd9a94b6c552fc403fcebf2ef-Paper-Conference.pdf#page=1",
+        "https://hambaobao.me/about/",
+        "https://research.polyu.edu.hk/en/persons/lei-zhang-2/"
+      ],
+      "identity_evidence": "正式论文首页的署名与单位编号将该作者关联至阿里巴巴 Qwen 团队。",
+      "publisher_source_sha256": "7f793adea0356047181ff8a44dfe09dad6cff0bc65ba9479cbeab7625ec85d70",
+      "key": "iclr/2026/H9wMe1G76j"
+    },
+    {
+      "title": "WFR-FM: Simulation-Free Dynamic Unbalanced Optimal Transport",
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/2030d35841f8617ab22cca913f55697e-Paper-Conference.pdf#page=1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=1nqu7bK1mm",
+        "https://proceedings.iclr.cc/paper_files/paper/2026/file/2030d35841f8617ab22cca913f55697e-Paper-Conference.pdf#page=1",
+        "https://faculty.bicmr.pku.edu.cn/~zhanglei/publications/",
+        "https://research.polyu.edu.hk/en/persons/lei-zhang-2/"
+      ],
+      "identity_evidence": "正式论文首页的署名与单位编号将该作者关联至北京大学定量生物学中心等机构。",
+      "publisher_source_sha256": "0edda0543f45927b698ad42354abdd4d83e6d238c5f8abb06ef769418018e9e0",
+      "key": "iclr/2026/1nqu7bK1mm"
     }
   ]
 }

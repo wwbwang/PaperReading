@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T12:31:21.840564+00:00",
+  "updated_at": "2026-12-03T12:45:29.835583+00:00",
   "years": [
     2025,
     2026,
@@ -10513,9 +10513,9 @@
         "https://owen718.github.io/pubs/": "tian-ye",
         "https://sites.google.com/site/indexlzhu/publication-list": "numbered"
       },
-      "evidence_retrieved_at": "2026-12-03T12:09:37.544828+00:00",
+      "evidence_retrieved_at": "2026-12-03T12:42:49.100245+00:00",
       "verifiedCount": 28,
-      "candidateCount": 30,
+      "candidateCount": 24,
       "papers": [
         {
           "key": "pr/2027/053452a77c0c82096cff77b0",
@@ -10809,28 +10809,6 @@
           "first_seen": "2026-11-24T11:41:30.588312+00:00"
         },
         {
-          "key": "iclr/2026/gubSyVxWdG",
-          "id": "gubSyVxWdG",
-          "title": "A Relative Error-Based Evaluation Framework of Heterogeneous Treatment Effect Estimators",
-          "venue": "iclr",
-          "venueLabel": "ICLR",
-          "year": 2026,
-          "status": "Poster",
-          "authors": [
-            "Jiayi Guo",
-            "Haoxuan Li",
-            "YE TIAN",
-            "Peng Wu"
-          ],
-          "identity": "candidate",
-          "evidence_url": "",
-          "paper_url": "https://openreview.net/forum?id=gubSyVxWdG",
-          "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/6025d66888c9840ed3174c6ebb48af74-Paper-Conference.pdf",
-          "rating_mean": 6.0,
-          "rating_count": 4,
-          "first_seen": "2026-11-24T11:41:30.588312+00:00"
-        },
-        {
           "key": "iclr/2026/92PM2kSzK1",
           "id": "92PM2kSzK1",
           "title": "Diffusion Dataset Condensation: Training Your Diffusion Model Faster with Less Data",
@@ -10889,40 +10867,6 @@
           "pdf_url": "https://openreview.net/pdf?id=IDGX3ZJJzm",
           "rating_mean": 6.666666666666667,
           "rating_count": 3,
-          "first_seen": "2026-11-24T11:41:30.588312+00:00"
-        },
-        {
-          "key": "iclr/2026/Gp9lGS9GfY",
-          "id": "Gp9lGS9GfY",
-          "title": "Grasp Any Region: Towards Precise, Contextual Pixel Understanding for Multimodal LLMs",
-          "venue": "iclr",
-          "venueLabel": "ICLR",
-          "year": 2026,
-          "status": "Poster",
-          "authors": [
-            "Haochen Wang",
-            "Yuhao Wang",
-            "Tao Zhang",
-            "Yikang Zhou",
-            "Yanwei Li",
-            "Jiacong Wang",
-            "Jiani zheng",
-            "Ye Tian",
-            "Jiahao Meng",
-            "Zilong Huang",
-            "Guangcan Mai",
-            "Anran Wang",
-            "Yunhai Tong",
-            "Zhuochen Wang",
-            "Xiangtai Li",
-            "Zhaoxiang Zhang"
-          ],
-          "identity": "candidate",
-          "evidence_url": "",
-          "paper_url": "https://openreview.net/forum?id=Gp9lGS9GfY",
-          "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/04b84142b99dae8560b517401e6e5275-Paper-Conference.pdf",
-          "rating_mean": 5.0,
-          "rating_count": 4,
           "first_seen": "2026-11-24T11:41:30.588312+00:00"
         },
         {
@@ -11030,30 +10974,6 @@
           "first_seen": "2026-11-24T11:41:30.588312+00:00"
         },
         {
-          "key": "iclr/2026/KNAyc9DMe3",
-          "id": "KNAyc9DMe3",
-          "title": "Revolutionizing Reinforcement Learning Framework for Diffusion Large Language Models",
-          "venue": "iclr",
-          "venueLabel": "ICLR",
-          "year": 2026,
-          "status": "Poster",
-          "authors": [
-            "Yinjie Wang",
-            "Ling Yang",
-            "Bowen Li",
-            "Ye Tian",
-            "Ke Shen",
-            "Mengdi Wang"
-          ],
-          "identity": "candidate",
-          "evidence_url": "",
-          "paper_url": "https://openreview.net/forum?id=KNAyc9DMe3",
-          "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/a61023ce36d21010f1423304f8ec49af-Paper-Conference.pdf",
-          "rating_mean": 5.0,
-          "rating_count": 4,
-          "first_seen": "2026-11-24T11:41:30.588312+00:00"
-        },
-        {
           "key": "iclr/2026/hWQy7IZLS4",
           "id": "hWQy7IZLS4",
           "title": "Towards Evaluating Task-Oriented Reasoning of LLMs in Lunar Exploration Scenarios",
@@ -11077,31 +10997,6 @@
           "pdf_url": "https://openreview.net/pdf?id=hWQy7IZLS4",
           "rating_mean": null,
           "rating_count": 0,
-          "first_seen": "2026-11-24T11:41:30.588312+00:00"
-        },
-        {
-          "key": "iclr/2026/oQaRElUdmh",
-          "id": "oQaRElUdmh",
-          "title": "VMoBA: Mixture-of-Block Attention for Video Diffusion Models",
-          "venue": "iclr",
-          "venueLabel": "ICLR",
-          "year": 2026,
-          "status": "Poster",
-          "authors": [
-            "Jianzong Wu",
-            "Liang Hou",
-            "Haotian Yang",
-            "Ye Tian",
-            "Pengfei Wan",
-            "Di ZHANG",
-            "Yunhai Tong"
-          ],
-          "identity": "candidate",
-          "evidence_url": "",
-          "paper_url": "https://openreview.net/forum?id=oQaRElUdmh",
-          "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/d6c4014ff8d95025aa35d831c0f81faa-Paper-Conference.pdf",
-          "rating_mean": 5.5,
-          "rating_count": 4,
           "first_seen": "2026-11-24T11:41:30.588312+00:00"
         },
         {
@@ -11793,50 +11688,6 @@
           "pdf_url": "https://openreview.net/pdf?id=CvunOaPA1W",
           "rating_mean": 5.333333333333333,
           "rating_count": 3,
-          "first_seen": "2026-11-24T11:41:30.588312+00:00"
-        },
-        {
-          "key": "iclr/2025/Tn5B6Udq3E",
-          "id": "Tn5B6Udq3E",
-          "title": "Physics of Language Models: Part 2.1, Grade-School Math and the Hidden Reasoning Process",
-          "venue": "iclr",
-          "venueLabel": "ICLR",
-          "year": 2025,
-          "status": "Poster",
-          "authors": [
-            "Tian Ye",
-            "Zicheng Xu",
-            "Yuanzhi Li",
-            "Zeyuan Allen-Zhu"
-          ],
-          "identity": "candidate",
-          "evidence_url": "",
-          "paper_url": "https://iclr.cc/virtual/2025/poster/29518",
-          "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2025/file/f3064f7a0ca2328ecb41a3aef6177d68-Paper-Conference.pdf",
-          "rating_mean": 6.0,
-          "rating_count": 5,
-          "first_seen": "2026-11-24T11:41:30.588312+00:00"
-        },
-        {
-          "key": "iclr/2025/zpDGwcmMV4",
-          "id": "zpDGwcmMV4",
-          "title": "Physics of Language Models: Part 2.2, How to Learn From Mistakes on Grade-School Math Problems",
-          "venue": "iclr",
-          "venueLabel": "ICLR",
-          "year": 2025,
-          "status": "Poster",
-          "authors": [
-            "Tian Ye",
-            "Zicheng Xu",
-            "Yuanzhi Li",
-            "Zeyuan Allen-Zhu"
-          ],
-          "identity": "candidate",
-          "evidence_url": "",
-          "paper_url": "https://iclr.cc/virtual/2025/poster/27648",
-          "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2025/file/c239bac713017b0b2257b7622bf8aab3-Paper-Conference.pdf",
-          "rating_mean": 6.75,
-          "rating_count": 4,
           "first_seen": "2026-11-24T11:41:30.588312+00:00"
         },
         {
@@ -15525,9 +15376,9 @@
       "publications_url": "https://yang-song.net/publications/",
       "identity_verified_at": "2026-11-28",
       "publication_sources": {},
-      "evidence_retrieved_at": "2026-12-03T10:55:00.178287+00:00",
+      "evidence_retrieved_at": "2026-12-03T12:42:49.101596+00:00",
       "verifiedCount": 4,
-      "candidateCount": 30,
+      "candidateCount": 25,
       "papers": [
         {
           "key": "wacv/2027/ba33d67fa2ff43ab2b109c6b",
@@ -15824,32 +15675,6 @@
           "first_seen": "2026-11-28T06:37:31.282827+00:00"
         },
         {
-          "key": "iclr/2026/3vmDyYC9Tn",
-          "id": "3vmDyYC9Tn",
-          "title": "Visual Prompt-Agnostic Evolution",
-          "venue": "iclr",
-          "venueLabel": "ICLR",
-          "year": 2026,
-          "status": "Poster",
-          "authors": [
-            "Junze Wang",
-            "Lei Fan",
-            "Dezheng Zhang",
-            "Weipeng Jing",
-            "Donglin Di",
-            "Yang Song",
-            "Sidong Liu",
-            "Cong Cong"
-          ],
-          "identity": "candidate",
-          "evidence_url": "",
-          "paper_url": "https://openreview.net/forum?id=3vmDyYC9Tn",
-          "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/9a645c38d4ec6f94633a35aeb2079596-Paper-Conference.pdf",
-          "rating_mean": 5.5,
-          "rating_count": 4,
-          "first_seen": "2026-11-28T06:37:31.282827+00:00"
-        },
-        {
           "key": "ijcai/2026/2078bbcf36b0cf44632a3371",
           "id": "2078bbcf36b0cf44632a3371",
           "title": "Mask-Guided Hybrid Triggers for Robust Clean-Label Backdoor Attacks",
@@ -16062,30 +15887,6 @@
           "first_seen": "2026-11-28T06:37:31.282827+00:00"
         },
         {
-          "key": "iclr/2025/RQPSPGpBOP",
-          "id": "RQPSPGpBOP",
-          "title": "Can a Large Language Model be a Gaslighter?",
-          "venue": "iclr",
-          "venueLabel": "ICLR",
-          "year": 2025,
-          "status": "Poster",
-          "authors": [
-            "Wei Li",
-            "Luyao Zhu",
-            "Yang Song",
-            "Ruixi Lin",
-            "Rui Mao",
-            "Yang You"
-          ],
-          "identity": "candidate",
-          "evidence_url": "",
-          "paper_url": "https://iclr.cc/virtual/2025/poster/32085",
-          "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2025/file/0769598fdeb4f23ee86fec1bc0777f44-Paper-Conference.pdf",
-          "rating_mean": 6.25,
-          "rating_count": 4,
-          "first_seen": "2026-11-28T06:37:31.282827+00:00"
-        },
-        {
           "key": "iclr/2025/7DY2DFDT0T",
           "id": "7DY2DFDT0T",
           "title": "EfficientSkip: Efficiently Transforming Dense LLMs into Sparse Variants",
@@ -16163,30 +15964,6 @@
           "first_seen": "2026-11-28T06:37:31.282827+00:00"
         },
         {
-          "key": "iclr/2025/h1XoHOd19I",
-          "id": "h1XoHOd19I",
-          "title": "Mix-CPT: A Domain Adaptation Framework via Decoupling Knowledge Learning and Format Alignment",
-          "venue": "iclr",
-          "venueLabel": "ICLR",
-          "year": 2025,
-          "status": "Poster",
-          "authors": [
-            "Jinhao Jiang",
-            "Junyi Li",
-            "Xin Zhao",
-            "Yang Song",
-            "Tao Zhang",
-            "Ji-Rong Wen"
-          ],
-          "identity": "candidate",
-          "evidence_url": "",
-          "paper_url": "https://iclr.cc/virtual/2025/poster/28784",
-          "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2025/file/cc721384c26c0bdff3ec31a7de31d8d5-Paper-Conference.pdf",
-          "rating_mean": 5.25,
-          "rating_count": 4,
-          "first_seen": "2026-11-28T06:37:31.282827+00:00"
-        },
-        {
           "key": "iclr/2025/66NzcRQuOq",
           "id": "66NzcRQuOq",
           "title": "Pyramidal Flow Matching for Efficient Video Generative Modeling",
@@ -16213,68 +15990,6 @@
           "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2025/file/3ab228c4703c4459b1a600ebadc5732c-Paper-Conference.pdf",
           "rating_mean": 7.0,
           "rating_count": 5,
-          "first_seen": "2026-11-28T06:37:31.282827+00:00"
-        },
-        {
-          "key": "iclr/2025/vVHc8bGRns",
-          "id": "vVHc8bGRns",
-          "title": "RecFlow: An Industrial Full Flow Recommendation Dataset",
-          "venue": "iclr",
-          "venueLabel": "ICLR",
-          "year": 2025,
-          "status": "Poster",
-          "authors": [
-            "Qi Liu",
-            "Kai Zheng",
-            "Rui Huang",
-            "Wuchao Li",
-            "Kuo Cai",
-            "Yuan Chai",
-            "Yanan Niu",
-            "Yiqun Hui",
-            "Bing Han",
-            "Na Mou",
-            "Hongning Wang",
-            "Wentian Bao",
-            "Yun En Yu",
-            "Guorui Zhou",
-            "Han Li",
-            "Yang Song",
-            "Defu Lian",
-            "Kun Gai"
-          ],
-          "identity": "candidate",
-          "evidence_url": "",
-          "paper_url": "https://iclr.cc/virtual/2025/poster/27909",
-          "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2025/file/647904f8340763f26e62010872751f76-Paper-Conference.pdf",
-          "rating_mean": 6.25,
-          "rating_count": 4,
-          "first_seen": "2026-11-28T06:37:31.282827+00:00"
-        },
-        {
-          "key": "iclr/2025/ztzZDzgfrh",
-          "id": "ztzZDzgfrh",
-          "title": "ReDeEP: Detecting Hallucination in Retrieval-Augmented Generation via Mechanistic Interpretability",
-          "venue": "iclr",
-          "venueLabel": "ICLR",
-          "year": 2025,
-          "status": "Spotlight",
-          "authors": [
-            "ZhongXiang Sun",
-            "Xiaoxue Zang",
-            "Kai Zheng",
-            "Jun Xu",
-            "Xiao Zhang",
-            "Weijie Yu",
-            "Yang Song",
-            "Han Li"
-          ],
-          "identity": "candidate",
-          "evidence_url": "",
-          "paper_url": "https://iclr.cc/virtual/2025/poster/27644",
-          "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2025/file/7daf60e805e596c3bd1e843e72ea5560-Paper-Conference.pdf",
-          "rating_mean": 7.333333333333333,
-          "rating_count": 3,
           "first_seen": "2026-11-28T06:37:31.282827+00:00"
         },
         {
@@ -16930,9 +16645,9 @@
       "publications_url": "https://www4.comp.polyu.edu.hk/~cslzhang/papers.htm",
       "identity_verified_at": "2026-11-29",
       "publication_sources": {},
-      "evidence_retrieved_at": "2026-12-03T10:55:00.179915+00:00",
+      "evidence_retrieved_at": "2026-12-03T12:42:49.109809+00:00",
       "verifiedCount": 81,
-      "candidateCount": 56,
+      "candidateCount": 48,
       "papers": [
         {
           "key": "aaai/2026/6fbb8e6b0344823abd786fec",
@@ -17576,7 +17291,7 @@
           "identity": "candidate",
           "evidence_url": "",
           "paper_url": "https://openreview.net/forum?id=vzkEX2SwFD",
-          "pdf_url": "https://openreview.net/pdf?id=vzkEX2SwFD",
+          "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/fa5617c176e76fee83f3f9947fdf9f3f-Paper-Conference.pdf",
           "rating_mean": 6.0,
           "rating_count": 3,
           "first_seen": "2026-11-29T05:53:24.825916+00:00"
@@ -17657,29 +17372,6 @@
           "first_seen": "2026-11-29T05:53:24.825916+00:00"
         },
         {
-          "key": "iclr/2026/7N0ugLE17t",
-          "id": "7N0ugLE17t",
-          "title": "Continuous-Time Value Iteration for Multi-Agent Reinforcement Learning",
-          "venue": "iclr",
-          "venueLabel": "ICLR",
-          "year": 2026,
-          "status": "Poster",
-          "authors": [
-            "Xuefeng Wang",
-            "Lei Zhang",
-            "Henglin Pu",
-            "Ahmed H Qureshi",
-            "Husheng Li"
-          ],
-          "identity": "candidate",
-          "evidence_url": "",
-          "paper_url": "https://openreview.net/forum?id=7N0ugLE17t",
-          "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/979d5a0ecc2cc3653928c5b793fc416b-Paper-Conference.pdf",
-          "rating_mean": 5.0,
-          "rating_count": 4,
-          "first_seen": "2026-11-29T05:53:24.825916+00:00"
-        },
-        {
           "key": "iclr/2026/5WecBhuCyF",
           "id": "5WecBhuCyF",
           "title": "Curing the Transitivity Curse: Shortcut Logical Reasoning via A Priori Knowledge Compilation",
@@ -17700,29 +17392,6 @@
           "paper_url": "https://openreview.net/forum?id=5WecBhuCyF",
           "pdf_url": "https://openreview.net/pdf?id=5WecBhuCyF",
           "rating_mean": 3.0,
-          "rating_count": 4,
-          "first_seen": "2026-11-29T05:53:24.825916+00:00"
-        },
-        {
-          "key": "iclr/2026/lVE8H8QNcx",
-          "id": "lVE8H8QNcx",
-          "title": "Enhancing Persona Following at Decoding Time via Dynamic Importance Estimation for Role-Playing Agents",
-          "venue": "iclr",
-          "venueLabel": "ICLR",
-          "year": 2026,
-          "status": "Poster",
-          "authors": [
-            "Yuxin Liu",
-            "Mingye Zhu",
-            "Siyuan Liu",
-            "Bo Hu",
-            "Lei Zhang"
-          ],
-          "identity": "candidate",
-          "evidence_url": "",
-          "paper_url": "https://openreview.net/forum?id=lVE8H8QNcx",
-          "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/676fef7f73eac26b8e37c4ef528c504a-Paper-Conference.pdf",
-          "rating_mean": 6.5,
           "rating_count": 4,
           "first_seen": "2026-11-29T05:53:24.825916+00:00"
         },
@@ -17921,27 +17590,6 @@
           "first_seen": "2026-11-29T05:53:24.825916+00:00"
         },
         {
-          "key": "iclr/2026/rIMOXvaLAe",
-          "id": "rIMOXvaLAe",
-          "title": "OVSeg3R: Learn Open-vocabulary Instance Segmentation from 2D via 3D Reconstruction",
-          "venue": "iclr",
-          "venueLabel": "ICLR",
-          "year": 2026,
-          "status": "Poster",
-          "authors": [
-            "Hongyang Li",
-            "Jinyuan Qu",
-            "Lei Zhang"
-          ],
-          "identity": "candidate",
-          "evidence_url": "",
-          "paper_url": "https://openreview.net/forum?id=rIMOXvaLAe",
-          "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/c5169260ef32d1bd3597c14d8c89b034-Paper-Conference.pdf",
-          "rating_mean": 5.0,
-          "rating_count": 4,
-          "first_seen": "2026-11-29T05:53:24.825916+00:00"
-        },
-        {
           "key": "iclr/2026/RHJVkaIYYa",
           "id": "RHJVkaIYYa",
           "title": "Pretraining a Large Language Model using Distributed GPUs: A Memory-Efficient Decentralized Paradigm",
@@ -18013,33 +17661,6 @@
           "first_seen": "2026-11-29T05:53:24.825916+00:00"
         },
         {
-          "key": "iclr/2026/ds5w2xth93",
-          "id": "ds5w2xth93",
-          "title": "Representation Alignment for Diffusion Transformers without External Components",
-          "venue": "iclr",
-          "venueLabel": "ICLR",
-          "year": 2026,
-          "status": "Poster",
-          "authors": [
-            "Dengyang Jiang",
-            "Mengmeng Wang",
-            "Liuzhuozheng Li",
-            "Lei Zhang",
-            "Haoyu Wang",
-            "Wei Wei",
-            "Guang Dai",
-            "Yanning Zhang",
-            "Jingdong Wang"
-          ],
-          "identity": "candidate",
-          "evidence_url": "",
-          "paper_url": "https://openreview.net/forum?id=ds5w2xth93",
-          "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/201e691e8a0940291dc591eb0439a789-Paper-Conference.pdf",
-          "rating_mean": 5.0,
-          "rating_count": 4,
-          "first_seen": "2026-11-29T05:53:24.825916+00:00"
-        },
-        {
           "key": "iclr/2026/N0Wh7ND71X",
           "id": "N0Wh7ND71X",
           "title": "Rethinking Learning-based Symmetric Cryptanalysis: a Theoretical Perspective",
@@ -18086,29 +17707,6 @@
           "first_seen": "2026-11-29T05:53:24.825916+00:00"
         },
         {
-          "key": "iclr/2026/U6z5Y1htbe",
-          "id": "U6z5Y1htbe",
-          "title": "Safe Continuous-time Multi-Agent Reinforcement Learning via Epigraph Form",
-          "venue": "iclr",
-          "venueLabel": "ICLR",
-          "year": 2026,
-          "status": "Poster",
-          "authors": [
-            "Xuefeng Wang",
-            "Lei Zhang",
-            "Henglin Pu",
-            "Husheng Li",
-            "Ahmed H Qureshi"
-          ],
-          "identity": "candidate",
-          "evidence_url": "",
-          "paper_url": "https://openreview.net/forum?id=U6z5Y1htbe",
-          "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/150398ac1ba98266532afa20c3eaf303-Paper-Conference.pdf",
-          "rating_mean": 4.5,
-          "rating_count": 4,
-          "first_seen": "2026-11-29T05:53:24.825916+00:00"
-        },
-        {
           "key": "iclr/2026/vRwuBOxbsJ",
           "id": "vRwuBOxbsJ",
           "title": "Solving Football by Exploiting Equilibrium Structure of 2p0s Differential Games with One-Sided Information",
@@ -18128,57 +17726,6 @@
           "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/0df745d55f0c45ffc3d408a27cb1785f-Paper-Conference.pdf",
           "rating_mean": 5.2,
           "rating_count": 5,
-          "first_seen": "2026-11-29T05:53:24.825916+00:00"
-        },
-        {
-          "key": "iclr/2026/H9wMe1G76j",
-          "id": "H9wMe1G76j",
-          "title": "SWE-RM: Execution-free Feedback for Software Engineering Agents",
-          "venue": "iclr",
-          "venueLabel": "ICLR",
-          "year": 2026,
-          "status": "Poster",
-          "authors": [
-            "KaShun SHUM",
-            "Binyuan Hui",
-            "Jiawei Chen",
-            "Lei Zhang",
-            "X. W.",
-            "Jiaxi Yang",
-            "Yuzhen Huang",
-            "Junyang Lin",
-            "Junxian He"
-          ],
-          "identity": "candidate",
-          "evidence_url": "",
-          "paper_url": "https://openreview.net/forum?id=H9wMe1G76j",
-          "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/e7feb9dbd9a94b6c552fc403fcebf2ef-Paper-Conference.pdf",
-          "rating_mean": 4.5,
-          "rating_count": 4,
-          "first_seen": "2026-11-29T05:53:24.825916+00:00"
-        },
-        {
-          "key": "iclr/2026/N3WAcxTX6J",
-          "id": "N3WAcxTX6J",
-          "title": "TAPTRv3: Spatial and Temporal Context Foster Robust Tracking of Any Point in Long Video",
-          "venue": "iclr",
-          "venueLabel": "ICLR",
-          "year": 2026,
-          "status": "Poster",
-          "authors": [
-            "Jinyuan Qu",
-            "Hongyang Li",
-            "Shilong Liu",
-            "Tianhe Ren",
-            "Zhaoyang Zeng",
-            "Lei Zhang"
-          ],
-          "identity": "candidate",
-          "evidence_url": "",
-          "paper_url": "https://openreview.net/forum?id=N3WAcxTX6J",
-          "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/29906cbd165b78991da2c4dbabc2a04b-Paper-Conference.pdf",
-          "rating_mean": 5.5,
-          "rating_count": 4,
           "first_seen": "2026-11-29T05:53:24.825916+00:00"
         },
         {
@@ -18283,32 +17830,6 @@
           "paper_url": "https://openreview.net/forum?id=yLL2oDvWSn",
           "pdf_url": "https://openreview.net/pdf?id=yLL2oDvWSn",
           "rating_mean": 4.0,
-          "rating_count": 3,
-          "first_seen": "2026-11-29T05:53:24.825916+00:00"
-        },
-        {
-          "key": "iclr/2026/1nqu7bK1mm",
-          "id": "1nqu7bK1mm",
-          "title": "WFR-FM: Simulation-Free Dynamic Unbalanced Optimal Transport",
-          "venue": "iclr",
-          "venueLabel": "ICLR",
-          "year": 2026,
-          "status": "Poster",
-          "authors": [
-            "Qiangwei Peng",
-            "Zihan Wang",
-            "Junda Ying",
-            "Yuhao Sun",
-            "Qing Nie",
-            "Lei Zhang",
-            "Tiejun Li",
-            "Peijie Zhou"
-          ],
-          "identity": "candidate",
-          "evidence_url": "",
-          "paper_url": "https://openreview.net/forum?id=1nqu7bK1mm",
-          "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/2030d35841f8617ab22cca913f55697e-Paper-Conference.pdf",
-          "rating_mean": 6.666666666666667,
           "rating_count": 3,
           "first_seen": "2026-11-29T05:53:24.825916+00:00"
         },
@@ -20993,9 +20514,9 @@
       "publications_url": "https://cszn.github.io/",
       "identity_verified_at": "2026-11-29",
       "publication_sources": {},
-      "evidence_retrieved_at": "2026-12-03T10:55:00.174841+00:00",
-      "verifiedCount": 24,
-      "candidateCount": 59,
+      "evidence_retrieved_at": "2026-12-03T12:42:49.120796+00:00",
+      "verifiedCount": 30,
+      "candidateCount": 41,
       "papers": [
         {
           "key": "acmmm/2026/577fa3a4765d3555529ace4d",
@@ -21205,65 +20726,6 @@
           "first_seen": "2026-11-29T05:53:24.825916+00:00"
         },
         {
-          "key": "iclr/2026/ajnBafpqmE",
-          "id": "ajnBafpqmE",
-          "title": "Aligning Visual Foundation Encoders to Tokenizers for Diffusion Models",
-          "venue": "iclr",
-          "venueLabel": "ICLR",
-          "year": 2026,
-          "status": "Poster",
-          "authors": [
-            "Bowei Chen",
-            "Sai Bi",
-            "Hao Tan",
-            "He Zhang",
-            "Tianyuan Zhang",
-            "Zhengqi Li",
-            "Yuanjun Xiong",
-            "Jianming Zhang",
-            "Kai Zhang"
-          ],
-          "identity": "candidate",
-          "evidence_url": "",
-          "paper_url": "https://openreview.net/forum?id=ajnBafpqmE",
-          "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/c7138635035501eb71b0adf6ddc319d6-Paper-Conference.pdf",
-          "rating_mean": 4.5,
-          "rating_count": 4,
-          "first_seen": "2026-11-29T05:53:24.825916+00:00"
-        },
-        {
-          "key": "iclr/2026/ZCjWUBwCwE",
-          "id": "ZCjWUBwCwE",
-          "title": "AssoMem: Scalable Memory QA with Multi-Signal Associative Retrieval",
-          "venue": "iclr",
-          "venueLabel": "ICLR",
-          "year": 2026,
-          "status": "Poster",
-          "authors": [
-            "Kai Zhang",
-            "Xinyuan Zhang",
-            "Ejaz Ahmed",
-            "Hongda Jiang",
-            "Caleb Kumar",
-            "Kai Sun",
-            "Zhaojiang Lin",
-            "Sanat Sharma",
-            "Shereen Oraby",
-            "AARON COLAK",
-            "Ahmed A Aly",
-            "Anuj Kumar",
-            "Xiaozhong Liu",
-            "Xin Luna Dong"
-          ],
-          "identity": "candidate",
-          "evidence_url": "",
-          "paper_url": "https://openreview.net/forum?id=ZCjWUBwCwE",
-          "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/a921f335253add9996d5175ad30896ec-Paper-Conference.pdf",
-          "rating_mean": 4.0,
-          "rating_count": 4,
-          "first_seen": "2026-11-29T05:53:24.825916+00:00"
-        },
-        {
           "key": "iclr/2026/axRQkSzR5R",
           "id": "axRQkSzR5R",
           "title": "BioDataLab: Towards Generalist Agents for Real-world Biological Data Engineering",
@@ -21372,35 +20834,6 @@
           "first_seen": "2026-11-29T05:53:24.825916+00:00"
         },
         {
-          "key": "iclr/2026/jnX5GJIoYt",
-          "id": "jnX5GJIoYt",
-          "title": "EIP: Weighted Ranking of LLMs by Quantifying Question Difficulty",
-          "venue": "iclr",
-          "venueLabel": "ICLR",
-          "year": 2026,
-          "status": "Poster",
-          "authors": [
-            "Xingjian Hu",
-            "Ziqian Zhang",
-            "Yue Huang",
-            "Kai Zhang",
-            "Ruoxi Chen",
-            "Yixin Liu",
-            "Qingsong Wen",
-            "Kaidi Xu",
-            "Xiangliang Zhang",
-            "Neil Zhenqiang Gong",
-            "Lichao Sun"
-          ],
-          "identity": "candidate",
-          "evidence_url": "",
-          "paper_url": "https://openreview.net/forum?id=jnX5GJIoYt",
-          "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/c743a5f928c4640798b3b0c27b2bc157-Paper-Conference.pdf",
-          "rating_mean": 5.5,
-          "rating_count": 4,
-          "first_seen": "2026-11-29T05:53:24.825916+00:00"
-        },
-        {
           "key": "iclr/2026/j3LVr6QNJR",
           "id": "j3LVr6QNJR",
           "title": "Hopformer: Homogeneity-Pursuit Transformer for Time Series Forecasting",
@@ -21466,49 +20899,6 @@
           "paper_url": "https://openreview.net/forum?id=1VgUoPfl3z",
           "pdf_url": "https://openreview.net/pdf?id=1VgUoPfl3z",
           "rating_mean": 4.5,
-          "rating_count": 4,
-          "first_seen": "2026-11-29T05:53:24.825916+00:00"
-        },
-        {
-          "key": "iclr/2026/1E4Bltg6Xb",
-          "id": "1E4Bltg6Xb",
-          "title": "Learning Dynamics Feature Representation via Policy Attention for Dynamic Path Planning in Urban Road Networks",
-          "venue": "iclr",
-          "venueLabel": "ICLR",
-          "year": 2026,
-          "status": "Poster",
-          "authors": [
-            "Kai Zhang",
-            "Jingjing Gu",
-            "Qiuhong Wang"
-          ],
-          "identity": "candidate",
-          "evidence_url": "",
-          "paper_url": "https://openreview.net/forum?id=1E4Bltg6Xb",
-          "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/4c0e860ebd4bbdb19747a29321411604-Paper-Conference.pdf",
-          "rating_mean": 4.666666666666667,
-          "rating_count": 3,
-          "first_seen": "2026-11-29T05:53:24.825916+00:00"
-        },
-        {
-          "key": "iclr/2026/5ft8vd9rwc",
-          "id": "5ft8vd9rwc",
-          "title": "LightCtrl: Training-free Controllable Video Relighting",
-          "venue": "iclr",
-          "venueLabel": "ICLR",
-          "year": 2026,
-          "status": "Poster",
-          "authors": [
-            "Yizuo Peng",
-            "Xuelin Chen",
-            "Kai Zhang",
-            "Xiaodong Cun"
-          ],
-          "identity": "candidate",
-          "evidence_url": "",
-          "paper_url": "https://openreview.net/forum?id=5ft8vd9rwc",
-          "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/965c12cca3be6c46a980fe8fd87a559c-Paper-Conference.pdf",
-          "rating_mean": 5.5,
           "rating_count": 4,
           "first_seen": "2026-11-29T05:53:24.825916+00:00"
         },
@@ -21589,8 +20979,8 @@
             "Shilin Lu",
             "Jian Yang"
           ],
-          "identity": "candidate",
-          "evidence_url": "",
+          "identity": "verified",
+          "evidence_url": "https://wrqcodedoge.github.io/mfsr.github.io/",
           "paper_url": "https://openreview.net/forum?id=qDg8KNq0Fm",
           "pdf_url": "https://openreview.net/pdf?id=qDg8KNq0Fm",
           "rating_mean": 4.0,
@@ -21693,8 +21083,8 @@
             "Junnan Li",
             "Kai Zhang"
           ],
-          "identity": "candidate",
-          "evidence_url": "",
+          "identity": "verified",
+          "evidence_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/93c359aee19c98479ec144ae221ac368-Paper-Conference.pdf#page=1",
           "paper_url": "https://openreview.net/forum?id=5iaeagjfjK",
           "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/93c359aee19c98479ec144ae221ac368-Paper-Conference.pdf",
           "rating_mean": 5.2,
@@ -21806,35 +21196,11 @@
             "Haotong Qin",
             "Kai Zhang"
           ],
-          "identity": "candidate",
-          "evidence_url": "",
+          "identity": "verified",
+          "evidence_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/65e876f6a98c6799d0b3145966dd73e2-Paper-Conference.pdf#page=1",
           "paper_url": "https://openreview.net/forum?id=XAXT7A8EWh",
           "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/65e876f6a98c6799d0b3145966dd73e2-Paper-Conference.pdf",
           "rating_mean": 5.5,
-          "rating_count": 4,
-          "first_seen": "2026-11-29T05:53:24.825916+00:00"
-        },
-        {
-          "key": "iclr/2026/8xSU8Oscvg",
-          "id": "8xSU8Oscvg",
-          "title": "Pruning Long Chain-of-Thought of Large Reasoning Models via Small-Scale Preference Optimization",
-          "venue": "iclr",
-          "venueLabel": "ICLR",
-          "year": 2026,
-          "status": "Poster",
-          "authors": [
-            "Bin Hong",
-            "Jiayu Liu",
-            "Kai Zhang",
-            "Jianwen Sun",
-            "Mengdi Zhang",
-            "Zhenya Huang"
-          ],
-          "identity": "candidate",
-          "evidence_url": "",
-          "paper_url": "https://openreview.net/forum?id=8xSU8Oscvg",
-          "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/bdabb5d4262bcfb6a1d529d690a6c82b-Paper-Conference.pdf",
-          "rating_mean": 5.0,
           "rating_count": 4,
           "first_seen": "2026-11-29T05:53:24.825916+00:00"
         },
@@ -21868,57 +21234,6 @@
           "paper_url": "https://openreview.net/forum?id=XQfRnmOzY8",
           "pdf_url": "https://openreview.net/pdf?id=XQfRnmOzY8",
           "rating_mean": 4.0,
-          "rating_count": 4,
-          "first_seen": "2026-11-29T05:53:24.825916+00:00"
-        },
-        {
-          "key": "iclr/2026/Tb9qAxT3xv",
-          "id": "Tb9qAxT3xv",
-          "title": "Test-Time Training Done Right",
-          "venue": "iclr",
-          "venueLabel": "ICLR",
-          "year": 2026,
-          "status": "Poster",
-          "authors": [
-            "Tianyuan Zhang",
-            "Sai Bi",
-            "Yicong Hong",
-            "Kai Zhang",
-            "Fujun Luan",
-            "Songlin Yang",
-            "Kalyan Sunkavalli",
-            "William T. Freeman",
-            "Hao Tan"
-          ],
-          "identity": "candidate",
-          "evidence_url": "",
-          "paper_url": "https://openreview.net/forum?id=Tb9qAxT3xv",
-          "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/ffbfff81fb78e4bb558273b91e12e318-Paper-Conference.pdf",
-          "rating_mean": 5.6,
-          "rating_count": 5,
-          "first_seen": "2026-11-29T05:53:24.825916+00:00"
-        },
-        {
-          "key": "iclr/2026/OFk9jdUgdc",
-          "id": "OFk9jdUgdc",
-          "title": "Toward Generalizable Deblurring: Leveraging Massive Blur Priors with Linear Attention for Real-World Scenarios",
-          "venue": "iclr",
-          "venueLabel": "ICLR",
-          "year": 2026,
-          "status": "Withdraw",
-          "authors": [
-            "Yuanting Gao",
-            "Shuo Cao",
-            "Xiaohui Li",
-            "Yuandong Pu",
-            "Yihao Liu",
-            "Kai Zhang"
-          ],
-          "identity": "candidate",
-          "evidence_url": "",
-          "paper_url": "https://openreview.net/forum?id=OFk9jdUgdc",
-          "pdf_url": "https://openreview.net/pdf?id=OFk9jdUgdc",
-          "rating_mean": 3.5,
           "rating_count": 4,
           "first_seen": "2026-11-29T05:53:24.825916+00:00"
         },
@@ -22093,8 +21408,8 @@
             "Yong Guo",
             "Jian Yang"
           ],
-          "identity": "candidate",
-          "evidence_url": "",
+          "identity": "verified",
+          "evidence_url": "https://arxiv.org/html/2605.09328v1",
           "paper_url": "https://neurips.cc/virtual/2026/poster/150670",
           "pdf_url": "https://openreview.net/pdf?id=gMYBb0YVMl",
           "rating_mean": 5.0,
@@ -22116,8 +21431,8 @@
             "Kai Zhang",
             "Jian Yang"
           ],
-          "identity": "candidate",
-          "evidence_url": "",
+          "identity": "verified",
+          "evidence_url": "https://arxiv.org/html/2612.01004v1",
           "paper_url": "https://openreview.net/forum?id=65RYxUOsF9",
           "arxiv_url": "https://arxiv.org/abs/2612.01004v1",
           "pdf_url": "https://openreview.net/pdf?id=65RYxUOsF9",
@@ -22708,33 +22023,6 @@
           "first_seen": "2026-11-29T05:53:24.825916+00:00"
         },
         {
-          "key": "iclr/2025/QQBPWtvtcn",
-          "id": "QQBPWtvtcn",
-          "title": "LVSM: A Large View Synthesis Model with Minimal 3D Inductive Bias",
-          "venue": "iclr",
-          "venueLabel": "ICLR",
-          "year": 2025,
-          "status": "Oral",
-          "authors": [
-            "Haian Jin",
-            "Hanwen Jiang",
-            "Hao Tan",
-            "Kai Zhang",
-            "Sai Bi",
-            "Tianyuan Zhang",
-            "Fujun Luan",
-            "Noah Snavely",
-            "Zexiang Xu"
-          ],
-          "identity": "candidate",
-          "evidence_url": "",
-          "paper_url": "https://iclr.cc/virtual/2025/poster/29689",
-          "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2025/file/9676c5283df26cabca412ca66b164a7d-Paper-Conference.pdf",
-          "rating_mean": 7.666666666666667,
-          "rating_count": 6,
-          "first_seen": "2026-11-29T05:53:24.825916+00:00"
-        },
-        {
           "key": "iclr/2025/R1rNN22IoP",
           "id": "R1rNN22IoP",
           "title": "MeshLRM: Large Reconstruction Model for High-Quality Meshes",
@@ -22812,36 +22100,6 @@
           "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2025/file/f2543511e5f4d4764857f9ad833a977d-Paper-Conference.pdf",
           "rating_mean": 7.6,
           "rating_count": 5,
-          "first_seen": "2026-11-29T05:53:24.825916+00:00"
-        },
-        {
-          "key": "iclr/2025/3Oli4u6q3p",
-          "id": "3Oli4u6q3p",
-          "title": "RelitLRM: Generative Relightable Radiance for Large Reconstruction Models",
-          "venue": "iclr",
-          "venueLabel": "ICLR",
-          "year": 2025,
-          "status": "Spotlight",
-          "authors": [
-            "Tianyuan Zhang",
-            "Zhengfei Kuang",
-            "Haian Jin",
-            "Zexiang Xu",
-            "Sai Bi",
-            "Hao Tan",
-            "He Zhang",
-            "Yiwei Hu",
-            "Milos Hasan",
-            "William T. Freeman",
-            "Kai Zhang",
-            "Fujun Luan"
-          ],
-          "identity": "candidate",
-          "evidence_url": "",
-          "paper_url": "https://iclr.cc/virtual/2025/poster/31081",
-          "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2025/file/1e35343fa4578530a36e4b7242658809-Paper-Conference.pdf",
-          "rating_mean": 7.333333333333333,
-          "rating_count": 3,
           "first_seen": "2026-11-29T05:53:24.825916+00:00"
         },
         {
@@ -22938,59 +22196,6 @@
           "first_seen": "2026-11-29T05:53:24.825916+00:00"
         },
         {
-          "key": "iclr/2025/zONMuIVCAT",
-          "id": "zONMuIVCAT",
-          "title": "Unified Parameter-Efficient Unlearning for LLMs",
-          "venue": "iclr",
-          "venueLabel": "ICLR",
-          "year": 2025,
-          "status": "Poster",
-          "authors": [
-            "Chenlu Ding",
-            "Jiancan Wu",
-            "Yancheng Yuan",
-            "Jinda Lu",
-            "Kai Zhang",
-            "Alex Su",
-            "Xiang Wang",
-            "Xiangnan He"
-          ],
-          "identity": "candidate",
-          "evidence_url": "",
-          "paper_url": "https://iclr.cc/virtual/2025/poster/27670",
-          "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2025/file/8d537430e55a283a97e9b6e682e994a3-Paper-Conference.pdf",
-          "rating_mean": 7.0,
-          "rating_count": 4,
-          "first_seen": "2026-11-29T05:53:24.825916+00:00"
-        },
-        {
-          "key": "iclr/2025/kN25ggeq1J",
-          "id": "kN25ggeq1J",
-          "title": "Unveiling the Magic of Code Reasoning through Hypothesis Decomposition and Amendment",
-          "venue": "iclr",
-          "venueLabel": "ICLR",
-          "year": 2025,
-          "status": "Poster",
-          "authors": [
-            "Yuze Zhao",
-            "Tianyun Ji",
-            "Wenjun Feng",
-            "Zhenya Huang",
-            "Qi Liu",
-            "Zhiding Liu",
-            "Yixiao Ma",
-            "Kai Zhang",
-            "Enhong Chen"
-          ],
-          "identity": "candidate",
-          "evidence_url": "",
-          "paper_url": "https://iclr.cc/virtual/2025/poster/28593",
-          "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2025/file/eeffa70bcbbd43f6bd067edebc6595e8-Paper-Conference.pdf",
-          "rating_mean": 5.666666666666667,
-          "rating_count": 3,
-          "first_seen": "2026-11-29T05:53:24.825916+00:00"
-        },
-        {
           "key": "neurips/2025/3i53Z6g6j4",
           "id": "3i53Z6g6j4",
           "title": "4D-LRM: Large Space-Time Reconstruction Model From and To Any View at Any Time",
@@ -23039,8 +22244,8 @@
             "Kai Zhang",
             "Konrad Schindler"
           ],
-          "identity": "candidate",
-          "evidence_url": "",
+          "identity": "verified",
+          "evidence_url": "https://papers.nips.cc/paper_files/paper/2025/file/baaa7b5b5bbaadca5023e1ab909b8af5-Paper-Conference.pdf#page=1",
           "paper_url": "https://openreview.net/forum?id=nlQRra0OLH",
           "pdf_url": "https://openreview.net/pdf?id=nlQRra0OLH",
           "rating_mean": 5.25,

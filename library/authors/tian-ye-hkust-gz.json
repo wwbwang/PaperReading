@@ -1,5 +1,5 @@
 {
-  "retrieved_at": "2026-12-03T12:09:37.544828+00:00",
+  "retrieved_at": "2026-12-03T12:42:49.100245+00:00",
   "sources": [
     {
       "url": "https://owen718.github.io/pubs/",
@@ -409,6 +409,86 @@
       ],
       "identity_evidence": "AAAI 正式论文及同题作者稿将第一作者署名为 Ye Tian，单位为华为诺亚方舟实验室。此记录是由姓氏和名字互换检出的同名候选。",
       "key": "aaai/2026/419d100932110aaea1049a53"
+    },
+    {
+      "title": "A Relative Error-Based Evaluation Framework of Heterogeneous Treatment Effect Estimators",
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/6025d66888c9840ed3174c6ebb48af74-Paper-Conference.pdf#page=1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=gubSyVxWdG",
+        "https://proceedings.iclr.cc/paper_files/paper/2026/file/6025d66888c9840ed3174c6ebb48af74-Paper-Conference.pdf#page=1",
+        "https://owen718.github.io/"
+      ],
+      "identity_evidence": "正式论文首页的署名与单位编号将该作者关联至东北师范大学。",
+      "publisher_source_sha256": "829b91a9dd1d82421039eb0cc082d4a8e8694e3c5ecfbd3e33f6192c56b5ea22",
+      "key": "iclr/2026/gubSyVxWdG"
+    },
+    {
+      "title": "Grasp Any Region: Towards Precise, Contextual Pixel Understanding for Multimodal LLMs",
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/04b84142b99dae8560b517401e6e5275-Paper-Conference.pdf#page=1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=Gp9lGS9GfY",
+        "https://proceedings.iclr.cc/paper_files/paper/2026/file/04b84142b99dae8560b517401e6e5275-Paper-Conference.pdf#page=1",
+        "https://owen718.github.io/"
+      ],
+      "identity_evidence": "正式论文首页的署名与单位编号将该作者关联至北京大学。",
+      "publisher_source_sha256": "760754fcb794f171782ceb83828f67de0a74bd59c2eb402b711f32ab96882cc4",
+      "key": "iclr/2026/Gp9lGS9GfY"
+    },
+    {
+      "title": "Revolutionizing Reinforcement Learning Framework for Diffusion Large Language Models",
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/a61023ce36d21010f1423304f8ec49af-Paper-Conference.pdf#page=1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=KNAyc9DMe3",
+        "https://proceedings.iclr.cc/paper_files/paper/2026/file/a61023ce36d21010f1423304f8ec49af-Paper-Conference.pdf#page=1",
+        "https://owen718.github.io/"
+      ],
+      "identity_evidence": "正式论文首页的署名与单位编号将该作者关联至北京大学。",
+      "publisher_source_sha256": "0c4821958efb714af69805a011715a9be91eaa36afbf8b48ffe3953de9d6617f",
+      "key": "iclr/2026/KNAyc9DMe3"
+    },
+    {
+      "title": "VMoBA: Mixture-of-Block Attention for Video Diffusion Models",
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/d6c4014ff8d95025aa35d831c0f81faa-Paper-Conference.pdf#page=1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=oQaRElUdmh",
+        "https://proceedings.iclr.cc/paper_files/paper/2026/file/d6c4014ff8d95025aa35d831c0f81faa-Paper-Conference.pdf#page=1",
+        "https://owen718.github.io/"
+      ],
+      "identity_evidence": "正式论文首页的署名与单位编号将该作者关联至北京大学。",
+      "publisher_source_sha256": "b6e78dc81c2855428d325f1740a71a0ca98a6775c63882cd1172febcc5ac22e9",
+      "key": "iclr/2026/oQaRElUdmh"
+    },
+    {
+      "title": "Physics of Language Models: Part 2.1, Grade-School Math and the Hidden Reasoning Process",
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2025/file/f3064f7a0ca2328ecb41a3aef6177d68-Paper-Conference.pdf#page=1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://iclr.cc/virtual/2025/poster/29518",
+        "https://proceedings.iclr.cc/paper_files/paper/2025/file/f3064f7a0ca2328ecb41a3aef6177d68-Paper-Conference.pdf#page=1",
+        "https://ml.cmu.edu/research/phd-dissertation-pdfs/tye2_phd_ml_2025.pdf#page=1",
+        "https://owen718.github.io/"
+      ],
+      "identity_evidence": "正式论文首页的署名与单位编号将该作者关联至Meta FAIR 与卡内基梅隆大学。",
+      "publisher_source_sha256": "4d089632863a7e1c46959f7917dbe6686759c9afa41f68f2766c4925454d360b",
+      "key": "iclr/2025/Tn5B6Udq3E"
+    },
+    {
+      "title": "Physics of Language Models: Part 2.2, How to Learn From Mistakes on Grade-School Math Problems",
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2025/file/c239bac713017b0b2257b7622bf8aab3-Paper-Conference.pdf#page=1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://iclr.cc/virtual/2025/poster/27648",
+        "https://proceedings.iclr.cc/paper_files/paper/2025/file/c239bac713017b0b2257b7622bf8aab3-Paper-Conference.pdf#page=1",
+        "https://ml.cmu.edu/research/phd-dissertation-pdfs/tye2_phd_ml_2025.pdf#page=1",
+        "https://owen718.github.io/"
+      ],
+      "identity_evidence": "正式论文首页的署名与单位编号将该作者关联至Meta FAIR 与卡内基梅隆大学。",
+      "publisher_source_sha256": "21a36d470dbb2384b793551078c6a8819658f169637c7f0e06186f54a9ab51b6",
+      "key": "iclr/2025/zpDGwcmMV4"
     }
   ]
 }
