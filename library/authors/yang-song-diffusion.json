@@ -1,5 +1,5 @@
 {
-  "retrieved_at": "2026-12-03T15:31:51.970552+00:00",
+  "retrieved_at": "2026-12-03T16:03:59.054524+00:00",
   "sources": [
     {
       "url": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/7e9c2053258b1bdd32ff2654802cd594-Abstract-Conference.html",
@@ -776,6 +776,33 @@
       ],
       "identity_evidence": "美团作者项目使用 Song Yang 并列出与 CVF 成稿对应的九位作者。早期作者稿沿用 Song Yang，项目 BibTeX 将姓标为 Yang。",
       "key": "cvpr/2026/aff6cde278671036a0c56581"
+    },
+    {
+      "key": "iclr/2025/bePaRx0otZ",
+      "title": "Making Transformer Decoders Better Differentiable Indexers",
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2025/file/e60c97cbfde47a7579f3ac78a72d6f0f-Paper-Conference.pdf#page=1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://proceedings.iclr.cc/paper_files/paper/2025/file/e60c97cbfde47a7579f3ac78a72d6f0f-Paper-Conference.pdf#page=1",
+        "https://iclr.cc/virtual/2025/poster/29100",
+        "https://faculty.ustc.edu.cn/liandefu/en/zdylm/988672/list/index.htm",
+        "https://pyramid-flow.github.io/",
+        "https://yang-song.net/"
+      ],
+      "identity_evidence": "ICLR 论文首页把 Yang Song 列为独立研究者，公开署名的联系域名与 Pyramid Flow 项目链接的另一位同名作者主页一致。"
+    },
+    {
+      "key": "ijcai/2026/2078bbcf36b0cf44632a3371",
+      "title": "Mask-Guided Hybrid Triggers for Robust Clean-Label Backdoor Attacks",
+      "url": "https://www.ijcai.org/proceedings/2026/80",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://www.ijcai.org/proceedings/2026/80",
+        "https://ijcai.org/authors/song-yang/",
+        "https://scdm-shu.github.io/papers/2026-IJCAI-MGHT.pdf#page=1",
+        "https://yang-song.net/"
+      ],
+      "identity_evidence": "IJCAI 作者页列为 Song Yang，上海大学团队公布的同题同署名版本将其列于上海大学，姓为 Yang。"
     }
   ]
 }

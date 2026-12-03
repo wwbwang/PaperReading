@@ -1,5 +1,5 @@
 {
-  "retrieved_at": "2026-12-03T15:25:02.009169+00:00",
+  "retrieved_at": "2026-12-03T16:03:59.051787+00:00",
   "sources": [
     {
       "url": "https://homepage.hit.edu.cn/wangmengzuo?lang=zh",
@@ -997,6 +997,80 @@
       ],
       "identity_evidence": "公开投稿与早期作者稿六人同序，项目最新署名另列 Xiaohe Wu。作者项目明确 Wangmeng Zuo 的哈尔滨工业大学单位。",
       "key": "iclr/2026/dggfgPzGFW"
+    },
+    {
+      "title": "$1+1<1$? Breaking the Standalone Barrier in Federated Fine-Tuning of Multimodal Large Language Models under Non-IID Data",
+      "url": "https://github.com/papercopilot/paperlists/blob/c1972ecffe42c402c3b840052d65a9d2159df6ae/iclr/iclr2026.json",
+      "venue": "ICLR 2026",
+      "key": "iclr/2026/BI0QjdL8PX",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=BI0QjdL8PX",
+        "https://github.com/papercopilot/paperlists/blob/c1972ecffe42c402c3b840052d65a9d2159df6ae/iclr/iclr2026.json",
+        "https://openreview.net/forum?id=7pDI74iOyu",
+        "https://github.com/berenslab/iclr-dataset/blob/e1fc67e1553d20d3b60bb58000fe6a6e1a4d3063/data/iclr26v1.parquet",
+        "https://proceedings.iclr.cc/paper_files/paper/2025/file/a063ec362f0f0e9cfebd82236e7d6ee5-Paper-Conference.pdf#page=1",
+        "https://iclr.cc/Conferences/2026/AuthorGuide#:~:text=All%20submitted%20papers"
+      ],
+      "identity_evidence": "公开投稿的题名和完整作者顺序与本地记录一致。作者账户 ~Wangmeng_Zuo3 与已独立核实的公开投稿 7pDI74iOyu 一致。"
+    },
+    {
+      "title": "Better know nothing than half-know anything: A Precise and Efficient Dataset for Scientific Reasoning in Language Models",
+      "url": "https://github.com/papercopilot/paperlists/blob/c1972ecffe42c402c3b840052d65a9d2159df6ae/iclr/iclr2026.json",
+      "venue": "ICLR 2026",
+      "key": "iclr/2026/pMDN2UeR5W",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=pMDN2UeR5W",
+        "https://github.com/papercopilot/paperlists/blob/c1972ecffe42c402c3b840052d65a9d2159df6ae/iclr/iclr2026.json",
+        "https://openreview.net/forum?id=7pDI74iOyu",
+        "https://github.com/berenslab/iclr-dataset/blob/e1fc67e1553d20d3b60bb58000fe6a6e1a4d3063/data/iclr26v1.parquet",
+        "https://proceedings.iclr.cc/paper_files/paper/2025/file/a063ec362f0f0e9cfebd82236e7d6ee5-Paper-Conference.pdf#page=1",
+        "https://iclr.cc/Conferences/2026/AuthorGuide#:~:text=All%20submitted%20papers"
+      ],
+      "identity_evidence": "公开投稿的题名和完整作者顺序与本地记录一致。作者账户 ~Wangmeng_Zuo3 与已独立核实的公开投稿 7pDI74iOyu 一致。"
+    },
+    {
+      "title": "CPT: Consistent Proxy Tuning for Black-box Optimization",
+      "url": "https://github.com/berenslab/iclr-dataset/blob/e1fc67e1553d20d3b60bb58000fe6a6e1a4d3063/data/iclr26v1.parquet",
+      "venue": "ICLR 2025",
+      "key": "iclr/2025/o7alDZDJWB",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=o7alDZDJWB",
+        "https://github.com/berenslab/iclr-dataset/blob/e1fc67e1553d20d3b60bb58000fe6a6e1a4d3063/data/iclr26v1.parquet",
+        "https://openreview.net/forum?id=7pDI74iOyu",
+        "https://proceedings.iclr.cc/paper_files/paper/2025/file/a063ec362f0f0e9cfebd82236e7d6ee5-Paper-Conference.pdf#page=1"
+      ],
+      "identity_evidence": "公开投稿的题名和完整作者顺序与本地记录一致。作者账户 ~Wangmeng_Zuo3 与已独立核实的公开投稿 7pDI74iOyu 一致。"
+    },
+    {
+      "title": "Deciphering the Chaos: Enhancing Jailbreak Attacks via Adversarial Prompt Translation",
+      "url": "https://github.com/berenslab/iclr-dataset/blob/e1fc67e1553d20d3b60bb58000fe6a6e1a4d3063/data/iclr26v1.parquet",
+      "venue": "ICLR 2025",
+      "key": "iclr/2025/iKgQOAtvsD",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=iKgQOAtvsD",
+        "https://github.com/berenslab/iclr-dataset/blob/e1fc67e1553d20d3b60bb58000fe6a6e1a4d3063/data/iclr26v1.parquet",
+        "https://openreview.net/forum?id=rDIf6NA5mj",
+        "https://proceedings.iclr.cc/paper_files/paper/2025/file/ede6851dbcde82ed40d794b5b9958e9b-Paper-Conference.pdf#page=1"
+      ],
+      "identity_evidence": "公开投稿的题名和完整作者顺序与本地记录一致。作者账户 ~Wangmeng_Zuo2 与已独立核实的公开投稿 rDIf6NA5mj 一致。"
+    },
+    {
+      "title": "LLM as a Complementary Optimizer to Gradient Descent: A Case Study in Prompt Tuning",
+      "url": "https://github.com/berenslab/iclr-dataset/blob/e1fc67e1553d20d3b60bb58000fe6a6e1a4d3063/data/iclr26v1.parquet",
+      "venue": "ICLR 2025",
+      "key": "iclr/2025/Y5de4fkuHR",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=Y5de4fkuHR",
+        "https://github.com/berenslab/iclr-dataset/blob/e1fc67e1553d20d3b60bb58000fe6a6e1a4d3063/data/iclr26v1.parquet",
+        "https://openreview.net/forum?id=7pDI74iOyu",
+        "https://proceedings.iclr.cc/paper_files/paper/2025/file/a063ec362f0f0e9cfebd82236e7d6ee5-Paper-Conference.pdf#page=1"
+      ],
+      "identity_evidence": "公开投稿的题名和完整作者顺序与本地记录一致。作者账户 ~Wangmeng_Zuo3 与已独立核实的公开投稿 7pDI74iOyu 一致。"
     }
   ]
 }

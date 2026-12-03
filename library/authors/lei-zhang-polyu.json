@@ -1,5 +1,5 @@
 {
-  "retrieved_at": "2026-12-03T15:18:09.728604+00:00",
+  "retrieved_at": "2026-12-03T16:03:59.048661+00:00",
   "sources": [
     {
       "url": "https://research.polyu.edu.hk/en/persons/lei-zhang-2/",
@@ -554,6 +554,23 @@
       "identity_evidence": "AAAI 正式论文通讯作者的香港理工大学与 OPPO 研究院署名及联系信息对应港理工张磊。",
       "publisher_source_sha256": "0b01b8116de54a071bf6360d43f79561b7a250cccd132947a60c800faba30d8b",
       "venue": "AAAI 2025"
+    },
+    {
+      "title": "VideoVerse: How Far is Your T2V Generator from a World Model?",
+      "url": "https://arxiv.org/html/2510.08398v1",
+      "venue": "ICLR 2026",
+      "key": "iclr/2026/yLL2oDvWSn",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=yLL2oDvWSn",
+        "https://github.com/papercopilot/paperlists/blob/c1972ecffe42c402c3b840052d65a9d2159df6ae/iclr/iclr2026.json",
+        "https://openreview.net/forum?id=At9JmGF3xy",
+        "https://github.com/berenslab/iclr-dataset/blob/e1fc67e1553d20d3b60bb58000fe6a6e1a4d3063/data/iclr26v1.parquet",
+        "https://www4.comp.polyu.edu.hk/~cslzhang/papers.htm",
+        "https://iclr.cc/Conferences/2026/AuthorGuide#:~:text=All%20submitted%20papers",
+        "https://arxiv.org/html/2510.08398v1"
+      ],
+      "identity_evidence": "公开投稿的题名和完整作者顺序与本地记录一致。作者账户 ~Lei_Zhang2 与已独立核实的公开投稿 At9JmGF3xy 一致。"
     }
   ],
   "excluded_records": [
@@ -2528,6 +2545,20 @@
       ],
       "identity_evidence": "对应早期作者稿的四位作者与公开投稿逐一相同，Lei Zhang 署名于亚利桑那州立大学，与同一小组在 PMLR 的公开署名一致。",
       "key": "icml/2025/iDnwpbn20h"
+    },
+    {
+      "key": "iclr/2025/SEjdainnpB",
+      "title": "Two-Player Zero-Sum Differential Games with One-Sided Information and Continuous Actions",
+      "url": "https://arxiv.org/html/2502.00560v1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://arxiv.org/html/2502.00560v1",
+        "https://github.com/berenslab/iclr-dataset/blob/e1fc67e1553d20d3b60bb58000fe6a6e1a4d3063/data/iclr26v1.parquet",
+        "https://openreview.net/forum?id=SEjdainnpB",
+        "https://proceedings.iclr.cc/paper_files/paper/2026/hash/0df745d55f0c45ffc3d408a27cb1785f-Abstract-Conference.html",
+        "https://research.polyu.edu.hk/en/persons/lei-zhang-2/"
+      ],
+      "identity_evidence": "ICLR 2025 投稿的作者账户为 ~Lei_Zhang40。作者稿与正式发表的后续版本署名一致，并将此 Lei Zhang 列于亚利桑那州立大学。"
     }
   ]
 }

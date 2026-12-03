@@ -1,5 +1,5 @@
 {
-  "retrieved_at": "2026-12-03T14:52:37.205844+00:00",
+  "retrieved_at": "2026-12-03T16:03:59.053810+00:00",
   "sources": [
     {
       "url": "https://xpixel.group/publication.html",
@@ -731,6 +731,38 @@
       ],
       "identity_evidence": "ICLR 的公开撤回记录与固定作者稿列相同七位作者，第四与第三署名顺序在作者稿中有调整。作者稿将 Xintao Wang 的单位列为腾讯 ARC，项目页对应同一工作。",
       "venue": "ICLR 2025"
+    },
+    {
+      "title": "A Guide to Training Consistency Models",
+      "url": "https://github.com/papercopilot/paperlists/blob/c1972ecffe42c402c3b840052d65a9d2159df6ae/iclr/iclr2026.json",
+      "venue": "ICLR 2026",
+      "key": "iclr/2026/1SHdqm7Eaa",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=1SHdqm7Eaa",
+        "https://github.com/papercopilot/paperlists/blob/c1972ecffe42c402c3b840052d65a9d2159df6ae/iclr/iclr2026.json",
+        "https://openreview.net/forum?id=1fC4ytCAgb",
+        "https://github.com/berenslab/iclr-dataset/blob/e1fc67e1553d20d3b60bb58000fe6a6e1a4d3063/data/iclr26v1.parquet",
+        "https://arxiv.org/html/2412.14531v1",
+        "https://iclr.cc/Conferences/2026/AuthorGuide#:~:text=All%20submitted%20papers"
+      ],
+      "identity_evidence": "公开投稿的题名和完整作者顺序与本地记录一致。作者账户 ~Xintao_Wang1 与已独立核实的公开投稿 1fC4ytCAgb 一致。"
+    },
+    {
+      "title": "LVCap-Eval: Towards Holistic Long Video Caption Evaluation for Multimodal LLMs",
+      "url": "https://github.com/papercopilot/paperlists/blob/c1972ecffe42c402c3b840052d65a9d2159df6ae/iclr/iclr2026.json",
+      "venue": "ICLR 2026",
+      "key": "iclr/2026/jMKQFEuSpi",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=jMKQFEuSpi",
+        "https://github.com/papercopilot/paperlists/blob/c1972ecffe42c402c3b840052d65a9d2159df6ae/iclr/iclr2026.json",
+        "https://openreview.net/forum?id=1fC4ytCAgb",
+        "https://github.com/berenslab/iclr-dataset/blob/e1fc67e1553d20d3b60bb58000fe6a6e1a4d3063/data/iclr26v1.parquet",
+        "https://arxiv.org/html/2412.14531v1",
+        "https://iclr.cc/Conferences/2026/AuthorGuide#:~:text=All%20submitted%20papers"
+      ],
+      "identity_evidence": "公开投稿的题名和完整作者顺序与本地记录一致。作者账户 ~Xintao_Wang1 与已独立核实的公开投稿 1fC4ytCAgb 一致。"
     }
   ],
   "excluded_records": [

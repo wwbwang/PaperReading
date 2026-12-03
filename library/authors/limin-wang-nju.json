@@ -1,5 +1,5 @@
 {
-  "retrieved_at": "2026-12-03T15:25:02.009169+00:00",
+  "retrieved_at": "2026-12-03T16:03:59.049803+00:00",
   "sources": [
     {
       "url": "https://cs.nju.edu.cn/2f/cc/c2639a274380/page.htm",
@@ -567,6 +567,82 @@
       ],
       "identity_evidence": "公开投稿首页把方法简称为 ELSA，第一作者主页列出 ELSA 并将导师 Limin Wang 链接至南京大学王利民。",
       "key": "iclr/2026/FcQdppbqDo"
+    },
+    {
+      "title": "Benchmarking Visual Knowledge in Multimodal Large Language Models",
+      "url": "https://github.com/papercopilot/paperlists/blob/c1972ecffe42c402c3b840052d65a9d2159df6ae/iclr/iclr2026.json",
+      "venue": "ICLR 2026",
+      "key": "iclr/2026/P798W8Ag7L",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=P798W8Ag7L",
+        "https://github.com/papercopilot/paperlists/blob/c1972ecffe42c402c3b840052d65a9d2159df6ae/iclr/iclr2026.json",
+        "https://openreview.net/forum?id=6TLdqAZgzn",
+        "https://github.com/berenslab/iclr-dataset/blob/e1fc67e1553d20d3b60bb58000fe6a6e1a4d3063/data/iclr26v1.parquet",
+        "https://wanglimin.github.io/publication.html",
+        "https://iclr.cc/Conferences/2026/AuthorGuide#:~:text=All%20submitted%20papers"
+      ],
+      "identity_evidence": "公开投稿的题名和完整作者顺序与本地记录一致。作者账户 ~Limin_Wang1 与已独立核实的公开投稿 6TLdqAZgzn 一致。"
+    },
+    {
+      "title": "TokenSculpt: Pruning with Min-Max Spatio-Temporal Duplication for Video Grounding",
+      "url": "https://github.com/papercopilot/paperlists/blob/c1972ecffe42c402c3b840052d65a9d2159df6ae/iclr/iclr2026.json",
+      "venue": "ICLR 2026",
+      "key": "iclr/2026/DqfKOHqzh9",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=DqfKOHqzh9",
+        "https://github.com/papercopilot/paperlists/blob/c1972ecffe42c402c3b840052d65a9d2159df6ae/iclr/iclr2026.json",
+        "https://openreview.net/forum?id=6TLdqAZgzn",
+        "https://github.com/berenslab/iclr-dataset/blob/e1fc67e1553d20d3b60bb58000fe6a6e1a4d3063/data/iclr26v1.parquet",
+        "https://wanglimin.github.io/publication.html",
+        "https://iclr.cc/Conferences/2026/AuthorGuide#:~:text=All%20submitted%20papers"
+      ],
+      "identity_evidence": "公开投稿的题名和完整作者顺序与本地记录一致。作者账户 ~Limin_Wang1 与已独立核实的公开投稿 6TLdqAZgzn 一致。"
+    },
+    {
+      "title": "Towards Pixel-level VLM Perception via Simple Points Prediction",
+      "url": "https://github.com/papercopilot/paperlists/blob/c1972ecffe42c402c3b840052d65a9d2159df6ae/iclr/iclr2026.json",
+      "venue": "ICLR 2026",
+      "key": "iclr/2026/CcQFKeUK5K",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=CcQFKeUK5K",
+        "https://github.com/papercopilot/paperlists/blob/c1972ecffe42c402c3b840052d65a9d2159df6ae/iclr/iclr2026.json",
+        "https://openreview.net/forum?id=6TLdqAZgzn",
+        "https://github.com/berenslab/iclr-dataset/blob/e1fc67e1553d20d3b60bb58000fe6a6e1a4d3063/data/iclr26v1.parquet",
+        "https://wanglimin.github.io/publication.html",
+        "https://iclr.cc/Conferences/2026/AuthorGuide#:~:text=All%20submitted%20papers"
+      ],
+      "identity_evidence": "公开投稿的题名和完整作者顺序与本地记录一致。作者账户 ~Limin_Wang1 与已独立核实的公开投稿 6TLdqAZgzn 一致。"
+    },
+    {
+      "title": "DMM: Building a Versatile Image Generation Model via Distillation-Based Model Merging",
+      "url": "https://github.com/berenslab/iclr-dataset/blob/e1fc67e1553d20d3b60bb58000fe6a6e1a4d3063/data/iclr26v1.parquet",
+      "venue": "ICLR 2025",
+      "key": "iclr/2025/t73rC2GJQJ",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=t73rC2GJQJ",
+        "https://github.com/berenslab/iclr-dataset/blob/e1fc67e1553d20d3b60bb58000fe6a6e1a4d3063/data/iclr26v1.parquet",
+        "https://openreview.net/forum?id=6TLdqAZgzn",
+        "https://wanglimin.github.io/publication.html"
+      ],
+      "identity_evidence": "公开投稿的题名和完整作者顺序与本地记录一致。作者账户 ~Limin_Wang1 与已独立核实的公开投稿 6TLdqAZgzn 一致。"
+    },
+    {
+      "title": "TrackMamba: Mamba-Transformer Tracking",
+      "url": "https://github.com/berenslab/iclr-dataset/blob/e1fc67e1553d20d3b60bb58000fe6a6e1a4d3063/data/iclr26v1.parquet",
+      "venue": "ICLR 2025",
+      "key": "iclr/2025/V7QRVEZ0le",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=V7QRVEZ0le",
+        "https://github.com/berenslab/iclr-dataset/blob/e1fc67e1553d20d3b60bb58000fe6a6e1a4d3063/data/iclr26v1.parquet",
+        "https://openreview.net/forum?id=6TLdqAZgzn",
+        "https://wanglimin.github.io/publication.html"
+      ],
+      "identity_evidence": "公开投稿的题名和完整作者顺序与本地记录一致。作者账户 ~Limin_Wang1 与已独立核实的公开投稿 6TLdqAZgzn 一致。"
     }
   ]
 }

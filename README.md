@@ -826,6 +826,8 @@ NeurIPS 2025 正式论文首页确认张宇伦、刘笑宏和左旺孟的 8 条�
 
 按正式日程、公开署名和单位复核宋飏的 12 条候选。将 LocDiffusion 的 ICLR 公开投稿与已核实的 NeurIPS 正式版本关联，并排除 11 条同名记录。宋飏现有 5 条已核实、10 条待核实，全部关注作者合计 1,114 条已核实、117 条待核实。 [NeurIPS 正式署名](https://proceedings.neurips.cc/paper_files/paper/2025/file/011864a6ed5c1e1c8f580f2578985109-Paper-Conference.pdf#page=1) · [UNSW 参会公告](https://www.unsw.edu.au/news/2026/11/cse-researchers-present-46-papers-at-neurips-2026)
 
+逐篇核对公开投稿的论坛编号、题名、完整署名和作者账户，并用已核实的正式论文或机构资料确认账户归属。ICLR 2025 采用固定版公开投稿归档，核实 12 条；ICLR 2026 采用会后公开快照，核实 23 条。另据正式论文和作者单位排除 4 条同名候选。27 位关注作者合计 1,149 条已核实、78 条待核实。 [ICLR 2025 公开投稿归档](https://github.com/berenslab/iclr-dataset/blob/e1fc67e1553d20d3b60bb58000fe6a6e1a4d3063/data/iclr26v1.parquet) · [ICLR 2026 固定快照](https://github.com/papercopilot/paperlists/blob/c1972ecffe42c402c3b840052d65a9d2159df6ae/iclr/iclr2026.json) · [ICLR 2026 公开署名政策](https://iclr.cc/Conferences/2026/AuthorGuide)
+
 ```bash
 # 论文库重建会同步更新作者索引；仅刷新首页及本地作者关联：
 python scripts/build_library.py --portal-only

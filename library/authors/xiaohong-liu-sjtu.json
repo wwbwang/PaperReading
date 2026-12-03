@@ -1,5 +1,5 @@
 {
-  "retrieved_at": "2026-12-03T15:18:09.728604+00:00",
+  "retrieved_at": "2026-12-03T16:03:59.052830+00:00",
   "sources": [
     {
       "url": "https://www.cs.sjtu.edu.cn/en/jiaoshiml/liuxiaohong.html",
@@ -684,6 +684,158 @@
       "identity_evidence": "官方录取记录和作者稿题名相同，作者稿另列 Qi Qin。其余作者顺序一致，作者稿通讯署名将 Xiaohong Liu 列于上海交通大学和上海创新院。",
       "key": "neurips/2026/24mJNRxaLs",
       "venue": "NeurIPS 2026"
+    },
+    {
+      "title": "DIVA: Discrete Diffusion Vision-Language-Action Models for Parallelized Action Generation",
+      "url": "https://github.com/papercopilot/paperlists/blob/c1972ecffe42c402c3b840052d65a9d2159df6ae/iclr/iclr2026.json",
+      "venue": "ICLR 2026",
+      "key": "iclr/2026/mNya9d1DA2",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=mNya9d1DA2",
+        "https://github.com/papercopilot/paperlists/blob/c1972ecffe42c402c3b840052d65a9d2159df6ae/iclr/iclr2026.json",
+        "https://openreview.net/forum?id=4muXQ5r8Ol",
+        "https://github.com/berenslab/iclr-dataset/blob/e1fc67e1553d20d3b60bb58000fe6a6e1a4d3063/data/iclr26v1.parquet",
+        "https://jhc.sjtu.edu.cn/~xiaohongliu/papers/2025ICLR_ABench.pdf",
+        "https://iclr.cc/Conferences/2026/AuthorGuide#:~:text=All%20submitted%20papers"
+      ],
+      "identity_evidence": "公开投稿的题名和完整作者顺序与本地记录一致。作者账户 ~Xiaohong_Liu2 与已独立核实的公开投稿 4muXQ5r8Ol 一致。"
+    },
+    {
+      "title": "Ego to World: Collaborative Spatial Reasoning in Embodied Systems via Reinforcement Learning",
+      "url": "https://arxiv.org/html/2603.14811v1",
+      "venue": "ICLR 2026",
+      "key": "iclr/2026/G7vF4FYtOk",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=G7vF4FYtOk",
+        "https://github.com/papercopilot/paperlists/blob/c1972ecffe42c402c3b840052d65a9d2159df6ae/iclr/iclr2026.json",
+        "https://openreview.net/forum?id=4muXQ5r8Ol",
+        "https://github.com/berenslab/iclr-dataset/blob/e1fc67e1553d20d3b60bb58000fe6a6e1a4d3063/data/iclr26v1.parquet",
+        "https://jhc.sjtu.edu.cn/~xiaohongliu/papers/2025ICLR_ABench.pdf",
+        "https://iclr.cc/Conferences/2026/AuthorGuide#:~:text=All%20submitted%20papers",
+        "https://arxiv.org/html/2603.14811v1"
+      ],
+      "identity_evidence": "公开投稿的题名和完整作者顺序与本地记录一致。作者账户 ~Xiaohong_Liu2 与已独立核实的公开投稿 4muXQ5r8Ol 一致。"
+    },
+    {
+      "title": "MLLM-Pruner: Efficient Activation-aware Pruning for Multimodal LLMs",
+      "url": "https://github.com/papercopilot/paperlists/blob/c1972ecffe42c402c3b840052d65a9d2159df6ae/iclr/iclr2026.json",
+      "venue": "ICLR 2026",
+      "key": "iclr/2026/jmQKr47S77",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=jmQKr47S77",
+        "https://github.com/papercopilot/paperlists/blob/c1972ecffe42c402c3b840052d65a9d2159df6ae/iclr/iclr2026.json",
+        "https://openreview.net/forum?id=4muXQ5r8Ol",
+        "https://github.com/berenslab/iclr-dataset/blob/e1fc67e1553d20d3b60bb58000fe6a6e1a4d3063/data/iclr26v1.parquet",
+        "https://jhc.sjtu.edu.cn/~xiaohongliu/papers/2025ICLR_ABench.pdf",
+        "https://iclr.cc/Conferences/2026/AuthorGuide#:~:text=All%20submitted%20papers"
+      ],
+      "identity_evidence": "公开投稿的题名和完整作者顺序与本地记录一致。作者账户 ~Xiaohong_Liu2 与已独立核实的公开投稿 4muXQ5r8Ol 一致。"
+    },
+    {
+      "title": "RectiWeather: Photo-Realistic Adverse Weather Removal via Zero-shot Soft Weather Perception and Rectified Flow",
+      "url": "https://github.com/papercopilot/paperlists/blob/c1972ecffe42c402c3b840052d65a9d2159df6ae/iclr/iclr2026.json",
+      "venue": "ICLR 2026",
+      "key": "iclr/2026/Fa3C0TkWYi",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=Fa3C0TkWYi",
+        "https://github.com/papercopilot/paperlists/blob/c1972ecffe42c402c3b840052d65a9d2159df6ae/iclr/iclr2026.json",
+        "https://openreview.net/forum?id=4muXQ5r8Ol",
+        "https://github.com/berenslab/iclr-dataset/blob/e1fc67e1553d20d3b60bb58000fe6a6e1a4d3063/data/iclr26v1.parquet",
+        "https://jhc.sjtu.edu.cn/~xiaohongliu/papers/2025ICLR_ABench.pdf",
+        "https://iclr.cc/Conferences/2026/AuthorGuide#:~:text=All%20submitted%20papers"
+      ],
+      "identity_evidence": "公开投稿的题名和完整作者顺序与本地记录一致。作者账户 ~Xiaohong_Liu2 与已独立核实的公开投稿 4muXQ5r8Ol 一致。"
+    },
+    {
+      "title": "RoboMonster: Compositional Generalization of Heterogeneous Multi-End Effector Embodied Agents",
+      "url": "https://github.com/papercopilot/paperlists/blob/c1972ecffe42c402c3b840052d65a9d2159df6ae/iclr/iclr2026.json",
+      "venue": "ICLR 2026",
+      "key": "iclr/2026/cY5BXtkI9F",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=cY5BXtkI9F",
+        "https://github.com/papercopilot/paperlists/blob/c1972ecffe42c402c3b840052d65a9d2159df6ae/iclr/iclr2026.json",
+        "https://openreview.net/forum?id=4muXQ5r8Ol",
+        "https://github.com/berenslab/iclr-dataset/blob/e1fc67e1553d20d3b60bb58000fe6a6e1a4d3063/data/iclr26v1.parquet",
+        "https://jhc.sjtu.edu.cn/~xiaohongliu/papers/2025ICLR_ABench.pdf",
+        "https://iclr.cc/Conferences/2026/AuthorGuide#:~:text=All%20submitted%20papers"
+      ],
+      "identity_evidence": "公开投稿的题名和完整作者顺序与本地记录一致。作者账户 ~Xiaohong_Liu2 与已独立核实的公开投稿 4muXQ5r8Ol 一致。"
+    },
+    {
+      "title": "AttentionNCE: Contrastive Learning with Instance Attention",
+      "url": "https://github.com/berenslab/iclr-dataset/blob/e1fc67e1553d20d3b60bb58000fe6a6e1a4d3063/data/iclr26v1.parquet",
+      "venue": "ICLR 2025",
+      "key": "iclr/2025/FfHGAAoSVJ",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=FfHGAAoSVJ",
+        "https://github.com/berenslab/iclr-dataset/blob/e1fc67e1553d20d3b60bb58000fe6a6e1a4d3063/data/iclr26v1.parquet",
+        "https://openreview.net/forum?id=4muXQ5r8Ol",
+        "https://jhc.sjtu.edu.cn/~xiaohongliu/papers/2025ICLR_ABench.pdf"
+      ],
+      "identity_evidence": "公开投稿的题名和完整作者顺序与本地记录一致。作者账户 ~Xiaohong_Liu2 与已独立核实的公开投稿 4muXQ5r8Ol 一致。"
+    },
+    {
+      "title": "Exploring the Design Space of Autoregressive Models for Efficient and Scalable Image Generation",
+      "url": "https://github.com/berenslab/iclr-dataset/blob/e1fc67e1553d20d3b60bb58000fe6a6e1a4d3063/data/iclr26v1.parquet",
+      "venue": "ICLR 2025",
+      "key": "iclr/2025/zfIxlvKq4u",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=zfIxlvKq4u",
+        "https://github.com/berenslab/iclr-dataset/blob/e1fc67e1553d20d3b60bb58000fe6a6e1a4d3063/data/iclr26v1.parquet",
+        "https://openreview.net/forum?id=4muXQ5r8Ol",
+        "https://jhc.sjtu.edu.cn/~xiaohongliu/papers/2025ICLR_ABench.pdf"
+      ],
+      "identity_evidence": "公开投稿的题名和完整作者顺序与本地记录一致。作者账户 ~Xiaohong_Liu2 与已独立核实的公开投稿 4muXQ5r8Ol 一致。"
+    },
+    {
+      "title": "Low-bit Quantization for Seeing in the Dark",
+      "url": "https://github.com/berenslab/iclr-dataset/blob/e1fc67e1553d20d3b60bb58000fe6a6e1a4d3063/data/iclr26v1.parquet",
+      "venue": "ICLR 2025",
+      "key": "iclr/2025/TOVBglQvhB",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=TOVBglQvhB",
+        "https://github.com/berenslab/iclr-dataset/blob/e1fc67e1553d20d3b60bb58000fe6a6e1a4d3063/data/iclr26v1.parquet",
+        "https://openreview.net/forum?id=4muXQ5r8Ol",
+        "https://jhc.sjtu.edu.cn/~xiaohongliu/papers/2025ICLR_ABench.pdf"
+      ],
+      "identity_evidence": "公开投稿的题名和完整作者顺序与本地记录一致。作者账户 ~Xiaohong_Liu2 与已独立核实的公开投稿 4muXQ5r8Ol 一致。"
+    },
+    {
+      "title": "R-Bench: Are your Large Multimodel Model Robust to Real-world Corruption?",
+      "url": "https://arxiv.org/html/2410.05474v1",
+      "venue": "ICLR 2025",
+      "key": "iclr/2025/TNj5i5i3pB",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=TNj5i5i3pB",
+        "https://github.com/berenslab/iclr-dataset/blob/e1fc67e1553d20d3b60bb58000fe6a6e1a4d3063/data/iclr26v1.parquet",
+        "https://openreview.net/forum?id=4muXQ5r8Ol",
+        "https://jhc.sjtu.edu.cn/~xiaohongliu/papers/2025ICLR_ABench.pdf",
+        "https://arxiv.org/html/2410.05474v1"
+      ],
+      "identity_evidence": "公开投稿的题名和完整作者顺序与本地记录一致。作者账户 ~Xiaohong_Liu2 与已独立核实的公开投稿 4muXQ5r8Ol 一致。"
+    },
+    {
+      "title": "VT-PLUG: Integrating Visual Task Plugins with Unified Instruction Tuning",
+      "url": "https://github.com/berenslab/iclr-dataset/blob/e1fc67e1553d20d3b60bb58000fe6a6e1a4d3063/data/iclr26v1.parquet",
+      "venue": "ICLR 2025",
+      "key": "iclr/2025/a4PBF1YInZ",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=a4PBF1YInZ",
+        "https://github.com/berenslab/iclr-dataset/blob/e1fc67e1553d20d3b60bb58000fe6a6e1a4d3063/data/iclr26v1.parquet",
+        "https://openreview.net/forum?id=4muXQ5r8Ol",
+        "https://jhc.sjtu.edu.cn/~xiaohongliu/papers/2025ICLR_ABench.pdf"
+      ],
+      "identity_evidence": "公开投稿的题名和完整作者顺序与本地记录一致。作者账户 ~Xiaohong_Liu2 与已独立核实的公开投稿 4muXQ5r8Ol 一致。"
     }
   ],
   "excluded_records": [

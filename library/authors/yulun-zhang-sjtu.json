@@ -1,5 +1,5 @@
 {
-  "retrieved_at": "2026-12-03T15:18:09.728604+00:00",
+  "retrieved_at": "2026-12-03T16:03:59.057418+00:00",
   "sources": [
     {
       "url": "https://cs.sjtu.edu.cn/en/jiaoshiml/zhangyulun.html",
@@ -1063,6 +1063,52 @@
       "identity_evidence": "LLM-IQA 公开投稿与 Dog-IQA 作者稿的八人姓名及顺序一致，两版摘要都描述相同的标准引导评分和局部及全图聚合步骤。作者跟踪保留投稿题名与原决定。",
       "key": "iclr/2026/raBRIPsdVb",
       "venue": "ICLR 2026"
+    },
+    {
+      "title": "RectiWeather: Photo-Realistic Adverse Weather Removal via Zero-shot Soft Weather Perception and Rectified Flow",
+      "url": "https://github.com/papercopilot/paperlists/blob/c1972ecffe42c402c3b840052d65a9d2159df6ae/iclr/iclr2026.json",
+      "venue": "ICLR 2026",
+      "key": "iclr/2026/Fa3C0TkWYi",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=Fa3C0TkWYi",
+        "https://github.com/papercopilot/paperlists/blob/c1972ecffe42c402c3b840052d65a9d2159df6ae/iclr/iclr2026.json",
+        "https://openreview.net/forum?id=1YZw3RK2kg",
+        "https://github.com/berenslab/iclr-dataset/blob/e1fc67e1553d20d3b60bb58000fe6a6e1a4d3063/data/iclr26v1.parquet",
+        "https://zheng-chen.cn/assets/pdf/Resume.pdf#page=4",
+        "https://iclr.cc/Conferences/2026/AuthorGuide#:~:text=All%20submitted%20papers"
+      ],
+      "identity_evidence": "公开投稿的题名和完整作者顺序与本地记录一致。作者账户 ~Yulun_Zhang1 与已独立核实的公开投稿 1YZw3RK2kg 一致。"
+    },
+    {
+      "title": "Unveiling Hidden Details: A RAW Data-Enhanced Paradigm for Real-World Super-Resolution",
+      "url": "https://github.com/papercopilot/paperlists/blob/c1972ecffe42c402c3b840052d65a9d2159df6ae/iclr/iclr2026.json",
+      "venue": "ICLR 2026",
+      "key": "iclr/2026/2XKUcBSGyM",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=2XKUcBSGyM",
+        "https://github.com/papercopilot/paperlists/blob/c1972ecffe42c402c3b840052d65a9d2159df6ae/iclr/iclr2026.json",
+        "https://openreview.net/forum?id=1YZw3RK2kg",
+        "https://github.com/berenslab/iclr-dataset/blob/e1fc67e1553d20d3b60bb58000fe6a6e1a4d3063/data/iclr26v1.parquet",
+        "https://zheng-chen.cn/assets/pdf/Resume.pdf#page=4",
+        "https://iclr.cc/Conferences/2026/AuthorGuide#:~:text=All%20submitted%20papers"
+      ],
+      "identity_evidence": "公开投稿的题名和完整作者顺序与本地记录一致。作者账户 ~Yulun_Zhang1 与已独立核实的公开投稿 1YZw3RK2kg 一致。"
+    },
+    {
+      "title": "Low-bit Quantization for Seeing in the Dark",
+      "url": "https://github.com/berenslab/iclr-dataset/blob/e1fc67e1553d20d3b60bb58000fe6a6e1a4d3063/data/iclr26v1.parquet",
+      "venue": "ICLR 2025",
+      "key": "iclr/2025/TOVBglQvhB",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=TOVBglQvhB",
+        "https://github.com/berenslab/iclr-dataset/blob/e1fc67e1553d20d3b60bb58000fe6a6e1a4d3063/data/iclr26v1.parquet",
+        "https://openreview.net/forum?id=1YZw3RK2kg",
+        "https://zheng-chen.cn/assets/pdf/Resume.pdf#page=4"
+      ],
+      "identity_evidence": "公开投稿的题名和完整作者顺序与本地记录一致。作者账户 ~Yulun_Zhang1 与已独立核实的公开投稿 1YZw3RK2kg 一致。"
     }
   ],
   "excluded_records": [

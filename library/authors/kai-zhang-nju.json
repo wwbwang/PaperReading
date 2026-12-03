@@ -1,5 +1,5 @@
 {
-  "retrieved_at": "2026-12-03T15:18:09.728604+00:00",
+  "retrieved_at": "2026-12-03T16:03:59.046717+00:00",
   "sources": [
     {
       "url": "https://njusz.nju.edu.cn/4e/74/c53016a675444/page.htm",
@@ -1721,6 +1721,19 @@
       ],
       "identity_evidence": "NeurIPS 日程的题名和十九位作者与共同作者的机构简历一致，作者稿将 Kai Zhang 列入俄亥俄州立大学团队。",
       "key": "neurips/2026/eKFW4EIOJx"
+    },
+    {
+      "key": "iclr/2025/e6xFKjo4Cp",
+      "title": "Learn while Unlearn: An Iterative Unlearning Framework for Generative Language Models",
+      "url": "https://arxiv.org/html/2407.20271v1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://arxiv.org/html/2407.20271v1",
+        "https://github.com/berenslab/iclr-dataset/blob/e1fc67e1553d20d3b60bb58000fe6a6e1a4d3063/data/iclr26v1.parquet",
+        "https://openreview.net/forum?id=e6xFKjo4Cp",
+        "https://njusz.nju.edu.cn/4e/74/c53016a675444/page.htm"
+      ],
+      "identity_evidence": "ICLR 公开投稿与作者稿的题名和七位作者一致，作者稿将该 Kai Zhang 列于中国科学技术大学。公开投稿的作者账户为 ~Kai_Zhang12，已核实的跟踪对象使用 ~Kai_Zhang8。"
     }
   ]
 }

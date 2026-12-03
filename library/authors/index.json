@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T15:32:22.133196+00:00",
+  "updated_at": "2026-12-03T16:04:33.149941+00:00",
   "years": [
     2025,
     2026,
@@ -7684,9 +7684,9 @@
       "publications_url": "https://xinntao.github.io/",
       "identity_verified_at": "2026-11-29",
       "publication_sources": {},
-      "evidence_retrieved_at": "2026-12-03T14:52:37.205844+00:00",
-      "verifiedCount": 55,
-      "candidateCount": 3,
+      "evidence_retrieved_at": "2026-12-03T16:03:59.053810+00:00",
+      "verifiedCount": 57,
+      "candidateCount": 1,
       "papers": [
         {
           "key": "cvpr/2026/5a33f8fe4d6f73302a2dfcf7",
@@ -7980,8 +7980,8 @@
             "Pengfei Wan",
             "Xiangyu Yue"
           ],
-          "identity": "candidate",
-          "evidence_url": "",
+          "identity": "verified",
+          "evidence_url": "https://github.com/papercopilot/paperlists/blob/c1972ecffe42c402c3b840052d65a9d2159df6ae/iclr/iclr2026.json",
           "paper_url": "https://openreview.net/forum?id=1SHdqm7Eaa",
           "pdf_url": "https://openreview.net/pdf?id=1SHdqm7Eaa",
           "rating_mean": 4.666666666666667,
@@ -8210,8 +8210,8 @@
             "Jiaheng Liu",
             "Zhaoxiang Zhang"
           ],
-          "identity": "candidate",
-          "evidence_url": "",
+          "identity": "verified",
+          "evidence_url": "https://github.com/papercopilot/paperlists/blob/c1972ecffe42c402c3b840052d65a9d2159df6ae/iclr/iclr2026.json",
           "paper_url": "https://openreview.net/forum?id=jMKQFEuSpi",
           "pdf_url": "https://openreview.net/pdf?id=jMKQFEuSpi",
           "rating_mean": 3.5,
@@ -14588,9 +14588,9 @@
       "publications_url": "https://yang-song.net/publications/",
       "identity_verified_at": "2026-11-28",
       "publication_sources": {},
-      "evidence_retrieved_at": "2026-12-03T15:31:51.970552+00:00",
+      "evidence_retrieved_at": "2026-12-03T16:03:59.054524+00:00",
       "verifiedCount": 6,
-      "candidateCount": 10,
+      "candidateCount": 8,
       "papers": [
         {
           "key": "wacv/2027/ba33d67fa2ff43ab2b109c6b",
@@ -14690,29 +14690,6 @@
           "pdf_url": "https://openreview.net/pdf?id=ciiKoeM206",
           "rating_mean": 4.0,
           "rating_count": 4,
-          "first_seen": "2026-11-28T06:37:31.282827+00:00"
-        },
-        {
-          "key": "ijcai/2026/2078bbcf36b0cf44632a3371",
-          "id": "2078bbcf36b0cf44632a3371",
-          "title": "Mask-Guided Hybrid Triggers for Robust Clean-Label Backdoor Attacks",
-          "venue": "ijcai",
-          "venueLabel": "IJCAI",
-          "year": 2026,
-          "status": "Published",
-          "authors": [
-            "Shengye Pang",
-            "Xiangyu Ji",
-            "Jungang Yang",
-            "Song Yang",
-            "Guobing Zou"
-          ],
-          "identity": "candidate",
-          "evidence_url": "",
-          "paper_url": "https://www.ijcai.org/proceedings/2026/80",
-          "pdf_url": "https://www.ijcai.org/proceedings/2026/0080.pdf",
-          "rating_mean": null,
-          "rating_count": 0,
           "first_seen": "2026-11-28T06:37:31.282827+00:00"
         },
         {
@@ -14881,33 +14858,6 @@
           "paper_url": "https://openreview.net/forum?id=fQSZMrjW8X",
           "pdf_url": "https://openreview.net/pdf?id=fQSZMrjW8X",
           "rating_mean": 5.2,
-          "rating_count": 5,
-          "first_seen": "2026-11-28T06:37:31.282827+00:00"
-        },
-        {
-          "key": "iclr/2025/bePaRx0otZ",
-          "id": "bePaRx0otZ",
-          "title": "Making Transformer Decoders Better Differentiable Indexers",
-          "venue": "iclr",
-          "venueLabel": "ICLR",
-          "year": 2025,
-          "status": "Poster",
-          "authors": [
-            "Wuchao Li",
-            "Kai Zheng",
-            "Defu Lian",
-            "Qi Liu",
-            "Wentian Bao",
-            "Yun En Yu",
-            "Yang Song",
-            "Han Li",
-            "Kun Gai"
-          ],
-          "identity": "candidate",
-          "evidence_url": "",
-          "paper_url": "https://iclr.cc/virtual/2025/poster/29100",
-          "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2025/file/e60c97cbfde47a7579f3ac78a72d6f0f-Paper-Conference.pdf",
-          "rating_mean": 6.0,
           "rating_count": 5,
           "first_seen": "2026-11-28T06:37:31.282827+00:00"
         },
@@ -15539,9 +15489,9 @@
       "publications_url": "https://www4.comp.polyu.edu.hk/~cslzhang/papers.htm",
       "identity_verified_at": "2026-11-29",
       "publication_sources": {},
-      "evidence_retrieved_at": "2026-12-03T15:18:09.728604+00:00",
-      "verifiedCount": 81,
-      "candidateCount": 32,
+      "evidence_retrieved_at": "2026-12-03T16:03:59.048661+00:00",
+      "verifiedCount": 82,
+      "candidateCount": 30,
       "papers": [
         {
           "key": "aaai/2026/6fbb8e6b0344823abd786fec",
@@ -16623,8 +16573,8 @@
             "Keze Wang",
             "Lei Zhang"
           ],
-          "identity": "candidate",
-          "evidence_url": "",
+          "identity": "verified",
+          "evidence_url": "https://arxiv.org/html/2510.08398v1",
           "paper_url": "https://openreview.net/forum?id=yLL2oDvWSn",
           "pdf_url": "https://openreview.net/pdf?id=yLL2oDvWSn",
           "rating_mean": 4.0,
@@ -18007,28 +17957,6 @@
           "first_seen": "2026-11-29T05:53:24.825916+00:00"
         },
         {
-          "key": "iclr/2025/SEjdainnpB",
-          "id": "SEjdainnpB",
-          "title": "Two-Player Zero-Sum Differential Games with One-Sided Information and Continuous Actions",
-          "venue": "iclr",
-          "venueLabel": "ICLR",
-          "year": 2025,
-          "status": "Reject",
-          "authors": [
-            "Mukesh Ghimire",
-            "Lei Zhang",
-            "Zhe Xu",
-            "Yi Ren"
-          ],
-          "identity": "candidate",
-          "evidence_url": "",
-          "paper_url": "https://openreview.net/forum?id=SEjdainnpB",
-          "pdf_url": "https://openreview.net/pdf?id=SEjdainnpB",
-          "rating_mean": 4.0,
-          "rating_count": 3,
-          "first_seen": "2026-11-29T05:53:24.825916+00:00"
-        },
-        {
           "key": "iclr/2025/BWU6Xl1nD3",
           "id": "BWU6Xl1nD3",
           "title": "UniG: Modelling Unitary 3D Gaussians for View-consistent 3D Reconstruction",
@@ -19021,9 +18949,9 @@
       "publications_url": "https://cszn.github.io/",
       "identity_verified_at": "2026-11-29",
       "publication_sources": {},
-      "evidence_retrieved_at": "2026-12-03T15:18:09.728604+00:00",
+      "evidence_retrieved_at": "2026-12-03T16:03:59.046717+00:00",
       "verifiedCount": 30,
-      "candidateCount": 23,
+      "candidateCount": 22,
       "papers": [
         {
           "key": "acmmm/2026/577fa3a4765d3555529ace4d",
@@ -20202,31 +20130,6 @@
           "first_seen": "2026-11-29T05:53:24.825916+00:00"
         },
         {
-          "key": "iclr/2025/e6xFKjo4Cp",
-          "id": "e6xFKjo4Cp",
-          "title": "Learn while Unlearn: An Iterative Unlearning Framework for Generative Language Models",
-          "venue": "iclr",
-          "venueLabel": "ICLR",
-          "year": 2025,
-          "status": "Withdraw",
-          "authors": [
-            "Haoyu Tang",
-            "Ye Liu",
-            "Xukai Liu",
-            "Kai Zhang",
-            "Yanghai Zhang",
-            "Qi Liu",
-            "Enhong Chen"
-          ],
-          "identity": "candidate",
-          "evidence_url": "",
-          "paper_url": "https://openreview.net/forum?id=e6xFKjo4Cp",
-          "pdf_url": "https://openreview.net/pdf?id=e6xFKjo4Cp",
-          "rating_mean": 4.75,
-          "rating_count": 4,
-          "first_seen": "2026-11-29T05:53:24.825916+00:00"
-        },
-        {
           "key": "iclr/2025/GI5cgzVjK6",
           "id": "GI5cgzVjK6",
           "title": "LLM Cascade with Multi-Objective Optimal Consideration",
@@ -20944,9 +20847,9 @@
       "publications_url": "https://yulunzhang.com/publications/",
       "identity_verified_at": "2026-11-29",
       "publication_sources": {},
-      "evidence_retrieved_at": "2026-12-03T15:18:09.728604+00:00",
-      "verifiedCount": 114,
-      "candidateCount": 3,
+      "evidence_retrieved_at": "2026-12-03T16:03:59.057418+00:00",
+      "verifiedCount": 117,
+      "candidateCount": 0,
       "papers": [
         {
           "key": "aaai/2026/271dd40764977dcb141a85d9",
@@ -21646,8 +21549,8 @@
             "Xiaohong Liu",
             "Jun Chen"
           ],
-          "identity": "candidate",
-          "evidence_url": "",
+          "identity": "verified",
+          "evidence_url": "https://github.com/papercopilot/paperlists/blob/c1972ecffe42c402c3b840052d65a9d2159df6ae/iclr/iclr2026.json",
           "paper_url": "https://openreview.net/forum?id=Fa3C0TkWYi",
           "pdf_url": "https://openreview.net/pdf?id=Fa3C0TkWYi",
           "rating_mean": 3.5,
@@ -21752,8 +21655,8 @@
             "Yang Cao",
             "Zheng-Jun Zha"
           ],
-          "identity": "candidate",
-          "evidence_url": "",
+          "identity": "verified",
+          "evidence_url": "https://github.com/papercopilot/paperlists/blob/c1972ecffe42c402c3b840052d65a9d2159df6ae/iclr/iclr2026.json",
           "paper_url": "https://openreview.net/forum?id=2XKUcBSGyM",
           "pdf_url": "https://openreview.net/pdf?id=2XKUcBSGyM",
           "rating_mean": 4.5,
@@ -23595,8 +23498,8 @@
             "Yong Guo",
             "Yulun Zhang"
           ],
-          "identity": "candidate",
-          "evidence_url": "",
+          "identity": "verified",
+          "evidence_url": "https://github.com/berenslab/iclr-dataset/blob/e1fc67e1553d20d3b60bb58000fe6a6e1a4d3063/data/iclr26v1.parquet",
           "paper_url": "https://openreview.net/forum?id=TOVBglQvhB",
           "pdf_url": "https://openreview.net/pdf?id=TOVBglQvhB",
           "rating_mean": 4.75,
@@ -25778,9 +25681,9 @@
       "publications_url": "https://jhc.sjtu.edu.cn/~xiaohongliu/publications/",
       "identity_verified_at": "2026-11-29",
       "publication_sources": {},
-      "evidence_retrieved_at": "2026-12-03T15:18:09.728604+00:00",
-      "verifiedCount": 83,
-      "candidateCount": 10,
+      "evidence_retrieved_at": "2026-12-03T16:03:59.052830+00:00",
+      "verifiedCount": 93,
+      "candidateCount": 0,
       "papers": [
         {
           "key": "aaai/2026/271dd40764977dcb141a85d9",
@@ -26315,8 +26218,8 @@
             "Xiaohong Liu",
             "Zhenfei Yin"
           ],
-          "identity": "candidate",
-          "evidence_url": "",
+          "identity": "verified",
+          "evidence_url": "https://github.com/papercopilot/paperlists/blob/c1972ecffe42c402c3b840052d65a9d2159df6ae/iclr/iclr2026.json",
           "paper_url": "https://openreview.net/forum?id=mNya9d1DA2",
           "pdf_url": "https://openreview.net/pdf?id=mNya9d1DA2",
           "rating_mean": 5.0,
@@ -26347,8 +26250,8 @@
             "LEI BAI",
             "Zhenfei Yin"
           ],
-          "identity": "candidate",
-          "evidence_url": "",
+          "identity": "verified",
+          "evidence_url": "https://arxiv.org/html/2603.14811v1",
           "paper_url": "https://openreview.net/forum?id=G7vF4FYtOk",
           "pdf_url": "https://openreview.net/pdf?id=G7vF4FYtOk",
           "rating_mean": 4.0,
@@ -26479,8 +26382,8 @@
             "Guodong Guo",
             "Bo Yang"
           ],
-          "identity": "candidate",
-          "evidence_url": "",
+          "identity": "verified",
+          "evidence_url": "https://github.com/papercopilot/paperlists/blob/c1972ecffe42c402c3b840052d65a9d2159df6ae/iclr/iclr2026.json",
           "paper_url": "https://openreview.net/forum?id=jmQKr47S77",
           "pdf_url": "https://openreview.net/pdf?id=jmQKr47S77",
           "rating_mean": 3.0,
@@ -26532,8 +26435,8 @@
             "Xiaohong Liu",
             "Jun Chen"
           ],
-          "identity": "candidate",
-          "evidence_url": "",
+          "identity": "verified",
+          "evidence_url": "https://github.com/papercopilot/paperlists/blob/c1972ecffe42c402c3b840052d65a9d2159df6ae/iclr/iclr2026.json",
           "paper_url": "https://openreview.net/forum?id=Fa3C0TkWYi",
           "pdf_url": "https://openreview.net/pdf?id=Fa3C0TkWYi",
           "rating_mean": 3.5,
@@ -26563,8 +26466,8 @@
             "LEI BAI",
             "Ruimao Zhang"
           ],
-          "identity": "candidate",
-          "evidence_url": "",
+          "identity": "verified",
+          "evidence_url": "https://github.com/papercopilot/paperlists/blob/c1972ecffe42c402c3b840052d65a9d2159df6ae/iclr/iclr2026.json",
           "paper_url": "https://openreview.net/forum?id=cY5BXtkI9F",
           "pdf_url": "https://openreview.net/pdf?id=cY5BXtkI9F",
           "rating_mean": 3.5,
@@ -27880,8 +27783,8 @@
             "Fei Teng",
             "Tianrui Li"
           ],
-          "identity": "candidate",
-          "evidence_url": "",
+          "identity": "verified",
+          "evidence_url": "https://github.com/berenslab/iclr-dataset/blob/e1fc67e1553d20d3b60bb58000fe6a6e1a4d3063/data/iclr26v1.parquet",
           "paper_url": "https://openreview.net/forum?id=FfHGAAoSVJ",
           "pdf_url": "https://openreview.net/pdf?id=FfHGAAoSVJ",
           "rating_mean": 5.5,
@@ -27961,8 +27864,8 @@
             "Xiaohong Liu",
             "Peng Gao"
           ],
-          "identity": "candidate",
-          "evidence_url": "",
+          "identity": "verified",
+          "evidence_url": "https://github.com/berenslab/iclr-dataset/blob/e1fc67e1553d20d3b60bb58000fe6a6e1a4d3063/data/iclr26v1.parquet",
           "paper_url": "https://openreview.net/forum?id=zfIxlvKq4u",
           "pdf_url": "https://openreview.net/pdf?id=zfIxlvKq4u",
           "rating_mean": 4.0,
@@ -27984,8 +27887,8 @@
             "Yong Guo",
             "Yulun Zhang"
           ],
-          "identity": "candidate",
-          "evidence_url": "",
+          "identity": "verified",
+          "evidence_url": "https://github.com/berenslab/iclr-dataset/blob/e1fc67e1553d20d3b60bb58000fe6a6e1a4d3063/data/iclr26v1.parquet",
           "paper_url": "https://openreview.net/forum?id=TOVBglQvhB",
           "pdf_url": "https://openreview.net/pdf?id=TOVBglQvhB",
           "rating_mean": 4.75,
@@ -28042,8 +27945,8 @@
             "Weisi Lin",
             "Guangtao Zhai"
           ],
-          "identity": "candidate",
-          "evidence_url": "",
+          "identity": "verified",
+          "evidence_url": "https://arxiv.org/html/2410.05474v1",
           "paper_url": "https://openreview.net/forum?id=TNj5i5i3pB",
           "pdf_url": "https://openreview.net/pdf?id=TNj5i5i3pB",
           "rating_mean": 4.8,
@@ -28067,8 +27970,8 @@
             "Xiaohong Liu",
             "Guodong Guo"
           ],
-          "identity": "candidate",
-          "evidence_url": "",
+          "identity": "verified",
+          "evidence_url": "https://github.com/berenslab/iclr-dataset/blob/e1fc67e1553d20d3b60bb58000fe6a6e1a4d3063/data/iclr26v1.parquet",
           "paper_url": "https://openreview.net/forum?id=a4PBF1YInZ",
           "pdf_url": "https://openreview.net/pdf?id=a4PBF1YInZ",
           "rating_mean": 3.5,
@@ -30862,9 +30765,9 @@
       "publications_url": "https://orcid.org/0000-0002-3330-783X",
       "identity_verified_at": "2026-11-29",
       "publication_sources": {},
-      "evidence_retrieved_at": "2026-12-03T15:25:02.009169+00:00",
-      "verifiedCount": 107,
-      "candidateCount": 8,
+      "evidence_retrieved_at": "2026-12-03T16:03:59.051787+00:00",
+      "verifiedCount": 112,
+      "candidateCount": 3,
       "papers": [
         {
           "key": "pr/2027/f7b2e6754b5432c72aecbda3",
@@ -31598,8 +31501,8 @@
             "Mohamed Elhoseiny",
             "Chun-Mei Feng"
           ],
-          "identity": "candidate",
-          "evidence_url": "",
+          "identity": "verified",
+          "evidence_url": "https://github.com/papercopilot/paperlists/blob/c1972ecffe42c402c3b840052d65a9d2159df6ae/iclr/iclr2026.json",
           "paper_url": "https://openreview.net/forum?id=BI0QjdL8PX",
           "pdf_url": "https://openreview.net/pdf?id=BI0QjdL8PX",
           "rating_mean": 4.0,
@@ -31632,8 +31535,8 @@
             "Philip Torr",
             "Zhenfei Yin"
           ],
-          "identity": "candidate",
-          "evidence_url": "",
+          "identity": "verified",
+          "evidence_url": "https://github.com/papercopilot/paperlists/blob/c1972ecffe42c402c3b840052d65a9d2159df6ae/iclr/iclr2026.json",
           "paper_url": "https://openreview.net/forum?id=pMDN2UeR5W",
           "pdf_url": "https://openreview.net/pdf?id=pMDN2UeR5W",
           "rating_mean": 4.666666666666667,
@@ -32954,8 +32857,8 @@
             "Yong Liu",
             "Chun-Mei Feng"
           ],
-          "identity": "candidate",
-          "evidence_url": "",
+          "identity": "verified",
+          "evidence_url": "https://github.com/berenslab/iclr-dataset/blob/e1fc67e1553d20d3b60bb58000fe6a6e1a4d3063/data/iclr26v1.parquet",
           "paper_url": "https://openreview.net/forum?id=o7alDZDJWB",
           "pdf_url": "https://openreview.net/pdf?id=o7alDZDJWB",
           "rating_mean": 4.0,
@@ -32976,8 +32879,8 @@
             "Wangmeng Zuo",
             "Yiwen Guo"
           ],
-          "identity": "candidate",
-          "evidence_url": "",
+          "identity": "verified",
+          "evidence_url": "https://github.com/berenslab/iclr-dataset/blob/e1fc67e1553d20d3b60bb58000fe6a6e1a4d3063/data/iclr26v1.parquet",
           "paper_url": "https://openreview.net/forum?id=iKgQOAtvsD",
           "pdf_url": "https://openreview.net/pdf?id=iKgQOAtvsD",
           "rating_mean": 5.75,
@@ -33047,8 +32950,8 @@
             "Yiwen Guo",
             "Wangmeng Zuo"
           ],
-          "identity": "candidate",
-          "evidence_url": "",
+          "identity": "verified",
+          "evidence_url": "https://github.com/berenslab/iclr-dataset/blob/e1fc67e1553d20d3b60bb58000fe6a6e1a4d3063/data/iclr26v1.parquet",
           "paper_url": "https://openreview.net/forum?id=Y5de4fkuHR",
           "pdf_url": "https://openreview.net/pdf?id=Y5de4fkuHR",
           "rating_mean": 5.0,
@@ -34300,9 +34203,9 @@
       "publications_url": "https://orcid.org/0000-0002-1478-0402",
       "identity_verified_at": "2026-11-29",
       "publication_sources": {},
-      "evidence_retrieved_at": "2026-12-03T15:18:09.728604+00:00",
-      "verifiedCount": 124,
-      "candidateCount": 2,
+      "evidence_retrieved_at": "2026-12-03T16:03:59.051031+00:00",
+      "verifiedCount": 125,
+      "candidateCount": 1,
       "papers": [
         {
           "key": "pr/2027/78e7867c7099a9fde5f6c067",
@@ -34772,8 +34675,8 @@
             "Egor Ivanovich Ershov",
             "Radu Timofte"
           ],
-          "identity": "candidate",
-          "evidence_url": "",
+          "identity": "verified",
+          "evidence_url": "https://github.com/papercopilot/paperlists/blob/c1972ecffe42c402c3b840052d65a9d2159df6ae/iclr/iclr2026.json",
           "paper_url": "https://openreview.net/forum?id=5HwQbeLsBM",
           "pdf_url": "https://openreview.net/pdf?id=5HwQbeLsBM",
           "rating_mean": 4.5,
@@ -42959,9 +42862,9 @@
       "publications_url": "https://orcid.org/0000-0002-8865-7896",
       "identity_verified_at": "2026-11-29",
       "publication_sources": {},
-      "evidence_retrieved_at": "2026-12-03T15:25:02.009169+00:00",
-      "verifiedCount": 113,
-      "candidateCount": 9,
+      "evidence_retrieved_at": "2026-12-03T16:03:59.045557+00:00",
+      "verifiedCount": 121,
+      "candidateCount": 1,
       "papers": [
         {
           "key": "pr/2027/646e8307fecc019b19ebf248",
@@ -43606,8 +43509,8 @@
             "Lewei Lu",
             "Dahua Lin"
           ],
-          "identity": "candidate",
-          "evidence_url": "",
+          "identity": "verified",
+          "evidence_url": "https://github.com/papercopilot/paperlists/blob/c1972ecffe42c402c3b840052d65a9d2159df6ae/iclr/iclr2026.json",
           "paper_url": "https://openreview.net/forum?id=LEexTp7B3C",
           "pdf_url": "https://openreview.net/pdf?id=LEexTp7B3C",
           "rating_mean": 3.5,
@@ -43687,8 +43590,8 @@
             "Dahua Lin",
             "Jiaqi Wang"
           ],
-          "identity": "candidate",
-          "evidence_url": "",
+          "identity": "verified",
+          "evidence_url": "https://github.com/papercopilot/paperlists/blob/c1972ecffe42c402c3b840052d65a9d2159df6ae/iclr/iclr2026.json",
           "paper_url": "https://openreview.net/forum?id=9NediypKiP",
           "pdf_url": "https://openreview.net/pdf?id=9NediypKiP",
           "rating_mean": 5.0,
@@ -43859,8 +43762,8 @@
             "Dahua Lin",
             "Kai Chen"
           ],
-          "identity": "candidate",
-          "evidence_url": "",
+          "identity": "verified",
+          "evidence_url": "https://github.com/papercopilot/paperlists/blob/c1972ecffe42c402c3b840052d65a9d2159df6ae/iclr/iclr2026.json",
           "paper_url": "https://openreview.net/forum?id=YH1wtz2pbo",
           "pdf_url": "https://openreview.net/pdf?id=YH1wtz2pbo",
           "rating_mean": 4.0,
@@ -43881,8 +43784,8 @@
             "Wenxiu Sun",
             "Dahua Lin"
           ],
-          "identity": "candidate",
-          "evidence_url": "",
+          "identity": "verified",
+          "evidence_url": "https://github.com/papercopilot/paperlists/blob/c1972ecffe42c402c3b840052d65a9d2159df6ae/iclr/iclr2026.json",
           "paper_url": "https://openreview.net/forum?id=BjZvLXvLZW",
           "pdf_url": "https://openreview.net/pdf?id=BjZvLXvLZW",
           "rating_mean": 3.5,
@@ -43945,8 +43848,8 @@
             "Dahua Lin",
             "Kai Chen"
           ],
-          "identity": "candidate",
-          "evidence_url": "",
+          "identity": "verified",
+          "evidence_url": "https://github.com/papercopilot/paperlists/blob/c1972ecffe42c402c3b840052d65a9d2159df6ae/iclr/iclr2026.json",
           "paper_url": "https://openreview.net/forum?id=rG3rXSdzl1",
           "pdf_url": "https://openreview.net/pdf?id=rG3rXSdzl1",
           "rating_mean": 4.5,
@@ -44137,8 +44040,8 @@
             "Dahua Lin",
             "Jiaqi Wang"
           ],
-          "identity": "candidate",
-          "evidence_url": "",
+          "identity": "verified",
+          "evidence_url": "https://github.com/papercopilot/paperlists/blob/c1972ecffe42c402c3b840052d65a9d2159df6ae/iclr/iclr2026.json",
           "paper_url": "https://openreview.net/forum?id=M84KJx6oCx",
           "pdf_url": "https://openreview.net/pdf?id=M84KJx6oCx",
           "rating_mean": 4.0,
@@ -44244,8 +44147,8 @@
             "Dahua Lin",
             "Linyang Li"
           ],
-          "identity": "candidate",
-          "evidence_url": "",
+          "identity": "verified",
+          "evidence_url": "https://github.com/papercopilot/paperlists/blob/c1972ecffe42c402c3b840052d65a9d2159df6ae/iclr/iclr2026.json",
           "paper_url": "https://openreview.net/forum?id=US1UwMHHtS",
           "pdf_url": "https://openreview.net/pdf?id=US1UwMHHtS",
           "rating_mean": 3.0,
@@ -45628,8 +45531,8 @@
             "Shengen Yan",
             "Yu Wang"
           ],
-          "identity": "candidate",
-          "evidence_url": "",
+          "identity": "verified",
+          "evidence_url": "https://github.com/berenslab/iclr-dataset/blob/e1fc67e1553d20d3b60bb58000fe6a6e1a4d3063/data/iclr26v1.parquet",
           "paper_url": "https://openreview.net/forum?id=WQwy1rW60F",
           "pdf_url": "https://openreview.net/pdf?id=WQwy1rW60F",
           "rating_mean": 5.5,
@@ -46970,9 +46873,9 @@
       "publications_url": "https://wanglimin.github.io/publication.html",
       "identity_verified_at": "2026-11-29",
       "publication_sources": {},
-      "evidence_retrieved_at": "2026-12-03T15:25:02.009169+00:00",
-      "verifiedCount": 87,
-      "candidateCount": 5,
+      "evidence_retrieved_at": "2026-12-03T16:03:59.049803+00:00",
+      "verifiedCount": 92,
+      "candidateCount": 0,
       "papers": [
         {
           "key": "aaai/2026/3f50b21b5bbeba74f224786b",
@@ -47375,8 +47278,8 @@
             "Yu Qiao",
             "Yi Wang"
           ],
-          "identity": "candidate",
-          "evidence_url": "",
+          "identity": "verified",
+          "evidence_url": "https://github.com/papercopilot/paperlists/blob/c1972ecffe42c402c3b840052d65a9d2159df6ae/iclr/iclr2026.json",
           "paper_url": "https://openreview.net/forum?id=P798W8Ag7L",
           "pdf_url": "https://openreview.net/pdf?id=P798W8Ag7L",
           "rating_mean": 4.0,
@@ -47626,8 +47529,8 @@
             "Xiangyu Zeng",
             "Limin Wang"
           ],
-          "identity": "candidate",
-          "evidence_url": "",
+          "identity": "verified",
+          "evidence_url": "https://github.com/papercopilot/paperlists/blob/c1972ecffe42c402c3b840052d65a9d2159df6ae/iclr/iclr2026.json",
           "paper_url": "https://openreview.net/forum?id=DqfKOHqzh9",
           "pdf_url": "https://openreview.net/pdf?id=DqfKOHqzh9",
           "rating_mean": 5.5,
@@ -47654,8 +47557,8 @@
             "Xinyu Zhou",
             "Limin Wang"
           ],
-          "identity": "candidate",
-          "evidence_url": "",
+          "identity": "verified",
+          "evidence_url": "https://github.com/papercopilot/paperlists/blob/c1972ecffe42c402c3b840052d65a9d2159df6ae/iclr/iclr2026.json",
           "paper_url": "https://openreview.net/forum?id=CcQFKeUK5K",
           "pdf_url": "https://openreview.net/pdf?id=CcQFKeUK5K",
           "rating_mean": 4.0,
@@ -48625,8 +48528,8 @@
             "Bo Zheng",
             "Limin Wang"
           ],
-          "identity": "candidate",
-          "evidence_url": "",
+          "identity": "verified",
+          "evidence_url": "https://github.com/berenslab/iclr-dataset/blob/e1fc67e1553d20d3b60bb58000fe6a6e1a4d3063/data/iclr26v1.parquet",
           "paper_url": "https://openreview.net/forum?id=t73rC2GJQJ",
           "pdf_url": "https://openreview.net/pdf?id=t73rC2GJQJ",
           "rating_mean": 5.0,
@@ -48883,8 +48786,8 @@
             "Gangshan Wu",
             "Limin Wang"
           ],
-          "identity": "candidate",
-          "evidence_url": "",
+          "identity": "verified",
+          "evidence_url": "https://github.com/berenslab/iclr-dataset/blob/e1fc67e1553d20d3b60bb58000fe6a6e1a4d3063/data/iclr26v1.parquet",
           "paper_url": "https://openreview.net/forum?id=V7QRVEZ0le",
           "pdf_url": "https://openreview.net/pdf?id=V7QRVEZ0le",
           "rating_mean": 4.333333333333333,

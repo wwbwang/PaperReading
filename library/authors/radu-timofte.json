@@ -1,5 +1,5 @@
 {
-  "retrieved_at": "2026-12-03T15:18:09.728604+00:00",
+  "retrieved_at": "2026-12-03T16:03:59.051031+00:00",
   "sources": [
     {
       "url": "https://www.informatik.uni-wuerzburg.de/computervision/",
@@ -1037,6 +1037,22 @@
       "identity_evidence": "公开投稿与同题作者稿均列 Radu Timofte 及同一团队。固定作者稿将 Radu Timofte 列为通讯作者，Fayaz Ali 在作者稿中使用完整姓氏 Dharejo，二人均可在维尔茨堡大学同一实验室目录查到。",
       "key": "iclr/2026/4fhbxglvYs",
       "venue": "ICLR 2026"
+    },
+    {
+      "title": "See the World through Color-tinted Glasses for Better Hyperspectral Reconstruction",
+      "url": "https://github.com/papercopilot/paperlists/blob/c1972ecffe42c402c3b840052d65a9d2159df6ae/iclr/iclr2026.json",
+      "venue": "ICLR 2026",
+      "key": "iclr/2026/5HwQbeLsBM",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=5HwQbeLsBM",
+        "https://github.com/papercopilot/paperlists/blob/c1972ecffe42c402c3b840052d65a9d2159df6ae/iclr/iclr2026.json",
+        "https://openreview.net/forum?id=YK9G4Htdew",
+        "https://github.com/berenslab/iclr-dataset/blob/e1fc67e1553d20d3b60bb58000fe6a6e1a4d3063/data/iclr26v1.parquet",
+        "https://arxiv.org/html/2503.04416v1",
+        "https://iclr.cc/Conferences/2026/AuthorGuide#:~:text=All%20submitted%20papers"
+      ],
+      "identity_evidence": "公开投稿的题名和完整作者顺序与本地记录一致。作者账户 ~Radu_Timofte1 与已独立核实的公开投稿 YK9G4Htdew 一致。"
     }
   ]
 }
