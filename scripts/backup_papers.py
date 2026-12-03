@@ -17,7 +17,7 @@ from scripts.raw_sources import source_bytes
 
 CATALOG = "library/catalog.json"
 RECEIPT = "paperreading-snapshot-backup.json"
-DATA_FILE = re.compile(r"manifest\.json|papers\.jsonl|raw/[a-f0-9]{64}")
+DATA_FILE = re.compile(r"manifest\.json|papers\.jsonl|raw/(?:versions/)?[a-f0-9]{64}")
 ICLR_FILE = re.compile(r"iclr202[67]/(?:manifest\.json|papers\.jsonl|papers\.csv|reviews\.csv|raw/papercopilot\.json)")
 
 
@@ -73,6 +73,14 @@ def snapshot_members(root):
                 if content is None:
                     raise ValueError(f"Crossref source missing for {venue}/{year}: {source['url']}")
                 yield path.as_posix(), content
+        versions = {}
+        for source in info.get("retained_publication_sources", []):
+            versions[source["sha256"]] = source
+        for digest, source in versions.items():
+            content = source_bytes(root / directory / "raw", source)
+            if content is None:
+                raise ValueError(f"Retained Crossref source missing for {venue}/{year}: {source['url']}")
+            yield (directory / "raw" / "versions" / digest).as_posix(), content
 
 
 def backup(root, output):

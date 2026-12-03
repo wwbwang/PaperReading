@@ -346,6 +346,8 @@ def snapshot(venue, year, assets):
     coverage += " 审稿评分及正文只在来源提供时展示；不以录用结果推测评分。"
     if manifest.get("coverage_note"):
         coverage += " " + manifest["coverage_note"]
+    if retained := manifest.get("retained_publication_count"):
+        coverage += f" {retained:,} 篇沿用上次核实的年份，等待核对最新出版登记。"
     if kind == "journal":
         coverage += " 年份使用 Crossref 的 published/issued 年；Early Access 与卷期年份可能不同。"
     if values:

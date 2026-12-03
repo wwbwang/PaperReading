@@ -11,7 +11,7 @@ from scripts.abstract_preprints import public_roster
 from scripts.paper_keywords import keyword_search_text
 from scripts.paper_links import matched_related_source, verified_links
 from scripts.paper_venues import ISSNS, VENUES, YEARS
-from scripts.raw_sources import source_bytes
+from scripts.raw_sources import crossref_deposits
 
 JOURNALS = tuple(venue for venue in ISSNS if VENUES[venue][1] == "journal")
 ALIAS_FILE = Path("presentations/excluded-publication-records.jsonl")
@@ -25,28 +25,6 @@ def edition(venue, year):
         raise ValueError(f"Invalid snapshot checksum for {venue}/{year}")
     return directory, manifest, {p["doi"].casefold(): p for p in map(json.loads, papers.splitlines())
                                  if p.get("doi") and p["status"] == "Published"}
-
-
-def deposits(directory, manifest, dois, venue):
-    prefix = f"https://api.crossref.org/journals/{ISSNS[venue]}/works?"
-    versions = {}
-    for source in manifest["sources"]:
-        if not source["url"].startswith(prefix) or not source.get("sha256"):
-            continue
-        raw = source_bytes(directory / "raw", source)
-        if raw is None:
-            continue
-        for row in json.loads(raw)["message"]["items"]:
-            doi = row.get("DOI", "").casefold()
-            if doi not in dois:
-                continue
-            date = row.get("published", row.get("issued", {})).get("date-parts", [[]])[0]
-            stamp = row.get("deposited", {}).get("timestamp")
-            if date and type(stamp) is int:
-                if doi in versions:
-                    raise ValueError(f"Repeated Crossref deposit for {doi}")
-                versions[doi] = (date, stamp)
-    return versions
 
 
 def keeps_reading_material(previous, current):
@@ -65,8 +43,11 @@ def reconcile(venue, from_year, to_year):
     duplicates = old.keys() & new.keys()
     if not duplicates:
         return []
-    earlier = deposits(old_dir, old_manifest, duplicates, venue)
-    later = deposits(new_dir, new_manifest, duplicates, venue)
+    prefix = f"https://api.crossref.org/journals/{ISSNS[venue]}/works?"
+    earlier = crossref_deposits(old_dir / "raw", [*old_manifest["sources"], *old_manifest.get("retained_publication_sources", ())],
+                               prefix, {doi: old[doi].get("publication_date") for doi in duplicates})
+    later = crossref_deposits(new_dir / "raw", new_manifest["sources"], prefix,
+                             {doi: new[doi].get("publication_date") for doi in duplicates})
     link_directory = sync.DATA / "paper-links"
     old_links = verified_links(venue, from_year, link_directory)
     new_links = verified_links(venue, to_year, link_directory)
@@ -81,10 +62,8 @@ def reconcile(venue, from_year, to_year):
                             and keyword_search_text(previous["title"]) == keyword_search_text(current["title"])
                             and roster and roster == public_roster(current["authors"]))
         year_verified = (doi in earlier and doi in later
-                         and earlier[doi][0] == previous.get("publication_date")
-                         and later[doi][0] == current.get("publication_date")
-                         and earlier[doi][0][0] == from_year and later[doi][0][0] == to_year
-                         and later[doi][1] > earlier[doi][1])
+                         and previous["publication_date"][0] == from_year and current["publication_date"][0] == to_year
+                         and later[doi][0] > earlier[doi][0])
         old_source = matched_related_source(previous, old_links.get(previous["id"], {}))
         new_source = matched_related_source(current, new_links.get(current["id"], {}))
         keeps_source = not old_source or old_source["url"] == (new_source or {}).get("url")

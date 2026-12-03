@@ -477,7 +477,7 @@ Crossref 期刊同步会核对分页返回的唯一 DOI 数量。刷新同一来
 
 2026-12-02（UTC）核对期刊新增登记，TPAMI 2026 增至 1,363 条，TIP 2026 增至 870 条。其中 5 篇按题名和完整署名关联了固定版本的作者预印本，读者可打开外部摘要。Pattern Recognition 另有 4 篇从 2026 年提前出版记录转入 2027 年卷期，两年分别收录 2,591 和 696 条。 [Crossref 期刊登记](https://api.crossref.org/journals/0031-3203/works?filter=from-pub-date%3A2027-01-01%2Cuntil-pub-date%3A2027-12-31%2Ctype%3Ajournal-article&rows=1000) · [作者预印本示例](https://arxiv.org/abs/2608.29137v1)
 
-处理期刊发表年份变更时，先刷新新年份，再运行 `python -m scripts.reconcile_journal_years --venue pr --from-year 2026 --to-year 2027`，随后构建两年页面。脚本要求两届快照的 DOI、题名和完整署名相符，且 Crossref 的新出版登记时间晚于原登记。摘要、PDF、关键词或已显示的相关资源尚未迁入时，保留两条记录供核对。相关资源按网站使用的同一规则核验。已确认迁移的记录沿用论文 ID，旧书签与阅读状态归入新年份。
+处理期刊发表年份变更时，刷新新年份，再运行 `python -m scripts.reconcile_journal_years --venue pr --from-year 2026 --to-year 2027`，随后构建两年页面。旧年份先刷新时，暂时从当年查询中消失的已出版论文仍可阅读，新入库论文照常发布。网站在数据来源中标明待核对的篇数，备份保留核对所需的原始登记版本。迁移要求两届快照的 DOI、题名和完整署名相符，且 Crossref 的新出版登记时间晚于原登记。摘要、PDF、关键词或已显示的相关资源尚未迁入时，保留两条记录供核对。已确认迁移的记录沿用论文 ID，旧书签与阅读状态归入新年份。
 
 12 月 3 日重新核对已登记的正式卷期，补入 TPAMI 2026、TIP 2026、TCSVT 2026 各 4、4、10 篇，以及 Pattern Recognition 2026 的 2 篇。Pattern Recognition 另有 2 篇由 2026 年提前出版转入 2027 年卷期，保留原论文 ID、阅读状态和摘要入口。IJCV、TMM 与 TCI 在已核对的 2026 年正式卷期中没有新的待补 DOI。 [TPAMI 出版登记](https://api.crossref.org/works/10.1109/TPAMI.2026.3760225) · [Pattern Recognition 卷期变更示例](https://api.crossref.org/works/10.1016/j.patcog.2026.115405)
 

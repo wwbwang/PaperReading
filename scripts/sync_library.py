@@ -33,7 +33,7 @@ from scripts.track_sources import ARCHIVES
 from scripts.paper_links import openreview_id, publication_exclusions, valid_forum, verified_links
 from scripts.paper_venues import ISSNS, VENUES, YEARS, not_held
 from scripts.paper_keywords import apply_manuscript_keywords, keyword_search_text, public_author_names
-from scripts.raw_sources import preserve_previous_source, source_bytes
+from scripts.raw_sources import crossref_deposits, preserve_previous_source, source_bytes
 from scripts.review_coverage import build_report
 from scripts.sync_iclr import numeric
 
@@ -897,18 +897,34 @@ def write_papers(path, papers):
     return hashlib.sha256(path.read_bytes()).hexdigest()
 
 
-def retain_journal_abstracts(path, checksum, papers):
-    """Keep a previously sourced abstract when a refresh omits it for the same work."""
-    missing = {paper["doi"]: paper for paper in papers if paper.get("doi") and not paper["abstract"]}
-    if not missing:
+def retain_journal_records(path, checksum, papers, *, keep_missing):
+    """Keep reading material and published papers awaiting verified year reconciliation."""
+    by_doi = {paper["doi"]: paper for paper in papers if paper.get("doi")}
+    if not keep_missing and all(paper["abstract"] for paper in by_doi.values()):
         return
     raw = path.read_bytes()
     if hashlib.sha256(raw).hexdigest() != checksum:
         raise ValueError("Normalized paper snapshot checksum mismatch")
     for saved in map(json.loads, raw.splitlines()):
-        paper = missing.get(saved.get("doi"))
-        if paper and saved["abstract"] and title_key(saved["title"]) == title_key(paper["title"]):
+        doi = saved.get("doi")
+        if not doi:
+            continue
+        paper = by_doi.get(doi)
+        if paper is None and keep_missing and saved["status"] == "Published":
+            saved["retained_publication"] = True
+            papers.append(saved)
+        elif paper and not paper["abstract"] and saved["abstract"] and title_key(saved["title"]) == title_key(paper["title"]):
             paper.update({field: saved[field] for field in ("abstract", "abstract_source", "abstract_url") if field in saved})
+
+
+def retained_publication_metadata(venue, directory, previous, papers):
+    dates = {paper["doi"]: paper.get("publication_date") for paper in papers if paper.get("retained_publication")}
+    sources = [*previous.get("sources", ()), *previous.get("retained_publication_sources", ())]
+    prefix = f"https://api.crossref.org/journals/{ISSNS[venue]}/works?"
+    deposits = crossref_deposits(directory, sources, prefix, dates)
+    receipts = {(source["url"], source["sha256"]): source for _, source in deposits.values()}
+    return {"retained_publication_count": len(dates),
+            "retained_publication_sources": [receipts[key] for key in sorted(receipts)]}
 
 
 def merge_program_papers(venue, year, rows, path=None):
@@ -1581,6 +1597,8 @@ def sync_one(venue, year, tree, refresh=False, refresh_sources=False):
                 coverage.update(program_metadata(venue, year))
             if venue == "siggraph":
                 coverage.update(siggraph_publication_coverage(year, papers))
+            if excluded and previous.get("retained_publication_count"):
+                coverage.update(retained_publication_metadata(venue, cache.directory, previous, papers))
             changed = (program_changes or publication_changes or submission_changes or abstract_changes or preprint_changes
                        or external_changes or score_changes or link_changes or title_changes or author_changes or keyword_changes or excluded
                        or cvf_changes or pdf_changes or publisher_abstracts or publication_notices or math_title_changes or styled_title_changes
@@ -1707,8 +1725,11 @@ def sync_one(venue, year, tree, refresh=False, refresh_sources=False):
     if apply_abstracts(venue, year, rows, directory=abstract_path.parent):
         meta["abstract_supplement"] = f"library/abstracts/{abstract_path.name}"
     if venue in ISSNS and previous and previous.get("sha256"):
-        retain_journal_abstracts(directory / "papers.jsonl", previous["sha256"], rows)
+        retain_journal_records(directory / "papers.jsonl", previous["sha256"], rows,
+                               keep_missing=VENUES[venue][1] == "journal")
     remove_publication_matter(rows, exclusions)
+    if any(paper.get("retained_publication") for paper in rows):
+        meta.update(retained_publication_metadata(venue, cache.directory, previous, rows))
     repair_mirror_links(venue, year, rows)
     apply_author_preprints(venue, year, rows, preprint_dir)
     apply_publication_notices(venue, rows, year=year, directory=abstract_path.parent)
@@ -1752,7 +1773,8 @@ def write_catalog():
                 write_json(path, resolved)
                 raw = path.read_bytes()
             manifest = resolved
-        catalog.append({**{key: value for key, value in manifest.items() if key != "sources"},
+        catalog.append({**{key: value for key, value in manifest.items()
+                           if key not in {"sources", "retained_publication_sources"}},
                         "manifest_path": str(path.relative_to(ROOT)), "manifest_sha256": hashlib.sha256(raw).hexdigest(),
                         "raw_response_count": len(manifest.get("sources", []))})
     write_json(DATA / "catalog.json", {"generated_at": now(), "venues": len(VENUES), "datasets": catalog})

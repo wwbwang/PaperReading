@@ -9,6 +9,7 @@ from urllib.error import HTTPError, URLError
 
 from scripts import sync_library as sync
 from scripts import metadata_http
+from scripts.backup_papers import backup, restore
 from scripts.reconcile_journal_years import ALIAS_FILE, reconcile
 from scripts.paper_venues import VENUES, YEARS, not_held, valid_dataset
 from scripts.raw_sources import source_bytes
@@ -21,6 +22,61 @@ from scripts.build_library import conference_count_display, decision_counts, sna
 
 
 class LibraryTests(unittest.TestCase):
+    def test_old_year_refresh_retains_moved_papers_and_the_evidence_needed_after_restore(self):
+        def article(number, year, stamp, abstract="Publisher abstract"):
+            return {"DOI": f"10.1016/j.patcog.{number}", "title": [f"Article {number}"],
+                    "author": [{"given": "Example", "family": "Author"}], "abstract": abstract,
+                    "published": {"date-parts": [[year]]}, "deposited": {"timestamp": stamp}}
+
+        batches = {2026: [article(1, 2026, 10), article(2, 2026, 10)],
+                   2027: [article(1, 2027, 20), article(2, 2027, 20, "")]}
+
+        def journal(cache, venue, year):
+            url = f"https://api.crossref.org/journals/0031-3203/works?year={year}"
+            raw = json.dumps({"message": {"items": batches[year]}}).encode()
+            digest = hashlib.sha256(raw).hexdigest()
+            path = cache.directory / hashlib.sha256(url.encode()).hexdigest()
+            sync.preserve_previous_source(path, digest)
+            path.write_bytes(raw)
+            cache.sources.append({"url": url, "sha256": digest})
+            return [crossref_paper(row, venue, year) for row in batches[year]
+                    if row["published"]["date-parts"][0][0] == year], {}
+
+        def rows(root, year):
+            path = root / "library/pr" / str(year) / "papers.jsonl"
+            return {row["doi"]: row for row in map(json.loads, path.read_text().splitlines())}
+
+        with tempfile.TemporaryDirectory() as directory, patch.object(sync, "journal", side_effect=journal), \
+                patch.object(sync, "build_report", return_value={}):
+            root = Path(directory)
+            with patch.multiple(sync, ROOT=root, DATA=root / "library"):
+                sync_one("pr", 2026, {}, refresh=True)
+                batches[2026] = [article(3, 2026, 20), article(1, 2027, 20)]
+                for _ in range(2):
+                    sync_one("pr", 2026, {}, refresh=True)
+                sync.publish_catalog()
+            old = rows(root, 2026)
+            moved = "10.1016/j.patcog.1"
+            pending = "10.1016/j.patcog.2"
+            self.assertEqual(set(old), {moved, pending, "10.1016/j.patcog.3"})
+            self.assertTrue(old[moved]["retained_publication"])
+            self.assertEqual(old[pending]["abstract"], "Publisher abstract")
+
+            archive, recovered = root / "backup.tar.gz", root / "recovered"
+            backup(root, archive)
+            restore(archive, recovered)
+            with patch.multiple(sync, ROOT=recovered, DATA=recovered / "library"):
+                sync_one("pr", 2027, {}, refresh=True)
+                self.assertEqual(reconcile("pr", 2026, 2027), [moved])
+                sync_one("pr", 2026, {}, refresh=True)
+            self.assertEqual(rows(recovered, 2027)[moved]["id"], old[moved]["id"])
+            self.assertEqual(set(rows(recovered, 2026)), {pending, "10.1016/j.patcog.3"})
+            manifest = json.loads((recovered / "library/pr/2026/manifest.json").read_text())
+            self.assertEqual(manifest["retained_publication_count"], 1)
+            alias = json.loads((recovered / "library" / ALIAS_FILE).read_text())
+            self.assertEqual((alias["doi"], alias["canonical_year"], alias["canonical_id"]),
+                             (moved, 2027, old[moved]["id"]))
+
     def test_reconcile_journal_years_uses_newer_verified_deposit_and_preserves_reading_material(self):
         with tempfile.TemporaryDirectory() as directory:
             data = Path(directory) / "library"
