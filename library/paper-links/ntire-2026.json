@@ -148,16 +148,16 @@
       "Hongyu Huang"
     ],
     "verification_urls": [
-      "https://arxiv.org/html/2604.10532#S4.SS4",
-      "https://arxiv.org/html/2604.10532#A1.SSx4"
+      "https://arxiv.org/html/2604.10532v1#S4.SS4",
+      "https://arxiv.org/html/2604.10532v1#A1.SSx4"
     ],
     "verification_note": "官方日程题名对应赛报的 YuFans 方案。赛报第 4.4 节同时写明一步扩散和测试时 IQA 优化，附录 A 列出完整队员名单。",
     "related_source": {
       "title": "One-Step Diffusion Meets Test-Time IQA Optimization for Real-World Face Restoration",
       "original_url": "https://cvlai.net/ntire/2026/#schedule:~:text=%23%20268-2%3A",
       "url": "https://openaccess.thecvf.com/content/CVPR2026W/NTIRE/papers/Wang_The_Second_Challenge_on_Real-World_Face_Restoration_at_NTIRE_2026_CVPRW_2026_paper.pdf#page=6",
-      "label": "NTIRE 挑战报告（FengFans 团队章节）",
-      "verified_at": "2026-12-02"
+      "label": "NTIRE 挑战报告（YuFans 团队章节）",
+      "verified_at": "2026-12-03"
     }
   },
   "ntire-2026-poster-203-2": {
