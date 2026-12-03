@@ -49955,6 +49955,13 @@
       "url": "https://cleanslate-unlearning.github.io/",
       "label": "官方日程列出的资源",
       "evidence_url": "https://neurips.cc/virtual/2026/poster/154627"
+    },
+    "presentation_media": {
+      "title": "What to Forget in Unlearning? Forget Set Curation for Language Models",
+      "original_url": "https://openreview.net/forum?id=CB3S2eQqCk",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/154627",
+      "url": "https://neurips.cc/media/PosterPDFs/NeurIPS%202026/154627.png",
+      "label": "NeurIPS 官方海报"
     }
   },
   "JmP1iLzzlJ": {
@@ -60838,6 +60845,13 @@
       "url": "https://actonomy-agents.github.io/",
       "label": "官方日程列出的资源",
       "evidence_url": "https://neurips.cc/virtual/2026/poster/139461"
+    },
+    "presentation_media": {
+      "title": "How to Interpret Agent Behavior",
+      "original_url": "https://openreview.net/forum?id=OKUrsqKlq5",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/139461",
+      "url": "https://neurips.cc/media/PosterPDFs/NeurIPS%202026/139461.png",
+      "label": "NeurIPS 官方海报"
     }
   },
   "lSZXrNId2d": {
@@ -69891,6 +69905,13 @@
       "url": "https://github.com/amazon-science/dualkv-flash-attn-for-rl",
       "label": "官方日程列出的资源",
       "evidence_url": "https://neurips.cc/virtual/2026/poster/148696"
+    },
+    "presentation_media": {
+      "title": "DualKV: Shared-Prompt Flash Attention for Efficient RL Training with Large Rollouts and Long Contexts",
+      "original_url": "https://neurips.cc/virtual/2026/poster/148696",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/148696",
+      "url": "https://neurips.cc/media/PosterPDFs/NeurIPS%202026/148696.png",
+      "label": "NeurIPS 官方海报"
     }
   },
   "rtIvlv5N1r": {
@@ -71182,6 +71203,13 @@
       "url": "https://github.com/OPPO-PersonalAI/SMTL",
       "label": "官方日程列出的资源",
       "evidence_url": "https://neurips.cc/virtual/2026/poster/153611"
+    },
+    "presentation_media": {
+      "title": "Search More, Think Less: Rethinking Long-Horizon Agentic Search for Efficiency and Generalization",
+      "original_url": "https://openreview.net/forum?id=K5rru6CDQC",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/153611",
+      "url": "https://neurips.cc/media/PosterPDFs/NeurIPS%202026/153611.png",
+      "label": "NeurIPS 官方海报"
     }
   },
   "xULFTd3ead": {
@@ -86780,6 +86808,24 @@
       "url": "https://neurips.cc/media/PosterPDFs/NeurIPS%202026/150137.png",
       "label": "NeurIPS 官方海报",
       "evidence_url": "https://neurips.cc/virtual/2026/poster/150137"
+    }
+  },
+  "IT1grxElZr": {
+    "related_source": {
+      "title": "Not Just Oversmoothing: Detecting Echo Chamber Effect in Graph Neural Networks",
+      "original_url": "https://openreview.net/forum?id=IT1grxElZr",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/153822",
+      "url": "https://neurips.cc/media/PosterPDFs/NeurIPS%202026/153822.png",
+      "label": "NeurIPS 官方海报"
+    }
+  },
+  "5GGreyp28W": {
+    "related_source": {
+      "title": "Optimizing Computational-Statistical Runtime for Wasserstein Distance Estimation",
+      "original_url": "https://neurips.cc/virtual/2026/poster/155480",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/155480",
+      "url": "https://neurips.cc/media/PosterPDFs/NeurIPS%202026/155480.png",
+      "label": "NeurIPS 官方海报"
     }
   }
 }
