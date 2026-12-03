@@ -17,7 +17,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from scripts.sync_library import Cache, DATA, base, clean, write_json, write_papers
 from scripts.openreview_tracks import NEURIPS_TRACKS
 from scripts.paper_keywords import public_author_names
-from scripts.paper_links import openreview_id, program_presentation_media, program_resource_url, valid_forum, verified_links
+from scripts.paper_links import is_non_media_resource, openreview_id, program_presentation_media, program_resource_url, valid_forum, verified_links
 
 PRESENTATION_LABELS = ("Oral", "Spotlight", "Poster")
 PROGRAM_URL = "https://neurips.cc/static/virtual/data/neurips-{}-orals-posters.json"
@@ -390,31 +390,45 @@ def record_program_resources(year, papers, events, tracks, directory):
             continue
         forum = openreview_id(event.get("paper_url"))
         paper = by_id.get(forum)
-        if not paper or not valid_forum(forum) or links.get(forum, {}).get("related_source"):
+        if not paper or not valid_forum(forum):
             continue
         path = event.get("virtualsite_url")
         titles = (paper["title"], *paper.get("title_aliases", ()))
         if path != f"/virtual/{year}/poster/{event['id']}" or title_key(event["name"]) not in map(title_key, titles):
             continue
-        existing = [paper.get(field) for field in ("paper_url", "pdf_url", "program_url", "arxiv_url")]
-        existing.append(links.get(forum, {}).get("arxiv_url"))
+        current = links.get(forum, {})
+        existing = {paper.get(field) for field in ("paper_url", "pdf_url", "program_url", "arxiv_url")}
+        existing.add(current.get("arxiv_url"))
         url = program_resource_url(event.get("url"))
-        label = "官方日程列出的资源"
-        if (not url or url in existing or urlsplit(url).hostname in
-                {"arxiv.org", "doi.org", "openreview.net", "neurips.cc", "proceedings.neurips.cc"}):
-            media, label = program_presentation_media("neurips", year, event)
-            url = "https://neurips.cc" + media if media else ""
-        if not url or url in existing:
+        media_path, media_label = program_presentation_media("neurips", year, event)
+        media_url = "https://neurips.cc" + media_path if media_path else ""
+        evidence = {"title": paper["title"], "original_url": paper["paper_url"],
+                    "evidence_url": "https://neurips.cc" + path}
+        media = {**evidence, "url": media_url, "label": media_label} if media_url and media_url not in existing else None
+        primary = current.get("related_source")
+        additions = {}
+        if not primary:
+            if (url and url not in existing and urlsplit(url).hostname not in
+                    {"arxiv.org", "doi.org", "openreview.net", "neurips.cc", "proceedings.neurips.cc"}):
+                primary = {**evidence, "url": url, "label": "官方日程列出的资源"}
+            else:
+                primary = media
+            if primary:
+                additions["related_source"] = primary
+        previous_media = current.get("presentation_media", {})
+        if (media and is_non_media_resource(primary) and media["url"] != primary["url"]
+                and media != previous_media
+                and not (previous_media.get("label", "").endswith(" 官方幻灯片") and media_label.endswith(" 官方海报"))):
+            additions["presentation_media"] = media
+        if not additions:
             continue
-        record = {"title": paper["title"], "original_url": paper["paper_url"], "url": url,
-                  "label": label, "evidence_url": "https://neurips.cc" + path}
-        if resources.setdefault(forum, record) != record:
+        if resources.setdefault(forum, additions) != additions:
             conflicts.add(forum)
     for forum in conflicts:
         del resources[forum]
     if resources:
-        for forum, record in resources.items():
-            links.setdefault(forum, {})["related_source"] = record
+        for forum, records in resources.items():
+            links.setdefault(forum, {}).update(records)
         write_json(directory / f"neurips-{year}.json", links)
     return len(resources)
 

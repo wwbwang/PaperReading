@@ -13,7 +13,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from scripts.abstract_arxiv_snapshot import latin_roster
 from scripts.abstract_backfill import read_entries, title_key
 from scripts.abstract_preprints import public_roster
-from scripts.paper_links import program_presentation_media, program_resource_url, verified_links
+from scripts.paper_links import is_non_media_resource, program_presentation_media, program_resource_url, verified_links
 from scripts.sync_library import Cache, DATA, write_json
 
 EDITIONS = ("cvpr/2025", "cvpr/2026", "iccv/2025", "eccv/2026", "wacv/2026", "wacv/2027")
@@ -86,22 +86,18 @@ def match_resources(venue, year, papers, events, links):
     return {paper_id: record for paper_id, record in resources.items() if paper_id not in conflicts}
 
 
-def has_non_media_resource(link):
-    resource = link.get("related_source")
-    return resource and not resource["label"].endswith((" 官方海报", " 官方幻灯片"))
-
-
 def match_presentation_media(venue, year, papers, events, links):
     site = schedule_site(venue)
     media, conflicts = {}, set()
     for paper, event, poster in matching_posters(venue, year, papers, events):
         paper_id = paper["id"]
         current = links.get(paper_id, {})
-        if not has_non_media_resource(current):
+        primary = current.get("related_source")
+        if not is_non_media_resource(primary):
             continue
         path, label = program_presentation_media(venue, year, event)
         existing = current.get("presentation_media", {})
-        if not path or site + path == current["related_source"]["url"]:
+        if not path or site + path == primary["url"]:
             continue
         if existing.get("label", "").endswith(" 官方幻灯片") and label.endswith(" 官方海报"):
             continue
@@ -181,7 +177,7 @@ def sync(edition, *, refresh=False):
         media = match_cvpr_media(papers, markup, links, poster_ids)
         for paper_id, record in media.items():
             links.setdefault(paper_id, {})["related_source"] = record
-        secondary_papers = [paper for paper in papers if has_non_media_resource(links.get(paper["id"], {}))]
+        secondary_papers = [paper for paper in papers if is_non_media_resource(links.get(paper["id"], {}).get("related_source"))]
         existing_media = {paper["id"]: {"related_source": current}
                           for paper in secondary_papers if (current := secondary_media.get(paper["id"])
                                                             or links[paper["id"]].get("presentation_media"))}

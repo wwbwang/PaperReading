@@ -94,6 +94,10 @@ def matched_related_source(paper, record, *, field="related_source"):
     return None
 
 
+def is_non_media_resource(resource):
+    return bool(resource and not resource["label"].endswith((" 官方海报", " 官方幻灯片")))
+
+
 def publication_exclusions(venue, year, library=LINKS.parent):
     path = library / "presentations/excluded-publication-records.jsonl"
     entries = (json.loads(line) for line in path.read_text().splitlines()) if path.is_file() else ()

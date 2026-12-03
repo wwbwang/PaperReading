@@ -83,6 +83,13 @@ class NeurIPSProgramTests(unittest.TestCase):
             self.assertEqual(source["url"], "https://neurips.cc" + slides["uri"])
             self.assertEqual(source["label"], "NeurIPS 官方幻灯片")
             path.unlink()
+            project = dict(public, url="https://github.com/author/project")
+            self.assertEqual(record_program_resources(2026, [paper], [project], {"main"}, directory), 1)
+            sources = json.loads(path.read_text())[forum]
+            self.assertEqual(sources["related_source"]["url"], project["url"])
+            self.assertEqual(sources["presentation_media"], source)
+            self.assertEqual(record_program_resources(2026, [paper], [project], {"main"}, directory), 0)
+            path.unlink()
             self.assertEqual(record_program_resources(2026, [paper], [dict(public, eventmedia=[poster])],
                                                       {"main"}, directory), 1)
             self.assertEqual(json.loads(path.read_text())[forum]["related_source"]["url"],
