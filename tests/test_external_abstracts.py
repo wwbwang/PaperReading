@@ -101,12 +101,14 @@ class ExternalAbstractTests(unittest.TestCase):
         for path in ("https://strathprints.strath.ac.uk/97419/",
                      "https://irislab.cau.ac.kr/2026/06/27/workshop-icipw26.html",
                      "https://xzhang9308.github.io/publications/#zhu2026prunewithconfidence",
+                     "https://mail-research.com/publications/#yang2026triggercraft",
                      "https://aclanthology.org/2025.findings-acl.1191/",
                      "https://sites.google.com/nitech.jp/tamaki-lab/%E7%99%BA%E8%A1%A8%E8%AB%96%E6%96%87"
                      "#:~:text=Frame%20Selection%20for%20Long%2DVideo%20QA%20Data"):
             self.assertTrue(valid_reading_url(path))
             self.assertFalse(valid_reading_url(path.replace("https://", "https://example.org@")))
         self.assertFalse(valid_reading_url("https://xzhang9308.github.io/publications/"))
+        self.assertFalse(valid_reading_url("https://mail-research.com/publications/"))
         self.assertFalse(valid_reading_url("https://strathprints.strath.ac.uk/"))
         self.assertFalse(valid_reading_url("https://aclanthology.org/volumes/2025.findings-acl/"))
         self.assertFalse(valid_reading_url("https://sites.google.com/nitech.jp/tamaki-lab/"))

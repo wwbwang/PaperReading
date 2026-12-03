@@ -442,7 +442,7 @@ arXiv 元数据刷新会重新核对自动按题名和作者匹配的记录。�
 
 从作者 PDF 提取摘要需要 Poppler 的 `pdftotext`。缺少该工具时，多来源批处理会继续核对其他来源，并报告 PDF 步骤未执行。
 
-自动补查读取目录记录的快照路径，并跳过已核实的勘误、撤除通知、社论和编者按。2026 年 12 月 3 日核对的 156,065 条记录中，152,759 条有站内摘要，68 条单独展示作者稿摘要，2,944 条提供外部摘要入口。另有 49 条出版通知和编辑文章未提供摘要。其余 245 条缺少可读摘要，其中 ACCV 2026 有 212 条，ICIP 2026 有 17 条。Pattern Recognition 2025–2027 缺少三种摘要入口的 19 条均为已核实的出版通知。
+自动补查读取目录记录的快照路径，并跳过已核实的勘误、撤除通知、社论和编者按。2026 年 12 月 3 日核对的 156,065 条记录中，152,759 条有站内摘要，68 条单独展示作者稿摘要，2,945 条提供外部摘要入口。另有 49 条出版通知和编辑文章未提供摘要。其余 244 条缺少可读摘要，其中 ACCV 2026 有 211 条，ICIP 2026 有 17 条。Pattern Recognition 2025–2027 缺少三种摘要入口的 19 条均为已核实的出版通知。
 
 12 月 3 日从 PubMed 公开接口按正式 DOI 与题名核对并导入 TIP 2026 的 8 条和 TPAMI 2026 的 7 条出版摘要。其中 8 篇原先没有可读摘要，6 篇原有外部摘要入口，1 篇原来显示作者稿摘要。TPAMI 2026 的 1,361 条研究记录均可站内阅读摘要，另有 2 条出版通知。TIP 2026 的 870 条记录均有可读摘要，其中 1 条仍使用作者稿。[TIP 来源记录](library/abstracts/tip-2026.jsonl) · [TPAMI 来源记录](library/abstracts/tpami-2026.jsonl)
 
@@ -515,6 +515,8 @@ EviGraph 添加作者实验室发布的 MIRU 2026 日语报告摘要入口。两
 ACCV 2026 再补入 5 个作者资料入口。Robust Local Optimization 和 Chain-of-Prompts 提供作者项目页，DiffGround 与 MSO-Diff 的仓库标注为暂未发布代码。VDRShadow 的作者机构公告使用先前题名，已按五位作者和官方日程中的题名变体关联。该记录的摘要仍待公开。[Robust Local Optimization 作者项目](https://localoptimizationdoneright.github.io/) · [Chain-of-Prompts 作者项目](https://shjo-april.github.io/Chain-of-Prompts/) · [VDRShadow 作者机构公告](https://www.meiji.ac.jp/cip/english/news/2026/g7jb3t0000000b6c.html)
 
 12 月 3 日按论文首页题名与全部署名补入 PhysGA 和 TAOSV 的摘要、原始关键词及上海交大作者实验室托管的 PDF。两条记录均保存 PDF 的 SHA-256。另为 MACRO、MomentumDiff、Learning Across Layers and Time、NOLA-IR 补入作者仓库，MomentumDiff 标为简化版复现代码。378 篇中仍有 212 篇暂缺可核实的摘要。 [上海交大实验室论文目录](https://cvl.sjtu.edu.cn/publications/paper) · [官方日程](https://accv2026.org/conference-program/) · [逐篇资源关联](library/paper-links/accv-2026.json)
+
+12 月 3 日再查，CVF 论文集仍返回 404。按 212 条缺少可读摘要的记录及已知旧题名核对 DataCite 的 arXiv 登记，本次未匹配到新的作者稿。逐篇核实另补入一条作者目录的摘要入口和三条作者或院校的论文目录入口，剩 211 条暂缺摘要。另用 ACCV 2024 官方论文集的首、中、末三篇实测了现有摘要和 PDF 导入流程。 [CVF 往届论文集](https://openaccess.thecvf.com/ACCV2024?day=all) · [北海道大学录取说明](https://www-lmd.ist.hokudai.ac.jp/news/23831/) · [中研院论文目录](https://homepage.citi.sinica.edu.tw/pages/pullpull/publications_en.html)
 
 ACCV 全量同步时同时读取录取名单和日程。日程变动会更新展示类型，已有论文 ID 继续有效。论文暂时从日程移除时，按录取记录、题名和全体作者核对后保留已有 OpenReview 链接。已核实的旧日程题名可用于重新关联 CVF 摘要及 PDF。遇到名单缺失或与日程无法逐篇对应时，保留上次可用的快照。
 

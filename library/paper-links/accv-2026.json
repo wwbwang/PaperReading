@@ -1130,5 +1130,35 @@
       "evidence_url": "https://github.com/Siroming/MACRO-ACCV2026#citation",
       "verified_at": "2026-12-03"
     }
+  },
+  "0I2g19tYyA": {
+    "related_source": {
+      "title": "Risk-Controlled Adaptive Visual Token Compression for Long-Video Multimodal Language Models",
+      "original_url": "https://openreview.net/forum?id=0I2g19tYyA",
+      "url": "https://haythamfayek.com/publications/#:~:text=Risk%2DControlled%20Adaptive%20Visual%20Token%20Compression%20for%20Long%2DVideo%20Multimodal%20Language%20Models",
+      "label": "作者论文目录",
+      "evidence_url": "https://haythamfayek.com/publications/",
+      "verification_note": "作者 Haytham M. Fayek 的论文目录列出与官方日程一致的题名、三个作者和 ACCV 2026，提供该条目的 BibTeX。"
+    }
+  },
+  "2GEUbpARlL": {
+    "related_source": {
+      "title": "Spatial Head-guided Contrastive Decoding for Hallucination Mitigation in Large Vision-Language Models",
+      "original_url": "https://openreview.net/forum?id=2GEUbpARlL",
+      "url": "https://homepage.citi.sinica.edu.tw/pages/pullpull/publications_en.html#:~:text=Spatial%20Head%2Dguided%20Contrastive%20Decoding%20for%20Hallucination%20Mitigation%20in%20Large%20Vision%2DLanguage%20Models",
+      "label": "作者机构论文目录",
+      "evidence_url": "https://homepage.citi.sinica.edu.tw/pages/pullpull/publications_en.html",
+      "verification_note": "中研院作者 Jun-Cheng Chen 的机构论文目录列出同题、四位作者和 ACCV，与会议正式署名一致。"
+    }
+  },
+  "kQfuQgomR6": {
+    "related_source": {
+      "title": "VFM-3DAD: Language-Free Zero-shot 3D Anomaly Detection via Visual Foundation Models",
+      "original_url": "https://openreview.net/forum?id=kQfuQgomR6",
+      "url": "https://www-lmd.ist.hokudai.ac.jp/news/23831/#:~:text=VFM%2D3DAD%3A%20Language%2DFree%20Zero%2Dshot%203D%20Anomaly%20Detection%20via%20Visual%20Foundation%20Models",
+      "label": "作者机构录取说明",
+      "evidence_url": "https://www-lmd.ist.hokudai.ac.jp/news/23831/",
+      "verification_note": "北海道大学实验室的 ACCV 2026 公告列出同题和全部五位作者，与官方日程一致。"
+    }
   }
 }

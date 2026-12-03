@@ -84,7 +84,7 @@ def valid_reading_url(url):
     if parts.netloc == "underline.io":
         return (parts.query == "tab=abstract" and not parts.fragment
                 and re.fullmatch(r"/events/[0-9]+/posters/[0-9]+/poster/[0-9]+-[a-z0-9-]+", parts.path) is not None)
-    if parts.netloc == "xzhang9308.github.io":
+    if parts.netloc in {"xzhang9308.github.io", "mail-research.com"}:
         return (parts.path == "/publications/" and not parts.query
                 and re.fullmatch(r"[a-z]+[0-9]{4}[a-z0-9]+", parts.fragment) is not None)
     if parts.netloc == "sites.google.com":
