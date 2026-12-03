@@ -123,6 +123,25 @@ test("recovery leaves ambiguous macros and valid row breaks alone", () => {
   }
 });
 
+test("literal percent signs, colors and published character escapes render correctly", () => {
+  for (const [source, expected] of [
+    [String.raw`12\\%+5`, String.raw`12\%+5`],
+    [String.raw`\mathbf{7.27\\%}`, String.raw`\mathbf{7.27\%}`],
+    [String.raw`\textbf{80\\% less}`, String.raw`\textbf{80\% less}`],
+    [String.raw`\\textcolor{#148e6f}{\\textbf{GLM-4.7-Flash}}`, String.raw`\textcolor{#148e6f}{\textbf{GLM-4.7-Flash}}`],
+    [String.raw`\textdegree{}`, String.raw`\text{°}`],
+    [String.raw`\unicode{x2013}`, String.raw`\text{–}`],
+    ["p&gt;0", "p>0"],
+    ["&sim;11", String.raw`\sim{}11`],
+  ]) {
+    assert.equal(renderTex(katex, { tex: source, display: false }), katex.renderToString(expected, mathOptions(false)));
+  }
+  const rows = String.raw`\begin{gather}a\\% explain the first row
+  b\end{gather}`;
+  assert.equal(renderTex(katex, { tex: rows, display: true }), katex.renderToString(rows, mathOptions(true)));
+  assert.throws(() => renderTex(katex, { tex: String.raw`\unicode{x0041}` }), /Undefined control sequence/);
+});
+
 test("inline and display math, escaped delimiters, braces, and paragraphs", () => {
   const parts = abstractParts(String.raw`A $x_1$; \(y^2\).
 

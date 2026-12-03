@@ -3,6 +3,8 @@ const delimiters = [["$$", "$$", true], ["\\[", "\\]", true], ["\\(", "\\)", fal
 const displayEnvironment = /\\begin\{((?:align|equation)\*?)\}/y;
 const dashCommand = /\\(textemdash|textendash)\b(?:\{\})?/y;
 const dashes = { textemdash: "—", textendash: "–" };
+const unicodeDashes = { 2013: dashes.textendash, 2014: dashes.textemdash };
+const mathEntities = { gt: ">", lt: "<", sim: "\\sim{}" };
 const textTags = new Map(Object.entries({
   textbf: "strong", textit: "em", emph: "em", underline: "u", texttt: "code",
   textsuperscript: "sup", textsubscript: "sub", textsc: "span", textsf: "span",
@@ -50,6 +52,9 @@ export function normalizeTex(tex) {
   if (wrapped && !/\\[()]/.test(wrapped[1])) tex = wrapped[1];
   if (!tex.includes("\\begin{")) {
     tex = tex.replace(/(?<!\\)\\\\(?=(?:textbf|textit|textnormal|textrm|textsf|texttt|mathbf|mathrm|mathit|mathcal|mathbb|boldsymbol|operatorname|frac|dfrac|tfrac|sqrt)\b)/g, "\\");
+    // On a single line KaTeX can accept this as a row break followed by a
+    // comment. Preserve the numeric percentage before the first parse.
+    if (!/[\r\n]/.test(tex)) tex = tex.replace(/(?<=\d)\\\\%/g, "\\%");
   }
   return tex.replace(/(?<!\\)\\(textemdash|textendash)\b(?:\{\})?/g, (_, name) => `\\text{${dashes[name]}}`);
 }
@@ -73,11 +78,14 @@ function repairTex(tex) {
   const repaired = tex
     .replace(/(?<!\\)(\^(?:\{\s*)?)\\\*/g, "$1\\ast")
     .replace(/(?<!\\)\\texttt\{\\<([\w:/.-]+)\\>\}/g, "\\texttt{<$1>}")
-    .replace(/(?<!\\)(\\(?:left|middle|right))\\{2,3}(?=[{}|])/g, "$1\\");
+    .replace(/(?<!\\)(\\(?:left|middle|right))\\{2,3}(?=[{}|])/g, "$1\\")
+    .replace(/(?<!\\)\\textdegree\b(?:\{\})?/g, "\\text{°}")
+    .replace(/(?<!\\)\\unicode\{x(201[34])\}/g, (_, code) => `\\text{${unicodeDashes[code]}}`)
+    .replace(/&(gt|lt|sim);/g, (_, name) => mathEntities[name]);
 
   // A double backslash can be a deliberate row break inside an environment.
   if (repaired.includes("\\begin{")) return repaired;
-  return repaired.replace(/(?<!\\)\\\\(?=(?:ast|circ|epsilon|frac|ge|in|infty|le|mathbb|mathcal|mathrm|mu|sim|sqrt|tau|text|times|top)\b|[#$|])/g, "\\");
+  return repaired.replace(/(?<!\\)\\\\(?=(?:ast|circ|epsilon|frac|ge|in|infty|le|mathbb|mathcal|mathrm|mu|sim|sqrt|tau|text|textcolor|times|top)\b|[%#$|])/g, "\\");
 }
 
 export function renderTex(katex, part) {
