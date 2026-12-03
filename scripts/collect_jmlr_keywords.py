@@ -13,7 +13,7 @@ from urllib.request import Request, urlopen
 import unicodedata
 
 from scripts.abstract_backfill import LIBRARY, read_entries, title_key
-from scripts.paper_keywords import author_search_text
+from scripts.paper_keywords import author_search_text, pdf_keyword_terms
 from scripts.sync_library import write_papers
 
 EDITIONS = ("icml/2025", "icml/2026", "neurips/2025", "neurips/2026")
@@ -53,19 +53,7 @@ def manuscript_keywords(text, paper):
     if not (label := KEYWORDS.search(front)):
         return []
     value = FOOTER.split(front[label.end():], maxsplit=1)[0].strip()
-    evidence = unicodedata.normalize("NFKC", paper["title"] + "\n" + text).casefold()
-
-    def join_word(match):
-        left, right = match.groups()
-        joined, hyphenated = left + right, left + "-" + right
-        if (re.search(r"\b" + re.escape(joined.casefold()) + r"\b", evidence)
-                and not re.search(r"\b" + re.escape(hyphenated.casefold()) + r"\b", evidence)):
-            return joined
-        return hyphenated
-
-    value = re.sub(r"(\w+)-[ \t]*\n[ \t]*(\w+)", join_word, value)
-    terms = [term.strip() for term in re.split(r";|,(?![^()]*\))", " ".join(value.split()).removesuffix("."))]
-    return terms if all(0 < len(term) <= 120 for term in terms) else []
+    return pdf_keyword_terms(value, paper["title"] + "\n" + text)
 
 
 def read_pdf(url, cache_file):

@@ -57,6 +57,19 @@ class KeywordTests(unittest.TestCase):
         self.assertEqual(collect.manuscript_keywords(front + body, paper), [])
         self.assertEqual(collect.manuscript_keywords(front + terms + body, {**paper, "authors": ["Other Author"]}), [])
 
+    def test_arxiv_pdf_keywords_handle_a_first_page_journal_footnote(self):
+        paper = {"title": "Distributional Learning"}
+        front = "Distributional Learning\nZoe Nguyen\nAbstract\nWe study policy learning.\n"
+        body = "1. Introduction\nThis section discusses reinforcement learning.\n"
+        note = "MSC2020 subject classifications: 68T05.\nKey words and phrases.Rein-\nforcement learning, policy learning.\nThe research of Z. Nguyen is supported by a grant.\n1\narXiv:2604.12345v1\n"
+        collect = collect_arxiv_keywords.author_pdf_keywords
+        self.assertEqual(collect([front + body + note, "Keywords: later-page text."], paper),
+                         ["Reinforcement learning", "policy learning"])
+        self.assertEqual(collect([front + "Keywords: Online learning.\n∗Department of Statistics.\n" + body], paper),
+                         ["Online learning"])
+        self.assertEqual(collect([front + body + "Keywords: cited examples.\n", note], paper), [])
+        self.assertEqual(collect([front + body + note], {"title": "Different paper"}), [])
+
     def test_arxiv_keyword_collection_keeps_progress_and_stops_at_rate_limit(self):
         entry = {"id": "first", "title": "One", "keywords": ["Image restoration"],
                  "source_url": "https://arxiv.org/html/2611.11111v1"}

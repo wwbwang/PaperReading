@@ -16,6 +16,23 @@ def keyword_search_text(value):
     return re.sub(r"[\W_]+", " ", text).strip()
 
 
+def pdf_keyword_terms(value, document):
+    """Join wrapped keyword text using complete words elsewhere in the manuscript."""
+    evidence = unicodedata.normalize("NFKC", document).casefold()
+
+    def join_word(match):
+        left, right = match.groups()
+        joined, hyphenated = left + right, left + "-" + right
+        if (re.search(r"\b" + re.escape(joined.casefold()) + r"\b", evidence)
+                and not re.search(r"\b" + re.escape(hyphenated.casefold()) + r"\b", evidence)):
+            return joined
+        return hyphenated
+
+    value = re.sub(r"(\w+)-[ \t]*\n[ \t]*(\w+)", join_word, unicodedata.normalize("NFKC", value))
+    terms = [term.strip() for term in re.split(r";|,(?![^()]*\))", " ".join(value.split()).removesuffix("."))]
+    return terms if all(0 < len(term) <= 120 for term in terms) else []
+
+
 def author_search_text(value):
     text = unicodedata.normalize("NFKC", value or "").casefold()
     if not text.isascii():
