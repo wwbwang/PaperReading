@@ -210,6 +210,44 @@
       ],
       "identity_evidence": "核对正式题名及出版 DOI 后，出版方登记中的作者单位为 School of Intelligence Science and Technology, Nanjing University, Suzhou, China，与关注档案相符。",
       "publisher_source_sha256": "7bcd311186141286293465fb6b57b67a729c91989272a065863d07ccc9500c87"
+    },
+    {
+      "title": "A²SR: Any-Resolution and Any-Step Diffusion Image Super Resolution with Pure ConvNets",
+      "venue": "ICIP 2026",
+      "url": "https://api.crossref.org/works/10.1109/icip61757.2026.11630461",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://doi.org/10.1109/icip61757.2026.11630461",
+        "https://api.crossref.org/works/10.1109/icip61757.2026.11630461",
+        "https://njusz.nju.edu.cn/4e/74/c53016a675444/page.htm"
+      ],
+      "identity_evidence": "正式题名及 DOI 对应的出版方登记将 Kai Zhang 的单位列为 Nanjing University，与关注档案相符。",
+      "publisher_source_sha256": "a23ce81d0a5011893eabdb6a40a32d752699acf4f5fb1d6940440000505b7c36"
+    },
+    {
+      "title": "Enhancing Low-Light Images: A Synthetic Data Perspective on Practical and Generalizable Solutions",
+      "venue": "AAAI 2025",
+      "url": "https://ojs.aaai.org/index.php/AAAI/article/download/32617/34772#page=1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://doi.org/10.1609/aaai.v39i6.32617",
+        "https://ojs.aaai.org/index.php/AAAI/article/download/32617/34772#page=1",
+        "https://njusz.nju.edu.cn/4e/74/c53016a675444/page.htm"
+      ],
+      "identity_evidence": "正式论文首页把 Kai Zhang 署名关联至 南京大学苏州智能科学与技术学院。"
+    },
+    {
+      "title": "STAR: Spatial-Temporal Augmentation with Text-to-Video Models for Real-World Video Super-Resolution",
+      "venue": "ICCV 2025",
+      "url": "https://openaccess.thecvf.com/content/ICCV2025/papers/Xie_STAR_Spatial-Temporal_Augmentation_with_Text-to-Video_Models_for_Real-World_Video_Super-Resolution_ICCV_2025_paper.pdf#page=1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openaccess.thecvf.com/content/ICCV2025/html/Xie_STAR_Spatial-Temporal_Augmentation_with_Text-to-Video_Models_for_Real-World_Video_Super-Resolution_ICCV_2025_paper.html",
+        "https://openaccess.thecvf.com/content/ICCV2025/papers/Xie_STAR_Spatial-Temporal_Augmentation_with_Text-to-Video_Models_for_Real-World_Video_Super-Resolution_ICCV_2025_paper.pdf#page=1",
+        "https://njusz.nju.edu.cn/4e/74/c53016a675444/page.htm"
+      ],
+      "identity_evidence": "正式论文首页把 Kai Zhang 署名关联至 南京大学。",
+      "publisher_source_sha256": "de9435e4d9199ba804c7684d63d71960fce134b239382980a0aa4b8a3d2ab7e4"
     }
   ],
   "excluded_records": [
@@ -901,6 +939,130 @@
       ],
       "identity_evidence": "正式题名及 DOI 对应的出版方登记将同名作者关联至 Northwestern Polytechnical University。",
       "publisher_source_sha256": "e0732c2e61f39af2bdf106b387ee60d92fba19ae455896a76fca310df9725bc5"
+    },
+    {
+      "key": "icassp/2025/d47172361322e962b1323b1d",
+      "title": "Constraint-Awareness and Graph Reasoning for Temporal Question Answering",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://doi.org/10.1109/icassp49660.2025.10890668",
+        "https://api.crossref.org/works/10.1109/icassp49660.2025.10890668"
+      ],
+      "identity_evidence": "正式题名和 DOI 对应的出版方登记将同名作者的单位列为 东方财富信息股份有限公司。",
+      "publisher_source_sha256": "8d392b9213f7c94b0a21e0af06d5c8527bc174e9ffc85e348b372fb00f8effb0"
+    },
+    {
+      "key": "icassp/2025/a13ece71051e71e9b7bc535e",
+      "title": "SentiFormer: Metadata Enhanced Transformer for Image Sentiment Analysis",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://doi.org/10.1109/icassp49660.2025.10889954",
+        "https://api.crossref.org/works/10.1109/icassp49660.2025.10889954"
+      ],
+      "identity_evidence": "正式题名和 DOI 对应的出版方登记将同名作者的单位列为 中国科学技术大学。",
+      "publisher_source_sha256": "08c9a3bd4df92a61f94398d2f4907839d4b7460dc21315068235aab4a773ed83"
+    },
+    {
+      "key": "icip/2025/5c131d99f0830099d284ce95",
+      "title": "Coding-Information Based Improvement For In-Loop Filters Beyond VVC",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://doi.org/10.1109/icip55913.2025.11084546",
+        "https://api.crossref.org/works/10.1109/icip55913.2025.11084546"
+      ],
+      "identity_evidence": "正式题名和 DOI 对应的出版方登记将同名作者的单位列为 字节跳动多媒体实验室。",
+      "publisher_source_sha256": "db5243d83815ef9a555b5392aaf7492e2e3878f3a0acc591f7811caeb604b1d3"
+    },
+    {
+      "key": "eccv/2026/84e846f9fa8e14baad9ff5f1",
+      "title": "Argus: Metric Panoramic 3D Reconstruction for Indoor Scenes",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://link.springer.com/chapter/10.1007/978-3-032-37369-4_34",
+        "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/1488.pdf#page=1"
+      ],
+      "identity_evidence": "正式论文首页的作者单位编号把同名作者关联至 如视（Realsee）。",
+      "publisher_source_sha256": "db64065dc5278fee10201069020e8e7d7e09f778aa1b32bd451837144358bcb9"
+    },
+    {
+      "key": "eccv/2026/56e3b57270be94de7508bd72",
+      "title": "STAT: Soft Tail-dropping for Adaptive Visual Tokenization",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://link.springer.com/chapter/10.1007/978-3-032-37553-7_24",
+        "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/6428.pdf#page=1",
+        "https://kai-46.github.io/website/"
+      ],
+      "identity_evidence": "正式论文首页的作者单位编号把同名作者关联至 Adobe。",
+      "publisher_source_sha256": "21d8e79bee406b5f37ad5653ee2bdd371f161b46f558907c4be9bcb8cee1021e"
+    },
+    {
+      "key": "cvpr/2025/33854",
+      "title": "RandAR: Decoder-only Autoregressive Visual Generation in Random Orders",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openaccess.thecvf.com/content/CVPR2025/html/Pang_RandAR_Decoder-only_Autoregressive_Visual_Generation_in_Random_Orders_CVPR_2025_paper.html",
+        "https://openaccess.thecvf.com/content/CVPR2025/papers/Pang_RandAR_Decoder-only_Autoregressive_Visual_Generation_in_Random_Orders_CVPR_2025_paper.pdf#page=1",
+        "https://kai-46.github.io/website/"
+      ],
+      "identity_evidence": "正式论文首页的作者单位编号把同名作者关联至 Adobe Research。",
+      "publisher_source_sha256": "c784de4129503e02c69c2d4c64b75ef67fb5d03360afdbd1a051347168acada8"
+    },
+    {
+      "key": "iccv/2025/747",
+      "title": "Long-LRM: Long-sequence Large Reconstruction Model for Wide-coverage Gaussian Splats",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openaccess.thecvf.com/content/ICCV2025/html/Ziwen_Long-LRM_Long-sequence_Large_Reconstruction_Model_for_Wide-coverage_Gaussian_Splats_ICCV_2025_paper.html",
+        "https://openaccess.thecvf.com/content/ICCV2025/papers/Ziwen_Long-LRM_Long-sequence_Large_Reconstruction_Model_for_Wide-coverage_Gaussian_Splats_ICCV_2025_paper.pdf#page=1",
+        "https://kai-46.github.io/website/"
+      ],
+      "identity_evidence": "正式论文首页的作者单位编号把同名作者关联至 Adobe Research。",
+      "publisher_source_sha256": "7812dce78aee5e0e440beb955b07076f543595562abff287b18b1a8740314d36"
+    },
+    {
+      "key": "iccv/2025/141",
+      "title": "RayZer: A Self-supervised Large View Synthesis Model",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openaccess.thecvf.com/content/ICCV2025/html/Jiang_RayZer_A_Self-supervised_Large_View_Synthesis_Model_ICCV_2025_paper.html",
+        "https://openaccess.thecvf.com/content/ICCV2025/papers/Jiang_RayZer_A_Self-supervised_Large_View_Synthesis_Model_ICCV_2025_paper.pdf#page=1",
+        "https://kai-46.github.io/website/"
+      ],
+      "identity_evidence": "正式论文首页的作者单位编号把同名作者关联至 Adobe Research。",
+      "publisher_source_sha256": "dbe765305869974171a9be663fea35d367dae0f24634b0b501bc0463a56b9336"
+    },
+    {
+      "key": "ijcai/2025/d5f156697deb118a890d2822",
+      "title": "Decoupling and Reconstructing: A Multimodal Sentiment Analysis Framework Towards Robustness",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://www.ijcai.org/proceedings/2025/757",
+        "https://www.ijcai.org/proceedings/2025/0757.pdf#page=1"
+      ],
+      "identity_evidence": "正式论文首页的作者单位编号把同名作者关联至 中国科学技术大学认知智能全国重点实验室。",
+      "publisher_source_sha256": "dd9b9801d592add054864c732589a5b0da0d0cb7736f78f806089d1e9044c0f2"
+    },
+    {
+      "key": "aaai/2026/5025b1db05c5668189962a44",
+      "title": "FantasyHSI: Video-Generation-Centric 4D Human Synthesis in Any Scene Through a Graph-Based Multi-Agent Framework",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://doi.org/10.1609/aaai.v40i10.37758",
+        "https://ojs.aaai.org/index.php/AAAI/article/download/37758/41720#page=1",
+        "https://www.sigs.tsinghua.edu.cn/zk/main.htm"
+      ],
+      "identity_evidence": "正式论文首页的作者单位编号把同名作者关联至 清华大学。"
+    },
+    {
+      "key": "ijcv/2026/14a19e2c7eda5d277aed236b",
+      "title": "Hint-Guided Point-Supervised Camouflaged Object Detection with Edge-Aware Refinement",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://doi.org/10.1007/s11263-026-03120-7",
+        "https://link.springer.com/article/10.1007/s11263-026-03120-7#author-information"
+      ],
+      "identity_evidence": "Springer 正式署名将同名作者列在西北工业大学无人系统技术研究院。该条目的南京大学单位对应另一位作者。"
     }
   ]
 }

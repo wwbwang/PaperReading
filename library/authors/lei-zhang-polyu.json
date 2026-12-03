@@ -529,6 +529,18 @@
       ],
       "identity_evidence": "正式赛报的组织者名单将 Lei Zhang 署名关联至香港理工大学及其机构邮箱。",
       "publisher_source_sha256": "255ee06c90f448c9ce80c019388471e3d913f9fa5f66aa1e742f944f5bd1f63a"
+    },
+    {
+      "title": "Pretraining a Large Language Model using Distributed GPUs: A Memory-Efficient Decentralized Paradigm",
+      "venue": "ICLR 2026",
+      "url": "https://github.com/zjr2000/SPES",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=RHJVkaIYYa",
+        "https://github.com/zjr2000/SPES",
+        "https://www4.comp.polyu.edu.hk/~cslzhang/papers.htm"
+      ],
+      "identity_evidence": "ICLR 公开撤回记录列出 Jinrui Zhang、Xindong Zhang 和 Lei Zhang。三人均在同题作者项目与港理工张磊的成果目录中，项目明确标注 Lei Zhang 的港理工单位。"
     }
   ],
   "excluded_records": [
@@ -1555,6 +1567,203 @@
         "https://sites.google.com/site/leizhanghyperspectral/home"
       ],
       "identity_evidence": "NeurIPS 正式日程与作者项目的题名、全体作者一致，项目将同名作者列在西北工业大学。"
+    },
+    {
+      "key": "icassp/2026/ca5a37291b46db8384318e7a",
+      "title": "Adaptive Volumetric Video Streaming with Image-Based Rendering",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://doi.org/10.1109/icassp55912.2026.11460837",
+        "https://api.crossref.org/works/10.1109/icassp55912.2026.11460837"
+      ],
+      "identity_evidence": "正式题名和 DOI 对应的出版方登记将同名作者的单位列为 深圳大学。",
+      "publisher_source_sha256": "5a35a5a5f918ec7903323ae1ae987e46d31ad7aa77240de87101784ebbdad64e"
+    },
+    {
+      "key": "icassp/2026/cd5614a30a2e09c473713bd5",
+      "title": "FDCNet: Frequency Domain Channel Attention and Convolution for Lipreading",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://doi.org/10.1109/icassp55912.2026.11461547",
+        "https://api.crossref.org/works/10.1109/icassp55912.2026.11461547"
+      ],
+      "identity_evidence": "正式题名和 DOI 对应的出版方登记将同名作者的单位列为 中国科学院大学。",
+      "publisher_source_sha256": "d43beefaeffafe252f8f47e27e99c4ada1824b6429b4fccd114ff9b5777b788f"
+    },
+    {
+      "key": "tcsvt/2026/de5182267473fe203b8f28c8",
+      "title": "MapNet: A Mamba Prompt Network for Semi-supervised Point Cloud Segmentation",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://doi.org/10.1109/tcsvt.2026.3723125",
+        "https://api.crossref.org/works/10.1109/tcsvt.2026.3723125"
+      ],
+      "identity_evidence": "正式题名和 DOI 对应的出版方登记将同名作者的单位列为 北京交通大学。",
+      "publisher_source_sha256": "9f92966015632f1072cf0822a48a21c76bea43c25e49afd30af1dce56feb1b14"
+    },
+    {
+      "key": "tip/2026/8a110cdb38dd5daededa2200",
+      "title": "Boosting Few-Shot Continual Learning via Self-Adaptive Evolution",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://doi.org/10.1109/tip.2026.3697649",
+        "https://api.crossref.org/works/10.1109/tip.2026.3697649"
+      ],
+      "identity_evidence": "正式题名和 DOI 对应的出版方登记将同名作者的单位列为 Jiangxi Yunyan Shijie Technology Company Ltd.。",
+      "publisher_source_sha256": "4ba79acf0a8b91d64328373f691d895db69e63265d8e90fa8470729f1db0cc83"
+    },
+    {
+      "key": "tpami/2026/76824436e2f1cdcbab27f2d4",
+      "title": "Advancing Zero-Shot Adversarial Robust Fairness: Theory and Algorithm",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://doi.org/10.1109/tpami.2026.3735010",
+        "https://api.crossref.org/works/10.1109/tpami.2026.3735010"
+      ],
+      "identity_evidence": "正式题名和 DOI 对应的出版方登记将同名作者的单位列为 重庆大学。",
+      "publisher_source_sha256": "cd53ad8b3404e51f4b3cd6db5f70694b544e222ae51df1a5a6704f610dd6c969"
+    },
+    {
+      "key": "tpami/2026/54352ed0b51332b39a3e278d",
+      "title": "Good Performance Estimation Strategies are All You Need in Neural Architecture Search",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://doi.org/10.1109/tpami.2025.3629288",
+        "https://api.crossref.org/works/10.1109/tpami.2025.3629288"
+      ],
+      "identity_evidence": "正式题名和 DOI 对应的出版方登记将同名作者的单位列为 厦门大学。",
+      "publisher_source_sha256": "25562f2eafddc2b16830d929f20064a52ada22c2ee88a36aca52599e77634310"
+    },
+    {
+      "key": "icassp/2025/cfd39613a2483787afe8b9fb",
+      "title": "IPP-Net: A Generalizable Deep Neural Network Model for Indoor Pathloss Radio Map Prediction",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://doi.org/10.1109/icassp49660.2025.10890663",
+        "https://api.crossref.org/works/10.1109/icassp49660.2025.10890663"
+      ],
+      "identity_evidence": "正式题名和 DOI 对应的出版方登记将同名作者的单位列为 中国科学院沈阳自动化研究所。",
+      "publisher_source_sha256": "e0d4710698b583824e617b33830cf91ed385545529f9e2fa06a3f84d6e471362"
+    },
+    {
+      "key": "icassp/2025/6d83ccc55b68ebc8ef37014f",
+      "title": "Knowledge Is Powerful: Art Knowledge-Driven Framework for Painting Style Classification Integrating Multimodal Knowledge",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://doi.org/10.1109/icassp49660.2025.10889499",
+        "https://api.crossref.org/works/10.1109/icassp49660.2025.10889499"
+      ],
+      "identity_evidence": "正式题名和 DOI 对应的出版方登记将同名作者的单位列为 南京大学计算机软件新技术国家重点实验室。",
+      "publisher_source_sha256": "b0b9e096e3b99a2fea055bee3d8aebbcd4dd144eb7ba59bf3aa28d0637d9044a"
+    },
+    {
+      "key": "icassp/2025/a4811334ee19b05fbb3baef6",
+      "title": "Multi-level Conflict-Aware Network for Multi-modal Sentiment Analysis",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://doi.org/10.1109/icassp49660.2025.10888597",
+        "https://api.crossref.org/works/10.1109/icassp49660.2025.10888597"
+      ],
+      "identity_evidence": "正式题名和 DOI 对应的出版方登记将同名作者的单位列为 北京交通大学。",
+      "publisher_source_sha256": "c5e2a8745e98a6fc57b7d6cb7fef7dedbed5eda6b8687ea2ed9aa005f2d6a75a"
+    },
+    {
+      "key": "tmm/2025/cadba118fd4539c14282bff5",
+      "title": "Black-Box Adversarial Defense Based on Image Decomposition and Reconstruction",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://doi.org/10.1109/tmm.2025.3565987",
+        "https://api.crossref.org/works/10.1109/tmm.2025.3565987"
+      ],
+      "identity_evidence": "正式题名和 DOI 对应的出版方登记将同名作者的单位列为 南京邮电大学。",
+      "publisher_source_sha256": "f26fe0ca6b51c58bdd7a6c94f146bde423031fb264a158e04f62267b843feea8"
+    },
+    {
+      "key": "eccv/2026/d56bcdd3ea4de5ced253ebe0",
+      "title": "Calibrate Before Adapt: Training-Free Pseudo-Label Calibration for Semi-Supervised Cross-Domain Few-Shot Detection",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://link.springer.com/chapter/10.1007/978-3-032-37255-0_29",
+        "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/13056.pdf#page=1",
+        "https://sites.google.com/site/leizhanghyperspectral/home"
+      ],
+      "identity_evidence": "正式论文首页的作者单位编号把同名作者关联至 西北工业大学计算机学院。",
+      "publisher_source_sha256": "393d9281d72445819f40ee2fde4092efdd30796f6023839252869a592cc8a89a"
+    },
+    {
+      "key": "eccv/2026/85f8ec4f6413f82b4aa4bf32",
+      "title": "Guide, Think, Act: Interactive Embodied Reasoning for Vision-Language-Action Model",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://link.springer.com/chapter/10.1007/978-3-032-37225-3_7",
+        "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/5953.pdf#page=1",
+        "https://orcid.org/0000-0001-6926-0538"
+      ],
+      "identity_evidence": "正式论文首页的作者单位编号把同名作者关联至 福田实验室、IDEA 研究院和 Visincept。",
+      "publisher_source_sha256": "139ec88e06186a6547973b0a57d98b92171eb9db84ef1ed95addbe4467605c6d"
+    },
+    {
+      "key": "ijcv/2025/f4a0fe2af993787c9ed19e3f",
+      "title": "A Mutual Supervision Framework for Referring Expression Segmentation and Generation",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://doi.org/10.1007/s11263-024-02325-y",
+        "https://link.springer.com/article/10.1007/s11263-024-02325-y#author-information",
+        "https://www.leizhang.org/"
+      ],
+      "identity_evidence": "Springer 正式署名和通讯作者信息均将同名作者列在 IDEA 研究院。"
+    },
+    {
+      "key": "aaai/2026/9374e738d57eeeae53a0bf32",
+      "title": "LayerEdit: Disentangled Multi-Object Editing via Conflict-Aware Multi-Layer Learning",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://doi.org/10.1609/aaai.v40i5.37403",
+        "https://api.crossref.org/works/10.1609/aaai.v40i5.37403",
+        "https://arxiv.org/html/2511.08251v1",
+        "https://github.com/fufy1024/LayerEdit"
+      ],
+      "identity_evidence": "AAAI 正式题名和作者名单与作者稿一致。作者稿将同名作者的单位及机构联系信息列为中国科学技术大学。"
+    },
+    {
+      "key": "aaai/2025/9763e9ea46a43fdf39b1fbb5",
+      "title": "Imitate Before Detect: Aligning Machine Stylistic Preference for Machine-Revised Text Detection",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://doi.org/10.1609/aaai.v39i22.34525",
+        "https://yusalei.github.io/"
+      ],
+      "identity_evidence": "会议正式题名和署名对应 Lei (Max) Zhang 的本人作品目录，其公开院校档案与香港理工大学的同名关注者不同。"
+    },
+    {
+      "key": "aaai/2025/df11f9276fead32c71e7a1b7",
+      "title": "MARS: Mixture of Auto-Regressive Models for Fine-grained Text-to-image Synthesis",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://doi.org/10.1609/aaai.v39i16.33882",
+        "https://yusalei.github.io/"
+      ],
+      "identity_evidence": "会议正式题名和署名对应 Lei (Max) Zhang 的本人作品目录，其公开院校档案与香港理工大学的同名关注者不同。"
+    },
+    {
+      "key": "iclr/2025/PQpvhUrA1C",
+      "title": "Autoregressive Pretraining with Mamba in Vision",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://iclr.cc/virtual/2025/poster/29755",
+        "https://yusalei.github.io/"
+      ],
+      "identity_evidence": "会议正式题名和署名对应 Lei (Max) Zhang 的本人作品目录，其公开院校档案与香港理工大学的同名关注者不同。"
+    },
+    {
+      "key": "iclr/2025/uWtLOy35WD",
+      "title": "LLaVA-MoD: Making LLaVA Tiny via MoE-Knowledge Distillation",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://iclr.cc/virtual/2025/poster/27973",
+        "https://yusalei.github.io/"
+      ],
+      "identity_evidence": "会议正式题名和署名对应 Lei (Max) Zhang 的本人作品目录，其公开院校档案与香港理工大学的同名关注者不同。"
     }
   ]
 }

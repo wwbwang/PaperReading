@@ -730,6 +730,8 @@ IEEE 出版登记的标题有时用 HTML 标签和换行标记缩写、上标和
 
 12 月 3 日按正式论文首页、赛报组织者名单与出版方登记复核张磊、张凯和左旺孟的跟踪记录。新增 22 条已核实关联，移除 74 条同名候选，全部关注作者合计 928 条已核实、512 条待核实。VideoITG 的 CVPR 正式论文与 ICLR 撤回投稿分别保留原状态。 [VideoITG 作者项目](https://nvlabs.github.io/VideoITG/) · [RAIM 赛报及署名](https://openaccess.thecvf.com/content/CVPR2025W/NTIRE/papers/Liang_NTIRE_2025_the_2nd_Restore_Any_Image_Model_RAIM_in_CVPRW_2025_paper.pdf#page=7) · [张凯个人主页](https://cszn.github.io/) · [左旺孟机构档案](https://homepage.hit.edu.cn/wangmengzuo?lang=zh)
 
+12 月 3 日再按正式论文首页、出版方登记与作者院校档案复核张磊和张凯。新增 4 条已核实关联，排除 29 条同名候选，全部关注作者合计 932 条已核实、479 条待核实。张凯新增 AAAI 2025 的低光增强、ICCV 2025 的 STAR 和 ICIP 2026 的 A²SR。张磊新增 ICLR 2026 的公开撤回投稿，沿用该投稿状态。[AAAI 正式署名](https://ojs.aaai.org/index.php/AAAI/article/download/32617/34772#page=1) · [STAR 正式署名](https://openaccess.thecvf.com/content/ICCV2025/papers/Xie_STAR_Spatial-Temporal_Augmentation_with_Text-to-Video_Models_for_Real-World_Video_Super-Resolution_ICCV_2025_paper.pdf#page=1) · [A²SR 出版登记](https://api.crossref.org/works/10.1109/icip61757.2026.11630461) · [港理工张磊论文目录](https://www4.comp.polyu.edu.hk/~cslzhang/papers.htm)
+
 ```bash
 # 论文库重建会同步更新作者索引；仅刷新首页及本地作者关联：
 python scripts/build_library.py --portal-only
