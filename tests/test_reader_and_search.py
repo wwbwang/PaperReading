@@ -200,6 +200,27 @@ class PaperReadingTests(unittest.TestCase):
                     self.assertNotIn("在原始来源查找", body)
                 self.assertNotIn("Full abstract.", body)
 
+    def test_historical_bookmark_links_to_verified_archive_with_a_date(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            report = root / "library/review-coverage/iclr-2027-historical-forums.json"
+            report.parent.mkdir(parents=True)
+            forum = "abCDe12345"
+            report.write_text(json.dumps({"forums": {
+                forum: {"archive_submission_id": 12345, "archive_retrieved_at": "2026-11-24T17:24:07Z"},
+                "unsafeID01": {"archive_submission_id": "12345", "archive_retrieved_at": "2026-11-24"},
+            }}))
+            with patch("scripts.serve_paperreading.ROOT", root):
+                for paper, archived in ((forum, True), ("unsafeID01", False), ("anotherID1", False)):
+                    with self.subTest(paper=paper), self.assertRaises(HTTPError) as error:
+                        self.client.open(f"{self.url}/iclr/2027/?paper={paper}")
+                    with error.exception as response:
+                        self.assertEqual(response.code, 404)
+                        text = response.read().decode()
+                    self.assertEqual("https://potentialpaper.com/s/12345" in text, archived)
+                    self.assertEqual("2026-11-24 的第三方历史归档" in text, archived)
+                    self.assertIn(f"https://openreview.net/forum?id={paper}", text)
+
     def test_paper_detail_is_small_and_scoped_to_edition_and_revision(self):
         path = self.url + "/api/paper-detail?"
         params = dict(conference="iclr", year=2027, revision=self.revision, paper_id="xyz")

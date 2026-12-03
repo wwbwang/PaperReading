@@ -67,3 +67,19 @@ def publication_exclusions(venue, year, library=LINKS.parent):
     path = library / "presentations/excluded-publication-records.jsonl"
     entries = (json.loads(line) for line in path.read_text().splitlines()) if path.is_file() else ()
     return {e["id"]: e for e in entries if (e["venue"], e["year"]) == (venue, int(year))}
+
+
+def historical_review_link(venue, year, forum, directory):
+    """Return a verified reading link for a submission outside the current edition."""
+    if not valid_forum(forum):
+        return None
+    path = directory / f"{venue}-{year}-historical-forums.json"
+    try:
+        row = json.loads(path.read_text())["forums"].get(forum, {})
+        identifier = row.get("archive_submission_id")
+        date = (row.get("archive_retrieved_at") or "")[:10]
+    except (OSError, ValueError, KeyError, AttributeError, TypeError):
+        return None
+    if type(identifier) is int and identifier > 0 and re.fullmatch(r"20\d{2}-\d{2}-\d{2}", date):
+        return f"https://potentialpaper.com/s/{identifier}", date
+    return None

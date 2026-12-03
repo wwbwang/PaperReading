@@ -278,6 +278,8 @@ python scripts/backup_reviews.py restore .runtime/review-backups/public-reviews.
 
 2026-11-15 曾按 OpenReview 官方主会投稿邀请分页核对 42,790 个公开投稿 ID，与当天的镜像名单一致。结果保存在 `iclr2027/raw/review_sync/coverage.json`。新版镜像的 42,762 个论坛 ID 均在这份历史名单内，另有 28 条历史记录暂未出现在镜像中。差异原因和官方总投稿数仍待核实。网站在「数据来源与收录范围」并列标注两次计数，审稿覆盖数按当前论文名单计算。审稿详情请求同时核对页面版本和当前论文名单。
 
+12 月 3 日按 OpenReview 论坛 ID 逐篇核对了这 28 条记录的第三方公开归档。28 页均可访问，其中 24 页列出合计 76 条历史审稿记录。旧论文链接会显示归档日期和直达入口。归档取自 11 月 24–25 日，当前评分图和审稿覆盖率继续按最新镜像计算。 [历史归档核对记录](library/review-coverage/iclr-2027-historical-forums.json)
+
 源快照提交时间为 `2026-12-03T08:12:50Z`。已核对 Git LFS SHA-256、文件大小及逐篇导出的评分，镜像实际采集时间未知。 [Paper Copilot 提交 e18831d](https://github.com/papercopilot/paperlists/commit/e18831d739d0fd5ea56fe0e5eec6d6e0698c8e04) · [ICLR 2027 官方审稿指南](https://iclr.cc/Conferences/2027/ReviewerGuidelines)
 
 ## Daily Papers

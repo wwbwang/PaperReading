@@ -22,7 +22,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 from scripts.daily_papers import refresh_daily_feed_periodically
 from scripts.openreview_tracks import paper_review_track
-from scripts.paper_links import program_resource_url, publication_exclusions, valid_forum, verified_links
+from scripts.paper_links import historical_review_link, program_resource_url, publication_exclusions, valid_forum, verified_links
 from scripts.review_text import REVIEW_VENUES, retrieve
 from scripts.review_coverage import live_coverage
 from scripts.paper_keywords import author_search_text, keyword_search_text
@@ -583,6 +583,15 @@ class DashboardHandler(SimpleHTTPRequestHandler):
         if not source and valid_forum(forum):
             source = f"https://openreview.net/forum?id={forum}"
         source_link = f'<a href="{html.escape(source)}">在原始来源查找 ↗</a>' if source else ""
+        history = historical_review_link(venue, year, paper_id, ROOT / "library/review-coverage")
+        notice = "当前快照找不到这篇论文。"
+        links = [f'<a href="/{venue}/{year}/">返回 {edition}</a>', '<a href="/reading-list/">待阅读</a>']
+        if source_link:
+            links.append(source_link)
+        if history:
+            archive_url, archived_at = history
+            notice = f"这篇论文曾在公开投稿快照中收录。当前快照缺少这条记录，可查阅 {archived_at} 的第三方历史归档。"
+            links.append(f'<a href="{archive_url}">查看历史公开归档 ↗</a>')
         body = f"""<!doctype html>
 <html lang="zh-CN">
 <meta charset="utf-8">
@@ -593,9 +602,8 @@ class DashboardHandler(SimpleHTTPRequestHandler):
 <main>
   <header class="library-intro"><div><h1>论文暂未收录</h1><p>{edition}</p></div></header>
   <section class="empty-state">
-    <p>当前快照找不到这篇论文。</p>
-    <p><a href="/{venue}/{year}/">返回 {edition}</a> · <a href="/reading-list/">待阅读</a>
-      {f' · {source_link}' if source_link else ''}</p>
+    <p>{notice}</p>
+    <p>{' · '.join(links)}</p>
   </section>
 </main>
 </html>"""

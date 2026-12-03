@@ -1,0 +1,207 @@
+{
+  "checked_at": "2026-12-03T10:17:46.978764+00:00",
+  "official_historical_verified_at": "2026-11-15T14:50:25.865663+00:00",
+  "official_historical_count": 42790,
+  "latest_mirror_commit": "e18831d739d0fd5ea56fe0e5eec6d6e0698c8e04",
+  "latest_mirror_count": 42762,
+  "official_public_api_http": 429,
+  "scope": "Archived responses are dated historical observations. These records are outside the current mirror.",
+  "forums": {
+    "0g0lOXBayZ": {
+      "archive_retrieved_at": "2026-11-24T16:42:43.000Z",
+      "archive_response_sha256": "428c5eaf43c300e6d362972ac3b7735133bfe9dd4a616ed35381c268b2030095",
+      "historical_official_review_count": 3,
+      "archive_review_count": 3,
+      "archive_submission_id": 48828
+    },
+    "40tvRkfj17": {
+      "archive_retrieved_at": "2026-11-24T16:45:00.000Z",
+      "archive_response_sha256": "6ae662161b510ec8c5aae478d35955d8a35ff4c024172df9ff6e1dc339322c62",
+      "historical_official_review_count": 0,
+      "archive_review_count": 0,
+      "archive_submission_id": 22074
+    },
+    "6cVOrqYuGm": {
+      "archive_retrieved_at": "2026-11-24T16:46:52.000Z",
+      "archive_response_sha256": "96a86da2655a2802ccae20a5f69e5835f283e46971f12f9b224ac7eef3f2e47d",
+      "historical_official_review_count": 3,
+      "archive_review_count": 3,
+      "archive_submission_id": 22227
+    },
+    "CBJmhsvFBm": {
+      "archive_retrieved_at": "2026-11-24T16:50:08.000Z",
+      "archive_response_sha256": "3bb34a45c53955e7eceec5a441406c5e03e5aac28e62863ef21155d1c87b18c5",
+      "historical_official_review_count": 3,
+      "archive_review_count": 3,
+      "archive_submission_id": 40597
+    },
+    "DcvklOsaEP": {
+      "archive_retrieved_at": "2026-11-24T16:50:56.000Z",
+      "archive_response_sha256": "f17594e0b1001ef3c60974b678091e5e952056bf01050e1de45c4b1830f366da",
+      "historical_official_review_count": 3,
+      "archive_review_count": 3,
+      "archive_submission_id": 44183
+    },
+    "FiWCOlkdWA": {
+      "archive_retrieved_at": "2026-11-24T16:52:06.000Z",
+      "archive_response_sha256": "ae6996735f22afe025ae9db227c5ab3f928a075a0d25a36f98fe212ac64ce8f8",
+      "historical_official_review_count": 0,
+      "archive_review_count": 0,
+      "archive_submission_id": 45000
+    },
+    "HyzKV4a9fT": {
+      "archive_retrieved_at": "2026-11-24T16:53:22.000Z",
+      "archive_response_sha256": "4f184f6bcd435602c2a3fc0759fed7389d2967c713411492c95f879e59ca2858",
+      "historical_official_review_count": 3,
+      "archive_review_count": 3,
+      "archive_submission_id": 22693
+    },
+    "IrA9IrCRaT": {
+      "archive_retrieved_at": "2026-11-24T16:53:50.000Z",
+      "archive_response_sha256": "fb9bcb49bb420893761464d9f5c866cf9530dc3335b9dc98baed65bcfa2db2a4",
+      "historical_official_review_count": 3,
+      "archive_review_count": 3,
+      "archive_submission_id": 20495
+    },
+    "J3lCeJ38X6": {
+      "archive_retrieved_at": "2026-11-24T16:53:58.000Z",
+      "archive_response_sha256": "aabe25d7391107335c49a6d780d41790c16290a54d645b9df4d9f4e3e8076f6b",
+      "historical_official_review_count": 3,
+      "archive_review_count": 3,
+      "archive_submission_id": 25877
+    },
+    "LRaM562VQ9": {
+      "archive_retrieved_at": "2026-11-24T16:55:49.000Z",
+      "archive_response_sha256": "dfcf764d4187559ce36908ece2792050339bdadcb500eebb1d102edb96564c9d",
+      "historical_official_review_count": 0,
+      "archive_review_count": 0,
+      "archive_submission_id": 23850
+    },
+    "M7wJaHKDYz": {
+      "archive_retrieved_at": "2026-11-24T16:56:18.000Z",
+      "archive_response_sha256": "5c0b57d9381cd0a5215243992ae5399418f2296026948433c3cd7e03a8b90173",
+      "historical_official_review_count": 3,
+      "archive_review_count": 3,
+      "archive_submission_id": 40791
+    },
+    "OJOd3RDdmM": {
+      "archive_retrieved_at": "2026-11-24T16:57:56.000Z",
+      "archive_response_sha256": "368fc77ff1b028d32ea304c27040509a063873d1c343d75ce568264140f7cd17",
+      "historical_official_review_count": 3,
+      "archive_review_count": 3,
+      "archive_submission_id": 24869
+    },
+    "OL06nnqKc6": {
+      "archive_retrieved_at": "2026-11-24T16:57:58.000Z",
+      "archive_response_sha256": "bd80b245117a26be1f6f6beaf429ecb6db2fbd1dd7862ff5a678f33b1053fd82",
+      "historical_official_review_count": 3,
+      "archive_review_count": 3,
+      "archive_submission_id": 24979
+    },
+    "OkO98KQ1Pr": {
+      "archive_retrieved_at": "2026-11-24T16:58:15.000Z",
+      "archive_response_sha256": "62810b04996654722c5bb37ceac067e5930c9b8d5f813b9b25f660bb2417392c",
+      "historical_official_review_count": 4,
+      "archive_review_count": 4,
+      "archive_submission_id": 51527
+    },
+    "Rj3MMREfmh": {
+      "archive_retrieved_at": "2026-11-24T17:00:40.000Z",
+      "archive_response_sha256": "03a1bb9d07720f81700b2f641a3f58dcad8b3da4794c814aac4a9a1d93153a4c",
+      "historical_official_review_count": 3,
+      "archive_review_count": 3,
+      "archive_submission_id": 60026
+    },
+    "V7YzPDCG5p": {
+      "archive_retrieved_at": "2026-11-24T17:03:28.000Z",
+      "archive_response_sha256": "62788103b2566827f0e20f3f71372f0f546ddfb00ffd99a97b2250e52b455c03",
+      "historical_official_review_count": 3,
+      "archive_review_count": 3,
+      "archive_submission_id": 58178
+    },
+    "VNfCEePyLu": {
+      "archive_retrieved_at": "2026-11-25T10:33:32.000Z",
+      "archive_response_sha256": "b75c8efed1477fc380cbcc4a559cba6bc92f8d5c7711da2700865445e4048dd6",
+      "historical_official_review_count": 4,
+      "archive_review_count": 4,
+      "archive_submission_id": 27430
+    },
+    "Wxs0MHX3GA": {
+      "archive_retrieved_at": "2026-11-24T17:04:57.000Z",
+      "archive_response_sha256": "962b5a6d13796c28303b21ae21fa1b82b7f1c19bcac58b8d2027bbadf147a27d",
+      "historical_official_review_count": 3,
+      "archive_review_count": 3,
+      "archive_submission_id": 61559
+    },
+    "ZUoS5ulrjh": {
+      "archive_retrieved_at": "2026-11-24T17:07:12.000Z",
+      "archive_response_sha256": "4daf3dd69a77edde7942b153ee2f154df5aa30edcf5fd732f1cac26a8bcdf945",
+      "historical_official_review_count": 3,
+      "archive_review_count": 3,
+      "archive_submission_id": 27137
+    },
+    "fC5rommrT4": {
+      "archive_retrieved_at": "2026-11-24T17:10:56.000Z",
+      "archive_response_sha256": "20da8b9cc3c996fc9a06e83ee3dd99f445f263d5921403f26330a8d05d314c09",
+      "historical_official_review_count": 3,
+      "archive_review_count": 3,
+      "archive_submission_id": 41708
+    },
+    "jVkkfpmnAw": {
+      "archive_retrieved_at": "2026-11-24T17:13:33.000Z",
+      "archive_response_sha256": "1db26be3d8a9c987fd78404a893e19f8c26febf7741e383eaee4c1792ce88cae",
+      "historical_official_review_count": 4,
+      "archive_review_count": 4,
+      "archive_submission_id": 28398
+    },
+    "mifD4BYlX5": {
+      "archive_retrieved_at": "2026-11-24T17:15:38.000Z",
+      "archive_response_sha256": "b7d62cd7a30d06107ee58599964cd50bb01635c1d28a36c8f8ef7a6f6e955d4d",
+      "historical_official_review_count": 3,
+      "archive_review_count": 3,
+      "archive_submission_id": 58947
+    },
+    "mu0YKLdbaY": {
+      "archive_retrieved_at": "2026-11-24T17:15:43.000Z",
+      "archive_response_sha256": "ce1165c04b06f7193302acd101827516d9ad4544900021057b51f8c51013f174",
+      "historical_official_review_count": 3,
+      "archive_review_count": 3,
+      "archive_submission_id": 27270
+    },
+    "o370NxpSpl": {
+      "archive_retrieved_at": "2026-11-24T17:16:19.000Z",
+      "archive_response_sha256": "ee346cd644c0a15994bd80b939c402e2fec08f1a81dca2fefa08631719c73e1a",
+      "historical_official_review_count": 0,
+      "archive_review_count": 0,
+      "archive_submission_id": 38504
+    },
+    "oR5aveC50W": {
+      "archive_retrieved_at": "2026-11-24T17:16:31.000Z",
+      "archive_response_sha256": "af2e452e8bc1d1e1da9232952266ec1fa470787e036697ea16ef4783ff14bf04",
+      "historical_official_review_count": 3,
+      "archive_review_count": 3,
+      "archive_submission_id": 57377
+    },
+    "sZOFIaoOCY": {
+      "archive_retrieved_at": "2026-11-25T10:33:09.000Z",
+      "archive_response_sha256": "d8459d3a0d9e9b0349eb020865a5aa69c404604f39c1a488a03029cd6689b686",
+      "historical_official_review_count": 3,
+      "archive_review_count": 3,
+      "archive_submission_id": 55723
+    },
+    "uqAdnlwjhy": {
+      "archive_retrieved_at": "2026-11-24T17:20:34.000Z",
+      "archive_response_sha256": "7a84ed2c28adb61fbac6ae423285d59bae847efaba9d1bbe301c8460d9d0a36d",
+      "historical_official_review_count": 3,
+      "archive_review_count": 3,
+      "archive_submission_id": 59208
+    },
+    "zii7zVHZA5": {
+      "archive_retrieved_at": "2026-11-24T17:24:07.000Z",
+      "archive_response_sha256": "855a6630991e83bc566630f4fd2c6317c197169106d9400c8f702c14fb62dee1",
+      "historical_official_review_count": 4,
+      "archive_review_count": 4,
+      "archive_submission_id": 22304
+    }
+  }
+}
