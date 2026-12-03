@@ -636,6 +636,34 @@ class ServerTests(unittest.TestCase):
         with patch.object(module, "open_search_index", side_effect=open_without_text), self.client.open(url) as response:
             self.assertEqual(json.load(response)["ids"], ["b", "a"])
 
+    def test_topics_restrict_text_checks_before_searching_the_abstract(self):
+        checked_abstracts = []
+        original_open = module.open_search_index
+
+        def open_with_traced_match(path):
+            database = original_open(path)
+
+            def traced_instr(text, term):
+                if text is None or term is None:
+                    return None
+                checked_abstracts.append(text)
+                return text.find(term) + 1
+
+            database.create_function("instr", 2, traced_instr)
+            return database
+
+        url = self.search_url(query="") + "&" + urlencode({
+            "topics": json.dumps(["image restoration"]), "keyword_scope": "abstract",
+        })
+        with patch.object(module, "open_search_index", side_effect=open_with_traced_match):
+            for use_index in (False, True):
+                with patch("scripts.search_index.has_search_index", return_value=use_index):
+                    for query, expected in [("keywords=abstract", ["2027-a"]), ("exclude=abstract", [])]:
+                        checked_abstracts.clear()
+                        with self.subTest(index=use_index, query=query), self.client.open(f"{url}&{query}") as response:
+                            self.assertEqual(json.load(response)["ids"], expected)
+                        self.assertEqual(checked_abstracts, ["abstract only needle 图像"])
+
     def test_private_search_database_cannot_be_downloaded(self):
         with self.assertRaises(HTTPError) as error:
             self.client.open(self.base + f"/data/iclr/2027/{self.revision}/_search.sqlite3")

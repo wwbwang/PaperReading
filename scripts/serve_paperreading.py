@@ -370,15 +370,22 @@ class DashboardHandler(SimpleHTTPRequestHandler):
                     else:
                         sql += f" AND EXISTS (SELECT 1 FROM authors WHERE authors.paper_id = papers.id AND {matches_author})"
                     arguments += tuple(author_terms)
+                topic_ids, candidate_ids = None, None
+                if topics:
+                    index = topic_index(path)
+                    topic_ids = {paper_id for paper_id in index.papers if index.matches(paper_id, topics, topic_mode)}
+                    if len(topic_ids) < len(index.papers):
+                        candidate_ids = topic_ids
                 ids, matches = [], {}
-                if not ((keyword_query and not terms) or (author_query and not author_terms)):
+                if (topic_ids is None or topic_ids) and not ((keyword_query and not terms) or (author_query and not author_terms)):
                     alternatives = expansion_candidates(parent) if parent else ()
                     if excluded_predicate and not (query or parent or required_terms or author_terms):
-                        rows = exclude_rows(database, excluded_predicate, arguments, excluded_terms)
+                        rows = exclude_rows(database, excluded_predicate, arguments, excluded_terms, candidate_ids=candidate_ids)
                     elif topics and not (query or parent or required_terms or author_terms):
                         rows = search_paper_ids(database)
                     else:
-                        rows = search_rows(database, sql, arguments, (query, *required_terms), alternatives=alternatives)
+                        rows = search_rows(database, sql, arguments, (query, *required_terms),
+                                           alternatives=alternatives, candidate_ids=None if author_only else candidate_ids)
                     for paper_id, *fields in rows:
                         if parent and not matches_parent(parent, fields):
                             direction = matched_direction(parent, fields)
@@ -386,9 +393,8 @@ class DashboardHandler(SimpleHTTPRequestHandler):
                                 continue
                             matches[paper_id] = direction
                         ids.append(paper_id)
-            if topics:
-                index = topic_index(path)
-                ids = [paper_id for paper_id in ids if index.matches(paper_id, topics, topic_mode)]
+            if topic_ids is not None:
+                ids = [paper_id for paper_id in ids if paper_id in topic_ids]
         except (sqlite3.Error, OSError, json.JSONDecodeError):
             self.send_error(503, "Search unavailable")
             return

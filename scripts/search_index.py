@@ -1,5 +1,6 @@
 """Optional trigram candidates for literal search over large snapshots."""
 
+import json
 import sqlite3
 from contextlib import closing
 
@@ -46,7 +47,14 @@ def candidate_query(terms):
     return " AND ".join('"' + gram.replace('"', '""') + '"' for gram in list(grams)[:16])
 
 
-def search_rows(database, sql, arguments, terms, *, alternatives=()):
+def search_rows(database, sql, arguments, terms, *, alternatives=(), candidate_ids=None):
+    order = ""
+    if candidate_ids is not None:
+        # Resolve topic IDs through the covering index before reading any paper text.
+        sql += (" AND papers.rowid IN (SELECT scoped.rowid FROM json_each(?) AS topic "
+                "JOIN papers AS scoped ON scoped.id = topic.value)")
+        arguments += (json.dumps(sorted(candidate_ids), separators=(",", ":")),)
+        order = " ORDER BY papers.rowid"
     query = candidate_query(terms)
     branches = [candidate_query([term]) for term in alternatives]
     if branches and all(branches):
@@ -61,7 +69,7 @@ def search_rows(database, sql, arguments, terms, *, alternatives=()):
                 return database.execute(indexed_sql, (*arguments, query)).fetchall()
         except sqlite3.Error:
             pass
-    return database.execute(sql, arguments)
+    return database.execute(sql + order, arguments)
 
 
 def _covering_paper_ids(database, excluded=()):
@@ -78,13 +86,14 @@ def search_paper_ids(database):
     return database.execute("SELECT id FROM papers WHERE search IS NOT NULL")
 
 
-def exclude_rows(database, predicate, arguments, terms):
+def exclude_rows(database, predicate, arguments, terms, *, candidate_ids=None):
     """Use the ID index for the complement when there are no positive search conditions."""
     if candidate_query(terms) and has_search_index(database) and database.execute("""
         SELECT count(*) FROM pragma_table_info('papers')
         WHERE name IN ('search', 'keyword_search', 'title_search', 'abstract_search') AND "notnull"
     """).fetchone() == (4,):
         excluded = {rowid for rowid, in search_rows(
-            database, "SELECT rowid FROM papers WHERE " + predicate, arguments, terms)}
+            database, "SELECT rowid FROM papers WHERE " + predicate, arguments, terms, candidate_ids=candidate_ids)}
         return _covering_paper_ids(database, excluded)
-    return database.execute("SELECT id FROM papers WHERE search IS NOT NULL AND NOT (" + predicate + ")", arguments)
+    return search_rows(database, "SELECT id FROM papers WHERE search IS NOT NULL AND NOT (" + predicate + ")",
+                       arguments, (), candidate_ids=candidate_ids)
