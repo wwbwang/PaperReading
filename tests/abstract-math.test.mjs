@@ -1,6 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { abstractParts, mathOptions, normalizeTex, reflowAbstractText, unwrapLatexAbstract } from "../web/src/content/dashboard/abstract-math.mjs";
+import { abstractParts, mathOptions, normalizeTex, reflowAbstractText, renderTex, unwrapLatexAbstract } from "../web/src/content/dashboard/abstract-math.mjs";
 import katex from "../web/src/content/assets/katex/katex.mjs";
 
 test("LaTeX abstract wrappers preserve all paragraphs and formulas", () => {
@@ -97,6 +97,30 @@ test("custom definitions stay local to the formula that declares them", () => {
   const options = mathOptions(false);
   katex.renderToString(String.raw`\gdef\paperLocal{x}\paperLocal`, options);
   assert.throws(() => katex.renderToString(String.raw`\paperLocal`, mathOptions(false)), /Undefined control sequence/);
+});
+
+test("repairs escaped superscripts, code markers and commands in real abstracts", () => {
+  for (const [tex, mathml] of [
+    [String.raw`f^{\*}=h\circ g`, /<msup>.*<mo[^>]*>∗<\/mo>/],
+    [String.raw`\texttt{\<MASK\>}`, /<mtext[^>]*>&lt;MASK&gt;<\/mtext>/],
+    [String.raw`p_\\mu=g_\\#p`, /<msub>.*μ.*<msub>.*#/],
+    [String.raw`\max\left\\\{x,y\right\\\}`, /<mo[^>]*>\{<\/mo>.*<mo[^>]*>\}<\/mo>/],
+  ]) {
+    const source = "$" + tex + "$";
+    const [part] = abstractParts(source);
+    assert.equal(part.source, source);
+    assert.match(renderTex(katex, part), mathml);
+  }
+});
+
+test("recovery leaves ambiguous macros and valid row breaks alone", () => {
+  const tex = String.raw`\begin{gather}a\\frac+1\end{gather}`;
+  assert.equal(normalizeTex(tex), tex);
+  assert.equal((renderTex(katex, { tex, display: true }).match(/<mtr>/g) || []).length, 2);
+  for (const ambiguous of [String.raw`a\*b`, String.raw`\customTerm`,
+    String.raw`\begin{aligned}x&=z^\\ast\\ y&=2\end{aligned}`]) {
+    assert.throws(() => renderTex(katex, { tex: ambiguous, display: true }), /KaTeX parse error/);
+  }
 });
 
 test("inline and display math, escaped delimiters, braces, and paragraphs", () => {

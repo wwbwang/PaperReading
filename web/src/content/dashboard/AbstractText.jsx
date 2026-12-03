@@ -1,5 +1,5 @@
 import React, { useEffect, useMemo, useState } from "react";
-import { abstractParts, mathOptions, normalizeTex, reflowAbstractText, unwrapLatexAbstract } from "./abstract-math.mjs";
+import { abstractParts, reflowAbstractText, renderTex, unwrapLatexAbstract } from "./abstract-math.mjs";
 
 const katexModule = "/author-assets/katex-loader.mjs";
 const katexStyles = "/author-assets/katex.css";
@@ -48,7 +48,7 @@ function renderParts(parts, reflow, allowLinks, katex) {
     if (part.tex === undefined) return <React.Fragment key={index}>{reflow ? reflowAbstractText(part.text) : part.text}</React.Fragment>;
     if (!katex) return <React.Fragment key={index}>{part.source}</React.Fragment>;
     try {
-      const html = katex.renderToString(normalizeTex(part.tex), mathOptions(part.display));
+      const html = renderTex(katex, part);
       return <span key={index} className={part.display ? "iclr-math-block" : "iclr-math-inline"}
         dangerouslySetInnerHTML={{ __html: html }} />;
     } catch {

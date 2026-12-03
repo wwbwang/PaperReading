@@ -48,8 +48,10 @@ export function reflowAbstractText(text) {
 export function normalizeTex(tex) {
   const wrapped = /^\\\(([\s\S]*?)\\\)$/.exec(tex.trim());
   if (wrapped && !/\\[()]/.test(wrapped[1])) tex = wrapped[1];
-  return tex.replace(/(?<!\\)\\\\(?=(?:textbf|textit|textnormal|textrm|textsf|texttt|mathbf|mathrm|mathit|mathcal|mathbb|boldsymbol|operatorname|frac|dfrac|tfrac|sqrt)\b)/g, "\\")
-    .replace(/(?<!\\)\\(textemdash|textendash)\b(?:\{\})?/g, (_, name) => `\\text{${dashes[name]}}`);
+  if (!tex.includes("\\begin{")) {
+    tex = tex.replace(/(?<!\\)\\\\(?=(?:textbf|textit|textnormal|textrm|textsf|texttt|mathbf|mathrm|mathit|mathcal|mathbb|boldsymbol|operatorname|frac|dfrac|tfrac|sqrt)\b)/g, "\\");
+  }
+  return tex.replace(/(?<!\\)\\(textemdash|textendash)\b(?:\{\})?/g, (_, name) => `\\text{${dashes[name]}}`);
 }
 
 export function mathOptions(displayMode) {
@@ -65,6 +67,28 @@ export function mathOptions(displayMode) {
       "\\textgreater": "\\text{>}",
     },
   };
+}
+
+function repairTex(tex) {
+  const repaired = tex
+    .replace(/(?<!\\)(\^(?:\{\s*)?)\\\*/g, "$1\\ast")
+    .replace(/(?<!\\)\\texttt\{\\<([\w:/.-]+)\\>\}/g, "\\texttt{<$1>}")
+    .replace(/(?<!\\)(\\(?:left|middle|right))\\{2,3}(?=[{}|])/g, "$1\\");
+
+  // A double backslash can be a deliberate row break inside an environment.
+  if (repaired.includes("\\begin{")) return repaired;
+  return repaired.replace(/(?<!\\)\\\\(?=(?:ast|circ|epsilon|frac|ge|in|infty|le|mathbb|mathcal|mathrm|mu|sim|sqrt|tau|text|times|top)\b|[#$|])/g, "\\");
+}
+
+export function renderTex(katex, part) {
+  const tex = normalizeTex(part.tex);
+  try {
+    return katex.renderToString(tex, mathOptions(part.display));
+  } catch (error) {
+    const repaired = repairTex(tex);
+    if (repaired === tex) throw error;
+    return katex.renderToString(repaired, mathOptions(part.display));
+  }
 }
 
 function escaped(text, index) {
