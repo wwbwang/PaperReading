@@ -1,5 +1,5 @@
 {
-  "retrieved_at": "2026-12-03T14:52:37.205844+00:00",
+  "retrieved_at": "2026-12-03T14:53:56.992995+00:00",
   "sources": [
     {
       "url": "https://sites.google.com/site/indexlzhu/publication-list",
@@ -1833,6 +1833,34 @@
       ],
       "identity_evidence": "IEEE 出版登记将作者 Lei Zhu 标为蚂蚁集团，题名和署名与 PubMed 的出版记录一致。该同名作者的蚂蚁集团署名也见于 NeurIPS 正式论文。",
       "key": "tpami/2026/6fcc75f0c56e8b8760f8601d"
+    },
+    {
+      "title": "Chat-CBM: Towards Interactive Concept Bottleneck Models with Frozen Large Language Models",
+      "url": "https://arxiv.org/html/2509.17522v1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=Ylgds6UMxf",
+        "https://arxiv.org/html/2509.17522v1",
+        "https://openreview.net/pdf?id=Ylgds6UMxf#page=1",
+        "https://jglobal.jst.go.jp/en/detail?JGLOBAL_ID=202502208687376800",
+        "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page/ZHU-Lei/leizhu"
+      ],
+      "identity_evidence": "公开 ICLR 记录的八位作者均对应同题固定作者稿。作者稿署名中的 Lei Zhu 与合作者均被列入北京大学未来技术学院等三个北大单位。",
+      "key": "iclr/2026/Ylgds6UMxf"
+    },
+    {
+      "title": "SAS: Simple Attention Sparsification via End-to-End Optimization of Context Ranking",
+      "url": "https://www.rayleizhu.com/",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://neurips.cc/virtual/2026/poster/151940",
+        "https://www.rayleizhu.com/",
+        "https://arxiv.org/html/2609.13141v1",
+        "https://github.com/Tencent-Hunyuan/Simple-Attention-Sparsification",
+        "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page/ZHU-Lei/leizhu"
+      ],
+      "identity_evidence": "NeurIPS 官方日程中的共同第一作者 Lei Zhu 在个人主页列出相同论文及合作者，并公开记录本人任职于腾讯混元团队。该作者的档案与港科大（广州）的朱磊分属不同研究者。",
+      "key": "neurips/2026/Wgm2AWIzrX"
     }
   ]
 }

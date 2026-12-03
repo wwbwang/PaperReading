@@ -814,6 +814,8 @@ NeurIPS 2025 正式论文首页确认张宇伦、刘笑宏和左旺孟的 8 条�
 
 同日继续按出版 DOI、正式署名、单位和 ORCID 核实左旺孟、刘笑宏的 6 条关联，并排除 Tian Ye、朱磊、宋飏和港理工张磊的 15 条同名候选。27 位关注作者合计 1,085 条已核实、184 条待核实。 [ICASSP 官方日程](https://cmsworkshops.com/ICASSP2026/view_paper.php?PaperNum=10103&bare=1) · [Q-Eval+ 出版登记](https://api.crossref.org/works/10.1109/tpami.2026.3751387) · [ACM 出版署名与 ORCID](https://api.crossref.org/works/10.1145/3767308.3836215) · [西北工业大学同名作者档案](https://sites.google.com/site/leizhanghyperspectral/home)
 
+按会议公开署名、正式出版单位及作者团队资料再核实 4 条历史关联，涉及王鑫涛、朱磊和 Tian Ye。另排除 14 条可区分的同名候选，合计 1,089 条已核实、166 条待核实。改题发表的工作保留 ICLR 公开投稿的题名、署名和原决定。 [S2-UniSeg 正式署名](https://ojs.aaai.org/index.php/AAAI/article/download/38105/42067#page=1) · [SAMTok 正式署名](https://openaccess.thecvf.com/content/CVPR2026/papers/Zhou_SAMTok_Representing_Any_Mask_with_Two_Words_CVPR_2026_paper.pdf#page=1) · [ProAct 正式署名](https://raw.githubusercontent.com/mlresearch/v306/main/assets/zhu26bj/zhu26bj.pdf#page=1) · [FlowFace 正式出版页](https://link.springer.com/chapter/10.1007/978-3-032-37132-4_31)
+
 ```bash
 # 论文库重建会同步更新作者索引；仅刷新首页及本地作者关联：
 python scripts/build_library.py --portal-only

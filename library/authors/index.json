@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T14:52:47.699580+00:00",
+  "updated_at": "2026-12-03T14:55:43.356287+00:00",
   "years": [
     2025,
     2026,
@@ -10513,9 +10513,9 @@
         "https://owen718.github.io/pubs/": "tian-ye",
         "https://sites.google.com/site/indexlzhu/publication-list": "numbered"
       },
-      "evidence_retrieved_at": "2026-12-03T14:52:37.205844+00:00",
+      "evidence_retrieved_at": "2026-12-03T14:55:32.899343+00:00",
       "verifiedCount": 29,
-      "candidateCount": 16,
+      "candidateCount": 4,
       "papers": [
         {
           "key": "pr/2027/053452a77c0c82096cff77b0",
@@ -10604,31 +10604,6 @@
           "first_seen": "2026-11-24T11:41:30.588312+00:00"
         },
         {
-          "key": "cvpr/2026/21dafd34d5bb3e0eef8d78bd",
-          "id": "21dafd34d5bb3e0eef8d78bd",
-          "title": "FLARE: A Failure-Aware Framework for Autonomous Correction and Recovery in Visual-Language Robotic Manipulation",
-          "venue": "cvpr",
-          "venueLabel": "CVPR",
-          "year": 2026,
-          "status": "Published",
-          "authors": [
-            "Ganlong Zhao",
-            "Zijia Tang",
-            "Xingping Chen",
-            "Zhanghui Kuang",
-            "Ye Tian",
-            "Guanbin Li"
-          ],
-          "identity": "candidate",
-          "evidence_url": "",
-          "paper_url": "https://openaccess.thecvf.com/content/CVPR2026/html/Zhao_FLARE_A_Failure-Aware_Framework_for_Autonomous_Correction_and_Recovery_in_CVPR_2026_paper.html",
-          "arxiv_url": "https://arxiv.org/abs/2608.26645v1",
-          "pdf_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Zhao_FLARE_A_Failure-Aware_Framework_for_Autonomous_Correction_and_Recovery_in_CVPR_2026_paper.pdf",
-          "rating_mean": null,
-          "rating_count": 0,
-          "first_seen": "2026-11-24T11:41:30.588312+00:00"
-        },
-        {
           "key": "cvpr/2026/1977892be9e1ff3f80f09c8c",
           "id": "1977892be9e1ff3f80f09c8c",
           "title": "PosterOmni: Generalized Artistic Poster Creation via Task Distillation and Unified Reward Feedback",
@@ -10657,41 +10632,6 @@
           "first_seen": "2026-11-24T11:41:30.588312+00:00"
         },
         {
-          "key": "cvpr/2026/1ed56889f44b74e581cf8f85",
-          "id": "1ed56889f44b74e581cf8f85",
-          "title": "SAMTok: Representing Any Mask with Two Words",
-          "venue": "cvpr",
-          "venueLabel": "CVPR",
-          "year": 2026,
-          "status": "Published",
-          "authors": [
-            "Yikang Zhou",
-            "Tao Zhang",
-            "Dengxian Gong",
-            "Yuanzheng Wu",
-            "Ye Tian",
-            "Haochen Wang",
-            "Haobo Yuan",
-            "Jiacong Wang",
-            "Lu Qi",
-            "Hao Fei",
-            "Shunping Ji",
-            "Anran Wang",
-            "Zhuochen Wang",
-            "Yujing Wang",
-            "Cheng Chen",
-            "Xiangtai Li"
-          ],
-          "identity": "candidate",
-          "evidence_url": "",
-          "paper_url": "https://openaccess.thecvf.com/content/CVPR2026/html/Zhou_SAMTok_Representing_Any_Mask_with_Two_Words_CVPR_2026_paper.html",
-          "arxiv_url": "https://arxiv.org/abs/2601.16093v2",
-          "pdf_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Zhou_SAMTok_Representing_Any_Mask_with_Two_Words_CVPR_2026_paper.pdf",
-          "rating_mean": null,
-          "rating_count": 0,
-          "first_seen": "2026-11-24T11:41:30.588312+00:00"
-        },
-        {
           "key": "cvpr/2026/37e48e8bba5d64f7a8cc2e40",
           "id": "37e48e8bba5d64f7a8cc2e40",
           "title": "UltraFlux: Data-Model Co-Design for High-quality Native 4K Text-to-Image Generation across Diverse Aspect Ratios",
@@ -10711,53 +10651,6 @@
           "pdf_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Ye_UltraFlux_Data-Model_Co-Design_for_High-quality_Native_4K_Text-to-Image_Generation_across_CVPR_2026_paper.pdf",
           "rating_mean": null,
           "rating_count": 0,
-          "first_seen": "2026-11-24T11:41:30.588312+00:00"
-        },
-        {
-          "key": "eccv/2026/5a5c87a35b0a66030b0f2441",
-          "id": "5a5c87a35b0a66030b0f2441",
-          "title": "FlowFace: Rectifying Identity Conditioning with Riemannian Geometry for Face Generation",
-          "venue": "eccv",
-          "venueLabel": "ECCV",
-          "year": 2026,
-          "status": "Accepted",
-          "authors": [
-            "Xinran Deng",
-            "Yiling Wu",
-            "Ye Tian",
-            "Libo Zhang"
-          ],
-          "identity": "candidate",
-          "evidence_url": "",
-          "paper_url": "https://link.springer.com/chapter/10.1007/978-3-032-37132-4_31",
-          "pdf_url": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/2287.pdf",
-          "rating_mean": null,
-          "rating_count": 0,
-          "first_seen": "2026-11-24T11:41:30.588312+00:00"
-        },
-        {
-          "key": "iclr/2026/5WBphUpdmy",
-          "id": "5WBphUpdmy",
-          "title": "$A^{4}$-MLRM: Fourfold Attention for Adaptive Hallucination Suppression in Multimodal Large Reasoning Model",
-          "venue": "iclr",
-          "venueLabel": "ICLR",
-          "year": 2026,
-          "status": "Reject",
-          "authors": [
-            "Gongli Xi",
-            "Kun Wang",
-            "Zeming Gao",
-            "Huahui Yi",
-            "Haolang Lu",
-            "Ye Tian",
-            "Wendong Wang"
-          ],
-          "identity": "candidate",
-          "evidence_url": "",
-          "paper_url": "https://openreview.net/forum?id=5WBphUpdmy",
-          "pdf_url": "https://openreview.net/pdf?id=5WBphUpdmy",
-          "rating_mean": 5.333333333333333,
-          "rating_count": 3,
           "first_seen": "2026-11-24T11:41:30.588312+00:00"
         },
         {
@@ -10867,33 +10760,6 @@
           "first_seen": "2026-11-24T11:41:30.588312+00:00"
         },
         {
-          "key": "iclr/2026/9bvp6R7D6n",
-          "id": "9bvp6R7D6n",
-          "title": "PairUni: Pairwise Training for Unified Multimodal Language Models",
-          "venue": "iclr",
-          "venueLabel": "ICLR",
-          "year": 2026,
-          "status": "Withdraw",
-          "authors": [
-            "Jiani zheng",
-            "Zhiyang Teng",
-            "Xiangtai Li",
-            "Anran Wang",
-            "Yu Tian",
-            "Kunpeng Qiu",
-            "Ye Tian",
-            "Haochen Wang",
-            "Zhuochen Wang"
-          ],
-          "identity": "candidate",
-          "evidence_url": "",
-          "paper_url": "https://openreview.net/forum?id=9bvp6R7D6n",
-          "pdf_url": "https://openreview.net/pdf?id=9bvp6R7D6n",
-          "rating_mean": 4.5,
-          "rating_count": 4,
-          "first_seen": "2026-11-24T11:41:30.588312+00:00"
-        },
-        {
           "key": "iclr/2026/GhqnOEXQh3",
           "id": "GhqnOEXQh3",
           "title": "PosterCraft: Rethinking High-Quality Aesthetic Poster Generation in a Unified Framework",
@@ -10922,90 +10788,6 @@
           "paper_url": "https://openreview.net/forum?id=GhqnOEXQh3",
           "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/68d88dcd1e1917c74993902073f08e40-Paper-Conference.pdf",
           "rating_mean": 5.0,
-          "rating_count": 4,
-          "first_seen": "2026-11-24T11:41:30.588312+00:00"
-        },
-        {
-          "key": "iclr/2026/hWQy7IZLS4",
-          "id": "hWQy7IZLS4",
-          "title": "Towards Evaluating Task-Oriented Reasoning of LLMs in Lunar Exploration Scenarios",
-          "venue": "iclr",
-          "venueLabel": "ICLR",
-          "year": 2026,
-          "status": "Desk Reject",
-          "authors": [
-            "Xin-Yu Xiao",
-            "Ye Tian",
-            "Yalei Liu",
-            "Xiangyu Liu",
-            "Tianyang Lu",
-            "Erwei Yin",
-            "qianchen xia",
-            "Chenshan Guang"
-          ],
-          "identity": "candidate",
-          "evidence_url": "",
-          "paper_url": "https://openreview.net/forum?id=hWQy7IZLS4",
-          "pdf_url": "https://openreview.net/pdf?id=hWQy7IZLS4",
-          "rating_mean": null,
-          "rating_count": 0,
-          "first_seen": "2026-11-24T11:41:30.588312+00:00"
-        },
-        {
-          "key": "icml/2026/o0mCWplKnL",
-          "id": "o0mCWplKnL",
-          "title": "Benchmarking and Evolving Reason-Reflect-Rectify for Reflective Visual Generation",
-          "venue": "icml",
-          "venueLabel": "ICML",
-          "year": 2026,
-          "status": "Poster",
-          "authors": [
-            "Junjie Wang",
-            "Xinghua Lou",
-            "Xiangtai Li",
-            "Ye Tian",
-            "Keyu Chen",
-            "Yulin Li",
-            "Bin Kang",
-            "Guangcan Mai",
-            "Yanwei Li",
-            "Zhuotao Tian",
-            "Liqiang Nie"
-          ],
-          "identity": "candidate",
-          "evidence_url": "",
-          "paper_url": "https://openreview.net/forum?id=o0mCWplKnL",
-          "pdf_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/wang26fe/wang26fe.pdf",
-          "rating_mean": 4.0,
-          "rating_count": 4,
-          "first_seen": "2026-11-24T11:41:30.588312+00:00"
-        },
-        {
-          "key": "icml/2026/YUQPbg4sQz",
-          "id": "YUQPbg4sQz",
-          "title": "ProAct: A Benchmark and Multimodal Framework for Structure-Aware Proactive Response",
-          "venue": "icml",
-          "venueLabel": "ICML",
-          "year": 2026,
-          "status": "Poster",
-          "authors": [
-            "Xiaomeng Zhu",
-            "Fengming Zhu",
-            "Weijie Zhou",
-            "Ye Tian",
-            "Zhenlin Hu",
-            "Yufei Huang",
-            "Yuchun Guo",
-            "Xinyu Wu",
-            "Zhengyou Zhang",
-            "Fangzhen Lin",
-            "Xuantang Xiong"
-          ],
-          "identity": "candidate",
-          "evidence_url": "",
-          "paper_url": "https://openreview.net/forum?id=YUQPbg4sQz",
-          "pdf_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/zhu26bj/zhu26bj.pdf",
-          "rating_mean": 3.75,
           "rating_count": 4,
           "first_seen": "2026-11-24T11:41:30.588312+00:00"
         },
@@ -11508,33 +11290,6 @@
           "first_seen": "2026-11-24T11:41:30.588312+00:00"
         },
         {
-          "key": "iclr/2025/G6DLQ40VVR",
-          "id": "G6DLQ40VVR",
-          "title": "DivScene: Benchmarking LVLMs for Object Navigation with Diverse Scenes and Objects",
-          "venue": "iclr",
-          "venueLabel": "ICLR",
-          "year": 2025,
-          "status": "Reject",
-          "authors": [
-            "Zhaowei Wang",
-            "Hongming Zhang",
-            "Tianqing Fang",
-            "Ye Tian",
-            "Yue Yang",
-            "Kaixin Ma",
-            "Xiaoman Pan",
-            "Yangqiu Song",
-            "Dong Yu"
-          ],
-          "identity": "candidate",
-          "evidence_url": "",
-          "paper_url": "https://openreview.net/forum?id=G6DLQ40VVR",
-          "pdf_url": "https://openreview.net/pdf?id=G6DLQ40VVR",
-          "rating_mean": 6.25,
-          "rating_count": 4,
-          "first_seen": "2026-11-24T11:41:30.588312+00:00"
-        },
-        {
           "key": "iclr/2025/HlvruwLQth",
           "id": "HlvruwLQth",
           "title": "Farther Than Mirror: Explore Pattern-Compensated Depth of Mirror with Temporal Changes for Video Mirror Detection",
@@ -11588,62 +11343,6 @@
           "first_seen": "2026-11-24T11:41:30.588312+00:00"
         },
         {
-          "key": "iclr/2025/CvunOaPA1W",
-          "id": "CvunOaPA1W",
-          "title": "Multi-Dimensional Insights: Benchmarking Real-World Personalization in Large Multimodal Models",
-          "venue": "iclr",
-          "venueLabel": "ICLR",
-          "year": 2025,
-          "status": "Reject",
-          "authors": [
-            "YiFan Zhang",
-            "Shanglin Lei",
-            "Runqi Qiao",
-            "Zhuoma GongQue",
-            "Xiaoshuai Song",
-            "Guanting Dong",
-            "Qiuna Tan",
-            "Zhe Wei",
-            "Peiqing Yang",
-            "Ye Tian",
-            "Yadong Xue",
-            "Xiaofei Wang",
-            "Honggang Zhang"
-          ],
-          "identity": "candidate",
-          "evidence_url": "",
-          "paper_url": "https://openreview.net/forum?id=CvunOaPA1W",
-          "pdf_url": "https://openreview.net/pdf?id=CvunOaPA1W",
-          "rating_mean": 5.333333333333333,
-          "rating_count": 3,
-          "first_seen": "2026-11-24T11:41:30.588312+00:00"
-        },
-        {
-          "key": "iclr/2025/pJhgMNKEV3",
-          "id": "pJhgMNKEV3",
-          "title": "SIaM: Self-Improving Code-Assisted Mathematical Reasoning of Large Language Models",
-          "venue": "iclr",
-          "venueLabel": "ICLR",
-          "year": 2025,
-          "status": "Withdraw",
-          "authors": [
-            "Dian Yu",
-            "Baolin Peng",
-            "Ye Tian",
-            "Linfeng Song",
-            "Tao Ge",
-            "Haitao Mi",
-            "Dong Yu"
-          ],
-          "identity": "candidate",
-          "evidence_url": "",
-          "paper_url": "https://openreview.net/forum?id=pJhgMNKEV3",
-          "pdf_url": "https://openreview.net/pdf?id=pJhgMNKEV3",
-          "rating_mean": 4.333333333333333,
-          "rating_count": 3,
-          "first_seen": "2026-11-24T11:41:30.588312+00:00"
-        },
-        {
           "key": "iclr/2025/QIp1YUqgCB",
           "id": "QIp1YUqgCB",
           "title": "The Blessing of Smooth Initialization for Video Diffusion Models",
@@ -11666,33 +11365,6 @@
           "pdf_url": "https://openreview.net/pdf?id=QIp1YUqgCB",
           "rating_mean": 4.333333333333333,
           "rating_count": 3,
-          "first_seen": "2026-11-24T11:41:30.588312+00:00"
-        },
-        {
-          "key": "iclr/2025/Z5nqeTH24j",
-          "id": "Z5nqeTH24j",
-          "title": "VidEgoThink: Assessing Egocentric Video Understanding Capabilities for Embodied AI",
-          "venue": "iclr",
-          "venueLabel": "ICLR",
-          "year": 2025,
-          "status": "Withdraw",
-          "authors": [
-            "Sijie Cheng",
-            "Kechen Fang",
-            "Yangyang Yu",
-            "Sicheng Zhou",
-            "Bohao Li",
-            "Ye Tian",
-            "Tingguang Li",
-            "Lei Han",
-            "Yang Liu"
-          ],
-          "identity": "candidate",
-          "evidence_url": "",
-          "paper_url": "https://openreview.net/forum?id=Z5nqeTH24j",
-          "pdf_url": "https://openreview.net/pdf?id=Z5nqeTH24j",
-          "rating_mean": 4.4,
-          "rating_count": 5,
           "first_seen": "2026-11-24T11:41:30.588312+00:00"
         },
         {
@@ -12253,9 +11925,9 @@
         "https://sites.google.com/site/indexlzhu/publication-list": "numbered",
         "https://owen718.github.io/pubs/": "tian-ye"
       },
-      "evidence_retrieved_at": "2026-12-03T14:52:37.205844+00:00",
+      "evidence_retrieved_at": "2026-12-03T14:53:56.992995+00:00",
       "verifiedCount": 52,
-      "candidateCount": 10,
+      "candidateCount": 8,
       "papers": [
         {
           "key": "pr/2027/d28db330089c27d3e10c201e",
@@ -12595,32 +12267,6 @@
           "first_seen": "2026-11-24T11:41:30.588312+00:00"
         },
         {
-          "key": "iclr/2026/Ylgds6UMxf",
-          "id": "Ylgds6UMxf",
-          "title": "Chat-CBM: Towards Interactive Concept Bottleneck Models with Frozen Large Language Models",
-          "venue": "iclr",
-          "venueLabel": "ICLR",
-          "year": 2026,
-          "status": "Reject",
-          "authors": [
-            "Hangzhou He",
-            "Lei Zhu",
-            "Kaiwen Li",
-            "Xinliang Zhang",
-            "JiaKui Hu",
-            "Ourui Fu",
-            "Zhengjian Yao",
-            "Yanye Lu"
-          ],
-          "identity": "candidate",
-          "evidence_url": "",
-          "paper_url": "https://openreview.net/forum?id=Ylgds6UMxf",
-          "pdf_url": "https://openreview.net/pdf?id=Ylgds6UMxf",
-          "rating_mean": 4.0,
-          "rating_count": 5,
-          "first_seen": "2026-11-24T11:41:30.588312+00:00"
-        },
-        {
           "key": "iclr/2026/fY48DWfUQM",
           "id": "fY48DWfUQM",
           "title": "Learning Label-Efficient Interpretable Medical Image Diagnosis via Semi-supervised Hypergraph Concept Bottleneck Model",
@@ -12920,34 +12566,6 @@
           "pdf_url": "https://openreview.net/pdf?id=v5PEa9m3Q5",
           "rating_mean": 4.333333333333333,
           "rating_count": 3,
-          "first_seen": "2026-11-24T11:41:30.588312+00:00"
-        },
-        {
-          "key": "neurips/2026/Wgm2AWIzrX",
-          "id": "Wgm2AWIzrX",
-          "title": "SAS: Simple Attention Sparsification via End-to-End Optimization of Context Ranking",
-          "venue": "neurips",
-          "venueLabel": "NeurIPS",
-          "year": 2026,
-          "status": "Poster",
-          "authors": [
-            "Zhiwei Li",
-            "Lei Zhu",
-            "Hao Gu",
-            "Xiang Hu",
-            "Yan Wang",
-            "Haitao Mi",
-            "Sirui Han",
-            "Leo Liang",
-            "Zhijiang Guo"
-          ],
-          "identity": "candidate",
-          "evidence_url": "",
-          "paper_url": "https://neurips.cc/virtual/2026/poster/151940",
-          "arxiv_url": "https://arxiv.org/abs/2609.13141v1",
-          "pdf_url": "https://openreview.net/pdf?id=Wgm2AWIzrX",
-          "rating_mean": 4.4,
-          "rating_count": 5,
           "first_seen": "2026-11-24T11:41:30.588312+00:00"
         },
         {

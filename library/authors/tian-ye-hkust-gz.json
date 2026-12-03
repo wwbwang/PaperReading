@@ -1,5 +1,5 @@
 {
-  "retrieved_at": "2026-12-03T14:52:37.205844+00:00",
+  "retrieved_at": "2026-12-03T14:55:32.899343+00:00",
   "sources": [
     {
       "url": "https://owen718.github.io/pubs/",
@@ -602,6 +602,175 @@
       ],
       "identity_evidence": "IEEE 当届日程和出版登记均将 Ye Tian 列于北京邮电大学。较早的 IJCNN 正式日程记载此人与 Mengyu Yang、Lanshan Zhang 和 Wendong Wang 同署北京邮电大学。",
       "key": "icassp/2026/ea2ccf77c419bebf1e7a225a"
+    },
+    {
+      "title": "FLARE: A Failure-Aware Framework for Autonomous Correction and Recovery in Visual-Language Robotic Manipulation",
+      "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Zhao_FLARE_A_Failure-Aware_Framework_for_Autonomous_Correction_and_Recovery_in_CVPR_2026_paper.html",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openaccess.thecvf.com/content/CVPR2026/html/Zhao_FLARE_A_Failure-Aware_Framework_for_Autonomous_Correction_and_Recovery_in_CVPR_2026_paper.html",
+        "https://arxiv.org/pdf/2608.26645v1#page=1",
+        "https://adacheng.github.io/VidEgoThink/",
+        "https://owen718.github.io/"
+      ],
+      "identity_evidence": "CVF 正式论文和固定作者稿的六位作者一致。作者稿首页的第六单位编号将 Ye Tian 关联至腾讯 Robotics X，该署名也见于该团队公开的机器人视觉成果。",
+      "key": "cvpr/2026/21dafd34d5bb3e0eef8d78bd"
+    },
+    {
+      "title": "SAMTok: Representing Any Mask with Two Words",
+      "url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Zhou_SAMTok_Representing_Any_Mask_with_Two_Words_CVPR_2026_paper.pdf#page=1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openaccess.thecvf.com/content/CVPR2026/html/Zhou_SAMTok_Representing_Any_Mask_with_Two_Words_CVPR_2026_paper.html",
+        "https://openaccess.thecvf.com/content/CVPR2026/papers/Zhou_SAMTok_Representing_Any_Mask_with_Two_Words_CVPR_2026_paper.pdf#page=1",
+        "https://mipl.pku.edu.cn/news/news.php?id=EGyangjiongfan",
+        "https://tyfeld.github.io/",
+        "https://owen718.github.io/"
+      ],
+      "identity_evidence": "CVF 正式论文首页将 Ye Tian 和多位合作者署名于字节跳动。北京大学实验室的 MMaDA-Parallel 记录中也有 Ye Tian 和多位相同合作者，个人主页对应北大田野。",
+      "key": "cvpr/2026/1ed56889f44b74e581cf8f85",
+      "publisher_source_sha256": "265e283c86ea395041c82509f6fdc1c3484f646b442fdc723035e563c6632da0"
+    },
+    {
+      "title": "FlowFace: Rectifying Identity Conditioning with Riemannian Geometry for Face Generation",
+      "url": "https://link.springer.com/chapter/10.1007/978-3-032-37132-4_31",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://link.springer.com/chapter/10.1007/978-3-032-37132-4_31",
+        "https://people.ucas.ac.cn/~zhanglibo",
+        "https://eccv.ecva.net/Conferences/2026/AcceptedPapers",
+        "https://owen718.github.io/"
+      ],
+      "identity_evidence": "Springer 正式章节将 Ye Tian 署名于中国科学院软件研究所和中国科学院大学。同篇及完整署名也见于合作者张立波的国科大机构成果页。",
+      "key": "eccv/2026/5a5c87a35b0a66030b0f2441"
+    },
+    {
+      "title": "$A^{4}$-MLRM: Fourfold Attention for Adaptive Hallucination Suppression in Multimodal Large Reasoning Model",
+      "url": "https://openreview.net/forum?id=5WBphUpdmy",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=5WBphUpdmy",
+        "https://www.percom.club/publications",
+        "https://www.cmsworkshops.com/ICASSP2026/view_paper.php?PaperNum=12708&bare=1",
+        "https://nephele-project.eu/sites/nephele/files/public/content-files/2024/ijcnn_2023_programpdf_b9b6517337.pdf#page=123",
+        "https://owen718.github.io/"
+      ],
+      "identity_evidence": "该公开投稿列出 Gongli Xi、Zeming Gao、Ye Tian 与 Wendong Wang。合作者实验室列出四人再次共同署名的 IEEE 成果，早期 IJCNN 正式日程及 ICASSP 正式署名将同一研究团队中的 Ye Tian 对应到北京邮电大学。",
+      "key": "iclr/2026/5WBphUpdmy"
+    },
+    {
+      "title": "PairUni: Pairwise Training for Unified Multimodal Language Models",
+      "url": "https://arxiv.org/html/2510.25682v1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=9bvp6R7D6n",
+        "https://arxiv.org/html/2510.25682v1",
+        "https://mipl.pku.edu.cn/news/news.php?id=EGyangjiongfan",
+        "https://tyfeld.github.io/",
+        "https://owen718.github.io/"
+      ],
+      "identity_evidence": "ICLR 公开投稿的九位署名与同题固定作者稿一致。北京大学实验室另列该团队高度重叠的正式论文，署名及实验室成果对应北京大学田野。",
+      "key": "iclr/2026/9bvp6R7D6n"
+    },
+    {
+      "title": "Towards Evaluating Task-Oriented Reasoning of LLMs in Lunar Exploration Scenarios",
+      "url": "https://aclanthology.org/2026.findings-acl.83.pdf#page=1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=hWQy7IZLS4",
+        "https://aclanthology.org/2026.findings-acl.83.pdf#page=1",
+        "https://xin-yuxiao.github.io/",
+        "https://aclanthology.org/2026.findings-acl.83/",
+        "https://owen718.github.io/"
+      ],
+      "identity_evidence": "ICLR 的 Lunar-Bench 公开早期稿与 ACL Findings 正式论文在研究对象和多位署名上对应。正式版题名加上 Lunar-Bench，第二作者 Ye Tian 的单位标为清华大学。",
+      "key": "iclr/2026/hWQy7IZLS4",
+      "publisher_source_sha256": "113356ac64d739a729a9ca5dacd30cb2745b7da672acd72c1d0f04b2993de816"
+    },
+    {
+      "title": "Benchmarking and Evolving Reason-Reflect-Rectify for Reflective Visual Generation",
+      "url": "https://proceedings.mlr.press/v306/wang26fe.html",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=o0mCWplKnL",
+        "https://proceedings.mlr.press/v306/wang26fe.html",
+        "https://arxiv.org/html/2605.19639v1",
+        "https://tyfeld.github.io/",
+        "https://owen718.github.io/"
+      ],
+      "identity_evidence": "PMLR 正式论文列出 Ye Tian，作者稿将同名作者关联至北京大学。题名及共同作者对应的北京大学同名作者有独立学术主页。",
+      "key": "icml/2026/o0mCWplKnL"
+    },
+    {
+      "title": "DivScene: Benchmarking LVLMs for Object Navigation with Diverse Scenes and Objects",
+      "url": "https://aclanthology.org/2025.findings-emnlp.513/",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=G6DLQ40VVR",
+        "https://aclanthology.org/2025.findings-emnlp.513/",
+        "https://arxiv.org/html/2410.02730",
+        "https://github.com/zhaowei-wang-nlp/DivScene",
+        "https://owen718.github.io/"
+      ],
+      "identity_evidence": "本地公开投稿和 EMNLP Findings 正式版的九位署名一致。后者的同题作者稿将 Ye Tian 列于腾讯 Robotics X。",
+      "key": "iclr/2025/G6DLQ40VVR"
+    },
+    {
+      "title": "Multi-Dimensional Insights: Benchmarking Real-World Personalization in Large Multimodal Models",
+      "url": "https://arxiv.org/html/2412.12606v1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=CvunOaPA1W",
+        "https://arxiv.org/html/2412.12606v1",
+        "https://mdi-benchmark.github.io/",
+        "https://www.cmsworkshops.com/ICASSP2026/view_paper.php?PaperNum=12708&bare=1",
+        "https://owen718.github.io/"
+      ],
+      "identity_evidence": "公开 ICLR 记录与同题作者稿的署名对应。研究团队的项目页用作者单位编号明确将 Ye Tian 关联至北京邮电大学。",
+      "key": "iclr/2025/CvunOaPA1W"
+    },
+    {
+      "title": "SIaM: Self-Improving Code-Assisted Mathematical Reasoning of Large Language Models",
+      "url": "https://arxiv.org/html/2408.15565v1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=pJhgMNKEV3",
+        "https://arxiv.org/html/2408.15565v1v1",
+        "https://openreview.net/pdf?id=pJhgMNKEV3#page=1",
+        "https://aclanthology.org/2025.findings-emnlp.513/",
+        "https://owen718.github.io/"
+      ],
+      "identity_evidence": "同题固定作者稿与公开撤回记录有六位共同署名，公开投稿另列 Tao Ge。作者稿将 Ye Tian 和 Dong Yu 等作者列于腾讯 AI Lab Bellevue，该署名组合也见于腾讯参与的 DivScene 正式记录。",
+      "key": "iclr/2025/pJhgMNKEV3"
+    },
+    {
+      "title": "VidEgoThink: Assessing Egocentric Video Understanding Capabilities for Embodied AI",
+      "url": "https://adacheng.github.io/VidEgoThink/",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=Z5nqeTH24j",
+        "https://adacheng.github.io/VidEgoThink/",
+        "https://adacheng.github.io/data/SijieCheng-CV.pdf#page=1",
+        "https://arxiv.org/abs/2410.11623",
+        "https://owen718.github.io/"
+      ],
+      "identity_evidence": "本地公开投稿与作者项目的九位署名一致。项目的单位编号和第一作者履历均将该 Ye Tian 列于腾讯 Robotics X。",
+      "key": "iclr/2025/Z5nqeTH24j"
+    },
+    {
+      "title": "ProAct: A Benchmark and Multimodal Framework for Structure-Aware Proactive Response",
+      "url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/zhu26bj/zhu26bj.pdf#page=1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=YUQPbg4sQz",
+        "https://raw.githubusercontent.com/mlresearch/v306/main/assets/zhu26bj/zhu26bj.pdf#page=1",
+        "https://proceedings.mlr.press/v306/zhu26bj.html",
+        "https://adacheng.github.io/VidEgoThink/",
+        "https://owen718.github.io/"
+      ],
+      "identity_evidence": "PMLR 正式论文首页把 Ye Tian 标为第二作者单位腾讯深圳，与 Xuantang Xiong、Zhengyou Zhang 等人使用同一单位编号。该同名作者的腾讯机器人团队署名也见于其他公开成果。",
+      "key": "icml/2026/YUQPbg4sQz",
+      "publisher_source_sha256": "880345a504fd06ca3fdb3f29fe707250a46e60bc3b87343787be795f8e8c93bd"
     }
   ]
 }
