@@ -21,7 +21,15 @@
       <div class="library-context"><p>录取 / 投稿取自公开统计。<span>总投稿数待核实时，显示已核对的公开投稿、已刊或本地收录数。</span></p><div class="library-context-actions"><span id="venue-count" aria-live="polite">__VENUE_COUNT__ 个来源</span><button id="reset-library" type="button" hidden>重置筛选 ×</button></div></div>
       <div class="venue-grid">__VENUE_CARDS__</div>
       <div id="no-venues" class="empty-state" hidden><strong>未找到匹配的来源</strong><p>试试会议简称，或重置筛选查看全部来源。</p></div>
-      <details class="data-guide"><summary>数据范围、统计来源与数量说明</summary><p>会议及 Workshop 按“录取 / 投稿”展示，每届口径见下方来源。“约”表示发布方给出的约数。“公开投稿”是核对当天可查到的投稿篇数。“已刊”是正式论文集中的篇数。“收录”是当前本地论文库中的记录数。“本地录取”仅统计库内已确认的录取记录。“待定”表示本地尚无已确认录取记录且仍有未决状态。</p><p>论文页中的总数仍为本地已收录条数，可能少于实际投稿数；缺失记录及未公开数据不记为零。“暂未获取”表示当前本地快照没有记录，不代表没有论文。</p>__STATISTICS_SOURCES__</details>
+      <details class="data-guide" id="statistics-guide">
+        <summary>数据范围、统计来源与数量说明</summary>
+        <p>会议及 Workshop 按“录取 / 投稿”展示，每届口径见下方来源。“约”表示发布方给出的约数。“公开投稿”是核对当天可查到的投稿篇数。“已刊”是正式论文集中的篇数。“收录”是当前本地论文库中的记录数。“本地录取”仅统计库内已确认的录取记录。“待定”表示本地尚无已确认录取记录且仍有未决状态。</p>
+        <p>论文页中的总数仍为本地已收录条数，可能少于实际投稿数；缺失记录及未公开数据不记为零。“暂未获取”表示当前本地快照没有记录，不代表没有论文。</p>
+        <div id="statistics-sources"></div>
+        <p id="statistics-status" role="status" hidden></p>
+        <button id="retry-statistics" type="button" hidden>重试</button>
+        <noscript><p><a href="/catalog.json">查看逐届统计与来源（JSON）</a></p></noscript>
+      </details>
     </section>
     <footer><span>PaperReading · 本地论文库</span><p>来源：官方论文集、出版机构元数据及标注来源的公开镜像。</p></footer>
   </main>

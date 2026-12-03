@@ -847,13 +847,7 @@ def portal():
     template = template.replace("__VENUE_COUNT__", str(len(VENUES)))
     for kind in ("conference", "journal", "workshop"):
         template = template.replace(f"__{kind.upper()}_COUNT__", str(sum(v[1] == kind for v in VENUES.values())))
-    source_notes = []
-    for statistic in statistics.values():
-        links = "；".join(f'<a href="{html.escape(source["url"])}" target="_blank" rel="noopener noreferrer">{html.escape(source["label"])} ↗</a>'
-                         for source in statistic["sources"])
-        source_notes.append(f'<p>{html.escape(statistic["scope"])}。核实日期：{html.escape(statistic["verified_at"])}。来源：{links}</p>')
-    publish_html(WEB / "dist/index.html", template.replace("__VENUE_CARDS__", "\n".join(sections))
-                 .replace("__STATISTICS_SOURCES__", "\n".join(source_notes)))
+    publish_html(WEB / "dist/index.html", template.replace("__VENUE_CARDS__", "\n".join(sections)))
     publish_asset(WEB / "portal/library.css", WEB / "dist/library.css")
     tools = ROOT / "tools/reader"
     if not (tools / "node_modules/esbuild/package.json").is_file():

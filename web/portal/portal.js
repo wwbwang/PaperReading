@@ -40,3 +40,48 @@ document.querySelector("#reset-library").addEventListener("click", () => {
   search.focus();
 });
 filter();
+
+const statisticsGuide = document.querySelector("#statistics-guide");
+const statisticsSources = document.querySelector("#statistics-sources");
+const statisticsStatus = document.querySelector("#statistics-status");
+const retryStatistics = document.querySelector("#retry-statistics");
+let statisticsState = "idle";
+
+async function loadStatistics() {
+  if (!statisticsGuide.open || statisticsState !== "idle") return;
+  statisticsState = "loading";
+  statisticsStatus.hidden = false;
+  statisticsStatus.textContent = "正在加载统计来源…";
+  retryStatistics.hidden = true;
+  try {
+    const response = await fetch("/catalog.json");
+    if (!response.ok) throw new Error(`HTTP ${response.status}`);
+    const { datasets } = await response.json();
+    const notes = datasets.filter(({ statistics }) => statistics).map(({ conference, year, statistics }) => {
+      const note = document.createElement("p");
+      const label = document.createElement("strong");
+      label.textContent = `${conference} ${year}`;
+      note.append(label, ` · ${statistics.scope.replace(/。$/, "")}。核实日期 ${statistics.verified_at}。`);
+      statistics.sources.forEach(({ label, url }, index) => {
+        const link = document.createElement("a");
+        link.href = url;
+        link.target = "_blank";
+        link.rel = "noopener noreferrer";
+        link.textContent = `${label} ↗`;
+        note.append(index ? " · " : " ", link);
+      });
+      return note;
+    });
+    statisticsSources.replaceChildren(...notes);
+    statisticsStatus.hidden = true;
+    statisticsState = "loaded";
+  } catch {
+    statisticsState = "idle";
+    statisticsStatus.textContent = "暂时无法加载统计来源。";
+    retryStatistics.hidden = false;
+  }
+}
+
+statisticsGuide.addEventListener("toggle", loadStatistics);
+retryStatistics.addEventListener("click", loadStatistics);
+loadStatistics();
