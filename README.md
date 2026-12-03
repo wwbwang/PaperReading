@@ -740,6 +740,8 @@ IEEE 出版登记的标题有时用 HTML 标签和换行标记缩写、上标和
 
 同日按出版方列出的署名和单位、官方日程及作者项目复核董超、王鑫涛、王利民、左旺孟和 Radu Timofte 的 20 条关联。作者跟踪合计 952 条已核实、459 条待核实。[PartCHOI 正式出版页](https://link.springer.com/chapter/10.1007/978-3-032-37350-2_5) · [Any2Caption 正式出版页](https://link.springer.com/article/10.1007/s11263-026-03121-6) · [Any2Caption 作者项目](https://sqwu.top/Any2Cap/) · [Deblur4DGS 正式署名](https://ojs.aaai.org/index.php/AAAI/article/download/38047/42009#page=1) · [ICIP 官方日程](https://cmsworkshops.com/ICIP2025/view_paper.php?PaperNum=2705)
 
+同日继续按大学机构档案关联的 ORCID、会议或出版方正式署名与单位核对。本次关联林达华、张宇伦和左旺孟的 19 条记录，排除 5 条同名候选。Hi-Mamba 和 SEAgent 的公开 ICLR 撤回记录与其正式出版或会议海报分别展示。作者跟踪共 971 条已核实、435 条待核实。[林达华机构档案](https://research.cuhk.edu.hk/en/persons/dahua-lin/) · [SEAgent 官方日程](https://icml.cc/virtual/2026/poster/65711) · [Freqformer 正式署名](https://link.springer.com/chapter/10.1007/978-3-032-37083-9_4) · [LocalEdit 官方日程](https://www.cmsworkshops.com/ICASSP2026/view_paper.php?PaperNum=8425&bare=1)
+
 ```bash
 # 论文库重建会同步更新作者索引；仅刷新首页及本地作者关联：
 python scripts/build_library.py --portal-only

@@ -1,5 +1,5 @@
 {
-  "retrieved_at": "2026-11-29T06:41:32.888615+00:00",
+  "retrieved_at": "2026-12-03T08:10:41.542788+00:00",
   "sources": [
     {
       "url": "https://research.cuhk.edu.hk/en/persons/dahua-lin/",
@@ -572,6 +572,174 @@
       "title": "ResiHP: Taming LLM Training Failures with Dynamic Hybrid Parallelism",
       "venue": "ACM International Symposium on High-Performance Parallel and Distributed Computing (HPDC) 2026",
       "url": "https://doi.org/10.1145/3806645.3807815"
+    },
+    {
+      "title": "Achieving Olympia-Level Geometry Large Language Model Agent via Complexity Boosting Reinforcement Learning",
+      "venue": "ICLR 2026",
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/4036b46c4ce009433cf739a777d43db0-Abstract-Conference.html",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://proceedings.iclr.cc/paper_files/paper/2026/hash/4036b46c4ce009433cf739a777d43db0-Abstract-Conference.html",
+        "https://pub.orcid.org/v3.0/0000-0002-8865-7896/work/227928064",
+        "https://orcid.org/0000-0002-8865-7896",
+        "https://research.cuhk.edu.hk/en/persons/dahua-lin/"
+      ],
+      "identity_evidence": "大学机构档案确认 ORCID；作者在该档案登记的官方会议页面所列题名及署名与本地记录一致。",
+      "publisher_source_sha256": "de6f90e1bc5f641c393c81d01267cef8a359cd27b5a28d3863ca5cae5154c2cb"
+    },
+    {
+      "title": "CapRL: Stimulating Dense Image Caption Capabilities via Reinforcement Learning",
+      "venue": "ICLR 2026",
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/15f1dbc086bfd94d8c32557b573cbe18-Abstract-Conference.html",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://proceedings.iclr.cc/paper_files/paper/2026/hash/15f1dbc086bfd94d8c32557b573cbe18-Abstract-Conference.html",
+        "https://pub.orcid.org/v3.0/0000-0002-8865-7896/work/227928072",
+        "https://orcid.org/0000-0002-8865-7896",
+        "https://research.cuhk.edu.hk/en/persons/dahua-lin/"
+      ],
+      "identity_evidence": "大学机构档案确认 ORCID；作者在该档案登记的官方会议页面所列题名及署名与本地记录一致。",
+      "publisher_source_sha256": "40d0e27877fee5d937c08b4a263500201c939c449d5c6b87aeefd33601a18a8c"
+    },
+    {
+      "title": "CoCoQuant: Breaking the Bandwidth Wall via Co-Optimized Communication and Computation Quantization",
+      "venue": "ICML 2026",
+      "url": "https://icml.cc/virtual/2026/poster/65603",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://icml.cc/virtual/2026/poster/65603",
+        "https://pub.orcid.org/v3.0/0000-0002-8865-7896/work/227928109",
+        "https://orcid.org/0000-0002-8865-7896",
+        "https://research.cuhk.edu.hk/en/persons/dahua-lin/"
+      ],
+      "identity_evidence": "大学机构档案确认 ORCID；作者在该档案登记的官方会议页面所列题名及署名与本地记录一致。",
+      "publisher_source_sha256": "6b065020484dab1cad82caa6effb22a5f85216bcb94c7a4721407a933d1fb524"
+    },
+    {
+      "title": "DiCache: Let Diffusion Model Determine Its Own Cache",
+      "venue": "ICLR 2026",
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/78288ef33b18a351c3cd679dc9a15c8d-Abstract-Conference.html",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://proceedings.iclr.cc/paper_files/paper/2026/hash/78288ef33b18a351c3cd679dc9a15c8d-Abstract-Conference.html",
+        "https://pub.orcid.org/v3.0/0000-0002-8865-7896/work/227928077",
+        "https://orcid.org/0000-0002-8865-7896",
+        "https://research.cuhk.edu.hk/en/persons/dahua-lin/"
+      ],
+      "identity_evidence": "大学机构档案确认 ORCID；作者在该档案登记的官方会议页面所列题名及署名与本地记录一致。",
+      "publisher_source_sha256": "6dadb71ccf62659b1600f3b07eff82bfdfb09d005c16c66a8e576a95ea70e3ff"
+    },
+    {
+      "title": "FlexLinearAttention: Compiling a Unified Abstraction into Scalable Kernels for Linear Attention",
+      "venue": "ICLR 2026",
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/d029c97ee0db162c60f2ebc9cb93387e-Abstract-Conference.html",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://proceedings.iclr.cc/paper_files/paper/2026/hash/d029c97ee0db162c60f2ebc9cb93387e-Abstract-Conference.html",
+        "https://pub.orcid.org/v3.0/0000-0002-8865-7896/work/227928081",
+        "https://orcid.org/0000-0002-8865-7896",
+        "https://research.cuhk.edu.hk/en/persons/dahua-lin/"
+      ],
+      "identity_evidence": "大学机构档案确认 ORCID；作者在该档案登记的官方会议页面所列题名及署名与本地记录一致。",
+      "publisher_source_sha256": "6ab81818a47cee41ca834005bfdcf090868a9c2cd747dea5e4eb83d3f281f2fc"
+    },
+    {
+      "title": "From Pixels to Words -- Towards Native Vision-Language Primitives at Scale",
+      "venue": "ICLR 2026",
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/b2876deb92cbd098219a10da25671577-Abstract-Conference.html",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://proceedings.iclr.cc/paper_files/paper/2026/hash/b2876deb92cbd098219a10da25671577-Abstract-Conference.html",
+        "https://pub.orcid.org/v3.0/0000-0002-8865-7896/work/227928082",
+        "https://orcid.org/0000-0002-8865-7896",
+        "https://research.cuhk.edu.hk/en/persons/dahua-lin/"
+      ],
+      "identity_evidence": "大学机构档案确认 ORCID；作者在该档案登记的官方会议页面所列题名及署名与本地记录一致。",
+      "publisher_source_sha256": "7c537eafcf406821412e3778e4adffcabf4e13b00a1f878111c9cdd30a34140e"
+    },
+    {
+      "title": "SEAgent: Self-Evolving Computer Use Agent with Autonomous Learning from Experience",
+      "venue": "ICML 2026",
+      "url": "https://icml.cc/virtual/2026/poster/65711",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://icml.cc/virtual/2026/poster/65711",
+        "https://pub.orcid.org/v3.0/0000-0002-8865-7896/work/227928107",
+        "https://orcid.org/0000-0002-8865-7896",
+        "https://research.cuhk.edu.hk/en/persons/dahua-lin/"
+      ],
+      "identity_evidence": "大学机构档案确认 ORCID；作者在该档案登记的官方会议页面所列题名及署名与本地记录一致。",
+      "publisher_source_sha256": "e75b6eb729c490507fd24c57c3244b57f83b4f06f7a412925139a6fd9dc5da82"
+    },
+    {
+      "title": "STAR-Bench: Probing Deep Spatio-Temporal Reasoning as Audio 4D Intelligence",
+      "venue": "ICLR 2026",
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/d9f8b5abc8e0926539ecbb492af7b2f1-Abstract-Conference.html",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://proceedings.iclr.cc/paper_files/paper/2026/hash/d9f8b5abc8e0926539ecbb492af7b2f1-Abstract-Conference.html",
+        "https://pub.orcid.org/v3.0/0000-0002-8865-7896/work/227928085",
+        "https://orcid.org/0000-0002-8865-7896",
+        "https://research.cuhk.edu.hk/en/persons/dahua-lin/"
+      ],
+      "identity_evidence": "大学机构档案确认 ORCID；作者在该档案登记的官方会议页面所列题名及署名与本地记录一致。",
+      "publisher_source_sha256": "e8c708e7c444c5d1efa61f4c0cce31a85dc4172e4936814ca2c32d0275842368"
+    },
+    {
+      "title": "ScaleCap: Scalable Image Captioning via Dual-Modality Debiasing",
+      "venue": "ICLR 2026",
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/37050ebbbd7096719ab96cec19a4c69f-Abstract-Conference.html",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://proceedings.iclr.cc/paper_files/paper/2026/hash/37050ebbbd7096719ab96cec19a4c69f-Abstract-Conference.html",
+        "https://pub.orcid.org/v3.0/0000-0002-8865-7896/work/227928089",
+        "https://orcid.org/0000-0002-8865-7896",
+        "https://research.cuhk.edu.hk/en/persons/dahua-lin/"
+      ],
+      "identity_evidence": "大学机构档案确认 ORCID；作者在该档案登记的官方会议页面所列题名及署名与本地记录一致。",
+      "publisher_source_sha256": "c62230fcf1f153a116c671ae81e620f1b1ccd7d0992bfb9254f8620e1d5ee4db"
+    },
+    {
+      "title": "Scaling Large Vision-Language Model RL Training via Efficient Load Balancing",
+      "venue": "ICLR 2026",
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/8cb31912235561112339f04903657f72-Abstract-Conference.html",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://proceedings.iclr.cc/paper_files/paper/2026/hash/8cb31912235561112339f04903657f72-Abstract-Conference.html",
+        "https://pub.orcid.org/v3.0/0000-0002-8865-7896/work/227928095",
+        "https://orcid.org/0000-0002-8865-7896",
+        "https://research.cuhk.edu.hk/en/persons/dahua-lin/"
+      ],
+      "identity_evidence": "大学机构档案确认 ORCID；作者在该档案登记的官方会议页面所列题名及署名与本地记录一致。",
+      "publisher_source_sha256": "45ec26ffb8af870e2b3d4b47eb611b01c79780636be211edfd517aaf315eaa8b"
+    },
+    {
+      "title": "TalkVerse: Democratizing Minute-Long Audio-Driven Video Generation",
+      "venue": "CVPR 2026",
+      "url": "https://openaccess.thecvf.com/content/CVPR2026F/html/Wang_TalkVerse_Democratizing_Minute-Long_Audio-Driven_Video_Generation_CVPRF_2026_paper.html",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openaccess.thecvf.com/content/CVPR2026F/html/Wang_TalkVerse_Democratizing_Minute-Long_Audio-Driven_Video_Generation_CVPRF_2026_paper.html",
+        "https://pub.orcid.org/v3.0/0000-0002-8865-7896/work/227928100",
+        "https://orcid.org/0000-0002-8865-7896",
+        "https://research.cuhk.edu.hk/en/persons/dahua-lin/"
+      ],
+      "identity_evidence": "大学机构档案确认 ORCID；作者在该档案登记的官方会议页面所列题名及署名与本地记录一致。",
+      "publisher_source_sha256": "ecc58d0325f597f2570ea6a2ac0dc802ac3096223a7766b56d3cb8b8036206fe"
+    },
+    {
+      "title": "The Prism Hypothesis: Harmonizing Semantic and Pixel Representations via Unified Autoencoding",
+      "venue": "ECCV 2026",
+      "url": "https://eccv.ecva.net/virtual/2026/poster/3637",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://eccv.ecva.net/virtual/2026/poster/3637",
+        "https://pub.orcid.org/v3.0/0000-0002-8865-7896/work/227928110",
+        "https://orcid.org/0000-0002-8865-7896",
+        "https://research.cuhk.edu.hk/en/persons/dahua-lin/"
+      ],
+      "identity_evidence": "大学机构档案确认 ORCID；作者在该档案登记的官方会议页面所列题名及署名与本地记录一致。",
+      "publisher_source_sha256": "f447864b90d4a3e14c0f7513b384e402023ce303112fe45fb6e320170418a5cc"
     }
   ]
 }

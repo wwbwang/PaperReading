@@ -1,5 +1,5 @@
 {
-  "retrieved_at": "2026-12-03T07:55:49.556776+00:00",
+  "retrieved_at": "2026-12-03T08:10:41.551080+00:00",
   "sources": [
     {
       "url": "https://homepage.hit.edu.cn/wangmengzuo?lang=zh",
@@ -585,6 +585,19 @@
         "https://homepage.hit.edu.cn/wangmengzuo?lang=zh"
       ],
       "identity_evidence": "AAAI 正式论文首页按 DOI 与正式署名核对。该页列出 Wangmeng Zuo 的哈尔滨工业大学单位。"
+    },
+    {
+      "title": "Flare-Aware RWKV for Flare Removal",
+      "venue": "ICASSP 2025",
+      "url": "https://doi.org/10.1109/icassp49660.2025.10888487",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://doi.org/10.1109/icassp49660.2025.10888487",
+        "https://api.crossref.org/works/10.1109/icassp49660.2025.10888487",
+        "https://homepage.hit.edu.cn/wangmengzuo?lang=zh"
+      ],
+      "identity_evidence": "IEEE DOI 登记中的正式署名 Wangmeng Zuo 对应 Harbin Institute of Technology，与所关注作者的院校档案相符。",
+      "publisher_source_sha256": "f9663b989c46f436db6d5444b827e5ad48fdcdd253f8444895ac7a3ed6870ddf"
     }
   ]
 }

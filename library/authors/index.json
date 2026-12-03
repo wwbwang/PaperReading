@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T07:56:56.512054+00:00",
+  "updated_at": "2026-12-03T08:11:47.272935+00:00",
   "years": [
     2025,
     2026,
@@ -33,9 +33,9 @@
         "https://zhiyuanyou.github.io/": "zhiyuan",
         "https://www.jasongt.com/publications": "jinjin"
       },
-      "evidence_retrieved_at": "2026-12-03T07:55:49.567772+00:00",
+      "evidence_retrieved_at": "2026-12-03T08:10:41.556604+00:00",
       "verifiedCount": 25,
-      "candidateCount": 2,
+      "candidateCount": 1,
       "papers": [
         {
           "key": "cvpr/2026/cba2a646886581507f45a517",
@@ -167,29 +167,6 @@
           "evidence_url": "https://link.springer.com/chapter/10.1007/978-3-032-37350-2_5#Aff17",
           "paper_url": "https://link.springer.com/chapter/10.1007/978-3-032-37350-2_5",
           "pdf_url": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/7463.pdf",
-          "rating_mean": null,
-          "rating_count": 0,
-          "first_seen": "2026-11-17T10:14:28.533059+00:00"
-        },
-        {
-          "key": "icassp/2026/069a79b4a0d12f3b4040f224",
-          "id": "069a79b4a0d12f3b4040f224",
-          "title": "Localedit: Complex Video Local Editing with Mask-Guided Diffusion Inpainting",
-          "venue": "icassp",
-          "venueLabel": "ICASSP",
-          "year": 2026,
-          "status": "Published",
-          "authors": [
-            "Li Cao",
-            "Chao Dong",
-            "Yang Zhao",
-            "Xinjie Li",
-            "Lin Li"
-          ],
-          "identity": "candidate",
-          "evidence_url": "",
-          "paper_url": "https://doi.org/10.1109/icassp55912.2026.11462941",
-          "pdf_url": "",
           "rating_mean": null,
           "rating_count": 0,
           "first_seen": "2026-11-17T10:14:28.533059+00:00"
@@ -12652,9 +12629,9 @@
         "https://sites.google.com/site/indexlzhu/publication-list": "numbered",
         "https://owen718.github.io/pubs/": "tian-ye"
       },
-      "evidence_retrieved_at": "2026-12-03T04:34:48.854365+00:00",
+      "evidence_retrieved_at": "2026-12-03T08:10:41.553466+00:00",
       "verifiedCount": 50,
-      "candidateCount": 29,
+      "candidateCount": 28,
       "papers": [
         {
           "key": "pr/2027/d28db330089c27d3e10c201e",
@@ -13774,30 +13751,6 @@
           "identity": "candidate",
           "evidence_url": "",
           "paper_url": "https://doi.org/10.1109/tmm.2026.3718638",
-          "pdf_url": "",
-          "rating_mean": null,
-          "rating_count": 0,
-          "first_seen": "2026-11-24T11:41:30.588312+00:00"
-        },
-        {
-          "key": "tpami/2026/94003d45d31547d438ea9cd6",
-          "id": "94003d45d31547d438ea9cd6",
-          "title": "Do More With Less: Capacity-Aware Selective Hashing for Continual Cross-Modal Retrieval",
-          "venue": "tpami",
-          "venueLabel": "TPAMI",
-          "year": 2026,
-          "status": "Published",
-          "authors": [
-            "Wenhao Liu",
-            "Tianshi Wang",
-            "Fengling Li",
-            "Jingjing Li",
-            "Guoli Yang",
-            "Lei Zhu"
-          ],
-          "identity": "candidate",
-          "evidence_url": "",
-          "paper_url": "https://doi.org/10.1109/tpami.2026.3733497",
           "pdf_url": "",
           "rating_mean": null,
           "rating_count": 0,
@@ -15795,9 +15748,9 @@
       "publications_url": "https://yang-song.net/publications/",
       "identity_verified_at": "2026-11-28",
       "publication_sources": {},
-      "evidence_retrieved_at": "2026-12-03T05:52:40.394061+00:00",
+      "evidence_retrieved_at": "2026-12-03T08:10:41.548954+00:00",
       "verifiedCount": 4,
-      "candidateCount": 45,
+      "candidateCount": 42,
       "papers": [
         {
           "key": "wacv/2027/ba33d67fa2ff43ab2b109c6b",
@@ -15995,31 +15948,6 @@
           "first_seen": "2026-11-29T12:18:20.109196+00:00"
         },
         {
-          "key": "eccv/2026/6bf568ec0124d4b7132edf68",
-          "id": "6bf568ec0124d4b7132edf68",
-          "title": "BIP: Bi-level Information Transfer and Completion Prompting for Visual Recognition with Missing Modalities",
-          "venue": "eccv",
-          "venueLabel": "ECCV",
-          "year": 2026,
-          "status": "Accepted",
-          "authors": [
-            "Haoran Fan",
-            "Xu Han",
-            "Xianglong Bao",
-            "Zheng Gao",
-            "Qi Fan",
-            "Yang Song",
-            "Jiaojiao Jiang"
-          ],
-          "identity": "candidate",
-          "evidence_url": "",
-          "paper_url": "https://link.springer.com/chapter/10.1007/978-3-032-37010-5_16",
-          "pdf_url": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/4492.pdf",
-          "rating_mean": null,
-          "rating_count": 0,
-          "first_seen": "2026-11-28T06:37:31.282827+00:00"
-        },
-        {
           "key": "icassp/2026/570a34b1bba773d0884f1da3",
           "id": "570a34b1bba773d0884f1da3",
           "title": "Aligning Language Models for Lyric-to-Melody Generation with Rule-Based Musical Constraints",
@@ -16038,32 +15966,6 @@
           "evidence_url": "",
           "paper_url": "https://doi.org/10.1109/icassp55912.2026.11462728",
           "arxiv_url": "https://arxiv.org/abs/2604.18489v1",
-          "pdf_url": "",
-          "rating_mean": null,
-          "rating_count": 0,
-          "first_seen": "2026-11-28T06:37:31.282827+00:00"
-        },
-        {
-          "key": "icassp/2026/c98470c52a29af3108e861dd",
-          "id": "c98470c52a29af3108e861dd",
-          "title": "FOCA: Frequency-Oriented Cross-Domain Forgery Detection, Localization and Explanation via Multi-Modal Large Language Model",
-          "venue": "icassp",
-          "venueLabel": "ICASSP",
-          "year": 2026,
-          "status": "Published",
-          "authors": [
-            "Zhou Liu",
-            "Tonghua Su",
-            "Hongshi Zhang",
-            "Fuxiang Yang",
-            "Donglin Di",
-            "Yang Song",
-            "Lei Fan"
-          ],
-          "identity": "candidate",
-          "evidence_url": "",
-          "paper_url": "https://doi.org/10.1109/icassp55912.2026.11463826",
-          "arxiv_url": "https://arxiv.org/abs/2602.18880v1",
           "pdf_url": "",
           "rating_mean": null,
           "rating_count": 0,
@@ -16441,30 +16343,6 @@
           "rating_mean": null,
           "rating_count": 0,
           "first_seen": "2026-11-28T06:37:31.282827+00:00"
-        },
-        {
-          "key": "tcsvt/2026/80a45b97dd1dc339b04f5763",
-          "id": "80a45b97dd1dc339b04f5763",
-          "title": "RPSCCM: A Progressive State Collaborative Compensation Method for Robust Multispectral and Hyperspectral Image Fusion",
-          "venue": "tcsvt",
-          "venueLabel": "TCSVT",
-          "year": 2026,
-          "status": "Published",
-          "authors": [
-            "Ting Luo",
-            "Ruiwang Cao",
-            "Jiangtao Huang",
-            "Yang Song",
-            "Zhouyan He",
-            "Leyuan Fang"
-          ],
-          "identity": "candidate",
-          "evidence_url": "",
-          "paper_url": "https://doi.org/10.1109/tcsvt.2026.3755749",
-          "pdf_url": "",
-          "rating_mean": null,
-          "rating_count": 0,
-          "first_seen": "2026-12-02T12:49:12.119911+00:00"
         },
         {
           "key": "aaai/2025/a6bffa83f0d453695ec43a54",
@@ -25512,9 +25390,9 @@
       "publications_url": "https://yulunzhang.com/publications/",
       "identity_verified_at": "2026-11-29",
       "publication_sources": {},
-      "evidence_retrieved_at": "2026-12-02T08:43:27.287589+00:00",
-      "verifiedCount": 74,
-      "candidateCount": 44,
+      "evidence_retrieved_at": "2026-12-03T08:10:41.546356+00:00",
+      "verifiedCount": 79,
+      "candidateCount": 39,
       "papers": [
         {
           "key": "aaai/2026/271dd40764977dcb141a85d9",
@@ -25703,8 +25581,8 @@
             "Jiezhang Cao",
             "Yulun Zhang"
           ],
-          "identity": "candidate",
-          "evidence_url": "",
+          "identity": "verified",
+          "evidence_url": "https://link.springer.com/chapter/10.1007/978-3-032-37083-9_4#Aff13",
           "paper_url": "https://link.springer.com/chapter/10.1007/978-3-032-37083-9_4",
           "pdf_url": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/443.pdf",
           "rating_mean": null,
@@ -27432,8 +27310,8 @@
             "Yong Guo",
             "Yulun Zhang"
           ],
-          "identity": "candidate",
-          "evidence_url": "",
+          "identity": "verified",
+          "evidence_url": "https://doi.org/10.1109/tpami.2026.3757264",
           "paper_url": "https://doi.org/10.1109/tpami.2026.3757264",
           "pdf_url": "",
           "rating_mean": null,
@@ -28117,8 +27995,8 @@
             "Jie Hu",
             "Shaohui Lin"
           ],
-          "identity": "candidate",
-          "evidence_url": "",
+          "identity": "verified",
+          "evidence_url": "https://doi.org/10.1109/tip.2025.3643146",
           "paper_url": "https://openreview.net/forum?id=iPYwddLhXR",
           "pdf_url": "https://openreview.net/pdf?id=iPYwddLhXR",
           "rating_mean": 3.5,
@@ -28366,8 +28244,8 @@
             "Radu Timofte",
             "Luc Van Gool"
           ],
-          "identity": "candidate",
-          "evidence_url": "",
+          "identity": "verified",
+          "evidence_url": "https://link.springer.com/article/10.1007/s11263-025-02569-2#Aff7",
           "paper_url": "https://doi.org/10.1007/s11263-025-02569-2",
           "pdf_url": "https://link.springer.com/content/pdf/10.1007/s11263-025-02569-2.pdf",
           "rating_mean": null,
@@ -28906,8 +28784,8 @@
             "Jie Hu",
             "Shaohui Lin"
           ],
-          "identity": "candidate",
-          "evidence_url": "",
+          "identity": "verified",
+          "evidence_url": "https://doi.org/10.1109/tip.2025.3643146",
           "paper_url": "https://doi.org/10.1109/tip.2025.3643146",
           "pdf_url": "",
           "rating_mean": null,
@@ -35532,9 +35410,9 @@
       "publications_url": "https://orcid.org/0000-0002-3330-783X",
       "identity_verified_at": "2026-11-29",
       "publication_sources": {},
-      "evidence_retrieved_at": "2026-12-03T07:55:49.556776+00:00",
-      "verifiedCount": 75,
-      "candidateCount": 40,
+      "evidence_retrieved_at": "2026-12-03T08:10:41.551080+00:00",
+      "verifiedCount": 76,
+      "candidateCount": 39,
       "papers": [
         {
           "key": "pr/2027/f7b2e6754b5432c72aecbda3",
@@ -37446,8 +37324,8 @@
             "Dongwei Ren",
             "Wangmeng Zuo"
           ],
-          "identity": "candidate",
-          "evidence_url": "",
+          "identity": "verified",
+          "evidence_url": "https://doi.org/10.1109/icassp49660.2025.10888487",
           "paper_url": "https://doi.org/10.1109/icassp49660.2025.10888487",
           "pdf_url": "",
           "rating_mean": null,
@@ -47629,9 +47507,9 @@
       "publications_url": "https://orcid.org/0000-0002-8865-7896",
       "identity_verified_at": "2026-11-29",
       "publication_sources": {},
-      "evidence_retrieved_at": "2026-11-29T06:41:32.888615+00:00",
-      "verifiedCount": 84,
-      "candidateCount": 38,
+      "evidence_retrieved_at": "2026-12-03T08:10:41.542788+00:00",
+      "verifiedCount": 97,
+      "candidateCount": 25,
       "papers": [
         {
           "key": "pr/2027/646e8307fecc019b19ebf248",
@@ -47969,8 +47847,8 @@
             "Dahua Lin",
             "Bing Zhou"
           ],
-          "identity": "candidate",
-          "evidence_url": "",
+          "identity": "verified",
+          "evidence_url": "https://openaccess.thecvf.com/content/CVPR2026F/html/Wang_TalkVerse_Democratizing_Minute-Long_Audio-Driven_Video_Generation_CVPRF_2026_paper.html",
           "paper_url": "https://openaccess.thecvf.com/content/CVPR2026F/html/Wang_TalkVerse_Democratizing_Minute-Long_Audio-Driven_Video_Generation_CVPRF_2026_paper.html",
           "pdf_url": "https://openaccess.thecvf.com/content/CVPR2026F/papers/Wang_TalkVerse_Democratizing_Minute-Long_Audio-Driven_Video_Generation_CVPRF_2026_paper.pdf",
           "rating_mean": null,
@@ -48139,8 +48017,8 @@
             "Dahua Lin",
             "Ziwei Liu"
           ],
-          "identity": "candidate",
-          "evidence_url": "",
+          "identity": "verified",
+          "evidence_url": "https://eccv.ecva.net/virtual/2026/poster/3637",
           "paper_url": "https://link.springer.com/chapter/10.1007/978-3-032-37138-6_23",
           "arxiv_url": "https://arxiv.org/abs/2512.19693v5",
           "pdf_url": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/2306.pdf",
@@ -48168,8 +48046,8 @@
             "Wenwei Zhang",
             "Kai Chen"
           ],
-          "identity": "candidate",
-          "evidence_url": "",
+          "identity": "verified",
+          "evidence_url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/4036b46c4ce009433cf739a777d43db0-Abstract-Conference.html",
           "paper_url": "https://openreview.net/forum?id=1sffPGGQyT",
           "pdf_url": "https://openreview.net/pdf?id=1sffPGGQyT",
           "rating_mean": 7.0,
@@ -48303,8 +48181,8 @@
             "Feng Wu",
             "Dahua Lin"
           ],
-          "identity": "candidate",
-          "evidence_url": "",
+          "identity": "verified",
+          "evidence_url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/15f1dbc086bfd94d8c32557b573cbe18-Abstract-Conference.html",
           "paper_url": "https://openreview.net/forum?id=JLelnhqXaC",
           "pdf_url": "https://openreview.net/pdf?id=JLelnhqXaC",
           "rating_mean": 4.5,
@@ -48382,8 +48260,8 @@
             "Dahua Lin",
             "Jiaqi Wang"
           ],
-          "identity": "candidate",
-          "evidence_url": "",
+          "identity": "verified",
+          "evidence_url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/78288ef33b18a351c3cd679dc9a15c8d-Abstract-Conference.html",
           "paper_url": "https://openreview.net/forum?id=kflYZjGumW",
           "pdf_url": "https://openreview.net/pdf?id=kflYZjGumW",
           "rating_mean": 5.5,
@@ -48409,8 +48287,8 @@
             "Xin Liu",
             "Dahua Lin"
           ],
-          "identity": "candidate",
-          "evidence_url": "",
+          "identity": "verified",
+          "evidence_url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/d029c97ee0db162c60f2ebc9cb93387e-Abstract-Conference.html",
           "paper_url": "https://openreview.net/forum?id=N4jJQvQSiN",
           "pdf_url": "https://openreview.net/pdf?id=N4jJQvQSiN",
           "rating_mean": 5.0,
@@ -48436,8 +48314,8 @@
             "Dahua Lin",
             "Ziwei Liu"
           ],
-          "identity": "candidate",
-          "evidence_url": "",
+          "identity": "verified",
+          "evidence_url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/b2876deb92cbd098219a10da25671577-Abstract-Conference.html",
           "paper_url": "https://openreview.net/forum?id=DF6udvxuvY",
           "pdf_url": "https://openreview.net/pdf?id=DF6udvxuvY",
           "rating_mean": 6.0,
@@ -48703,8 +48581,8 @@
             "Feng Wu",
             "Dahua Lin"
           ],
-          "identity": "candidate",
-          "evidence_url": "",
+          "identity": "verified",
+          "evidence_url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/37050ebbbd7096719ab96cec19a4c69f-Abstract-Conference.html",
           "paper_url": "https://openreview.net/forum?id=3tUSHgohi5",
           "pdf_url": "https://openreview.net/pdf?id=3tUSHgohi5",
           "rating_mean": 5.0,
@@ -48729,8 +48607,8 @@
             "Peng Sun",
             "Dahua Lin"
           ],
-          "identity": "candidate",
-          "evidence_url": "",
+          "identity": "verified",
+          "evidence_url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/8cb31912235561112339f04903657f72-Abstract-Conference.html",
           "paper_url": "https://openreview.net/forum?id=aa14rlfR6k",
           "pdf_url": "https://openreview.net/pdf?id=aa14rlfR6k",
           "rating_mean": 5.333333333333333,
@@ -48755,8 +48633,8 @@
             "Dahua Lin",
             "Jiaqi Wang"
           ],
-          "identity": "candidate",
-          "evidence_url": "",
+          "identity": "verified",
+          "evidence_url": "https://icml.cc/virtual/2026/poster/65711",
           "paper_url": "https://openreview.net/forum?id=OuW3gCJRBK",
           "pdf_url": "https://openreview.net/pdf?id=OuW3gCJRBK",
           "rating_mean": 4.0,
@@ -48838,8 +48716,8 @@
             "Dahua Lin",
             "Jiaqi Wang"
           ],
-          "identity": "candidate",
-          "evidence_url": "",
+          "identity": "verified",
+          "evidence_url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/d9f8b5abc8e0926539ecbb492af7b2f1-Abstract-Conference.html",
           "paper_url": "https://openreview.net/forum?id=Ts6j3GoZDE",
           "pdf_url": "https://openreview.net/pdf?id=Ts6j3GoZDE",
           "rating_mean": 5.6,
@@ -49045,8 +48923,8 @@
             "Xin Liu",
             "Dahua Lin"
           ],
-          "identity": "candidate",
-          "evidence_url": "",
+          "identity": "verified",
+          "evidence_url": "https://icml.cc/virtual/2026/poster/65603",
           "paper_url": "https://openreview.net/forum?id=Bxyc3JZtAB",
           "pdf_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/duanmu26a/duanmu26a.pdf",
           "rating_mean": 4.0,
@@ -49071,8 +48949,8 @@
             "Dahua Lin",
             "Jiaqi Wang"
           ],
-          "identity": "candidate",
-          "evidence_url": "",
+          "identity": "verified",
+          "evidence_url": "https://icml.cc/virtual/2026/poster/65711",
           "paper_url": "https://openreview.net/forum?id=AvBgmOGsdQ",
           "pdf_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/sun26w/sun26w.pdf",
           "rating_mean": 4.25,

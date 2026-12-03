@@ -1,5 +1,5 @@
 {
-  "retrieved_at": "2026-12-03T05:52:40.394061+00:00",
+  "retrieved_at": "2026-12-03T08:10:41.548954+00:00",
   "sources": [
     {
       "url": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/7e9c2053258b1bdd32ff2654802cd594-Abstract-Conference.html",
@@ -297,6 +297,44 @@
         "https://www.unsw.edu.au/staff/yang-song"
       ],
       "identity_evidence": "正式论文题名和 DOI 与新南威尔士大学同名作者的机构成果目录相符。"
+    },
+    {
+      "key": "eccv/2026/6bf568ec0124d4b7132edf68",
+      "title": "BIP: Bi-level Information Transfer and Completion Prompting for Visual Recognition with Missing Modalities",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://link.springer.com/chapter/10.1007/978-3-032-37010-5_16#Aff13",
+        "https://www.unsw.edu.au/staff/yang-song",
+        "https://yang-song.net/"
+      ],
+      "identity_evidence": "出版方正式题名和单位匹配，Yang Song 的署名对应 University of New South Wales。该单位的公开档案对应另一位同名作者。",
+      "publisher_source_sha256": "74afdbc31522ae8919a0811b011f9d57a38bdbf38776eb5e67605465cf62bcc1"
+    },
+    {
+      "key": "tcsvt/2026/80a45b97dd1dc339b04f5763",
+      "title": "RPSCCM: A Progressive State Collaborative Compensation Method for Robust Multispectral and Hyperspectral Image Fusion",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://doi.org/10.1109/tcsvt.2026.3755749",
+        "https://api.crossref.org/works/10.1109/tcsvt.2026.3755749",
+        "https://orcid.org/0000-0002-9477-567X",
+        "https://yang-song.net/"
+      ],
+      "identity_evidence": "IEEE DOI 登记中的正式署名 Yang Song 对应 Ningbo University，附同名者的公开档案或会议官方署名。",
+      "publisher_source_sha256": "d3212973152da0d51021fc4a75ac84ae07a035af8d8583c9b0e09958e26b6ee0"
+    },
+    {
+      "key": "icassp/2026/c98470c52a29af3108e861dd",
+      "title": "FOCA: Frequency-Oriented Cross-Domain Forgery Detection, Localization and Explanation via Multi-Modal Large Language Model",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://doi.org/10.1109/icassp55912.2026.11463826",
+        "https://api.crossref.org/works/10.1109/icassp55912.2026.11463826",
+        "https://www.unsw.edu.au/staff/yang-song",
+        "https://yang-song.net/"
+      ],
+      "identity_evidence": "IEEE DOI 登记中的正式署名 Yang Song 对应 University of New South Wales，附同名者的公开档案或会议官方署名。",
+      "publisher_source_sha256": "822bbe734b6f650bf43eab225e477a9de9c134a30fdf812b60ff514b40170cfd"
     }
   ]
 }

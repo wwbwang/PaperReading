@@ -1,5 +1,5 @@
 {
-  "retrieved_at": "2026-12-03T07:55:49.567772+00:00",
+  "retrieved_at": "2026-12-03T08:10:41.556604+00:00",
   "sources": [
     {
       "url": "https://xpixel.group/publication.html",
@@ -539,6 +539,22 @@
       ],
       "identity_evidence": "出版方逐篇页面的正式题名和作者单位均匹配，署名 Chao Dong 对应 Shenzhen Institutes of Advanced Technology。",
       "publisher_source_sha256": "346e2d704a42544b31dbb1af43f93995f5eeda1e718ed5193cb4c386a23b493d"
+    }
+  ],
+  "excluded_records": [
+    {
+      "key": "icassp/2026/069a79b4a0d12f3b4040f224",
+      "title": "Localedit: Complex Video Local Editing with Mask-Guided Diffusion Inpainting",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://doi.org/10.1109/icassp55912.2026.11462941",
+        "https://api.crossref.org/works/10.1109/icassp55912.2026.11462941",
+        "https://faculty.hfut.edu.cn/caoli/en/index.htm",
+        "https://www.cmsworkshops.com/ICASSP2026/view_paper.php?PaperNum=8425&bare=1",
+        "https://people.ucas.ac.cn/~chaodong"
+      ],
+      "identity_evidence": "IEEE DOI 登记中的正式署名 Chao Dong 对应 Hefei University of Technology，附同名者的公开档案或会议官方署名。",
+      "publisher_source_sha256": "127ca3c115fcd21caf51f054b43aad6df85cb02d600ebf543a0b8544a4a2f4fc"
     }
   ]
 }

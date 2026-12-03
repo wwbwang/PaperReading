@@ -1,5 +1,5 @@
 {
-  "retrieved_at": "2026-12-03T04:34:48.854365+00:00",
+  "retrieved_at": "2026-12-03T08:10:41.553466+00:00",
   "sources": [
     {
       "url": "https://sites.google.com/site/indexlzhu/publication-list",
@@ -1570,6 +1570,19 @@
       ],
       "identity_evidence": "IEEE 出版登记中同题论文的 Lei Zhu 署名单位是北京大学深圳研究生院。",
       "publisher_source_sha256": "d3c52b322774e3fe3009d29d23e0138c320ac1f003b37c339693df923c88d467"
+    },
+    {
+      "key": "tpami/2026/94003d45d31547d438ea9cd6",
+      "title": "Do More With Less: Capacity-Aware Selective Hashing for Continual Cross-Modal Retrieval",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://doi.org/10.1109/tpami.2026.3733497",
+        "https://api.crossref.org/works/10.1109/tpami.2026.3733497",
+        "https://orcid.org/0000-0002-2993-7142",
+        "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page/ZHU-Lei/leizhu"
+      ],
+      "identity_evidence": "IEEE DOI 登记中的正式署名 Lei Zhu 对应 Tongji University，附同名者的公开档案或会议官方署名。",
+      "publisher_source_sha256": "dd374e8a4c3b8158bdb51165a0f61a275953b1602a5a8bef0396ba0a48880f89"
     }
   ]
 }

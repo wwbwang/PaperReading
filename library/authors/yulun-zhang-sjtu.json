@@ -1,5 +1,5 @@
 {
-  "retrieved_at": "2026-12-02T08:43:27.287589+00:00",
+  "retrieved_at": "2026-12-03T08:10:41.546356+00:00",
   "sources": [
     {
       "url": "https://cs.sjtu.edu.cn/en/jiaoshiml/zhangyulun.html",
@@ -575,6 +575,56 @@
         "https://cs.sjtu.edu.cn/en/jiaoshiml/zhangyulun.html"
       ],
       "verification_note": "上海交通大学教师主页链接个人论文目录，该目录的题名、署名与本地公开 ICLR 投稿记录匹配。"
+    },
+    {
+      "title": "Freqformer: Image-Demoiréing Transformer via Effective Frequency Decomposition",
+      "venue": "ECCV 2026",
+      "url": "https://link.springer.com/chapter/10.1007/978-3-032-37083-9_4#Aff13",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://link.springer.com/chapter/10.1007/978-3-032-37083-9_4#Aff13",
+        "https://cs.sjtu.edu.cn/en/jiaoshiml/zhangyulun.html"
+      ],
+      "identity_evidence": "出版方正式题名和单位匹配，Yulun Zhang 的署名对应 Shanghai Jiao Tong University。",
+      "publisher_source_sha256": "a60a80542634d2fe21bd441d32dff1bd6db7c721f0d73dfb279ebea7af53b476"
+    },
+    {
+      "title": "Parameterized Low-Rank Regularizer for High-dimensional Visual Data",
+      "venue": "IJCV 2025",
+      "url": "https://link.springer.com/article/10.1007/s11263-025-02569-2#Aff7",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://link.springer.com/article/10.1007/s11263-025-02569-2#Aff7",
+        "https://cs.sjtu.edu.cn/en/jiaoshiml/zhangyulun.html"
+      ],
+      "identity_evidence": "出版方正式题名和单位匹配，Yulun Zhang 的署名对应 Shanghai Jiao Tong University。",
+      "publisher_source_sha256": "dddfdd292fe2f59f0b116d4e246701d6af145d85b7a38143646b102d16d81932"
+    },
+    {
+      "title": "Information-Shared Transformer for Efficient Image Super-Resolution",
+      "venue": "TPAMI 2026",
+      "url": "https://doi.org/10.1109/tpami.2026.3757264",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://doi.org/10.1109/tpami.2026.3757264",
+        "https://api.crossref.org/works/10.1109/tpami.2026.3757264",
+        "https://cs.sjtu.edu.cn/en/jiaoshiml/zhangyulun.html"
+      ],
+      "identity_evidence": "IEEE DOI 登记中的正式署名 Yulun Zhang 对应 Shanghai Jiao Tong University，与所关注作者的院校档案相符。",
+      "publisher_source_sha256": "1ed794df2c5d6ddba91cd1492dc71567289a4d2f1b2fa2b6d286c46f619a864c"
+    },
+    {
+      "title": "Hi-Mamba: Hierarchical Mamba for Efficient Image Super-Resolution",
+      "venue": "TIP 2025",
+      "url": "https://doi.org/10.1109/tip.2025.3643146",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://doi.org/10.1109/tip.2025.3643146",
+        "https://api.crossref.org/works/10.1109/tip.2025.3643146",
+        "https://cs.sjtu.edu.cn/en/jiaoshiml/zhangyulun.html"
+      ],
+      "identity_evidence": "IEEE DOI 登记中的正式署名 Yulun Zhang 对应 Shanghai Jiaotong University，与所关注作者的院校档案相符。",
+      "publisher_source_sha256": "332810f2d6cc8f87f14a294affa91c25751d165d4070b05f4f472562a4d2c00b"
     }
   ],
   "excluded_records": [
