@@ -357,12 +357,15 @@ class DashboardHandler(SimpleHTTPRequestHandler):
                     sql += " AND NOT (" + excluded_predicate + ")"
                     arguments += tuple(term for term in excluded_terms for _ in columns)
                 if author_terms:
-                    matches_author = " AND ".join("instr(authors.search, ?) > 0" for _ in author_terms)
-                    if any(re.search(r"[a-z]", term) for term in author_terms):
+                    latin_terms = {term for term in author_terms if re.search(r"[a-z]", term)}
+                    # A full name such as Chao Dong must not match the end of Shichao.
+                    needles = [" " + term if len(author_terms) > 1 and term in latin_terms else term for term in author_terms]
+                    matches_author = " AND ".join("instr(' ' || authors.search, ?) > 0" for _ in needles)
+                    if latin_terms:
                         # Keep the existing index path for ASCII names and fold only when needed.
                         def matches_folded_author(name):
-                            folded = author_search_text(name)
-                            return all(term in folded for term in author_terms)
+                            folded = " " + author_search_text(name)
+                            return all(needle in folded for needle in needles)
 
                         database.create_function("matches_folded_author", 1, matches_folded_author, deterministic=True)
                         matches_author = (f"(({matches_author}) OR (length(CAST(authors.search AS BLOB)) > "
@@ -371,7 +374,7 @@ class DashboardHandler(SimpleHTTPRequestHandler):
                         sql += f" AND id IN (SELECT paper_id FROM authors WHERE {matches_author}) ORDER BY papers.rowid"
                     else:
                         sql += f" AND EXISTS (SELECT 1 FROM authors WHERE authors.paper_id = papers.id AND {matches_author})"
-                    arguments += tuple(author_terms)
+                    arguments += tuple(needles)
                 topic_ids, candidate_ids = None, None
                 if topics:
                     index = topic_index(path)

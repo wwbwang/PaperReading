@@ -52,7 +52,10 @@ class ServerTests(unittest.TestCase):
                         ("2026-a", "Alice Li", "alice li"), ("2026-a", "Bob Zhang", "bob zhang"),
                         ("2026-a", "李明", "李明"), ("2026-b", "Alice Zhang", "alice zhang"),
                         ("2026-b", "François Martin", "françois martin"),
-                        ("2026-a", "Rafał Scherer", "rafał scherer")])
+                        ("2026-a", "Rafał Scherer", "rafał scherer"),
+                        ("2026-a", "Chao Dong", "chao dong"),
+                        ("2026-b", "Shichao Dong", "shichao dong"),
+                        ("2026-b", "Shicháo Dong", "shicháo dong")])
             database.close()
             if year == 2027:
                 prepare_search_index(folder / "_search.sqlite3")
@@ -422,8 +425,12 @@ class ServerTests(unittest.TestCase):
             ("ALIC", "", "", ["2026-a", "2026-b"]),
             ("ＡＬＩＣＥ", "", "", ["2026-a", "2026-b"]),
             ("zhang alice", "", "", ["2026-b"]),
-            ("li alice", "", "", ["2026-a", "2026-b"]),
+            ("li alice", "", "", ["2026-a"]),
             ("bob zhang", "", "", ["2026-a"]),
+            ("Chao Dong", "", "", ["2026-a"]),
+            ("Dong Cha", "", "", ["2026-a"]),
+            ("Chao Dong", "second abstract", "", []),
+            ("chao", "", "", ["2026-a", "2026-b"]),
             ("François", "", "", ["2026-b"]),
             ("Francois Martin", "", "", ["2026-b"]),
             ("Scherer Rafal", "needle", "", ["2026-a"]),
