@@ -1,5 +1,5 @@
 {
-  "retrieved_at": "2026-12-03T14:34:37.056140+00:00",
+  "retrieved_at": "2026-12-03T15:31:51.970552+00:00",
   "sources": [
     {
       "url": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/7e9c2053258b1bdd32ff2654802cd594-Abstract-Conference.html",
@@ -62,6 +62,21 @@
       "identity_evidence": "NeurIPS 正式论文首页将 Yang Song 署名关联至 OpenAI，其公开学术履历证实该时期的任职。",
       "venue": "NeurIPS 2025",
       "publisher_source_sha256": "4eacf54050f7f6c7585db8e008d285450562abc8525e2ed319d0a21685013178"
+    },
+    {
+      "title": "LocDiffusion: Identifying Locations on Earth by Diffusing in the Hilbert Space",
+      "url": "https://arxiv.org/html/2503.18142v1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=fQSZMrjW8X",
+        "https://arxiv.org/html/2503.18142v1",
+        "https://proceedings.neurips.cc/paper_files/paper/2025/file/011864a6ed5c1e1c8f580f2578985109-Paper-Conference.pdf#page=1",
+        "https://gengchenmai.github.io/",
+        "https://yang-song.net/"
+      ],
+      "identity_evidence": "ICLR 公开投稿与作者稿的题名、十一位署名一致。NeurIPS 正式版由 LocDiffusion 改称 LocDiff，调整部分署名顺序，继续将 Yang Song 列于 OpenAI，与已核实的正式论文记录对应。",
+      "key": "iclr/2025/fQSZMrjW8X",
+      "venue": "ICLR 2025"
     }
   ],
   "excluded_records": [
@@ -609,6 +624,158 @@
       ],
       "identity_evidence": "IEEE 出版登记将同名作者 Yang Song 的单位列为作业帮教育科技，作业帮同名作者的署名另见于 NeurIPS 和 AAAI 正式论文。",
       "key": "icassp/2026/570a34b1bba773d0884f1da3"
+    },
+    {
+      "title": "CoreErase: Core Role Concept Erasure",
+      "url": "https://wacv.thecvf.com/Conferences/2027/AcceptedPapers",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://wacv.thecvf.com/virtual/2027/poster/2087",
+        "https://wacv.thecvf.com/Conferences/2027/AcceptedPapers",
+        "https://www.unsw.edu.au/content/dam/pdfs/engineering/general/websites/trustworthy-digital-society/2025-11-tds-symposium-posters/2025-11-P5b-Poster.pdf#page=1",
+        "https://cgi.cse.unsw.edu.au/~ysong/",
+        "https://www.unsw.edu.au/staff/yang-song",
+        "https://yang-song.net/"
+      ],
+      "identity_evidence": "WACV 正式录取名单的四位作者与 UNSW 同一概念擦除项目海报的署名相符。UNSW 作者与第一作者的指导关系见院系实验室主页。",
+      "key": "wacv/2027/c18a4c6a73ed9a4cadad16ad"
+    },
+    {
+      "title": "IA-Era: Image-Aligned Concept Erasure",
+      "url": "https://accv2026.org/conference-program/#:~:text=IA%2DEra",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=YaPWKCXkvl",
+        "https://accv2026.org/conference-program/#:~:text=IA%2DEra",
+        "https://www.unsw.edu.au/content/dam/pdfs/engineering/general/websites/trustworthy-digital-society/2025-11-tds-symposium-posters/2025-11-P5b-Poster.pdf#page=1",
+        "https://cgi.cse.unsw.edu.au/~ysong/",
+        "https://www.unsw.edu.au/staff/yang-song",
+        "https://yang-song.net/"
+      ],
+      "identity_evidence": "ACCV 日程列出同题五位作者，UNSW 公开项目海报列出四位共同作者，致谢将日程第五位合作者 Catarina Moreira 与 Yang Song 列为 UNSW–UTS 项目负责人。",
+      "key": "accv/2026/YaPWKCXkvl"
+    },
+    {
+      "title": "HiT-JEPA: A Hierarchical Self-supervised Trajectory Embedding Framework for Similarity Computation",
+      "url": "https://arxiv.org/html/2507.00028v1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=UtFQNwWBaA",
+        "https://arxiv.org/html/2507.00028v1",
+        "https://cruiseresearchgroup.github.io/publications/",
+        "https://www.unsw.edu.au/staff/yang-song",
+        "https://yang-song.net/"
+      ],
+      "identity_evidence": "同题作者稿中的五位作者与公开投稿一致。第四作者以 UNSW 署名，联系信息与 UNSW 作者机构档案一致。",
+      "key": "iclr/2026/UtFQNwWBaA"
+    },
+    {
+      "title": "ChronosAlign: A Large-Scale, Updatable Benchmark for Decomposing Temporal Alignment in LLMs",
+      "url": "https://nips.cc/media/neurips-2026/Slides/139317.pdf#page=1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=Xq8uri8T9Z",
+        "https://nips.cc/media/neurips-2026/Slides/139317.pdf#page=1",
+        "https://www.unsw.edu.au/news/2026/11/cse-researchers-present-46-papers-at-neurips-2026",
+        "https://cgi.cse.unsw.edu.au/~ysong/",
+        "https://www.unsw.edu.au/staff/yang-song",
+        "https://yang-song.net/"
+      ],
+      "identity_evidence": "官方幻灯片和 UNSW 参会公告列出相同题名及三位作者，幻灯片单位为 UNSW。院系实验室主页将第一作者列为该 Yang Song 指导的学生。",
+      "key": "neurips/2026/Xq8uri8T9Z"
+    },
+    {
+      "title": "Sparse All-Layer Connector for Domain Generalised Semantic Segmentation",
+      "url": "https://arxiv.org/pdf/2610.15660v1#page=1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://neurips.cc/virtual/2026/poster/153049",
+        "https://arxiv.org/pdf/2610.15660v1#page=1",
+        "https://www.unsw.edu.au/news/2026/11/cse-researchers-present-46-papers-at-neurips-2026",
+        "https://cgi.cse.unsw.edu.au/~ysong/",
+        "https://www.unsw.edu.au/staff/yang-song",
+        "https://yang-song.net/"
+      ],
+      "identity_evidence": "同题作者稿和 UNSW 参会公告的四位作者一致。作者稿第四作者的机构联系信息与 UNSW 档案一致。",
+      "key": "neurips/2026/OPMdo1lyMp"
+    },
+    {
+      "title": "Test-Time Prompt-Agnostic Decomposition",
+      "url": "https://arxiv.org/pdf/2610.35090v1#page=1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://neurips.cc/virtual/2026/poster/151200",
+        "https://arxiv.org/pdf/2610.35090v1#page=1",
+        "https://www.unsw.edu.au/news/2026/11/cse-researchers-present-46-papers-at-neurips-2026",
+        "https://hellodfan.github.io/",
+        "https://www.unsw.edu.au/staff/yang-song",
+        "https://yang-song.net/"
+      ],
+      "identity_evidence": "作者稿首页单位编号将第五作者 Yang Song 归于 UNSW，题名与七位作者均与官方日程及 UNSW 参会公告匹配。",
+      "key": "neurips/2026/cDRO2AY7N6"
+    },
+    {
+      "title": "Elo-Evolve: A Co-evolutionary Framework for Language Model Alignment",
+      "url": "https://arxiv.org/html/2602.13575v1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=tMRTMdi5Hz",
+        "https://arxiv.org/html/2602.13575v1",
+        "https://yang-song.net/"
+      ],
+      "identity_evidence": "同题作者稿五位作者与 ICLR 公开署名一致，首页列出作业帮北京研发团队。",
+      "key": "iclr/2026/tMRTMdi5Hz"
+    },
+    {
+      "title": "Quality-constrained Entropy Maximization Policy Optimization for LLM Diversity",
+      "url": "https://arxiv.org/html/2602.15894v1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=zu02kGyZsw",
+        "https://arxiv.org/html/2602.15894v1",
+        "https://arxiv.org/html/2602.13575v1",
+        "https://yang-song.net/"
+      ],
+      "identity_evidence": "公开原稿的六位作者与作者稿 v1 一致。v1 对应作业帮同名作者，与 Elo-Evolve 的同一团队交叉核对。",
+      "key": "iclr/2026/zu02kGyZsw"
+    },
+    {
+      "title": "PET: Preference Evolution Tracking with LLM-Generated Explainable Distribution",
+      "url": "https://arxiv.org/pdf/2509.24189v2#page=1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=TgIIYvxzSP",
+        "https://arxiv.org/pdf/2509.24189v2#page=1",
+        "https://yang-song.net/"
+      ],
+      "identity_evidence": "同题作者稿与 ICLR 公开投稿列出相同九位作者，作者稿将 Yang Song 的第三单位编号对应至 TikTok Inc.。",
+      "key": "iclr/2026/TgIIYvxzSP"
+    },
+    {
+      "title": "Pyramidal Flow Matching for Efficient Video Generative Modeling",
+      "url": "https://pyramid-flow.github.io/",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://iclr.cc/virtual/2025/poster/30909",
+        "https://pyramid-flow.github.io/",
+        "https://ai.ruc.edu.cn/uploads/20241223/6187e0ab7717b2651935eb098d67c58b.pdf#page=1",
+        "https://yang-song.net/"
+      ],
+      "identity_evidence": "项目姓名链接到 sonyis.me，与同名作者另一篇正式论文中使用的快手单位及联系域名对应。",
+      "key": "iclr/2025/66NzcRQuOq"
+    },
+    {
+      "title": "PositionIC: Unified Position and Identity Consistency for Image Customization",
+      "url": "https://github.com/MeiGen-AI/PositionIC",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openaccess.thecvf.com/content/CVPR2026/html/Hu_PositionIC_Unified_Position_and_Identity_Consistency_for_Image_Customization_CVPR_2026_paper.html",
+        "https://github.com/MeiGen-AI/PositionIC",
+        "https://arxiv.org/html/2507.13861v1",
+        "https://yang-song.net/"
+      ],
+      "identity_evidence": "美团作者项目使用 Song Yang 并列出与 CVF 成稿对应的九位作者。早期作者稿沿用 Song Yang，项目 BibTeX 将姓标为 Yang。",
+      "key": "cvpr/2026/aff6cde278671036a0c56581"
     }
   ]
 }

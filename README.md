@@ -824,6 +824,8 @@ NeurIPS 2025 正式论文首页确认张宇伦、刘笑宏和左旺孟的 8 条�
 
 按会议公开署名、作者单位和团队资料核实林达华、王利民和左旺孟的 18 条候选，合计 1,113 条已核实、129 条待核实。DreamLite 的详情和作者搜索采用 Springer 正式章节的八人名单，继续保留大会日程入口。 [DreamLite 正式论文集](https://link.springer.com/chapter/10.1007/978-3-032-37174-4_13) · [PermaVid 作者项目](https://ys-imtech.github.io/projects/PermaVid/) · [SID 作者稿](https://arxiv.org/html/2509.24910v1)
 
+按正式日程、公开署名和单位复核宋飏的 12 条候选。将 LocDiffusion 的 ICLR 公开投稿与已核实的 NeurIPS 正式版本关联，并排除 11 条同名记录。宋飏现有 5 条已核实、10 条待核实，全部关注作者合计 1,114 条已核实、117 条待核实。 [NeurIPS 正式署名](https://proceedings.neurips.cc/paper_files/paper/2025/file/011864a6ed5c1e1c8f580f2578985109-Paper-Conference.pdf#page=1) · [UNSW 参会公告](https://www.unsw.edu.au/news/2026/11/cse-researchers-present-46-papers-at-neurips-2026)
+
 ```bash
 # 论文库重建会同步更新作者索引；仅刷新首页及本地作者关联：
 python scripts/build_library.py --portal-only
