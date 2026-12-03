@@ -1,5 +1,5 @@
 {
-  "retrieved_at": "2026-12-03T16:18:04.698619+00:00",
+  "retrieved_at": "2026-12-03T16:27:11.317957+00:00",
   "sources": [
     {
       "url": "https://research.polyu.edu.hk/en/persons/lei-zhang-2/",
@@ -2655,6 +2655,133 @@
         "https://research.polyu.edu.hk/en/persons/lei-zhang-2/"
       ],
       "identity_evidence": "作者稿与官方海报的标题及六位署名一致，通讯作者 Lei Zhang 的单位为西北工业大学。"
+    },
+    {
+      "key": "iclr/2025/3tukjsVyrE",
+      "title": "Scaling Speech-Text Pre-training with Synthetic Interleaved Data",
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2025/file/7b5ae891000049b91b3b62de596b1560-Paper-Conference.pdf#page=1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://proceedings.iclr.cc/paper_files/paper/2025/file/7b5ae891000049b91b3b62de596b1560-Paper-Conference.pdf#page=1",
+        "https://iclr.cc/virtual/2025/poster/32109",
+        "https://research.polyu.edu.hk/en/persons/lei-zhang-2/"
+      ],
+      "identity_evidence": "ICLR 正式版按署名上标将该 Lei Zhang 对应到智谱 AI。"
+    },
+    {
+      "key": "neurips/2025/crPlJvwHhS",
+      "title": "Do LVLMs Truly Understand Video Anomalies? Revealing Hallucination via Co-Occurrence Patterns",
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/99b419554537c66bf27e5eb7a74c7de4-Paper-Conference.pdf#page=1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://proceedings.neurips.cc/paper_files/paper/2025/file/99b419554537c66bf27e5eb7a74c7de4-Paper-Conference.pdf#page=1",
+        "https://openreview.net/forum?id=crPlJvwHhS",
+        "https://research.polyu.edu.hk/en/persons/lei-zhang-2/"
+      ],
+      "identity_evidence": "NeurIPS 正式版题名与署名一致，按署名编号将该 Lei Zhang 对应到中国联通。"
+    },
+    {
+      "key": "neurips/2025/6qBK9ePmtM",
+      "title": "The Underappreciated Power of Vision Models for Graph Structural Understanding",
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/c0738aa38761763709fcb10fe0b3cca1-Paper-Conference.pdf#page=1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://proceedings.neurips.cc/paper_files/paper/2025/file/c0738aa38761763709fcb10fe0b3cca1-Paper-Conference.pdf#page=1",
+        "https://openreview.net/forum?id=6qBK9ePmtM",
+        "https://arxiv.org/html/2510.24788v1",
+        "https://research.polyu.edu.hk/en/persons/lei-zhang-2/"
+      ],
+      "identity_evidence": "正式论文首页列出同题同署名，将该 Lei Zhang 对应到香港中文大学（深圳）数据科学学院。"
+    },
+    {
+      "key": "iclr/2025/EoPsCAEYae",
+      "title": "HyperLLaVA: Dynamic Visual and Language Expert Tuning for Multimodal Large Language Models",
+      "url": "https://arxiv.org/html/2403.13447v1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://arxiv.org/html/2403.13447v1",
+        "https://openreview.net/forum?id=EoPsCAEYae",
+        "https://arxiv.org/abs/2403.13447",
+        "https://research.polyu.edu.hk/en/persons/lei-zhang-2/"
+      ],
+      "identity_evidence": "同题作者稿和 ICLR 公开投稿有相同的主要作者。作者稿将该 Lei Zhang 列在浙江大学的联系账户下。"
+    },
+    {
+      "key": "iclr/2026/sIOgOQttFQ",
+      "title": "MegaFlow: Large-Scale Distributed Orchestration System for the Agentic Era",
+      "url": "https://arxiv.org/html/2601.07526v1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://arxiv.org/html/2601.07526v1",
+        "https://openreview.net/forum?id=sIOgOQttFQ",
+        "https://github.com/papercopilot/paperlists/blob/c1972ecffe42c402c3b840052d65a9d2159df6ae/iclr/iclr2026.json",
+        "https://arxiv.org/html/2601.15879v1",
+        "https://research.polyu.edu.hk/en/persons/lei-zhang-2/"
+      ],
+      "identity_evidence": "公开投稿署名使用 ~Lei_Zhang32。作者稿同题且署名顺序对应，将其列于中国科学院深圳先进技术研究院和中国科学院大学，并标明工作完成于在阿里通义实习期间。"
+    },
+    {
+      "key": "iclr/2026/74M7InKlVs",
+      "title": "C$^3$-Bench: Evaluating and Achieving Controllable Code Completion in Code LLM",
+      "url": "https://arxiv.org/html/2601.15879v1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://arxiv.org/html/2601.15879v1",
+        "https://openreview.net/forum?id=74M7InKlVs",
+        "https://github.com/papercopilot/paperlists/blob/c1972ecffe42c402c3b840052d65a9d2159df6ae/iclr/iclr2026.json",
+        "https://arxiv.org/html/2601.07526v1",
+        "https://openreview.net/forum?id=sIOgOQttFQ",
+        "https://research.polyu.edu.hk/en/persons/lei-zhang-2/"
+      ],
+      "identity_evidence": "公开投稿署名使用 ~Lei_Zhang32。作者稿列出的对应作者单位为阿里巴巴集团和中国科学院大学，并与 MegaFlow 的作者账户一致。"
+    },
+    {
+      "key": "iclr/2026/HkpqT07shd",
+      "title": "Reinforcement Learning for Symbolic Graphics Code with Visual Feedback",
+      "url": "https://arxiv.org/html/2601.15879v1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://arxiv.org/html/2601.15879v1",
+        "https://openreview.net/forum?id=HkpqT07shd",
+        "https://github.com/papercopilot/paperlists/blob/c1972ecffe42c402c3b840052d65a9d2159df6ae/iclr/iclr2026.json",
+        "https://arxiv.org/html/2601.07526v1",
+        "https://openreview.net/forum?id=74M7InKlVs",
+        "https://openreview.net/forum?id=sIOgOQttFQ",
+        "https://research.polyu.edu.hk/en/persons/lei-zhang-2/"
+      ],
+      "identity_evidence": "本篇公开投稿题名和全体署名与会后快照一致。~Lei_Zhang32 与 C3-Bench 和 MegaFlow 中已按作者稿单位核对的同名作者账户一致。"
+    },
+    {
+      "key": "iclr/2026/gRmzWh2iLy",
+      "title": "IPBench: Benchmarking the Knowledge of Large Language Models in Intellectual Property",
+      "url": "https://arxiv.org/html/2601.15879v1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://arxiv.org/html/2601.15879v1",
+        "https://openreview.net/forum?id=gRmzWh2iLy",
+        "https://github.com/papercopilot/paperlists/blob/c1972ecffe42c402c3b840052d65a9d2159df6ae/iclr/iclr2026.json",
+        "https://arxiv.org/html/2601.07526v1",
+        "https://arxiv.org/html/2504.15524v2",
+        "https://openreview.net/forum?id=74M7InKlVs",
+        "https://research.polyu.edu.hk/en/persons/lei-zhang-2/"
+      ],
+      "identity_evidence": "本篇公开投稿署名中的 ~Lei_Zhang32 与 C3-Bench、MegaFlow 的同名作者账户一致。两篇作者稿均附单位。"
+    },
+    {
+      "key": "iclr/2026/ETT804iVAt",
+      "title": "Momentum Steering: Activation Steering Meets Optimization",
+      "url": "https://arxiv.org/html/2510.04309v3",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://arxiv.org/html/2510.04309v3",
+        "https://openreview.net/forum?id=ETT804iVAt",
+        "https://github.com/papercopilot/paperlists/blob/c1972ecffe42c402c3b840052d65a9d2159df6ae/iclr/iclr2026.json",
+        "https://openreview.net/forum?id=vzkEX2SwFD",
+        "https://tanmnguyen89.github.io/",
+        "https://doi.org/10.1090/ert/672",
+        "https://research.polyu.edu.hk/en/persons/lei-zhang-2/"
+      ],
+      "identity_evidence": "本篇公开投稿与 Activation Steering with a Feedback Controller 使用同一个作者账户 ~Lei_Zhang104。后者的发表版本明确标为新加坡国立大学数学系。"
     }
   ]
 }

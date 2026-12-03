@@ -832,6 +832,8 @@ NeurIPS 2025 正式论文首页确认张宇伦、刘笑宏和左旺孟的 8 条�
 
 按逐篇署名、单位和作者账户，排除张凯 14 条、张磊 7 条和朱磊 1 条同名候选。会议正式论文、早期公开投稿和作者稿分别保留各自的题名与署名。27 位关注作者合计 1,149 条已核实、56 条待核实。 [PhyX 作者项目](https://phyx-bench.github.io/) · [EDCO 的 ICML 正式版](https://proceedings.mlr.press/v306/pang26e.html) · [IDEA 研究院同名作者档案](https://www.idea.edu.cn/lei-zhang-2)
 
+按会议正式论文的署名单位和 ICLR 公开投稿账户复核，排除张磊 9 条、张凯 1 条、宋飏 2 条同名候选。27 位关注作者合计 1,149 条已核实、44 条待核实。[ICLR 正式论文](https://proceedings.iclr.cc/paper_files/paper/2025/file/7b5ae891000049b91b3b62de596b1560-Paper-Conference.pdf#page=1) · [MegaFlow 作者稿](https://arxiv.org/html/2601.07526v1) · [RipSeg 团队和署名单位](https://arxiv.org/html/2508.13401v2#S3.T2)
+
 ```bash
 # 论文库重建会同步更新作者索引；仅刷新首页及本地作者关联：
 python scripts/build_library.py --portal-only
