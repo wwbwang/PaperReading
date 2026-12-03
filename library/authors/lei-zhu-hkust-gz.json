@@ -939,6 +939,56 @@
         "https://vision.insait.ai/publications/intelligent-photo-retouching-with-language-model-based-artist-agents/",
         "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page/ZHU-Lei/leizhu"
       ]
+    },
+    {
+      "title": "SynerDetect: Hierarchical Synergistic Learning for Generalizable AI-Generated Image Detection",
+      "venue": "AAAI 2026",
+      "url": "https://ojs.aaai.org/index.php/AAAI/article/download/37568/41530#page=1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://doi.org/10.1609/aaai.v40i8.37568",
+        "https://ojs.aaai.org/index.php/AAAI/article/download/37568/41530#page=1",
+        "https://sites.google.com/site/indexlzhu/publication-list",
+        "https://aaai.org/wp-content/uploads/2026/01/Main-track-oral-talks.pdf#page=18"
+      ],
+      "identity_evidence": "AAAI 正式 PDF 首页列出完整署名和港科广单位，个人目录使用早期题名但署名一致。"
+    },
+    {
+      "title": "Toward Real-World High-Precision Image Matting and Segmentation",
+      "venue": "AAAI 2026",
+      "url": "https://arxiv.org/html/2601.12080v1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://doi.org/10.1609/aaai.v40i16.38367",
+        "https://arxiv.org/html/2601.12080v1",
+        "https://sites.google.com/site/indexlzhu/publication-list"
+      ],
+      "identity_evidence": "与本地正式记录的题名和完整署名一致，作者稿及本人目录核实港科广身份。"
+    },
+    {
+      "title": "PosterReward: Unlocking Accurate Evaluation for High-Quality Graphic Design Generation",
+      "venue": "CVPR 2026",
+      "url": "https://github.com/MeiGen-AI/PosterReward",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openaccess.thecvf.com/content/CVPR2026/html/Lai_PosterReward_Unlocking_Accurate_Evaluation_for_High-Quality_Graphic_Design_Generation_CVPR_2026_paper.html",
+        "https://github.com/MeiGen-AI/PosterReward",
+        "https://sites.google.com/site/indexlzhu/publication-list",
+        "https://alexlai2860.github.io/"
+      ],
+      "identity_evidence": "作者项目、CVF 论文和本人目录的完整署名一致，项目列出港科广单位。"
+    },
+    {
+      "title": "Static-to-Dynamic: Animating Still Mattes via Generative Motion for Video Matting",
+      "venue": "NeurIPS 2026",
+      "url": "https://sites.google.com/site/indexlzhu/publication-list",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=QGTLErB1Eo",
+        "https://sites.google.com/site/indexlzhu/publication-list",
+        "https://neurips.cc/virtual/2026/poster/152803"
+      ],
+      "identity_evidence": "本人目录的同届 Static-to-Dynamic 使用早期副题，六位作者姓名及顺序与当前官方论文一致。"
     }
   ],
   "excluded_records": [
@@ -1396,6 +1446,130 @@
         "https://doi.org/10.1145/3746027.3754884"
       ],
       "publisher_source_sha256": "beb75481e7743f29705c11c2041d05a3c06f8392e441294223914943c32314e0"
+    },
+    {
+      "key": "eccv/2026/40b97adf61d14a0cc5bc72a0",
+      "title": "OmniHuman: A Large-scale Dataset and Benchmark for Human-Centric Video Generation",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://link.springer.com/chapter/10.1007/978-3-032-37095-2_6",
+        "https://github.com/julia-cherry",
+        "https://github.com/julia-cherry/OmniHuman"
+      ],
+      "identity_evidence": "北大同名作者的项目仓库和个人档案明确列出该 ECCV 论文。"
+    },
+    {
+      "key": "eccv/2026/d301d8355a480359bdbc44a2",
+      "title": "RealDyadic: Synthesizing Realistic Dyadic 3D Dialogue with Neural Appearance Priors",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://link.springer.com/chapter/10.1007/978-3-032-37602-2_30",
+        "https://github.com/julia-cherry",
+        "https://github.com/julia-cherry/RealDyadic"
+      ],
+      "identity_evidence": "北大同名作者的个人档案和 ECCV 作者仓库明确列出该论文。"
+    },
+    {
+      "key": "iclr/2026/4EIhhQ3bSc",
+      "title": "MANGO: Natural Multi-speaker 3D Talking Head Generation via 2D-Lifted Enhancement",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=4EIhhQ3bSc",
+        "https://arxiv.org/html/2601.01749v1",
+        "https://mango-project.github.io/",
+        "https://github.com/julia-cherry"
+      ],
+      "identity_evidence": "公开稿与本地题名及完整署名一致，作者单位标注北京大学及 IDEA。"
+    },
+    {
+      "key": "iclr/2026/sy2Pp7bXxl",
+      "title": "PEAR: Pixel-aligned Expressive humAn mesh Recovery",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=sy2Pp7bXxl",
+        "https://wujh2001.github.io/PEAR/",
+        "https://sa2026.conference-schedule.org/presentation/?id=papersdef_106&sess=sess118"
+      ],
+      "identity_evidence": "同题及完整署名与 PEAR 项目一致，公开会议日程列明同名作者单位是北京大学。"
+    },
+    {
+      "key": "siggraph/2026/b0dc9a5fd76fb1603c8a1665",
+      "title": "PEAR: Pixel-aligned Expressive humAn mesh Recovery",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://doi.org/10.1145/3799902.3811096",
+        "https://wujh2001.github.io/PEAR/",
+        "https://sa2026.conference-schedule.org/presentation/?id=papersdef_106&sess=sess118"
+      ],
+      "identity_evidence": "同题及完整署名与 PEAR 项目一致，公开会议日程列明同名作者单位是北京大学。"
+    },
+    {
+      "key": "iclr/2025/pTeOOKnjGM",
+      "title": "TEASER: Token Enhanced Spatial Modeling for Expressions Reconstruction",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://iclr.cc/virtual/2025/poster/28296",
+        "https://github.com/julia-cherry",
+        "https://github.com/julia-cherry/Teaser_official"
+      ],
+      "identity_evidence": "北京大学同名作者在个人主页和论文项目中明确列出的 ICLR 论文。"
+    },
+    {
+      "key": "neurips/2026/6cYL3DrquA",
+      "title": "Tikhonov-Stabilized Bezier Representation Forecasting for Training-free Diffusion Acceleration",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://neurips.cc/virtual/2026/poster/155298",
+        "https://arxiv.org/html/2610.16448v1",
+        "https://github.com/julia-cherry/flux_bezier"
+      ],
+      "identity_evidence": "题名与作者序列匹配，作者稿明确列出北京大学单位，另以作者发布的代码仓库交叉核对。"
+    },
+    {
+      "key": "ijcai/2026/7310e91bd5cb965745f845d9",
+      "title": "AC2-VLA: Action-Context-Aware Adaptive Computation in Vision-Language-Action Models for Efficient Robotic Manipulation",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://www.ijcai.org/proceedings/2026/228",
+        "https://arxiv.org/html/2601.19634v1"
+      ],
+      "identity_evidence": "IJCAI 正式记录和作者稿题名与完整署名一致，作者稿明确标注为同济大学同名作者。"
+    },
+    {
+      "key": "tmm/2026/14c29ee4dc0b930fc005bf76",
+      "title": "Adaptive Gaussian Prior based Video Moment Localization with Point-Level Annotation",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://doi.org/10.1109/tmm.2026.3755600",
+        "https://api.crossref.org/works/10.1109/tmm.2026.3755600",
+        "https://orcid.org/0000-0002-4569-1429",
+        "https://orcid.org/0000-0003-3871-663X"
+      ],
+      "identity_evidence": "IEEE 出版方登记将其列为湖南农业大学同名作者，ORCID 与港科广档案不同。",
+      "publisher_source_sha256": "26e5a357454b32883ad31e3a479970ca2fa710800d8b336d86fb13647fcd1b15"
+    },
+    {
+      "key": "tpami/2026/d3fbbe1b44c8cac9d89c4035",
+      "title": "Bridging Information Asymmetry: A Hierarchical Framework for Deterministic Blind Face Restoration",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://doi.org/10.1109/tpami.2026.3706097",
+        "https://api.crossref.org/works/10.1109/tpami.2026.3706097",
+        "https://hangzhouhe.com/"
+      ],
+      "identity_evidence": "IEEE 出版登记为北京大学的同名作者，同题同署名亦可在合作者的公开目录核对。",
+      "publisher_source_sha256": "df72f88bdafeed4cad43a92882990cba132eaa2d1d01c3c88d62ef80aec431ab"
+    },
+    {
+      "key": "icassp/2025/bf07f8ae97f3a037f5bef8cf",
+      "title": "Implanting Robust Watermarks in Latent Diffusion Models for Video Generation",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://doi.org/10.1109/icassp49660.2025.10888991",
+        "https://api.crossref.org/works/10.1109/icassp49660.2025.10888991"
+      ],
+      "identity_evidence": "IEEE 出版登记中同题论文的 Lei Zhu 署名单位是北京大学深圳研究生院。",
+      "publisher_source_sha256": "d3c52b322774e3fe3009d29d23e0138c320ac1f003b37c339693df923c88d467"
     }
   ]
 }

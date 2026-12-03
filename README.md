@@ -720,6 +720,8 @@ IEEE 出版登记的标题有时用 HTML 标签和换行标记缩写、上标和
 
 王鑫涛的论文依据其个人主页与合作者项目中的作者主页链接、单位或合作名单，核对正式会议的完整题名和公开署名。已确认属于复旦同名作者的记录及来源也保存在 `library/authors/xintao-wang.json`。自动刷新会保留带逐篇核验链接的记录。[王鑫涛个人主页](https://xinntao.github.io/) · [ShotStream 作者项目](https://luo0207.github.io/ShotStream/) · [同名作者核对示例](https://empgseed-seed.github.io/)
 
+12 月 3 日再次复核港科大（广州）的三位关注作者，新增 6 条已核实关联，移除 20 条已确认属于同名作者的候选。朱磊补入 PosterReward、Static-to-Dynamic、SynerDetect 等论文。Tian Ye 的扩散模型数据集压缩工作在 CVPR 2026 的正式论文和 ICLR 2026 的撤回投稿各保留一条。作者跟踪合计 906 条已核实关联，622 条仍待核实。 [PosterReward 作者项目](https://github.com/MeiGen-AI/PosterReward) · [朱磊团队目录](https://sites.google.com/site/indexlzhu/publication-list) · [SynerDetect 正式论文](https://ojs.aaai.org/index.php/AAAI/article/download/37568/41530#page=1) · [Tian Ye 署名稿](https://arxiv.org/html/2507.05914v2)
+
 ```bash
 # 论文库重建会同步更新作者索引；仅刷新首页及本地作者关联：
 python scripts/build_library.py --portal-only

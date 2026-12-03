@@ -112,6 +112,42 @@
         "https://songfei-psy.github.io/",
         "https://ssqinlab.com/publication/"
       ]
+    },
+    {
+      "key": "tmm/2026/a0fee8abb10551910ba54c85",
+      "title": "Interventional Imbalanced Multi-Modal Representation Learning via $\\beta$-Generalization Front-Door Criterion",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://doi.org/10.1109/tmm.2026.3718250",
+        "https://api.crossref.org/works/10.1109/tmm.2026.3718250",
+        "https://orcid.org/0009-0001-0104-318X",
+        "https://www.iscas.cas.cn/xwdt2016/kyjz2016/202601/t20260115_8108660.html"
+      ],
+      "identity_evidence": "IEEE 出版登记将该论文的 Fei Song 署名为中国科学院软件研究所，并列出可核对的 ORCID。",
+      "publisher_source_sha256": "6d2a7d939e99f25abc5bd523c6f1e2ef71c256b9f79614fe01a6bcd9e855283a"
+    },
+    {
+      "key": "icassp/2025/a14d05717a31eb29382f0ac8",
+      "title": "AdapFed: Adaptive Devices Training Strategy for Heterogeneous Federated Learning",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://doi.org/10.1109/icassp49660.2025.10890205",
+        "https://www.ncmmsc.org.cn/2025ICASSP_China/UploadFile/file/20250520/20250520171989418941.pdf#page=55",
+        "https://www.sciencedirect.com/author/57202502244/fei-song"
+      ],
+      "identity_evidence": "会议手册和出版方作者目录均将同题作者列为北京交通大学的 Fei Song。"
+    },
+    {
+      "key": "icassp/2025/9dae11198df45422e8215db4",
+      "title": "MAP: Supporting Multimodal Knowledge Graph Completion via Augmented Modality Alignment and Instance Preserving",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://doi.org/10.1109/icassp49660.2025.10890752",
+        "https://api.crossref.org/works/10.1109/icassp49660.2025.10890752",
+        "https://www.iscas.cas.cn/xwdt2016/kyjz2016/202601/t20260115_8108660.html"
+      ],
+      "identity_evidence": "IEEE 出版登记中，题名和完整署名均与本地记录相同，Fei Song 的署名单位为中国科学院软件研究所。",
+      "publisher_source_sha256": "7d001e32882cf3b0fdec227c157b309dc3108b731c5b7ac84edee4d7a42a5010"
     }
   ]
 }

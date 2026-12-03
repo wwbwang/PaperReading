@@ -210,6 +210,31 @@
         "https://github.com/weichow23/editmgt",
         "https://openreview.net/forum?id=IDGX3ZJJzm"
       ]
+    },
+    {
+      "title": "Accelerating Diffusion Model Training under Minimal Budgets: A Condensation-Based Perspective",
+      "venue": "CVPR 2026",
+      "url": "https://ruihuangai.github.io/",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openaccess.thecvf.com/content/CVPR2026/html/Huang_Accelerating_Diffusion_Model_Training_under_Minimal_Budgets_A_Condensation-Based_Perspective_CVPR_2026_paper.html",
+        "https://ruihuangai.github.io/",
+        "https://owen718.github.io/",
+        "https://arxiv.org/html/2507.05914v2"
+      ],
+      "identity_evidence": "本人公开履历、第一作者目录和早期稿的正式署名一致。"
+    },
+    {
+      "title": "Diffusion Dataset Condensation: Training Your Diffusion Model Faster with Less Data",
+      "venue": "ICLR 2026 公开投稿",
+      "url": "https://arxiv.org/html/2507.05914v2",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=92PM2kSzK1",
+        "https://arxiv.org/html/2507.05914v2",
+        "https://ruihuangai.github.io/"
+      ],
+      "identity_evidence": "早期稿与本地正式公开投稿的题名和九位作者一致，稿件列出 Tian Ye 的港科广单位。"
     }
   ],
   "excluded_records": [
@@ -236,6 +261,74 @@
         "https://doi.org/10.1145/3746027.3754884"
       ],
       "publisher_source_sha256": "7d129593b4b793f2d83645c8e5230349af0c60de1e7ed2672f5dd67272b65f84"
+    },
+    {
+      "key": "iclr/2026/mkQAd11ovn",
+      "title": "MMaDA-Parallel: Multimodal Large Diffusion Language Models for Thinking-Aware Editing and Generation",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=mkQAd11ovn",
+        "https://tyfeld.github.io/publications/",
+        "https://msalab-pku.github.io/authors/tianye/",
+        "https://arxiv.org/abs/2511.09611"
+      ],
+      "identity_evidence": "北京大学同名作者的公开目录明确列出此论文。"
+    },
+    {
+      "key": "neurips/2025/wczmXLuLGd",
+      "title": "MMaDA: Multimodal Large Diffusion Language Models",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=wczmXLuLGd",
+        "https://tyfeld.github.io/publications/",
+        "https://msalab-pku.github.io/authors/tianye/",
+        "https://arxiv.org/abs/2505.15809"
+      ],
+      "identity_evidence": "北京大学同名作者的公开目录明确列出此论文。"
+    },
+    {
+      "key": "neurips/2025/GDbyUZiARK",
+      "title": "HermesFlow: Seamlessly Closing the Gap in Multimodal Understanding and Generation",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=GDbyUZiARK",
+        "https://tyfeld.github.io/publications/",
+        "https://msalab-pku.github.io/authors/tianye/",
+        "https://arxiv.org/abs/2502.12148"
+      ],
+      "identity_evidence": "北京大学同名作者的公开目录明确列出此论文。"
+    },
+    {
+      "key": "icassp/2025/6bb3950a55ebebdcf58f4734",
+      "title": "A Near-Field 3D Parameter Estimation Method Based on a Symmetric Enhanced Nested Array",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://doi.org/10.1109/icassp49660.2025.10887851",
+        "https://api.crossref.org/works/10.1109/icassp49660.2025.10887851"
+      ],
+      "identity_evidence": "IEEE 出版方登记将同题作者 Ye Tian 的单位列为宁波大学。",
+      "publisher_source_sha256": "d2227218d2086b64f63fd0d2ba5e875233a2c19265d856532fb369fea6267db0"
+    },
+    {
+      "key": "iclr/2025/Pujt3ADZgI",
+      "title": "Iterative Nash Policy Optimization: Aligning LLMs with General Preferences via No-Regret Learning",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://iclr.cc/virtual/2025/poster/29724",
+        "https://proceedings.iclr.cc/paper_files/paper/2025/file/4eef032250ac525903063cd760cb0480-Paper-Conference.pdf#page=1"
+      ],
+      "identity_evidence": "ICLR 正式出版稿首页将同题同署名的 Ye Tian 列为腾讯 AI Lab 和 Tencent Robotics X。"
+    },
+    {
+      "key": "aaai/2025/f58e3f5d8da56b5f93fbf118",
+      "title": "LiteSearch: Efficient Tree Search with Dynamic Exploration Budget for Math Reasoning",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://doi.org/10.1609/aaai.v39i24.34719",
+        "https://arxiv.org/html/2407.00320v1",
+        "https://huggingface.co/yetian/activity/papers"
+      ],
+      "identity_evidence": "作者稿的公开署名将 Ye Tian 列为腾讯 AI Lab，与该作者的公开成果记录一致。"
     }
   ]
 }

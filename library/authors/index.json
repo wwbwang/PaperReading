@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T04:35:00.561245+00:00",
+  "updated_at": "2026-12-03T05:23:37.107038+00:00",
   "years": [
     2025,
     2026,
@@ -9844,7 +9844,7 @@
       },
       "evidence_retrieved_at": "2026-12-02T13:32:37.442461+00:00",
       "verifiedCount": 6,
-      "candidateCount": 3,
+      "candidateCount": 0,
       "papers": [
         {
           "key": "cvpr/2026/37e48e8bba5d64f7a8cc2e40",
@@ -9948,30 +9948,6 @@
           "first_seen": "2026-11-24T11:41:30.588312+00:00"
         },
         {
-          "key": "tmm/2026/a0fee8abb10551910ba54c85",
-          "id": "a0fee8abb10551910ba54c85",
-          "title": "Interventional Imbalanced Multi-Modal Representation Learning via $\\beta$-Generalization Front-Door Criterion",
-          "venue": "tmm",
-          "venueLabel": "TMM",
-          "year": 2026,
-          "status": "Published",
-          "authors": [
-            "Yi Li",
-            "Fei Song",
-            "Changwen Zheng",
-            "Jiangmeng Li",
-            "Fuchun Sun",
-            "Hui Xiong"
-          ],
-          "identity": "candidate",
-          "evidence_url": "",
-          "paper_url": "https://doi.org/10.1109/tmm.2026.3718250",
-          "pdf_url": "",
-          "rating_mean": null,
-          "rating_count": 0,
-          "first_seen": "2026-11-24T11:41:30.588312+00:00"
-        },
-        {
           "key": "cvpr/2025/32533",
           "id": "32533",
           "title": "SnowMaster: Comprehensive Real-world Image Desnowing via MLLM with Multi-Model Feedback Optimization",
@@ -9995,50 +9971,6 @@
           "evidence_url": "https://sites.google.com/site/indexlzhu/publication-list",
           "paper_url": "https://openaccess.thecvf.com/content/CVPR2025/html/Lai_SnowMaster_Comprehensive_Real-world_Image_Desnowing_via_MLLM_with_Multi-Model_Feedback_CVPR_2025_paper.html",
           "pdf_url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Lai_SnowMaster_Comprehensive_Real-world_Image_Desnowing_via_MLLM_with_Multi-Model_Feedback_CVPR_2025_paper.pdf",
-          "rating_mean": null,
-          "rating_count": 0,
-          "first_seen": "2026-11-24T11:41:30.588312+00:00"
-        },
-        {
-          "key": "icassp/2025/a14d05717a31eb29382f0ac8",
-          "id": "a14d05717a31eb29382f0ac8",
-          "title": "AdapFed: Adaptive Devices Training Strategy for Heterogeneous Federated Learning",
-          "venue": "icassp",
-          "venueLabel": "ICASSP",
-          "year": 2025,
-          "status": "Published",
-          "authors": [
-            "Ziyang Chen",
-            "Ying Zhou",
-            "Fei Song"
-          ],
-          "identity": "candidate",
-          "evidence_url": "",
-          "paper_url": "https://doi.org/10.1109/icassp49660.2025.10890205",
-          "pdf_url": "",
-          "rating_mean": null,
-          "rating_count": 0,
-          "first_seen": "2026-11-24T11:41:30.588312+00:00"
-        },
-        {
-          "key": "icassp/2025/9dae11198df45422e8215db4",
-          "id": "9dae11198df45422e8215db4",
-          "title": "MAP: Supporting Multimodal Knowledge Graph Completion via Augmented Modality Alignment and Instance Preserving",
-          "venue": "icassp",
-          "venueLabel": "ICASSP",
-          "year": 2025,
-          "status": "Published",
-          "authors": [
-            "Yi Li",
-            "Qingmeng Zhu",
-            "Fei Song",
-            "Changwen Zheng",
-            "Jiangmeng Li"
-          ],
-          "identity": "candidate",
-          "evidence_url": "",
-          "paper_url": "https://doi.org/10.1109/icassp49660.2025.10890752",
-          "pdf_url": "",
           "rating_mean": null,
           "rating_count": 0,
           "first_seen": "2026-11-24T11:41:30.588312+00:00"
@@ -10605,8 +10537,8 @@
         "https://sites.google.com/site/indexlzhu/publication-list": "numbered"
       },
       "evidence_retrieved_at": "2026-12-02T13:32:37.442461+00:00",
-      "verifiedCount": 22,
-      "candidateCount": 44,
+      "verifiedCount": 24,
+      "candidateCount": 36,
       "papers": [
         {
           "key": "pr/2027/053452a77c0c82096cff77b0",
@@ -10673,8 +10605,8 @@
             "Shuo Yang",
             "Zeke Xie"
           ],
-          "identity": "candidate",
-          "evidence_url": "",
+          "identity": "verified",
+          "evidence_url": "https://ruihuangai.github.io/",
           "paper_url": "https://openaccess.thecvf.com/content/CVPR2026/html/Huang_Accelerating_Diffusion_Model_Training_under_Minimal_Budgets_A_Condensation-Based_Perspective_CVPR_2026_paper.html",
           "arxiv_url": "https://arxiv.org/abs/2507.05914v3",
           "pdf_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Huang_Accelerating_Diffusion_Model_Training_under_Minimal_Budgets_A_Condensation-Based_Perspective_CVPR_2026_paper.pdf",
@@ -10963,8 +10895,8 @@
             "Shuo Yang",
             "Zeke Xie"
           ],
-          "identity": "candidate",
-          "evidence_url": "",
+          "identity": "verified",
+          "evidence_url": "https://arxiv.org/html/2507.05914v2",
           "paper_url": "https://openreview.net/forum?id=92PM2kSzK1",
           "pdf_url": "https://openreview.net/pdf?id=92PM2kSzK1",
           "rating_mean": 3.6,
@@ -11057,37 +10989,6 @@
           "evidence_url": "https://owen718.github.io/pubs/27-2026-arxiv-lucidflux/",
           "paper_url": "https://openreview.net/forum?id=qrCAGOE483",
           "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/8ac80f6cdd1fffc43a4ba4ba49f40186-Paper-Conference.pdf",
-          "rating_mean": 5.5,
-          "rating_count": 4,
-          "first_seen": "2026-11-24T11:41:30.588312+00:00"
-        },
-        {
-          "key": "iclr/2026/mkQAd11ovn",
-          "id": "mkQAd11ovn",
-          "title": "MMaDA-Parallel: Multimodal Large Diffusion Language Models for Thinking-Aware Editing and Generation",
-          "venue": "iclr",
-          "venueLabel": "ICLR",
-          "year": 2026,
-          "status": "Poster",
-          "authors": [
-            "Ye Tian",
-            "Ling Yang",
-            "JiongFan Yang",
-            "Anran Wang",
-            "Yu Tian",
-            "Jiani zheng",
-            "Haochen Wang",
-            "Zhiyang Teng",
-            "Zhuochen Wang",
-            "Yinjie Wang",
-            "Yunhai Tong",
-            "Mengdi Wang",
-            "Xiangtai Li"
-          ],
-          "identity": "candidate",
-          "evidence_url": "",
-          "paper_url": "https://openreview.net/forum?id=mkQAd11ovn",
-          "pdf_url": "https://openreview.net/pdf?id=mkQAd11ovn",
           "rating_mean": 5.5,
           "rating_count": 4,
           "first_seen": "2026-11-24T11:41:30.588312+00:00"
@@ -11594,32 +11495,6 @@
           "first_seen": "2026-11-24T11:41:30.588312+00:00"
         },
         {
-          "key": "aaai/2025/f58e3f5d8da56b5f93fbf118",
-          "id": "f58e3f5d8da56b5f93fbf118",
-          "title": "LiteSearch: Efficient Tree Search with Dynamic Exploration Budget for Math Reasoning",
-          "venue": "aaai",
-          "venueLabel": "AAAI",
-          "year": 2025,
-          "status": "Published",
-          "authors": [
-            "Ante Wang",
-            "Linfeng Song",
-            "Ye Tian",
-            "Baolin Peng",
-            "Dian Yu",
-            "Haitao Mi",
-            "Jinsong Su",
-            "Dong Yu"
-          ],
-          "identity": "candidate",
-          "evidence_url": "",
-          "paper_url": "https://doi.org/10.1609/aaai.v39i24.34719",
-          "pdf_url": "https://ojs.aaai.org/index.php/AAAI/article/download/34719/36874",
-          "rating_mean": null,
-          "rating_count": 0,
-          "first_seen": "2026-11-24T11:41:30.588312+00:00"
-        },
-        {
           "key": "aaai/2025/443609042fd8f456b86e9fdf",
           "id": "443609042fd8f456b86e9fdf",
           "title": "PromptHaze: Prompting Real-world Dehazing via Depth Anything Model",
@@ -11772,30 +11647,6 @@
           "evidence_url": "https://sites.google.com/site/indexlzhu/publication-list",
           "paper_url": "https://openaccess.thecvf.com/content/CVPR2025/html/Lai_SnowMaster_Comprehensive_Real-world_Image_Desnowing_via_MLLM_with_Multi-Model_Feedback_CVPR_2025_paper.html",
           "pdf_url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Lai_SnowMaster_Comprehensive_Real-world_Image_Desnowing_via_MLLM_with_Multi-Model_Feedback_CVPR_2025_paper.pdf",
-          "rating_mean": null,
-          "rating_count": 0,
-          "first_seen": "2026-11-24T11:41:30.588312+00:00"
-        },
-        {
-          "key": "icassp/2025/6bb3950a55ebebdcf58f4734",
-          "id": "6bb3950a55ebebdcf58f4734",
-          "title": "A Near-Field 3D Parameter Estimation Method Based on a Symmetric Enhanced Nested Array",
-          "venue": "icassp",
-          "venueLabel": "ICASSP",
-          "year": 2025,
-          "status": "Published",
-          "authors": [
-            "Linke Yu",
-            "Hua Chen",
-            "Dingfan Xue",
-            "Wei Liu",
-            "Ye Tian",
-            "Gang Wang"
-          ],
-          "identity": "candidate",
-          "evidence_url": "",
-          "paper_url": "https://doi.org/10.1109/icassp49660.2025.10887851",
-          "pdf_url": "",
           "rating_mean": null,
           "rating_count": 0,
           "first_seen": "2026-11-24T11:41:30.588312+00:00"
@@ -11956,33 +11807,6 @@
           "pdf_url": "https://openreview.net/pdf?id=HlvruwLQth",
           "rating_mean": 4.333333333333333,
           "rating_count": 3,
-          "first_seen": "2026-11-24T11:41:30.588312+00:00"
-        },
-        {
-          "key": "iclr/2025/Pujt3ADZgI",
-          "id": "Pujt3ADZgI",
-          "title": "Iterative Nash Policy Optimization: Aligning LLMs with General Preferences via No-Regret Learning",
-          "venue": "iclr",
-          "venueLabel": "ICLR",
-          "year": 2025,
-          "status": "Oral",
-          "authors": [
-            "Yuheng Zhang",
-            "Dian Yu",
-            "Baolin Peng",
-            "Linfeng Song",
-            "Ye Tian",
-            "Mingyue Huo",
-            "Nan Jiang",
-            "Haitao Mi",
-            "Dong Yu"
-          ],
-          "identity": "candidate",
-          "evidence_url": "",
-          "paper_url": "https://iclr.cc/virtual/2025/poster/29724",
-          "pdf_url": "https://openreview.net/pdf?id=Pujt3ADZgI",
-          "rating_mean": 6.0,
-          "rating_count": 4,
           "first_seen": "2026-11-24T11:41:30.588312+00:00"
         },
         {
@@ -12209,57 +12033,6 @@
           "paper_url": "https://openreview.net/forum?id=wPdBe9zxNr",
           "pdf_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/d38653cdaa8e992549e1e9e1621610d7-Paper-Conference.pdf",
           "rating_mean": 4.5,
-          "rating_count": 4,
-          "first_seen": "2026-11-24T11:41:30.588312+00:00"
-        },
-        {
-          "key": "neurips/2025/GDbyUZiARK",
-          "id": "GDbyUZiARK",
-          "title": "HermesFlow: Seamlessly Closing the Gap in Multimodal Understanding and Generation",
-          "venue": "neurips",
-          "venueLabel": "NeurIPS",
-          "year": 2025,
-          "status": "Poster",
-          "authors": [
-            "Ling Yang",
-            "Xinchen Zhang",
-            "Ye Tian",
-            "Shiyi Zhang",
-            "Chenming Shang",
-            "Minghao Xu",
-            "Wentao Zhang",
-            "Bin CUI"
-          ],
-          "identity": "candidate",
-          "evidence_url": "",
-          "paper_url": "https://openreview.net/forum?id=GDbyUZiARK",
-          "pdf_url": "https://openreview.net/pdf?id=GDbyUZiARK",
-          "rating_mean": 4.0,
-          "rating_count": 4,
-          "first_seen": "2026-11-24T11:41:30.588312+00:00"
-        },
-        {
-          "key": "neurips/2025/wczmXLuLGd",
-          "id": "wczmXLuLGd",
-          "title": "MMaDA: Multimodal Large Diffusion Language Models",
-          "venue": "neurips",
-          "venueLabel": "NeurIPS",
-          "year": 2025,
-          "status": "Poster",
-          "authors": [
-            "Ling Yang",
-            "Ye Tian",
-            "Bowen Li",
-            "Xinchen Zhang",
-            "Ke Shen",
-            "Yunhai Tong",
-            "Mengdi Wang"
-          ],
-          "identity": "candidate",
-          "evidence_url": "",
-          "paper_url": "https://openreview.net/forum?id=wczmXLuLGd",
-          "pdf_url": "https://openreview.net/pdf?id=wczmXLuLGd",
-          "rating_mean": 4.25,
           "rating_count": 4,
           "first_seen": "2026-11-24T11:41:30.588312+00:00"
         },
@@ -12880,8 +12653,8 @@
         "https://owen718.github.io/pubs/": "tian-ye"
       },
       "evidence_retrieved_at": "2026-12-03T04:34:48.854365+00:00",
-      "verifiedCount": 46,
-      "candidateCount": 44,
+      "verifiedCount": 50,
+      "candidateCount": 29,
       "papers": [
         {
           "key": "pr/2027/d28db330089c27d3e10c201e",
@@ -12981,8 +12754,8 @@
             "Qing Zhang",
             "Lei Zhu"
           ],
-          "identity": "candidate",
-          "evidence_url": "",
+          "identity": "verified",
+          "evidence_url": "https://ojs.aaai.org/index.php/AAAI/article/download/37568/41530#page=1",
           "paper_url": "https://doi.org/10.1609/aaai.v40i8.37568",
           "pdf_url": "https://ojs.aaai.org/index.php/AAAI/article/download/37568/41530",
           "rating_mean": null,
@@ -13005,8 +12778,8 @@
             "Ping Li",
             "Lei Zhu"
           ],
-          "identity": "candidate",
-          "evidence_url": "",
+          "identity": "verified",
+          "evidence_url": "https://arxiv.org/html/2601.12080v1",
           "paper_url": "https://doi.org/10.1609/aaai.v40i16.38367",
           "pdf_url": "https://ojs.aaai.org/index.php/AAAI/article/download/38367/42329",
           "rating_mean": null,
@@ -13170,8 +12943,8 @@
             "Lujia Wang",
             "Lei Zhu"
           ],
-          "identity": "candidate",
-          "evidence_url": "",
+          "identity": "verified",
+          "evidence_url": "https://github.com/MeiGen-AI/PosterReward",
           "paper_url": "https://openaccess.thecvf.com/content/CVPR2026/html/Lai_PosterReward_Unlocking_Accurate_Evaluation_for_High-Quality_Graphic_Design_Generation_CVPR_2026_paper.html",
           "arxiv_url": "https://arxiv.org/abs/2603.29855v1",
           "pdf_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Lai_PosterReward_Unlocking_Accurate_Evaluation_for_High-Quality_Graphic_Design_Generation_CVPR_2026_paper.pdf",
@@ -13245,60 +13018,6 @@
           "evidence_url": "https://sites.google.com/site/indexlzhu/publication-list",
           "paper_url": "https://link.springer.com/chapter/10.1007/978-3-032-37242-0_11",
           "pdf_url": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/2569.pdf",
-          "rating_mean": null,
-          "rating_count": 0,
-          "first_seen": "2026-11-24T11:41:30.588312+00:00"
-        },
-        {
-          "key": "eccv/2026/40b97adf61d14a0cc5bc72a0",
-          "id": "40b97adf61d14a0cc5bc72a0",
-          "title": "OmniHuman: A Large-scale Dataset and Benchmark for Human-Centric Video Generation",
-          "venue": "eccv",
-          "venueLabel": "ECCV",
-          "year": 2026,
-          "status": "Accepted",
-          "authors": [
-            "Lei Zhu",
-            "xing cai",
-            "Yingjie Chen",
-            "Li YiHeng",
-            "Binxin Yang",
-            "Hao Liu",
-            "Jie Chen",
-            "Chen Li",
-            "Jing LYU"
-          ],
-          "identity": "candidate",
-          "evidence_url": "",
-          "paper_url": "https://link.springer.com/chapter/10.1007/978-3-032-37095-2_6",
-          "arxiv_url": "https://arxiv.org/abs/2604.18326v2",
-          "pdf_url": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/5091.pdf",
-          "rating_mean": null,
-          "rating_count": 0,
-          "first_seen": "2026-11-24T11:41:30.588312+00:00"
-        },
-        {
-          "key": "eccv/2026/d301d8355a480359bdbc44a2",
-          "id": "d301d8355a480359bdbc44a2",
-          "title": "RealDyadic: Synthesizing Realistic Dyadic 3D Dialogue with Neural Appearance Priors",
-          "venue": "eccv",
-          "venueLabel": "ECCV",
-          "year": 2026,
-          "status": "Accepted",
-          "authors": [
-            "Lei Zhu",
-            "Lijian Lin",
-            "Ye Zhu",
-            "Xuehan Hou",
-            "Jiahao Wu",
-            "Yu Li",
-            "Yunfei Liu",
-            "Jie Chen"
-          ],
-          "identity": "candidate",
-          "evidence_url": "",
-          "paper_url": "https://link.springer.com/chapter/10.1007/978-3-032-37602-2_30",
-          "pdf_url": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/8597.pdf",
           "rating_mean": null,
           "rating_count": 0,
           "first_seen": "2026-11-24T11:41:30.588312+00:00"
@@ -13429,57 +13148,6 @@
           "paper_url": "https://openreview.net/forum?id=qrCAGOE483",
           "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/8ac80f6cdd1fffc43a4ba4ba49f40186-Paper-Conference.pdf",
           "rating_mean": 5.5,
-          "rating_count": 4,
-          "first_seen": "2026-11-24T11:41:30.588312+00:00"
-        },
-        {
-          "key": "iclr/2026/4EIhhQ3bSc",
-          "id": "4EIhhQ3bSc",
-          "title": "MANGO: Natural Multi-speaker 3D Talking Head Generation via 2D-Lifted Enhancement",
-          "venue": "iclr",
-          "venueLabel": "ICLR",
-          "year": 2026,
-          "status": "Reject",
-          "authors": [
-            "Lei Zhu",
-            "Lijian Lin",
-            "Ye Zhu",
-            "Jiahao Wu",
-            "Xuehan Hou",
-            "Yu Li",
-            "Yunfei Liu",
-            "Jie Chen"
-          ],
-          "identity": "candidate",
-          "evidence_url": "",
-          "paper_url": "https://openreview.net/forum?id=4EIhhQ3bSc",
-          "pdf_url": "https://openreview.net/pdf?id=4EIhhQ3bSc",
-          "rating_mean": 4.5,
-          "rating_count": 4,
-          "first_seen": "2026-11-24T11:41:30.588312+00:00"
-        },
-        {
-          "key": "iclr/2026/sy2Pp7bXxl",
-          "id": "sy2Pp7bXxl",
-          "title": "PEAR: Pixel-aligned Expressive humAn mesh Recovery",
-          "venue": "iclr",
-          "venueLabel": "ICLR",
-          "year": 2026,
-          "status": "Withdraw",
-          "authors": [
-            "Jiahao Wu",
-            "Yunfei Liu",
-            "Lijian Lin",
-            "Ye Zhu",
-            "Lei Zhu",
-            "Jingyi Li",
-            "Yu Li"
-          ],
-          "identity": "candidate",
-          "evidence_url": "",
-          "paper_url": "https://openreview.net/forum?id=sy2Pp7bXxl",
-          "pdf_url": "https://openreview.net/pdf?id=sy2Pp7bXxl",
-          "rating_mean": 4.0,
           "rating_count": 4,
           "first_seen": "2026-11-24T11:41:30.588312+00:00"
         },
@@ -13637,29 +13305,6 @@
           "pdf_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/wen26e/wen26e.pdf",
           "rating_mean": 4.5,
           "rating_count": 4,
-          "first_seen": "2026-11-24T11:41:30.588312+00:00"
-        },
-        {
-          "key": "ijcai/2026/7310e91bd5cb965745f845d9",
-          "id": "7310e91bd5cb965745f845d9",
-          "title": "AC2-VLA: Action-Context-Aware Adaptive Computation in Vision-Language-Action Models for Efficient Robotic Manipulation",
-          "venue": "ijcai",
-          "venueLabel": "IJCAI",
-          "year": 2026,
-          "status": "Published",
-          "authors": [
-            "Wenda Yu",
-            "Tianshi Wang",
-            "Fengling Li",
-            "Jingjing Li",
-            "Lei Zhu"
-          ],
-          "identity": "candidate",
-          "evidence_url": "",
-          "paper_url": "https://www.ijcai.org/proceedings/2026/228",
-          "pdf_url": "https://www.ijcai.org/proceedings/2026/0228.pdf",
-          "rating_mean": null,
-          "rating_count": 0,
           "first_seen": "2026-11-24T11:41:30.588312+00:00"
         },
         {
@@ -13856,40 +13501,13 @@
             "Lei Chen",
             "Lei Zhu"
           ],
-          "identity": "candidate",
-          "evidence_url": "",
+          "identity": "verified",
+          "evidence_url": "https://sites.google.com/site/indexlzhu/publication-list",
           "paper_url": "https://openreview.net/forum?id=QGTLErB1Eo",
           "pdf_url": "https://openreview.net/pdf?id=QGTLErB1Eo",
           "rating_mean": 4.666666666666667,
           "rating_count": 3,
           "first_seen": "2026-11-26T04:38:41.246207+00:00"
-        },
-        {
-          "key": "neurips/2026/6cYL3DrquA",
-          "id": "6cYL3DrquA",
-          "title": "Tikhonov-Stabilized Bezier Representation Forecasting for Training-free Diffusion Acceleration",
-          "venue": "neurips",
-          "venueLabel": "NeurIPS",
-          "year": 2026,
-          "status": "Poster",
-          "authors": [
-            "Lei Zhu",
-            "Mujie Lin",
-            "Ruochong Zheng",
-            "Guangyi Wang",
-            "Li Hao",
-            "Peng Jin",
-            "Chang Liu",
-            "Jie Chen"
-          ],
-          "identity": "candidate",
-          "evidence_url": "",
-          "paper_url": "https://neurips.cc/virtual/2026/poster/155298",
-          "arxiv_url": "https://arxiv.org/abs/2610.16448v1",
-          "pdf_url": "https://openreview.net/pdf?id=6cYL3DrquA",
-          "rating_mean": 4.666666666666667,
-          "rating_count": 3,
-          "first_seen": "2026-11-24T11:41:30.588312+00:00"
         },
         {
           "key": "neurips/2026/j164YLIssM",
@@ -14014,32 +13632,6 @@
           "first_seen": "2026-11-26T04:38:41.246207+00:00"
         },
         {
-          "key": "siggraph/2026/b0dc9a5fd76fb1603c8a1665",
-          "id": "b0dc9a5fd76fb1603c8a1665",
-          "title": "PEAR: Pixel-aligned Expressive humAn mesh Recovery",
-          "venue": "siggraph",
-          "venueLabel": "SIGGRAPH",
-          "year": 2026,
-          "status": "Published",
-          "authors": [
-            "Jiahao Wu",
-            "Yunfei Liu",
-            "Lijian Lin",
-            "Ye Zhu",
-            "Lei Zhu",
-            "Jingyi Li",
-            "Yu Li"
-          ],
-          "identity": "candidate",
-          "evidence_url": "",
-          "paper_url": "https://doi.org/10.1145/3799902.3811096",
-          "arxiv_url": "https://arxiv.org/abs/2601.22693v2",
-          "pdf_url": "",
-          "rating_mean": null,
-          "rating_count": 0,
-          "first_seen": "2026-11-26T04:38:41.246207+00:00"
-        },
-        {
           "key": "tcsvt/2026/5153c0758806197dbc8da234",
           "id": "5153c0758806197dbc8da234",
           "title": "LODNeuS: A Flexible Lightweight Neural Implicit Surface Representation With Unconstrained Viewpoint Rendering",
@@ -14088,32 +13680,6 @@
           "rating_mean": null,
           "rating_count": 0,
           "first_seen": "2026-11-24T11:41:30.588312+00:00"
-        },
-        {
-          "key": "tmm/2026/14c29ee4dc0b930fc005bf76",
-          "id": "14c29ee4dc0b930fc005bf76",
-          "title": "Adaptive Gaussian Prior based Video Moment Localization with Point-Level Annotation",
-          "venue": "tmm",
-          "venueLabel": "TMM",
-          "year": 2026,
-          "status": "Published",
-          "authors": [
-            "Liang Lyu",
-            "Chengyuan Zhang",
-            "Lei Zhu",
-            "Xin Chen",
-            "Lin Yuanbo Wu",
-            "Mohammed Bennamoun",
-            "Farid Boussaid",
-            "Shichao Zhang"
-          ],
-          "identity": "candidate",
-          "evidence_url": "",
-          "paper_url": "https://doi.org/10.1109/tmm.2026.3755600",
-          "pdf_url": "",
-          "rating_mean": null,
-          "rating_count": 0,
-          "first_seen": "2026-12-02T12:24:16.921024+00:00"
         },
         {
           "key": "tmm/2026/2dc2a862a7367a5a38e9751c",
@@ -14208,32 +13774,6 @@
           "identity": "candidate",
           "evidence_url": "",
           "paper_url": "https://doi.org/10.1109/tmm.2026.3718638",
-          "pdf_url": "",
-          "rating_mean": null,
-          "rating_count": 0,
-          "first_seen": "2026-11-24T11:41:30.588312+00:00"
-        },
-        {
-          "key": "tpami/2026/d3fbbe1b44c8cac9d89c4035",
-          "id": "d3fbbe1b44c8cac9d89c4035",
-          "title": "Bridging Information Asymmetry: A Hierarchical Framework for Deterministic Blind Face Restoration",
-          "venue": "tpami",
-          "venueLabel": "TPAMI",
-          "year": 2026,
-          "status": "Published",
-          "authors": [
-            "Zhengjian Yao",
-            "Jiakui Hu",
-            "Kaiwen Li",
-            "Hangzhou He",
-            "Xinliang Zhang",
-            "Shuang Zeng",
-            "Lei Zhu",
-            "Yanye Lu"
-          ],
-          "identity": "candidate",
-          "evidence_url": "",
-          "paper_url": "https://doi.org/10.1109/tpami.2026.3706097",
           "pdf_url": "",
           "rating_mean": null,
           "rating_count": 0,
@@ -14647,34 +14187,6 @@
           "first_seen": "2026-11-24T11:41:30.588312+00:00"
         },
         {
-          "key": "icassp/2025/bf07f8ae97f3a037f5bef8cf",
-          "id": "bf07f8ae97f3a037f5bef8cf",
-          "title": "Implanting Robust Watermarks in Latent Diffusion Models for Video Generation",
-          "venue": "icassp",
-          "venueLabel": "ICASSP",
-          "year": 2025,
-          "status": "Published",
-          "authors": [
-            "Xiaohang Liu",
-            "Heng Chang",
-            "Jinfu Wei",
-            "Lei Zhu",
-            "Li Liu",
-            "Likun Li",
-            "Shiji Zhou",
-            "Chengyuan Li",
-            "Di Xu",
-            "Wei Gao"
-          ],
-          "identity": "candidate",
-          "evidence_url": "",
-          "paper_url": "https://doi.org/10.1109/icassp49660.2025.10888991",
-          "pdf_url": "",
-          "rating_mean": null,
-          "rating_count": 0,
-          "first_seen": "2026-11-24T11:41:30.588312+00:00"
-        },
-        {
           "key": "icassp/2025/ae7f854c552cd0b339d3cdd2",
           "id": "ae7f854c552cd0b339d3cdd2",
           "title": "Learning Semantic Facial Descriptors for Accurate Face Animation",
@@ -14984,30 +14496,6 @@
           "pdf_url": "https://openreview.net/pdf?id=d32d9fE5lG",
           "rating_mean": 4.666666666666667,
           "rating_count": 3,
-          "first_seen": "2026-11-24T11:41:30.588312+00:00"
-        },
-        {
-          "key": "iclr/2025/pTeOOKnjGM",
-          "id": "pTeOOKnjGM",
-          "title": "TEASER: Token Enhanced Spatial Modeling for Expressions Reconstruction",
-          "venue": "iclr",
-          "venueLabel": "ICLR",
-          "year": 2025,
-          "status": "Poster",
-          "authors": [
-            "Yunfei Liu",
-            "Lei Zhu",
-            "Lijian Lin",
-            "Ye Zhu",
-            "Ailing Zhang",
-            "Yu Li"
-          ],
-          "identity": "candidate",
-          "evidence_url": "",
-          "paper_url": "https://iclr.cc/virtual/2025/poster/28296",
-          "pdf_url": "https://openreview.net/pdf?id=pTeOOKnjGM",
-          "rating_mean": 7.0,
-          "rating_count": 4,
           "first_seen": "2026-11-24T11:41:30.588312+00:00"
         },
         {
