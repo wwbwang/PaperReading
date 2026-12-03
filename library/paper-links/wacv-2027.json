@@ -2327,7 +2327,14 @@
   "f0990bb0c4fb8812b54097d3": {
     "arxiv_url": "https://arxiv.org/abs/2610.28941v2",
     "arxiv_title": "MINER: Modeling Inter- and Intra-Person Variance for Reidentification",
-    "arxiv_author_roster_hash": "e55b3279261adaf7c72521098756e2837b868d8d929f7920bdfa6cb3a47a2d0b"
+    "arxiv_author_roster_hash": "e55b3279261adaf7c72521098756e2837b868d8d929f7920bdfa6cb3a47a2d0b",
+    "related_source": {
+      "title": "MINER: Modeling Inter- and Intra-Person Variance for Reidentification",
+      "original_url": "https://wacv.thecvf.com/virtual/2027/poster/2103",
+      "url": "https://www.microsoft.com/en-us/research/publication/miner-modeling-inter-and-intra-person-variance-for-reidentification/",
+      "label": "作者机构论文页",
+      "evidence_url": "https://arxiv.org/html/2610.28941v2"
+    }
   },
   "f131566e79dcd7bdde35cf13": {
     "arxiv_url": "https://arxiv.org/abs/2609.07346v1",
