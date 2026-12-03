@@ -363,6 +363,8 @@ python scripts/backup_papers.py restore .runtime/review-backups/paper-snapshots.
 
 12 月 3 日合入 CVPR、ICCV、ICASSP、ICIP 和 IEEE 期刊的作者关键词后，从新备份独立恢复并校验了 218 个文件。恢复后的目录有 156,249 条论文记录，其中 98,314 条有来源可核对的关键词。
 
+同日 CVPR 2025 的下一批补录将关键词覆盖增至 98,455 篇。新版备份再次在独立目录恢复了全部 218 个文件。
+
 ## 抓取、更新与运行
 
 抓取和服务脚本使用 Python 3.10+ 标准库；网站构建使用已安装的 Data 仪表盘组件及 Node.js 24。首次构建单篇阅读器时会按 `tools/reader/package-lock.json` 安装依赖，也可先运行 `npm ci --prefix tools/reader`。以下命令在项目根目录执行。抓取器默认年份为 **2027**；网站构建默认同时生成 **2026 和 2027**。
@@ -423,6 +425,8 @@ npm test
 ICLR 2025／2026、ICML 2025／2026、NeurIPS 2025 和 IJCAI 2025／2026 的 39 个获奖标签补入对应公告。ICLR 按公开论坛 ID 区分发表后调整的题名。ICML 2025 跳转到官方 awards 页的逐篇条目，NeurIPS 2025 跳转到会议 Fact Sheet 的获奖与亚军名单。 [ICLR 2025 获奖公告](https://blog.iclr.cc/2025/04/22/announcing-the-outstanding-paper-awards-at-iclr-2025/) · [ICML 2025 获奖页](https://icml.cc/virtual/2025/awards_detail) · [NeurIPS 获奖名单](https://media.neurips.cc/Conferences/NeurIPS2025/press/NeurIPS2025-Fact_Sheet.pdf#page=6) · [IJCAI 2026 大会报道](https://2026.ijcai.org/press/)
 
 ICLR 2026 按论坛 ID 核对官方结构化日程，确认 223 篇有时段的口头报告和 5,311 篇有时段与展板的已录取海报。详情标签直接链接对应场次。另有 7 篇海报可打开站内历史日程存档，查看当时公布的展板和时段。沿用 224 篇 Oral 的录取分类，其中 1 篇可打开作者团队的报告条目，具体场次待核实。运行 `python scripts/sync_iclr_2026_posters.py --refresh` 可刷新官方来源，后续重新构建 ICLR 2026 页面。 [官方结构化日程](https://iclr.cc/static/virtual/data/iclr-2026-orals-posters.json)
+
+12 月 3 日逐篇核对了其余 33 篇的会议论文页。详情可直接打开这些页面；展板及展示时间仍待核实，Poster 场次筛选继续包含 5,318 篇。已有的 19 个官方海报或幻灯片入口继续可用。 [会议论文页示例](https://iclr.cc/virtual/2026/poster/10011933)
 
 ICLR 2025 的 3,703 篇正式论文均关联官方海报页面，其中 3,678 篇的日程有时段和展板号。213 篇 Oral 的标签直达报告场次，380 篇 Spotlight 的标签可打开官网对应论文。两条撤稿记录保留原状态。可运行 `python scripts/sync_iclr_2025_posters.py --refresh` 刷新并核对来源。 [官方结构化日程](https://iclr.cc/static/virtual/data/iclr-2025-orals-posters.json)
 
@@ -813,6 +817,8 @@ ICASSP 和 ICIP 的受邀期刊展示可用 `python -m scripts.collect_ieee_keyw
 同日从 IEEE Xplore 为 TMM 2026 补入 80 篇论文的作者关键词，连同已有的 PubMed 记录共覆盖 82 篇。ICASSP 2025 首批核实 77 篇作者关键词。
 
 另外补入 CVPR 2025 主会 54 篇及 ICCV 2025 主会 61 篇的作者关键词。ICIP 2025、ICIP 2026 与 ICASSP 2026 各有 20 条期刊展示补入 IEEE 作者关键词，ICASSP 2026 的另外 4 条来自 Springer 和 Elsevier 的正式论文页。期刊展示的 DOI 批次保留固定次序，继续补录时可复用已核实的 Crossref 响应。 [Springer 词条示例](https://link.springer.com/article/10.1186/s13636-025-00414-5#keywords) · [Elsevier 词条示例](https://www.sciencedirect.com/science/article/pii/S0165168425005365)
+
+12 月 3 日再从 IEEE Xplore 核实 CVPR 2025 主会 141 篇论文的作者关键词，该届累计 503 篇。每条关键词均核对出版 DOI、IEEE 文章编号和题名。
 
 按 CVF 论文入口、IEEE DOI 和作者名单复核后，为 CVPR 2025 主会和 CVPR 2026 Findings 各补入 21 条可搜索的出版题名。OmniPSD 按 IEEE 和作者稿修正显示题名，保留 CVF 的 OminPSD 写法作为别名，并提供固定版作者稿入口。更新题名后可用 `--limit 0` 从已保存的 IEEE 页面重新核对关键词。 [IEEE 出版登记](https://doi.org/10.1109/cvprf71909.2026.00405) · [OmniPSD 作者稿](https://arxiv.org/abs/2512.09247v1)
 
