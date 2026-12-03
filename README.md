@@ -124,6 +124,8 @@ ICLR 2025 使用 2026-05-08 发布的公开 OpenReview Notes 归档，按 forum 
 
 ICML 2025 的 73 篇立场论文已按论坛 ID 与正式论文集核对。ICML 2026 使用 11 月 10 日发布的主赛道论坛归档，另从公开原始记录补入 213 篇录取立场论文以及 242 篇选择公开的拒稿。ICML 2026 的 6,870 条记录包括正式论文集中的 6,552 篇、仅见于官方海报日程的 2 篇、公开拒稿 242 篇和受邀期刊展示 74 篇。已出版论文的 PDF 链接已按 PMLR 第 306 卷核对。ICML 2025 剩余 8 条为受邀期刊展示。[ICML 2025 论文集](https://proceedings.mlr.press/v267/) · [ICML 2026 正式论文集](https://proceedings.mlr.press/v306/) · [ICML 2026 主赛道归档](https://huggingface.co/datasets/IlyaGusev/twicetold/blob/ea182f9e6518266b665ee16f9a9da2ba1d8ab41d/raw/icml2026_raw.jsonl) · [公开论坛固定版本](https://huggingface.co/datasets/latkes/ai-research-index-iclr-openreview/tree/4c9e09931a7814d7500630ffd064b74f1c01bcf3/raw)
 
+12 月 3 日按 OpenReview 论坛 ID 和 PMLR 题名或出版链接核对 ICML 2025／2026 的全部 3,330／6,552 篇正式论文。两届分别更新 471／964 条正式署名和 34／195 个正式题名。ICML 2025 的 3,240 个 PDF 入口改用 PMLR 正式版本。旧题名仍可搜索，原有论坛、评级和展示标签继续与同一论文关联。逐篇依据和论文集目录的 SHA-256 保存在 `library/icml/` 各年份的 `program-authors.jsonl` 与 `program-titles.jsonl`。 [PMLR 第 267 卷](https://proceedings.mlr.press/v267/) · [PMLR 第 306 卷](https://proceedings.mlr.press/v306/)
+
 NeurIPS 2025 新核实了 Datasets and Benchmarks 的 2,328 条审稿、Position 的 286 条审稿，以及另外 4 篇公开主赛道拒稿的 16 条审稿。目前仍缺少 64 篇 Creative AI 论文的审稿正文。Creative AI 的官方征稿说明采用单盲审稿，逐篇意见是否公开仍待核实。该赛道已有 25 篇关联 OpenReview 讨论入口，其中 6 个新入口按参会作者团队的论文列表、作者项目页或 OpenReview 稿件核对。这 6 个论坛和 Creative AI 赛道名称在 ResearchArcade 中均未命中。另补入 6 个作者预印本入口，署名以正式论文集为准。逐篇证据保存在 `library/paper-links/neurips-2025.json`。[NeurIPS 2025 正式论文集](https://proceedings.neurips.cc/paper_files/paper/2025) · [Creative AI 征稿说明](https://neurips.cc/Conferences/2025/CallForCreativeAI) · [Google Research 参会论文](https://research.google/conferences-and-events/google-at-neurips-2025/#creative-ai-track) · [Sony 参会论文](https://www.sony.com/en/SonyInfo/technology/Conference/NeurIPS2025/) · [ResearchArcade](https://huggingface.co/datasets/ulab-ai/ResearchArcade-openreview-reviews/tree/179a53618432789fc26d235fa85cd69a889f5934)
 
 2026-11-28 在 ResearchArcade 公开归档找到了主赛道剩余的 9 条正式审稿。海报 `uih8cWS3JF` 有 4 条，公开拒稿 `FSf9h6t152` 有 5 条。逐条核对会议组、论坛 ID、审稿 note ID、匿名别名、推荐分和置信度。归档中的决定记录不计入审稿。Twice-Told Critiques 的 NeurIPS 文件也命中相同的 9 个审稿 ID，另外抽查了当时已知论坛编号的 19 篇 Creative AI 论文，均未命中。海报论文的同题 workshop 记录仍以独立论坛收录。[ResearchArcade 固定版本](https://huggingface.co/datasets/ulab-ai/ResearchArcade-openreview-reviews/tree/179a53618432789fc26d235fa85cd69a889f5934) · [导入来源和校验值](library/review-coverage/neurips-2025-researcharcade.json) · [Twice-Told 固定版本](https://huggingface.co/datasets/IlyaGusev/twicetold/blob/ea182f9e6518266b665ee16f9a9da2ba1d8ab41d/final/reviews/NeurIPS.parquet)
@@ -312,6 +314,8 @@ python scripts/backup_papers.py restore .runtime/review-backups/paper-snapshots.
 同日论文包更新到 19:03 UTC 的目录，恢复验证覆盖 217 个快照及来源文件、156,075 条记录，并逐篇确认 64 篇 ICASSPW 摘要和新补录的 ICIP 期刊展示摘要可恢复。
 
 当日最后一次更新覆盖 156,093 条记录，217 个文件均通过独立恢复校验。恢复后的 TPAMI 2026 快照包含本轮两条作者摘要更新。审稿包沿用上述版本。
+
+2026-12-03 重新生成并独立恢复两份本地备份。论文包核对了 217 个文件及 156,065 条论文记录，包含 ICML 两届修订后的题名、署名和 PDF 入口，以及 TIP、TPAMI 2026 新补入的 PubMed 摘要。审稿包通过 213 个文件校验，其中 7 个 SQLite 数据库共 98,714 条缓存记录。
 
 ## 抓取、更新与运行
 
@@ -624,6 +628,8 @@ ICIP 2026 的 Satellite Workshop 筛选已覆盖站内全部 143 项工作坊报
 
 ICIP 2026 另有四项工作坊报告的公开摘要保存在作者或机构页面。列表和详情直接显示外部摘要入口，覆盖统计将这四条单列。没有出版 DOI 的条目按本地记录 ID、官方日程入口、题名和作者名单核对。 [Strathprints 两项报告](https://strathprints.strath.ac.uk/97419/) · [中央大学 IRIS Lab](https://irislab.cau.ac.kr/2026/06/27/workshop-icipw26.html) · [Xi Zhang 的论文目录](https://xzhang9308.github.io/publications/#zhu2026prunewithconfidence)
 
+ICIP 2026 一页摘要录取名单中的 TV 去噪参数选择报告补入 Hossein Javidnia 的相关 IEEE Signal Processing Letters 论文入口。期刊题名、作者和 DOI 按出版登记与作者仓库核对。会议报告的正式摘要仍待核实。[期刊论文](https://doi.org/10.1109/LSP.2026.3709728) · [作者代码说明](https://github.com/hosseinjavidnia/ra-mc-sure-denoising)
+
 ICIP 2026 再补入 15 项口头报告，来自 X-ray and Electron Microscopy、Coding for Machines、Many Lenses, One World 和 Time-Resolved Computational Imaging 工作坊。15 项均有公开作者名单，2 项提供固定版本的 arXiv 摘要及链接。按工作坊颁奖公告核实 Coding for Machines 的最佳论文和亚军，各 1 篇。最佳论文的完整署名 Wei Tse Cheng、Ying Liu 已按获奖证书补齐。 另补入 Coding for Machines 日程中的 Conv2D 开销估算报告，署名按慕尼黑工大论文目录核对，两个来源的单复数题名均可搜索。根据波士顿大学的获奖公告补入 Time-Resolved Computational Imaging 的一项最佳论文，署名按公告列出，正式出版顺序待核实。工作坊报告单列，正式出版状态以 IEEE 逐篇记录为准。[显微成像议程](https://events.aimicroscopy.org/icip-2026/#:~:text=Program) · [Coding for Machines 议程与获奖证书](https://www.ieeecfm.org/#:~:text=Best%20Paper%20Winner) · [Many Lenses, One World 作者机构记录](https://irislab.cau.ac.kr/2026/06/27/workshop-icipw26.html) · [时间分辨成像议程](https://alumni.media.mit.edu/~ayush/ToF2026/#schedule) · [波士顿大学获奖公告](https://www.bu.edu/eng/2026/10/30/professor-vivek-goyal-wins-best-paper-award-for-quantile-sensing/)
 
 12 月 3 日按逐篇 DOI 和题名复核了 ICIP 2026 的 16 条摘要。8 条改用与 IEEE Xplore 正式摘要一致的官方日程文本，其中 1 条修复了误收的致谢。覆盖文件记录了原文本的 SHA-256 和逐篇出版页。另将 *Towards Local Rate Control in Neural Video Compression* 的论文入口更新到明确标注 ICIPW 2026 的作者稿 v2，并补入该版本的 4 个作者关键词。站内摘要保留原有 CC BY 4.0 版本及其来源链接。 [修正后的官方摘要](https://2026.ieeeicip.org/ieee-icip-2026-daily-program/#paper-1612) · [IEEE Xplore 记录](https://ieeexplore.ieee.org/abstract/document/11630030) · [工作坊作者稿 v2](https://arxiv.org/abs/2601.14240v2)
@@ -670,6 +676,8 @@ NTIRE 2026 的奖项筛选新增 20 条论文或海报记录上的 22 项挑战�
 海报 195-2 的详情已链接 CVF 官方挑战报告第 7.3 节。报告的参考文献 [85] 列出海报原题和两位作者，站内仍保留官方海报日程作为原始记录。[官方挑战报告](https://openaccess.thecvf.com/content/CVPR2026W/NTIRE/papers/Seizinger_The_First_Controllable_Bokeh_Rendering_Challenge_at_NTIRE_2026_CVPRW_2026_paper.pdf#page=6)
 
 AIM 2025 的 CVF 论文集收录 23 篇，均列入官方海报日程，其中 19 篇有展板号、11 篇同时有口头报告。另收录 AIM 50、51、54、56 四项与 Mobile AI 联合的挑战报告。四项均有官方口头报告和海报场次，站内展示日程所列姓名。AIM 50 与 AIM 54 在站内展示同一挑战的正式报告摘要。两篇报告发布于 CVPR 2025 Mobile AI Workshop，详情链接到 CVF 可查看正式题名和完整署名。AIM 51 与 AIM 56 的正式出版及摘要待核实。 12 月 1 日核对，Mobile AI 2025 官网所链的移动端去噪与扩散赛页面均已显示 2026 年，本站保留 AIM 2025 日程的原记录。 [Mobile AI 2025 挑战目录](https://ai-benchmark.com/workshops/mai/2025/)海报 AIM 15 的旧题名 *Self-Controlled Diffusion for Denoising in Scientific Imaging* 可搜索到正式发表的 DIFFRACT，论文详情也提供 arXiv 入口。[官方日程](https://cvlai.net/aim/2025/#schedule) · [CVF 论文集](https://openaccess.thecvf.com/ICCV2025_workshops/AIM) · [arXiv 版本记录](https://arxiv.org/abs/2504.16951)
+
+AIM 51 补入 2025 年的官方去噪挑战入口，保留 ICCV 2025 AIM 工作坊日程。正式报告摘要仍待核实。[2025 年比赛平台](https://codalab.lisn.upsaclay.fr/competitions/21559)
 
 AIM 2025 的逆色调映射第 1 名和高帧率去模糊第 1 赛道第 3 名，已按组委会证书上的参赛者与 CVF 论文记载的方案和成绩核对。奖项标签直达证书页。另补入 BITM、LMLT 的作者代码，以及 ReBaIR、DIFFRACT 的作者机构项目页。[逆色调映射证书](https://cvlai.net/aim/2025/AIM2025awards_certificates.pdf#page=27) · [高帧率去模糊证书](https://cvlai.net/aim/2025/AIM2025awards_certificates.pdf#page=18)
 
@@ -741,6 +749,10 @@ IEEE 出版登记的标题有时用 HTML 标签和换行标记缩写、上标和
 同日按出版方列出的署名和单位、官方日程及作者项目复核董超、王鑫涛、王利民、左旺孟和 Radu Timofte 的 20 条关联。作者跟踪合计 952 条已核实、459 条待核实。[PartCHOI 正式出版页](https://link.springer.com/chapter/10.1007/978-3-032-37350-2_5) · [Any2Caption 正式出版页](https://link.springer.com/article/10.1007/s11263-026-03121-6) · [Any2Caption 作者项目](https://sqwu.top/Any2Cap/) · [Deblur4DGS 正式署名](https://ojs.aaai.org/index.php/AAAI/article/download/38047/42009#page=1) · [ICIP 官方日程](https://cmsworkshops.com/ICIP2025/view_paper.php?PaperNum=2705)
 
 同日继续按大学机构档案关联的 ORCID、会议或出版方正式署名与单位核对。本次关联林达华、张宇伦和左旺孟的 19 条记录，排除 5 条同名候选。Hi-Mamba 和 SEAgent 的公开 ICLR 撤回记录与其正式出版或会议海报分别展示。作者跟踪共 971 条已核实、435 条待核实。[林达华机构档案](https://research.cuhk.edu.hk/en/persons/dahua-lin/) · [SEAgent 官方日程](https://icml.cc/virtual/2026/poster/65711) · [Freqformer 正式署名](https://link.springer.com/chapter/10.1007/978-3-032-37083-9_4) · [LocalEdit 官方日程](https://www.cmsworkshops.com/ICASSP2026/view_paper.php?PaperNum=8425&bare=1)
+
+按正式 DOI、题名及两位同名作者的 ORCID 记录，排除港理工张磊跟踪中的 ChatTime、Manta 与 Generalizable Sensor-Based Activity Recognition。作者跟踪共 971 条已核实、432 条待核实。[ChatTime 作者记录](https://pub.orcid.org/v3.0/0009-0005-3429-6692/work/206374573) · [Manta 作者记录](https://pub.orcid.org/v3.0/0000-0001-8749-7459/work/202787798) · [活动识别作者记录](https://pub.orcid.org/v3.0/0000-0001-8749-7459/work/202787797)
+
+按会议公开署名和作者项目核实顾津锦的 PromptSR，以及王鑫涛的 EvoSearch 与 VideoSearch Reasoner。VideoSearch Reasoner 的 ICML 正式出版版题名为 VR-Thinker，两处记录各自展示原有决定和署名。ICML 正式题名更新后，刘笑宏的 PRISM 也已与作者目录相连。作者跟踪共 975 条已核实、428 条待核实。[PromptSR 作者项目](https://github.com/zhengchen1999/PromptSR) · [EvoSearch 作者项目](https://tinnerhrhe.github.io/evosearch/) · [VR-Thinker 正式论文集](https://proceedings.mlr.press/v306/wang26ep.html)
 
 ```bash
 # 论文库重建会同步更新作者索引；仅刷新首页及本地作者关联：

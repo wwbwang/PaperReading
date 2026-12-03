@@ -75,5 +75,16 @@
       "evidence_url": "https://openaccess.thecvf.com/content/ICCV2025W/AIM/html/Kim_LMLT__Low-to-high_Multi-Level_Vision_Transformer_for_Lightweight_Image_Super-Resolution_ICCVW_2025_paper.html",
       "verified_at": "2026-12-01"
     }
+  },
+  "aim-2025-program-51": {
+    "related_source": {
+      "title": "Efficient Image Denoising on Smartphone GPUs: Mobile AI & AIM 2025 Challenge Report",
+      "original_url": "https://cvlai.net/aim/2025/#schedule:~:text=Paper%20ID%20AIM%2051",
+      "url": "https://codalab.lisn.upsaclay.fr/competitions/21559",
+      "label": "AIM 2025 去噪挑战官方页面",
+      "verified_at": "2026-12-03",
+      "evidence_url": "https://cvlai.net/aim/2025/#schedule:~:text=Paper%20ID%20AIM%2051",
+      "verification_note": "CodaLab 页面明确注明 2025 年赛事和 ICCV 2025 AIM Workshop，会期、任务与会议日程对应。页面提供赛事说明和数据来源，报告的摘要及出版状态仍待核实。"
+    }
   }
 }

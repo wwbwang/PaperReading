@@ -913,5 +913,16 @@
       "label": "HydroImaging 工作坊日程",
       "verified_at": "2026-12-03"
     }
+  },
+  "icip-2026-roster-e2cfee66fc6cc3a4da": {
+    "related_source": {
+      "title": "AUTOMATIC REGULARIZATION SELECTION FOR TOTAL VARIATION DENOISING VIA MONTE-CARLO SURE WITH A PRIMAL-DUAL SOLVER",
+      "original_url": "https://2026.ieeeicip.org/list-of-accepted-one-page-abstracts-and-journal-papers/#:~:text=AUTOMATIC%20REGULARIZATION%20SELECTION%20FOR%20TOTAL%20VARIATION%20DENOISING%20VIA%20MONTE-CARLO%20SURE%20WITH%20A%20PRIMAL-DUAL%20SOLVER",
+      "url": "https://doi.org/10.1109/LSP.2026.3709728",
+      "label": "同作者相关期刊论文",
+      "verified_at": "2026-12-03",
+      "evidence_url": "https://github.com/hosseinjavidnia/ra-mc-sure-denoising",
+      "verification_note": "ICIP 正式一页摘要录取名单和 IEEE DOI 登记均列同一位作者。作者代码说明明确列出期刊题名和 MC-SURE、TV 去噪、原始-对偶求解器；两条分别保留其发表和展示状态。"
+    }
   }
 }
