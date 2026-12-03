@@ -1940,6 +1940,21 @@
       "publisher_source_sha256": "d6162210bff4628ff95e0e0db3018ddb4c61a99ac01b8862935655c5e2be0c34",
       "authorship_index_sha256": "c3043aaaf51ed3dcf85bb9ce6f6c9d06565c01d4407baace9d2d80d9b71d5e53",
       "key": "pr/2026/183abc0a7847582c2cdae4d0"
+    },
+    {
+      "title": "SAFE-FEC: Semantically Constrained Adversarial Frontier Evolution for Factual Error Correction",
+      "url": "https://neurips.cc/virtual/2026/poster/148784",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://neurips.cc/virtual/2026/poster/148784",
+        "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+        "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page/ZHU-Lei/leizhu",
+        "https://neurips.cc/api/miniconf/users/549730?format=json"
+      ],
+      "identity_evidence": "NeurIPS 官方海报完整名单中，Lei Zhu 的公开作者编号是 549730，单位为天津大学。海报名单与镜像名单的前两位排序有差别。",
+      "program_source_sha256": "6ec33883d339af81ee22958b718bab66b99a28d6ebb68db7c8c80b85c766addf",
+      "program_author_id": 549730,
+      "key": "neurips/2026/v5PEa9m3Q5"
     }
   ]
 }

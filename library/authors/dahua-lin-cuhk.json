@@ -1087,6 +1087,23 @@
         "https://arxiv.org/html/2410.17247v1"
       ],
       "identity_evidence": "公开投稿的题名和完整作者顺序与本地记录一致。作者账户 ~Dahua_Lin1 与已独立核实的公开投稿 5ncdKonxd4 一致。"
+    },
+    {
+      "title": "Self-Calibrated GUI Reward Model via Inverse Dynamic Modeling",
+      "url": "https://neurips.cc/virtual/2026/poster/153048",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://neurips.cc/virtual/2026/poster/153048",
+        "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+        "https://research.cuhk.edu.hk/en/persons/dahua-lin/",
+        "https://neurips.cc/api/miniconf/users/35806?format=json",
+        "https://neurips.cc/virtual/2026/poster/154286",
+        "https://dahua.site/dahua_cv.pdf#page=1"
+      ],
+      "identity_evidence": "大会在本篇与已核实的 PermaVid 中为 Dahua Lin 使用同一公开作者编号 35806。大会个人资料列出的 TTI Chicago 可由作者履历核对，是其曾任职的机构。",
+      "program_source_sha256": "6ec33883d339af81ee22958b718bab66b99a28d6ebb68db7c8c80b85c766addf",
+      "program_author_id": 35806,
+      "venue": "NeurIPS 2026"
     }
   ]
 }

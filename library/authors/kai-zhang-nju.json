@@ -333,6 +333,22 @@
         "https://njusz.nju.edu.cn/4e/74/c53016a675444/page.htm"
       ],
       "identity_evidence": "会议公开撤稿记录的题名与六位作者均与作者项目一致，项目将 Kai Zhang 列为南京大学。论文保留撤稿状态。"
+    },
+    {
+      "title": "Toward Semantically-Consistent Tuning-Free Customization for Rectified Flow Transformers",
+      "url": "https://neurips.cc/virtual/2026/poster/152751",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://neurips.cc/virtual/2026/poster/152751",
+        "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+        "https://njusz.nju.edu.cn/4e/74/c53016a675444/page.htm",
+        "https://neurips.cc/api/miniconf/users/413809?format=json",
+        "https://neurips.cc/virtual/2026/poster/155377"
+      ],
+      "identity_evidence": "大会在本篇与已核实的 Not All Noise Is Harmful 中为 Kai Zhang 使用同一公开作者编号 413809，两条日程均显示南京大学。",
+      "program_source_sha256": "6ec33883d339af81ee22958b718bab66b99a28d6ebb68db7c8c80b85c766addf",
+      "program_author_id": 413809,
+      "venue": "NeurIPS 2026"
     }
   ],
   "excluded_records": [

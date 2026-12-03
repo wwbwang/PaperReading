@@ -2824,6 +2824,22 @@
         "https://research.polyu.edu.hk/en/persons/lei-zhang-2/"
       ],
       "identity_evidence": "按题名及 DOI 核对 IEEE 的出版登记。登记将本篇第四作者 Lei Zhang 单独标为大连理工大学，合作者均使用同校单位。"
+    },
+    {
+      "title": "Revisiting Activation Steering Through an Optimization Lens",
+      "url": "https://neurips.cc/virtual/2026/poster/153961",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://neurips.cc/virtual/2026/poster/153961",
+        "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+        "https://tanmnguyen89.github.io/",
+        "https://neurips.cc/api/miniconf/users/558825?format=json",
+        "https://arxiv.org/html/2510.04309v3"
+      ],
+      "identity_evidence": "官方海报将该篇第五作者 Lei Zhang 标注为新加坡国立大学，公开作者编号 558825。新加坡国立大学合作者的论文目录也列出本篇和 Activation Steering with a Feedback Controller。",
+      "program_source_sha256": "6ec33883d339af81ee22958b718bab66b99a28d6ebb68db7c8c80b85c766addf",
+      "program_author_id": 558825,
+      "key": "neurips/2026/HEjj1BD9e9"
     }
   ]
 }

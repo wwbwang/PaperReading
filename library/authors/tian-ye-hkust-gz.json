@@ -785,6 +785,21 @@
         "https://github.com/papercopilot/paperlists/blob/c1972ecffe42c402c3b840052d65a9d2159df6ae/iclr/iclr2026.json"
       ],
       "identity_evidence": "ICLR 公开投稿题名为 MultiLifeQA，LifeAgentBench 第一版作者稿使用相同顺序的五位署名。作者稿明确标注 Ye Tian 为 UC San Diego，校内档案确认其导师也是本篇共同作者 Tajana Rosing。"
+    },
+    {
+      "title": "MLLM-Edit: Benchmarking Image Forgery Detection and Localization under MLLM-based Editing",
+      "url": "https://neurips.cc/virtual/2026/poster/139518",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://neurips.cc/virtual/2026/poster/139518",
+        "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+        "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page/TIAN-Ye/tianye",
+        "https://neurips.cc/api/miniconf/users/533096?format=json"
+      ],
+      "identity_evidence": "评估与数据集赛道的官方海报将该篇第二作者 Ye Tian 标注为中山大学，公开作者编号 533096。",
+      "program_source_sha256": "6ec33883d339af81ee22958b718bab66b99a28d6ebb68db7c8c80b85c766addf",
+      "program_author_id": 533096,
+      "key": "neurips/2026/KwlZaWL5xN"
     }
   ]
 }

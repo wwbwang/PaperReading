@@ -1104,6 +1104,22 @@
       "publisher_source_sha256": "c09afe7865f5f959191f87ab90173b1eb5a05bbda91903865898300231bf4a53",
       "authorship_index_sha256": "dc26141ba7679484638139ad99f3c7121d1e3557e256e1dd0fec69fe40023f1d",
       "venue": "Pattern Recognition 2025"
+    },
+    {
+      "title": "RoboExo: Structure-Guided Wrist-to-Exocentric Video Generation for Scalable Robot Learning",
+      "url": "https://neurips.cc/virtual/2026/poster/154097",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://neurips.cc/virtual/2026/poster/154097",
+        "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+        "https://homepage.hit.edu.cn/wangmengzuo?lang=zh",
+        "https://neurips.cc/api/miniconf/users/14759?format=json",
+        "https://neurips.cc/virtual/2026/poster/149311"
+      ],
+      "identity_evidence": "大会在 RoboExo 与已核实的 OPERA 中为 Wangmeng Zuo 使用同一公开作者编号 14759，两条日程均显示哈尔滨工业大学。",
+      "program_source_sha256": "6ec33883d339af81ee22958b718bab66b99a28d6ebb68db7c8c80b85c766addf",
+      "program_author_id": 14759,
+      "venue": "NeurIPS 2026"
     }
   ]
 }

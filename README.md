@@ -188,6 +188,8 @@ NeurIPS 2025 已关联三赛道正式论文集的全部 5,823 篇，包括主赛
 
 12 月 3 日 15:27 UTC 版结构化日程按论坛 ID 去重后，主赛道 7,894 篇、Evaluations and Datasets 970 篇、Position 137 篇。Poster 筛选覆盖 9,001 篇，包括结构化日程的 8,997 篇研究论文、官方单篇页核实的 2 篇研究论文及 Creative AI 的 2 项展示。此前待复查的 152806 号海报恢复。此次新增 6 张官方海报、3 份幻灯片和 1 个日程资源入口。OpenReview 公开接口抽查仍返回 HTTP 403，非主赛道尚无公开审稿正文缓存。 [官方结构化日程](https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json) · [恢复的海报页](https://neurips.cc/virtual/2026/poster/152806)
 
+12 月 3 日 16:59 UTC 版结构化日程按论坛 ID 去重后列出 7,891 篇主赛道论文、970 篇评估与数据集论文和 137 篇立场论文。五篇未列于结构化日程的主赛道海报均可从官方单篇页核实场次与展位。计入这五篇及两项 Creative AI 展示后，Poster 筛选有 9,001 篇。本次补入 3 张官方海报和 1 份官方幻灯片。[官方结构化日程](https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json) · [官方单篇海报页示例](https://neurips.cc/virtual/2026/poster/152458)
+
 NeurIPS 与 ICML 的 2025／2026 届共 **26,376 个 Oral、Spotlight 或 Poster 标签**可打开对应官方记录。同篇有口头和海报时，两个标签分别链接各自场次。NeurIPS 2025 在圣迭戈和墨西哥城均有口头场次的论文，标签优先打开主会场。6 篇立场论文的 Oral 标签连接大会列明其论文的两场专题讨论。ICML 的 Spotlight 指向官网标注该级别的海报页。可运行 `python scripts/sync_ml_presentation_links.py` 复核本地日程。 [NeurIPS 2025 日程](https://neurips.cc/virtual/2025/calendar) · [立场讨论一](https://neurips.cc/virtual/2025/panel/128225) · [立场讨论二](https://neurips.cc/virtual/2025/panel/128226) · [ICML 2025 日程](https://icml.cc/static/virtual/data/icml-2025-orals-posters.json) · [ICML 2026 日程](https://icml.cc/static/virtual/data/icml-2026-orals-posters.json)
 
 NeurIPS 2025 Creative AI 正式论文集的 64 篇论文已按题名、完整署名及摘要关联四场官方海报日程。逐篇海报页列出的 OpenReview 论坛中，补入 39 个入口，另按官方海报修正 1 个此前从镜像关联的入口。同一篇有两个官方记录时采用此前已核实的论坛。公开 notes 接口抽查返回 HTTP 403，按论坛 ID 核对 Twice-Told Critiques 的 NeurIPS 固定归档亦无匹配。 [Creative AI 第一场官方日程](https://neurips.cc/virtual/2025/loc/san-diego/session/129139) · [逐篇核对依据](library/paper-links/neurips-2025.json) · [Twice-Told 固定归档](https://huggingface.co/datasets/IlyaGusev/twicetold/blob/ea182f9e6518266b665ee16f9a9da2ba1d8ab41d/final/reviews/NeurIPS.parquet)
@@ -835,6 +837,8 @@ NeurIPS 2025 正式论文首页确认张宇伦、刘笑宏和左旺孟的 8 条�
 按会议正式论文的署名单位和 ICLR 公开投稿账户复核，排除张磊 9 条、张凯 1 条、宋飏 2 条同名候选。27 位关注作者合计 1,149 条已核实、44 条待核实。[ICLR 正式论文](https://proceedings.iclr.cc/paper_files/paper/2025/file/7b5ae891000049b91b3b62de596b1560-Paper-Conference.pdf#page=1) · [MegaFlow 作者稿](https://arxiv.org/html/2601.07526v1) · [RipSeg 团队和署名单位](https://arxiv.org/html/2508.13401v2#S3.T2)
 
 按期刊正式 DOI 和署名，以及作者单位与 ORCID 核实左旺孟的两篇 Pattern Recognition 论文和 Radu Timofte 的一篇论文。另按公开投稿账户、论文署名单位及期刊登记的姓和名，排除 13 条同名候选。27 位关注作者合计 1,152 条已核实、28 条待核实。[左旺孟论文的机构记录](https://scholars.hkbu.edu.hk/en/publications/spatially-adaptive-pyramid-feature-fusion-for-scale-aware-crowd-c/) · [Radu Timofte 的出版记录](https://doi.org/10.1016/j.patcog.2026.115363) · [UC San Diego 作者稿](https://arxiv.org/html/2601.13880v1)
+
+按 NeurIPS 2026 官方日程的论坛编号、完整署名和公开作者编号，核实左旺孟的 RoboExo、南大张凯的 Rectified Flow Transformers 论文和林达华的 Self-Calibrated GUI Reward Model。再按 NeurIPS 和 WACV 官方作者资料及单位排除 5 条同名候选。27 位关注作者合计 1,155 条已核实、20 条待核实。[RoboExo 官方海报](https://neurips.cc/virtual/2026/poster/154097) · [张凯的官方海报](https://neurips.cc/virtual/2026/poster/152751) · [林达华的官方海报](https://neurips.cc/virtual/2026/poster/153048) · [WACV 官方日程](https://wacv.thecvf.com/virtual/2027/poster/2105)
 
 ```bash
 # 论文库重建会同步更新作者索引；仅刷新首页及本地作者关联：

@@ -859,6 +859,36 @@
       ],
       "identity_evidence": "Crossref 正式出版登记区分姓与名。该篇第三作者的姓为 Yang、名为 Song。关注作者的姓为 Song，两位作者的英文名顺序相反。",
       "publisher_source_sha256": "0078208d406c15172d00d16366b9aa10673ce80883c3f6ec03645b907cc62465"
+    },
+    {
+      "title": "HPE: Hallucinated Positive Entanglement for Backdoor Attacks in Federated Self-Supervised Learning",
+      "url": "https://neurips.cc/virtual/2026/poster/154699",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://neurips.cc/virtual/2026/poster/154699",
+        "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+        "https://yang-song.net/",
+        "https://neurips.cc/api/miniconf/users/560094?format=json"
+      ],
+      "identity_evidence": "NeurIPS 官方海报将该篇第二作者 Yang Song 标为扬州大学，公开作者编号 560094。",
+      "program_source_sha256": "6ec33883d339af81ee22958b718bab66b99a28d6ebb68db7c8c80b85c766addf",
+      "program_author_id": 560094,
+      "key": "neurips/2026/Bg2k6Fsw2a"
+    },
+    {
+      "title": "Capacity Meters That Change Sign: Diagnosing Zero-Cost NAS Proxy Transport Across Search Spaces",
+      "url": "https://wacv.thecvf.com/virtual/2027/poster/2105",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://wacv.thecvf.com/virtual/2027/poster/2105",
+        "https://wacv.thecvf.com/static/virtual/data/wacv-2027-orals-posters.json",
+        "https://zhenggao-30.github.io/publications/capacity-meters-that-change-sign.html",
+        "https://wacv.thecvf.com/api/miniconf/users/11343?format=json"
+      ],
+      "identity_evidence": "WACV 官方日程将本篇第五作者 Yang Song 标为新南威尔士大学，公开作者编号 11343。合作者的论文目录列出相同题名和完整署名。",
+      "program_source_sha256": "edb5dab4c85d2c4d60ec81e1eaa24d2fd6eaa6b406c47e5c54236fa9d91fba74",
+      "program_author_id": 11343,
+      "key": "wacv/2027/ba33d67fa2ff43ab2b109c6b"
     }
   ]
 }

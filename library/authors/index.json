@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T16:54:54.292722+00:00",
+  "updated_at": "2026-12-03T17:02:36.506629+00:00",
   "years": [
     2025,
     2026,
@@ -10486,7 +10486,7 @@
       },
       "evidence_retrieved_at": "2026-12-03T14:55:32.899343+00:00",
       "verifiedCount": 29,
-      "candidateCount": 3,
+      "candidateCount": 2,
       "papers": [
         {
           "key": "pr/2027/053452a77c0c82096cff77b0",
@@ -10792,31 +10792,6 @@
           "rating_mean": 4.0,
           "rating_count": 3,
           "first_seen": "2026-11-24T11:41:30.588312+00:00"
-        },
-        {
-          "key": "neurips/2026/KwlZaWL5xN",
-          "id": "KwlZaWL5xN",
-          "title": "MLLM-Edit: Benchmarking Image Forgery Detection and Localization under MLLM-based Editing",
-          "venue": "neurips",
-          "venueLabel": "NeurIPS",
-          "year": 2026,
-          "status": "Poster",
-          "authors": [
-            "Zeqin Yu",
-            "Ye Tian",
-            "Jian Zhang",
-            "Jiangqun Ni",
-            "Lanyun Zhu",
-            "Alex Chi Chung Kot",
-            "Xudong Jiang"
-          ],
-          "identity": "candidate",
-          "evidence_url": "",
-          "paper_url": "https://openreview.net/forum?id=KwlZaWL5xN",
-          "pdf_url": "https://openreview.net/pdf?id=KwlZaWL5xN",
-          "rating_mean": null,
-          "rating_count": 0,
-          "first_seen": "2026-11-26T06:41:22.340131+00:00"
         },
         {
           "key": "tcsvt/2026/6f80b2204e2d7f91e8288f9d",
@@ -11875,7 +11850,7 @@
       },
       "evidence_retrieved_at": "2026-12-03T16:18:04.720666+00:00",
       "verifiedCount": 52,
-      "candidateCount": 3,
+      "candidateCount": 2,
       "papers": [
         {
           "key": "aaai/2026/599ab8c7efe2a3f1d9a4ec0f",
@@ -12415,30 +12390,6 @@
           "paper_url": "https://neurips.cc/virtual/2026/poster/154937",
           "pdf_url": "https://openreview.net/pdf?id=9p9YEuoqnX",
           "rating_mean": 4.0,
-          "rating_count": 3,
-          "first_seen": "2026-11-24T11:41:30.588312+00:00"
-        },
-        {
-          "key": "neurips/2026/v5PEa9m3Q5",
-          "id": "v5PEa9m3Q5",
-          "title": "SAFE-FEC: Semantically Constrained Adversarial Frontier Evolution for Factual Error Correction",
-          "venue": "neurips",
-          "venueLabel": "NeurIPS",
-          "year": 2026,
-          "status": "Poster",
-          "authors": [
-            "Lei Zhu",
-            "Xiaobao Wang",
-            "Jianbiao Yang",
-            "Chenyang Wang",
-            "Longbiao Wang",
-            "Jianwu Dang"
-          ],
-          "identity": "candidate",
-          "evidence_url": "",
-          "paper_url": "https://neurips.cc/virtual/2026/poster/148784",
-          "pdf_url": "https://openreview.net/pdf?id=v5PEa9m3Q5",
-          "rating_mean": 4.333333333333333,
           "rating_count": 3,
           "first_seen": "2026-11-24T11:41:30.588312+00:00"
         },
@@ -14417,32 +14368,8 @@
       "publication_sources": {},
       "evidence_retrieved_at": "2026-12-03T16:27:11.317957+00:00",
       "verifiedCount": 6,
-      "candidateCount": 4,
+      "candidateCount": 2,
       "papers": [
-        {
-          "key": "wacv/2027/ba33d67fa2ff43ab2b109c6b",
-          "id": "ba33d67fa2ff43ab2b109c6b",
-          "title": "Capacity Meters That Change Sign: Diagnosing Zero-Cost NAS Proxy Transport Across Search Spaces",
-          "venue": "wacv",
-          "venueLabel": "WACV",
-          "year": 2027,
-          "status": "Poster",
-          "authors": [
-            "Zhenyu Liu",
-            "Zheng Gao",
-            "Xiaoyu Li",
-            "Zhiyuan Jiang",
-            "Yang Song",
-            "Jiaojiao Jiang"
-          ],
-          "identity": "candidate",
-          "evidence_url": "",
-          "paper_url": "https://wacv.thecvf.com/virtual/2027/poster/2105",
-          "pdf_url": "",
-          "rating_mean": null,
-          "rating_count": 0,
-          "first_seen": "2026-11-28T06:37:31.282827+00:00"
-        },
         {
           "key": "cvpr/2026/17f081ad0a154a3c033a964f",
           "id": "17f081ad0a154a3c033a964f",
@@ -14467,33 +14394,6 @@
           "pdf_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Zhang_SpeeDiff_Scalable_Pixel-Anchored_End-to-End_Latent_Diffusion_Model_CVPR_2026_paper.pdf",
           "rating_mean": null,
           "rating_count": 0,
-          "first_seen": "2026-11-28T06:37:31.282827+00:00"
-        },
-        {
-          "key": "neurips/2026/Bg2k6Fsw2a",
-          "id": "Bg2k6Fsw2a",
-          "title": "HPE: Hallucinated Positive Entanglement for Backdoor Attacks in Federated Self-Supervised Learning",
-          "venue": "neurips",
-          "venueLabel": "NeurIPS",
-          "year": 2026,
-          "status": "Poster",
-          "authors": [
-            "Jiayao Wang",
-            "Yang Song",
-            "Zhendong Zhao",
-            "Jiale Zhang",
-            "Xiaoying Lei",
-            "Qilin Wu",
-            "Wenliang Yuan",
-            "Junwu Zhu",
-            "Dongfang Zhao"
-          ],
-          "identity": "candidate",
-          "evidence_url": "",
-          "paper_url": "https://neurips.cc/virtual/2026/poster/154699",
-          "pdf_url": "https://openreview.net/pdf?id=Bg2k6Fsw2a",
-          "rating_mean": 3.3333333333333335,
-          "rating_count": 3,
           "first_seen": "2026-11-28T06:37:31.282827+00:00"
         },
         {
@@ -15200,7 +15100,7 @@
       "publication_sources": {},
       "evidence_retrieved_at": "2026-12-03T16:27:11.317957+00:00",
       "verifiedCount": 82,
-      "candidateCount": 11,
+      "candidateCount": 10,
       "papers": [
         {
           "key": "aaai/2026/6fbb8e6b0344823abd786fec",
@@ -16393,32 +16293,6 @@
           "pdf_url": "https://openreview.net/pdf?id=Je4yvolgRa",
           "rating_mean": 4.333333333333333,
           "rating_count": 3,
-          "first_seen": "2026-11-29T05:53:24.825916+00:00"
-        },
-        {
-          "key": "neurips/2026/HEjj1BD9e9",
-          "id": "HEjj1BD9e9",
-          "title": "Revisiting Activation Steering Through an Optimization Lens",
-          "venue": "neurips",
-          "venueLabel": "NeurIPS",
-          "year": 2026,
-          "status": "Poster",
-          "authors": [
-            "Ryan Lee",
-            "Dung V Nguyen",
-            "Minh Hieu Vu",
-            "Noelle Y.L. Wong",
-            "Lei Zhang",
-            "Dipti Srinivasan",
-            "Duy Linh Tran",
-            "Tan Nguyen"
-          ],
-          "identity": "candidate",
-          "evidence_url": "",
-          "paper_url": "https://openreview.net/forum?id=HEjj1BD9e9",
-          "pdf_url": "https://openreview.net/pdf?id=HEjj1BD9e9",
-          "rating_mean": 3.5,
-          "rating_count": 4,
           "first_seen": "2026-11-29T05:53:24.825916+00:00"
         },
         {
@@ -18157,8 +18031,8 @@
       "identity_verified_at": "2026-11-29",
       "publication_sources": {},
       "evidence_retrieved_at": "2026-12-03T16:27:11.317957+00:00",
-      "verifiedCount": 30,
-      "candidateCount": 5,
+      "verifiedCount": 31,
+      "candidateCount": 4,
       "papers": [
         {
           "key": "acmmm/2026/577fa3a4765d3555529ace4d",
@@ -18602,8 +18476,8 @@
             "Zhenyong Fu",
             "Jian Yang"
           ],
-          "identity": "candidate",
-          "evidence_url": "",
+          "identity": "verified",
+          "evidence_url": "https://neurips.cc/virtual/2026/poster/152751",
           "paper_url": "https://neurips.cc/virtual/2026/poster/152751",
           "pdf_url": "https://openreview.net/pdf?id=Qbw59DT7mb",
           "rating_mean": 5.0,
@@ -29465,8 +29339,8 @@
       "identity_verified_at": "2026-11-29",
       "publication_sources": {},
       "evidence_retrieved_at": "2026-12-03T16:03:59.051787+00:00",
-      "verifiedCount": 114,
-      "candidateCount": 1,
+      "verifiedCount": 115,
+      "candidateCount": 0,
       "papers": [
         {
           "key": "pr/2027/f7b2e6754b5432c72aecbda3",
@@ -30504,8 +30378,8 @@
             "Dongzhan Zhou",
             "Wangmeng Zuo"
           ],
-          "identity": "candidate",
-          "evidence_url": "",
+          "identity": "verified",
+          "evidence_url": "https://neurips.cc/virtual/2026/poster/154097",
           "paper_url": "https://neurips.cc/virtual/2026/poster/154097",
           "pdf_url": "https://openreview.net/pdf?id=GHEHItQouU",
           "rating_mean": 4.0,
@@ -41562,8 +41436,8 @@
       "identity_verified_at": "2026-11-29",
       "publication_sources": {},
       "evidence_retrieved_at": "2026-12-03T16:03:59.045557+00:00",
-      "verifiedCount": 121,
-      "candidateCount": 1,
+      "verifiedCount": 122,
+      "candidateCount": 0,
       "papers": [
         {
           "key": "pr/2027/646e8307fecc019b19ebf248",
@@ -43195,8 +43069,8 @@
             "Dahua Lin",
             "Jiaqi Wang"
           ],
-          "identity": "candidate",
-          "evidence_url": "",
+          "identity": "verified",
+          "evidence_url": "https://neurips.cc/virtual/2026/poster/153048",
           "paper_url": "https://neurips.cc/virtual/2026/poster/153048",
           "pdf_url": "https://openreview.net/pdf?id=OPejG5R0IO",
           "rating_mean": 4.0,
