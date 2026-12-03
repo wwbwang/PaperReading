@@ -37981,5 +37981,19 @@
       "evidence_url": "https://grafft.github.io/news/",
       "sha256": "45890cf5a20e7ad4fb7008bea18a0cc9b460b4baf24931d136413a3083d3b329"
     }
+  },
+  "0364547ded350c71c9bc1708": {
+    "schedule_url": "https://openaccess.thecvf.com/content/CVPR2026F/html/Liu_OminPSD_Layered_PSD_Generation_with_Diffusion_Transformer_CVPRF_2026_paper.html",
+    "publisher_url": "https://openaccess.thecvf.com/content/CVPR2026F/html/Liu_OminPSD_Layered_PSD_Generation_with_Diffusion_Transformer_CVPRF_2026_paper.html",
+    "pdf_url": "https://openaccess.thecvf.com/content/CVPR2026F/papers/Liu_OminPSD_Layered_PSD_Generation_with_Diffusion_Transformer_CVPRF_2026_paper.pdf",
+    "doi": "10.1109/cvprf71909.2026.00405",
+    "published_title": "OmniPSD: Layered PSD Generation with Diffusion Transformer",
+    "arxiv_url": "https://arxiv.org/abs/2512.09247v1",
+    "arxiv_title": "OmniPSD: Layered PSD Generation with Diffusion Transformer",
+    "arxiv_author_roster_hash": "b1f4af2ed281ff7f5218cb727476dcaf77d34dd11c83547b45d79ed0dfafe4f0",
+    "verification_urls": [
+      "https://doi.org/10.1109/cvprf71909.2026.00405",
+      "https://arxiv.org/abs/2512.09247v1"
+    ]
   }
 }

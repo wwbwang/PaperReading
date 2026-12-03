@@ -344,7 +344,11 @@
       "with_text": 0,
       "checked_empty": 0,
       "without_verified_result": 5011,
-      "review_notes": 0
+      "review_notes": 0,
+      "publisher_metadata": {
+        "examined_local_dois": 0,
+        "article_review_links": {}
+      }
     },
     {
       "venue": "cvpr",

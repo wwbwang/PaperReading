@@ -118,8 +118,8 @@ def main():
     parser.add_argument("--limit", type=int, help="Maximum new IEEE requests per edition; saved responses are always checked")
     parser.add_argument("--cache", type=Path, default=ROOT / ".runtime/abstract-sources")
     args = parser.parse_args()
-    if args.limit is not None and args.limit < 1:
-        parser.error("--limit must be positive")
+    if args.limit is not None and args.limit < 0:
+        parser.error("--limit cannot be negative")
     args.cache.mkdir(parents=True, exist_ok=True)
     lock_path = ROOT / ".runtime/arxiv-keywords.lock"
     lock_path.parent.mkdir(parents=True, exist_ok=True)
