@@ -325,6 +325,8 @@ python scripts/backup_papers.py restore .runtime/review-backups/paper-snapshots.
 
 2026-12-03 重新生成并独立恢复两份本地备份。论文包核对了 217 个文件及 156,065 条论文记录，包含 ICML 两届修订后的题名、署名和 PDF 入口，以及 TIP、TPAMI 2026 新补入的 PubMed 摘要。审稿包通过 213 个文件校验，其中 7 个 SQLite 数据库共 98,714 条缓存记录。
 
+同日更新论文备份到 156,067 条记录，并在独立目录恢复核对 217 个文件。ICLR 2025 的正式 PDF 与原审稿论坛关联保存在恢复后的规范化论文中，ICLR 2026 的对应记录随仓库版本保存。
+
 ## 抓取、更新与运行
 
 抓取和服务脚本使用 Python 3.10+ 标准库；网站构建使用已安装的 Data 仪表盘组件及 Node.js 24。首次构建单篇阅读器时会按 `tools/reader/package-lock.json` 安装依赖，也可先运行 `npm ci --prefix tools/reader`。以下命令在项目根目录执行。抓取器默认年份为 **2027**；网站构建默认同时生成 **2026 和 2027**。
@@ -387,6 +389,8 @@ ICLR 2025／2026、ICML 2025／2026、NeurIPS 2025 和 IJCAI 2025／2026 的 39 
 ICLR 2026 按论坛 ID 核对官方结构化日程，确认 223 篇有时段的口头报告和 5,311 篇有时段与展板的已录取海报。详情标签直接链接对应场次。另有 7 篇海报可打开站内历史日程存档，查看当时公布的展板和时段。沿用 224 篇 Oral 的录取分类，其中 1 篇可打开作者团队的报告条目，具体场次待核实。运行 `python scripts/sync_iclr_2026_posters.py --refresh` 可刷新官方来源，后续重新构建 ICLR 2026 页面。 [官方结构化日程](https://iclr.cc/static/virtual/data/iclr-2026-orals-posters.json)
 
 ICLR 2025 的 3,703 篇正式论文均关联官方海报页面，其中 3,678 篇的日程有时段和展板号。213 篇 Oral 的标签直达报告场次，380 篇 Spotlight 的标签可打开官网对应论文。两条撤稿记录保留原状态。可运行 `python scripts/sync_iclr_2025_posters.py --refresh` 刷新并核对来源。 [官方结构化日程](https://iclr.cc/static/virtual/data/iclr-2025-orals-posters.json)
+
+12 月 3 日按正式论文集补入 ICLR 2025 和 2026 的 3,607 与 5,230 条 PDF 关联。优先核对题名和完整作者名单。若有中间名或拼法变化，只关联在该届两份目录中题名均唯一且多数署名一致的论文。每条保存目录 SHA-256、匹配规则和正式论文页。论文详情的 PDF 直达正式论文集，历史评分和审稿意见仍按 OpenReview 论坛 ID 读取。可运行 `python -m scripts.sync_iclr_proceedings_links --refresh` 复查，随后同步 ICLR 2025 本地快照并构建对应年份。 [ICLR 2025 正式论文集](https://proceedings.iclr.cc/paper_files/paper/2025) · [ICLR 2026 正式论文集](https://proceedings.iclr.cc/paper_files/paper/2026)
 
 ICLR 2025／2026 和 ICML 2025／2026 分别为 2,702／3,530 和 2,105／3,353 篇论文关联了公开的官方幻灯片或海报。论文详情和单篇阅读页各显示一个资料入口，有幻灯片时优先显示。按正式论坛 ID 和题名或已核实的题名变体关联。口头报告使用临时编号时，按同赛道关联的海报确认正式论坛 ID。ICML 受邀期刊展示按官方日程或出版链接与题名核对。逐篇证据保存在 `library/paper-links/`。运行 `python scripts/sync_ml_resources.py --refresh` 后重新构建相应届次即可更新。 [ICLR 2025 官方资料](https://iclr.cc/Downloads/2025) · [ICLR 2026 官方资料](https://iclr.cc/Downloads/2026) · [ICML 2025 官方资料](https://icml.cc/Downloads/2025) · [ICML 2026 官方资料](https://icml.cc/Downloads/2026)
 
