@@ -10070,7 +10070,7 @@
       "Highlight",
       "Award Candidate"
     ],
-    "note": "主会六场日程可逐篇核对 4,068 篇海报。主会手册逐篇日程的 576 个 Highlight 标记均已对应到站内论文，其中 575 篇也见于官网 Highlight 名单。手册概览另记 4,072 篇海报邀请和 578 篇 Highlight，数字差异尚无逐篇说明。74 篇奖项候选均已逐篇核对。Findings 单独举办，Oral 和 Highlight 可同时具有 Poster 标签。计算报告奖项已逐篇核实 8 条 Gold Star、1 条 Efficient CVPR Badge 和 23 条 Transparency Champion，含主会和 Findings。开幕投影片公布的各奖总数分别为 18、26 和 172。点击论文奖项标签可查看相应来源。",
+    "note": "主会六场日程可逐篇核对 4,068 篇海报。主会手册逐篇日程的 576 个 Highlight 标记均已对应到站内论文，其中 575 篇也见于官网 Highlight 名单。手册概览另记 4,072 篇海报邀请和 578 篇 Highlight，数字差异尚无逐篇说明。74 篇奖项候选均已逐篇核对。Findings 单独举办，Oral 和 Highlight 可同时具有 Poster 标签。计算报告奖项已逐篇核实 9 条 Gold Star、2 条 Efficient CVPR Badge 和 31 条 Transparency Champion，含主会和 Findings。开幕投影片公布的各奖总数分别为 18、26 和 172。点击论文奖项标签可查看相应来源。",
     "source": "https://media.eventhosts.cc/Conferences/CVPR2026/CVPR_main_conf_2026_15.pdf#page=3",
     "sources": [
       "https://cvpr.thecvf.com/Conferences/2026/Schedule?type=Poster",
@@ -14158,37 +14158,47 @@
         "0d4d5b7a76e8d0d98721cec4": "https://github.com/fastgs/FastGS",
         "250a758b70444196daf0cefb": "https://langai.tohoku.ac.jp/news/cvpr2026%E3%80%8Ccvpr-compute-gold-star%E3%80%8D%E5%8F%97%E8%B3%9E/",
         "2feb5b1ca6de39a3c6005e25": "https://sketchx.ai/",
+        "7cf2186a6faa7f23b9b48ffe": "https://maple1999.github.io/zh/",
         "8af1229df5ff7b9bcebbca56": "https://www.linkedin.com/posts/theaiml_well-done-to-all-aiml-members-who-travelled-activity-7470661110019493889-7Qp6",
         "ba6cfcf9f497071a7ae96055": "https://ee.kaist.ac.kr/research-achieve/%EA%B9%80%EC%B0%BD%EC%9D%B5-%EA%B5%90%EC%88%98%ED%8C%80-ai-%EC%8B%9C%EA%B0%81-%EC%84%B1%EB%8A%A5-%ED%98%81%EC%8B%A0-%EA%B8%B0%EC%88%A0-upsample-anything%EC%9C%BC%EB%A1%9C-cvpr-2026%EC%97%90/",
         "c3498bbd0f29440363ee582a": "https://mrochan.github.io/"
       },
       "CVPR Compute Transparency Champion": {
         "1065ed413343547fe9d5bb1f": "https://www.linkedin.com/posts/zeeshan-hayder-993b02b7_cvpr2026-efficientcvpr-computetransparencychampion-activity-7469594968249155585-gRAB",
+        "1c80ced1caa973fcc79e563c": "https://mypage.cuhk.edu.cn/academics/simonpun/",
+        "2aa06f61904af57aef8044e2": "https://qingtaopan.github.io/",
         "2cbd986d255d4c0c38ea9496": "https://kevinliu-osu.github.io/awards/index.html",
         "38c99816ac4ea36fe7fd8059": "https://web.suda.edu.cn/future/2022/0926/c43329a24794/page12.psp",
         "40c4ea75413fd978f33a3c3e": "https://jinsuby.github.io/#publications",
         "412e205be38d0a10c2412c50": "https://github.com/HyunJunSik/StreamLined/#our-paper-has-been-honored-with-the-cvpr-compute-transparency-champion-award",
         "455ae7a147464c6a789cfd25": "https://eng.unimelb.edu.au/ingenium/feit-researchers-recognised-for-their-work-in-computer-vision-and-anomaly-detection",
         "5561071f422a66af0f3a147c": "https://2na-97.github.io/publications.html",
+        "58496fc98821cee6963f8676": "https://imcc.ustc.edu.cn/main.htm",
         "592309253983612a00adddd2": "https://jianwang-cmu.github.io/",
         "61edd18b58dfaa924f894d2b": "https://liangqiong.github.io/",
         "66de82c16942a06c34910917": "https://decade.ac.uk/2026/06/11/decade-research-recognised-at-cvpr-2026-with-compute-transparency-award/",
+        "68c8143ce05ea22bdce2d182": "https://web.xidian.edu.cn/zhangliang/index.html",
+        "6e24dd361a9ed11d1f43da20": "https://www.linkedin.com/posts/abdullah1121_cvpr2026-cvpr2026-computervision-activity-7470323352214306816-bXic",
         "7a2d41376a086724209a26fb": "https://www.linkedin.com/posts/oskar-kristoffersen_what-an-amazing-time-i-had-presenting-%F0%9D%90%8C%F0%9D%90%8C%F0%9D%90%8B%F0%9D%90%9A%F0%9D%90%A7%F0%9D%90%9D%F0%9D%90%A6%F0%9D%90%9A%F0%9D%90%AB%F0%9D%90%A4%F0%9D%90%AC-activity-7469515176581513217-0VZ7",
         "81e944ad7c13cbac1d2f6ab4": "https://github.com/cseeyangchen/Flora#-news",
         "8ff9459def5fe3731c0d6878": "https://hli1221.github.io/conference-publication/",
+        "913b20bbfa3788b13b5cf9e0": "https://fnii.cuhk.edu.cn/article/171",
         "91f6ce502946224c3b32b184": "https://www.math.ucla.edu/aivc/",
         "99a300b5a210bf2574322384": "https://qhlin.me/",
         "9ca11f54c555958093003d65": "https://yejinc.github.io/",
+        "b7c612d064455d3406757136": "https://toyamaailab.github.io/",
         "ba6cfcf9f497071a7ae96055": "https://ee.kaist.ac.kr/research-achieve/%EA%B9%80%EC%B0%BD%EC%9D%B5-%EA%B5%90%EC%88%98%ED%8C%80-ai-%EC%8B%9C%EA%B0%81-%EC%84%B1%EB%8A%A5-%ED%98%81%EC%8B%A0-%EA%B8%B0%EC%88%A0-upsample-anything%EC%9C%BC%EB%A1%9C-cvpr-2026%EC%97%90/",
         "c9f79191fda8a4b579fa4b19": "https://www.ce.cit.tum.de/en/lmt/news/article/cvpr26-compute-transparency-champion-award/",
         "e7150ddc236f611d235be139": "https://icl.snu.ac.kr/news",
         "e96aec42007e700df1fffc84": "https://weikaih04.github.io/",
         "e9e15cdf543f4d8addc79252": "https://www.cs.utexas.edu/~grauman/research/pubs.html",
         "f124a5257a83dc561c712654": "https://jianwang-cmu.github.io/",
+        "f9a2725e5c533f3aafa02a39": "https://web.xidian.edu.cn/zhangliang/index.html",
         "ff2e583bc54bfde881f5c812": "https://www.linkedin.com/posts/antoinecarreaud_insit-cvpr2026-computervision-activity-7470547913362948096-j_14"
       },
       "Efficient CVPR Badge": {
-        "1065ed413343547fe9d5bb1f": "https://www.linkedin.com/posts/zeeshan-hayder-993b02b7_cvpr2026-efficientcvpr-computetransparencychampion-activity-7469594968249155585-gRAB"
+        "1065ed413343547fe9d5bb1f": "https://www.linkedin.com/posts/zeeshan-hayder-993b02b7_cvpr2026-efficientcvpr-computetransparencychampion-activity-7469594968249155585-gRAB",
+        "610904b9fcfa4bba0e2fa4ad": "https://antoninofurnari.github.io/news/"
       },
       "Poster": {
         "000071da94bbe693dab57367": "https://cvpr.thecvf.com/Conferences/2026/Schedule?type=Poster#maincard_39853",
