@@ -1,5 +1,5 @@
 {
-  "retrieved_at": "2026-12-03T08:30:52.687087+00:00",
+  "retrieved_at": "2026-12-03T09:43:32.116122+00:00",
   "sources": [
     {
       "url": "https://vision.insait.ai/publications/",
@@ -415,6 +415,30 @@
         "https://insait.ai/dr-jinjin-gu/"
       ],
       "identity_evidence": "作者项目中的 Jinjin Gu 署名指向本人主页。作者稿与 ICLR 公开投稿的题名一致。全部作者一致。"
+    },
+    {
+      "title": "BiDRN: Binarized 3D Whole-body Human Mesh Recovery",
+      "venue": "ICLR 2025",
+      "url": "https://github.com/ZHITENGLI/BiDRN",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=bxqfyKl4lQ",
+        "https://github.com/ZHITENGLI/BiDRN",
+        "https://insait.ai/dr-jinjin-gu/"
+      ],
+      "identity_evidence": "第一作者维护的项目列出与 OpenReview 公开署名一致的完整作者名单，并分别链接到顾津锦和张宇伦的个人主页。"
+    },
+    {
+      "title": "Integrating State Space Model and Transformer for Global-Local Processing in Super-Resolution Networks",
+      "venue": "ICLR 2025",
+      "url": "https://zheng-chen.cn/assets/pdf/Resume.pdf#page=4",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=1YZw3RK2kg",
+        "https://zheng-chen.cn/assets/pdf/Resume.pdf#page=4",
+        "https://insait.ai/dr-jinjin-gu/"
+      ],
+      "identity_evidence": "合作者郑晨的公开履历列出与 OpenReview 完全一致的题名和四位作者，并注明顾津锦为通讯作者。"
     }
   ]
 }

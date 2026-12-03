@@ -1,5 +1,5 @@
 {
-  "retrieved_at": "2026-12-03T08:10:41.556604+00:00",
+  "retrieved_at": "2026-12-03T09:43:32.116122+00:00",
   "sources": [
     {
       "url": "https://xpixel.group/publication.html",
@@ -539,6 +539,18 @@
       ],
       "identity_evidence": "出版方逐篇页面的正式题名和作者单位均匹配，署名 Chao Dong 对应 Shenzhen Institutes of Advanced Technology。",
       "publisher_source_sha256": "346e2d704a42544b31dbb1af43f93995f5eeda1e718ed5193cb4c386a23b493d"
+    },
+    {
+      "title": "The Fourth Challenge on Image Super-Resolution (x4) at NTIRE 2026: Benchmark Results and Method Overview",
+      "venue": "NTIRE 2026",
+      "url": "https://openaccess.thecvf.com/content/CVPR2026W/NTIRE/supplemental/Chen_The_Fourth_Challenge_CVPRW_2026_supplemental.pdf#page=18",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openaccess.thecvf.com/content/CVPR2026W/NTIRE/html/Chen_The_Fourth_Challenge_on_Image_Super-Resolution_x4_at_NTIRE_2026_CVPRW_2026_paper.html",
+        "https://openaccess.thecvf.com/content/CVPR2026W/NTIRE/supplemental/Chen_The_Fourth_Challenge_CVPRW_2026_supplemental.pdf#page=18",
+        "https://people.ucas.ac.cn/~chaodong"
+      ],
+      "identity_evidence": "CVF 论文集列出董超的正式署名；同篇补充材料第 18 页列出 RandomSeed42 队伍成员 Chao Dong，单位为中国科学院深圳先进技术研究院。"
     }
   ],
   "excluded_records": [

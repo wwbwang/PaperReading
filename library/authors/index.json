@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T09:33:49.619560+00:00",
+  "updated_at": "2026-12-03T09:56:23.044051+00:00",
   "years": [
     2025,
     2026,
@@ -33,9 +33,9 @@
         "https://zhiyuanyou.github.io/": "zhiyuan",
         "https://www.jasongt.com/publications": "jinjin"
       },
-      "evidence_retrieved_at": "2026-12-03T08:10:41.556604+00:00",
-      "verifiedCount": 25,
-      "candidateCount": 1,
+      "evidence_retrieved_at": "2026-12-03T09:43:32.116122+00:00",
+      "verifiedCount": 26,
+      "candidateCount": 0,
       "papers": [
         {
           "key": "cvpr/2026/cba2a646886581507f45a517",
@@ -523,8 +523,8 @@
             "Lanyun Zhu",
             "Heyan Zhangyi"
           ],
-          "identity": "candidate",
-          "evidence_url": "",
+          "identity": "verified",
+          "evidence_url": "https://openaccess.thecvf.com/content/CVPR2026W/NTIRE/supplemental/Chen_The_Fourth_Challenge_CVPRW_2026_supplemental.pdf#page=18",
           "paper_url": "https://openaccess.thecvf.com/content/CVPR2026W/NTIRE/html/Chen_The_Fourth_Challenge_on_Image_Super-Resolution_x4_at_NTIRE_2026_CVPRW_2026_paper.html",
           "pdf_url": "https://openaccess.thecvf.com/content/CVPR2026W/NTIRE/papers/Chen_The_Fourth_Challenge_on_Image_Super-Resolution_x4_at_NTIRE_2026_CVPRW_2026_paper.pdf",
           "rating_mean": null,
@@ -2389,9 +2389,9 @@
         "https://www.jasongt.com/publications": "jinjin",
         "https://xpixel.group/publication.html": "xpixel"
       },
-      "evidence_retrieved_at": "2026-12-03T08:30:52.687087+00:00",
-      "verifiedCount": 31,
-      "candidateCount": 2,
+      "evidence_retrieved_at": "2026-12-03T09:43:32.116122+00:00",
+      "verifiedCount": 33,
+      "candidateCount": 0,
       "papers": [
         {
           "key": "acmmm/2026/ba78b7f957774bee77a5d63f",
@@ -3005,8 +3005,8 @@
             "Linghe Kong",
             "Xiaokang Yang"
           ],
-          "identity": "candidate",
-          "evidence_url": "",
+          "identity": "verified",
+          "evidence_url": "https://github.com/ZHITENGLI/BiDRN",
           "paper_url": "https://openreview.net/forum?id=bxqfyKl4lQ",
           "pdf_url": "https://openreview.net/pdf?id=bxqfyKl4lQ",
           "rating_mean": 5.25,
@@ -3077,8 +3077,8 @@
             "Yulun Zhang",
             "Jinjin Gu"
           ],
-          "identity": "candidate",
-          "evidence_url": "",
+          "identity": "verified",
+          "evidence_url": "https://zheng-chen.cn/assets/pdf/Resume.pdf#page=4",
           "paper_url": "https://openreview.net/forum?id=1YZw3RK2kg",
           "pdf_url": "https://openreview.net/pdf?id=1YZw3RK2kg",
           "rating_mean": 4.0,
@@ -7684,9 +7684,9 @@
       "publications_url": "https://xinntao.github.io/",
       "identity_verified_at": "2026-11-29",
       "publication_sources": {},
-      "evidence_retrieved_at": "2026-12-03T08:30:54.929497+00:00",
-      "verifiedCount": 52,
-      "candidateCount": 6,
+      "evidence_retrieved_at": "2026-12-03T09:43:32.116122+00:00",
+      "verifiedCount": 54,
+      "candidateCount": 4,
       "papers": [
         {
           "key": "cvpr/2026/5a33f8fe4d6f73302a2dfcf7",
@@ -8008,8 +8008,8 @@
             "Hao Fei",
             "Tat-Seng Chua"
           ],
-          "identity": "candidate",
-          "evidence_url": "",
+          "identity": "verified",
+          "evidence_url": "https://arxiv.org/html/2511.20563v1",
           "paper_url": "https://openreview.net/forum?id=ytowjGMISZ",
           "pdf_url": "https://openreview.net/pdf?id=ytowjGMISZ",
           "rating_mean": 4.666666666666667,
@@ -8123,8 +8123,8 @@
             "Hao Fei",
             "Tat-Seng Chua"
           ],
-          "identity": "candidate",
-          "evidence_url": "",
+          "identity": "verified",
+          "evidence_url": "https://arxiv.org/html/2503.24379v1",
           "paper_url": "https://openreview.net/forum?id=XoT51yzqz7",
           "pdf_url": "https://openreview.net/pdf?id=XoT51yzqz7",
           "rating_mean": 4.5,
@@ -25090,9 +25090,9 @@
       "publications_url": "https://yulunzhang.com/publications/",
       "identity_verified_at": "2026-11-29",
       "publication_sources": {},
-      "evidence_retrieved_at": "2026-12-03T08:10:41.546356+00:00",
-      "verifiedCount": 79,
-      "candidateCount": 39,
+      "evidence_retrieved_at": "2026-12-03T09:43:32.116122+00:00",
+      "verifiedCount": 82,
+      "candidateCount": 36,
       "papers": [
         {
           "key": "aaai/2026/271dd40764977dcb141a85d9",
@@ -26808,8 +26808,8 @@
             "Lanyun Zhu",
             "Heyan Zhangyi"
           ],
-          "identity": "candidate",
-          "evidence_url": "",
+          "identity": "verified",
+          "evidence_url": "https://cvlai.net/ntire/2026/",
           "paper_url": "https://openaccess.thecvf.com/content/CVPR2026W/NTIRE/html/Chen_The_Fourth_Challenge_on_Image_Super-Resolution_x4_at_NTIRE_2026_CVPRW_2026_paper.html",
           "pdf_url": "https://openaccess.thecvf.com/content/CVPR2026W/NTIRE/papers/Chen_The_Fourth_Challenge_on_Image_Super-Resolution_x4_at_NTIRE_2026_CVPRW_2026_paper.pdf",
           "rating_mean": null,
@@ -27567,8 +27567,8 @@
             "Linghe Kong",
             "Xiaokang Yang"
           ],
-          "identity": "candidate",
-          "evidence_url": "",
+          "identity": "verified",
+          "evidence_url": "https://github.com/ZHITENGLI/BiDRN",
           "paper_url": "https://openreview.net/forum?id=bxqfyKl4lQ",
           "pdf_url": "https://openreview.net/pdf?id=bxqfyKl4lQ",
           "rating_mean": 5.25,
@@ -27742,8 +27742,8 @@
             "Yulun Zhang",
             "Jinjin Gu"
           ],
-          "identity": "candidate",
-          "evidence_url": "",
+          "identity": "verified",
+          "evidence_url": "https://zheng-chen.cn/assets/pdf/Resume.pdf#page=4",
           "paper_url": "https://openreview.net/forum?id=1YZw3RK2kg",
           "pdf_url": "https://openreview.net/pdf?id=1YZw3RK2kg",
           "rating_mean": 4.0,
@@ -34109,9 +34109,9 @@
       "publications_url": "https://shangchenzhou.com/#publications",
       "identity_verified_at": "2026-11-29",
       "publication_sources": {},
-      "evidence_retrieved_at": "2026-12-03T04:34:48.854365+00:00",
-      "verifiedCount": 17,
-      "candidateCount": 2,
+      "evidence_retrieved_at": "2026-12-03T09:43:32.116122+00:00",
+      "verifiedCount": 19,
+      "candidateCount": 0,
       "papers": [
         {
           "key": "cvpr/2026/eaef251c128ea5606f68a473",
@@ -34222,8 +34222,8 @@
             "Xudong XU",
             "Xingang Pan"
           ],
-          "identity": "candidate",
-          "evidence_url": "",
+          "identity": "verified",
+          "evidence_url": "https://cyw-3d.github.io/PnP-U3D/",
           "paper_url": "https://openreview.net/forum?id=4mOyMTmTD4",
           "pdf_url": "https://openreview.net/pdf?id=4mOyMTmTD4",
           "rating_mean": 4.0,
@@ -34245,8 +34245,8 @@
             "Peiqing Yang",
             "Chen Change Loy"
           ],
-          "identity": "candidate",
-          "evidence_url": "",
+          "identity": "verified",
+          "evidence_url": "https://arxiv.org/html/2505.22636v1",
           "paper_url": "https://openreview.net/forum?id=ZVECa939aG",
           "pdf_url": "https://openreview.net/pdf?id=ZVECa939aG",
           "rating_mean": 4.0,
@@ -38549,9 +38549,9 @@
       "publications_url": "https://orcid.org/0000-0002-1478-0402",
       "identity_verified_at": "2026-11-29",
       "publication_sources": {},
-      "evidence_retrieved_at": "2026-12-03T09:33:19.539408+00:00",
-      "verifiedCount": 116,
-      "candidateCount": 10,
+      "evidence_retrieved_at": "2026-12-03T09:43:32.116122+00:00",
+      "verifiedCount": 123,
+      "candidateCount": 3,
       "papers": [
         {
           "key": "pr/2027/78e7867c7099a9fde5f6c067",
@@ -38618,8 +38618,8 @@
             "Radu Timofte",
             "Marcos V. Conde"
           ],
-          "identity": "candidate",
-          "evidence_url": "",
+          "identity": "verified",
+          "evidence_url": "https://arxiv.org/html/2609.02831v1",
           "paper_url": "https://bmvc2026.bmva.org/proceedings/papers/paper_00296/",
           "pdf_url": "https://www.bmva-archive.org.uk/bmvc/2026/assets/papers/00296.pdf",
           "rating_mean": null,
@@ -38888,8 +38888,8 @@
             "Nancy Mehta",
             "Radu Timofte"
           ],
-          "identity": "candidate",
-          "evidence_url": "",
+          "identity": "verified",
+          "evidence_url": "https://arxiv.org/html/2503.07748v1",
           "paper_url": "https://openreview.net/forum?id=Ml2bDkzNeq",
           "pdf_url": "https://openreview.net/pdf?id=Ml2bDkzNeq",
           "rating_mean": 3.5,
@@ -38909,8 +38909,8 @@
             "Radu Timofte",
             "Masoud DANESHTALAB"
           ],
-          "identity": "candidate",
-          "evidence_url": "",
+          "identity": "verified",
+          "evidence_url": "https://arxiv.org/html/2509.26277v1",
           "paper_url": "https://openreview.net/forum?id=VsC5yWbpxr",
           "pdf_url": "https://openreview.net/pdf?id=VsC5yWbpxr",
           "rating_mean": 2.5,
@@ -38931,8 +38931,8 @@
             "Jian Zhang",
             "Radu Timofte"
           ],
-          "identity": "candidate",
-          "evidence_url": "",
+          "identity": "verified",
+          "evidence_url": "https://arxiv.org/html/2503.14272v1",
           "paper_url": "https://openreview.net/forum?id=mpmqyZN7EZ",
           "pdf_url": "https://openreview.net/pdf?id=mpmqyZN7EZ",
           "rating_mean": 4.0,
@@ -39071,8 +39071,8 @@
             "Nancy Mehta",
             "Radu Timofte"
           ],
-          "identity": "candidate",
-          "evidence_url": "",
+          "identity": "verified",
+          "evidence_url": "https://arxiv.org/html/2507.01835v5",
           "paper_url": "https://openreview.net/forum?id=oV35NKGER4",
           "pdf_url": "https://openreview.net/pdf?id=oV35NKGER4",
           "rating_mean": 3.6666666666666665,
@@ -42891,8 +42891,8 @@
             "Maxime Burchi",
             "Radu Timofte"
           ],
-          "identity": "candidate",
-          "evidence_url": "",
+          "identity": "verified",
+          "evidence_url": "https://arxiv.org/html/2503.04416v1",
           "paper_url": "https://iclr.cc/virtual/2025/poster/29267",
           "pdf_url": "https://openreview.net/pdf?id=YK9G4Htdew",
           "rating_mean": 7.5,
@@ -42911,8 +42911,8 @@
             "Maxime Burchi",
             "Radu Timofte"
           ],
-          "identity": "candidate",
-          "evidence_url": "",
+          "identity": "verified",
+          "evidence_url": "https://proceedings.mlr.press/v267/burchi25a.html",
           "paper_url": "https://icml.cc/virtual/2025/poster/43479",
           "pdf_url": "https://raw.githubusercontent.com/mlresearch/v267/main/assets/burchi25a/burchi25a.pdf",
           "rating_mean": 3.0,
@@ -45422,9 +45422,9 @@
       "publications_url": "https://www.mmlab-ntu.com/person/ccloy/publication_year.html",
       "identity_verified_at": "2026-11-29",
       "publication_sources": {},
-      "evidence_retrieved_at": "2026-12-03T04:34:48.854365+00:00",
-      "verifiedCount": 47,
-      "candidateCount": 3,
+      "evidence_retrieved_at": "2026-12-03T09:43:32.116122+00:00",
+      "verifiedCount": 50,
+      "candidateCount": 0,
       "papers": [
         {
           "key": "acmmm/2026/18e4b766dd398604075708f9",
@@ -45526,8 +45526,8 @@
             "Wei Li",
             "Chen Change Loy"
           ],
-          "identity": "candidate",
-          "evidence_url": "",
+          "identity": "verified",
+          "evidence_url": "https://arxiv.org/html/2511.12921v1",
           "paper_url": "https://openreview.net/forum?id=sjIDaRwX84",
           "pdf_url": "https://openreview.net/pdf?id=sjIDaRwX84",
           "rating_mean": 3.5,
@@ -45573,8 +45573,8 @@
             "Peiqing Yang",
             "Chen Change Loy"
           ],
-          "identity": "candidate",
-          "evidence_url": "",
+          "identity": "verified",
+          "evidence_url": "https://arxiv.org/html/2505.22636v1",
           "paper_url": "https://openreview.net/forum?id=ZVECa939aG",
           "pdf_url": "https://openreview.net/pdf?id=ZVECa939aG",
           "rating_mean": 4.0,
@@ -45626,8 +45626,8 @@
             "Chun Yong Chong",
             "Chen Change Loy"
           ],
-          "identity": "candidate",
-          "evidence_url": "",
+          "identity": "verified",
+          "evidence_url": "https://arxiv.org/html/2509.21223v1",
           "paper_url": "https://openreview.net/forum?id=r6AIjb0u0O",
           "pdf_url": "https://openreview.net/pdf?id=r6AIjb0u0O",
           "rating_mean": 5.5,

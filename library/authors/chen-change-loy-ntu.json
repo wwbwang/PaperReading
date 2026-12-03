@@ -1,5 +1,5 @@
 {
-  "retrieved_at": "2026-12-03T04:34:48.854365+00:00",
+  "retrieved_at": "2026-12-03T09:43:32.116122+00:00",
   "sources": [
     {
       "url": "https://www.mmlab-ntu.com/person/ccloy/index.html",
@@ -330,6 +330,43 @@
         "https://proceedings.iclr.cc/paper_files/paper/2025/hash/f26119b4ffe38c24d97e4c49d334b99e-Abstract-Conference.html",
         "https://www.mmlab-ntu.com/person/ccloy/"
       ]
+    },
+    {
+      "title": "ObjectClear: Complete Object Removal via Object-Effect Attention",
+      "venue": "ICLR 2026",
+      "url": "https://arxiv.org/html/2505.22636v1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=ZVECa939aG",
+        "https://arxiv.org/html/2505.22636v1",
+        "https://openaccess.thecvf.com/content/CVPR2026/papers/Zhao_Precise_Object_and_Effect_Removal_with_Adaptive_Target-Aware_Attention_CVPR_2026_paper.pdf#page=1",
+        "https://www.mmlab-ntu.com/person/ccloy/index.html"
+      ],
+      "identity_evidence": "固定版作者稿与 ICLR 公开投稿的题名、五人署名及其南洋理工大学 S-Lab 单位一致。CVPR 正式版采用后续四人署名，两条记录沿用各自署名。"
+    },
+    {
+      "title": "Generative Photographic Control for Scene-Consistent Video Cinematic Editing",
+      "venue": "ICLR 2026",
+      "url": "https://arxiv.org/html/2511.12921v1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=sjIDaRwX84",
+        "https://arxiv.org/html/2511.12921v1",
+        "https://www.mmlab-ntu.com/person/ccloy/index.html"
+      ],
+      "identity_evidence": "固定版作者稿与公开投稿的题名、完整署名一致，Chen Change Loy 列于南洋理工大学 S-Lab。"
+    },
+    {
+      "title": "Sigma: Semantically Informative Pre-training for Skeleton-based Sign Language Understanding",
+      "venue": "ICLR 2026",
+      "url": "https://arxiv.org/html/2509.21223v1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=r6AIjb0u0O",
+        "https://arxiv.org/html/2509.21223v1",
+        "https://www.mmlab-ntu.com/person/ccloy/index.html"
+      ],
+      "identity_evidence": "固定版作者稿与公开投稿的题名和四位作者一致，Chen Change Loy 列于南洋理工大学 S-Lab。"
     }
   ]
 }

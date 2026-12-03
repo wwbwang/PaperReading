@@ -1,5 +1,5 @@
 {
-  "retrieved_at": "2026-12-03T09:33:19.539408+00:00",
+  "retrieved_at": "2026-12-03T09:43:32.116122+00:00",
   "sources": [
     {
       "url": "https://www.informatik.uni-wuerzburg.de/computervision/",
@@ -933,6 +933,95 @@
         "https://www.informatik.uni-wuerzburg.de/computervision/"
       ],
       "identity_evidence": "NeurIPS 公开日程的题名与完整署名和作者稿一致；作者稿所列的维尔茨堡大学计算机视觉实验室与 Radu Timofte 的院校档案一致。"
+    },
+    {
+      "title": "Benchmarking RAW and RGB Restoration for Image Signal Processors",
+      "venue": "BMVC 2026",
+      "url": "https://arxiv.org/html/2609.02831v1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://bmvc2026.bmva.org/proceedings/papers/paper_00296/",
+        "https://arxiv.org/html/2609.02831v1",
+        "https://www.informatik.uni-wuerzburg.de/computervision/"
+      ],
+      "identity_evidence": "BMVC 正式论文集与固定版作者稿的完整三人署名及研究内容一致，作者稿列出 Radu Timofte 的维尔茨堡大学单位和校内邮箱。"
+    },
+    {
+      "title": "AdaptSR: Rank-Aware Low-Rank Adaptation for Real-World Super-Resolution",
+      "venue": "ICLR 2026",
+      "url": "https://arxiv.org/html/2503.07748v1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=Ml2bDkzNeq",
+        "https://arxiv.org/html/2503.07748v1",
+        "https://mandalinadagi.github.io/publications.html",
+        "https://www.informatik.uni-wuerzburg.de/computervision/"
+      ],
+      "identity_evidence": "公开投稿与第一作者目录中的 AdaptSR 具有相同的三人署名和低秩超分辨率方法，固定版作者稿列出 Radu Timofte 的维尔茨堡大学单位及校内邮箱。"
+    },
+    {
+      "title": "CAT: Post-Training Quantization Error Reduction via Cluster-based Affine Transformation",
+      "venue": "ICLR 2026",
+      "url": "https://arxiv.org/html/2509.26277v1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=VsC5yWbpxr",
+        "https://arxiv.org/html/2509.26277v1",
+        "https://www.informatik.uni-wuerzburg.de/computervision/"
+      ],
+      "identity_evidence": "固定版作者稿与公开投稿的题名与三位作者一致，Radu Timofte 列于维尔茨堡大学计算机视觉实验室。"
+    },
+    {
+      "title": "CTSR: Controllable Fidelity-Realness Trade-off Distillation for Real-World Image Super Resolution",
+      "venue": "ICLR 2026",
+      "url": "https://arxiv.org/html/2503.14272v1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=mpmqyZN7EZ",
+        "https://arxiv.org/html/2503.14272v1",
+        "https://www.informatik.uni-wuerzburg.de/computervision/"
+      ],
+      "identity_evidence": "固定版作者稿与公开投稿的题名及四位作者一致，Radu Timofte 列于维尔茨堡大学计算机视觉实验室。"
+    },
+    {
+      "title": "Filter-Enhanced Smartphone Hyperspectral Imaging",
+      "venue": "NeurIPS 2026",
+      "url": "https://arxiv.org/html/2507.01835v5",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=oV35NKGER4",
+        "https://arxiv.org/html/2507.01835v5",
+        "https://neurips.cc/Downloads/2026",
+        "https://www.informatik.uni-wuerzburg.de/computervision/"
+      ],
+      "identity_evidence": "NeurIPS 正式日程与固定版作者稿的题名及全体署名一致，作者稿列出 Radu Timofte 的维尔茨堡大学计算机视觉实验室单位。"
+    },
+    {
+      "title": "Learning Transformer-based World Models with Contrastive Predictive Coding",
+      "venue": "ICLR 2025",
+      "url": "https://arxiv.org/html/2503.04416v1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://iclr.cc/virtual/2025/poster/29267",
+        "https://arxiv.org/html/2503.04416v1",
+        "https://burchim.github.io/",
+        "https://www.informatik.uni-wuerzburg.de/computervision/"
+      ],
+      "identity_evidence": "第一作者目录回链同一个 OpenReview 论坛和正式会议记录。固定版作者稿列出两位作者及维尔茨堡大学计算机视觉实验室单位。"
+    },
+    {
+      "title": "Accurate and Efficient World Modeling with Masked Latent Transformers",
+      "venue": "ICML 2025",
+      "url": "https://proceedings.mlr.press/v267/burchi25a.html",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://icml.cc/virtual/2025/poster/43479",
+        "https://proceedings.mlr.press/v267/burchi25a.html",
+        "https://arxiv.org/html/2507.04075v1",
+        "https://burchim.github.io/",
+        "https://www.informatik.uni-wuerzburg.de/computervision/"
+      ],
+      "identity_evidence": "PMLR 论文集与合作者目录均列出正式题名及两位作者，合作者目录回链同一论坛。固定版作者稿注明两人的维尔茨堡大学计算机视觉实验室单位。"
     }
   ]
 }

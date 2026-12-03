@@ -762,6 +762,8 @@ NeurIPS 2026 的 RipBench 已按正式日程、固定版作者稿与维尔茨堡
 
 按 AAAI 正式 DOI、题名、署名与作者单位核实左旺孟的 7 篇论文，包括 RefSTAR、DreamPhysics 和 VideoElevator。同时从港理工张磊及宋飏的跟踪结果排除 9 条已确认的同名记录。作者跟踪共 982 条已核实、412 条待核实。 [RefSTAR 正式论文](https://ojs.aaai.org/index.php/AAAI/article/download/38194/42156#page=1) · [DreamPhysics 会议版](https://www.cs.cityu.edu.hk/~rynson/papers/aaai25a.pdf#page=1) · [四川大学作者档案](https://ai.scu.edu.cn/info/1237/1185.htm) · [IDEA 作者档案](https://www.idea.edu.cn/lei-zhang-2)
 
+12 月 3 日按正式署名、作者稿单位及项目记录再核实 20 条关联，涉及董超、顾津锦、王鑫涛、张宇伦、周尚辰、Chen Change Loy 及 Radu Timofte。NTIRE 四倍超分报告按正式补充材料核实董超的先进院单位。ObjectClear 的 ICLR 公开撤回记录采用五人署名，CVPR 正式版采用四人署名。作者跟踪共 1,003 条已核实、391 条待核实。 [NTIRE 正式补充材料](https://openaccess.thecvf.com/content/CVPR2026W/NTIRE/supplemental/Chen_The_Fourth_Challenge_CVPRW_2026_supplemental.pdf#page=18) · [ObjectClear 固定版作者稿](https://arxiv.org/html/2505.22636v1) · [ICML 正式论文集](https://proceedings.mlr.press/v267/burchi25a.html)
+
 ```bash
 # 论文库重建会同步更新作者索引；仅刷新首页及本地作者关联：
 python scripts/build_library.py --portal-only

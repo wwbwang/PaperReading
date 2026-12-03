@@ -1,5 +1,5 @@
 {
-  "retrieved_at": "2026-12-03T08:10:41.546356+00:00",
+  "retrieved_at": "2026-12-03T09:43:32.116122+00:00",
   "sources": [
     {
       "url": "https://cs.sjtu.edu.cn/en/jiaoshiml/zhangyulun.html",
@@ -625,6 +625,43 @@
       ],
       "identity_evidence": "IEEE DOI 登记中的正式署名 Yulun Zhang 对应 Shanghai Jiaotong University，与所关注作者的院校档案相符。",
       "publisher_source_sha256": "332810f2d6cc8f87f14a294affa91c25751d165d4070b05f4f472562a4d2c00b"
+    },
+    {
+      "title": "The Fourth Challenge on Image Super-Resolution (x4) at NTIRE 2026: Benchmark Results and Method Overview",
+      "venue": "NTIRE 2026",
+      "url": "https://cvlai.net/ntire/2026/",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openaccess.thecvf.com/content/CVPR2026W/NTIRE/html/Chen_The_Fourth_Challenge_on_Image_Super-Resolution_x4_at_NTIRE_2026_CVPRW_2026_paper.html",
+        "https://cvlai.net/ntire/2026/",
+        "https://openaccess.thecvf.com/content/CVPR2026W/NTIRE/supplemental/Chen_The_Fourth_Challenge_CVPRW_2026_supplemental.pdf#page=18",
+        "https://cs.sjtu.edu.cn/en/jiaoshiml/zhangyulun.html"
+      ],
+      "identity_evidence": "CVF 论文集的正式署名包含 Yulun Zhang；NTIRE 2026 官网的组委会及程序委员会名单列有同一姓名，程序委员会一栏注明其上海交通大学单位。"
+    },
+    {
+      "title": "BiDRN: Binarized 3D Whole-body Human Mesh Recovery",
+      "venue": "ICLR 2025",
+      "url": "https://github.com/ZHITENGLI/BiDRN",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=bxqfyKl4lQ",
+        "https://github.com/ZHITENGLI/BiDRN",
+        "https://cs.sjtu.edu.cn/en/jiaoshiml/zhangyulun.html"
+      ],
+      "identity_evidence": "第一作者维护的项目列出与 OpenReview 公开署名一致的完整作者名单，并分别链接到顾津锦和张宇伦的个人主页。"
+    },
+    {
+      "title": "Integrating State Space Model and Transformer for Global-Local Processing in Super-Resolution Networks",
+      "venue": "ICLR 2025",
+      "url": "https://zheng-chen.cn/assets/pdf/Resume.pdf#page=4",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=1YZw3RK2kg",
+        "https://zheng-chen.cn/assets/pdf/Resume.pdf#page=4",
+        "https://cs.sjtu.edu.cn/en/jiaoshiml/zhangyulun.html"
+      ],
+      "identity_evidence": "合作者郑晨的公开履历列出与 OpenReview 完全一致的题名和四位作者，并注明顾津锦为通讯作者。"
     }
   ],
   "excluded_records": [

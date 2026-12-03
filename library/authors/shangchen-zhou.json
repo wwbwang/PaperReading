@@ -1,5 +1,5 @@
 {
-  "retrieved_at": "2026-12-03T04:34:48.854365+00:00",
+  "retrieved_at": "2026-12-03T09:43:32.116122+00:00",
   "sources": [
     {
       "url": "https://profiles.imperial.ac.uk/s.zhou1/about",
@@ -145,6 +145,32 @@
         "https://proceedings.iclr.cc/paper_files/paper/2025/hash/f26119b4ffe38c24d97e4c49d334b99e-Abstract-Conference.html",
         "https://shangchenzhou.com/"
       ]
+    },
+    {
+      "title": "LUCID-3D: A Lightweight and Compatible Framework for Unified 3D Understanding and Generation",
+      "venue": "ICLR 2026",
+      "url": "https://cyw-3d.github.io/PnP-U3D/",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=4mOyMTmTD4",
+        "https://cyw-3d.github.io/PnP-U3D/",
+        "https://arxiv.org/html/2602.03533v1",
+        "https://profiles.imperial.ac.uk/s.zhou1/about"
+      ],
+      "identity_evidence": "作者项目 PnP-U3D 与公开投稿 LUCID-3D 的完整署名和摘要中关于统一 3D 理解与生成的描述一致，项目署名直接链接周尚辰个人主页。"
+    },
+    {
+      "title": "ObjectClear: Complete Object Removal via Object-Effect Attention",
+      "venue": "ICLR 2026",
+      "url": "https://arxiv.org/html/2505.22636v1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=ZVECa939aG",
+        "https://arxiv.org/html/2505.22636v1",
+        "https://shangchenzhou.com/",
+        "https://profiles.imperial.ac.uk/s.zhou1/about"
+      ],
+      "identity_evidence": "固定版作者稿与公开投稿的题名、五人署名及其南洋理工大学 S-Lab 单位一致，ObjectClear 也见于周尚辰的个人主页。"
     }
   ]
 }

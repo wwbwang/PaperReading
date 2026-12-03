@@ -1,5 +1,5 @@
 {
-  "retrieved_at": "2026-12-03T08:30:54.929497+00:00",
+  "retrieved_at": "2026-12-03T09:43:32.116122+00:00",
   "sources": [
     {
       "url": "https://xpixel.group/publication.html",
@@ -693,6 +693,31 @@
         "https://xinntao.github.io/"
       ],
       "identity_evidence": "ICLR 公开投稿与 ICML 正式论文的全体署名和研究内容对应，正式出版版调整题名及两位作者的顺序。两版各自保留原有决定和署名。"
+    },
+    {
+      "title": "A Reason-then-Describe Instruction Interpreter for Controllable Video Generation",
+      "venue": "ICLR 2026",
+      "url": "https://arxiv.org/html/2511.20563v1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=ytowjGMISZ",
+        "https://arxiv.org/html/2511.20563v1",
+        "https://xinntao.github.io/"
+      ],
+      "identity_evidence": "固定版作者稿题名及完整署名与公开投稿一致，王鑫涛的快手可灵团队单位与个人主页一致。"
+    },
+    {
+      "title": "Interpreting Any Condition to Caption for Controllable Video Generation",
+      "venue": "ICLR 2026",
+      "url": "https://arxiv.org/html/2503.24379v1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=XoT51yzqz7",
+        "https://arxiv.org/html/2503.24379v1",
+        "https://sqwu.top/publications.html",
+        "https://xinntao.github.io/"
+      ],
+      "identity_evidence": "Any2Caption 作者稿和第一作者目录与该公开投稿的副标题和完整署名一致，固定版作者稿列出王鑫涛的快手单位。"
     }
   ],
   "excluded_records": [
