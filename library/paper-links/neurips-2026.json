@@ -22756,7 +22756,14 @@
     "arxiv_url": "https://arxiv.org/abs/2605.22777v1",
     "arxiv_title": "DecQ: Detail-Condensing Queries for Enhanced Reconstruction and Generation in Representation Autoencoders",
     "arxiv_author_roster_hash": "065886be25ce2fafc4dfb933143d7269fc7628385515fe52233b4d02501cd8cd",
-    "source_url": "https://api.datacite.org/dois/10.48550/arxiv.2605.22777"
+    "source_url": "https://api.datacite.org/dois/10.48550/arxiv.2605.22777",
+    "related_source": {
+      "title": "DecQ: Detail-Condensing Queries for Enhanced Reconstruction and Generation in Representation Autoencoders",
+      "original_url": "https://openreview.net/forum?id=TujfWq01JT",
+      "url": "https://neurips.cc/media/PosterPDFs/NeurIPS%202026/152326.png",
+      "label": "NeurIPS 官方海报",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/152326"
+    }
   },
   "TunY4IfXnt": {
     "arxiv_url": "https://arxiv.org/abs/2608.19748v1",
@@ -40392,7 +40399,14 @@
     "arxiv_url": "https://arxiv.org/abs/2611.04054v1",
     "arxiv_title": "Forgetting to Improve: Principled Data Removal in Active Learning",
     "arxiv_author_roster_hash": "f57d80f3678d31130fd8e58fb5d16c2897aac4829c9a20e41e370b1652618bf9",
-    "source_url": "https://api.datacite.org/dois/10.48550/arxiv.2611.04054"
+    "source_url": "https://api.datacite.org/dois/10.48550/arxiv.2611.04054",
+    "related_source": {
+      "title": "Forgetting to Improve: Principled Data Removal in Active Learning",
+      "original_url": "https://neurips.cc/virtual/2026/poster/148637",
+      "url": "https://neurips.cc/media/PosterPDFs/NeurIPS%202026/148637.png",
+      "label": "NeurIPS 官方海报",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/148637"
+    }
   },
   "wFuL2EAAu5": {
     "arxiv_url": "https://arxiv.org/abs/2610.15799v1",
@@ -71030,7 +71044,14 @@
     "arxiv_url": "https://arxiv.org/abs/2611.34128v1",
     "arxiv_title": "FoundSurface: Feedforward Ray-Based 3D Scene Surface Reconstruction from Unposed Images",
     "arxiv_author_roster_hash": "1eb70466c9922b1f08a60d215dd597c8ccf85a6dab61a41d155e31563f1d8be4",
-    "source_url": "https://arxiv.org/abs/2611.34128v1"
+    "source_url": "https://arxiv.org/abs/2611.34128v1",
+    "related_source": {
+      "title": "FoundSurface: Feedforward Ray-Based 3D Scene Surface Reconstruction from Unposed Images",
+      "original_url": "https://neurips.cc/virtual/2026/poster/149835",
+      "url": "https://vlar-group.github.io/FoundSurface.html",
+      "label": "官方日程列出的资源",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/149835"
+    }
   },
   "oEZBdsQiXZ": {
     "related_source": {
@@ -71608,7 +71629,14 @@
     "arxiv_url": "https://arxiv.org/abs/2602.05986v1",
     "arxiv_title": "RISE-Video: Can Video Generators Decode Implicit World Rules?",
     "arxiv_author_roster_hash": "9017210e0181c72a22aa146d05179b346dbe31f430960921e121f5bf60b185c5",
-    "source_url": "https://api.datacite.org/dois/10.48550/arxiv.2602.05986"
+    "source_url": "https://api.datacite.org/dois/10.48550/arxiv.2602.05986",
+    "related_source": {
+      "title": "RISE-Video: Can Video Generators Decode Implicit World Rules?",
+      "original_url": "https://openreview.net/forum?id=LriqPuIS7K",
+      "url": "https://neurips.cc/media/PosterPDFs/NeurIPS%202026/139505.png",
+      "label": "NeurIPS 官方海报",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/139505"
+    }
   },
   "NQxRm8kEK2": {
     "arxiv_url": "https://arxiv.org/abs/2605.11726v2",
@@ -72062,6 +72090,51 @@
       "url": "https://neurips.cc/media/PosterPDFs/NeurIPS%202026/148687.png",
       "label": "NeurIPS 官方海报",
       "evidence_url": "https://neurips.cc/virtual/2026/poster/148687"
+    }
+  },
+  "d61YXzFcB9": {
+    "related_source": {
+      "title": "Reconstructing the Vocal Tract with Differentiable Acoustic Simulation",
+      "original_url": "https://neurips.cc/virtual/2026/poster/151084",
+      "url": "https://neurips.cc/media/PosterPDFs/NeurIPS%202026/151084.png",
+      "label": "NeurIPS 官方海报",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/151084"
+    }
+  },
+  "dXcdEoI6I5": {
+    "related_source": {
+      "title": "MUX: Continuous Reasoning via Multiplexed Tokens",
+      "original_url": "https://neurips.cc/virtual/2026/poster/151022",
+      "url": "https://misakitaro0414.github.io/mux/",
+      "label": "官方日程列出的资源",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/151022"
+    }
+  },
+  "Ya4OT7JyaR": {
+    "related_source": {
+      "title": "Beyond a Single Score: An Audit of Aesthetic Evaluation in Text-to-Image Pipelines Across Subcultural Visual Languages",
+      "original_url": "https://openreview.net/forum?id=Ya4OT7JyaR",
+      "url": "https://github.com/design-ai-lab/subculture-2.6k",
+      "label": "官方日程列出的资源",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/139303"
+    }
+  },
+  "JxamHvfzlr": {
+    "related_source": {
+      "title": "From Persistence to Survival: Hypothesis Testing, Effect Sizes and Vectorisation for Topological Features",
+      "original_url": "https://neurips.cc/virtual/2026/poster/153632",
+      "url": "https://neurips.cc/media/PosterPDFs/NeurIPS%202026/153632.png",
+      "label": "NeurIPS 官方海报",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/153632"
+    }
+  },
+  "RnsvFICNwY": {
+    "related_source": {
+      "title": "Variance-Adaptive Optimal Algorithm for Reinforcement Learning with MNL Function Approximation",
+      "original_url": "https://neurips.cc/virtual/2026/poster/152614",
+      "url": "https://neurips.cc/media/PosterPDFs/NeurIPS%202026/152614.png",
+      "label": "NeurIPS 官方海报",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/152614"
     }
   }
 }
