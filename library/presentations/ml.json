@@ -37487,7 +37487,7 @@
   },
   "iclr/2027": {
     "source": "https://iclr.cc/Conferences/2027/AuthorGuidelines",
-    "note": "按 OpenReview 论坛编号逐篇比较，11 月 27 日（UTC）的镜像比 11 月 15 日的镜像少一条原标为审稿中的记录，没有新增记录。变动原因和官方总投稿数待核实。官方计划 12 月 16 日通知录取决定，随后公开投稿作者名单。"
+    "note": "展示场次以大会公布的正式日程为准。"
   },
   "icml/2025": {
     "source": "https://icml.cc/static/virtual/data/icml-2025-orals-posters.json",
