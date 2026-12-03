@@ -193,10 +193,11 @@ def strip_title_markup(title):
     return html.unescape(TITLE_MARKUP.sub("", str(title or ""))).strip()
 
 
-def ieee_title(title):
-    """Read the inline styles in an IEEE deposit before flattening its indentation."""
-    if not IEEE_TITLE_MARKUP.search(title):
-        return strip_title_markup(title)
+def crossref_styled_title(title, *, acm=False):
+    """Read inline scripts and emphasis before flattening publisher indentation."""
+    if acm:
+        title = re.sub(r"(?<=\d)\s*<sup>(st|nd|rd|th)</sup>", r"\1", title, flags=re.I)
+        title = re.sub(r"(?<=[A-Z])\s+<i>([A-Z])</i>(?=\s*<sup>\d+</sup>)", r"\1", title)
     title = re.sub(r"(</(?:b|u)>)\n[ \t]+(?=[a-z]{2})", r"\1", title)
     title = IEEE_EMPHASIZED_LETTER.sub(r"\2", title)
     title = re.sub(r"(?<=[A-Z])\n[ \t]+<i>([a-z])</i>\n[ \t]+(?=[A-Z]{1,3}\b)", r"\1", title)
@@ -209,8 +210,8 @@ def ieee_title(title):
         rendered = value.translate(mapping) if all(ord(char) in mapping for char in value) else left + value + right
         tail = title[match.end():]
         prefix = strip_title_markup(IEEE_SCRIPT.sub(r"\2", title[:match.start()]))
-        if IEEE_SCRIPT_SUFFIX.match(tail) or (re.fullmatch(r"[A-Za-z0-9-]+", prefix)
-                                             and IEEE_MODEL_SUFFIX.match(tail)):
+        if (IEEE_SCRIPT_SUFFIX.match(tail) or (acm and re.match(r"[A-Z][)\s]", tail))
+                or (re.fullmatch(r"[A-Za-z0-9-]+", prefix) and IEEE_MODEL_SUFFIX.match(tail))):
             return rendered
         return rendered + whitespace
 
@@ -218,8 +219,8 @@ def ieee_title(title):
     return re.sub(r" (?=[:;,.)])| (?=-\S)|(?<=-) (?=\w)", "", text)
 
 
-def set_ieee_title(paper, raw_title):
-    title = ieee_title(raw_title)
+def set_crossref_styled_title(paper, raw_title):
+    title = crossref_styled_title(raw_title, acm=paper["doi"].startswith("10.1145/"))
     if not title or title == paper["title"] or title_key(title) != title_key(paper["title"]):
         return False
     legacy = paper["title"]
@@ -328,7 +329,8 @@ def apply_program_authors(directory, papers):
     changes = 0
     for paper in papers:
         record = records.get(paper["id"])
-        if (record and record["program_url"] in (paper.get("paper_url"), paper.get("program_url"))
+        if (record and (record["program_url"] in (paper.get("paper_url"), paper.get("program_url"))
+                        or (record.get("doi") and record["doi"] == paper.get("doi")))
                 and title_key(record["title"]) in map(title_key, (paper["title"], *paper.get("title_aliases", ())))
                 and paper.get("authors") == record["previous_authors"]):
             authors = public_author_names(record["authors"])
@@ -646,11 +648,11 @@ def crossref_paper(raw, venue, year):
     doi = raw.get("DOI", "").lower()
     title = (raw.get("title") or [""])[0]
     paper = base(venue, year, hashlib.sha256(doi.encode()).hexdigest()[:24], title, "https://doi.org/" + doi)
-    if doi.startswith("10.1109/") and IEEE_TITLE_MARKUP.search(title):
-        set_ieee_title(paper, title)
     paper.update(doi=doi, abstract=clean(raw.get("abstract")),
                  authors=[" ".join(filter(None, [a.get("given"), a.get("family")])) or a.get("name", "") for a in raw.get("author", [])],
                  source="Crossref 出版机构登记元数据")
+    if doi.startswith(("10.1109/", "10.1145/")) and IEEE_TITLE_MARKUP.search(title):
+        set_crossref_styled_title(paper, title)
     paper["authors"] = public_author_names(paper["authors"])
     links = raw.get("link", [])
     pdf = next((link["URL"] for link in links if link.get("content-type") == "application/pdf"
@@ -662,9 +664,9 @@ def crossref_paper(raw, venue, year):
     return paper
 
 
-def recover_cached_ieee_titles(raw_directory, papers, sources):
+def recover_cached_crossref_styled_titles(raw_directory, papers, sources):
     """Repair older exports from the exact Crossref pages they used."""
-    by_doi = {paper["doi"]: paper for paper in papers if paper.get("doi", "").startswith("10.1109/")}
+    by_doi = {paper["doi"]: paper for paper in papers if paper.get("doi", "").startswith(("10.1109/", "10.1145/"))}
     if not by_doi:
         return 0
     count = 0
@@ -678,7 +680,7 @@ def recover_cached_ieee_titles(raw_directory, papers, sources):
             paper = by_doi.get(entry.get("DOI", "").lower())
             raw_title = (entry.get("title") or [""])[0]
             if paper and IEEE_TITLE_MARKUP.search(raw_title) and paper["title"] == strip_title_markup(raw_title):
-                count += set_ieee_title(paper, raw_title)
+                count += set_crossref_styled_title(paper, raw_title)
     return count
 
 
@@ -1528,7 +1530,7 @@ def sync_one(venue, year, tree, refresh=False, refresh_sources=False):
                 cache, venue, year, papers, {paper["paper_url"]: paper for paper in papers}, cached_only=True)
                 if has_findings else (False, 0))
             math_title_changes = sum(map(normalize_mathml_title, papers)) if venue in ISSNS else 0
-            ieee_title_changes = recover_cached_ieee_titles(cache.directory, papers, previous.get("sources", ()))
+            styled_title_changes = recover_cached_crossref_styled_titles(cache.directory, papers, previous.get("sources", ()))
             program_changes = (0 if venue == "accv" and previous.get("official_coverage_verified")
                                else merge_program_papers(venue, year, papers))
             publication_changes = merge_program_papers(venue, year, papers, publications)
@@ -1560,7 +1562,7 @@ def sync_one(venue, year, tree, refresh=False, refresh_sources=False):
                 coverage.update(siggraph_publication_coverage(year, papers))
             changed = (program_changes or publication_changes or submission_changes or abstract_changes or preprint_changes
                        or external_changes or score_changes or link_changes or title_changes or author_changes or keyword_changes or excluded
-                       or cvf_changes or pdf_changes or publisher_abstracts or publication_notices or math_title_changes or ieee_title_changes
+                       or cvf_changes or pdf_changes or publisher_abstracts or publication_notices or math_title_changes or styled_title_changes
                        or findings_changes or program_topic_changes)
             if changed:
                 if publications.is_file():

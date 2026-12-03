@@ -222,6 +222,22 @@ class LibraryTests(unittest.TestCase):
         self.assertEqual(other_title["authors"], correction["previous_authors"])
         self.assertEqual(other_link["authors"], correction["previous_authors"])
 
+    def test_program_author_correction_can_match_publisher_doi(self):
+        doi = "10.1109/icassp.test"
+        program = "https://www.cmsworkshops.com/ICASSP2026/view_paper.php?PaperNum=12708&bare=1"
+        paper = dict(base("icassp", 2026, "paper-id", "Conference paper", f"https://doi.org/{doi}"),
+                     doi=doi, authors=["å Peizhuang Cong", "Wendong Wang"])
+        correction = dict(id=paper["id"], title=paper["title"], doi=doi, program_url=program,
+                          previous_authors=paper["authors"], authors=["Peizhuang Cong", "Wendong Wang"])
+        other = dict(paper, doi="10.1109/icassp.other")
+        with tempfile.TemporaryDirectory() as folder:
+            directory = Path(folder)
+            (directory / "program-authors.jsonl").write_text(json.dumps(correction) + "\n")
+            self.assertEqual(sync.apply_program_authors(directory, [paper, other]), 1)
+            self.assertEqual(sync.apply_program_authors(directory, [paper]), 0)
+        self.assertEqual(paper["authors"], correction["authors"])
+        self.assertEqual(other["authors"], correction["previous_authors"])
+
     def test_offline_sync_updates_program_scope_without_changing_papers(self):
         venue, year = "acmmm", 2026
         paper = base(venue, year, "record1", "Conference paper", "https://example.org/paper")
@@ -1111,13 +1127,27 @@ class LibraryTests(unittest.TestCase):
                 if plain:
                     self.assertIn(plain, paper["title_aliases"])
 
-    def test_cached_ieee_title_repair_uses_the_manifest_version_and_preserves_curated_titles(self):
+    def test_acm_titles_keep_scripts_layout_and_search_aliases(self):
+        cases = (
+            ("BLM\n <sub>1</sub>\n : A Boundless Example", "BLM₁: A Boundless Example", "BLM1: A Boundless Example"),
+            ("A\n <i>R</i>\n <sup>2</sup>\n O Painter", "AR²O Painter", "AR2O Painter"),
+            ("Workshop (LGM\n <sup>3</sup>\n A)", "Workshop (LGM³A)", "Workshop (LGM3A)"),
+            ("The 2\n <sup>nd</sup>\n Workshop", "The 2nd Workshop", "The 2 nd Workshop"),
+        )
+        for raw, display, alias in cases:
+            with self.subTest(raw=raw):
+                paper = crossref_paper({"DOI": "10.1145/acm.test", "title": [raw]}, "acmmm", 2026)
+                self.assertEqual(paper["title"], display)
+                self.assertIn(alias, paper["title_aliases"])
+
+    def test_cached_publisher_title_repair_uses_the_manifest_version_and_preserves_curated_titles(self):
         url = "https://api.crossref.org/journals/1057-7149/works?rows=1000"
         doi = "10.1109/tip.test"
         raw = "A\n <sup>2</sup>\n Net: Restoration"
         legacy = sync.strip_title_markup(raw)
         record = {"DOI": doi, "title": [raw]}
-        data = json.dumps({"message": {"items": [record]}}).encode()
+        acm_doi = "10.1145/acm.test"
+        data = json.dumps({"message": {"items": [{**record, "DOI": acm_doi}, record]}}).encode()
         checksum = hashlib.sha256(data).hexdigest()
         paper = {"doi": doi, "title": legacy, "abstract": "An existing abstract"}
         with tempfile.TemporaryDirectory() as temporary:
@@ -1127,10 +1157,12 @@ class LibraryTests(unittest.TestCase):
             (directory / hashlib.sha256(url.encode()).hexdigest()).write_bytes(b"new response")
             source = [{"url": url, "sha256": checksum}]
             curated = {**paper, "title": "A2-Net: Restoration"}
-            self.assertEqual(sync.recover_cached_ieee_titles(directory, [curated], source), 0)
-            self.assertEqual(sync.recover_cached_ieee_titles(directory, [paper], source), 1)
-            self.assertEqual(sync.recover_cached_ieee_titles(directory, [paper], source), 0)
+            acm = dict(paper, doi=acm_doi)
+            self.assertEqual(sync.recover_cached_crossref_styled_titles(directory, [curated], source), 0)
+            self.assertEqual(sync.recover_cached_crossref_styled_titles(directory, [paper, acm], source), 2)
+            self.assertEqual(sync.recover_cached_crossref_styled_titles(directory, [paper, acm], source), 0)
         self.assertEqual(paper["title"], "A²Net: Restoration")
+        self.assertEqual(acm["title"], paper["title"])
         self.assertEqual(paper["abstract"], "An existing abstract")
 
     def test_acm_registered_pdf_requires_the_exact_publication(self):
