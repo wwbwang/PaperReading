@@ -10,7 +10,7 @@ from ssl import SSLEOFError
 from unittest.mock import Mock, patch
 from urllib.error import HTTPError, URLError
 
-from scripts import collect_arxiv_keywords
+from scripts import collect_arxiv_keywords, collect_jmlr_keywords
 from scripts.collect_eccv_keywords import PDFSizeLimit, fetch_manuscript, fetch_prefix, manuscript_keywords
 from scripts.paper_keywords import apply_manuscript_keywords, keyword_search_text, public_author_names
 
@@ -40,6 +40,22 @@ class KeywordTests(unittest.TestCase):
                          ["Low-light restoration", "RGB (red, green, blue)", "image denoising"])
         self.assertEqual(collect(f"<article>{front}{body}</article>", paper), [])
         self.assertEqual(collect(f"<article>{front}{terms}</article>", {"title": "Another paper"}), [])
+
+    def test_jmlr_keywords_require_matching_pdf_and_front_matter(self):
+        pdf = "https://www.jmlr.org/papers/volume26/24-9999/24-9999.pdf"
+        paper = {"title": "Distributional Learning", "authors": ["Zoë Nguyen"], "status": "Journal Presentation",
+                 "paper_url": "https://jmlr.org/papers/v26/24-9999.html", "pdf_url": pdf}
+        collect = collect_jmlr_keywords
+        self.assertEqual(collect.journal_pdf(paper), pdf)
+        self.assertEqual(collect.journal_pdf({**paper, "pdf_url": pdf.replace("24-9999", "24-9998")}), "")
+        front = "Journal of Machine Learning Research 26\nDistributional\nLearning\nZo¨ e Nguyen\nAbstract\nA summary.\n"
+        terms = "Keywords: Rein-\nforcement learning, risk-\nsensitive learning, RGB (red, green, blue).\n"
+        footer = "c⃝2025 Zoë Nguyen.\nLicense: CC-BY 4.0.\n"
+        body = "1. Introduction\nWe study reinforcement learning and risk-sensitive learning.\nKeywords: Not front matter.\n"
+        self.assertEqual(collect.manuscript_keywords(front + terms + footer + body, paper),
+                         ["Reinforcement learning", "risk-sensitive learning", "RGB (red, green, blue)"])
+        self.assertEqual(collect.manuscript_keywords(front + body, paper), [])
+        self.assertEqual(collect.manuscript_keywords(front + terms + body, {**paper, "authors": ["Other Author"]}), [])
 
     def test_arxiv_keyword_collection_keeps_progress_and_stops_at_rate_limit(self):
         entry = {"id": "first", "title": "One", "keywords": ["Image restoration"],
