@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T07:06:09.358068+00:00",
+  "generated_at": "2026-12-03T07:53:33.091771+00:00",
   "venues": 24,
   "datasets": [
     {
@@ -3323,19 +3323,19 @@
       ],
       "status": "available",
       "message": "已缓存公开记录；字段覆盖见下方统计。",
-      "sha256": "fe8f7a2ef076c1bd2e4bbd0806e343102f60341b1bf5dae93f62aed31a3663b0",
+      "sha256": "98594aae3ea5f9b78d5eb95ecfed667f35e4bcacccc546d36949e973adfa150a",
       "paper_count": 4733,
-      "abstract_count": 4720,
+      "abstract_count": 4725,
       "author_count": 4733,
       "keyword_count": 30,
       "scored_count": 0,
       "program_supplement": "library/presentations/icassp-2026-papers.jsonl",
       "abstract_supplement": "library/abstracts/icassp-2026.jsonl",
-      "preprint_abstract_count": 9,
+      "preprint_abstract_count": 4,
       "external_abstract_count": 1,
       "keyword_supplement": "library/keywords/icassp-2026.jsonl",
       "manifest_path": "library/icassp/2026/manifest.json",
-      "manifest_sha256": "37e1c15951cdca85dbfc85f9a3223e40aba0cfb5e8f8c2333b87a0a8cb658562",
+      "manifest_sha256": "2009bcecdf473ece5eecef4f17d8bf5c9fdae6db74a517572706d273215d1527",
       "raw_response_count": 6
     },
     {

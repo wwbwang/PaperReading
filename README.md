@@ -234,7 +234,7 @@ ICASSP 2026 按 148 个口头场次和 385 个海报场次核对了 880 条 Oral
 
 ICASSP 2026 的「卫星工作坊」筛选收录官方日程中的 66 条展示。64 篇已对应 IEEE 正式论文集，另外 2 条按日程收录，未取得正式出版记录。每条展示标签都链接到官方单篇日程。同一场工作坊的列表也能从其官方论文页查看。[官方工作坊总览](https://2026.ieeeicassp.org/satellite-workshops/) · [MuSiC-6GB 官方单篇日程](https://cmsworkshops.com/ICASSP2026/view_paper.php?PaperNum=18810)
 
-ICASSP 2026 本地收录 4,733 条，其中 4,717 条提供站内摘要，另有 12 条标注为作者预印本摘要，1 条可在出版方阅读。其余 3 条目前仅能核实日程中的题名和作者。卫星工作坊的 Adaptive Beam Selection 作者预印本采用 CC BY 4.0，正式署名保留官方日程版本。[出版方摘要](https://www.sciencedirect.com/science/article/abs/pii/S0165168425004517) · [作者预印本](https://arxiv.org/abs/2606.21713v1) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+ICASSP 2026 本地收录 4,733 条。12 月 3 日按正式题名和 DOI，将 5 篇受邀期刊展示的作者稿摘要更新为按出版 DOI 索引的摘要。现有 4,725 条提供站内摘要，4 条提供作者预印本摘要，1 条可在出版方阅读。其余 3 条目前仅能核实日程中的题名和作者。卫星工作坊的 Adaptive Beam Selection 作者预印本采用 CC BY 4.0，正式署名保留官方日程版本。[逐篇摘要来源](library/abstracts/icassp-2026.jsonl) · [出版方摘要](https://www.sciencedirect.com/science/article/abs/pii/S0165168425004517) · [作者预印本](https://arxiv.org/abs/2606.21713v1) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 
 ICASSP 2026 的 EEG-AAD 挑战赛已补入 4 篇报告的名次。跨受试者赛道第一、第二、第三分别对应 Multi-Expert Voting、CSC-AADNet 和 Invincible 报告，跨场次赛道第一和第三分别对应 Dynamic Prototype Learning 和 CSC-AADNet。按组委会榜单、官方场次及逐篇出版摘要或作者资料核对。CSC-AADNet 和 Invincible 另有作者代码入口，Invincible 的正式出版和摘要仍待核实。[组委会榜单](https://fchest.github.io/icassp-aad/) · [官方海报场次](https://www.cmsworkshops.com/ICASSP2026/view_session.php?SessionID=1492) · [CSC-AADNet 项目](https://orangep0p.github.io/CSC-AADNet/) · [Invincible 第一作者说明](https://www.linkedin.com/posts/keyan-vohra_icassp2026-ieee-research-activity-7465028397283491840-seRM)
 
@@ -434,7 +434,7 @@ arXiv 元数据刷新会重新核对自动按题名和作者匹配的记录。�
 
 从作者 PDF 提取摘要需要 Poppler 的 `pdftotext`。缺少该工具时，多来源批处理会继续核对其他来源，并报告 PDF 步骤未执行。
 
-自动补查读取目录记录的快照路径，并跳过已核实的勘误、撤除通知、社论和编者按。2026 年 12 月 3 日核对的 156,065 条记录中，152,739 条有站内摘要，74 条单独展示作者稿摘要，2,950 条提供外部摘要入口。另有 49 条出版通知和编辑文章未提供摘要。其余 253 条缺少可读摘要，其中 ACCV 2026 有 212 条，ICIP 2026 有 17 条。Pattern Recognition 2025–2027 缺少三种摘要入口的 19 条均为已核实的出版通知。
+自动补查读取目录记录的快照路径，并跳过已核实的勘误、撤除通知、社论和编者按。2026 年 12 月 3 日核对的 156,065 条记录中，152,744 条有站内摘要，69 条单独展示作者稿摘要，2,950 条提供外部摘要入口。另有 49 条出版通知和编辑文章未提供摘要。其余 253 条缺少可读摘要，其中 ACCV 2026 有 212 条，ICIP 2026 有 17 条。Pattern Recognition 2025–2027 缺少三种摘要入口的 19 条均为已核实的出版通知。
 
 期刊详情中的 OpenAlex 摘要附该论文的索引记录。早期快照已记录 OpenAlex 来源但缺少逐篇链接时，由本地出版 DOI 生成入口。摘要文本仍取自本地快照。[OpenAlex DOI 查询说明](https://help.openalex.org/data/works/dois/)
 
