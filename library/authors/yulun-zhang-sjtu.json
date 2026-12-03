@@ -1,5 +1,5 @@
 {
-  "retrieved_at": "2026-12-03T14:04:13.757626+00:00",
+  "retrieved_at": "2026-12-03T14:17:01.488042+00:00",
   "sources": [
     {
       "url": "https://cs.sjtu.edu.cn/en/jiaoshiml/zhangyulun.html",
@@ -1004,6 +1004,50 @@
       ],
       "identity_evidence": "上海交通大学档案列出的完整题名和署名与会议公开投稿一致。第一作者项目同时列出该题名和之后改题的 NeurIPS 版本，ICLR 记录沿用撤回状态。",
       "venue": "ICLR 2025"
+    },
+    {
+      "title": "NTIRE 2025 Challenge on Image Super-Resolution (x4): Methods and Results",
+      "url": "https://openaccess.thecvf.com/content/CVPR2025W/NTIRE/papers/Chen_NTIRE_2025_Challenge_on_Image_Super-Resolution_x4_Methods_and_Results_CVPRW_2025_paper.pdf#page=1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openaccess.thecvf.com/content/CVPR2025W/NTIRE/html/Chen_NTIRE_2025_Challenge_on_Image_Super-Resolution_x4_Methods_and_Results_CVPRW_2025_paper.html",
+        "https://openaccess.thecvf.com/content/CVPR2025W/NTIRE/papers/Chen_NTIRE_2025_Challenge_on_Image_Super-Resolution_x4_Methods_and_Results_CVPRW_2025_paper.pdf#page=1",
+        "https://cvlai.net/ntire/2025/",
+        "https://cs.sjtu.edu.cn/en/jiaoshiml/zhangyulun.html"
+      ],
+      "identity_evidence": "CVF 正式赛报首页列张宇伦为四倍超分赛道组织者及通讯作者，官方工作坊资料可核对。",
+      "venue": "NTIRE 2025",
+      "publisher_source_sha256": "e037dcc6744ac970c23d4b87ae1abaa9a962e04bfafc575e3befcd355a1f667c"
+    },
+    {
+      "title": "NTIRE 2025 Challenge on Low Light Image Enhancement: Methods and Results",
+      "url": "https://openaccess.thecvf.com/content/CVPR2025W/NTIRE/papers/Liu_NTIRE_2025_Challenge_on_Low_Light_Image_Enhancement_Methods_and_CVPRW_2025_paper.pdf#page=1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openaccess.thecvf.com/content/CVPR2025W/NTIRE/html/Liu_NTIRE_2025_Challenge_on_Low_Light_Image_Enhancement_Methods_and_CVPRW_2025_paper.html",
+        "https://openaccess.thecvf.com/content/CVPR2025W/NTIRE/papers/Liu_NTIRE_2025_Challenge_on_Low_Light_Image_Enhancement_Methods_and_CVPRW_2025_paper.pdf#page=1",
+        "https://cvlai.net/ntire/2025/",
+        "https://cs.sjtu.edu.cn/en/jiaoshiml/zhangyulun.html",
+        "https://arxiv.org/html/2510.13670v1"
+      ],
+      "identity_evidence": "CVF 正式赛报首页列张宇伦为低光增强赛道组织者，同题作者稿的组织者名单将其单位列为上海交通大学。",
+      "venue": "NTIRE 2025",
+      "publisher_source_sha256": "ace37af9e91a234626fc91e2eeda9673a6a5be76e109874289ecc21ab7fe06c7"
+    },
+    {
+      "title": "NTIRE 2025 Challenge on Real-World Face Restoration: Methods and Results",
+      "url": "https://openaccess.thecvf.com/content/CVPR2025W/NTIRE/papers/Chen_NTIRE_2025_Challenge_on_Real-World_Face_Restoration_Methods_and_Results_CVPRW_2025_paper.pdf#page=1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openaccess.thecvf.com/content/CVPR2025W/NTIRE/html/Chen_NTIRE_2025_Challenge_on_Real-World_Face_Restoration_Methods_and_Results_CVPRW_2025_paper.html",
+        "https://openaccess.thecvf.com/content/CVPR2025W/NTIRE/papers/Chen_NTIRE_2025_Challenge_on_Real-World_Face_Restoration_Methods_and_Results_CVPRW_2025_paper.pdf#page=1",
+        "https://cvlai.net/ntire/2025/",
+        "https://cs.sjtu.edu.cn/en/jiaoshiml/zhangyulun.html",
+        "https://github.com/zhengchen1999/ntire2025_realworld_face_restoration"
+      ],
+      "identity_evidence": "CVF 正式赛报列张宇伦为真实人脸复原赛道组织者及通讯作者，官方工作坊日程列为上海交通大学。",
+      "venue": "NTIRE 2025",
+      "publisher_source_sha256": "51a957180cef54edd2643fcdb211ba9bacf181e553c58001bd6bfd43deebca51"
     }
   ],
   "excluded_records": [

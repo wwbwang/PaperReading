@@ -1,5 +1,5 @@
 {
-  "retrieved_at": "2026-12-03T10:55:00.176844+00:00",
+  "retrieved_at": "2026-12-03T14:17:01.488042+00:00",
   "sources": [
     {
       "url": "https://cs.nju.edu.cn/2f/cc/c2639a274380/page.htm",
@@ -482,6 +482,31 @@
         "https://cs.nju.edu.cn/2f/cc/c2639a274380/page.htm"
       ],
       "identity_evidence": "ICLR 2025 撤回记录与 NeurIPS 2025 公开投稿的题名及完整署名均与南京大学 MCG 团队项目及固定作者稿一致。",
+      "venue": "ICLR 2025"
+    },
+    {
+      "title": "Stochastic Layer-Wise Shuffle: A Good Practice to Improve Vision Mamba Training",
+      "url": "https://proceedings.mlr.press/v267/huang25d.html",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=EispKqtw5B",
+        "https://proceedings.mlr.press/v267/huang25d.html",
+        "https://arxiv.org/abs/2408.17081v1",
+        "https://cs.nju.edu.cn/lm/publication/huang-stochastic-2025/index.html"
+      ],
+      "identity_evidence": "ICLR 投稿、作者稿和 ICML 正式版的全部作者一致，正式题名有所调整。南京大学出版档案对应王利民。",
+      "venue": "ICLR 2025"
+    },
+    {
+      "title": "Tra-MoE: Scaling Trajectory Prediction Models for Adaptive Policy Conditioning",
+      "url": "https://openaccess.thecvf.com/content/CVPR2025/html/Yang_Tra-MoE_Learning_Trajectory_Prediction_Model_from_Multiple_Domains_for_Adaptive_CVPR_2025_paper.html",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=InUpEfpXQS",
+        "https://openaccess.thecvf.com/content/CVPR2025/html/Yang_Tra-MoE_Learning_Trajectory_Prediction_Model_from_Multiple_Domains_for_Adaptive_CVPR_2025_paper.html",
+        "https://wanglimin.github.io/publication.html"
+      ],
+      "identity_evidence": "ICLR 投稿与 CVPR 版的全部作者，以及 Tra-MoE 方法和跨域轨迹预测内容对应。王利民的论文目录列出 CVPR 正式版。",
       "venue": "ICLR 2025"
     }
   ]

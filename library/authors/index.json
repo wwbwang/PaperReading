@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T14:04:25.025488+00:00",
+  "updated_at": "2026-12-03T14:17:12.124420+00:00",
   "years": [
     2025,
     2026,
@@ -15277,9 +15277,9 @@
       "publications_url": "https://yang-song.net/publications/",
       "identity_verified_at": "2026-11-28",
       "publication_sources": {},
-      "evidence_retrieved_at": "2026-12-03T12:42:49.101596+00:00",
-      "verifiedCount": 4,
-      "candidateCount": 25,
+      "evidence_retrieved_at": "2026-12-03T14:17:01.488042+00:00",
+      "verifiedCount": 5,
+      "candidateCount": 24,
       "papers": [
         {
           "key": "wacv/2027/ba33d67fa2ff43ab2b109c6b",
@@ -15959,8 +15959,8 @@
             "Ni Lao",
             "Gengchen Mai"
           ],
-          "identity": "candidate",
-          "evidence_url": "",
+          "identity": "verified",
+          "evidence_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/011864a6ed5c1e1c8f580f2578985109-Paper-Conference.pdf#page=1",
           "paper_url": "https://openreview.net/forum?id=ghybX0Qlls",
           "pdf_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/011864a6ed5c1e1c8f580f2578985109-Paper-Conference.pdf",
           "rating_mean": 4.75,
@@ -22610,9 +22610,9 @@
       "publications_url": "https://yulunzhang.com/publications/",
       "identity_verified_at": "2026-11-29",
       "publication_sources": {},
-      "evidence_retrieved_at": "2026-12-03T14:04:13.757626+00:00",
-      "verifiedCount": 110,
-      "candidateCount": 7,
+      "evidence_retrieved_at": "2026-12-03T14:17:01.488042+00:00",
+      "verifiedCount": 113,
+      "candidateCount": 4,
       "papers": [
         {
           "key": "aaai/2026/271dd40764977dcb141a85d9",
@@ -25759,8 +25759,8 @@
             "Haoxuan Huang",
             "Jun Chen"
           ],
-          "identity": "candidate",
-          "evidence_url": "",
+          "identity": "verified",
+          "evidence_url": "https://openaccess.thecvf.com/content/CVPR2025W/NTIRE/papers/Chen_NTIRE_2025_Challenge_on_Image_Super-Resolution_x4_Methods_and_Results_CVPRW_2025_paper.pdf#page=1",
           "paper_url": "https://openaccess.thecvf.com/content/CVPR2025W/NTIRE/html/Chen_NTIRE_2025_Challenge_on_Image_Super-Resolution_x4_Methods_and_Results_CVPRW_2025_paper.html",
           "pdf_url": "https://openaccess.thecvf.com/content/CVPR2025W/NTIRE/papers/Chen_NTIRE_2025_Challenge_on_Image_Super-Resolution_x4_Methods_and_Results_CVPRW_2025_paper.pdf",
           "rating_mean": null,
@@ -25882,8 +25882,8 @@
             "Jinxing Liang",
             "Chenxin Yu"
           ],
-          "identity": "candidate",
-          "evidence_url": "",
+          "identity": "verified",
+          "evidence_url": "https://openaccess.thecvf.com/content/CVPR2025W/NTIRE/papers/Liu_NTIRE_2025_Challenge_on_Low_Light_Image_Enhancement_Methods_and_CVPRW_2025_paper.pdf#page=1",
           "paper_url": "https://openaccess.thecvf.com/content/CVPR2025W/NTIRE/html/Liu_NTIRE_2025_Challenge_on_Low_Light_Image_Enhancement_Methods_and_CVPRW_2025_paper.html",
           "pdf_url": "https://openaccess.thecvf.com/content/CVPR2025W/NTIRE/papers/Liu_NTIRE_2025_Challenge_on_Low_Light_Image_Enhancement_Methods_and_CVPRW_2025_paper.pdf",
           "rating_mean": null,
@@ -25954,8 +25954,8 @@
             "Hu Peng",
             "Chunming He"
           ],
-          "identity": "candidate",
-          "evidence_url": "",
+          "identity": "verified",
+          "evidence_url": "https://openaccess.thecvf.com/content/CVPR2025W/NTIRE/papers/Chen_NTIRE_2025_Challenge_on_Real-World_Face_Restoration_Methods_and_Results_CVPRW_2025_paper.pdf#page=1",
           "paper_url": "https://openaccess.thecvf.com/content/CVPR2025W/NTIRE/html/Chen_NTIRE_2025_Challenge_on_Real-World_Face_Restoration_Methods_and_Results_CVPRW_2025_paper.html",
           "pdf_url": "https://openaccess.thecvf.com/content/CVPR2025W/NTIRE/papers/Chen_NTIRE_2025_Challenge_on_Real-World_Face_Restoration_Methods_and_Results_CVPRW_2025_paper.pdf",
           "rating_mean": null,
@@ -27444,9 +27444,9 @@
       "publications_url": "https://jhc.sjtu.edu.cn/~xiaohongliu/publications/",
       "identity_verified_at": "2026-11-29",
       "publication_sources": {},
-      "evidence_retrieved_at": "2026-12-03T14:04:13.765119+00:00",
-      "verifiedCount": 76,
-      "candidateCount": 18,
+      "evidence_retrieved_at": "2026-12-03T14:17:01.488042+00:00",
+      "verifiedCount": 78,
+      "candidateCount": 16,
       "papers": [
         {
           "key": "aaai/2026/271dd40764977dcb141a85d9",
@@ -27950,8 +27950,8 @@
             "Guangtao Zhai",
             "Xiaohong Liu"
           ],
-          "identity": "candidate",
-          "evidence_url": "",
+          "identity": "verified",
+          "evidence_url": "https://link.springer.com/chapter/10.1007/978-3-032-37592-6_25",
           "paper_url": "https://openreview.net/forum?id=u1ChGXQEWa",
           "pdf_url": "https://openreview.net/pdf?id=u1ChGXQEWa",
           "rating_mean": 3.0,
@@ -29574,8 +29574,8 @@
             "Guangtao Zhai",
             "Weisi Lin"
           ],
-          "identity": "candidate",
-          "evidence_url": "",
+          "identity": "verified",
+          "evidence_url": "https://doi.org/10.1145/3746027.3758239",
           "paper_url": "https://openreview.net/forum?id=foKwWau15m",
           "pdf_url": "https://openreview.net/pdf?id=foKwWau15m",
           "rating_mean": 6.0,
@@ -32553,9 +32553,9 @@
       "publications_url": "https://orcid.org/0000-0002-3330-783X",
       "identity_verified_at": "2026-11-29",
       "publication_sources": {},
-      "evidence_retrieved_at": "2026-12-03T13:08:31.779406+00:00",
-      "verifiedCount": 92,
-      "candidateCount": 23,
+      "evidence_retrieved_at": "2026-12-03T14:17:01.488042+00:00",
+      "verifiedCount": 100,
+      "candidateCount": 15,
       "papers": [
         {
           "key": "pr/2027/f7b2e6754b5432c72aecbda3",
@@ -33369,8 +33369,8 @@
             "Xiaohe Wu",
             "Wangmeng Zuo"
           ],
-          "identity": "candidate",
-          "evidence_url": "",
+          "identity": "verified",
+          "evidence_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/6e1caf62e7074b95aaa8904d44e02054-Paper-Conference.pdf#page=1",
           "paper_url": "https://openreview.net/forum?id=buzIPnGxA8",
           "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/6e1caf62e7074b95aaa8904d44e02054-Paper-Conference.pdf",
           "rating_mean": 5.0,
@@ -33420,8 +33420,8 @@
             "Siwei Ma",
             "Shiliang Zhang"
           ],
-          "identity": "candidate",
-          "evidence_url": "",
+          "identity": "verified",
+          "evidence_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/2a8e6c09a1fd747e43a74710c79efdd5-Paper-Conference.pdf#page=1",
           "paper_url": "https://openreview.net/forum?id=JKIa2rTxdB",
           "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/2a8e6c09a1fd747e43a74710c79efdd5-Paper-Conference.pdf",
           "rating_mean": 5.5,
@@ -33496,8 +33496,8 @@
             "Hongzhi Zhang",
             "Wangmeng Zuo"
           ],
-          "identity": "candidate",
-          "evidence_url": "",
+          "identity": "verified",
+          "evidence_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/04fb0ea2010694af12735724a601a3b4-Paper-Conference.pdf#page=1",
           "paper_url": "https://openreview.net/forum?id=nDrZow7fCF",
           "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/04fb0ea2010694af12735724a601a3b4-Paper-Conference.pdf",
           "rating_mean": 6.0,
@@ -34691,8 +34691,8 @@
             "Zifei Yan",
             "Wangmeng Zuo"
           ],
-          "identity": "candidate",
-          "evidence_url": "",
+          "identity": "verified",
+          "evidence_url": "https://proceedings.iclr.cc/paper_files/paper/2025/file/ede6851dbcde82ed40d794b5b9958e9b-Paper-Conference.pdf#page=1",
           "paper_url": "https://iclr.cc/virtual/2025/poster/28212",
           "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2025/file/ede6851dbcde82ed40d794b5b9958e9b-Paper-Conference.pdf",
           "rating_mean": 6.0,
@@ -34715,8 +34715,8 @@
             "Yong Liu",
             "Lei Zhu"
           ],
-          "identity": "candidate",
-          "evidence_url": "",
+          "identity": "verified",
+          "evidence_url": "https://proceedings.iclr.cc/paper_files/paper/2025/file/906c860f1b7515a8ffec02dcdac74048-Paper-Conference.pdf#page=1",
           "paper_url": "https://openreview.net/forum?id=e0rQRMUhs7",
           "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2025/file/906c860f1b7515a8ffec02dcdac74048-Paper-Conference.pdf",
           "rating_mean": 6.6,
@@ -34763,8 +34763,8 @@
             "Yong Liu",
             "Lei Zhu"
           ],
-          "identity": "candidate",
-          "evidence_url": "",
+          "identity": "verified",
+          "evidence_url": "https://proceedings.iclr.cc/paper_files/paper/2025/file/a063ec362f0f0e9cfebd82236e7d6ee5-Paper-Conference.pdf#page=1",
           "paper_url": "https://iclr.cc/virtual/2025/poster/30797",
           "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2025/file/a063ec362f0f0e9cfebd82236e7d6ee5-Paper-Conference.pdf",
           "rating_mean": 6.0,
@@ -34785,8 +34785,8 @@
             "Lei Zhang",
             "Wangmeng Zuo"
           ],
-          "identity": "candidate",
-          "evidence_url": "",
+          "identity": "verified",
+          "evidence_url": "https://proceedings.iclr.cc/paper_files/paper/2025/file/a3769fddee1b20552d2490c4ff18b136-Paper-Conference.pdf#page=1",
           "paper_url": "https://iclr.cc/virtual/2025/poster/27930",
           "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2025/file/a3769fddee1b20552d2490c4ff18b136-Paper-Conference.pdf",
           "rating_mean": 6.666666666666667,
@@ -34978,8 +34978,8 @@
             "Wangmeng Zuo",
             "Qinghua Hu"
           ],
-          "identity": "candidate",
-          "evidence_url": "",
+          "identity": "verified",
+          "evidence_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/2f46ef5725a8eca24f7f24a17955ad1a-Paper-Conference.pdf#page=1",
           "paper_url": "https://openreview.net/forum?id=KOebVBmhqx",
           "pdf_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/2f46ef5725a8eca24f7f24a17955ad1a-Paper-Conference.pdf",
           "rating_mean": 4.0,
@@ -44651,9 +44651,9 @@
       "publications_url": "https://orcid.org/0000-0002-8865-7896",
       "identity_verified_at": "2026-11-29",
       "publication_sources": {},
-      "evidence_retrieved_at": "2026-12-03T12:09:37.549807+00:00",
-      "verifiedCount": 98,
-      "candidateCount": 24,
+      "evidence_retrieved_at": "2026-12-03T14:17:01.488042+00:00",
+      "verifiedCount": 101,
+      "candidateCount": 21,
       "papers": [
         {
           "key": "pr/2027/646e8307fecc019b19ebf248",
@@ -46544,8 +46544,8 @@
             "Jiaqi Wang",
             "Yuhang Zang"
           ],
-          "identity": "candidate",
-          "evidence_url": "",
+          "identity": "verified",
+          "evidence_url": "https://arxiv.org/html/2611.30193v1",
           "paper_url": "https://doi.org/10.1109/tpami.2026.3757374",
           "pdf_url": "",
           "rating_mean": null,
@@ -47182,8 +47182,8 @@
             "Dahua Lin",
             "Jiaqi Wang"
           ],
-          "identity": "candidate",
-          "evidence_url": "",
+          "identity": "verified",
+          "evidence_url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Bu_ByTheWay_Boost_Your_Text-to-Video_Generation_Model_to_Higher_Quality_in_CVPR_2025_paper.pdf#page=1",
           "paper_url": "https://openreview.net/forum?id=uzKG83YJ3t",
           "pdf_url": "https://openreview.net/pdf?id=uzKG83YJ3t",
           "rating_mean": 4.6,
@@ -47400,8 +47400,8 @@
             "Dahua Lin",
             "Ningyi Xu"
           ],
-          "identity": "candidate",
-          "evidence_url": "",
+          "identity": "verified",
+          "evidence_url": "https://proceedings.mlr.press/v267/yao25d.html",
           "paper_url": "https://openreview.net/forum?id=N80ER2he6l",
           "pdf_url": "https://openreview.net/pdf?id=N80ER2he6l",
           "rating_mean": 5.0,
@@ -48662,9 +48662,9 @@
       "publications_url": "https://wanglimin.github.io/publication.html",
       "identity_verified_at": "2026-11-29",
       "publication_sources": {},
-      "evidence_retrieved_at": "2026-12-03T10:55:00.176844+00:00",
-      "verifiedCount": 81,
-      "candidateCount": 11,
+      "evidence_retrieved_at": "2026-12-03T14:17:01.488042+00:00",
+      "verifiedCount": 83,
+      "candidateCount": 9,
       "papers": [
         {
           "key": "aaai/2026/3f50b21b5bbeba74f224786b",
@@ -50496,8 +50496,8 @@
             "Weiqiang Wang",
             "Limin Wang"
           ],
-          "identity": "candidate",
-          "evidence_url": "",
+          "identity": "verified",
+          "evidence_url": "https://proceedings.mlr.press/v267/huang25d.html",
           "paper_url": "https://openreview.net/forum?id=EispKqtw5B",
           "pdf_url": "https://openreview.net/pdf?id=EispKqtw5B",
           "rating_mean": 3.5,
@@ -50551,8 +50551,8 @@
             "Tong He",
             "Limin Wang"
           ],
-          "identity": "candidate",
-          "evidence_url": "",
+          "identity": "verified",
+          "evidence_url": "https://openaccess.thecvf.com/content/CVPR2025/html/Yang_Tra-MoE_Learning_Trajectory_Prediction_Model_from_Multiple_Domains_for_Adaptive_CVPR_2025_paper.html",
           "paper_url": "https://openreview.net/forum?id=InUpEfpXQS",
           "pdf_url": "https://openreview.net/pdf?id=InUpEfpXQS",
           "rating_mean": 3.5,

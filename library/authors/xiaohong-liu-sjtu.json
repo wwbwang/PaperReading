@@ -1,5 +1,5 @@
 {
-  "retrieved_at": "2026-12-03T14:04:13.765119+00:00",
+  "retrieved_at": "2026-12-03T14:17:01.488042+00:00",
   "sources": [
     {
       "url": "https://www.cs.sjtu.edu.cn/en/jiaoshiml/liuxiaohong.html",
@@ -585,6 +585,33 @@
         "https://jhc.sjtu.edu.cn/~xiaohongliu/publications/"
       ],
       "identity_evidence": "ICLR 公开署名与固定版作者稿的全部作者一致。作者项目连接该稿和 CVPR 改题版，CVF 论文及学校档案核实刘笑宏身份。ICLR 记录沿用撤回状态。",
+      "venue": "ICLR 2025"
+    },
+    {
+      "title": "CL-Gen: An Inference-Time Iterative Optimization Framework for Reference-Consistent Image Generation Based on Closed-Loop Control",
+      "url": "https://link.springer.com/chapter/10.1007/978-3-032-37592-6_25",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=u1ChGXQEWa",
+        "https://link.springer.com/chapter/10.1007/978-3-032-37592-6_25",
+        "https://github.com/zzdrill/From-Open-Loop-to-Closed-Loop",
+        "https://jhc.sjtu.edu.cn/~xiaohongliu/publications/"
+      ],
+      "identity_evidence": "公开 ICLR 投稿与 ECCV 正式版的作者及 PID 闭环方法一致。作者仓库和学校目录核实刘笑宏身份，ICLR 记录保留拒稿状态。",
+      "venue": "ICLR 2026"
+    },
+    {
+      "title": "CMC-Bench: Towards a New Paradigm of Visual Signal Compression",
+      "url": "https://doi.org/10.1145/3746027.3758239",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=foKwWau15m",
+        "https://doi.org/10.1145/3746027.3758239",
+        "https://github.com/Q-Future/CMC-Bench",
+        "https://orcid.org/0000-0001-6377-4730",
+        "https://jhc.sjtu.edu.cn/~xiaohongliu/publications/"
+      ],
+      "identity_evidence": "作者项目将早期 CMC-Bench 题名与 ACM 正式版对应。两版作者一致，刘笑宏及另一位作者的顺序有调整，出版方列出刘笑宏的上海交通大学单位与 ORCID。",
       "venue": "ICLR 2025"
     }
   ],

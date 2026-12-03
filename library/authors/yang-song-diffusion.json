@@ -1,5 +1,5 @@
 {
-  "retrieved_at": "2026-12-03T12:42:49.101596+00:00",
+  "retrieved_at": "2026-12-03T14:17:01.488042+00:00",
   "sources": [
     {
       "url": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/7e9c2053258b1bdd32ff2654802cd594-Abstract-Conference.html",
@@ -48,6 +48,20 @@
       "title": "SpeeDiff: Scalable Pixel-Anchored End-to-End Latent Diffusion Model",
       "venue": "CVPR 2026",
       "url": "https://media.eventhosts.cc/Conferences/CVPR2026/CVPR_main_conf_2026_15.pdf"
+    },
+    {
+      "title": "LocDiff: Identifying Locations on Earth by Diffusing in the Hilbert Space",
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/011864a6ed5c1e1c8f580f2578985109-Paper-Conference.pdf#page=1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=ghybX0Qlls",
+        "https://proceedings.neurips.cc/paper_files/paper/2025/file/011864a6ed5c1e1c8f580f2578985109-Paper-Conference.pdf#page=1",
+        "https://papers.neurips.cc/paper_files/paper/2025/hash/011864a6ed5c1e1c8f580f2578985109-Abstract-Conference.html",
+        "https://yang-song.net/"
+      ],
+      "identity_evidence": "NeurIPS 正式论文首页将 Yang Song 署名关联至 OpenAI，其公开学术履历证实该时期的任职。",
+      "venue": "NeurIPS 2025",
+      "publisher_source_sha256": "4eacf54050f7f6c7585db8e008d285450562abc8525e2ed319d0a21685013178"
     }
   ],
   "excluded_records": [

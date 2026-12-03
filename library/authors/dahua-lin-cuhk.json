@@ -1,5 +1,5 @@
 {
-  "retrieved_at": "2026-12-03T12:09:37.549807+00:00",
+  "retrieved_at": "2026-12-03T14:17:01.488042+00:00",
   "sources": [
     {
       "url": "https://research.cuhk.edu.hk/en/persons/dahua-lin/",
@@ -754,6 +754,46 @@
       ],
       "identity_evidence": "NeurIPS Spotlight 日程与作者稿对应，多位主要作者及 Dahua Lin 的署名一致。作者稿用早期副题，标注 Dahua Lin 为上海人工智能实验室通讯作者，其公开 ORCID 记录列出该任职。",
       "venue": "NeurIPS 2026"
+    },
+    {
+      "title": "BroadWay: Boost Your Text-to-Video Generation Model in a Training-free Way",
+      "url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Bu_ByTheWay_Boost_Your_Text-to-Video_Generation_Model_to_Higher_Quality_in_CVPR_2025_paper.pdf#page=1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=uzKG83YJ3t",
+        "https://openaccess.thecvf.com/content/CVPR2025/papers/Bu_ByTheWay_Boost_Your_Text-to-Video_Generation_Model_to_Higher_Quality_in_CVPR_2025_paper.pdf#page=1",
+        "https://github.com/Bujiazi/ByTheWay",
+        "https://research.cuhk.edu.hk/en/persons/dahua-lin/"
+      ],
+      "identity_evidence": "ICLR 公开投稿和 CVPR 正式版的全体署名及摘要技术描述对应。CVPR 正式版的题名改为 ByTheWay，林达华的单位编号含香港中文大学。",
+      "venue": "ICLR 2025"
+    },
+    {
+      "title": "OMNIBAL: TOWARDS FAST INSTRUCT-TUNING FOR VISION-LANGUAGE MODELS VIA OMNIVERSE COMPUTATION BALANCE",
+      "url": "https://proceedings.mlr.press/v267/yao25d.html",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=N80ER2he6l",
+        "https://proceedings.mlr.press/v267/yao25d.html",
+        "https://arxiv.org/abs/2407.20761",
+        "https://github.com/ModelTC/OmniBal",
+        "https://research.cuhk.edu.hk/en/persons/dahua-lin/"
+      ],
+      "identity_evidence": "公开 ICLR 投稿、项目与 ICML 正式版的 Omniverse 题名和全部署名对应，部分作者顺序有调整。正式论文首页可核对林达华的单位。",
+      "venue": "ICLR 2025"
+    },
+    {
+      "title": "Visual-RFT++: Extending Visual Reinforcement Fine-Tuning to Multimodal Tool Use",
+      "url": "https://arxiv.org/html/2611.30193v1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://doi.org/10.1109/tpami.2026.3757374",
+        "https://arxiv.org/html/2611.30193v1",
+        "https://liuziyu77.github.io/publications.html",
+        "https://research.cuhk.edu.hk/en/persons/dahua-lin/"
+      ],
+      "identity_evidence": "出版 DOI 的题名与全体署名匹配固定版作者稿，固定版中林达华的单位为香港中文大学，第一作者目录也列出 TPAMI 记录。",
+      "venue": "TPAMI 2026"
     }
   ]
 }

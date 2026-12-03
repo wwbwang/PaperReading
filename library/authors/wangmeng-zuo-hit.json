@@ -1,5 +1,5 @@
 {
-  "retrieved_at": "2026-12-03T13:08:31.779406+00:00",
+  "retrieved_at": "2026-12-03T14:17:01.488042+00:00",
   "sources": [
     {
       "url": "https://homepage.hit.edu.cn/wangmengzuo?lang=zh",
@@ -795,6 +795,110 @@
       ],
       "identity_evidence": "正式论文首页的通讯作者 Wangmeng Zuo 署哈尔滨工业大学，与该校教师档案一致。",
       "publisher_source_sha256": "7f0a71f08c26068116913d9abff031b2eda0bf6368803b6eb98ed0f19cc389d2"
+    },
+    {
+      "title": "DeAltHDR: Learning HDR Video Reconstruction from Degraded Alternating Exposure Sequences",
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/6e1caf62e7074b95aaa8904d44e02054-Paper-Conference.pdf#page=1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=buzIPnGxA8",
+        "https://proceedings.iclr.cc/paper_files/paper/2026/file/6e1caf62e7074b95aaa8904d44e02054-Paper-Conference.pdf#page=1",
+        "https://homepage.hit.edu.cn/wangmengzuo?lang=zh"
+      ],
+      "identity_evidence": "正式论文首页将左旺孟列为哈尔滨工业大学作者。",
+      "venue": "ICLR 2026",
+      "publisher_source_sha256": "619a81e02a9a4301e0c5aa6822f80c90d567f9a3e3e64ff59f08496ffb50f3ef"
+    },
+    {
+      "title": "MoSA: Motion-Coherent Human Video Generation via Structure-Appearance Decoupling",
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/2a8e6c09a1fd747e43a74710c79efdd5-Paper-Conference.pdf#page=1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=JKIa2rTxdB",
+        "https://proceedings.iclr.cc/paper_files/paper/2026/file/2a8e6c09a1fd747e43a74710c79efdd5-Paper-Conference.pdf#page=1",
+        "https://homepage.hit.edu.cn/wangmengzuo?lang=zh"
+      ],
+      "identity_evidence": "正式论文首页以单位编号将左旺孟及同组的张智璐关联至哈尔滨工业大学。",
+      "venue": "ICLR 2026",
+      "publisher_source_sha256": "7f9eac2a4c39815940269e010ea5f811f6645052df5db3c8b57257ec4256d313"
+    },
+    {
+      "title": "UniRestorer: Universal Image Restoration via Adaptively Estimating Image Degradation at Proper Granularity",
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/04fb0ea2010694af12735724a601a3b4-Paper-Conference.pdf#page=1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=nDrZow7fCF",
+        "https://proceedings.iclr.cc/paper_files/paper/2026/file/04fb0ea2010694af12735724a601a3b4-Paper-Conference.pdf#page=1",
+        "https://homepage.hit.edu.cn/wangmengzuo?lang=zh"
+      ],
+      "identity_evidence": "正式论文首页列左旺孟为哈尔滨工业大学通讯作者。",
+      "venue": "ICLR 2026",
+      "publisher_source_sha256": "0f29f908a20c1284ca9d5c983dce77818f4328d680ad493ef333536f3d722848"
+    },
+    {
+      "title": "Federated Residual Low-Rank Adaption of Large Language Models",
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2025/file/906c860f1b7515a8ffec02dcdac74048-Paper-Conference.pdf#page=1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=e0rQRMUhs7",
+        "https://proceedings.iclr.cc/paper_files/paper/2025/file/906c860f1b7515a8ffec02dcdac74048-Paper-Conference.pdf#page=1",
+        "https://homepage.hit.edu.cn/wangmengzuo?lang=zh"
+      ],
+      "identity_evidence": "正式论文首页列左旺孟的单位为哈尔滨工业大学及鹏城实验室。",
+      "venue": "ICLR 2025",
+      "publisher_source_sha256": "a0528c26078fb7a35bddd3063a80dd80bb8cf24042d34ca2c4ac223d50c0560e"
+    },
+    {
+      "title": "Exposure Bracketing Is All You Need For A High-Quality Image",
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2025/file/ede6851dbcde82ed40d794b5b9958e9b-Paper-Conference.pdf#page=1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://iclr.cc/virtual/2025/poster/28212",
+        "https://proceedings.iclr.cc/paper_files/paper/2025/file/ede6851dbcde82ed40d794b5b9958e9b-Paper-Conference.pdf#page=1",
+        "https://homepage.hit.edu.cn/wangmengzuo?lang=zh",
+        "https://github.com/cszhilu1998/BracketIRE"
+      ],
+      "identity_evidence": "正式论文首页与作者项目均将左旺孟列为哈尔滨工业大学作者。",
+      "venue": "ICLR 2025"
+    },
+    {
+      "title": "On the Importance of Language-driven Representation Learning for Heterogeneous Federated Learning",
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2025/file/a063ec362f0f0e9cfebd82236e7d6ee5-Paper-Conference.pdf#page=1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://iclr.cc/virtual/2025/poster/30797",
+        "https://proceedings.iclr.cc/paper_files/paper/2025/file/a063ec362f0f0e9cfebd82236e7d6ee5-Paper-Conference.pdf#page=1",
+        "https://homepage.hit.edu.cn/wangmengzuo?lang=zh",
+        "https://github.com/IAMJackYan/FedGLCL"
+      ],
+      "identity_evidence": "正式论文首页列左旺孟的单位为哈尔滨工业大学及鹏城实验室。",
+      "venue": "ICLR 2025"
+    },
+    {
+      "title": "Visual-O1: Understanding Ambiguous Instructions via Multi-modal Multi-turn Chain-of-thoughts Reasoning",
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2025/file/a3769fddee1b20552d2490c4ff18b136-Paper-Conference.pdf#page=1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://iclr.cc/virtual/2025/poster/27930",
+        "https://proceedings.iclr.cc/paper_files/paper/2025/file/a3769fddee1b20552d2490c4ff18b136-Paper-Conference.pdf#page=1",
+        "https://homepage.hit.edu.cn/wangmengzuo?lang=zh",
+        "https://kodenii.github.io/research/"
+      ],
+      "identity_evidence": "正式论文首页列左旺孟为哈尔滨工业大学及鹏城实验室通讯作者。",
+      "venue": "ICLR 2025"
+    },
+    {
+      "title": "RoomEditor: High-Fidelity Furniture Synthesis with Parameter-Sharing U-Net",
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/2f46ef5725a8eca24f7f24a17955ad1a-Paper-Conference.pdf#page=1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=KOebVBmhqx",
+        "https://proceedings.neurips.cc/paper_files/paper/2025/file/2f46ef5725a8eca24f7f24a17955ad1a-Paper-Conference.pdf#page=1",
+        "https://homepage.hit.edu.cn/wangmengzuo?lang=zh"
+      ],
+      "identity_evidence": "正式论文首页将左旺孟署名关联至哈尔滨工业大学。",
+      "venue": "NeurIPS 2025",
+      "publisher_source_sha256": "c121e9f636f108d1d593deb296b2de01a6c2da4a6833379f6a6153e7b26afa88"
     }
   ]
 }
