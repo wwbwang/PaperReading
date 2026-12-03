@@ -1,5 +1,5 @@
 {
-  "retrieved_at": "2026-12-03T14:34:37.056140+00:00",
+  "retrieved_at": "2026-12-03T14:52:37.205844+00:00",
   "sources": [
     {
       "url": "https://sites.google.com/site/indexlzhu/publication-list",
@@ -989,6 +989,34 @@
         "https://neurips.cc/virtual/2026/poster/152803"
       ],
       "identity_evidence": "本人目录的同届 Static-to-Dynamic 使用早期副题，六位作者姓名及顺序与当前官方论文一致。"
+    },
+    {
+      "title": "Learning Label-Efficient Interpretable Medical Image Diagnosis via Semi-supervised Hypergraph Concept Bottleneck Model",
+      "url": "https://arxiv.org/html/2606.01698v1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=fY48DWfUQM",
+        "https://arxiv.org/html/2606.01698v1",
+        "https://yijun-yang.github.io/",
+        "https://sites.google.com/site/indexlzhu/publication-list",
+        "https://github.com/LoDeResearch/HyperCBM"
+      ],
+      "identity_evidence": "ICLR 公开记录的题名与固定作者稿一致，作者稿列 Lei Zhu 为通讯作者。第一作者Yijun Yang的成果页列出该工作，并将导师 Lei Zhu 链接到港科大（广州）的个人主页。",
+      "venue": "ICLR 2026"
+    },
+    {
+      "title": "Online Agglomerative Pooling for Scalable Self-Supervised Universal Segmentation",
+      "url": "https://ojs.aaai.org/index.php/AAAI/article/download/38105/42067#page=1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=d32d9fE5lG",
+        "https://ojs.aaai.org/index.php/AAAI/article/download/38105/42067#page=1",
+        "https://arxiv.org/abs/2508.06995",
+        "https://sites.google.com/site/indexlzhu/publication-list"
+      ],
+      "identity_evidence": "ICLR 公开撤回记录署名 Huihui Xu 与 Lei Zhu，并描述以凝聚池化生成伪分割掩码的工作。后续 AAAI 正式论文由同一位第一作者署名，通讯作者 Lei Zhu 的署名单位及邮箱核实为港科大（广州）。原撤回记录仍使用自己的题名和两位作者。",
+      "venue": "ICLR 2025",
+      "publisher_source_sha256": "4300637e94e725dffe00cc9c1fc15c289ebb2ffe2969cf303e39975af1130535"
     }
   ],
   "excluded_records": [

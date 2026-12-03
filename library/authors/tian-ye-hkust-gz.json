@@ -1,5 +1,5 @@
 {
-  "retrieved_at": "2026-12-03T14:34:37.056140+00:00",
+  "retrieved_at": "2026-12-03T14:52:37.205844+00:00",
   "sources": [
     {
       "url": "https://owen718.github.io/pubs/",
@@ -288,6 +288,19 @@
       ],
       "identity_evidence": "CVF 正式论文首页将 Tian Ye 的单位列为香港科技大学（广州）。第一作者公开稿与正式论文的六位作者及单位一致。",
       "venue": "ICCV 2025"
+    },
+    {
+      "title": "The Blessing of Smooth Initialization for Video Diffusion Models",
+      "url": "https://klayand.github.io/",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=QIp1YUqgCB",
+        "https://klayand.github.io/",
+        "https://www.bimsa.cn/zh-CN/detail/yfcai.html",
+        "https://owen718.github.io/"
+      ],
+      "identity_evidence": "ICLR 公开撤回记录的七位署名与合作者 Zikai Zhou 的同题目录一致，北京雁栖湖应用数学研究院的 Yunfeng Cai 成果目录也列出此稿。Shitong Shao、Lichen Bai、Zikai Zhou、Tian Ye 和 Zeke Xie 的署名组合与港科大（广州）Tian Ye 目录中的扩散模型训练工作一致。",
+      "venue": "ICLR 2025"
     }
   ],
   "excluded_records": [

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T14:42:38.111827+00:00",
+  "updated_at": "2026-12-03T14:52:47.699580+00:00",
   "years": [
     2025,
     2026,
@@ -7684,9 +7684,9 @@
       "publications_url": "https://xinntao.github.io/",
       "identity_verified_at": "2026-11-29",
       "publication_sources": {},
-      "evidence_retrieved_at": "2026-12-03T09:43:32.116122+00:00",
-      "verifiedCount": 54,
-      "candidateCount": 4,
+      "evidence_retrieved_at": "2026-12-03T14:52:37.205844+00:00",
+      "verifiedCount": 55,
+      "candidateCount": 3,
       "papers": [
         {
           "key": "cvpr/2026/5a33f8fe4d6f73302a2dfcf7",
@@ -9129,8 +9129,8 @@
             "Ying Shan",
             "Yinqiang Zheng"
           ],
-          "identity": "candidate",
-          "evidence_url": "",
+          "identity": "verified",
+          "evidence_url": "https://arxiv.org/html/2412.14531v1",
           "paper_url": "https://openreview.net/forum?id=1fC4ytCAgb",
           "pdf_url": "https://openreview.net/pdf?id=1fC4ytCAgb",
           "rating_mean": 4.2,
@@ -10513,9 +10513,9 @@
         "https://owen718.github.io/pubs/": "tian-ye",
         "https://sites.google.com/site/indexlzhu/publication-list": "numbered"
       },
-      "evidence_retrieved_at": "2026-12-03T14:34:37.056140+00:00",
-      "verifiedCount": 28,
-      "candidateCount": 17,
+      "evidence_retrieved_at": "2026-12-03T14:52:37.205844+00:00",
+      "verifiedCount": 29,
+      "candidateCount": 16,
       "papers": [
         {
           "key": "pr/2027/053452a77c0c82096cff77b0",
@@ -11660,8 +11660,8 @@
             "Kaishun Wu",
             "Zeke Xie"
           ],
-          "identity": "candidate",
-          "evidence_url": "",
+          "identity": "verified",
+          "evidence_url": "https://klayand.github.io/",
           "paper_url": "https://openreview.net/forum?id=QIp1YUqgCB",
           "pdf_url": "https://openreview.net/pdf?id=QIp1YUqgCB",
           "rating_mean": 4.333333333333333,
@@ -12253,9 +12253,9 @@
         "https://sites.google.com/site/indexlzhu/publication-list": "numbered",
         "https://owen718.github.io/pubs/": "tian-ye"
       },
-      "evidence_retrieved_at": "2026-12-03T14:34:37.056140+00:00",
-      "verifiedCount": 50,
-      "candidateCount": 12,
+      "evidence_retrieved_at": "2026-12-03T14:52:37.205844+00:00",
+      "verifiedCount": 52,
+      "candidateCount": 10,
       "papers": [
         {
           "key": "pr/2027/d28db330089c27d3e10c201e",
@@ -12637,8 +12637,8 @@
             "Jing Qin",
             "Lei Zhu"
           ],
-          "identity": "candidate",
-          "evidence_url": "",
+          "identity": "verified",
+          "evidence_url": "https://arxiv.org/html/2606.01698v1",
           "paper_url": "https://openreview.net/forum?id=fY48DWfUQM",
           "pdf_url": "https://openreview.net/pdf?id=fY48DWfUQM",
           "rating_mean": 4.0,
@@ -13737,8 +13737,8 @@
             "Huihui Xu",
             "Lei Zhu"
           ],
-          "identity": "candidate",
-          "evidence_url": "",
+          "identity": "verified",
+          "evidence_url": "https://ojs.aaai.org/index.php/AAAI/article/download/38105/42067#page=1",
           "paper_url": "https://openreview.net/forum?id=d32d9fE5lG",
           "pdf_url": "https://openreview.net/pdf?id=d32d9fE5lG",
           "rating_mean": 4.666666666666667,

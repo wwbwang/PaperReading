@@ -1,5 +1,5 @@
 {
-  "retrieved_at": "2026-12-03T09:43:32.116122+00:00",
+  "retrieved_at": "2026-12-03T14:52:37.205844+00:00",
   "sources": [
     {
       "url": "https://xpixel.group/publication.html",
@@ -718,6 +718,19 @@
         "https://xinntao.github.io/"
       ],
       "identity_evidence": "Any2Caption 作者稿和第一作者目录与该公开投稿的副标题和完整署名一致，固定版作者稿列出王鑫涛的快手单位。"
+    },
+    {
+      "title": "Self-Conditioned Diffusion Model for Consistent Human Image and Video Synthesis",
+      "url": "https://arxiv.org/html/2412.14531v1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=1fC4ytCAgb",
+        "https://arxiv.org/html/2412.14531v1",
+        "https://github.com/ljzycmd/SCD",
+        "https://xinntao.github.io/"
+      ],
+      "identity_evidence": "ICLR 的公开撤回记录与固定作者稿列相同七位作者，第四与第三署名顺序在作者稿中有调整。作者稿将 Xintao Wang 的单位列为腾讯 ARC，项目页对应同一工作。",
+      "venue": "ICLR 2025"
     }
   ],
   "excluded_records": [
