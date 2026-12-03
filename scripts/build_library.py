@@ -95,10 +95,11 @@ def conference_count_display(entry, source, *, public_submissions=None):
     collected = entry["paperCount"]
     if verified and submitted is None and (approximate := verified.get("approximate_counts")):
         accepted = f"{admitted:,}" if admitted is not None else f'约 {approximate["accepted"]:,}'
+        accepted_label = verified.get("approximate_accepted_label", "录取") if admitted is None else "录取"
         total = f'{approximate["submitted"]:,}'
         submitted_label = verified.get("submitted_label", "投稿")
-        return (f"<span>录取</span> {accepted} · <span>{html.escape(submitted_label)}</span>约 {total}",
-                f"录取 {accepted}，{submitted_label}约 {total}{scope_detail}；本地收录 {collected:,}")
+        return (f"<span>{html.escape(accepted_label)}</span> {accepted} · <span>{html.escape(submitted_label)}</span>约 {total}",
+                f"{accepted_label} {accepted}，{submitted_label}约 {total}{scope_detail}；本地收录 {collected:,}")
     if verified and admitted is None and submitted is None and listed is None:
         if (published := verified.get("proceedings_count")) is not None:
             return (f"<span>已刊</span> {published:,} · <span>总投稿待核实</span>",

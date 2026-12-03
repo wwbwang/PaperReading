@@ -234,7 +234,7 @@ ICASSP 2025 补入 IEEE ICASSPW 独立论文集的 64 篇论文。逐篇核对 I
 
 ICASSP 2025 的 2,167 个 Poster 标签和 620 个 Oral 标签可打开官方日程所列的海报及幻灯片。其余 476 个 Poster、153 个 Oral 标签直达本站保存的官方场次条目，显示场次编号、印度当地时段和会场。按 IEEE 文献编号或唯一题名关联论文。若同一报告列有多个资料版本且无法确定版本，链接到日程条目。运行 `python scripts/sync_icassp_2025_posters.py` 可从本地日程快照复核，随后重建该年份页面。[ICASSP 2025 官方日程](https://icassp25.conflux.events/program) · [本站日程存档](http://localhost:8000/icassp/2025/program.html)
 
-ICASSP 2026 首页采用 IEEE SPS 组委会访谈的约 4,800 篇录取和约 11,200 篇常规投稿。访谈的录取数为各类论文合计。详情另列当地会务承办方报告的 4,750 篇录取，以及含期刊展示的公开名单 4,589 个编号。参会团队报告的 11,120 篇在详情单列。 [IEEE SPS 组委会访谈](https://signalprocessingsociety.org/our-story/news-updates/2026/06/meet-icassp-2026-organizers-ana-isabel-perez-neira-and-xavier-mestre) · [会务承办方会后报告](https://www.youtube.com/watch?v=K2qfb_JVn7w)
+ICASSP 2026 首页显示 IEEE SPS 组委会访谈的各类录取约 4,800 篇、常规投稿约 11,200 篇。两项数据的统计范围不同。详情另列当地会务承办方报告的 4,750 篇录取，以及含期刊展示的公开名单 4,589 个编号。参会团队报告的 11,120 篇在详情单列。 [IEEE SPS 组委会访谈](https://signalprocessingsociety.org/our-story/news-updates/2026/06/meet-icassp-2026-organizers-ana-isabel-perez-neira-and-xavier-mestre) · [会务承办方会后报告](https://www.youtube.com/watch?v=K2qfb_JVn7w)
 
 ICASSP 2026 按 148 个口头场次和 385 个海报场次核对了 880 条 Oral 与 3,788 个海报展位。两个展位对应同一篇论文的重复出版记录，按论文去重后有 3,787 篇 Poster。其中 4,517 篇关联 IEEE 会议论文集，147 篇确认为期刊论文展示，3 条暂按官方日程收录。逐条核对记录保存在本地 `library/icassp/2026/raw/official-program.jsonl`，展示筛选的论文 ID 保存在 `library/presentations/other.json`。[官方日程](https://cmsworkshops.com/ICASSP2026/technical_program.php) · [期刊论文展示规则](https://2026.ieeeicassp.org/publishing-and-paper-presentation-options/)
 
