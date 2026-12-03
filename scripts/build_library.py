@@ -33,6 +33,7 @@ from scripts.paper_links import matched_related_source, valid_forum, verified_li
 from scripts.paper_topics import prepare_snapshot_ranking
 from scripts.search_index import MIN_INDEXED_PAPERS, prepare_search_index
 from scripts.snapshot_chunks import reuse_latest_chunks
+from scripts.snapshot_indexes import compact_edition, edition_publication
 from scripts.build_iclr_web import compress, installed_builder, snapshot as iclr_snapshot, ARTIFACT_IDS, LARGE_SNAPSHOT_BYTES
 from scripts.author_tracking import build_tracking
 from scripts.review_coverage import review_policy
@@ -558,6 +559,20 @@ section li:has(.program-anchor:target) {{ background: var(--soft); outline: 2px 
 
 
 def build_one(venue, year, project=None, builder=None):
+    dist = WEB / "dist"
+    with edition_publication(dist, venue, year) as edition:
+        publish_edition(venue, year, project, builder)
+        try:
+            indexes, chunks, savings = compact_edition(dist, edition, apply=True)
+        except (OSError, ValueError) as exc:
+            print(f"Snapshot archive deferred for {venue} {year}: {exc}", file=sys.stderr, flush=True)
+        else:
+            if indexes or chunks:
+                print(f"Archived {indexes} indexes and {chunks} detail chunks for {venue} {year}, "
+                      f"saved {savings / 2**20:.1f} MiB", flush=True)
+
+
+def publish_edition(venue, year, project, builder):
     dist = WEB / "dist"
     target = dist / venue / str(year)
     digest = hashlib.sha256()

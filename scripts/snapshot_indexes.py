@@ -1,4 +1,4 @@
-"""Archive inactive search indexes without expiring their snapshot URLs."""
+"""Archive inactive search indexes and detail chunks without expiring snapshot URLs."""
 
 import argparse
 from concurrent.futures import ThreadPoolExecutor
@@ -17,9 +17,18 @@ from tempfile import NamedTemporaryFile
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 
-from scripts.snapshot_chunks import revision_directories
+from scripts.snapshot_chunks import REVISION, archive_chunks, revision_directories
 
 INDEX_NAME = "_search.sqlite3"
+
+
+@contextmanager
+def edition_publication(dist, venue, year):
+    edition = dist / "data" / venue / str(year)
+    edition.mkdir(parents=True, exist_ok=True)
+    with (edition / "_publication.lock").open("ab") as lock:
+        fcntl.flock(lock, fcntl.LOCK_EX)
+        yield edition
 
 
 def archive_path(path):
@@ -103,29 +112,48 @@ def retained_revisions(dist, edition):
         for bootstrap in delivered.glob("snapshot.*.json"):
             metadata = json.loads(bootstrap.read_text())["iclr"]
             active.add(metadata["revision"])
-        return active
+        return active if all(REVISION.fullmatch(revision) for revision in active) else None
     except (OSError, ValueError, KeyError, TypeError):
         return None
+
+
+def compact_edition(dist, edition, *, apply=False):
+    active = retained_revisions(dist, edition)
+    if not active:
+        return 0, 0, 0
+    indexes = chunks = savings = 0
+    for revision in revision_directories(edition):
+        if revision.name in active:
+            continue
+        search = revision / INDEX_NAME
+        if search.is_file():
+            size = archive_index(search) if apply else search.stat().st_blocks * 512
+            indexes += size > 0
+            savings += size
+        count, size = archive_chunks(revision, apply=apply)
+        chunks += count
+        savings += size
+    return indexes, chunks, savings
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--dist", type=Path, default=ROOT / "web/dist")
-    parser.add_argument("--apply", action="store_true", help="Verify and compress inactive search indexes")
+    parser.add_argument("--apply", action="store_true", help="Verify and archive inactive indexes and detail chunks")
     args = parser.parse_args()
     dist = args.dist.resolve()
-    candidates = []
-    for edition in sorted((dist / "data").glob("*/20[0-9][0-9]")):
-        if active := retained_revisions(dist, edition):
-            candidates.extend(revision / INDEX_NAME for revision in revision_directories(edition)
-                              if revision.name not in active and (revision / INDEX_NAME).is_file())
+    def compact(edition):
+        with edition_publication(dist, edition.parent.name, edition.name):
+            return compact_edition(dist, edition, apply=args.apply)
+
+    editions = sorted(path for path in (dist / "data").glob("*/20[0-9][0-9]") if path.is_dir())
+    with ThreadPoolExecutor(max_workers=4) as pool:
+        results = list(pool.map(compact, editions))
+    indexes, chunks, savings = (sum(row[column] for row in results) for column in range(3))
     if args.apply:
-        with ThreadPoolExecutor(max_workers=4) as pool:
-            savings = list(pool.map(archive_index, candidates))
-        print(f"Archived {sum(size > 0 for size in savings)} indexes, saved {sum(savings) / 2**30:.2f} GiB")
+        print(f"Archived {indexes:,} indexes and {chunks:,} detail chunks, saved {savings / 2**30:.2f} GiB")
     else:
-        total = sum(path.stat().st_blocks * 512 for path in candidates)
-        print(f"{len(candidates)} inactive indexes occupy {total / 2**30:.2f} GiB before compression")
+        print(f"Eligible: {indexes:,} indexes and {chunks:,} detail chunks, up to {savings / 2**30:.2f} GiB before compression")
 
 
 if __name__ == "__main__":

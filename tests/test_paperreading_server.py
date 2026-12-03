@@ -292,6 +292,31 @@ class ServerTests(unittest.TestCase):
         with self.client.open(self.base + f"/data/iclr/2027/{self.revision}/00.json") as response:
             self.assertIn("immutable", response.headers["Cache-Control"])
 
+    def test_archived_detail_url_serves_same_bytes_to_gzip_and_identity_clients(self):
+        folder = self.directory / "data/iclr/2027" / self.revision
+        archived = folder / "f5.json.gz"
+        content = '{"paper":{"abstract":"原摘要"}}'.encode()
+        archived.write_bytes(gzip.compress(content))
+        self.addCleanup(archived.unlink)
+        url = self.base + f"/data/iclr/2027/{self.revision}/f5.json"
+        for encoding in ("gzip", "identity"):
+            headers = {"Accept-Encoding": encoding}
+            with self.subTest(encoding=encoding), self.client.open(Request(url, headers=headers)) as response:
+                body = response.read()
+                self.assertEqual(int(response.headers["Content-Length"]), len(body))
+                self.assertEqual(response.headers["Content-Type"], "application/json")
+                self.assertIn("immutable", response.headers["Cache-Control"])
+                self.assertEqual(response.headers["Vary"], "Accept-Encoding")
+                self.assertEqual(response.headers["Content-Encoding"], "gzip" if encoding == "gzip" else None)
+                self.assertEqual(gzip.decompress(body) if encoding == "gzip" else body, content)
+                headers["If-None-Match"] = response.headers["ETag"]
+            with self.assertRaises(HTTPError) as cached:
+                self.client.open(Request(url, headers=headers))
+            self.assertEqual(cached.exception.code, 304)
+        with self.client.open(Request(url, method="HEAD")) as response:
+            self.assertEqual(int(response.headers["Content-Length"]), len(content))
+            self.assertEqual(response.read(), b"")
+
     def test_static_brotli_negotiates_and_revalidates_the_selected_encoding(self):
         source = self.directory / "brotli-test.html"
         source.write_bytes(b"PaperReading")

@@ -1,13 +1,18 @@
 """Read original abstracts from an edition's immutable detail files."""
 from collections import defaultdict
 from functools import lru_cache
+import gzip
 import hashlib
 import json
 
 
 @lru_cache(maxsize=8)
 def _chunk_abstracts(path):
-    with path.open() as source:
+    try:
+        source = path.open()
+    except FileNotFoundError:
+        source = gzip.open(path.with_suffix(".json.gz"), "rt", encoding="utf-8")
+    with source:
         rows = json.load(source)
     return {paper_id: row.get("abstract") or row.get("preprint_abstract") or ""
             for paper_id, row in rows.items()}

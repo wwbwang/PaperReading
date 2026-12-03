@@ -3,6 +3,7 @@
 import argparse
 from collections import defaultdict
 import errno
+import gzip
 import hashlib
 import os
 from pathlib import Path
@@ -13,6 +14,7 @@ from uuid import uuid4
 
 REVISION = re.compile(r"[0-9a-f]{64}")
 CHUNK = re.compile(r"[0-9a-f]{1,2}\.json(?:\.gz)?")
+RAW_CHUNK = re.compile(r"[0-9a-f]{1,2}\.json")
 
 
 def revision_directories(edition):
@@ -95,6 +97,34 @@ def reuse_latest_chunks(assets, edition):
     if revisions:
         latest = max(revisions, key=lambda path: path.stat().st_mtime_ns)
         deduplicate_chunks([latest, assets], apply=True, targets={assets})
+
+
+def archive_chunks(revision, *, apply=False):
+    """Drop redundant raw files only after verifying their gzip representation."""
+    archived = saved = 0
+    for path in revision.iterdir():
+        if not RAW_CHUNK.fullmatch(path.name) or path.is_symlink():
+            continue
+        zipped = path.with_suffix(".json.gz")
+        if zipped.is_symlink():
+            continue
+        try:
+            with path.open("rb") as raw, zipped.open("rb") as compressed:
+                source = os.fstat(raw.fileno())
+                variant = os.fstat(compressed.fileno())
+                with gzip.GzipFile(fileobj=compressed) as decoded:
+                    if hashlib.file_digest(raw, "sha256").digest() != hashlib.file_digest(decoded, "sha256").digest():
+                        continue
+            if file_version(path.lstat()) != file_version(source) or file_version(zipped.lstat()) != file_version(variant):
+                continue
+            if apply:
+                path.unlink()
+            archived += 1
+            if source.st_nlink == 1:
+                saved += source.st_blocks * 512
+        except (FileNotFoundError, IsADirectoryError, EOFError, gzip.BadGzipFile):
+            continue
+    return archived, saved
 
 
 def main():

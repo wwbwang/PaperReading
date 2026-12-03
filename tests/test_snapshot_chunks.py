@@ -1,13 +1,46 @@
 import gzip
+import hashlib
+import json
 import os
 from pathlib import Path
 import tempfile
 import unittest
 
+from scripts.snapshot_abstracts import archived_abstracts
 from scripts.snapshot_chunks import deduplicate_chunks, reuse_latest_chunks
+from scripts.snapshot_indexes import compact_edition
 
 
 class SnapshotChunkTests(unittest.TestCase):
+    def test_compaction_preserves_deployed_and_previous_chunks_and_verifies_the_archive(self):
+        with tempfile.TemporaryDirectory() as directory:
+            dist = Path(directory)
+            edition = dist / "data" / "iclr" / "2027"
+            deployed = dist / "iclr" / "2027"
+            deployed.mkdir(parents=True)
+            current, previous, historical = (edition / (name * 64) for name in "abc")
+            stamp = {"requiredFiles": [str((current / "_search.sqlite3").relative_to(dist))]}
+            (deployed / "authored-build.json").write_text(json.dumps(stamp))
+            (deployed / "snapshot.previous.json").write_text(json.dumps({"iclr": {"revision": previous.name}}))
+            paper_id = "prior-paper"
+            chunk = hashlib.sha256(paper_id.encode()).hexdigest()[:2] + ".json"
+            payload = json.dumps({paper_id: {"abstract": "Original abstract"}})
+            for revision in (current, previous, historical):
+                revision.mkdir(parents=True)
+                (revision / chunk).write_text(payload)
+                (revision / (chunk + ".gz")).write_bytes(gzip.compress(payload.encode()))
+            mismatched = historical / ("00.json" if chunk != "00.json" else "01.json")
+            mismatched.write_text("{}")
+            mismatched.with_suffix(".json.gz").write_bytes(gzip.compress(b'{"different":true}'))
+
+            self.assertEqual(compact_edition(dist, edition)[1], 1)
+            self.assertTrue((historical / chunk).is_file())
+            self.assertEqual(compact_edition(dist, edition, apply=True)[1], 1)
+            self.assertFalse((historical / chunk).exists())
+            self.assertTrue((current / chunk).is_file())
+            self.assertTrue((previous / chunk).is_file())
+            self.assertTrue(mismatched.is_file())
+            self.assertEqual(archived_abstracts(historical, [paper_id]), {paper_id: "Original abstract"})
     def test_historical_urls_and_valid_gzip_survive_repeated_deduplication(self):
         with tempfile.TemporaryDirectory() as directory:
             edition = Path(directory)

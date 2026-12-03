@@ -34,6 +34,8 @@ from scripts.search_subtopics import expand_parent, expansion_candidates, matche
 from scripts.browser_viewer import proxy_browser
 from scripts.paper_venues import VENUES, valid_dataset
 
+DETAIL_PATH = re.compile(r"data/[a-z0-9-]+/20\d{2}/[a-f0-9]{64}/[0-9a-f]{1,2}\.json")
+
 
 def dashboard_snapshot_name(path, file_version):
     """Read the snapshot reference from the current dashboard HTML."""
@@ -439,6 +441,8 @@ class DashboardHandler(SimpleHTTPRequestHandler):
         try:
             source_stat = path.stat()
         except FileNotFoundError:
+            if DETAIL_PATH.fullmatch(path.relative_to(self.directory).as_posix()):
+                return self.archived_chunk(path)
             self.send_error(404, "Not found")
             return None
         if not S_ISREG(source_stat.st_mode):
@@ -459,6 +463,8 @@ class DashboardHandler(SimpleHTTPRequestHandler):
             try:
                 stream = path.open("rb")
             except (FileNotFoundError, IsADirectoryError):
+                if DETAIL_PATH.fullmatch(path.relative_to(self.directory).as_posix()):
+                    return self.archived_chunk(path)
                 self.send_error(404, "Not found")
                 return None
             # A build can replace the file between path lookup and open.
@@ -487,6 +493,43 @@ class DashboardHandler(SimpleHTTPRequestHandler):
         self.send_header("Content-Length", str(stat.st_size))
         if coding != "identity":
             self.send_header("Content-Encoding", coding)
+        self.end_headers()
+        return stream
+
+    def archived_chunk(self, path):
+        variant = path.with_suffix(".json.gz")
+        try:
+            stream = variant.open("rb")
+        except (FileNotFoundError, IsADirectoryError):
+            self.send_error(404, "Not found")
+            return None
+        stat = os.fstat(stream.fileno())
+        compressed = self.accepts_gzip()
+        coding = "gzip" if compressed else "archived-identity"
+        etag = f'"{stat.st_mtime_ns:x}-{stat.st_size:x}-{coding}"'
+        cached = self.headers.get("If-None-Match") == etag
+        length = stat.st_size
+        if not cached and not compressed:
+            try:
+                with stream:
+                    body = gzip.decompress(stream.read())
+            except (OSError, EOFError):
+                self.send_error(503, "Snapshot detail unavailable")
+                return None
+            stream = io.BytesIO(body)
+            length = len(body)
+        self.send_response(304 if cached else 200)
+        self.send_header("ETag", etag)
+        self.send_header("Vary", "Accept-Encoding")
+        self.send_header("Cache-Control", "public, max-age=31536000, immutable")
+        if cached:
+            stream.close()
+            self.end_headers()
+            return None
+        self.send_header("Content-Type", self.guess_type(str(path)))
+        self.send_header("Content-Length", str(length))
+        if compressed:
+            self.send_header("Content-Encoding", "gzip")
         self.end_headers()
         return stream
 
