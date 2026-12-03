@@ -591,8 +591,8 @@
     "submitted": null,
     "acceptance_list_count": 649,
     "proceedings_count": 635,
-    "scope": "公开名单以完成终稿提交及版权移交为准。已关联的出版 DOI 与 IEEE 在 Crossref 登记的会议论文集逐条一致。参会机构 KDDI 总合研究所报告约 650 篇录取。论文作者 Wataru Ikeda 报告录取率 38.6%，未列统计范围或分母。大会精确录取数和总投稿数待核实",
-    "verified_at": "2026-12-02",
+    "scope": "公开录取名单列 649 篇已完成终稿提交及版权移交的常规与特别场次论文。12 月 3 日将本地 635 个出版 DOI 与 IEEE 在 Crossref 登记的主会论文集逐条比对，集合一致。IEEE SPS 会后报道未公布总投稿数。KDDI 总合研究所报告约 650 篇录取，论文作者 Wataru Ikeda 披露的 38.6% 未说明分母或统计范围",
+    "verified_at": "2026-12-03",
     "sources": [
       {
         "label": "IEEE ICIP 录取名单发布公告及统计口径",
@@ -617,6 +617,10 @@
       {
         "label": "论文作者 Wataru Ikeda 披露的录取率（未列分母）",
         "url": "https://wataru823.github.io/showcase-en.html#:~:text=Acceptance%2038.6%25"
+      },
+      {
+        "label": "IEEE SPS 官方会后报道",
+        "url": "https://signalprocessingsociety.org/our-story/news-updates/2026/10/icip-2026-recap-innovation-inspiration-and-future-imaging-tampere"
       }
     ]
   },
@@ -647,7 +651,7 @@
     ]
   },
   "icassp/2026": {
-    "accepted": 4750,
+    "accepted": null,
     "submitted": null,
     "acceptance_list_count": 4589,
     "approximate_counts": {
@@ -655,8 +659,8 @@
       "submitted": 11200
     },
     "submitted_label": "常规投稿",
-    "scope": "大会当地会务承办方报告委员会录取 4,750 篇。IEEE SPS 采访组委会时给出的数值为录取约 4,800 篇、常规投稿近 11,200 篇。哈尔滨工业大学（深圳）人类语言技术研究团队另报告 11,120 篇有效投稿，CityU CALAS 团队也报告了 11,120 篇投稿。两项参会团队的统计仅供参照，精确官方分母待核实。公开录取名单另列 4,589 个唯一编号，含已发表期刊论文的会议展示。",
-    "verified_at": "2026-11-29",
+    "scope": "IEEE SPS 的组委会访谈报告常规投稿近 11,200 篇、各类论文合计录取近 4,800 篇。两数口径不同。当地会务承办方另报告委员会录取 4,750 篇。哈尔滨工业大学（深圳）、香港城市大学和南开大学的参会团队均报告 11,120 篇投稿，其中哈工大（深圳）明确标为有效投稿。公开录取名单列有 4,589 个编号，含已发表期刊论文的会议展示。精确官方录取数及同口径投稿数仍待核实",
+    "verified_at": "2026-12-03",
     "sources": [
       {
         "label": "当地会务承办方 Grupo RiC 的会后报告",
@@ -685,6 +689,10 @@
       {
         "label": "CityU CALAS 参会团队报告的投稿数",
         "url": "https://cityuhk-calas.github.io/news/26-01-18-camilla-paper/"
+      },
+      {
+        "label": "南开大学参会报告的投稿数",
+        "url": "https://nbjl.nankai.edu.cn/2025/0701/c12124a594967/page.htm"
       }
     ]
   },
