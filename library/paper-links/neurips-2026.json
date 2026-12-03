@@ -2802,7 +2802,14 @@
     "arxiv_url": "https://arxiv.org/abs/2606.27510v2",
     "arxiv_title": "The Curse of Multiple Mediators: Hidden Interaction Effects in Activation Patching",
     "arxiv_author_roster_hash": "1e70390c7f6176711f61be3f81b81f9d83e6583ef7ac5ef60630cce7bcf11a1e",
-    "source_url": "https://api.datacite.org/dois/10.48550/arxiv.2606.27510"
+    "source_url": "https://api.datacite.org/dois/10.48550/arxiv.2606.27510",
+    "related_source": {
+      "title": "The Curse of Multiple Mediators: Hidden Interaction Effects in Activation Patching",
+      "original_url": "https://neurips.cc/virtual/2026/poster/154497",
+      "url": "https://neurips.cc/media/PosterPDFs/NeurIPS%202026/154497.png",
+      "label": "NeurIPS 官方海报",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/154497"
+    }
   },
   "ByO41cYGxg": {
     "schedule_url": "https://neurips.cc/virtual/2026/poster/154659",
@@ -21611,7 +21618,14 @@
     "arxiv_url": "https://arxiv.org/abs/2605.08254v1",
     "arxiv_title": "HyperTransport: Amortized Conditioning of T2I Generative Models",
     "arxiv_author_roster_hash": "0e798c783eba205636f57dbf6d61290cc88fdb82944edd2ada74f96135d47e1e",
-    "source_url": "https://api.datacite.org/dois/10.48550/arxiv.2605.08254"
+    "source_url": "https://api.datacite.org/dois/10.48550/arxiv.2605.08254",
+    "related_source": {
+      "title": "HyperTransport: Amortized Conditioning of T2I Generative Models",
+      "original_url": "https://neurips.cc/virtual/2026/poster/152624",
+      "url": "https://neurips.cc/media/PosterPDFs/NeurIPS%202026/152624.png",
+      "label": "NeurIPS 官方海报",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/152624"
+    }
   },
   "RhzOixWu51": {
     "arxiv_url": "https://arxiv.org/abs/2609.24209v2",
@@ -72302,6 +72316,24 @@
       "url": "https://neurips.cc/media/PosterPDFs/NeurIPS%202026/149344.png",
       "label": "NeurIPS 官方海报",
       "evidence_url": "https://neurips.cc/virtual/2026/poster/149344"
+    }
+  },
+  "AV3w1FufSn": {
+    "related_source": {
+      "title": "On the Convergence of Success Conditioning for Policy Optimization",
+      "original_url": "https://neurips.cc/virtual/2026/poster/154843",
+      "url": "https://neurips.cc/media/PosterPDFs/NeurIPS%202026/154843.png",
+      "label": "NeurIPS 官方海报",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/154843"
+    }
+  },
+  "e9NgLNzzGp": {
+    "related_source": {
+      "title": "NeuroSynTheos: Learning to Accelerate Counterexample-Guided Reactive Synthesis Modulo Theories",
+      "original_url": "https://neurips.cc/virtual/2026/poster/150943",
+      "url": "https://neurips.cc/media/PosterPDFs/NeurIPS%202026/150943.png",
+      "label": "NeurIPS 官方海报",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/150943"
     }
   }
 }
