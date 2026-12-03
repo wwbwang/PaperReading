@@ -546,10 +546,9 @@ def supplement(year, cache):
         destination.parent.mkdir(parents=True, exist_ok=True)
         write_papers(destination, previous)
     record_research_pdf_links(year, local, events, tracks, source, DATA / "paper-links")
-    if year == 2026:
-        count = record_program_resources(year, [*previous, *local], events, tracks, DATA / "paper-links")
-        if count:
-            print(f"NeurIPS {year}: added {count:,} official program resources", flush=True)
+    count = record_program_resources(year, [*previous, *local], events, tracks, DATA / "paper-links")
+    if count:
+        print(f"NeurIPS {year}: updated resources for {count:,} official program papers", flush=True)
 
 
 if __name__ == "__main__":

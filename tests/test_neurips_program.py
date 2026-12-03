@@ -307,6 +307,31 @@ class NeurIPSProgramTests(unittest.TestCase):
         self.assertEqual(paper["program_type"], "Creative AI Track")
         self.assertEqual(list(creative_publications(cache, {paper["id"]})), [])
 
+    def test_2025_sync_keeps_project_and_official_poster_together(self):
+        paper = {"id": "abcDef1234", "title": "Published paper", "status": "Poster",
+                 "paper_url": "https://openreview.net/forum?id=abcDef1234"}
+        project = "https://github.com/author/project"
+        poster = "/media/PosterPDFs/NeurIPS%202025/123.png"
+        event = {"id": 123, "name": paper["title"], "paper_url": paper["paper_url"], "url": project,
+                 "eventtype": "Poster", "decision": "Accept (Poster)", "visible": True,
+                 "virtualsite_url": "/virtual/2025/poster/123",
+                 "sourceurl": "https://openreview.net/group?id=NeurIPS.cc/2025/Conference",
+                 "eventmedia": [{"visible": True, "type": "Poster", "name": "Poster", "file": poster}]}
+        cache = Mock()
+        cache.json.return_value = {"count": 1, "results": [event]}
+        with tempfile.TemporaryDirectory() as folder:
+            root = Path(folder)
+            snapshot = root / "neurips/2025/papers.jsonl"
+            snapshot.parent.mkdir(parents=True)
+            snapshot.write_text(json.dumps(paper) + "\n")
+            with patch("scripts.sync_neurips_program.DATA", root), patch(
+                "scripts.sync_neurips_program.creative_publications", return_value=()
+            ):
+                supplement(2025, cache)
+            links = json.loads((root / "paper-links/neurips-2025.json").read_text())[paper["id"]]
+            self.assertEqual(links["related_source"]["url"], project)
+            self.assertEqual(links["presentation_media"]["url"], "https://neurips.cc" + poster)
+
     def test_2026_schedule_joins_abstracts_and_omits_invited_talks(self):
         venue = "https://openreview.net/group?id=NeurIPS.cc/2026/"
         event = {"eventtype": "Poster", "sourceurl": venue + "Evaluations_and_Datasets_Track",
