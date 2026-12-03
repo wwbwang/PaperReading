@@ -29,7 +29,7 @@ from scripts.abstract_backfill import OPENALEX_JOURNAL_ABSTRACT, is_author_prepr
 from scripts.daily_papers import refresh_daily_feed
 from scripts.external_abstracts import PUBLICATION_NOTICE_STATUSES
 from scripts.paper_keywords import keyword_search_text
-from scripts.paper_links import matched_related_source, valid_forum, verified_links
+from scripts.paper_links import matched_related_source, publication_doi_links, valid_forum, verified_links
 from scripts.paper_topics import prepare_snapshot_ranking
 from scripts.search_index import MIN_INDEXED_PAPERS, prepare_search_index
 from scripts.snapshot_chunks import reuse_latest_chunks
@@ -223,6 +223,9 @@ def snapshot(venue, year, assets):
     arxiv_sources = arxiv_source_links(papers)
     if arxiv_sources:
         revision_inputs["arxiv_sources"] = arxiv_sources
+    publication_dois = publication_doi_links(venue, year, papers)
+    if publication_dois:
+        revision_inputs["publication_dois"] = publication_dois
     related_sources = {paper["id"]: source for paper in papers
                        if (source := matched_related_source(paper, links.get(paper["id"], {})))}
     if related_sources:
@@ -274,6 +277,8 @@ def snapshot(venue, year, assets):
             detail["review_forum_id"] = review_forums[paper["id"]]
         if arxiv_url := paper.get("arxiv_url") or arxiv_sources.get(paper["id"]):
             detail["arxiv_url"] = arxiv_url
+        if doi_url := publication_dois.get(paper["id"]):
+            detail["doi_url"] = doi_url
         if related := related_sources.get(paper["id"]):
             detail["related_source"] = related
         if paper.get("title_aliases"):
@@ -635,6 +640,7 @@ def publish_edition(venue, year, project, builder):
     inputs.extend(ROOT / "scripts" / name for name in ("abstract_backfill.py", "paper_links.py", "paper_topics.py", "search_index.py",
                                                         "snapshot_abstracts.py"))
     inputs.append(ROOT / f"library/paper-links/{venue}-{year}.json")
+    inputs.append(ROOT / f"library/publications/{venue}-{year}-dois.jsonl")
     inputs.append(ROOT / f"iclr{year}/manifest.json" if venue == "iclr" and year in (2026, 2027) else ROOT / "library" / venue / str(year) / "manifest.json")
     if venue == "iclr" and year in (2026, 2027):
         inputs.append(ROOT / f"library/iclr/{year}/program-titles.jsonl")

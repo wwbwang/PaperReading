@@ -55,6 +55,22 @@ def verified_links(venue, year, directory=LINKS):
     return json.loads(path.read_text()) if path.is_file() else {}
 
 
+def publication_doi_links(venue, year, papers, directory=LINKS.parent / "publications"):
+    path = directory / f"{venue}-{year}-dois.jsonl"
+    if not path.is_file():
+        return {}
+    associations = {}
+    dois = set()
+    with path.open() as stream:
+        for record in map(json.loads, stream):
+            doi, url = record["doi"], record["paper_url"]
+            if not re.fullmatch(r"10\.1109/[a-z0-9.]+", doi) or doi in dois or url in associations:
+                raise ValueError(f"Invalid or duplicate publication DOI in {path.name}")
+            associations[url] = f"https://doi.org/{doi}"
+            dois.add(doi)
+    return {paper["id"]: link for paper in papers if (link := associations.get(paper.get("paper_url")))}
+
+
 def matched_related_source(paper, record):
     link = record.get("related_source")
     if (link and link["original_url"] in (paper.get("paper_url"), paper.get("previous_paper_url"))
