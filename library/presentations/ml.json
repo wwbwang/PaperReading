@@ -80440,7 +80440,7 @@
   },
   "neurips/2026": {
     "source": "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
-    "scheduleNote": "按官方结构化日程的论坛 ID 合并场次。主赛道日程共 7,894 篇，含 113 篇 Oral、291 篇 Spotlight。Evaluations and Datasets 日程共 970 篇，含 15 篇 Oral、32 篇 Spotlight。Position 日程共 137 篇，含 5 篇 Oral、11 篇 Spotlight。结构化日程列出 8,997 篇有海报场次和展位的研究论文。",
+    "scheduleNote": "按官方结构化日程的论坛 ID 合并场次。主赛道日程共 7,895 篇，含 113 篇 Oral、291 篇 Spotlight。Evaluations and Datasets 日程共 970 篇，含 15 篇 Oral、32 篇 Spotlight。Position 日程共 137 篇，含 5 篇 Oral、11 篇 Spotlight。结构化日程列出 8,998 篇有海报场次和展位的研究论文。",
     "mainPosterPages": {
       "1NNDe1C284": "https://neurips.cc/virtual/2026/poster/155984",
       "82yEbCFK30": "https://neurips.cc/virtual/2026/poster/155141",
@@ -83847,6 +83847,7 @@
         "GgBCKP1QOb",
         "GgJJI06sBX",
         "GgN3oK68Eu",
+        "GgTOMpnG1o",
         "Ggocm0VXS9",
         "GgruvAw5m1",
         "Gi4Lt0IJph",
@@ -87030,7 +87031,6 @@
         "cC5lywZ79h",
         "cCEnSuNLxJ",
         "cCWvLZocDZ",
-        "cDRO2AY7N6",
         "cDWOMIJrbJ",
         "cELixXL3SO",
         "cEP6vewR7h",
@@ -87407,6 +87407,7 @@
         "ejeR3w4yxG",
         "ejpcbuLKfg",
         "ejx2oNUnIp",
+        "ek5KY0D3CL",
         "ekD79mlpR7",
         "ekOExPyuZS",
         "ekcAe9KkIt",
@@ -90480,7 +90481,7 @@
     },
     "verified_at": "2026-12-02",
     "officialCounts": {
-      "Poster": 8999
+      "Poster": 9000
     },
     "mainOralPages": {
       "MHeZHmPRnt": "https://neurips.cc/virtual/2026/loc/paris/oral/153301"
@@ -92857,6 +92858,7 @@
         "GgBCKP1QOb": "https://neurips.cc/virtual/2026/poster/140094",
         "GgJJI06sBX": "https://neurips.cc/virtual/2026/poster/154039",
         "GgN3oK68Eu": "https://neurips.cc/virtual/2026/poster/140093",
+        "GgTOMpnG1o": "https://neurips.cc/virtual/2026/poster/154038",
         "Ggocm0VXS9": "https://neurips.cc/virtual/2026/poster/154037",
         "GgruvAw5m1": "https://neurips.cc/virtual/2026/poster/154036",
         "Gi4Lt0IJph": "https://neurips.cc/virtual/2026/poster/154035",
@@ -96040,7 +96042,6 @@
         "cC5lywZ79h": "https://neurips.cc/virtual/2026/poster/151202",
         "cCEnSuNLxJ": "https://neurips.cc/virtual/2026/poster/139250",
         "cCWvLZocDZ": "https://neurips.cc/virtual/2026/poster/151201",
-        "cDRO2AY7N6": "https://neurips.cc/virtual/2026/poster/151200",
         "cDWOMIJrbJ": "https://neurips.cc/virtual/2026/poster/151199",
         "cELixXL3SO": "https://neurips.cc/virtual/2026/poster/151198",
         "cEP6vewR7h": "https://neurips.cc/virtual/2026/poster/151197",
@@ -96417,6 +96418,7 @@
         "ejeR3w4yxG": "https://neurips.cc/virtual/2026/poster/150876",
         "ejpcbuLKfg": "https://neurips.cc/virtual/2026/poster/150875",
         "ejx2oNUnIp": "https://neurips.cc/virtual/2026/poster/139202",
+        "ek5KY0D3CL": "https://neurips.cc/virtual/2026/poster/150874",
         "ekD79mlpR7": "https://neurips.cc/virtual/2026/poster/150873",
         "ekOExPyuZS": "https://neurips.cc/virtual/2026/poster/150872",
         "ekcAe9KkIt": "https://neurips.cc/virtual/2026/poster/150871",

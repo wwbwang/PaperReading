@@ -14847,7 +14847,14 @@
     "arxiv_url": "https://arxiv.org/abs/2606.21873v1",
     "arxiv_title": "One-Bit Clustering for Two Component Sub-Gaussian Mixture Models",
     "arxiv_author_roster_hash": "20a0852f2f185736dafb8a1da347e5ee36a4d7a0e2e775e51098f80032207bc6",
-    "source_url": "https://api.datacite.org/dois/10.48550/arxiv.2606.21873"
+    "source_url": "https://api.datacite.org/dois/10.48550/arxiv.2606.21873",
+    "related_source": {
+      "title": "One-Bit Clustering for Two Component Sub-Gaussian Mixture Models",
+      "original_url": "https://neurips.cc/virtual/2026/poster/154018",
+      "url": "https://neurips.cc/media/PosterPDFs/NeurIPS%202026/154018.png",
+      "label": "NeurIPS 官方海报",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/154018"
+    }
   },
   "GqheFyyPQn": {
     "arxiv_url": "https://arxiv.org/abs/2605.11497v3",
@@ -27361,7 +27368,14 @@
     "arxiv_url": "https://arxiv.org/abs/2604.25891v1",
     "arxiv_title": "Conditional misalignment: common interventions can hide emergent misalignment behind contextual triggers",
     "arxiv_author_roster_hash": "76d1a7f93400f7aca1938f4da5b5b0d6e6ae0442c1a4fe60c9181e70b9269f47",
-    "source_url": "https://api.datacite.org/dois/10.48550/arxiv.2604.25891"
+    "source_url": "https://api.datacite.org/dois/10.48550/arxiv.2604.25891",
+    "related_source": {
+      "title": "Conditional misalignment: common interventions can hide emergent misalignment behind contextual triggers",
+      "original_url": "https://neurips.cc/virtual/2026/poster/151278",
+      "url": "https://neurips.cc/media/PosterPDFs/NeurIPS%202026/151278.png",
+      "label": "NeurIPS 官方海报",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/151278"
+    }
   },
   "ba7kfTovXS": {
     "arxiv_url": "https://arxiv.org/abs/2605.20943v2",
@@ -31144,7 +31158,14 @@
     "arxiv_url": "https://arxiv.org/abs/2602.08901v3",
     "arxiv_title": "Mitigating Memorization Where It Happens",
     "arxiv_author_roster_hash": "cb437e527f02df09c51debdb0744773cbcaa7c4463fbd5c7a099f5aceeee6fb3",
-    "source_url": "https://api.datacite.org/dois/10.48550/arxiv.2602.08901"
+    "source_url": "https://api.datacite.org/dois/10.48550/arxiv.2602.08901",
+    "related_source": {
+      "title": "Mitigating Memorization Where It Happens",
+      "original_url": "https://neurips.cc/virtual/2026/poster/150519",
+      "url": "https://neurips.cc/media/PosterPDFs/NeurIPS%202026/150519.png",
+      "label": "NeurIPS 官方海报",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/150519"
+    }
   },
   "hWOJLeN1yx": {
     "arxiv_url": "https://arxiv.org/abs/2606.03871v2",
@@ -69444,5 +69465,41 @@
     "arxiv_title": "ProPolar: Progressive Polar Decomposition for  Implicit Neural Representations",
     "arxiv_author_roster_hash": "b04379b479ff9f946ce92ed3ab44d99cc7710c0b1769a1dc24acd8d1818b9482",
     "source_url": "https://arxiv.org/abs/2611.33567v1"
+  },
+  "dYzwuQl3Yd": {
+    "related_source": {
+      "title": "Testing and Estimation of Contextual Generalized Thurstone Models",
+      "original_url": "https://openreview.net/forum?id=dYzwuQl3Yd",
+      "url": "https://neurips.cc/media/PosterPDFs/NeurIPS%202026/151021.png",
+      "label": "NeurIPS 官方海报",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/151021"
+    }
+  },
+  "1VRjEYWcHX": {
+    "related_source": {
+      "title": "Orthogonal Sparse Subgraph Alignment for Structure-Function Coupling in Brain Networks",
+      "original_url": "https://neurips.cc/virtual/2026/poster/155965",
+      "url": "https://rampageoppa.github.io/projects/ossa/",
+      "label": "官方日程列出的资源",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/155965"
+    }
+  },
+  "AW3Yb9jstt": {
+    "related_source": {
+      "title": "Render Structure Uncertainty for HTML Repair in  MLLM-based UI-to-Code Generation",
+      "original_url": "https://neurips.cc/virtual/2026/poster/154842",
+      "url": "https://neurips.cc/media/PosterPDFs/NeurIPS%202026/154842.png",
+      "label": "NeurIPS 官方海报",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/154842"
+    }
+  },
+  "f4bSbN3cg8": {
+    "related_source": {
+      "title": "Behaviour4All: A Dependency-Aware Toolkit for in-the-wild Facial Behaviour Analysis",
+      "original_url": "https://neurips.cc/virtual/2026/poster/150818",
+      "url": "https://neurips.cc/media/PosterPDFs/NeurIPS%202026/150818.png",
+      "label": "NeurIPS 官方海报",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/150818"
+    }
   }
 }
