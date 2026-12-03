@@ -192,6 +192,8 @@ NeurIPS 2025 已关联三赛道正式论文集的全部 5,823 篇，包括主赛
 
 12 月 3 日 16:59 UTC 版结构化日程按论坛 ID 去重后列出 7,891 篇主赛道论文、970 篇评估与数据集论文和 137 篇立场论文。五篇未列于结构化日程的主赛道海报均可从官方单篇页核实场次与展位。计入这五篇及两项 Creative AI 展示后，Poster 筛选有 9,001 篇。本次补入 3 张官方海报和 1 份官方幻灯片。[官方结构化日程](https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json) · [官方单篇海报页示例](https://neurips.cc/virtual/2026/poster/152458)
 
+12 月 3 日 17:34 UTC 版结构化日程列出主赛道 7,892 篇、评估与数据集赛道 970 篇、立场论文赛道 137 篇。另从官方单篇页核对 4 项主赛道海报的题名、时段和展位。加上 Creative AI 的 2 项展示，Poster 筛选仍为 9,001 篇。新增 6 张官方海报和 1 份幻灯片入口。[官方结构化日程](https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json) · [单篇场次示例](https://neurips.cc/virtual/2026/poster/149893) · [官方幻灯片](https://neurips.cc/media/neurips-2026/Slides/149584.pdf)
+
 NeurIPS 与 ICML 的 2025／2026 届共 **26,376 个 Oral、Spotlight 或 Poster 标签**可打开对应官方记录。同篇有口头和海报时，两个标签分别链接各自场次。NeurIPS 2025 在圣迭戈和墨西哥城均有口头场次的论文，标签优先打开主会场。6 篇立场论文的 Oral 标签连接大会列明其论文的两场专题讨论。ICML 的 Spotlight 指向官网标注该级别的海报页。可运行 `python scripts/sync_ml_presentation_links.py` 复核本地日程。 [NeurIPS 2025 日程](https://neurips.cc/virtual/2025/calendar) · [立场讨论一](https://neurips.cc/virtual/2025/panel/128225) · [立场讨论二](https://neurips.cc/virtual/2025/panel/128226) · [ICML 2025 日程](https://icml.cc/static/virtual/data/icml-2025-orals-posters.json) · [ICML 2026 日程](https://icml.cc/static/virtual/data/icml-2026-orals-posters.json)
 
 NeurIPS 2025 Creative AI 正式论文集的 64 篇论文已按题名、完整署名及摘要关联四场官方海报日程。逐篇海报页列出的 OpenReview 论坛中，补入 39 个入口，另按官方海报修正 1 个此前从镜像关联的入口。同一篇有两个官方记录时采用此前已核实的论坛。公开 notes 接口抽查返回 HTTP 403，按论坛 ID 核对 Twice-Told Critiques 的 NeurIPS 固定归档亦无匹配。 [Creative AI 第一场官方日程](https://neurips.cc/virtual/2025/loc/san-diego/session/129139) · [逐篇核对依据](library/paper-links/neurips-2025.json) · [Twice-Told 固定归档](https://huggingface.co/datasets/IlyaGusev/twicetold/blob/ea182f9e6518266b665ee16f9a9da2ba1d8ab41d/final/reviews/NeurIPS.parquet)
@@ -338,6 +340,8 @@ python scripts/backup_papers.py restore .runtime/review-backups/paper-snapshots.
 同日更新论文备份到 156,067 条记录，并在独立目录恢复核对 217 个文件。ICLR 2025 的正式 PDF 与原审稿论坛关联保存在恢复后的规范化论文中，ICLR 2026 的对应记录随仓库版本保存。
 
 同日将论文备份更新至 16:12 UTC 的 ICLR 2027 镜像版本，恢复后复核全部 217 个文件和 156,067 条目录记录。ICLR 2027 的 42,762 个论坛、126,400 条评分和撤稿状态与发布的快照一致。
+
+刷新 ACCV 官方来源后再次独立恢复 217 个文件，确认备份同时包含 ACCV 的 378 条记录、两份新来源响应，以及上述 ICLR 2027 快照。
 
 ## 抓取、更新与运行
 
@@ -543,6 +547,8 @@ ACCV 2026 再补入 5 个作者资料入口。Robust Local Optimization 和 Chai
 12 月 3 日按论文首页题名与全部署名补入 PhysGA 和 TAOSV 的摘要、原始关键词及上海交大作者实验室托管的 PDF。两条记录均保存 PDF 的 SHA-256。另为 MACRO、MomentumDiff、Learning Across Layers and Time、NOLA-IR 补入作者仓库，MomentumDiff 标为简化版复现代码。378 篇中仍有 212 篇暂缺可核实的摘要。 [上海交大实验室论文目录](https://cvl.sjtu.edu.cn/publications/paper) · [官方日程](https://accv2026.org/conference-program/) · [逐篇资源关联](library/paper-links/accv-2026.json)
 
 12 月 3 日再查，CVF 论文集仍返回 404。按 212 条缺少可读摘要的记录及已知旧题名核对 DataCite 的 arXiv 登记，本次未匹配到新的作者稿。逐篇核实另补入一条作者目录的摘要入口和三条作者或院校的论文目录入口，剩 211 条暂缺摘要。另用 ACCV 2024 官方论文集的首、中、末三篇实测了现有摘要和 PDF 导入流程。 [CVF 往届论文集](https://openaccess.thecvf.com/ACCV2024?day=all) · [北海道大学录取说明](https://www-lmd.ist.hokudai.ac.jp/news/23831/) · [中研院论文目录](https://homepage.citi.sinica.edu.tw/pages/pullpull/publications_en.html)
+
+12 月 3 日 17:32 UTC 刷新 ACCV 官方录取名单和日程，378 条记录的题名、署名和场次逐条核对一致。站内有 129 条摘要、36 条单独标注的作者稿摘要和 2 条外部摘要入口，仍有 211 条待补。[官方录取名单](https://accv2026.org/accepted-papers/) · [官方日程](https://accv2026.org/conference-program/)
 
 按官方日程题名及完整署名，为 VERTAG 补入作者发布的代码、方法介绍与评测资源入口，为 Borrowed Realism 补入第一作者的录取说明。两篇的正式摘要仍待公开。 [VERTAG 作者仓库](https://github.com/spaces-lalala/VERTAG) · [ACCV 官方日程](https://accv2026.org/conference-program/)
 

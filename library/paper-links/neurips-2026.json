@@ -7499,7 +7499,14 @@
     "arxiv_url": "https://arxiv.org/abs/2605.25608v2",
     "arxiv_title": "Learning Sparse Compositional Functions with Norm-Constrained Neural Networks",
     "arxiv_author_roster_hash": "beba975e1bafe70989565b242a41dda35c54fe1ae0f36ac0a630a1c8c26f11da",
-    "source_url": "https://api.datacite.org/dois/10.48550/arxiv.2605.25608"
+    "source_url": "https://api.datacite.org/dois/10.48550/arxiv.2605.25608",
+    "related_source": {
+      "title": "Learning Sparse Compositional Functions with Norm-Constrained Neural Networks",
+      "original_url": "https://openreview.net/forum?id=4ENSvTY3pc",
+      "url": "https://neurips.cc/media/PosterPDFs/NeurIPS%202026/155615.png",
+      "label": "NeurIPS 官方海报",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/155615"
+    }
   },
   "4EYWJe33bO": {
     "arxiv_url": "https://arxiv.org/abs/2611.09082v1",
@@ -9141,7 +9148,14 @@
     "arxiv_url": "https://arxiv.org/abs/2605.07483v3",
     "arxiv_title": "Does Your Neural Network Extrapolate? Feature Engineering as Identifiability Bias for OOD Generalization",
     "arxiv_author_roster_hash": "1dcbbd52a16c37fc2b72fc3cbc813fe5ab40459852ed471d3a078153c49e44ac",
-    "source_url": "https://api.datacite.org/dois/10.48550/arxiv.2605.07483"
+    "source_url": "https://api.datacite.org/dois/10.48550/arxiv.2605.07483",
+    "related_source": {
+      "title": "Does Your Neural Network Extrapolate? Feature Engineering as Identifiability Bias for OOD Generalization",
+      "original_url": "https://openreview.net/forum?id=7Df6LrvRJh",
+      "url": "https://neurips.cc/media/PosterPDFs/NeurIPS%202026/155236.png",
+      "label": "NeurIPS 官方海报",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/155236"
+    }
   },
   "7ERjBgSwbw": {
     "arxiv_url": "https://arxiv.org/abs/2605.14854v4",
@@ -20882,7 +20896,14 @@
     "arxiv_url": "https://arxiv.org/abs/2609.18901v1",
     "arxiv_title": "Fast Learning Rates for Physics-Informed Kernel Methods",
     "arxiv_author_roster_hash": "5e067aed4b21daf4adbd142366ca410b5e72caa9adf9eb3ac1ec4421f23b1426",
-    "source_url": "https://api.datacite.org/dois/10.48550/arxiv.2609.18901"
+    "source_url": "https://api.datacite.org/dois/10.48550/arxiv.2609.18901",
+    "related_source": {
+      "title": "Fast Learning Rates for Physics-Informed Kernel Methods",
+      "original_url": "https://neurips.cc/virtual/2026/poster/152762",
+      "url": "https://neurips.cc/media/PosterPDFs/NeurIPS%202026/152762.png",
+      "label": "NeurIPS 官方海报",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/152762"
+    }
   },
   "QZ4uureDLB": {
     "arxiv_url": "https://arxiv.org/abs/2605.15010v2",
@@ -72245,6 +72266,42 @@
       "url": "https://neurips.cc/media/neurips-2026/Slides/139488.pdf",
       "label": "NeurIPS 官方幻灯片",
       "evidence_url": "https://neurips.cc/virtual/2026/poster/139488"
+    }
+  },
+  "cQI5rogy6E": {
+    "related_source": {
+      "title": "How well behaved is finite dimensional Diffusion Maps embedding?",
+      "original_url": "https://neurips.cc/virtual/2026/poster/151178",
+      "url": "https://neurips.cc/media/PosterPDFs/NeurIPS%202026/151178.png",
+      "label": "NeurIPS 官方海报",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/151178"
+    }
+  },
+  "p124P8VSQH": {
+    "related_source": {
+      "title": "Glance Before You Tell: Anomaly-Guided 3D Radiology Report Generation with Heat-Conduction Slice Encoders",
+      "original_url": "https://neurips.cc/virtual/2026/poster/149584",
+      "url": "https://neurips.cc/media/neurips-2026/Slides/149584.pdf",
+      "label": "NeurIPS 官方幻灯片",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/149584"
+    }
+  },
+  "61rEbqQcpq": {
+    "related_source": {
+      "title": "Endowing Your Vision-Language-Action Model with a Predictive Mind",
+      "original_url": "https://openreview.net/forum?id=61rEbqQcpq",
+      "url": "https://neurips.cc/media/PosterPDFs/NeurIPS%202026/155390.png",
+      "label": "NeurIPS 官方海报",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/155390"
+    }
+  },
+  "qndRcwc5T4": {
+    "related_source": {
+      "title": "Towards Realistic Conversational Multimodal Instruction Following",
+      "original_url": "https://neurips.cc/virtual/2026/poster/149344",
+      "url": "https://neurips.cc/media/PosterPDFs/NeurIPS%202026/149344.png",
+      "label": "NeurIPS 官方海报",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/149344"
     }
   }
 }
