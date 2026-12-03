@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T09:18:03.676316+00:00",
+  "updated_at": "2026-12-03T09:33:49.619560+00:00",
   "years": [
     2025,
     2026,
@@ -38549,9 +38549,9 @@
       "publications_url": "https://orcid.org/0000-0002-1478-0402",
       "identity_verified_at": "2026-11-29",
       "publication_sources": {},
-      "evidence_retrieved_at": "2026-12-03T07:55:49.559971+00:00",
-      "verifiedCount": 115,
-      "candidateCount": 11,
+      "evidence_retrieved_at": "2026-12-03T09:33:19.539408+00:00",
+      "verifiedCount": 116,
+      "candidateCount": 10,
       "papers": [
         {
           "key": "pr/2027/78e7867c7099a9fde5f6c067",
@@ -39095,8 +39095,8 @@
             "Radu Tudor Ionescu",
             "Radu Timofte"
           ],
-          "identity": "candidate",
-          "evidence_url": "",
+          "identity": "verified",
+          "evidence_url": "https://neurips.cc/virtual/2026/poster/139371",
           "paper_url": "https://openreview.net/forum?id=UL7UbwuqbU",
           "arxiv_url": "https://arxiv.org/abs/2611.15574v1",
           "pdf_url": "https://openreview.net/pdf?id=UL7UbwuqbU",

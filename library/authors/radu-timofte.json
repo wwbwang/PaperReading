@@ -1,5 +1,5 @@
 {
-  "retrieved_at": "2026-12-03T07:55:49.559971+00:00",
+  "retrieved_at": "2026-12-03T09:33:19.539408+00:00",
   "sources": [
     {
       "url": "https://www.informatik.uni-wuerzburg.de/computervision/",
@@ -921,6 +921,18 @@
         "https://www.informatik.uni-wuerzburg.de/computervision/"
       ],
       "identity_evidence": "官方会议逐篇日程列出同题、Marcos Conde 与 Radu Timofte 的正式署名，并注明维尔茨堡大学单位。"
+    },
+    {
+      "title": "RipBench: A Unified Benchmark for Multi-Level Rip Current Detection, Classification and Segmentation",
+      "venue": "NeurIPS 2026",
+      "url": "https://neurips.cc/virtual/2026/poster/139371",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://neurips.cc/virtual/2026/poster/139371",
+        "https://arxiv.org/html/2611.15574v1",
+        "https://www.informatik.uni-wuerzburg.de/computervision/"
+      ],
+      "identity_evidence": "NeurIPS 公开日程的题名与完整署名和作者稿一致；作者稿所列的维尔茨堡大学计算机视觉实验室与 Radu Timofte 的院校档案一致。"
     }
   ]
 }

@@ -48386,8 +48386,9 @@
       "title": "RipBench: A Unified Benchmark for Multi-Level Rip Current Detection, Classification and Segmentation",
       "original_url": "https://openreview.net/forum?id=UL7UbwuqbU",
       "url": "https://ripbench.ai/",
-      "label": "官方日程列出的资源",
-      "evidence_url": "https://neurips.cc/virtual/2026/poster/139371"
+      "label": "作者项目 · 数据与代码待发布",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/139371",
+      "verification_note": "官方日程及固定版作者稿均链接该项目。2026-12-03 核对项目页，页面注明等候公开审批，尚未提供数据集或代码下载。"
     },
     "arxiv_url": "https://arxiv.org/abs/2611.15574v1",
     "arxiv_title": "RipBench: A Unified Benchmark for Multi-Level Rip Current Detection, Classification and Segmentation",
