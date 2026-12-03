@@ -694,6 +694,8 @@ ACM Multimedia 2025、2026 的获奖论文可在「奖项与展示」中筛选�
 
 按 ACM 正式题名、出版 DOI 和全体署名核对 ACM Multimedia 2025 的 SeqVLM 与固定作者稿，修正摘要中被误识别为邮件地址的 Acc@0.25，并补入 arXiv 入口。 [ACM 正式记录](https://doi.org/10.1145/3746027.3754985) · [作者稿](https://arxiv.org/abs/2508.20758v1)
 
+按 ACM 出版方登记的原始标题标记，修复 2025 年 24 篇、2026 年 25 篇论文的上下标与断行，例如 BLM₁、AR²O Painter。旧题名和普通数字写法仍可搜索。ICASSP 2026 的 SEAF 按官方日程将作者更正为 Peizhuang Cong，原 DOI 保持有效。 [BLM₁ 出版登记](https://api.crossref.org/works/10.1145/3767308.3836215) · [AR²O Painter 出版登记](https://api.crossref.org/works/10.1145/3746027.3756143) · [ICASSP 官方署名](https://www.cmsworkshops.com/ICASSP2026/view_paper.php?PaperNum=12708&bare=1)
+
 ACM Multimedia 2026 的 17 个 Best Paper、75 个 Outstanding Paper 和 1 个 Best Open Source Software 标签可定位到官方获奖表的对应论文。逐篇核对题名和完整署名，姓名倒序或省略中间名的条目按名单复核。[ACM Multimedia 2026 获奖表](https://2026.acmmm.org/site/awards.html)
 
 ACM Multimedia 2026 可筛选全部 1,779 项有编号的海报与 174 项口头报告，标签直达官方场次。海报含主赛道 1,703 项、数据集赛道 50 项、BNI 25 项和复现赛道 1 项。同一篇论文有两种展示时同时显示。优先按题名和完整署名关联，题名或署名不同的条目以官方日程摘要和出版摘要复核。两条日程只列题名的海报按正式论文集中的唯一同题记录关联。可运行 `python scripts/sync_acmmm_2026_presentations.py --refresh` 更新。 [官方技术日程](https://2026.acmmm.org/site/technical-programme.html) · [正式节目册](https://2026.acmmm.org/site/ACMMM2026_Full_Programme.pdf)

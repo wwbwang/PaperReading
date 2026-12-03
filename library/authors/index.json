@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T14:34:47.161281+00:00",
+  "updated_at": "2026-12-03T14:42:38.111827+00:00",
   "years": [
     2025,
     2026,
@@ -28226,7 +28226,7 @@
         {
           "key": "acmmm/2025/827bf6b5646184677153ef1a",
           "id": "827bf6b5646184677153ef1a",
-          "title": "Omni\n                    2\n                    : Unifying Omnidirectional Image Generation and Editing in an Omni Model",
+          "title": "Omni²: Unifying Omnidirectional Image Generation and Editing in an Omni Model",
           "venue": "acmmm",
           "venueLabel": "ACM MM",
           "year": 2025,
@@ -28282,7 +28282,7 @@
         {
           "key": "acmmm/2025/52cfaac50c1aab02d676e9e6",
           "id": "52cfaac50c1aab02d676e9e6",
-          "title": "VQA\n                    2\n                    : Visual Question Answering for Video Quality Assessment",
+          "title": "VQA²: Visual Question Answering for Video Quality Assessment",
           "venue": "acmmm",
           "venueLabel": "ACM MM",
           "year": 2025,

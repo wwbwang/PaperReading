@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T13:31:01.996136+00:00",
+  "generated_at": "2026-12-03T14:41:23.766050+00:00",
   "venues": 24,
   "datasets": [
     {
@@ -175,7 +175,7 @@
       ],
       "status": "available",
       "message": "已缓存公开记录；字段覆盖见下方统计。",
-      "sha256": "7427bf4a2426b013f7313d7fcf5468a46053697b24e8006a8de5d3de5e45acd4",
+      "sha256": "76d9fa9c9b9835c193fa773daed3e75ac9b6f701df6f4fb002d05881b06c3ca9",
       "paper_count": 1519,
       "abstract_count": 1519,
       "author_count": 1519,
@@ -186,7 +186,7 @@
       "preprint_abstract_count": 0,
       "external_abstract_count": 0,
       "manifest_path": "library/acmmm/2025/manifest.json",
-      "manifest_sha256": "ef3953ddfcb97494fb4b27fa4fa53050bb312ce2ff539ef954c93390f5fcb379",
+      "manifest_sha256": "e471cd3ace804ecde530f1dee0ccbb5165a34c42656160dc645803fd70634d2a",
       "raw_response_count": 18
     },
     {
@@ -204,7 +204,7 @@
       ],
       "status": "available",
       "message": "已缓存公开记录；字段覆盖见下方统计。",
-      "sha256": "4720e691f042c94f8cdc4a805cbd80f1c9d84b76af7bfc1d0d705dc759ddbbfa",
+      "sha256": "7ff2d476a3f60bf16bdaf6addc49d58c45faf6d1b84dd639f79e300fc128722f",
       "paper_count": 1974,
       "abstract_count": 1974,
       "author_count": 1974,
@@ -216,7 +216,7 @@
       "coverage_note": "已按 ACM MM 官方日程核对 1,703 篇主赛道论文。有正式 DOI 的记录使用出版社登记信息，仅见于日程的论文附官方日程链接。论文目录另含其他赛道和部分同期活动。",
       "external_abstract_count": 0,
       "manifest_path": "library/acmmm/2026/manifest.json",
-      "manifest_sha256": "4e0186d11789e6e12e8a9ce4e5b6631209e53f60daa9b569256e817309b1405d",
+      "manifest_sha256": "b515a0fe63ef2302bcbfb4ad267227dff82de694b084def821a443469398527e",
       "raw_response_count": 14
     },
     {
@@ -3324,7 +3324,7 @@
       ],
       "status": "available",
       "message": "已缓存公开记录；字段覆盖见下方统计。",
-      "sha256": "98594aae3ea5f9b78d5eb95ecfed667f35e4bcacccc546d36949e973adfa150a",
+      "sha256": "552a4aab8c19b15dc93f3cf928a925dcf7545a3fe242c8dc68aa5df781a52194",
       "paper_count": 4733,
       "abstract_count": 4725,
       "author_count": 4733,
@@ -3336,7 +3336,7 @@
       "external_abstract_count": 1,
       "keyword_supplement": "library/keywords/icassp-2026.jsonl",
       "manifest_path": "library/icassp/2026/manifest.json",
-      "manifest_sha256": "2009bcecdf473ece5eecef4f17d8bf5c9fdae6db74a517572706d273215d1527",
+      "manifest_sha256": "bd444739ccce73d26f1daefee88465f7b169a00b2fd62d78e4b3ef946a58c0d1",
       "raw_response_count": 6
     },
     {
