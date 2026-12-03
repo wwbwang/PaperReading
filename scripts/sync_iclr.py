@@ -23,7 +23,7 @@ DOCS = "https://docs.openreview.net/how-to-guides/data-retrieval-and-modificatio
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 from scripts.paper_keywords import public_author_names
-from scripts.review_text import public_notes, reviewer_alias
+from scripts.review_text import is_public_note, public_note_content, public_notes, reviewer_alias
 from scripts.validate_iclr import validate
 REVIEW_FIELDS = ["rating", "confidence", "soundness", "presentation", "contribution", "informativeness"]
 MIRROR_FILES = ("raw/papercopilot.json", "raw/papercopilot_source.json")
@@ -119,6 +119,16 @@ def official_records(fetcher, raw, refresh, page_size, year=2027):
                                       resume=not refresh)
 
 
+def public_submission(note, year):
+    if not is_public_note(note):
+        raise ValueError("Official response contains a submission without public access")
+    result = {**note, "content": public_note_content(note.get("content", {}))}
+    if "details" in note:
+        replies = note["details"].get("directReplies", [])
+        result["details"] = {"directReplies": public_notes(replies, year, note["id"])}
+    return result
+
+
 def collect_official_pages(fetcher, directory, venue, year, page_size, run_id, *, resume):
     records, offset, expected = [], 0, None
     ids, times = set(), []
@@ -140,7 +150,7 @@ def collect_official_pages(fetcher, directory, venue, year, page_size, run_id, *
             page = fetcher.json(url)
             page["_retrieved_at"] = now()
             page["_run_id"] = run_id
-        notes = page["notes"]
+        notes = [public_submission(note, year) for note in page["notes"]]
         expected = page["count"] if expected is None else expected
         if page["count"] != expected:
             raise ValueError("Official count changed during pagination; rerun with --refresh")
@@ -154,6 +164,7 @@ def collect_official_pages(fetcher, directory, venue, year, page_size, run_id, *
         ids.update(page_ids)
         times.append(page["_retrieved_at"])
         if not reused:
+            page["notes"] = notes
             save_json(path, page)
             time.sleep(1)
         records.extend(notes)
@@ -237,21 +248,17 @@ def official_status(content, year):
 
 
 def normalize_official(row, provenance):
-    content = row["content"]
     year = int(provenance.get("conference", "ICLR 2027").rsplit(" ", 1)[-1])
+    row = public_submission(row, year)
+    content = row["content"]
     paper = base_paper(row["id"], value(content, "title"), value(content, "abstract"),
                        official_status(content, year), "main", "openreview", provenance["retrieved_at"])
     paper.update(venue_raw=value(content, "venue"), venue_id=value(content, "venueid"))
-    author_field = content.get("authors", {})
-    public = "everyone" in row.get("readers", ["everyone"]) and (
-        not isinstance(author_field, dict) or "everyone" in author_field.get("readers", ["everyone"]))
-    paper["authors"] = public_author_names(value(content, "authors")) if public else []
+    paper["authors"] = public_author_names(value(content, "authors"))
     keywords = value(content, "keywords", [])
-    keyword_field = content.get("keywords", {})
-    keyword_public = not isinstance(keyword_field, dict) or "everyone" in keyword_field.get("readers", ["everyone"])
-    paper["keywords"] = (";".join(keywords) if isinstance(keywords, list) else keywords or "") if keyword_public else ""
+    paper["keywords"] = ";".join(keywords) if isinstance(keywords, list) else keywords or ""
     reviews = []
-    for reply in public_notes(row.get("details", {}).get("directReplies", []), year, row["id"]):
+    for reply in row.get("details", {}).get("directReplies", []):
         review = {"paper_id": row["id"], "review_index": len(reviews) + 1,
                   "review_id": reply["id"], "reviewer": reviewer_alias(reply.get("signatures", [])),
                   "review_url": f"https://openreview.net/forum?id={row['id']}&noteId={reply['id']}"}

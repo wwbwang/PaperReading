@@ -27,6 +27,53 @@ def record(**overrides):
 
 
 class SnapshotPublicationTest(unittest.TestCase):
+    def test_official_sync_keeps_private_fields_out_of_cache_and_export(self):
+        def official_note():
+            restricted = {"readers": ["chairs"]}
+            review = {"forum": "abc123", "readers": ["everyone"],
+                      "invitations": ["ICLR.cc/2027/Conference/Submission1/-/Official_Review"],
+                      "content": {"rating": {"value": 3}, "confidence": {"value": 4, **restricted}}}
+            return {"id": "abc123", "readers": ["everyone"], "content": {
+                "title": {"value": "Public title"},
+                "abstract": {"value": "Restricted abstract", **restricted},
+                "authors": {"value": ["Restricted author"], "nonreaders": ["everyone"]},
+                "venueid": {"value": "ICLR.cc/2027/Conference", **restricted},
+                "keywords": {"value": ["Public keyword"]},
+            }, "details": {"directReplies": [
+                {**review, "id": "restricted-review", **restricted},
+                {**review, "id": "public-review"},
+            ]}}
+
+        with tempfile.TemporaryDirectory() as directory, patch.object(sync.time, "sleep"):
+            output = Path(directory)
+            raw = output / "raw"
+            raw.mkdir()
+            fetcher = Mock()
+            fetcher.json.side_effect = [
+                {"count": 1, "notes": [official_note()]},
+                {"count": 1, "notes": [{**official_note(), "readers": ["chairs"]}]},
+            ]
+            sync.sync_snapshot(fetcher, output, "openreview", True, 100, "main", 2027)
+            exported = (output / "papers.jsonl").read_bytes()
+            page = raw / "openreview/2027-100/00000000.json"
+            cached = page.read_bytes()
+            saved_note = json.loads(cached)["notes"][0]
+            self.assertEqual(set(saved_note["content"]), {"title", "keywords"})
+            [reply] = saved_note["details"]["directReplies"]
+            self.assertEqual(reply["id"], "public-review")
+            self.assertEqual(set(reply["content"]), {"rating"})
+            paper = json.loads(exported)
+            self.assertIsNone(paper["abstract"])
+            self.assertEqual(paper["authors"], [])
+            self.assertEqual(paper["status"], "Unknown")
+            self.assertEqual(paper["keywords"], "Public keyword")
+            self.assertEqual(paper["ratings"], [3])
+
+            with self.assertRaisesRegex(ValueError, "without public access"):
+                sync.sync_snapshot(fetcher, output, "openreview", True, 100, "main", 2027)
+            self.assertEqual((output / "papers.jsonl").read_bytes(), exported)
+            self.assertEqual(page.read_bytes(), cached)
+
     def test_failed_mirror_refresh_keeps_the_last_validated_snapshot(self):
         def fetcher(row):
             payload = json.dumps([row]).encode()
@@ -84,7 +131,7 @@ class ScoresTest(unittest.TestCase):
             papers = []
             for venue_id, label, expected in cases:
                 with self.subTest(year=year, expected=expected):
-                    row = {"id": "paper", "content": {"title": {"value": "Title"},
+                    row = {"id": "paper", "readers": ["everyone"], "content": {"title": {"value": "Title"},
                            "venue": {"value": label}, "venueid": {"value": venue_id}}}
                     paper, _ = sync.normalize_official(row, {**PROVENANCE, "conference": f"ICLR {year}"})
                     self.assertEqual(paper["status"], expected)
@@ -115,7 +162,8 @@ class ScoresTest(unittest.TestCase):
         self.assertEqual(sync.normalize_official(row, PROVENANCE)[0]["authors"], [])
         row["content"]["authors"] = {"value": ["Alice Li"]}
         row["readers"] = ["Conference/Authors"]
-        self.assertEqual(sync.normalize_official(row, PROVENANCE)[0]["authors"], [])
+        with self.assertRaisesRegex(ValueError, "without public access"):
+            sync.normalize_official(row, PROVENANCE)
         self.assertEqual(sync.normalize_mirror(record(author="Alice Li;Anonymous; Bob Zhang"), PROVENANCE)[0]["authors"], ["Alice Li", "Bob Zhang"])
 
     def test_iclr_2027_official_dashboard_keeps_public_authors_and_review_ids(self):
@@ -185,7 +233,7 @@ class ScoresTest(unittest.TestCase):
             sync.normalize_mirror(record(rating="2;4"), PROVENANCE)
 
     def test_only_official_reviews_are_extracted(self):
-        row = {"id": "abc123", "content": {"title": {"value": "Paper"}, "abstract": {"value": "Text"}},
+        row = {"id": "abc123", "readers": ["everyone"], "content": {"title": {"value": "Paper"}, "abstract": {"value": "Text"}},
                "details": {"directReplies": [
                    {"id": "r1", "forum": "abc123", "readers": ["everyone"],
                     "signatures": ["ICLR.cc/2027/Conference/Submission1/Reviewer_A"],
@@ -202,7 +250,7 @@ class ScoresTest(unittest.TestCase):
         review = {"id": "r", "forum": "p", "readers": ["everyone"],
                   "invitations": ["ICLR.cc/2027/Conference/Submission1/-/Official_Review"],
                   "content": {"rating": {"value": "4: Accept"}, "confidence": {"value": 5, "readers": ["chairs"]}}}
-        row = {"id": "p", "content": {"title": {"value": "Title"}, "keywords": {"value": ["Video", "Restoration"]}},
+        row = {"id": "p", "readers": ["everyone"], "content": {"title": {"value": "Title"}, "keywords": {"value": ["Video", "Restoration"]}},
                "details": {"directReplies": [review, {**review, "id": "private", "readers": ["chairs"]},
                                               {**review, "id": "deleted", "ddate": 1}]}}
         paper, reviews = sync.normalize_official(row, PROVENANCE)
@@ -221,7 +269,7 @@ class ScoresTest(unittest.TestCase):
             def json(self, url):
                 params = parse_qs(urlsplit(url).query)
                 self_test.assertEqual(params["count"], ["true"])
-                return {"count": 1, "notes": [{"id": "paper"}]}
+                return {"count": 1, "notes": [{"id": "paper", "readers": ["everyone"]}]}
         self_test = self
         with tempfile.TemporaryDirectory() as directory, patch.object(sync.time, "sleep"):
             records, provenance = sync.official_records(Fetcher(), Path(directory), False, 100)
@@ -229,7 +277,7 @@ class ScoresTest(unittest.TestCase):
 
     def test_interrupted_official_refresh_resumes_without_older_decisions_or_dates(self):
         def page(paper_id, status):
-            return {"count": 2, "notes": [{"id": paper_id, "status": status}]}
+            return {"count": 2, "notes": [{"id": paper_id, "status": status, "readers": ["everyone"]}]}
 
         old_time = "2026-11-29T00:00:00+00:00"
         refreshed_time = "2026-12-16T00:00:00+00:00"

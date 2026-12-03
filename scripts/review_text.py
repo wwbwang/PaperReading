@@ -88,6 +88,23 @@ def unwrap(value):
     return value.get("value") if isinstance(value, dict) else value
 
 
+def is_public_note(note):
+    readers = note.get("readers")
+    return (isinstance(readers, list) and "everyone" in readers
+            and not note.get("nonreaders") and not note.get("ddate"))
+
+
+def public_note_content(content):
+    result = {}
+    for key, field in content.items():
+        if isinstance(field, dict):
+            readers = field.get("readers", ["everyone"])
+            if field.get("nonreaders") or not isinstance(readers, list) or "everyone" not in readers:
+                continue
+        result[key] = field
+    return result
+
+
 def public_notes(notes, year, paper_id, venue="iclr", *, track=None):
     """Strip private notes and private fields before writing any cache."""
     domain = re.escape(REVIEW_VENUES[venue])
@@ -96,13 +113,11 @@ def public_notes(notes, year, paper_id, venue="iclr", *, track=None):
     invitation = re.compile(rf"{domain}/{year}/{group}/(?:Paper|Submission)\d+/-/(?:Official_Review|Review)")
     result = []
     for note in notes:
-        if (note.get("forum") != paper_id or note.get("ddate")
-                or note.get("nonreaders") or "everyone" not in note.get("readers", [])
+        if (note.get("forum") != paper_id or not is_public_note(note)
                 or not any(invitation.fullmatch(i) for i in note.get("invitations", []))):
             continue
         clean = {k: note[k] for k in ("id", "forum", "readers", "invitations", "signatures", "mdate") if k in note}
-        clean["content"] = {k: v for k, v in note.get("content", {}).items()
-                            if not isinstance(v, dict) or (not v.get("nonreaders") and ("readers" not in v or "everyone" in v["readers"]))}
+        clean["content"] = public_note_content(note.get("content", {}))
         result.append(clean)
     return result
 
