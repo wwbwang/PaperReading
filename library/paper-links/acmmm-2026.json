@@ -803,5 +803,73 @@
     "arxiv_url": "https://arxiv.org/abs/2607.21402v1",
     "arxiv_verification": "题名和完整署名",
     "doi": "10.1145/3767308.3836280"
+  },
+  "acmmm-2026-mfp7823": {
+    "related_source": {
+      "url": "https://codeshim.github.io/transpace/",
+      "label": "作者项目页",
+      "title": "TranSpace: Progressive Anchoring for Metric-Consistent Scene Synthesis",
+      "original_url": "https://2026.acmmm.org/site/technical-programme.html#entry-session-78",
+      "evidence_url": "https://codeshim.github.io/transpace/",
+      "source_url": "https://2026.acmmm.org/site/program-data.json",
+      "source_sha256": "08e2976ecba2d0d535000b0935f41c85076ec674e518a1df2c5843d9bde4d083",
+      "author_source_sha256": "c2c7de05c3ceeccdb6d5df486b32826a6f9cb13360aceeeefb3a46fc9111c0cb"
+    }
+  },
+  "acmmm-2026-mfp8314": {
+    "related_source": {
+      "url": "https://ixlab.github.io/vidformer/docs/",
+      "label": "作者项目文档",
+      "title": "Vidformer: Enabling Instant Playback for Interactive Video Exploration",
+      "original_url": "https://2026.acmmm.org/site/technical-programme.html#entry-session-12",
+      "evidence_url": "https://ixlab.github.io/vidformer/docs/",
+      "source_url": "https://2026.acmmm.org/site/program-data.json",
+      "source_sha256": "08e2976ecba2d0d535000b0935f41c85076ec674e518a1df2c5843d9bde4d083",
+      "author_source_sha256": "26983e430647a3b64b8afa84ce11d3e41c2eb32fd3f11026a4f878b7cb5482f1"
+    }
+  },
+  "acmmm-2026-mfp8237": {
+    "related_source": {
+      "url": "https://github.com/ogpo-project/OGPO",
+      "label": "作者代码",
+      "title": "OGPO: One-Step Generative Policy Optimization for Real-Time Robot Control",
+      "original_url": "https://2026.acmmm.org/site/technical-programme.html#entry-session-75",
+      "evidence_url": "https://api.github.com/repos/ogpo-project/OGPO/readme",
+      "source_url": "https://2026.acmmm.org/site/program-data.json",
+      "source_sha256": "08e2976ecba2d0d535000b0935f41c85076ec674e518a1df2c5843d9bde4d083",
+      "author_source_sha256": "6339b7be606de5ca6709cd9918c67d24d259a69b6394767cc070a8188a59ca13"
+    }
+  },
+  "acmmm-2026-mfp8185": {
+    "related_source": {
+      "url": "https://github.com/RuonanZZ/GID",
+      "label": "作者代码",
+      "title": "Garment Inertial Denoiser: Endowing Accurate Motion Capture via Loose IMU Denoiser",
+      "original_url": "https://2026.acmmm.org/site/technical-programme.html#entry-session-58",
+      "evidence_url": "https://chen3110.github.io/",
+      "source_url": "https://2026.acmmm.org/site/program-data.json",
+      "source_sha256": "08e2976ecba2d0d535000b0935f41c85076ec674e518a1df2c5843d9bde4d083",
+      "author_source_sha256": "38ab5cdc706f08b16271efa5b938fe758c501a39295cd42194fdd864e301ce99"
+    }
+  },
+  "acmmm-2026-mfp7863": {
+    "related_source": {
+      "url": "https://ipiu.xidian.edu.cn/info/1097/3427.htm#:~:text=MotifArchive%3A%20Visual%20Motif%20Token%20Archives%20for%20Artistic%20Creation",
+      "label": "作者团队论文介绍",
+      "title": "MotifArchive: Visual Motif Token Archives for Artistic Creation",
+      "original_url": "https://2026.acmmm.org/site/technical-programme.html#entry-session-80",
+      "evidence_url": "https://ipiu.xidian.edu.cn/info/1097/3427.htm",
+      "source_url": "https://2026.acmmm.org/site/program-data.json",
+      "source_sha256": "08e2976ecba2d0d535000b0935f41c85076ec674e518a1df2c5843d9bde4d083",
+      "author_source_sha256": "e9ab5e88b1e107185b8eac9b3e9f36165bf1138351731ee251e978570d37e5f8"
+    }
+  },
+  "acmmm-2026-mfp7813": {
+    "arxiv_url": "https://arxiv.org/abs/2610.11608v1",
+    "arxiv_title": "S3Geo: Structure-Semantic Synergistic Learning for Cross-View Geo-Localization",
+    "arxiv_record_title": "S$^3$Geo: Structure-Semantic Synergistic Learning for Cross-View Geo-Localization",
+    "arxiv_author_roster_hash": "e48b51ca6839ec85ff9e37ee8ae8f6d74e5466678850d49f151fe0ee8ff06b00",
+    "source_url": "https://arxiv.org/abs/2610.11608v1",
+    "source_sha256": "5f6002d908baab45e8ab07efe209249fb44c836952ecbccce7767f74c6b2a2f2"
   }
 }

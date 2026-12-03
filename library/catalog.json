@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T23:10:18.462695+00:00",
+  "generated_at": "2026-12-03T23:20:20.860743+00:00",
   "venues": 24,
   "datasets": [
     {
@@ -203,7 +203,7 @@
       ],
       "status": "available",
       "message": "已缓存公开记录；字段覆盖见下方统计。",
-      "sha256": "b403055ca1d0c635e76f32db0bc929278a42ac627147bec4752bf4305022cf36",
+      "sha256": "4bdda22de5c258c263b6a3a7e5248518426bf4181bfbdaba983d20b18c309c58",
       "paper_count": 1974,
       "abstract_count": 1974,
       "author_count": 1974,
@@ -215,7 +215,7 @@
       "coverage_note": "已按 ACM MM 官方日程核对 1,703 篇主赛道论文。有正式 DOI 的记录使用出版社登记信息，仅见于日程的论文附官方日程链接。论文目录另含其他赛道和部分同期活动。",
       "external_abstract_count": 0,
       "manifest_path": "library/acmmm/2026/manifest.json",
-      "manifest_sha256": "9e089e49b919757cad3c96985ab418681e6fe6d0adf60a422cb2b51883ae365d",
+      "manifest_sha256": "5e193f0b15c03fc43e41d0820dfbe20fca8c51b6ac4e0767b395c64831939e64",
       "raw_response_count": 14
     },
     {

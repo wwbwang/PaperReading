@@ -383,6 +383,8 @@ CVPR 2026 Findings 本轮核对完成后，再次独立恢复全部 218 个文�
 
 补入 WACV 2025 的下一批作者关键词后，独立恢复了全部 218 个文件，核对 156,249 条论文记录，其中 99,538 条带有可溯源的关键词。
 
+更新 ACM Multimedia 2026 的资料入口后，再次独立恢复全部 218 个文件，确认可从论文快照恢复 S3Geo 的固定版 arXiv 链接。
+
 ## 抓取、更新与运行
 
 抓取和服务脚本使用 Python 3.10+ 标准库；网站构建使用已安装的 Data 仪表盘组件及 Node.js 24。首次构建单篇阅读器时会按 `tools/reader/package-lock.json` 安装依赖，也可先运行 `npm ci --prefix tools/reader`。以下命令在项目根目录执行。抓取器默认年份为 **2027**；网站构建默认同时生成 **2026 和 2027**。
@@ -807,6 +809,8 @@ ACM Multimedia 的 PDF 入口使用出版方在 Crossref 登记的正式版本�
 ACM Multimedia 2026 有 77 篇缺少直达出版 PDF 的论文提供 arXiv 入口。先按出版 DOI 查找候选，再逐篇核对 arXiv 的题名及完整署名。论文详情保留 ACM 出版 DOI，作者稿版本及匹配依据存于 `library/paper-links/acmmm-2026.json`。[arXiv 关联示例](https://arxiv.org/abs/2608.05967v1)
 
 12 月 3 日检查 ACM Multimedia 2026 的 55 篇日程收录论文，为其中 13 篇补入官方日程摘要中列出的代码或项目入口，另补入 GVE 的作者项目页。每条保存场次及原始日程校验值。6 篇论文的固定版 arXiv 作者稿已按官方日程的题名和完整署名核对。后续 Crossref 补登正式论文时，题名和完整署名都一致的记录沿用原有 ID，保留已读、待读和书签。 [官方日程](https://2026.acmmm.org/site/technical-programme.html) · [GVE 作者项目](https://gzn00417.github.io/GVE/) · [固定版作者稿](https://arxiv.org/abs/2510.27571v1)
+
+同日再为 ACM Multimedia 2026 的六篇日程论文补入可读资料。S3Geo 的固定版 arXiv 按题名及完整署名核对。TranSpace 可从作者项目页打开论文稿与补充材料，Vidformer 可查看作者实验室的项目文档，OGPO 和 Garment Inertial Denoiser 可打开作者代码，MotifArchive 可查看作者所在实验室的研究介绍。TranSpace 和 Vidformer 的作者页面给出了 DOI，Crossref 尚未查到对应登记。 [S3Geo 作者稿](https://arxiv.org/abs/2610.11608v1) · [TranSpace 作者项目](https://codeshim.github.io/transpace/) · [Vidformer 作者文档](https://ixlab.github.io/vidformer/docs/) · [MotifArchive 实验室报道](https://ipiu.xidian.edu.cn/info/1097/3427.htm#:~:text=MotifArchive)
 
 IJCV 和 ECCV 2026 优先使用 Springer 论文页展示的 Keywords 列表。IJCV 按发表 DOI 关联。ECCV 按官方出版目录、论文标题和第一作者核对章节。首位作者的姓名或排序有差异时，还需核对摘要和两份名单中的同一位作者。ECCV 章节缺少关键词时，可运行 `python scripts/collect_eccv_keywords.py`，从会议官网关联的公开 PDF 检查题名、第一作者和明确标注的 Keywords，再用 `python scripts/sync_library.py --apply-local --venues eccv --years 2026` 合入快照。逐篇来源保存在 `keywords_source` 或 `keywords_url`。词云仍可从标题和摘要为其余论文提取主题。
 
