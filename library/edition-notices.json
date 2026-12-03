@@ -22,7 +22,7 @@
   },
   "cvpr/2026": {
     "label": "CVF 公开论文集",
-    "description": "主会含 CVF 目录的 4,042 篇和官方日程的 26 篇，后者可在各自的展示页查阅摘要。另收录 CVF Findings 独立论文集的 941 篇，可按 Findings 状态筛选。主会录取统计沿用组委会口径。",
+    "description": "主会含 CVF 当前目录的 4,042 篇和官方日程的 26 篇。另有 2 条历史存档记录，当前状态待核实，可按镜像收录筛选。CVF Findings 独立论文集的 941 篇可按 Findings 状态筛选。主会录取统计沿用组委会口径。",
     "url": "https://openaccess.thecvf.com/CVPR2026?day=all",
     "show_when_available": true
   },

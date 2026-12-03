@@ -2,10 +2,10 @@
   "checked_at": "2026-12-03",
   "measure": "按届次及论文 ID 计数。会议审稿覆盖数使用可追溯的公开评审段落。受邀期刊展示、MLRC 复现展示与仅日程收录的演示另计。",
   "totals": {
-    "papers": 156065,
+    "papers": 156067,
     "with_text": 96209,
     "checked_empty": 2477,
-    "without_verified_result": 56952,
+    "without_verified_result": 56954,
     "review_notes": 338301,
     "journal_presentations": 409,
     "demo_presentations": 2,
@@ -36,10 +36,10 @@
       "demo_presentations": 2
     },
     "not_released": {
-      "papers": 16035,
+      "papers": 16037,
       "with_text": 0,
       "checked_empty": 0,
-      "without_verified_result": 16035,
+      "without_verified_result": 16037,
       "review_notes": 0
     },
     "open_discussion": {
@@ -340,10 +340,10 @@
         "label": "本届官方明确说明审稿意见和作者回复不会向公众发布。",
         "url": "https://cvpr.thecvf.com/Conferences/2026/AuthorGuidelines"
       },
-      "papers": 5009,
+      "papers": 5011,
       "with_text": 0,
       "checked_empty": 0,
-      "without_verified_result": 5009,
+      "without_verified_result": 5011,
       "review_notes": 0
     },
     {

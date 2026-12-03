@@ -37971,5 +37971,15 @@
       "label": "CVPR 官方海报",
       "evidence_url": "https://cvpr.thecvf.com/Conferences/2026/Schedule?type=Poster#maincard_38193"
     }
+  },
+  "952b101bffd185d19e35aa60": {
+    "related_source": {
+      "title": "OVSegDT: Segmenting Transformer for Open-Vocabulary Object Goal Navigation",
+      "original_url": "https://openaccess.thecvf.com/content/CVPR2026/html/Zemskova_OVSegDT_Segmenting_Transformer_for_Open-Vocabulary_Object_Goal_Navigation_CVPR_2026_paper.html",
+      "url": "https://openaccess.thecvf.com/content/CVPR2026/supplemental/Zemskova_OVSegDT_Segmenting_Transformer_CVPR_2026_supplemental.pdf",
+      "label": "CVF 补充材料",
+      "evidence_url": "https://grafft.github.io/news/",
+      "sha256": "45890cf5a20e7ad4fb7008bea18a0cc9b460b4baf24931d136413a3083d3b329"
+    }
   }
 }
