@@ -3612,7 +3612,14 @@
     "arxiv_url": "https://arxiv.org/abs/2608.15285v1",
     "arxiv_title": "PhaseLoRA: Control-Regime-Conditioned Low-Rank Adaptation for Continuous-Action Vision-Language-Action Policies",
     "arxiv_author_roster_hash": "f36cc6832c0afe78b443a38e02996dab591e56f2c4886c89640bbf239f900f9a",
-    "source_url": "https://api.datacite.org/dois/10.48550/arxiv.2608.15285"
+    "source_url": "https://api.datacite.org/dois/10.48550/arxiv.2608.15285",
+    "related_source": {
+      "title": "PhaseLoRA: Control-Regime-Conditioned Low-Rank Adaptation for Continuous-Action Vision-Language-Action Policies",
+      "original_url": "https://neurips.cc/virtual/2026/poster/151017",
+      "url": "https://neurips.cc/media/PosterPDFs/NeurIPS%202026/151017.png",
+      "label": "NeurIPS 官方海报",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/151017"
+    }
   },
   "lj7OHtUYX1": {
     "schedule_url": "https://neurips.cc/virtual/2026/poster/149981",
@@ -10429,7 +10436,14 @@
     "arxiv_url": "https://arxiv.org/abs/2610.37019v2",
     "arxiv_title": "V-LUMEN: Visual Lookup Memory for Embedding Scaling in Vision-Language Models",
     "arxiv_author_roster_hash": "908762d56443295ba4fe663c1340c596b3cbe534c876366cba97ea9d756e289f",
-    "source_url": "https://api.datacite.org/dois/10.48550/arxiv.2610.37019"
+    "source_url": "https://api.datacite.org/dois/10.48550/arxiv.2610.37019",
+    "related_source": {
+      "title": "V-LUMEN: Visual Lookup Memory for Embedding Scaling in Vision-Language Models",
+      "original_url": "https://neurips.cc/virtual/2026/poster/154969",
+      "url": "https://github.com/miso-choi/V-Lumen",
+      "label": "官方日程列出的资源",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/154969"
+    }
   },
   "9ZitslGbaZ": {
     "arxiv_url": "https://arxiv.org/abs/2609.32384v2",
@@ -23176,7 +23190,14 @@
     "arxiv_url": "https://arxiv.org/abs/2611.02891v1",
     "arxiv_title": "Gibbs Variational Last Layers for Long-Horizon Dynamics Learning",
     "arxiv_author_roster_hash": "ec191d612f643738b4dd073662cff2d2579dbcbb43d18ddb61e4ab14c6c3433c",
-    "source_url": "https://api.datacite.org/dois/10.48550/arxiv.2611.02891"
+    "source_url": "https://api.datacite.org/dois/10.48550/arxiv.2611.02891",
+    "related_source": {
+      "title": "Gibbs Variational Last Layers for Long-Horizon Dynamics Learning",
+      "original_url": "https://openreview.net/forum?id=Uj5JEkvShR",
+      "url": "https://neurips.cc/media/PosterPDFs/NeurIPS%202026/152213.png",
+      "label": "NeurIPS 官方海报",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/152213"
+    }
   },
   "UjSZdUySXj": {
     "arxiv_url": "https://arxiv.org/abs/2611.07473v1",
@@ -23899,7 +23920,14 @@
     "arxiv_url": "https://arxiv.org/abs/2605.13450v2",
     "arxiv_title": "Do Semantic Distance Tests Actually Predict Creativity in LLMs? Evidence for Jagged Creativity",
     "arxiv_author_roster_hash": "4b320ebe2c0ae5086148b7b834fcf19d57f2b710b41200b89ac431c85791c00f",
-    "source_url": "https://api.datacite.org/dois/10.48550/arxiv.2605.13450"
+    "source_url": "https://api.datacite.org/dois/10.48550/arxiv.2605.13450",
+    "related_source": {
+      "title": "Do Semantic Distance Tests Actually Predict Creativity in LLMs? Evidence for Jagged Creativity",
+      "original_url": "https://neurips.cc/virtual/2026/poster/152073",
+      "url": "https://neurips.cc/media/PosterPDFs/NeurIPS%202026/152073.png",
+      "label": "NeurIPS 官方海报",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/152073"
+    }
   },
   "VfoRDHdZvl": {
     "arxiv_url": "https://arxiv.org/abs/2512.01675v3",
@@ -32399,7 +32427,14 @@
     "arxiv_url": "https://arxiv.org/abs/2605.05873v1",
     "arxiv_title": "CITE: Anytime Valid Statistical Inference in LLM Self-Consistency",
     "arxiv_author_roster_hash": "c411be065ba43afcf57c3f4948606328628cbd2fe78207b7eb9242a5c00a2aff",
-    "source_url": "https://api.datacite.org/dois/10.48550/arxiv.2605.05873"
+    "source_url": "https://api.datacite.org/dois/10.48550/arxiv.2605.05873",
+    "related_source": {
+      "title": "CITE: Anytime Valid Statistical Inference in LLM Self-Consistency",
+      "original_url": "https://openreview.net/forum?id=jdhnUghROp",
+      "url": "https://sites.google.com/site/hohtastats/",
+      "label": "官方日程列出的资源",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/150250"
+    }
   },
   "jeByXmpj9o": {
     "arxiv_url": "https://arxiv.org/abs/2602.11914v2",
@@ -33587,7 +33622,14 @@
     "arxiv_url": "https://arxiv.org/abs/2606.05239v1",
     "arxiv_title": "HyFAD: Hybrid Time-Frequency Diffusion with Frequency-Aware Embedding for Time Series Imputation",
     "arxiv_author_roster_hash": "0bb0c711612aa7a2d32275892e3effef924b31624821e02680d52be35878f88e",
-    "source_url": "https://api.datacite.org/dois/10.48550/arxiv.2606.05239"
+    "source_url": "https://api.datacite.org/dois/10.48550/arxiv.2606.05239",
+    "related_source": {
+      "title": "HyFAD: Hybrid Time-Frequency Diffusion with Frequency-Aware Embedding for Time Series Imputation",
+      "original_url": "https://neurips.cc/virtual/2026/poster/150001",
+      "url": "https://neurips.cc/media/neurips-2026/Slides/150001.pdf",
+      "label": "NeurIPS 官方幻灯片",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/150001"
+    }
   },
   "lYGqisD7No": {
     "arxiv_url": "https://arxiv.org/abs/2610.03858v1",
@@ -39644,7 +39686,14 @@
     "arxiv_url": "https://arxiv.org/abs/2611.08216v1",
     "arxiv_title": "ProQuant: Progressive Quantization-aware Training for Edge MLLMs",
     "arxiv_author_roster_hash": "f1594088db5f04115608de4ba43ee93007677b6f43497811060077463a089ab5",
-    "source_url": "https://api.datacite.org/dois/10.48550/arxiv.2611.08216"
+    "source_url": "https://api.datacite.org/dois/10.48550/arxiv.2611.08216",
+    "related_source": {
+      "title": "ProQuant: Progressive Quantization-aware Training for Edge MLLMs",
+      "original_url": "https://neurips.cc/virtual/2026/poster/148767",
+      "url": "https://neurips.cc/media/PosterPDFs/NeurIPS%202026/148767.png",
+      "label": "NeurIPS 官方海报",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/148767"
+    }
   },
   "vE3fdoUg2h": {
     "arxiv_url": "https://arxiv.org/abs/2603.18856v2",
@@ -71923,6 +71972,96 @@
       "label": "作者数据集与代码",
       "evidence_url": "https://huggingface.co/datasets/NeurIPS-2026-PRISM/PRISM-Dataset/blob/c677726c1daeb94c0344be3677fd6ea17a788fea/README.md",
       "verification_note": "作者数据集卡片的题名和 OpenReview 论坛编号与官方日程一致，并提供作者代码仓库。"
+    }
+  },
+  "laAYDZ8VQG": {
+    "related_source": {
+      "title": "RIZZ: Routing Interactions to Near Zero-Interference Zones for Continual Adaptation of Black-Box Agents",
+      "original_url": "https://neurips.cc/virtual/2026/poster/149997",
+      "url": "https://neurips.cc/media/PosterPDFs/NeurIPS%202026/149997.png",
+      "label": "NeurIPS 官方海报",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/149997"
+    }
+  },
+  "oZT5mxz9Nn": {
+    "related_source": {
+      "title": "Efficient Decoder Scaling Strategy for Constructive Neural Routing Solvers",
+      "original_url": "https://neurips.cc/virtual/2026/poster/149642",
+      "url": "https://neurips.cc/media/PosterPDFs/NeurIPS%202026/149642.png",
+      "label": "NeurIPS 官方海报",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/149642"
+    }
+  },
+  "pmS0mCudyh": {
+    "related_source": {
+      "title": "CODE-SHARP: Continuous Open-ended Discovery and Evolution of Skills as Hierarchical Reward Programs",
+      "original_url": "https://openreview.net/forum?id=pmS0mCudyh",
+      "url": "https://rborn02.github.io/CODE-SHARP/",
+      "label": "官方日程列出的资源",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/149488"
+    }
+  },
+  "WyhaKI6IC1": {
+    "related_source": {
+      "title": "Efficient Off-Policy RL for Video Generation via Forward-Consistent Reward Matching",
+      "original_url": "https://neurips.cc/virtual/2026/poster/151908",
+      "url": "https://neurips.cc/media/neurips-2026/Slides/151908.pdf",
+      "label": "NeurIPS 官方幻灯片",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/151908"
+    }
+  },
+  "v2pep2iQuH": {
+    "related_source": {
+      "title": "Robust Offline RL for Autonomous Driving: Mitigating Heavy Tails under OOD Dynamics",
+      "original_url": "https://neurips.cc/virtual/2026/poster/148793",
+      "url": "https://neurips.cc/media/PosterPDFs/NeurIPS%202026/148793.png",
+      "label": "NeurIPS 官方海报",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/148793"
+    }
+  },
+  "xTHR2rP4s6": {
+    "related_source": {
+      "title": "PlasticMem: Adding Temporal Reasoning to Diffusions for Consistent Long Video Generation",
+      "original_url": "https://openreview.net/forum?id=xTHR2rP4s6",
+      "url": "https://neurips.cc/media/PosterPDFs/NeurIPS%202026/148486.png",
+      "label": "NeurIPS 官方海报",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/148486"
+    }
+  },
+  "It0A0c7CHw": {
+    "related_source": {
+      "title": "NeuroMem: A Neuroplastic Memory Framework for Lifelong Agents through Delayed Consolidation",
+      "original_url": "https://openreview.net/forum?id=It0A0c7CHw",
+      "url": "https://github.com/leoCHENG100/NeuroMem",
+      "label": "官方日程列出的资源",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/153760"
+    }
+  },
+  "htzFr3tI5z": {
+    "related_source": {
+      "title": "AI Alignment Should Build Moral Autonomy",
+      "original_url": "https://openreview.net/forum?id=htzFr3tI5z",
+      "url": "https://neurips.cc/media/neurips-2026/Slides/140031.pdf",
+      "label": "NeurIPS 官方幻灯片",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/140031"
+    }
+  },
+  "6ss3Wyzv27": {
+    "related_source": {
+      "title": "MOVEBENCH: A Benchmark for Global-Scale Wildlife Movement Forecasting",
+      "original_url": "https://openreview.net/forum?id=6ss3Wyzv27",
+      "url": "https://data.csail.mit.edu/movebench/",
+      "label": "官方日程列出的资源",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/139749"
+    }
+  },
+  "vnIJBAvcbS": {
+    "related_source": {
+      "title": "Towards On-Policy Data Evolution for Visual-Native Multimodal Deep Search Agents",
+      "original_url": "https://neurips.cc/virtual/2026/poster/148687",
+      "url": "https://neurips.cc/media/PosterPDFs/NeurIPS%202026/148687.png",
+      "label": "NeurIPS 官方海报",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/148687"
     }
   }
 }
