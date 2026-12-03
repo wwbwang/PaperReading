@@ -211,7 +211,7 @@ export function DashboardContent() {
   const canExpand = restorationTopics.some(topic => topic.parents.some(alias => alias.split(" ").every(word => queryWords.has(word))));
   const expand = canExpand && filters.subtopics;
   const hasFilters = topics.length > 0 || Object.entries(DEFAULT_PAPER_FILTERS).some(([key, value]) =>
-    key !== "topics" && key !== "order" && key !== "page" && filters[key] !== value);
+    key !== "topics" && key !== "order" && key !== "page" && (value === "" ? Boolean(filters[key].trim()) : filters[key] !== value));
   const search = usePaperSearch(metadata, query, keywordQuery, keywordScope, authorQuery, topicKeys, activeTopicMode, emptyKeywordScope ? "" : excludeQuery, expand);
   const listSearch = usePaperSearch(metadata, listQuery);
   const searching = search.loading;

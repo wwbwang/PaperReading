@@ -48,10 +48,12 @@ export function usePaperFilterHistory(defaultTopicMode) {
 
   function recordFilters(changes, field) {
     const previous = { ...current.current, topicMode: current.current.topicMode ?? defaultTopicMode };
-    const next = { ...previous, page: 0, ...changes };
+    const sameQuery = field && changes[field].trim() === previous[field].trim();
+    const next = { ...previous, page: sameQuery ? previous.page : 0, ...changes };
     if (Object.keys(next).every(key => next[key] === previous[key])) return;
 
-    const replace = field && typing.current === field;
+    // Search requests trim the input. Keep the editable text without adding a duplicate result to history.
+    const replace = sameQuery || (field && typing.current === field);
     const state = { ...window.history.state, [HISTORY_KEY]: next };
     if (replace) window.history.replaceState(state, "");
     else {
@@ -61,7 +63,7 @@ export function usePaperFilterHistory(defaultTopicMode) {
       }
       window.history.pushState(state, "");
     }
-    typing.current = field ?? null;
+    if (!sameQuery) typing.current = field ?? null;
     current.current = next;
     setFilters(next);
   }
