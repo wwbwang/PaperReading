@@ -52,6 +52,10 @@ HTML 和 CSS 使用 ETag 重新验证。带内容哈希的评分快照和详情�
 
 「包含子方向」也覆盖压缩视频质量增强及压缩伪影削减的常用表达。在 CVPR 2025 的快照中，用 `Video Restoration` 只查标题并打开扩展，可找到 17 篇，其中新增匹配的两篇属于压缩视频增强。 [RivuletMLP 正式论文](https://openaccess.thecvf.com/content/CVPR2025/html/He_RivuletMLP_An_MLP-based_Architecture_for_Efficient_Compressed_Video_Quality_Enhancement_CVPR_2025_paper.html) · [Plug-and-Play Versatile Compressed Video Enhancement 正式论文](https://openaccess.thecvf.com/content/CVPR2025/html/Zeng_Plug-and-Play_Versatile_Compressed_Video_Enhancement_CVPR_2025_paper.html)
 
+OpenReview 固定版公开投稿归档为 ICML 2025、ICML 2026 和 NeurIPS 2025 分别补入 73、213 和 537 篇论文的作者关键词。NeurIPS 包括数据集与基准赛道的 497 篇和立场论文赛道的 40 篇。六处题名变化按官方日程公开的论坛编号核对，正文和列表沿用正式出版题名。关键词进入搜索、主题筛选和词云，逐篇来源保存在 `library/keywords/`。 [固定版投稿归档](https://huggingface.co/datasets/latkes/ai-research-index-iclr-openreview/tree/4c9e09931a7814d7500630ffd064b74f1c01bcf3/raw) · [ICML 2026 官方日程](https://icml.cc/static/virtual/data/icml-2026-orals-posters.json) · [NeurIPS 2025 官方日程](https://neurips.cc/static/virtual/data/neurips-2025-orals-posters.json)
+
+重放时运行 `python -m scripts.import_track_reviews icmlpos2025 /path/to/icmlpos2025.jsonl --keywords-only`。其余归档名为 `icmlpos2026`、`neuripsdb2025` 和 `neuripspos2025`。导入前核对固定版 SHA-256、投稿及关键词字段的公开权限、论坛、赛道和题名。随后用 `scripts/sync_library.py --apply-local` 和 `scripts/build_library.py` 更新相应届次。
+
 ## 主题词云
 
 词云统计当前筛选的全部论文。优先使用作者 Keywords，缺失时从标题提出英文候选短语，再在标题和摘要中匹配。每个主题在每篇论文中只计一次，字号随篇数增大。鼠标悬停或键盘聚焦可查看篇数与占比。
