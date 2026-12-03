@@ -1,5 +1,5 @@
 {
-  "retrieved_at": "2026-12-03T14:17:01.488042+00:00",
+  "retrieved_at": "2026-12-03T14:32:10.048396+00:00",
   "sources": [
     {
       "url": "https://www.cs.sjtu.edu.cn/en/jiaoshiml/liuxiaohong.html",
@@ -613,6 +613,20 @@
       ],
       "identity_evidence": "作者项目将早期 CMC-Bench 题名与 ACM 正式版对应。两版作者一致，刘笑宏及另一位作者的顺序有调整，出版方列出刘笑宏的上海交通大学单位与 ORCID。",
       "venue": "ICLR 2025"
+    },
+    {
+      "title": "Q-Eval+: From Absolute to Relative Quality Evaluation for Text-to-Vision Content",
+      "url": "https://api.crossref.org/works/10.1109/tpami.2026.3751387",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://doi.org/10.1109/tpami.2026.3751387",
+        "https://api.crossref.org/works/10.1109/tpami.2026.3751387",
+        "https://zzc-1998.github.io/",
+        "https://openaccess.thecvf.com/content/CVPR2025/papers/Zhang_Q-Eval-100K_Evaluating_Visual_Quality_and_Alignment_Level_for_Text-to-Vision_Content_CVPR_2025_paper.pdf#page=1",
+        "https://jhc.sjtu.edu.cn/~xiaohongliu/"
+      ],
+      "identity_evidence": "IEEE 出版登记列出 Xiaohong Liu，第一作者公开确认 Q-Eval+ 发表。此前正式会议论文 Q-Eval-100K 的署名有同一作者团队中的七位共同作者，刘笑宏的机构主页和团队论文对应上海交通大学。",
+      "venue": "TPAMI 2026"
     }
   ],
   "excluded_records": [

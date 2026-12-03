@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T14:18:01.455042+00:00",
+  "updated_at": "2026-12-03T14:33:00.833599+00:00",
   "years": [
     2025,
     2026,
@@ -27116,9 +27116,9 @@
       "publications_url": "https://jhc.sjtu.edu.cn/~xiaohongliu/publications/",
       "identity_verified_at": "2026-11-29",
       "publication_sources": {},
-      "evidence_retrieved_at": "2026-12-03T14:17:01.488042+00:00",
-      "verifiedCount": 78,
-      "candidateCount": 16,
+      "evidence_retrieved_at": "2026-12-03T14:32:10.048396+00:00",
+      "verifiedCount": 79,
+      "candidateCount": 15,
       "papers": [
         {
           "key": "aaai/2026/271dd40764977dcb141a85d9",
@@ -28477,8 +28477,8 @@
             "Guangtao Zhai",
             "Xiaohong Liu"
           ],
-          "identity": "candidate",
-          "evidence_url": "",
+          "identity": "verified",
+          "evidence_url": "https://api.crossref.org/works/10.1109/tpami.2026.3751387",
           "paper_url": "https://doi.org/10.1109/tpami.2026.3751387",
           "pdf_url": "",
           "rating_mean": null,
@@ -32225,9 +32225,9 @@
       "publications_url": "https://orcid.org/0000-0002-3330-783X",
       "identity_verified_at": "2026-11-29",
       "publication_sources": {},
-      "evidence_retrieved_at": "2026-12-03T14:17:01.488042+00:00",
-      "verifiedCount": 100,
-      "candidateCount": 15,
+      "evidence_retrieved_at": "2026-12-03T14:32:10.048396+00:00",
+      "verifiedCount": 105,
+      "candidateCount": 10,
       "papers": [
         {
           "key": "pr/2027/f7b2e6754b5432c72aecbda3",
@@ -32266,8 +32266,8 @@
             "Xiujuan Chai",
             "Wangmeng Zuo"
           ],
-          "identity": "candidate",
-          "evidence_url": "",
+          "identity": "verified",
+          "evidence_url": "https://www.sciencedirect.com/science/article/pii/S0031320326016894",
           "paper_url": "https://doi.org/10.1016/j.patcog.2026.114725",
           "pdf_url": "",
           "rating_mean": null,
@@ -32937,8 +32937,8 @@
             "Ling Shao",
             "Chun-Mei Feng"
           ],
-          "identity": "candidate",
-          "evidence_url": "",
+          "identity": "verified",
+          "evidence_url": "https://cmsworkshops.com/ICASSP2026/view_paper.php?PaperNum=10103&bare=1",
           "paper_url": "https://doi.org/10.1109/icassp55912.2026.11463421",
           "pdf_url": "",
           "rating_mean": null,
@@ -33314,8 +33314,8 @@
             "Longan Xiao",
             "Wangmeng Zuo"
           ],
-          "identity": "candidate",
-          "evidence_url": "",
+          "identity": "verified",
+          "evidence_url": "https://www.sciencedirect.com/science/article/pii/S0031320325012191",
           "paper_url": "https://doi.org/10.1016/j.patcog.2025.112556",
           "pdf_url": "",
           "rating_mean": null,
@@ -33363,8 +33363,8 @@
             "Deyu Meng",
             "Wangmeng Zuo"
           ],
-          "identity": "candidate",
-          "evidence_url": "",
+          "identity": "verified",
+          "evidence_url": "https://www.sciencedirect.com/science/article/pii/S0031320326008046",
           "paper_url": "https://doi.org/10.1016/j.patcog.2026.113839",
           "pdf_url": "",
           "rating_mean": null,
@@ -33704,8 +33704,8 @@
             "Xinyu Zhang",
             "Wangmeng Zuo"
           ],
-          "identity": "candidate",
-          "evidence_url": "",
+          "identity": "verified",
+          "evidence_url": "https://api.crossref.org/works/10.1109/tmm.2026.3735631",
           "paper_url": "https://doi.org/10.1109/tmm.2026.3735631",
           "pdf_url": "",
           "rating_mean": null,

@@ -1,5 +1,5 @@
 {
-  "retrieved_at": "2026-12-03T14:17:01.488042+00:00",
+  "retrieved_at": "2026-12-03T14:32:10.048396+00:00",
   "sources": [
     {
       "url": "https://homepage.hit.edu.cn/wangmengzuo?lang=zh",
@@ -899,6 +899,75 @@
       "identity_evidence": "正式论文首页将左旺孟署名关联至哈尔滨工业大学。",
       "venue": "NeurIPS 2025",
       "publisher_source_sha256": "c121e9f636f108d1d593deb296b2de01a6c2da4a6833379f6a6153e7b26afa88"
+    },
+    {
+      "title": "CPT: Consistent Proxy Tuning for Black-Box Models",
+      "url": "https://cmsworkshops.com/ICASSP2026/view_paper.php?PaperNum=10103&bare=1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://doi.org/10.1109/icassp55912.2026.11463421",
+        "https://cmsworkshops.com/ICASSP2026/view_paper.php?PaperNum=10103&bare=1",
+        "https://api.crossref.org/works/10.1109/icassp55912.2026.11463421",
+        "https://proceedings.iclr.cc/paper_files/paper/2025/file/a063ec362f0f0e9cfebd82236e7d6ee5-Paper-Conference.pdf#page=1",
+        "https://homepage.hit.edu.cn/wangmengzuo?lang=zh"
+      ],
+      "identity_evidence": "ICASSP 正式日程和 IEEE 出版登记均将 Wangmeng Zuo 署名于鹏城实验室，其他正式发表论文同时列出他的哈尔滨工业大学和鹏城实验室单位。",
+      "venue": "ICASSP 2026"
+    },
+    {
+      "title": "Retrieval-augmented image harmonization",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0031320325012191",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://doi.org/10.1016/j.patcog.2025.112556",
+        "https://www.sciencedirect.com/science/article/pii/S0031320325012191",
+        "https://arxiv.org/html/2412.13916v1",
+        "https://github.com/SSRheart/Raiha",
+        "https://homepage.hit.edu.cn/wangmengzuo?lang=zh"
+      ],
+      "identity_evidence": "Elsevier 正式论文与作者公开稿的六位署名一致，作者稿列 Wangmeng Zuo 为哈尔滨工业大学计算机学院作者并给出机构邮箱，作者仓库也列出同一发表记录。",
+      "venue": "Pattern Recognition 2026"
+    },
+    {
+      "title": "Separating anything from image in context",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0031320326008046",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://doi.org/10.1016/j.patcog.2026.113839",
+        "https://www.sciencedirect.com/science/article/pii/S0031320326008046",
+        "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6055452",
+        "https://jglobal.jst.go.jp/en/detail?JGLOBAL_ID=202602211051373482",
+        "https://homepage.hit.edu.cn/wangmengzuo?lang=zh"
+      ],
+      "identity_evidence": "Elsevier 正式署名中的 Wangmeng Zuo 在按 DOI 对应的出版索引中关联至哈尔滨工业大学计算学部，并与同题作者稿的署名核对。",
+      "venue": "Pattern Recognition 2026"
+    },
+    {
+      "title": "Untangling context: A Gaussian Splatting-mediated Bayesian framework for crowd counting",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0031320326016894",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://doi.org/10.1016/j.patcog.2026.114725",
+        "https://www.sciencedirect.com/science/article/pii/S0031320326016894",
+        "https://www.sciencedirect.com/science/article/abs/pii/S0031320326016894",
+        "https://homepage.hit.edu.cn/wangmengzuo?lang=zh"
+      ],
+      "identity_evidence": "Elsevier 正式论文中 Wangmeng Zuo 与哈尔滨工业大学计算学部的第一作者 Miao Shang 使用相同单位编号，单位与左旺孟的机构档案一致。",
+      "venue": "Pattern Recognition 2027"
+    },
+    {
+      "title": "Drive-AdaDiT: Adapting DiT with Hybrid Attention for Multi-View Driving Scene Video Generation",
+      "url": "https://api.crossref.org/works/10.1109/tmm.2026.3735631",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://doi.org/10.1109/tmm.2026.3735631",
+        "https://api.crossref.org/works/10.1109/tmm.2026.3735631",
+        "https://csxhwu.github.io/wuxiaohe/",
+        "https://zhangxinyu-xyz.github.io/",
+        "https://homepage.hit.edu.cn/wangmengzuo?lang=zh"
+      ],
+      "identity_evidence": "IEEE 出版登记与第一作者吴小禾成果页的题名、全体署名和顺序一致。吴小禾的主页将合作者 Wangmeng Zuo 明确链接到哈尔滨工业大学的左旺孟。",
+      "venue": "TMM 2026"
     }
   ]
 }
