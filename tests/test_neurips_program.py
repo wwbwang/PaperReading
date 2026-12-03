@@ -179,6 +179,7 @@ class NeurIPSProgramTests(unittest.TestCase):
                  '<span class="meta-pill"><i class="far fa-calendar-alt"></i> Thu, Dec 10 • 5:00 PM</span>'
                  '<span class="meta-pill"><i class="fas fa-map-marker-alt"></i> Hall 1 #S1720</span></div>')
         papers = [
+            {"id": "mainlost01", "title": "Title from a different version"},
             {"id": "mainlost01", "title": "Updated title", "title_aliases": ["Earlier title"]},
             {"id": "dataset001", "title": "Dataset", "program_type": tracks["datasets"]},
             {"id": "mainlost02", "title": "Withdrawn poster"},
@@ -194,13 +195,23 @@ class NeurIPSProgramTests(unittest.TestCase):
             path = Path(folder) / "ml.json"
             path.write_text(json.dumps({"neurips/2026": {"groups": {}, "groupIds": {},
                                                         "groupEvidence": {"Poster": pages}}}))
-            sync_presentation_ids([main, spotlight, dataset], tracks, path, papers=papers,
-                                  fetch_poster=documents.__getitem__)
-            edition = json.loads(path.read_text())["neurips/2026"]
+
+            def fetch_document(url):
+                audit = json.loads(path.read_text())
+                audit["iclr/2026"] = {"note": "Other edition updated during the network check"}
+                path.write_text(json.dumps(audit))
+                return documents[url]
+
+            fetch = Mock(side_effect=fetch_document)
+            sync_presentation_ids([main, spotlight, dataset], tracks, path, papers=papers, fetch_poster=fetch)
+            audit = json.loads(path.read_text())
+            self.assertEqual(audit["iclr/2026"]["note"], "Other edition updated during the network check")
+            edition = audit["neurips/2026"]
             self.assertEqual(edition["mainPosterPages"], {"mainlost01": pages["mainlost01"]})
             self.assertEqual(edition["datasetPosterPages"], {"dataset001": pages["dataset001"]})
             self.assertEqual(edition["groupIds"]["Poster"], ["01234abcde", "abcdefghij", "dataset001", "mainlost01"])
             self.assertEqual(edition["officialCounts"]["Poster"], 4)
+            self.assertEqual(fetch.call_count, len(documents))
 
     def test_unavailable_poster_pages_keep_only_previously_confirmed_slots(self):
         forums = ("network001", "unproven01", "htmlpage01", "removed001", "ratelimit1", "afterlimit")
@@ -209,6 +220,8 @@ class NeurIPSProgramTests(unittest.TestCase):
         previous = {"mainPosterPages": {forum: pages[forum] for forum in forums if forum != "unproven01"},
                     "groupEvidence": {"Poster": pages}}
         papers = [{"id": forum, "title": forum} for forum in forums]
+        papers.insert(1, papers[0].copy())
+        papers.insert(5, papers[4].copy())
         fetch = Mock(side_effect=[
             URLError("TLS EOF"),
             URLError("TLS EOF"),

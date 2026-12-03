@@ -175,16 +175,15 @@ def creative_poster_pages(papers):
             and re.fullmatch(r"https://neurips\.cc/virtual/2026/loc/sydney/[0-9]+", url := p.get("program_url") or "")}
 
 
-def poster_page_has_slot(document, paper):
+def poster_page_slot(document):
     title = re.search(r'<h1 class="event-title"[^>]*>(.*?)</h1>', document, re.S)
     header = re.search(r'<div class="meta-row"[^>]*>(.*?)</div>', document, re.S)
     if not title or not header:
         return None
-    if title_key(clean(title[1])) not in map(title_key, (paper["title"], *paper.get("title_aliases", ()))):
-        return False
-    return bool(re.search(r'<span class="event-type-badge"[^>]*>\s*Poster\s*</span>', header[1])
-                and re.search(r'fa-calendar-alt[^>]*></i>\s*[^<]*\b\d{1,2}:\d{2}\b', header[1])
-                and re.search(r'fa-map-marker-alt[^>]*></i>\s*[^<]*#[A-Za-z]?\d+\b', header[1]))
+    has_slot = bool(re.search(r'<span class="event-type-badge"[^>]*>\s*Poster\s*</span>', header[1])
+                    and re.search(r'fa-calendar-alt[^>]*></i>\s*[^<]*\b\d{1,2}:\d{2}\b', header[1])
+                    and re.search(r'fa-map-marker-alt[^>]*></i>\s*[^<]*#[A-Za-z]?\d+\b', header[1]))
+    return title_key(clean(title[1])), has_slot
 
 
 def recover_poster_pages(edition, scheduled, papers, fetch):
@@ -194,6 +193,7 @@ def recover_poster_pages(edition, scheduled, papers, fetch):
     candidates = {**edition.get("pendingPosterPages", {}), **edition.get("groupEvidence", {}).get("Poster", {}), **known}
     verified = {field: {} for field in POSTER_PAGE_FIELDS.values()}
     pending = {}
+    checked = {}
     rate_limited = False
     for paper in papers:
         forum = paper["id"]
@@ -205,16 +205,23 @@ def recover_poster_pages(edition, scheduled, papers, fetch):
         field = POSTER_PAGE_FIELDS.get(paper.get("program_type") or "Main Conference Track")
         if not field:
             continue
-        has_slot = None
-        if not rate_limited:
+        # The normalized snapshot and program supplement can contain the same forum.
+        if url not in checked and not rate_limited:
+            checked[url] = None
             try:
-                has_slot = poster_page_has_slot(fetch(url).decode(), paper)
+                checked[url] = poster_page_slot(fetch(url).decode())
             except (URLError, TimeoutError, ConnectionError, IncompleteRead) as error:
                 if isinstance(error, HTTPError):
                     if error.code in (404, 410):
+                        checked[url] = ("", False)
                         continue
                     rate_limited = error.code == 429
                 print(f"NeurIPS poster page unavailable: {url}: {error}", file=sys.stderr, flush=True)
+        has_slot = None
+        if (slot := checked.get(url)) is not None:
+            title, assigned = slot
+            names = (paper["title"], *paper.get("title_aliases", ()))
+            has_slot = assigned and title in map(title_key, names)
         # Only evidence previously confirmed on the individual page survives an unavailable response.
         if has_slot or (has_slot is None and edition.get(field, {}).get(forum) == url):
             verified[field][forum] = url
@@ -226,8 +233,7 @@ def recover_poster_pages(edition, scheduled, papers, fetch):
 def sync_presentation_ids(events, tracks, path, *, creative_posters=(), creative_pages=None, papers=(), fetch_poster=None):
     if not path.is_file():
         return
-    audit = json.loads(path.read_text())
-    edition = audit["neurips/2026"]
+    edition = json.loads(path.read_text())["neurips/2026"]
     names = {"Oral": set(), "Spotlight": set()}
     forums = {label: set() for label in (*names, "Poster")}
     track_forums = {track: set() for track in NEURIPS_TRACKS[2026].values()}
@@ -310,7 +316,9 @@ def sync_presentation_ids(events, tracks, path, *, creative_posters=(), creative
         + (f"另有 {len(pending_posters):,} 篇曾列于海报日程，当前场次待复查。" if pending_posters else "")
     )
     if any(edition.get(field) != values for field, values in updated.items()):
-        edition.update(updated)
+        # Individual page checks can take a while. Keep other editions' intervening updates.
+        audit = json.loads(path.read_text())
+        audit["neurips/2026"].update(updated)
         write_json(path, audit)
 
 
