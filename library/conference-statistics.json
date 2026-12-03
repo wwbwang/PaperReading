@@ -603,7 +603,7 @@
     "submitted": null,
     "acceptance_list_count": 649,
     "proceedings_count": 635,
-    "scope": "公开录取名单列 649 篇已完成终稿提交及版权移交的常规与特别场次论文。12 月 3 日将本地 635 个出版 DOI 与 IEEE 在 Crossref 登记的主会论文集逐条比对，集合一致。IEEE SPS 会后报道未公布总投稿数。KDDI 总合研究所报告约 650 篇录取，论文作者 Wataru Ikeda 披露的 38.6% 未说明分母或统计范围",
+    "scope": "公开录取名单列 649 篇已完成终稿提交及版权移交的常规与特别场次论文。12 月 3 日将本地 635 个出版 DOI 与 IEEE 在 Crossref 登记的主会论文集逐条比对，集合一致。IEEE SPS 的会后报道和开幕式公开目录均未列总投稿数。KDDI 总合研究所报告约 650 篇录取，论文作者 Wataru Ikeda 披露的 38.6% 未说明分母或统计范围",
     "verified_at": "2026-12-03",
     "sources": [
       {
@@ -633,6 +633,10 @@
       {
         "label": "IEEE SPS 官方会后报道",
         "url": "https://signalprocessingsociety.org/our-story/news-updates/2026/10/icip-2026-recap-innovation-inspiration-and-future-imaging-tampere"
+      },
+      {
+        "label": "IEEE SPS 开幕式目录及技术主席报告",
+        "url": "https://rc.signalprocessingsociety.org/conferences/icip-2026/sps_con_icip20_gotchev_091426"
       }
     ]
   },
@@ -672,7 +676,7 @@
     },
     "approximate_accepted_label": "各类录取",
     "submitted_label": "常规投稿",
-    "scope": "IEEE SPS 的组委会访谈报告常规投稿近 11,200 篇、各类论文合计录取近 4,800 篇。两数口径不同。当地会务承办方另报告委员会录取 4,750 篇。哈尔滨工业大学（深圳）、香港城市大学和南开大学的参会团队均报告 11,120 篇投稿，其中哈工大（深圳）明确标为有效投稿。公开录取名单列有 4,589 个编号，含已发表期刊论文的会议展示。精确官方录取数及同口径投稿数仍待核实",
+    "scope": "IEEE SPS 的组委会访谈报告常规投稿近 11,200 篇、各类论文合计录取近 4,800 篇，两数口径不同。公开录取名单列 4,589 个编号，含已发表期刊论文的会议展示。论文作者 Margarita Geleta 转述大会公布 10,997 篇投稿和 4,384 篇录取，USC 参会报告给出约 40%。开幕式公开目录未列精确数字及统计范围。当地承办方另报告委员会录取 4,750 篇，哈尔滨工业大学（深圳）等参会单位报告 11,120 篇投稿。精确官方数据仍待核实",
     "verified_at": "2026-12-03",
     "sources": [
       {
@@ -694,6 +698,18 @@
       {
         "label": "IEEE SPS 组委会访谈公布录取与常规投稿约数",
         "url": "https://signalprocessingsociety.org/index.php/our-story/news-updates/2026/06/meet-icassp-2026-organizers-ana-isabel-perez-neira-and-xavier-mestre"
+      },
+      {
+        "label": "IEEE SPS 开幕式目录",
+        "url": "https://rc.signalprocessingsociety.org/conferences/icassp-2026/sps_con_icassp_mestre_050526"
+      },
+      {
+        "label": "参会论文作者转述开幕统计（4,384 篇录取、10,997 篇投稿）",
+        "url": "https://www.linkedin.com/posts/margarita-geleta_icassp2026-icassp-research-activity-7458250021977706496-eUnK"
+      },
+      {
+        "label": "南加州大学参会报告（约 40% 录取）",
+        "url": "https://viterbischool.usc.edu/news/2026/05/usc-icassp-2026/"
       },
       {
         "label": "哈尔滨工业大学（深圳）参会团队报告的有效投稿数",

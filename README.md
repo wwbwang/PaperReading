@@ -160,6 +160,8 @@ NeurIPS 2025 的 Poster 筛选覆盖 5,703 篇，包括官方日程的 5,639 篇
 
 刷新 NeurIPS 官方日程时将上一版原始响应按 SHA-256 保存在 `library/neurips/<year>/raw/versions/`。各赛道日程数随结构化日程同步更新，会议录取和投稿统计保留各自的来源口径。
 
+NeurIPS 2025 已关联三赛道正式论文集的全部 5,823 篇，包括主赛道 5,286 篇、Datasets and Benchmarks 497 篇和 Position 40 篇。原先指向 OpenReview 投稿稿件的 5,774 个 PDF 入口已换为正式出版版，审稿论坛仍可访问。主赛道的 5,286 是论文集收录数。大会公布的 5,290 是录取数。Creative AI 的 64 篇使用独立论文集。运行 `python -m scripts.sync_neurips_proceedings_links --verify-unmatched` 可重新核对。 [三赛道论文集](https://proceedings.neurips.cc/paper_files/paper/2025/vol38-main-conference) · [Creative AI 论文集](https://proceedings.neurips.cc/paper_files/paper/2025) · [官方录取统计](https://media.neurips.cc/Conferences/NeurIPS2025/press/NeurIPS2025-Fact_Sheet.pdf)
+
 12 月 2 日 14:06 UTC 取回的结构化日程列出 7,895 篇主赛道论文，其中 112 篇 Oral 和 291 篇 Spotlight。评估与数据集及立场论文赛道仍分别为 970 篇和 137 篇。三篇此前只在单篇页核实的主赛道论文重新出现。另有一篇退出结构化列表，但其巴黎海报页仍列出展位 P145，口头报告页仍列出独立场次，两个标签均保留。 [结构化日程](https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json) · [海报详情](https://neurips.cc/virtual/2026/loc/paris/poster/153300) · [口头报告详情](https://neurips.cc/virtual/2026/loc/paris/oral/153301)
 
 同批将官方日程列出的 3,178 个资源链接补到对应论文详情，逐条按 OpenReview 论坛与题名核对，沿用已有人工核实链接。Creative AI 的 Don Qui-CoPilot 和 Exploring Textual Guidance 另提供同题 Workshop 页面及相关作者预印本。OTel 补入作者项目仓库，会议状态沿用原记录。复查公开审稿归档的评估与数据集、立场论文及 Creative AI 样本，暂未取得新的审稿正文。 [Don Qui-CoPilot Workshop](https://aintheself.github.io/papers.html) · [Video-Robin 作者稿](https://arxiv.org/abs/2604.17656v2) · [OTel 作者仓库](https://github.com/farbodtavakkoli/OTel)
@@ -237,6 +239,8 @@ ICASSP 2025 补入 IEEE ICASSPW 独立论文集的 64 篇论文。逐篇核对 I
 ICASSP 2025 的 2,167 个 Poster 标签和 620 个 Oral 标签可打开官方日程所列的海报及幻灯片。其余 476 个 Poster、153 个 Oral 标签直达本站保存的官方场次条目，显示场次编号、印度当地时段和会场。按 IEEE 文献编号或唯一题名关联论文。若同一报告列有多个资料版本且无法确定版本，链接到日程条目。运行 `python scripts/sync_icassp_2025_posters.py` 可从本地日程快照复核，随后重建该年份页面。[ICASSP 2025 官方日程](https://icassp25.conflux.events/program) · [本站日程存档](http://localhost:8000/icassp/2025/program.html)
 
 ICASSP 2026 首页显示 IEEE SPS 组委会访谈的各类录取约 4,800 篇、常规投稿约 11,200 篇。两项数据的统计范围不同。详情另列当地会务承办方报告的 4,750 篇录取，以及含期刊展示的公开名单 4,589 个编号。参会团队报告的 11,120 篇在详情单列。 [IEEE SPS 组委会访谈](https://signalprocessingsociety.org/our-story/news-updates/2026/06/meet-icassp-2026-organizers-ana-isabel-perez-neira-and-xavier-mestre) · [会务承办方会后报告](https://www.youtube.com/watch?v=K2qfb_JVn7w)
+
+ICASSP 2026 的参会论文作者另转述大会公布 10,997 篇投稿和 4,384 篇录取，南加州大学参会报告给出约 40%。会议详情列出原始来源。ICASSP 和 ICIP 2026 的 IEEE SPS 开幕式公开目录均未列可核实的精确分母，官方总投稿数仍待核实。 [ICASSP 参会作者原文](https://www.linkedin.com/posts/margarita-geleta_icassp2026-icassp-research-activity-7458250021977706496-eUnK) · [USC 参会报告](https://viterbischool.usc.edu/news/2026/05/usc-icassp-2026/) · [ICASSP 开幕式目录](https://rc.signalprocessingsociety.org/conferences/icassp-2026/sps_con_icassp_mestre_050526) · [ICIP 开幕式目录](https://rc.signalprocessingsociety.org/conferences/icip-2026/sps_con_icip20_gotchev_091426)
 
 ICASSP 2026 按 148 个口头场次和 385 个海报场次核对了 880 条 Oral 与 3,788 个海报展位。两个展位对应同一篇论文的重复出版记录，按论文去重后有 3,787 篇 Poster。其中 4,517 篇关联 IEEE 会议论文集，147 篇确认为期刊论文展示，3 条暂按官方日程收录。逐条核对记录保存在本地 `library/icassp/2026/raw/official-program.jsonl`，展示筛选的论文 ID 保存在 `library/presentations/other.json`。[官方日程](https://cmsworkshops.com/ICASSP2026/technical_program.php) · [期刊论文展示规则](https://2026.ieeeicassp.org/publishing-and-paper-presentation-options/)
 
