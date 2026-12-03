@@ -1,5 +1,5 @@
 {
-  "retrieved_at": "2026-12-03T12:05:07.781814+00:00",
+  "retrieved_at": "2026-12-03T13:08:31.777667+00:00",
   "sources": [
     {
       "url": "https://www.cs.sjtu.edu.cn/en/jiaoshiml/liuxiaohong.html",
@@ -534,6 +534,32 @@
       ],
       "identity_evidence": "CVPR Findings 正式论文首页将 Xiaohong Liu 列在上海交通大学，同一作者的机构档案与论文署名对应。",
       "venue": "CVPR 2026"
+    },
+    {
+      "title": "Improving Video Generation with Human Feedback",
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/76227feb18ea0ee40bd15cf02c33e18e-Paper-Conference.pdf#page=1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=nHkg4yc7SP",
+        "https://proceedings.neurips.cc/paper_files/paper/2025/file/76227feb18ea0ee40bd15cf02c33e18e-Paper-Conference.pdf#page=1",
+        "https://gongyeliu.github.io/videoalign/",
+        "https://www.cs.sjtu.edu.cn/en/jiaoshiml/liuxiaohong.html"
+      ],
+      "identity_evidence": "正式论文首页的 Xiaohong Liu 署上海交通大学，该校档案与论文项目页可复核。",
+      "publisher_source_sha256": "58e9fa19cc58375c185f677bea1cab419c9fa2d993d675afa8ee50867d30af77"
+    },
+    {
+      "title": "VIKI‑R: Coordinating Embodied Multi-Agent Cooperation via Reinforcement Learning",
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/ab16cc8f472cf94b282dbff7b99f5f8e-Paper-Datasets_and_Benchmarks_Track.pdf#page=1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://proceedings.neurips.cc/paper_files/paper/2025/hash/ab16cc8f472cf94b282dbff7b99f5f8e-Abstract-Datasets_and_Benchmarks_Track.html",
+        "https://proceedings.neurips.cc/paper_files/paper/2025/file/ab16cc8f472cf94b282dbff7b99f5f8e-Paper-Datasets_and_Benchmarks_Track.pdf#page=1",
+        "https://faceong.github.io/VIKI-R/",
+        "https://www.cs.sjtu.edu.cn/en/jiaoshiml/liuxiaohong.html"
+      ],
+      "identity_evidence": "正式论文首页的 Xiaohong Liu 署上海交通大学，作者项目页可复核。",
+      "publisher_source_sha256": "6b992610fd8d6ba8e9a6e35872cd1be7ec1777881ea2768ffad7630fa9b0bef8"
     }
   ],
   "excluded_records": [

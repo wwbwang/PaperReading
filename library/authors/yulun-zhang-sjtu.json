@@ -1,5 +1,5 @@
 {
-  "retrieved_at": "2026-12-03T12:05:07.781814+00:00",
+  "retrieved_at": "2026-12-03T13:08:31.775613+00:00",
   "sources": [
     {
       "url": "https://cs.sjtu.edu.cn/en/jiaoshiml/zhangyulun.html",
@@ -954,6 +954,31 @@
       ],
       "identity_evidence": "固定作者稿题名及九位作者与 ICLR 公开撤回稿一致。首页将 Yulun Zhang 的单位列为上海交通大学。",
       "venue": "ICLR 2026"
+    },
+    {
+      "title": "PMQ-VE: Progressive Multi-Frame Quantization for Video Enhancement",
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/bcfdaf04b54a69f47623c973c864ee8d-Paper-Conference.pdf#page=1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=NJoDGAnhWB",
+        "https://proceedings.neurips.cc/paper_files/paper/2025/file/bcfdaf04b54a69f47623c973c864ee8d-Paper-Conference.pdf#page=1",
+        "https://yulunzhang.com/",
+        "https://cs.sjtu.edu.cn/en/jiaoshiml/zhangyulun.html"
+      ],
+      "identity_evidence": "正式论文首页将张宇伦的单位标为上海交通大学，与学校档案一致。",
+      "publisher_source_sha256": "6aef7ce8f3ce0229cf380771f5255726a9af4f777f5c995024581d26749baa39"
+    },
+    {
+      "title": "A Unified Solution to Video Fusion: From Multi-Frame Learning to Benchmarking",
+      "url": "https://papers.nips.cc/paper_files/paper/2025/file/baaa7b5b5bbaadca5023e1ab909b8af5-Paper-Conference.pdf#page=1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=nlQRra0OLH",
+        "https://papers.nips.cc/paper_files/paper/2025/file/baaa7b5b5bbaadca5023e1ab909b8af5-Paper-Conference.pdf#page=1",
+        "https://github.com/Zhaozixiang1228/VF-Bench",
+        "https://cs.sjtu.edu.cn/en/jiaoshiml/zhangyulun.html"
+      ],
+      "identity_evidence": "NeurIPS 正式论文首页将张宇伦的单位标为上海交通大学。作者项目页按相同题名、完整署名和单位复核，并链接其个人主页。"
     }
   ],
   "excluded_records": [

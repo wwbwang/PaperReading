@@ -1,5 +1,5 @@
 {
-  "retrieved_at": "2026-12-03T12:42:49.120796+00:00",
+  "retrieved_at": "2026-12-03T13:08:31.773417+00:00",
   "sources": [
     {
       "url": "https://njusz.nju.edu.cn/4e/74/c53016a675444/page.htm",
@@ -1470,6 +1470,77 @@
       ],
       "identity_evidence": "会议公开题名及完整署名与固定版作者稿相同。作者稿将同名作者的单位和机构联系信息列为清华大学。",
       "key": "iclr/2026/OFk9jdUgdc"
+    },
+    {
+      "title": "4D-LRM: Large Space-Time Reconstruction Model From and To Any View at Any Time",
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/753d9584b57ba01a10482f1ea7734a89-Paper-Conference.pdf#page=1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=3i53Z6g6j4",
+        "https://proceedings.neurips.cc/paper_files/paper/2025/file/753d9584b57ba01a10482f1ea7734a89-Paper-Conference.pdf#page=1",
+        "https://4dlrm.github.io/",
+        "https://kai-46.github.io/website/",
+        "https://njusz.nju.edu.cn/4e/74/c53016a675444/page.htm"
+      ],
+      "identity_evidence": "正式论文首页与作者项目均将 Kai Zhang 的单位标为 Adobe Research，同名作者公开履历列出该单位。",
+      "publisher_source_sha256": "2ee7e9c637d5a0fe9bcb18bff85ef645f5b0709c4fc430f2981bf7fc44d24a5f",
+      "key": "neurips/2025/3i53Z6g6j4"
+    },
+    {
+      "title": "OmniVCus: Feedforward Subject-driven Video Customization with Multimodal Control Conditions",
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/a79054a9da91d73ed3cb1a9e87d7cd2d-Paper-Conference.pdf#page=1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=iQHuVNte6w",
+        "https://proceedings.neurips.cc/paper_files/paper/2025/file/a79054a9da91d73ed3cb1a9e87d7cd2d-Paper-Conference.pdf#page=1",
+        "https://kai-46.github.io/website/",
+        "https://njusz.nju.edu.cn/4e/74/c53016a675444/page.htm"
+      ],
+      "identity_evidence": "正式论文首页将 Kai Zhang 的单位标为 Adobe Research，与该同名作者的公开履历一致。",
+      "publisher_source_sha256": "2647962b4f0819f6597db4dfb2b051629d4b5782358a8956c075c05d40ec2bd9",
+      "key": "neurips/2025/iQHuVNte6w"
+    },
+    {
+      "title": "Personalized Visual Content Generation in Conversational Systems",
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/314116cd378bab6283ae19c07a4ea367-Paper-Conference.pdf#page=1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=6MUgQXkxIC",
+        "https://proceedings.neurips.cc/paper_files/paper/2025/file/314116cd378bab6283ae19c07a4ea367-Paper-Conference.pdf#page=1",
+        "https://openreview.net/pdf/bcc062587abe187054a46ad6a787ee2186cd11fd.pdf#page=1",
+        "https://njusz.nju.edu.cn/4e/74/c53016a675444/page.htm"
+      ],
+      "identity_evidence": "正式论文首页的通讯作者 Kai Zhang 署中国科学技术大学，会议公开版本注明其单位及通讯信息。",
+      "publisher_source_sha256": "0900a055cf98b779ed830e01ad38fbb70769b28c0800ef78127e0ced3aa72d39",
+      "key": "neurips/2025/6MUgQXkxIC"
+    },
+    {
+      "title": "Results of the Big ANN: NeurIPS’23 competition",
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/63092d79154adebd7305dfd498cbff70-Paper-Datasets_and_Benchmarks_Track.pdf#page=1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://proceedings.neurips.cc/paper_files/paper/2025/hash/63092d79154adebd7305dfd498cbff70-Abstract-Datasets_and_Benchmarks_Track.html",
+        "https://proceedings.neurips.cc/paper_files/paper/2025/file/63092d79154adebd7305dfd498cbff70-Paper-Datasets_and_Benchmarks_Track.pdf#page=1",
+        "https://kay21s.github.io/",
+        "https://njusz.nju.edu.cn/4e/74/c53016a675444/page.htm"
+      ],
+      "identity_evidence": "正式论文首页的 Kai Zhang 署复旦大学。复旦大学的张凯在个人论文目录中列出同题论文。",
+      "publisher_source_sha256": "a4b0a5e5f19d924c7c2124bcf380967687d615872fbdfb5e374c879b30bfa3d8",
+      "key": "neurips/2025/dB6W56wQL9"
+    },
+    {
+      "title": "RetrievalAttention: Accelerating Long-Context LLM Inference via Vector Retrieval",
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/4e36d4049fb0fea195a8267c8dcd0824-Paper-Conference.pdf#page=1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=8z3cOVER4z",
+        "https://proceedings.neurips.cc/paper_files/paper/2025/file/4e36d4049fb0fea195a8267c8dcd0824-Paper-Conference.pdf#page=1",
+        "https://kay21s.github.io/",
+        "https://njusz.nju.edu.cn/4e/74/c53016a675444/page.htm"
+      ],
+      "identity_evidence": "正式论文首页的 Kai Zhang 署复旦大学。复旦大学的张凯在个人论文目录中列出同题论文。",
+      "publisher_source_sha256": "3e982343cc52397ec9cd3cdab260180d913389c2c2b72ffe1de26dcb71f8522b",
+      "key": "neurips/2025/8z3cOVER4z"
     }
   ]
 }

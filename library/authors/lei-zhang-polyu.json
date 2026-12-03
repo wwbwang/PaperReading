@@ -1,5 +1,5 @@
 {
-  "retrieved_at": "2026-12-03T12:42:49.109809+00:00",
+  "retrieved_at": "2026-12-03T13:08:31.770246+00:00",
   "sources": [
     {
       "url": "https://research.polyu.edu.hk/en/persons/lei-zhang-2/",
@@ -2301,6 +2301,62 @@
       "identity_evidence": "正式论文首页的署名与单位编号将该作者关联至北京大学定量生物学中心等机构。",
       "publisher_source_sha256": "0edda0543f45927b698ad42354abdd4d83e6d238c5f8abb06ef769418018e9e0",
       "key": "iclr/2026/1nqu7bK1mm"
+    },
+    {
+      "title": "MobileODE: An Extra Lightweight Network",
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/af02e21b3fa2baccf341c0080b4e263a-Paper-Conference.pdf#page=1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=spjAvoZpVW",
+        "https://proceedings.neurips.cc/paper_files/paper/2025/file/af02e21b3fa2baccf341c0080b4e263a-Paper-Conference.pdf#page=1",
+        "https://ai.scu.edu.cn/info/1237/1185.htm",
+        "https://research.polyu.edu.hk/en/persons/lei-zhang-2/"
+      ],
+      "identity_evidence": "正式论文首页的 Lei Zhang 署四川大学机器智能实验室。该实验室及四川大学教师档案列出张蕾。",
+      "publisher_source_sha256": "f8d4569f9227a1305254637f3d69ce8fc3395d33cd1431dc3c93d5e31c4a5dd0",
+      "key": "neurips/2025/spjAvoZpVW"
+    },
+    {
+      "title": "PASS: Path-selective State Space Model for Event-based Recognition",
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/f5dbd98d426772945099ccace06418ba-Paper-Conference.pdf#page=1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=TlYLJFTTX7",
+        "https://proceedings.neurips.cc/paper_files/paper/2025/file/f5dbd98d426772945099ccace06418ba-Paper-Conference.pdf#page=1",
+        "https://www.idea.edu.cn/lei-zhang-2",
+        "https://research.polyu.edu.hk/en/persons/lei-zhang-2/"
+      ],
+      "identity_evidence": "正式论文首页的 Lei Zhang 署国际数字经济学院，与 IDEA 的张磊档案一致。",
+      "publisher_source_sha256": "ac3658534a41694080f80a92fb8b0dda956b1a30faa2c878d1f44ce1933c007c",
+      "key": "neurips/2025/TlYLJFTTX7"
+    },
+    {
+      "title": "Registration is a Powerful Rotation-Invariance Learner for 3D Anomaly Detection",
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/07bc722f08f096e6ea7ee99349ff0a86-Paper-Conference.pdf#page=1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=QynKUq9X3L",
+        "https://proceedings.neurips.cc/paper_files/paper/2025/file/07bc722f08f096e6ea7ee99349ff0a86-Paper-Conference.pdf#page=1",
+        "https://site.gdupt.edu.cn/dianxin/kxyj/kycg.htm",
+        "https://research.polyu.edu.hk/en/persons/lei-zhang-2/"
+      ],
+      "identity_evidence": "正式论文首页的通讯作者 Lei Zhang 署广东石油化工学院，该校发布的电子信息工程学院研究成果列有同名作者。",
+      "publisher_source_sha256": "6f051ee58dc7840b9323cd9aef22fa13286e639c48b850326a7f42b3310e6387",
+      "key": "neurips/2025/QynKUq9X3L"
+    },
+    {
+      "title": "Rethinking Out-of-Distribution Detection and Generalization with Collective Behavior Dynamics",
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/7fcf047b35bff71349c1c26c9e1cbd5b-Paper-Conference.pdf#page=1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=VD22PY0fZm",
+        "https://proceedings.neurips.cc/paper_files/paper/2025/file/7fcf047b35bff71349c1c26c9e1cbd5b-Paper-Conference.pdf#page=1",
+        "https://ai.scu.edu.cn/info/1237/1185.htm",
+        "https://research.polyu.edu.hk/en/persons/lei-zhang-2/"
+      ],
+      "identity_evidence": "正式论文首页的通讯作者 Lei Zhang 署四川大学机器智能实验室和天府锦城实验室，与四川大学张蕾的教师档案一致。",
+      "publisher_source_sha256": "27cbcd7252c9d9c57a061d7aa2fda623a8f741145639df26dd5539dd87e281cd",
+      "key": "neurips/2025/VD22PY0fZm"
     }
   ]
 }

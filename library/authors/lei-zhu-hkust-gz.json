@@ -1,5 +1,5 @@
 {
-  "retrieved_at": "2026-12-03T10:55:00.182511+00:00",
+  "retrieved_at": "2026-12-03T13:08:31.767588+00:00",
   "sources": [
     {
       "url": "https://sites.google.com/site/indexlzhu/publication-list",
@@ -1681,6 +1681,34 @@
       ],
       "identity_evidence": "ICLR 公开撤回稿与 PMLR 正式论文题名一致，出版版增列 Zhihan Zhang。其余署名与旧版对应，Lei Zhu 与 Guang Zeng 的单位均为蚂蚁集团。",
       "key": "iclr/2026/3Xaw5iEvh9"
+    },
+    {
+      "title": "MoESD: Unveil Speculative Decoding's Potential for Accelerating Sparse MoE",
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/b637af7745d3ad4cb0b9cdaa056ab41e-Paper-Conference.pdf#page=1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=FAeU7516MR",
+        "https://proceedings.neurips.cc/paper_files/paper/2025/file/b637af7745d3ad4cb0b9cdaa056ab41e-Paper-Conference.pdf#page=1",
+        "https://www.rayleizhu.com/pubs/",
+        "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page/ZHU-Lei/leizhu"
+      ],
+      "identity_evidence": "正式论文首页的 Lei Zhu 署华为诺亚方舟实验室，该同名作者将 MoESD 列入其个人论文目录。",
+      "publisher_source_sha256": "868020619bcd9d0f05c251326ae68c5a91c18600cf7daa5291ad5a4f7387fab0",
+      "key": "neurips/2025/FAeU7516MR"
+    },
+    {
+      "title": "Provable Ordering and Continuity in Vision-Language Pretraining for Generalizable Embodied Agents",
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/68fa5b1f1c024639685be9668fd5dc32-Paper-Conference.pdf#page=1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=3fDypdR4VN",
+        "https://proceedings.neurips.cc/paper_files/paper/2025/file/68fa5b1f1c024639685be9668fd5dc32-Paper-Conference.pdf#page=1",
+        "https://sites.google.com/site/homepageleizhu",
+        "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page/ZHU-Lei/leizhu"
+      ],
+      "identity_evidence": "正式论文首页的 Lei Zhu 署同济大学，与同名作者的同济大学履历一致。",
+      "publisher_source_sha256": "fad85cfab0d717d9402c2662a5cdcd29c12e1158fd019095112f7471fbd9ad93",
+      "key": "neurips/2025/3fDypdR4VN"
     }
   ]
 }

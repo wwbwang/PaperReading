@@ -1,5 +1,5 @@
 {
-  "retrieved_at": "2026-12-03T12:42:49.100245+00:00",
+  "retrieved_at": "2026-12-03T13:08:31.766114+00:00",
   "sources": [
     {
       "url": "https://owen718.github.io/pubs/",
@@ -489,6 +489,20 @@
       "identity_evidence": "正式论文首页的署名与单位编号将该作者关联至Meta FAIR 与卡内基梅隆大学。",
       "publisher_source_sha256": "21a36d470dbb2384b793551078c6a8819658f169637c7f0e06186f54a9ab51b6",
       "key": "iclr/2025/zpDGwcmMV4"
+    },
+    {
+      "title": "OCTDiff: Bridged Diffusion Model for Portable OCT Super-Resolution and Enhancement",
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/3b13a29a93c85055e82e3b69881ebb37-Paper-Conference.pdf#page=1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=VN5bMTfSZS",
+        "https://proceedings.neurips.cc/paper_files/paper/2025/file/3b13a29a93c85055e82e3b69881ebb37-Paper-Conference.pdf#page=1",
+        "https://www.vagelos.columbia.edu/departments-centers/ophthalmology/research/research-labs/thakoor-lab",
+        "https://owen718.github.io/"
+      ],
+      "identity_evidence": "正式论文的第一作者 Ye Tian 署哥伦比亚大学生物医学工程系，哥伦比亚大学实验室同时列明同题论文和该作者的身份。",
+      "publisher_source_sha256": "75d553525ba14c52bff2785e3559cc50092a2dd2465516eb1b457b63eac887d0",
+      "key": "neurips/2025/VN5bMTfSZS"
     }
   ]
 }

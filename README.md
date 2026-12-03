@@ -798,6 +798,8 @@ NeurIPS 2026 的 RipBench 已按正式日程、固定版作者稿与维尔茨堡
 
 同日又核实南京大学张凯的 6 条关联，并从张凯、香港理工大学张磊、港科广 Tian Ye 和宋飏的跟踪档案移除 31 条同名候选。逐篇保留正式署名、单位和核验来源。MFSR 沿用会议的撤稿状态。 [南京大学张凯档案](https://njusz.nju.edu.cn/4e/74/c53016a675444/page.htm) · [ICLR 正式论文首页](https://proceedings.iclr.cc/paper_files/paper/2026/file/93c359aee19c98479ec144ae221ac368-Paper-Conference.pdf#page=1) · [卡内基梅隆大学同名作者学位论文](https://ml.cmu.edu/research/phd-dissertation-pdfs/tye2_phd_ml_2025.pdf#page=1)
 
+NeurIPS 2025 正式论文首页确认张宇伦、刘笑宏和左旺孟的 8 条关联。按正式署名、单位及机构或作者档案排除 12 条同名候选。作者跟踪共 1,056 条已核实、241 条待核实。 [PMQ-VE 正式署名](https://proceedings.neurips.cc/paper_files/paper/2025/file/bcfdaf04b54a69f47623c973c864ee8d-Paper-Conference.pdf#page=1) · [刘笑宏机构档案](https://jhc.sjtu.edu.cn/~xiaohongliu/) · [哥伦比亚大学实验室](https://www.vagelos.columbia.edu/departments-centers/ophthalmology/research/research-labs/thakoor-lab) · [复旦大学同名作者论文目录](https://kay21s.github.io/)
+
 ```bash
 # 论文库重建会同步更新作者索引；仅刷新首页及本地作者关联：
 python scripts/build_library.py --portal-only

@@ -1,5 +1,5 @@
 {
-  "retrieved_at": "2026-12-03T12:05:07.781814+00:00",
+  "retrieved_at": "2026-12-03T13:08:31.779406+00:00",
   "sources": [
     {
       "url": "https://homepage.hit.edu.cn/wangmengzuo?lang=zh",
@@ -747,6 +747,54 @@
       ],
       "identity_evidence": "会议正式署名与固定作者稿对应，日程题名省略 Joint。作者稿将通讯作者 Wangmeng Zuo 署名为哈尔滨工业大学。",
       "venue": "NeurIPS 2026"
+    },
+    {
+      "title": "BMMR: A Large-Scale Bilingual Multimodal Multi-Discipline Reasoning Dataset",
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/5acd3c628aa1819fbf07c39ef73e7285-Paper-Datasets_and_Benchmarks_Track.pdf#page=1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://proceedings.neurips.cc/paper_files/paper/2025/hash/5acd3c628aa1819fbf07c39ef73e7285-Abstract-Datasets_and_Benchmarks_Track.html",
+        "https://proceedings.neurips.cc/paper_files/paper/2025/file/5acd3c628aa1819fbf07c39ef73e7285-Paper-Datasets_and_Benchmarks_Track.pdf#page=1",
+        "https://homepage.hit.edu.cn/wangmengzuo?lang=zh"
+      ],
+      "identity_evidence": "正式论文首页的 Wangmeng Zuo 署哈尔滨工业大学，与该校教师档案一致。",
+      "publisher_source_sha256": "b1b174c6f7f92ab94dcab49ddec48cde3f76d7886c61627557f5cb1c11a0c7cd"
+    },
+    {
+      "title": "LabUtopia: High-Fidelity Simulation and Hierarchical Benchmark for Scientific Embodied Agents",
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/313d6659e6532e6ba192dfb910d4261e-Paper-Datasets_and_Benchmarks_Track.pdf#page=1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://proceedings.neurips.cc/paper_files/paper/2025/hash/313d6659e6532e6ba192dfb910d4261e-Abstract-Datasets_and_Benchmarks_Track.html",
+        "https://proceedings.neurips.cc/paper_files/paper/2025/file/313d6659e6532e6ba192dfb910d4261e-Paper-Datasets_and_Benchmarks_Track.pdf#page=1",
+        "https://homepage.hit.edu.cn/wangmengzuo?lang=zh"
+      ],
+      "identity_evidence": "正式论文首页的 Wangmeng Zuo 署哈尔滨工业大学，与该校教师档案一致。",
+      "publisher_source_sha256": "bcca2b78c9f7054fbb5f0888ceda92be87e37f7dd96b69073c10ca55dac8fe94"
+    },
+    {
+      "title": "MIRAGE: Assessing Hallucination in Multimodal Reasoning Chains of MLLM",
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/b238324b309da12c7446d92c14db9f7e-Paper-Conference.pdf#page=1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=aAhhMr0TX9",
+        "https://proceedings.neurips.cc/paper_files/paper/2025/file/b238324b309da12c7446d92c14db9f7e-Paper-Conference.pdf#page=1",
+        "https://homepage.hit.edu.cn/wangmengzuo?lang=zh"
+      ],
+      "identity_evidence": "正式论文首页的 Wangmeng Zuo 署哈尔滨工业大学，与该校教师档案一致。",
+      "publisher_source_sha256": "05fd1e015072665fee8deef1482f7878e48950d15d51d061e075b491ae209bc5"
+    },
+    {
+      "title": "Point-RFT: Improving Multimodal Reasoning with Visually Grounded Reinforcement Finetuning",
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/1d83ad88759cef8192451543e5d59bf6-Paper-Conference.pdf#page=1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=wdyOwMISSR",
+        "https://proceedings.neurips.cc/paper_files/paper/2025/file/1d83ad88759cef8192451543e5d59bf6-Paper-Conference.pdf#page=1",
+        "https://homepage.hit.edu.cn/wangmengzuo?lang=zh"
+      ],
+      "identity_evidence": "正式论文首页的通讯作者 Wangmeng Zuo 署哈尔滨工业大学，与该校教师档案一致。",
+      "publisher_source_sha256": "7f0a71f08c26068116913d9abff031b2eda0bf6368803b6eb98ed0f19cc389d2"
     }
   ]
 }
