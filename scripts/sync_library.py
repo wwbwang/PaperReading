@@ -1091,6 +1091,21 @@ def paper_counts(rows):
                 scored_count=sum(p["rating_mean"] is not None for p in rows))
 
 
+def publication_supplement_sources(rows, directory):
+    """Retain the publisher deposits used by normalized publication supplements."""
+    receipts = {
+        (url, digest) for row in rows
+        if (url := row.get("publication_source_url") or "").startswith("https://api.crossref.org/")
+        and isinstance(digest := row.get("publication_source_sha256"), str)
+    }
+    sources = []
+    for url, digest in sorted(receipts):
+        source = {"url": url, "sha256": digest}
+        if content := source_bytes(directory, source):
+            sources.append({**source, "bytes": len(content)})
+    return sources
+
+
 def remove_publication_matter(rows, exclusions):
     if not exclusions:
         return 0
@@ -1556,6 +1571,12 @@ def sync_one(venue, year, tree, refresh=False, refresh_sources=False):
                                             [*previous.get("sources", ()), *cache.sources]}.values())
                 if has_findings:
                     coverage["sources"].sort(key=lambda source: source["url"])
+            if publications.is_file():
+                sources = publication_supplement_sources(papers, cache.directory)
+                if sources:
+                    existing_sources = coverage.get("sources", previous.get("sources", ()))
+                    coverage["sources"] = sorted({source["url"]: source for source in [*sources, *existing_sources]}.values(),
+                                                 key=lambda source: source["url"])
             if supplement.is_file():
                 coverage.update(program_metadata(venue, year))
             if venue == "siggraph":
@@ -1679,6 +1700,9 @@ def sync_one(venue, year, tree, refresh=False, refresh_sources=False):
     if publications.is_file():
         merge_program_papers(venue, year, rows, publications)
         meta["publication_supplement"] = f"library/publications/{publications.name}"
+        observed_urls = {source["url"] for source in cache.sources}
+        cache.sources.extend(source for source in publication_supplement_sources(rows, cache.directory)
+                             if source["url"] not in observed_urls)
     apply_public_submissions(venue, year, rows)
     if apply_abstracts(venue, year, rows, directory=abstract_path.parent):
         meta["abstract_supplement"] = f"library/abstracts/{abstract_path.name}"

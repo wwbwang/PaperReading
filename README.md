@@ -353,6 +353,8 @@ python scripts/backup_papers.py restore .runtime/review-backups/paper-snapshots.
 
 刷新 ACCV 官方来源后再次独立恢复 217 个文件，确认备份同时包含 ACCV 的 378 条记录、两份新来源响应，以及上述 ICLR 2027 快照。
 
+12 月 3 日补齐 IJCV 正式卷期后再次生成并独立恢复论文备份。恢复校验覆盖 218 个文件、156,229 条论文记录和其中 97,539 条带关键词的记录，包含 IJCV 第 133 卷的 Crossref 原始响应。
+
 ## 抓取、更新与运行
 
 抓取和服务脚本使用 Python 3.10+ 标准库；网站构建使用已安装的 Data 仪表盘组件及 Node.js 24。首次构建单篇阅读器时会按 `tools/reader/package-lock.json` 安装依赖，也可先运行 `npm ci --prefix tools/reader`。以下命令在项目根目录执行。抓取器默认年份为 **2027**；网站构建默认同时生成 **2026 和 2027**。
@@ -462,7 +464,12 @@ python scripts/build_library.py --venues ijcai ijcv eccv --years 2025 2026
 
 论文同步在更新目录后重新统计离线审稿覆盖数。`--catalog-only` 也会同步修正这两份汇总。公开元数据请求遇到直连 DNS 解析失败时，会按机器现有代理配置重试并遵守代理排除列表。HTTP 权限错误和限流仍按原规则处理。
 
-来源依次使用公开镜像、官方论文集／录用名单及出版机构登记的 Crossref 元数据，逐来源标注覆盖情况。会议记录按会议届次归档，期刊按 Crossref 的 `published/issued` 年归档，可能与 Early Access 或印刷卷期年份不同。期刊缺失摘要可经已发表 DOI 与 OpenAlex 精确关联；作者保留出版机构正式公开名单，不从预印本推断。镜像中的逐人评分可视化为精确均分，不把录用状态、综合评分或缺失值伪造成审稿人评分。新来源尚未提供的审稿正文明确显示缺失；不声称会议或期刊没有审稿。
+来源依次使用公开镜像、官方论文集／录用名单及出版机构登记的 Crossref 元数据，逐来源标注覆盖情况。会议记录按会议届次归档，期刊通常按 Crossref 的 `published/issued` 年归档。IJCV 另按正式卷期补录首发早于本站收录范围的缺失 DOI。期刊缺失摘要可经已发表 DOI 与 OpenAlex 精确关联；作者保留出版机构正式公开名单，不从预印本推断。镜像中的逐人评分可视化为精确均分，不把录用状态、综合评分或缺失值伪造成审稿人评分。新来源尚未提供的审稿正文明确显示缺失；不声称会议或期刊没有审稿。
+
+12 月 3 日核对 IJCV 第 133 卷的 420 条正式卷期登记，将此前缺失的 162 条 DOI 补入 2025 年。补录含 154 篇有摘要的论文，其中 150 篇有 Springer 原始关键词，另有 8 条更正或编辑说明，其官方论文页没有摘要。补录同时保存在线首发和卷期日期，既有 DOI 沿用原归档。IJCV 2025 现收录 446 条，包含第 133 卷全部 420 条。IJCV 2026 正式卷期的 540 条 DOI 均已在库内。同期复核了 TPAMI、TIP、TMM、TCSVT、TCI 和 Pattern Recognition 的 2025 年卷期，未见新的论文缺口。 [Crossref 第 133 卷登记](https://api.crossref.org/journals/0920-5691/works?filter=from-print-pub-date%3A2025-01-01%2Cuntil-print-pub-date%3A2025-12-31%2Ctype%3Ajournal-article&rows=1000) · [Springer 论文正式卷期示例](https://link.springer.com/article/10.1007/s11263-024-02260-y)
+
+上述 IJCV 记录为 9 位关注作者新增 14 条已核实关联。逐条以 Springer 正式署名、发表时的机构和作者公开档案核对身份。 [StyleAdapter 正式署名](https://link.springer.com/article/10.1007/s11263-024-02253-x#author-information) · [LaVie 正式署名](https://link.springer.com/article/10.1007/s11263-024-02295-1#author-information)
+
 
 Crossref 期刊同步会核对分页返回的唯一 DOI 数量。刷新同一来源时会保留此前的响应内容，已发布快照继续按清单中的 SHA-256 读取原版本。
 

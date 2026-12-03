@@ -137,6 +137,20 @@
         "https://www.siggraph.org/wp-content/uploads/2025/08/Conference-Papers.html",
         "https://doi.org/10.1145/3721238.3730673"
       ]
+    },
+    {
+      "title": "StyleAdapter: A Unified Stylized Image Generation Model",
+      "venue": "IJCV 2025",
+      "url": "https://link.springer.com/article/10.1007/s11263-024-02253-x#author-information",
+      "key": "ijcv/2025/eb01967713aee63f85b69ea5",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://link.springer.com/article/10.1007/s11263-024-02253-x",
+        "https://link.springer.com/article/10.1007/s11263-024-02253-x#author-information",
+        "https://liangbinxie.github.io/"
+      ],
+      "identity_evidence": "核对 Springer 正式 DOI、题名与完整署名。发表时署名单位为澳门大学及中科院深圳先进技术研究院，与作者公开身份或任职经历一致。",
+      "source_sha256": "fa4d06104dc95a078498b11628a17fa6d2afd69bed24ff0f4ed32039eec9ae27"
     }
   ]
 }

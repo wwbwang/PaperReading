@@ -367,6 +367,62 @@
         "https://www.mmlab-ntu.com/person/ccloy/index.html"
       ],
       "identity_evidence": "固定版作者稿与公开投稿的题名和四位作者一致，Chen Change Loy 列于南洋理工大学 S-Lab。"
+    },
+    {
+      "title": "Contextual Object Detection with Multimodal Large Language Models",
+      "venue": "IJCV 2025",
+      "url": "https://link.springer.com/article/10.1007/s11263-024-02214-4#author-information",
+      "key": "ijcv/2025/34af1ab174f6c9548ef80752",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://link.springer.com/article/10.1007/s11263-024-02214-4",
+        "https://link.springer.com/article/10.1007/s11263-024-02214-4#author-information",
+        "https://www.mmlab-ntu.com/person/ccloy/index.html"
+      ],
+      "identity_evidence": "核对 Springer 正式 DOI、题名与完整署名。发表时署名单位为南洋理工大学 S-Lab，与作者公开身份或任职经历一致。",
+      "source_sha256": "6a22234d02877d1313912a4385e1a62f5cc49ef0795db355f909b8a7b096fd9f"
+    },
+    {
+      "title": "LaVie: High-Quality Video Generation with Cascaded Latent Diffusion Models",
+      "venue": "IJCV 2025",
+      "url": "https://link.springer.com/article/10.1007/s11263-024-02295-1#author-information",
+      "key": "ijcv/2025/23aded37fb88a0bdcbdaf283",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://link.springer.com/article/10.1007/s11263-024-02295-1",
+        "https://link.springer.com/article/10.1007/s11263-024-02295-1#author-information",
+        "https://www.mmlab-ntu.com/person/ccloy/index.html"
+      ],
+      "identity_evidence": "核对 Springer 正式 DOI、题名与完整署名。发表时署名单位为南洋理工大学 S-Lab，与作者公开身份或任职经历一致。",
+      "source_sha256": "3786151fb65159aeb2e2a76e30ddcdffe6f7e1501568fd002357b83cfb7ff1cb"
+    },
+    {
+      "title": "MosaicFusion: Diffusion Models as Data Augmenters for Large Vocabulary Instance Segmentation",
+      "venue": "IJCV 2025",
+      "url": "https://link.springer.com/article/10.1007/s11263-024-02223-3#author-information",
+      "key": "ijcv/2025/8bd42e83c717318170e3516a",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://link.springer.com/article/10.1007/s11263-024-02223-3",
+        "https://link.springer.com/article/10.1007/s11263-024-02223-3#author-information",
+        "https://www.mmlab-ntu.com/person/ccloy/index.html"
+      ],
+      "identity_evidence": "核对 Springer 正式 DOI、题名与完整署名。发表时署名单位为南洋理工大学 S-Lab，与作者公开身份或任职经历一致。",
+      "source_sha256": "77710d67e4ba7224d19da5ec35cafa9ce14829ad490906e05a841186e955cbaa"
+    },
+    {
+      "title": "Position-Guided Point Cloud Panoptic Segmentation Transformer",
+      "venue": "IJCV 2025",
+      "url": "https://link.springer.com/article/10.1007/s11263-024-02162-z#author-information",
+      "key": "ijcv/2025/e4fd33165e430bdfa1aa59b1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://link.springer.com/article/10.1007/s11263-024-02162-z",
+        "https://link.springer.com/article/10.1007/s11263-024-02162-z#author-information",
+        "https://www.mmlab-ntu.com/person/ccloy/index.html"
+      ],
+      "identity_evidence": "核对 Springer 正式 DOI、题名与完整署名。发表时署名单位为南洋理工大学 S-Lab，与作者公开身份或任职经历一致。",
+      "source_sha256": "7f71fb1b555440392a961784f75c8717462e804778559f4dcd49dce4b23c43b7"
     }
   ]
 }

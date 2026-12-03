@@ -171,6 +171,21 @@
         "https://profiles.imperial.ac.uk/s.zhou1/about"
       ],
       "identity_evidence": "固定版作者稿与公开投稿的题名、五人署名及其南洋理工大学 S-Lab 单位一致，ObjectClear 也见于周尚辰的个人主页。"
+    },
+    {
+      "title": "LaVie: High-Quality Video Generation with Cascaded Latent Diffusion Models",
+      "venue": "IJCV 2025",
+      "url": "https://link.springer.com/article/10.1007/s11263-024-02295-1#author-information",
+      "key": "ijcv/2025/23aded37fb88a0bdcbdaf283",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://link.springer.com/article/10.1007/s11263-024-02295-1",
+        "https://link.springer.com/article/10.1007/s11263-024-02295-1#author-information",
+        "https://profiles.imperial.ac.uk/s.zhou1/about",
+        "https://shangchenzhou.com/"
+      ],
+      "identity_evidence": "核对 Springer 正式 DOI、题名与完整署名。发表时署名单位为南洋理工大学 S-Lab，与作者公开身份或任职经历一致。",
+      "source_sha256": "3786151fb65159aeb2e2a76e30ddcdffe6f7e1501568fd002357b83cfb7ff1cb"
     }
   ]
 }

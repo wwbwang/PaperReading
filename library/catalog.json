@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T20:56:46.096177+00:00",
+  "generated_at": "2026-12-03T21:02:02.800814+00:00",
   "venues": 24,
   "datasets": [
     {
@@ -3754,11 +3754,11 @@
       "abstract_enriched_count": 7,
       "status": "available",
       "message": "已缓存公开记录；字段覆盖见下方统计。",
-      "sha256": "279c7f6b2c21eab4727daf4386f4ff97a924309b09344851635ba3b2c1ef6f62",
-      "paper_count": 284,
-      "abstract_count": 269,
-      "author_count": 283,
-      "keyword_count": 264,
+      "sha256": "984887017fba2ad90377532aee93adb53ac29af465bd8198ed02836f01c03abd",
+      "paper_count": 446,
+      "abstract_count": 423,
+      "author_count": 444,
+      "keyword_count": 414,
       "scored_count": 0,
       "attempted_sources": [
         "https://link.springer.com/article/10.1007/s11263-024-02274-6",
@@ -4049,9 +4049,10 @@
       "abstract_supplement": "library/abstracts/ijcv-2025.jsonl",
       "preprint_abstract_count": 0,
       "external_abstract_count": 0,
+      "publication_supplement": "library/publications/ijcv-2025.jsonl",
       "manifest_path": "library/ijcv/2025/manifest.json",
-      "manifest_sha256": "c31a526d28ab8afec502af5f606066565bc75f4694d2c1698963f3fee54b4e54",
-      "raw_response_count": 287
+      "manifest_sha256": "75c578ac702345661f611b231088c5d5c6f12a7482a29b2cea23bc950633f570",
+      "raw_response_count": 288
     },
     {
       "venue": "ijcv",

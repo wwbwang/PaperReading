@@ -1104,6 +1104,48 @@
       "program_source_sha256": "6ec33883d339af81ee22958b718bab66b99a28d6ebb68db7c8c80b85c766addf",
       "program_author_id": 35806,
       "venue": "NeurIPS 2026"
+    },
+    {
+      "title": "LaVie: High-Quality Video Generation with Cascaded Latent Diffusion Models",
+      "venue": "IJCV 2025",
+      "url": "https://link.springer.com/article/10.1007/s11263-024-02295-1#author-information",
+      "key": "ijcv/2025/23aded37fb88a0bdcbdaf283",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://link.springer.com/article/10.1007/s11263-024-02295-1",
+        "https://link.springer.com/article/10.1007/s11263-024-02295-1#author-information",
+        "https://research.cuhk.edu.hk/en/persons/dahua-lin/"
+      ],
+      "identity_evidence": "核对 Springer 正式 DOI、题名与完整署名。发表时署名单位为香港中文大学，与作者公开身份或任职经历一致。",
+      "source_sha256": "3786151fb65159aeb2e2a76e30ddcdffe6f7e1501568fd002357b83cfb7ff1cb"
+    },
+    {
+      "title": "Position-Guided Point Cloud Panoptic Segmentation Transformer",
+      "venue": "IJCV 2025",
+      "url": "https://link.springer.com/article/10.1007/s11263-024-02162-z#author-information",
+      "key": "ijcv/2025/e4fd33165e430bdfa1aa59b1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://link.springer.com/article/10.1007/s11263-024-02162-z",
+        "https://link.springer.com/article/10.1007/s11263-024-02162-z#author-information",
+        "https://research.cuhk.edu.hk/en/persons/dahua-lin/"
+      ],
+      "identity_evidence": "核对 Springer 正式 DOI、题名与完整署名。发表时署名单位为香港中文大学，与作者公开身份或任职经历一致。",
+      "source_sha256": "7f71fb1b555440392a961784f75c8717462e804778559f4dcd49dce4b23c43b7"
+    },
+    {
+      "title": "SLIDE: A Unified Mesh and Texture Generation Framework with Enhanced Geometric Control and Multi-view Consistency",
+      "venue": "IJCV 2025",
+      "url": "https://link.springer.com/article/10.1007/s11263-024-02326-x#author-information",
+      "key": "ijcv/2025/870a07c0079098b489f88def",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://link.springer.com/article/10.1007/s11263-024-02326-x",
+        "https://link.springer.com/article/10.1007/s11263-024-02326-x#author-information",
+        "https://research.cuhk.edu.hk/en/persons/dahua-lin/"
+      ],
+      "identity_evidence": "核对 Springer 正式 DOI、题名与完整署名。发表时署名单位为香港中文大学，与作者公开身份或任职经历一致。",
+      "source_sha256": "73aabb868e7379c4e933fbc8245fc78016b54ebc30f34367963c451a513a30c8"
     }
   ]
 }

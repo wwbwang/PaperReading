@@ -836,6 +836,20 @@
         "https://jhc.sjtu.edu.cn/~xiaohongliu/papers/2025ICLR_ABench.pdf"
       ],
       "identity_evidence": "公开投稿的题名和完整作者顺序与本地记录一致。作者账户 ~Xiaohong_Liu2 与已独立核实的公开投稿 4muXQ5r8Ol 一致。"
+    },
+    {
+      "title": "Language-Guided Hierarchical Fine-Grained Image Forgery Detection and Localization",
+      "venue": "IJCV 2025",
+      "url": "https://link.springer.com/article/10.1007/s11263-024-02255-9#author-information",
+      "key": "ijcv/2025/289a9b886acc8c99c3c03041",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://link.springer.com/article/10.1007/s11263-024-02255-9",
+        "https://link.springer.com/article/10.1007/s11263-024-02255-9#author-information",
+        "https://www.cs.sjtu.edu.cn/en/jiaoshiml/liuxiaohong.html"
+      ],
+      "identity_evidence": "核对 Springer 正式 DOI、题名与完整署名。发表时署名单位为上海交通大学 John Hopcroft Center，与作者公开身份或任职经历一致。",
+      "source_sha256": "610fb047d10ec2358e302d2b5aadcddf78379471d540b54f96d911a3db15b42e"
     }
   ],
   "excluded_records": [

@@ -2,10 +2,10 @@
   "checked_at": "2026-12-03",
   "measure": "按届次及论文 ID 计数。会议审稿覆盖数使用可追溯的公开评审段落。受邀期刊展示、MLRC 复现展示与仅日程收录的演示另计。",
   "totals": {
-    "papers": 156067,
+    "papers": 156229,
     "with_text": 96209,
     "checked_empty": 2477,
-    "without_verified_result": 56954,
+    "without_verified_result": 57116,
     "review_notes": 338301,
     "journal_presentations": 409,
     "demo_presentations": 2,
@@ -27,10 +27,10 @@
       "review_notes": 0
     },
     "release_unconfirmed": {
-      "papers": 25650,
+      "papers": 25812,
       "with_text": 0,
       "checked_empty": 0,
-      "without_verified_result": 25443,
+      "without_verified_result": 25605,
       "review_notes": 0,
       "journal_presentations": 205,
       "demo_presentations": 2
@@ -732,13 +732,13 @@
         "label": "公开资料介绍了论文或评审流程，尚未核实面向公众的逐篇审稿正文来源。",
         "url": "https://link.springer.com/journal/11263"
       },
-      "papers": 284,
+      "papers": 446,
       "with_text": 0,
       "checked_empty": 0,
-      "without_verified_result": 284,
+      "without_verified_result": 446,
       "review_notes": 0,
       "publisher_metadata": {
-        "examined_local_dois": 284,
+        "examined_local_dois": 446,
         "article_review_links": {}
       }
     },
