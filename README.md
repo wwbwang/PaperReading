@@ -355,6 +355,8 @@ python scripts/backup_papers.py restore .runtime/review-backups/paper-snapshots.
 
 12 月 3 日补齐 IJCV 正式卷期后再次生成并独立恢复论文备份。恢复校验覆盖 218 个文件、156,229 条论文记录和其中 97,539 条带关键词的记录，包含 IJCV 第 133 卷的 Crossref 原始响应。
 
+同日合入新登记的期刊论文和 IEEE 作者关键词后，备份覆盖 156,249 条记录，其中 97,708 条有关键词。218 个文件均通过独立恢复，恢复数据中的三本 IEEE 期刊摘要计数与线上快照一致。
+
 ## 抓取、更新与运行
 
 抓取和服务脚本使用 Python 3.10+ 标准库；网站构建使用已安装的 Data 仪表盘组件及 Node.js 24。首次构建单篇阅读器时会按 `tools/reader/package-lock.json` 安装依赖，也可先运行 `npm ci --prefix tools/reader`。以下命令在项目根目录执行。抓取器默认年份为 **2027**；网站构建默认同时生成 **2026 和 2027**。
@@ -478,6 +480,8 @@ Crossref 期刊同步会核对分页返回的唯一 DOI 数量。刷新同一来
 处理期刊发表年份变更时，先刷新新年份，再运行 `python -m scripts.reconcile_journal_years --venue pr --from-year 2026 --to-year 2027`，随后构建两年页面。脚本要求两届快照的 DOI、题名和完整署名相符，且 Crossref 的新出版登记时间晚于原登记。摘要、PDF、关键词或已显示的相关资源尚未迁入时，保留两条记录供核对。相关资源按网站使用的同一规则核验。已确认迁移的记录沿用论文 ID，旧书签与阅读状态归入新年份。
 
 12 月 3 日重新核对已登记的正式卷期，补入 TPAMI 2026、TIP 2026、TCSVT 2026 各 4、4、10 篇，以及 Pattern Recognition 2026 的 2 篇。Pattern Recognition 另有 2 篇由 2026 年提前出版转入 2027 年卷期，保留原论文 ID、阅读状态和摘要入口。IJCV、TMM 与 TCI 在已核对的 2026 年正式卷期中没有新的待补 DOI。 [TPAMI 出版登记](https://api.crossref.org/works/10.1109/TPAMI.2026.3760225) · [Pattern Recognition 卷期变更示例](https://api.crossref.org/works/10.1016/j.patcog.2026.115405)
+
+同日按 IEEE 文章编号、出版 DOI 和题名为 TPAMI、TIP、TCSVT 分别补入 4、5、10 篇的正式摘要和作者关键词。覆盖当日新入库的 18 篇 IEEE 期刊论文，以及此前仅有作者稿摘要的 1 篇 TIP 论文。 [TPAMI 官方摘要](https://ieeexplore.ieee.org/abstract/document/11825529) · [TIP 官方摘要](https://ieeexplore.ieee.org/abstract/document/11822090) · [TCSVT 官方摘要](https://ieeexplore.ieee.org/abstract/document/11825559)
 
 随后为 TPAMI 2026 的一篇图域适配论文补入固定 arXiv 摘要入口。Chat-Edit-3D++ 的作者稿采用 CC BY 4.0，摘要已补入站内并标注出处。两篇的正式署名仍采用出版登记。 [图域适配作者稿](https://arxiv.org/abs/2611.40711v1) · [Chat-Edit-3D++ 作者稿](https://arxiv.org/abs/2608.29137v1) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 
@@ -791,6 +795,8 @@ CVPR 2025 主会和 CVPR 2026 Findings 分两批核对，累计分别补入 71 �
 同日从 PubMed 的公开记录核对 DOI 和题名，为 Pattern Recognition 2025／2026 补入 3／11 篇、TCI 2025／2026 补入 4／8 篇、TCSVT 2026 补入 1 篇、TMM 2026 补入 2 篇作者关键词。逐篇保存 PMID、出版 DOI、PubMed 原文链接和批次响应 SHA-256。 [PubMed 关键词说明](https://pubmed.ncbi.nlm.nih.gov/help/#other-term-ot) · [TCI 示例](https://pubmed.ncbi.nlm.nih.gov/43022688/) · [Pattern Recognition 示例](https://pubmed.ncbi.nlm.nih.gov/42893336/)
 
 另一批 IEEE 补入 CVPR 2025 主会 37 篇、CVPR 2026 Findings 40 篇、ICCV 2025 的 40 篇及 WACV 2026 主会 45 篇，覆盖数分别为 207、232、144 和 45 篇。ICCV 两篇的 IEEE 题名在核对文章编号、DOI 和完整署名后成为可搜索的别名。[ICCV 题名核对记录](library/iccv/2025/program-titles.jsonl)
+
+12 月 3 日再从 IEEE Xplore 补入 150 篇论文的作者关键词，分别来自 CVPR 2025 主会 33 篇、CVPR 2026 Findings 36 篇、ICCV 2025 主会 42 篇和 WACV 2025 主会 39 篇。ICCV 与 WACV 各新增一个经 DOI、文章编号和完整署名核对的可搜索题名。 [CVPR Findings 词条示例](https://ieeexplore.ieee.org/abstract/document/11698322/keywords) · [WACV 词条示例](https://ieeexplore.ieee.org/abstract/document/10943501/keywords)
 
 按 CVF 论文入口、IEEE DOI 和作者名单复核后，为 CVPR 2025 主会和 CVPR 2026 Findings 各补入 21 条可搜索的出版题名。OmniPSD 按 IEEE 和作者稿修正显示题名，保留 CVF 的 OminPSD 写法作为别名，并提供固定版作者稿入口。更新题名后可用 `--limit 0` 从已保存的 IEEE 页面重新核对关键词。 [IEEE 出版登记](https://doi.org/10.1109/cvprf71909.2026.00405) · [OmniPSD 作者稿](https://arxiv.org/abs/2512.09247v1)
 
