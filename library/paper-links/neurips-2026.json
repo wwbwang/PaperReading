@@ -25943,7 +25943,14 @@
     "arxiv_url": "https://arxiv.org/abs/2605.09044v2",
     "arxiv_title": "Predicting Plasticity in Deep Continual Learning: A Theoretical Perspective",
     "arxiv_author_roster_hash": "d1929ee09f6ec2355f22da633b46630896ad793bd153a095d5be906c2630ea49",
-    "source_url": "https://api.datacite.org/dois/10.48550/arxiv.2605.09044"
+    "source_url": "https://api.datacite.org/dois/10.48550/arxiv.2605.09044",
+    "related_source": {
+      "title": "Predicting Plasticity in Deep Continual Learning: A Theoretical Perspective",
+      "original_url": "https://openreview.net/forum?id=Z8JDztVnTJ",
+      "url": "https://neurips.cc/media/PosterPDFs/NeurIPS%202026/151631.png",
+      "label": "NeurIPS 官方海报",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/151631"
+    }
   },
   "Z96zEg7guN": {
     "arxiv_url": "https://arxiv.org/abs/2510.05416v3",
@@ -72352,6 +72359,51 @@
       "url": "https://neurips.cc/media/PosterPDFs/NeurIPS%202026/153086.png",
       "label": "NeurIPS 官方海报",
       "evidence_url": "https://neurips.cc/virtual/2026/poster/153086"
+    }
+  },
+  "ixQvsT5Hku": {
+    "related_source": {
+      "title": "When to Trust a PFN: Detecting Harmful Shift in Tabular Foundation Models",
+      "original_url": "https://neurips.cc/virtual/2026/poster/150327",
+      "url": "https://www.cs.toronto.edu/~viet/cald.html",
+      "label": "官方日程列出的资源",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/150327"
+    }
+  },
+  "DefOb2NMCe": {
+    "related_source": {
+      "title": "Learning to Recommend in Unknown Games",
+      "original_url": "https://openreview.net/forum?id=DefOb2NMCe",
+      "url": "https://neurips.cc/media/neurips-2026/Slides/154430.pdf",
+      "label": "NeurIPS 官方幻灯片",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/154430"
+    }
+  },
+  "5rpJ5pgTQv": {
+    "related_source": {
+      "title": "Geometry-Aware Directional Alignment for Coherent Model Merging",
+      "original_url": "https://neurips.cc/virtual/2026/poster/155408",
+      "url": "https://neurips.cc/media/PosterPDFs/NeurIPS%202026/155408.png",
+      "label": "NeurIPS 官方海报",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/155408"
+    }
+  },
+  "ZKbWAjL1zV": {
+    "related_source": {
+      "title": "Imitation from Observations with Trajectory-Level Generative Embeddings",
+      "original_url": "https://openreview.net/forum?id=ZKbWAjL1zV",
+      "url": "https://github.com/YongtaoQu/TGE",
+      "label": "官方日程列出的资源",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/151602"
+    }
+  },
+  "1naLxYHHRs": {
+    "related_source": {
+      "title": "Do Language Models Share Your Doctor’s Priorities? Measuring Values from Clinical Decisions",
+      "original_url": "https://neurips.cc/virtual/2026/poster/155923",
+      "url": "https://neurips.cc/media/neurips-2026/Slides/155923.pdf",
+      "label": "NeurIPS 官方幻灯片",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/155923"
     }
   }
 }
