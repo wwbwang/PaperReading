@@ -1,5 +1,5 @@
 {
-  "retrieved_at": "2026-12-03T07:55:49.564663+00:00",
+  "retrieved_at": "2026-12-03T08:30:54.929497+00:00",
   "sources": [
     {
       "url": "https://xpixel.group/publication.html",
@@ -668,6 +668,31 @@
       ],
       "identity_evidence": "出版方逐篇页面的正式题名和作者单位均匹配，署名 Xintao Wang 对应 Kuaishou Technology。第一作者项目的 Xintao Wang 署名链接到关注作者本人主页。",
       "publisher_source_sha256": "b15a1a1422901a76a2f67d187fe1c2287aaad57c8599bec203aa2e44345b6144"
+    },
+    {
+      "title": "Scaling Image and Video Generation via Test-Time Evolutionary Search",
+      "venue": "ICLR 2026 公开投稿",
+      "url": "https://tinnerhrhe.github.io/evosearch/",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=CFlOUNWsaP",
+        "https://tinnerhrhe.github.io/evosearch/",
+        "https://arxiv.org/abs/2505.17618v1",
+        "https://xinntao.github.io/"
+      ],
+      "identity_evidence": "作者项目中的 Xintao Wang 署名指向本人主页。作者稿与 ICLR 公开投稿的题名一致。作者稿另列 Di Zhang，其余作者一致。"
+    },
+    {
+      "title": "VideoSearch Reasoner: Boosting Multimodal Reward Models through Think with Image Reasoning",
+      "venue": "ICLR 2026 公开投稿",
+      "url": "https://proceedings.mlr.press/v306/wang26ep.html",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=vdDtiQ1w8B",
+        "https://proceedings.mlr.press/v306/wang26ep.html",
+        "https://xinntao.github.io/"
+      ],
+      "identity_evidence": "ICLR 公开投稿与 ICML 正式论文的全体署名和研究内容对应，正式出版版调整题名及两位作者的顺序。两版各自保留原有决定和署名。"
     }
   ],
   "excluded_records": [

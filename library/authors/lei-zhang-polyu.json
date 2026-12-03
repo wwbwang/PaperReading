@@ -1,5 +1,5 @@
 {
-  "retrieved_at": "2026-12-03T06:07:33.389422+00:00",
+  "retrieved_at": "2026-12-03T08:24:58.038343+00:00",
   "sources": [
     {
       "url": "https://research.polyu.edu.hk/en/persons/lei-zhang-2/",
@@ -1764,6 +1764,48 @@
         "https://yusalei.github.io/"
       ],
       "identity_evidence": "会议正式题名和署名对应 Lei (Max) Zhang 的本人作品目录，其公开院校档案与香港理工大学的同名关注者不同。"
+    },
+    {
+      "key": "aaai/2025/63054c22111f0a85876b1114",
+      "title": "ChatTime: A Unified Multimodal Time Series Foundation Model Bridging Numerical and Textual Data",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://doi.org/10.1609/aaai.v39i12.33384",
+        "https://api.crossref.org/works/10.1609/aaai.v39i12.33384",
+        "https://pub.orcid.org/v3.0/0009-0005-3429-6692/work/206374573",
+        "https://github.com/ForestsKing/ChatTime",
+        "https://orcid.org/0000-0002-2078-4215"
+      ],
+      "publisher_source_sha256": "658a551bd70dd07efe2a9e49c3e69be2863bc58b83c88fcbdfb3993288ea44cd",
+      "identity_evidence": "该同名作者的公开 ORCID 按正式 DOI 登记了这项成果。"
+    },
+    {
+      "key": "aaai/2025/cbc4ad71860cb21c35eb48da",
+      "title": "Generalizable Sensor-Based Activity Recognition via Categorical Concept Invariant Learning",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://doi.org/10.1609/aaai.v39i1.32077",
+        "https://api.crossref.org/works/10.1609/aaai.v39i1.32077",
+        "https://pub.orcid.org/v3.0/0000-0001-8749-7459/work/202787797",
+        "https://arxiv.org/abs/2412.13594",
+        "https://orcid.org/0000-0002-2078-4215"
+      ],
+      "publisher_source_sha256": "327e9dfeea306f120b90aab2fbf5b5405d9397353132dde57154dc4074c25aed",
+      "identity_evidence": "同名作者的公开 ORCID 成果记录与正式 DOI 一致，作者稿题名和署名亦一致。"
+    },
+    {
+      "key": "aaai/2025/888de4eca3c550e91c10b4d5",
+      "title": "Manta: Enhancing Mamba for Few-Shot Action Recognition of Long Sub-Sequence",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://doi.org/10.1609/aaai.v39i4.32391",
+        "https://api.crossref.org/works/10.1609/aaai.v39i4.32391",
+        "https://pub.orcid.org/v3.0/0000-0001-8749-7459/work/202787798",
+        "https://arxiv.org/abs/2412.07481",
+        "https://orcid.org/0000-0002-2078-4215"
+      ],
+      "publisher_source_sha256": "1d151ab7974d215a2f44f44eb33bf0c4e2f19acbf5a864a21252c02c29c14f89",
+      "identity_evidence": "同名作者的公开 ORCID 成果记录与 AAAI 正式题名一致，作者稿核对合作作者。"
     }
   ]
 }

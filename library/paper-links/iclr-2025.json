@@ -24397,5 +24397,16 @@
       "label": "ICLR 官方海报",
       "evidence_url": "https://iclr.cc/virtual/2025/poster/27640"
     }
+  },
+  "vTdwuKUc5Z": {
+    "related_source": {
+      "title": "Image Super-Resolution with Text Prompt Diffusion",
+      "original_url": "https://openreview.net/forum?id=vTdwuKUc5Z",
+      "url": "https://github.com/zhengchen1999/PromptSR",
+      "label": "作者项目",
+      "verified_at": "2026-12-03",
+      "evidence_url": "https://arxiv.org/abs/2311.14282v5",
+      "verification_note": "作者项目中的 Jinjin Gu 署名指向本人主页。作者稿与 ICLR 公开投稿的题名一致。全部作者一致。"
+    }
   }
 }

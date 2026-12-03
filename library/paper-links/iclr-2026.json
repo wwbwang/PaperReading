@@ -31768,5 +31768,27 @@
       "label": "ICLR 官方海报",
       "evidence_url": "https://iclr.cc/virtual/2026/poster/10006395"
     }
+  },
+  "CFlOUNWsaP": {
+    "related_source": {
+      "title": "Scaling Image and Video Generation via Test-Time Evolutionary Search",
+      "original_url": "https://openreview.net/forum?id=CFlOUNWsaP",
+      "url": "https://tinnerhrhe.github.io/evosearch/",
+      "label": "作者项目",
+      "verified_at": "2026-12-03",
+      "evidence_url": "https://arxiv.org/abs/2505.17618v1",
+      "verification_note": "作者项目中的 Xintao Wang 署名指向本人主页。作者稿与 ICLR 公开投稿的题名一致。作者稿另列 Di Zhang，其余作者一致。"
+    }
+  },
+  "vdDtiQ1w8B": {
+    "related_source": {
+      "title": "VideoSearch Reasoner: Boosting Multimodal Reward Models through Think with Image Reasoning",
+      "original_url": "https://openreview.net/forum?id=vdDtiQ1w8B",
+      "url": "https://proceedings.mlr.press/v306/wang26ep.html",
+      "label": "ICML 2026 正式论文",
+      "verified_at": "2026-12-03",
+      "evidence_url": "https://proceedings.mlr.press/v306/wang26ep.html",
+      "verification_note": "ICLR 公开投稿与 ICML 正式论文的全体署名和研究内容对应，正式出版版调整题名及两位作者的顺序。两版各自保留原有决定和署名。"
+    }
   }
 }

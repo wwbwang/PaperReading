@@ -1,5 +1,5 @@
 {
-  "retrieved_at": "2026-12-03T04:34:48.854365+00:00",
+  "retrieved_at": "2026-12-03T08:30:52.687087+00:00",
   "sources": [
     {
       "url": "https://vision.insait.ai/publications/",
@@ -402,6 +402,19 @@
         "https://openreview.net/forum?id=nKpmLCN0Q9",
         "https://www.jasongt.com/publications"
       ]
+    },
+    {
+      "title": "Image Super-Resolution with Text Prompt Diffusion",
+      "venue": "ICLR 2025 公开投稿",
+      "url": "https://github.com/zhengchen1999/PromptSR",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=vTdwuKUc5Z",
+        "https://github.com/zhengchen1999/PromptSR",
+        "https://arxiv.org/abs/2311.14282v5",
+        "https://insait.ai/dr-jinjin-gu/"
+      ],
+      "identity_evidence": "作者项目中的 Jinjin Gu 署名指向本人主页。作者稿与 ICLR 公开投稿的题名一致。全部作者一致。"
     }
   ]
 }
