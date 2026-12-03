@@ -142,6 +142,8 @@ Creative AI 2026 收录 Lacuna 公开索引的 23 条记录，另补入官方日
 
 24 条 Creative AI 记录的赛道标签均可打开逐篇来源。Passing 和 Windchime 直达官方海报页，21 条按题名和 OpenReview 论坛 ID 对应 Lacuna 条目，In a Grove, Again 链接到注明赛道的作者项目。会议作者栏和展示场次仍以官方公开资料为准。[Lacuna 赛道索引](https://lacuna.tiptreesystems.com/venue/neurips-creative-ai-track-2026/2026) · [In a Grove, Again 作者项目](https://github.com/tsuzzy/In_a_Grove#citation)
 
+按 2026 年官方征稿说明，Creative AI 本届独立展示，录取论文和作品保留 OpenReview 阅读入口，主会论文集不收录此赛道。公开审稿覆盖继续按该赛道单列。 [Creative AI 2026 官方征稿说明](https://neurips.cc/Conferences/2026/CallForCreativeAI)
+
 Whispers 和 LaughLoop 的作者项目页明确链接到本地记录对应的 OpenReview 论坛。PaintCopilot 的作者公开说明和预印本题名、方法与收录记录对应，详情提供单独标注的作者版本入口。作者项目页与预印本作为阅读链接，会议作者栏继续以正式来源为准。[Whispers 项目页](https://research.pickford.ai/whispers/) · [LaughLoop 项目页](https://research.pickford.ai/laughloop/) · [PaintCopilot 作者说明](https://kruegert.github.io/about.html) · [PaintCopilot 预印本](https://arxiv.org/abs/2605.20941v2)
 
 另补入七个阅读入口。Effort 和 Symbiotic Traces 由作者项目页回链对应的 OpenReview 论坛；In a Grove, Again 由作者仓库的完整题名、NeurIPS 赛道引用及对应方法核对。COrigami、Smell with Genji、Incentives Shape How Humans Co-Create with Generative AI 和 Getting Motif-ated 的 arXiv 版本按题名和摘要核对，采用与本站摘要对应的版本。[逐篇来源](library/paper-links/neurips-2026.json)
@@ -358,6 +360,8 @@ python scripts/backup_papers.py restore .runtime/review-backups/paper-snapshots.
 同日合入新登记的期刊论文和 IEEE 作者关键词后，备份覆盖 156,249 条记录，其中 97,708 条有关键词。218 个文件均通过独立恢复，恢复数据中的三本 IEEE 期刊摘要计数与线上快照一致。
 
 补齐下一批 IEEE 作者词后，备份中的关键词覆盖增至 97,976 篇。再次独立恢复全部 218 个文件，并核对本次更新的四届会议的作者词覆盖数。
+
+12 月 3 日合入 CVPR、ICCV、ICASSP、ICIP 和 IEEE 期刊的作者关键词后，从新备份独立恢复并校验了 218 个文件。恢复后的目录有 156,249 条论文记录，其中 98,314 条有来源可核对的关键词。
 
 ## 抓取、更新与运行
 
@@ -805,6 +809,8 @@ CVPR 2025 主会和 CVPR 2026 Findings 分两批核对，累计分别补入 71 �
 ICASSP 和 ICIP 的受邀期刊展示可用 `python -m scripts.collect_ieee_keywords --journal-presentations --editions icassp/2026 icip/2025 icip/2026 --limit 20` 补查作者关键词。有 IEEE 论文页时直接使用其文章编号，只有 DOI 时按 Crossref 出版登记核对题名及 IEEE 入口。12 月 3 日复核了 201 条展示记录，按正式出版署名补全 ICASSP 2026 的 9 条和 ICIP 2026 的 13 条作者名单。另把两篇已核实作者稿的关键词关联至其 TIP 和 TCI 原始发表记录。 [TIP 正式出版记录](https://doi.org/10.1109/TIP.2026.3653202) · [TCI 正式出版记录](https://doi.org/10.1109/TCI.2026.3673616)
 
 同日从 IEEE Xplore 为 TMM 2026 补入 80 篇论文的作者关键词，连同已有的 PubMed 记录共覆盖 82 篇。ICASSP 2025 首批核实 77 篇作者关键词。
+
+另外补入 CVPR 2025 主会 54 篇及 ICCV 2025 主会 61 篇的作者关键词。ICIP 2025、ICIP 2026 与 ICASSP 2026 各有 20 条期刊展示补入 IEEE 作者关键词，ICASSP 2026 的另外 4 条来自 Springer 和 Elsevier 的正式论文页。期刊展示的 DOI 批次保留固定次序，继续补录时可复用已核实的 Crossref 响应。 [Springer 词条示例](https://link.springer.com/article/10.1186/s13636-025-00414-5#keywords) · [Elsevier 词条示例](https://www.sciencedirect.com/science/article/pii/S0165168425005365)
 
 按 CVF 论文入口、IEEE DOI 和作者名单复核后，为 CVPR 2025 主会和 CVPR 2026 Findings 各补入 21 条可搜索的出版题名。OmniPSD 按 IEEE 和作者稿修正显示题名，保留 CVF 的 OminPSD 写法作为别名，并提供固定版作者稿入口。更新题名后可用 `--limit 0` 从已保存的 IEEE 页面重新核对关键词。 [IEEE 出版登记](https://doi.org/10.1109/cvprf71909.2026.00405) · [OmniPSD 作者稿](https://arxiv.org/abs/2512.09247v1)
 

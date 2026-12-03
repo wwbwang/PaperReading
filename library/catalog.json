@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T21:49:48.465844+00:00",
+  "generated_at": "2026-12-03T21:57:54.142579+00:00",
   "venues": 24,
   "datasets": [
     {
@@ -432,11 +432,11 @@
       "source_label": "Paper Copilot 公开镜像 · 已核对 CVF 论文集",
       "status": "available",
       "message": "已缓存公开记录；字段覆盖见下方统计。",
-      "sha256": "14afa9a456ddb4def524ec2158795a454a687244939143a12b0817c452a55e8c",
+      "sha256": "f32ae1819fa35028eaefda61f6fe68d6978d7cc3f6a6e7da56bd4170ae4bc4ab",
       "paper_count": 2871,
       "abstract_count": 2871,
       "author_count": 2871,
-      "keyword_count": 308,
+      "keyword_count": 362,
       "scored_count": 0,
       "abstract_supplement": "library/abstracts/cvpr-2025.jsonl",
       "program_supplement": "library/presentations/cvpr-2025-papers.jsonl",
@@ -445,7 +445,7 @@
       "external_abstract_count": 0,
       "keyword_supplement": "library/keywords/cvpr-2025.jsonl",
       "manifest_path": "library/cvpr/2025/manifest.json",
-      "manifest_sha256": "c1ac315c075836f75ae779719e496128af68f6b579e7a45b81156bf270594e10",
+      "manifest_sha256": "5393057816ca1d501500e3c64f73401285f2b015356329f3841bc128eceef7fe",
       "raw_response_count": 2
     },
     {
@@ -3326,11 +3326,11 @@
       ],
       "status": "available",
       "message": "已缓存公开记录；字段覆盖见下方统计。",
-      "sha256": "05e7ff5ef4c214ea01404304a31b89b1a01a5ab82fafae2e7df13323aebc54fa",
+      "sha256": "9df4f616b25027d4c2bf15fd488073e9b0c6b52551c80ab2e94638aed182d6a3",
       "paper_count": 4733,
       "abstract_count": 4725,
       "author_count": 4733,
-      "keyword_count": 66,
+      "keyword_count": 90,
       "scored_count": 0,
       "program_supplement": "library/presentations/icassp-2026-papers.jsonl",
       "abstract_supplement": "library/abstracts/icassp-2026.jsonl",
@@ -3338,7 +3338,7 @@
       "external_abstract_count": 1,
       "keyword_supplement": "library/keywords/icassp-2026.jsonl",
       "manifest_path": "library/icassp/2026/manifest.json",
-      "manifest_sha256": "5a611877ad2ef87c02240513554b8c99d88d7daf4080a51dd216bbe66eb30330",
+      "manifest_sha256": "cdbb6d19ecd4c6f9fd80bcabca304904d6e95e3845405e6381bea4468c0e88db",
       "raw_response_count": 6
     },
     {
@@ -3376,11 +3376,11 @@
       "source_label": "Paper Copilot 公开镜像 · 已核对 CVF 论文集",
       "status": "available",
       "message": "已缓存公开记录；字段覆盖见下方统计。",
-      "sha256": "57bb41476646c9a1120803a8fdf50d0ee0d9a056f5f6e77701bd1d41b1e129a4",
+      "sha256": "2cee653337bdd38e2138b1c734f1ac072fa17c5083000e72c2039738eabd1331",
       "paper_count": 2733,
       "abstract_count": 2732,
       "author_count": 2732,
-      "keyword_count": 252,
+      "keyword_count": 313,
       "scored_count": 0,
       "abstract_supplement": "library/abstracts/iccv-2025.jsonl",
       "program_supplement": "library/presentations/iccv-2025-papers.jsonl",
@@ -3390,7 +3390,7 @@
       "findings_count": 31,
       "keyword_supplement": "library/keywords/iccv-2025.jsonl",
       "manifest_path": "library/iccv/2025/manifest.json",
-      "manifest_sha256": "1de018152d2e2d6b55930f42facc06fcb2fa843ba9a3f82f55768c6afb04ee1a",
+      "manifest_sha256": "fe2ce048fc71e6bd1e33446ac36da9095fcdd32be68a8e1edba56aed5bf45455",
       "raw_response_count": 34
     },
     {
@@ -3452,11 +3452,11 @@
       ],
       "status": "available",
       "message": "已缓存公开记录；字段覆盖见下方统计。",
-      "sha256": "51be43a3e1ee183bfc0e804815bf2215f81a30c33c89aa7477a469648c839445",
+      "sha256": "e5cd8b7e23354a01c3080ae78483f4edacd56eba60cfb2d965705757098ae6de",
       "paper_count": 643,
       "abstract_count": 642,
       "author_count": 643,
-      "keyword_count": 1,
+      "keyword_count": 21,
       "scored_count": 0,
       "abstract_supplement": "library/abstracts/icip-2025.jsonl",
       "program_supplement": "library/presentations/icip-2025-papers.jsonl",
@@ -3464,7 +3464,7 @@
       "external_abstract_count": 0,
       "keyword_supplement": "library/keywords/icip-2025.jsonl",
       "manifest_path": "library/icip/2025/manifest.json",
-      "manifest_sha256": "5ff0ec1e8ac19b27b511449c4f797bbd36eefb64d91be9b5aeadbc6731db01a8",
+      "manifest_sha256": "d1529cdc396fd445940649b458d31ac4744ed86ebcc7f5dfcdc9a241e9faa892",
       "raw_response_count": 2
     },
     {
@@ -3482,11 +3482,11 @@
       ],
       "status": "available",
       "message": "已缓存公开记录；字段覆盖见下方统计。",
-      "sha256": "32ac5ec94e25b924926e8d9b4d1d150ae29af49d6351493338c44098a80f179e",
+      "sha256": "97ef3c67e00489e841be812f13897c1c2fa0a88cb8b8fc68f8875b2b94d8ab21",
       "paper_count": 903,
       "abstract_count": 883,
       "author_count": 903,
-      "keyword_count": 139,
+      "keyword_count": 159,
       "scored_count": 0,
       "abstract_supplement": "library/abstracts/icip-2026.jsonl",
       "preprint_abstract_count": 2,
@@ -3495,7 +3495,7 @@
       "coverage_note": "官网录取名单含 649 篇常规及特别场次论文，含 635 篇已关联出版 DOI 的论文，另有 14 篇按录取名单收录。另单列 30 篇期刊论文展示和 62 条一页摘要。展示类型按官网逐日日程标注。",
       "keyword_supplement": "library/keywords/icip-2026.jsonl",
       "manifest_path": "library/icip/2026/manifest.json",
-      "manifest_sha256": "5f07e5c825339b55c56b2e9a9158836c9a7cd98b060d62ff3b98de0dfb2f0d2f",
+      "manifest_sha256": "430c77d76caa4689643d651863c55dfda62571e585a30f293cc21ff88385de55",
       "raw_response_count": 2
     },
     {
