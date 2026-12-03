@@ -29,7 +29,7 @@ from scripts.paper_keywords import author_search_text, keyword_search_text
 from scripts.paper_topics import summarize_topics, topic_index, topic_key
 from scripts.snapshot_abstracts import archived_abstracts
 from scripts.snapshot_indexes import index_available, open_search_index
-from scripts.search_index import exclude_rows, search_rows
+from scripts.search_index import exclude_rows, search_paper_ids, search_rows
 from scripts.search_subtopics import expand_parent, expansion_candidates, matched_direction, matches_parent
 from scripts.browser_viewer import proxy_browser
 from scripts.paper_venues import valid_dataset
@@ -375,6 +375,8 @@ class DashboardHandler(SimpleHTTPRequestHandler):
                     alternatives = expansion_candidates(parent) if parent else ()
                     if excluded_predicate and not (query or parent or required_terms or author_terms):
                         rows = exclude_rows(database, excluded_predicate, arguments, excluded_terms)
+                    elif topics and not (query or parent or required_terms or author_terms):
+                        rows = search_paper_ids(database)
                     else:
                         rows = search_rows(database, sql, arguments, (query, *required_terms), alternatives=alternatives)
                     for paper_id, *fields in rows:

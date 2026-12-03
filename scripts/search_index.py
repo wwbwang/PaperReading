@@ -64,6 +64,20 @@ def search_rows(database, sql, arguments, terms, *, alternatives=()):
     return database.execute(sql, arguments)
 
 
+def _covering_paper_ids(database, excluded=()):
+    # Read the narrow ID index and restore the paper table's row order.
+    return [(paper_id,) for rowid, paper_id in sorted(database.execute(
+        "SELECT rowid, id FROM papers ORDER BY id")) if rowid not in excluded]
+
+
+def search_paper_ids(database):
+    if database.execute("""
+        SELECT 1 FROM pragma_table_info('papers') WHERE name = 'search' AND "notnull"
+    """).fetchone():
+        return _covering_paper_ids(database)
+    return database.execute("SELECT id FROM papers WHERE search IS NOT NULL")
+
+
 def exclude_rows(database, predicate, arguments, terms):
     """Use the ID index for the complement when there are no positive search conditions."""
     if candidate_query(terms) and has_search_index(database) and database.execute("""
@@ -72,7 +86,5 @@ def exclude_rows(database, predicate, arguments, terms):
     """).fetchone() == (4,):
         excluded = {rowid for rowid, in search_rows(
             database, "SELECT rowid FROM papers WHERE " + predicate, arguments, terms)}
-        # This covering scan avoids reading each paper's abstract. Keep the usual row order.
-        return [(paper_id,) for rowid, paper_id in sorted(database.execute(
-            "SELECT rowid, id FROM papers ORDER BY id")) if rowid not in excluded]
+        return _covering_paper_ids(database, excluded)
     return database.execute("SELECT id FROM papers WHERE search IS NOT NULL AND NOT (" + predicate + ")", arguments)

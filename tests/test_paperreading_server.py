@@ -616,6 +616,26 @@ class ServerTests(unittest.TestCase):
             self.client.open(self.search_url(query="") + "&" + urlencode(params))
         self.assertEqual(error.exception.code, 400)
 
+    def test_topic_only_search_keeps_row_order_without_reading_abstracts(self):
+        revision = "d" * 64
+        path = self.directory / "data/iclr/2027" / revision / "_search.sqlite3"
+        path.parent.mkdir(parents=True)
+        with closing(sqlite3.connect(path)) as database, database:
+            database.execute("CREATE TABLE papers (id TEXT PRIMARY KEY, search TEXT NOT NULL, keywords TEXT NOT NULL)")
+            database.executemany("INSERT INTO papers VALUES (?, 'abstract', 'Diffusion')", [("b",), ("a",)])
+
+        def open_without_text(path):
+            database = original_open(path)
+            database.set_authorizer(lambda action, table, column, *_:
+                sqlite3.SQLITE_DENY if (action, table, column) == (sqlite3.SQLITE_READ, "papers", "search")
+                else sqlite3.SQLITE_OK)
+            return database
+
+        original_open = module.open_search_index
+        url = self.search_url(revision=revision, query="") + "&" + urlencode({"topics": json.dumps(["diffusion"])})
+        with patch.object(module, "open_search_index", side_effect=open_without_text), self.client.open(url) as response:
+            self.assertEqual(json.load(response)["ids"], ["b", "a"])
+
     def test_private_search_database_cannot_be_downloaded(self):
         with self.assertRaises(HTTPError) as error:
             self.client.open(self.base + f"/data/iclr/2027/{self.revision}/_search.sqlite3")
