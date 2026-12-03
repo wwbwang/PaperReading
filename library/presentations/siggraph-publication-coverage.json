@@ -77,6 +77,36 @@
           }
         ]
       }
+    },
+    "publisher_title_and_author_metadata": {
+      "checked_at": "2026-12-03",
+      "count": 327,
+      "sources": [
+        {
+          "url": "https://api.crossref.org/works?filter=prefix%3A10.1145%2Ctype%3Aproceedings-article%2Cfrom-pub-date%3A2026-07-19%2Cuntil-pub-date%3A2026-07-19&rows=500&select=DOI%2Ctitle%2Cauthor&cursor=%2A",
+          "retrieved_at": "2026-12-03T00:14:22.579362+00:00",
+          "sha256": "8adc35d4c504655186089098e72d5d5ccfac7198f9c2b625911bc3ff92d6f777",
+          "bytes": 712278
+        },
+        {
+          "url": "https://api.crossref.org/works?filter=prefix%3A10.1145%2Ctype%3Aproceedings-article%2Cfrom-pub-date%3A2026-07-19%2Cuntil-pub-date%3A2026-07-19&rows=500&select=DOI%2Ctitle%2Cauthor&cursor=MTc4MzY5MzY5OTAwMCwxMC4xMTQ1JTJGMzgwNTcxMi4zODA5OTg0",
+          "retrieved_at": "2026-12-03T00:14:25.897808+00:00",
+          "sha256": "dde9ad1f6f61e538c30c01d02f39af7d978db300ad1e60e0658907cdafe01b38",
+          "bytes": 724010
+        },
+        {
+          "url": "https://api.crossref.org/works?filter=prefix%3A10.1145%2Ctype%3Aproceedings-article%2Cfrom-pub-date%3A2026-07-19%2Cuntil-pub-date%3A2026-07-19&rows=500&select=DOI%2Ctitle%2Cauthor&cursor=MTc4NDEzNTE4NjAwMCwxMC4xMTQ1JTJGMzgwNTcxMi4zODA5OTQz",
+          "retrieved_at": "2026-12-03T00:14:28.866555+00:00",
+          "sha256": "4a7e8f57ebc6a300aa1431995799be377113fba7a83f970d959a48e9a612a3a1",
+          "bytes": 402246
+        },
+        {
+          "url": "https://api.crossref.org/journals/0730-0301/works?filter=from-pub-date%3A2026-01-01%2Cuntil-pub-date%3A2026-12-31%2Ctype%3Ajournal-article&rows=500&select=DOI%2Ctitle%2Cauthor%2Cvolume%2Cissue&cursor=%2A",
+          "retrieved_at": "2026-12-03T00:14:32.138125+00:00",
+          "sha256": "aa94e6632c9846906384301ad014245f2d31a9344871cb168b17a3b261176c56",
+          "bytes": 510490
+        }
+      ]
     }
   }
 }

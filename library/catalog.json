@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T00:08:25.620701+00:00",
+  "generated_at": "2026-12-03T00:19:28.756759+00:00",
   "venues": 24,
   "datasets": [
     {
@@ -4948,7 +4948,7 @@
       "status": "available",
       "message": "已缓存公开记录；字段覆盖见下方统计。",
       "coverage_note": "已逐 DOI 核对 ACM 正式出版目录，含 195 篇 Conference Papers 和 132 篇 ACM TOG。来源为日程简介的摘要附有标注，官方日程主题单列于论文详情。",
-      "sha256": "feb61c494191d03caf8f1531b122c86b3b47eb786ee7d54b1807e17167c4011e",
+      "sha256": "1ee45da5f9e0be1caf10c6dd0c1bccaf52f9503811c0a2bee642e9f61e80af10",
       "paper_count": 327,
       "abstract_count": 327,
       "author_count": 327,
@@ -5276,7 +5276,7 @@
       "external_abstract_count": 0,
       "keyword_supplement": "library/keywords/siggraph-2026.jsonl",
       "manifest_path": "library/siggraph/2026/manifest.json",
-      "manifest_sha256": "24d1490e53aea3206cc139c3784ee15c2662c5863bdf57c4a61a86355c96e901",
+      "manifest_sha256": "793639d4d43c229c35f6c1b0a7da3821debeb74a42639dd4745fa5796f86dfe6",
       "raw_response_count": 315
     },
     {

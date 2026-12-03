@@ -854,9 +854,9 @@
     "doi": "10.1145/3799902.3811136",
     "arxiv_url": "https://arxiv.org/abs/2605.10995v1",
     "arxiv_title": "Streaming of rendered content with adaptive frame rate and resolution",
-    "arxiv_author_roster_hash": "8f1a1d958ae814beb73f32ed56475e11e471b9af980a4596569bf06f2a0c6f2f",
+    "arxiv_author_roster_hash": "5aa1dd9c639c66f27525f71bb2b8d3c52c16a5c70f35d6516e4adedcc7953091",
     "arxiv_preprint_title": "Streaming of rendered content with adaptive frame rate and resolution",
-    "arxiv_verification": "题名和完整署名（中间名缩写或重音差异）"
+    "arxiv_verification": "题名和完整署名一致，March 的中间名以缩写列出，Mantiuk 的名在正式版带重音"
   },
   "papers_599": {
     "doi": "10.1145/3799902.3811106",
@@ -981,9 +981,9 @@
     "doi": "10.1145/3799902.3811190",
     "arxiv_url": "https://arxiv.org/abs/2602.07272v2",
     "arxiv_title": "VideoNeuMat: Neural Material Extraction from Generative Video Models",
-    "arxiv_author_roster_hash": "e511781dccf339d7a55e68009cc15a00ca3523c3a876c0ec3a174b29a72a22a0",
+    "arxiv_author_roster_hash": "cf6bbbe300f395ff9c3df3acb16c3b8b8de45909cb2a4c16c9372a5b36868df5",
     "arxiv_preprint_title": "VideoNeuMat: Neural Material Extraction from Generative Video Models",
-    "arxiv_verification": "题名和完整署名"
+    "arxiv_verification": "题名和完整署名一致，Hasan 的名和姓在正式版带重音"
   },
   "e08818d96cb9223849e5dc7b": {
     "doi": "10.1145/3799902.3811184",
@@ -1147,9 +1147,9 @@
     "doi": "10.1145/3799902.3811209",
     "arxiv_url": "https://arxiv.org/abs/2602.03749v1",
     "arxiv_title": "See-through: Single-image Layer Decomposition for Anime Characters",
-    "arxiv_author_roster_hash": "b9fd886af8e6ae61f2d70bfc7fbb450f546de7280a67818877c4c4ea575313bf",
+    "arxiv_author_roster_hash": "0ffcaa2775aed64733c2f5748df20de6e739deb79d7bc4fd0f638fab55318a1b",
     "arxiv_preprint_title": "See-through: Single-image Layer Decomposition for Anime Characters",
-    "arxiv_verification": "题名和完整署名"
+    "arxiv_verification": "题名及七位共同作者一致，Chun Wang Choy 的作者稿署名含 Stephen"
   },
   "papers_1355": {
     "doi": "10.1145/3799902.3811210",
@@ -1299,9 +1299,9 @@
     "doi": "10.1145/3811335",
     "arxiv_url": "https://arxiv.org/abs/2603.15796v1",
     "arxiv_title": "A Two-Millisecond Passthrough Headset for Perceptual Studies",
-    "arxiv_author_roster_hash": "bdf8e448a5763be5c235608833f01a66529b0e72dc17177765ed1b576e8a8e07",
+    "arxiv_author_roster_hash": "e19072d5ce98a109dd34b0ab5f06d74db9487daef5c0804c2df985b3aafa6835",
     "arxiv_preprint_title": "Perceptual Requirements for Low-Latency Head-Mounted Displays",
-    "arxiv_verification": "arXiv 登记的出版 DOI 和完整署名"
+    "arxiv_verification": "作者稿登记相同出版 DOI，Neethan Siva 为正式署名 Navaneethan Siva 的缩写"
   },
   "papers_307": {
     "doi": "10.1145/3811303",
