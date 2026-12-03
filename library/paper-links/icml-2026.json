@@ -61601,7 +61601,13 @@
       "url": "https://icml.cc/media/icml-2026/Slides/71803.pdf",
       "label": "ICML 官方幻灯片",
       "evidence_url": "https://icml.cc/virtual/2026/poster/71803"
-    }
+    },
+    "source_url": "https://openalex.org/W7165864918",
+    "doi": "10.1214/25-aos2588",
+    "arxiv_url": "https://arxiv.org/abs/2306.03372v3",
+    "arxiv_title": "Online Tensor Learning: Computational and Statistical Trade-offs, Adaptivity and Optimal Regret",
+    "arxiv_author_roster_hash": "048ade2504dffb531405e9a4754be6970e8ecc0ec67c326548e13a3d6d84a15f",
+    "arxiv_source_url": "https://openalex.org/W7165864918"
   },
   "journal-71805": {
     "related_source": {
@@ -61610,6 +61616,36 @@
       "url": "https://icml.cc/media/PosterPDFs/ICML%202026/71805.png",
       "label": "ICML 官方海报",
       "evidence_url": "https://icml.cc/virtual/2026/poster/71805"
-    }
+    },
+    "source_url": "https://api.crossref.org/works/10.1214/26-aos2643",
+    "doi": "10.1214/26-aos2643",
+    "arxiv_url": "https://arxiv.org/abs/2503.10990v2",
+    "arxiv_title": "Statistical Impossibility and Possibility of Aligning LLMs with Human Preferences: From Condorcet Paradox to Nash Equilibrium",
+    "arxiv_author_roster_hash": "3e70df74ad5011752d90f1b83911230dca7ee3c4f00a0be5dd5576310faf516d",
+    "arxiv_source_url": "https://api.crossref.org/works/10.1214/26-aos2643"
+  },
+  "journal-71800": {
+    "source_url": "https://openalex.org/W4281664931",
+    "doi": "10.1214/26-aos2618",
+    "arxiv_url": "https://arxiv.org/abs/2206.02151v3",
+    "arxiv_title": "A novel statistical approach to analyze image classification",
+    "arxiv_author_roster_hash": "b47995946b0e5339af6070138b8f2d79d258f2989f1303340aac67fd78aad42b",
+    "arxiv_source_url": "https://openalex.org/W4281664931"
+  },
+  "journal-71801": {
+    "source_url": "https://api.crossref.org/works/10.1214/25-aos2603",
+    "doi": "10.1214/25-aos2603",
+    "arxiv_url": "https://arxiv.org/abs/2411.04394v3",
+    "arxiv_title": "Statistical-Computational Trade-offs for Recursive Adaptive Partitioning Estimators",
+    "arxiv_author_roster_hash": "6070fb3c04bdcfb97935e4b56adcd6c160a94bc02fd33e9568199020065c6590",
+    "arxiv_source_url": "https://api.crossref.org/works/10.1214/25-aos2603"
+  },
+  "journal-71802": {
+    "source_url": "https://openalex.org/W7148506128",
+    "doi": "10.1214/25-aos2590",
+    "arxiv_url": "https://arxiv.org/abs/2409.15252v3",
+    "arxiv_title": "Precise Asymptotics of Bagging Regularized M-estimators",
+    "arxiv_author_roster_hash": "e6556d5afea31038c88ac5fac728d13611c662c5962d15715c3775e9b0bb03d8",
+    "arxiv_source_url": "https://openalex.org/W7148506128"
   }
 }

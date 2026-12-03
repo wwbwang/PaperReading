@@ -58,6 +58,8 @@ OpenReview 固定版公开投稿归档为 ICML 2025、ICML 2026 和 NeurIPS 2025
 
 同一固定版归档还为 NeurIPS 2025 剩余 12 篇主会论文补入关键词，可用归档名 `neurips2025` 重放。另从 JMLR 正式 PDF 的 Keywords 栏为 ICML 2025、ICML 2026 和 NeurIPS 2025 的受邀期刊展示分别补入 8、7 和 13 篇。逐条核对出版页所链接的文章编号、PDF 题名和第一作者，并记录 PDF SHA-256。另有 1 篇受邀展示的 PDF 未见明确关键词栏。安装 `pypdf` 后可运行 `python -m scripts.collect_jmlr_keywords --editions icml/2025 icml/2026 neurips/2025` 复查。 [NeurIPS 主会公开归档](https://huggingface.co/datasets/latkes/ai-research-index-iclr-openreview/blob/4c9e09931a7814d7500630ffd064b74f1c01bcf3/raw/neurips2025.jsonl) · [JMLR 正式 PDF 示例](https://www.jmlr.org/papers/volume26/24-0565/24-0565.pdf)
 
+为 ICML 2026 和 NeurIPS 2025 的《Annals of Statistics》受邀展示分别补入 5 和 15 个固定版 arXiv 入口。逐篇核对出版 DOI、题名及全体作者，详情保留会议公布的记录。另从作者稿的 Keywords 栏和 PubMed 收录的作者关键词为 NeurIPS 2025／2026 分别补入 9／4 篇。安装 `pypdf` 后，可用 `python -m scripts.collect_arxiv_keywords --editions neurips/2025 neurips/2026 --pdf --id journal-122017` 复查指定稿件。 [固定版作者稿示例](https://arxiv.org/abs/2403.07772v3) · [PubMed 关键词示例](https://pubmed.ncbi.nlm.nih.gov/40963535/)
+
 ## 主题词云
 
 词云统计当前筛选的全部论文。优先使用作者 Keywords，缺失时从标题提出英文候选短语，再在标题和摘要中匹配。每个主题在每篇论文中只计一次，字号随篇数增大。鼠标悬停或键盘聚焦可查看篇数与占比。

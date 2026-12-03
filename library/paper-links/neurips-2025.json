@@ -558,5 +558,125 @@
     "verification_urls": [
       "https://neurips.cc/virtual/2025/loc/san-diego/129323"
     ]
+  },
+  "journal-122004": {
+    "source_url": "https://openalex.org/W7148572329",
+    "doi": "10.1214/25-aos2583",
+    "arxiv_url": "https://arxiv.org/abs/2501.15127v1",
+    "arxiv_title": "Versatile differentially private learning for general loss functions",
+    "arxiv_author_roster_hash": "8c6bca872f5a15f00f05399383d022b0a2945360d2988e25a70651327188e13f",
+    "arxiv_source_url": "https://openalex.org/W7148572329"
+  },
+  "journal-122005": {
+    "source_url": "https://openalex.org/W7148487598",
+    "doi": "10.1214/25-aos2578",
+    "arxiv_url": "https://arxiv.org/abs/2309.02211v5",
+    "arxiv_title": "Distributionally Robust Learning for Multi-source Unsupervised Domain Adaptation",
+    "arxiv_author_roster_hash": "69d5e072ba9c9dbd90161c8305f11794e679004155921076f0df88510585c028",
+    "arxiv_source_url": "https://openalex.org/W7148487598"
+  },
+  "journal-122006": {
+    "source_url": "https://openalex.org/W7133489590",
+    "doi": "10.1214/25-aos2570",
+    "arxiv_url": "https://arxiv.org/abs/2409.12446v6",
+    "arxiv_title": "Neural Networks Generalize on Low Complexity Data",
+    "arxiv_author_roster_hash": "88c56fc12d32f6b451ec1a3642e652230386922bee06b8a1c9a552b4735b1288",
+    "arxiv_source_url": "https://openalex.org/W7133489590"
+  },
+  "journal-122007": {
+    "source_url": "https://openalex.org/W7133503785",
+    "doi": "10.1214/25-aos2566",
+    "arxiv_url": "https://arxiv.org/abs/2302.10160v4",
+    "arxiv_title": "Pseudo-Labeling for Kernel Ridge Regression under Covariate Shift",
+    "arxiv_author_roster_hash": "78364feaa37baee397228d6cb91914c147076d2f6e793418d3cb97e250ca4ac1",
+    "arxiv_source_url": "https://openalex.org/W7133503785"
+  },
+  "journal-122008": {
+    "source_url": "https://openalex.org/W7116963477",
+    "doi": "10.1214/25-aos2556",
+    "arxiv_url": "https://arxiv.org/abs/2404.07709v2",
+    "arxiv_title": "A Geometrical Analysis of Kernel Ridge Regression and its Applications",
+    "arxiv_author_roster_hash": "45855f82366e10e07d303f461e5cfe3cc817b44b9d3f8bc2df617740c3be123f",
+    "arxiv_source_url": "https://openalex.org/W7116963477"
+  },
+  "journal-122010": {
+    "source_url": "https://api.crossref.org/works/10.1214/25-aos2534",
+    "doi": "10.1214/25-aos2534",
+    "arxiv_url": "https://arxiv.org/abs/2310.04606v2",
+    "arxiv_title": "Robust Transfer Learning with Unreliable Source Data",
+    "arxiv_author_roster_hash": "08f8d0f043c1be128ca3e3837d6debc818ebfb317ae460a50981a6e565f41e35",
+    "arxiv_source_url": "https://api.crossref.org/works/10.1214/25-aos2534"
+  },
+  "journal-122011": {
+    "source_url": "https://openalex.org/W4416063895",
+    "doi": "10.1214/25-aos2533",
+    "arxiv_url": "https://arxiv.org/abs/2310.02581v2",
+    "arxiv_title": "Online Estimation and Inference for Robust Policy Evaluation in Reinforcement Learning",
+    "arxiv_author_roster_hash": "5a864b2bff10a3853e463220ac62876a31abe32d2bee3e6dad9bf350378dd64b",
+    "arxiv_source_url": "https://openalex.org/W4416063895"
+  },
+  "journal-122012": {
+    "source_url": "https://openalex.org/W4387294313",
+    "doi": "10.1214/25-aos2527",
+    "arxiv_url": "https://arxiv.org/abs/2309.17262v2",
+    "arxiv_title": "Estimation and Inference in Distributional Reinforcement Learning",
+    "arxiv_author_roster_hash": "451ec54505eac23eaa37527f638cca3405bc77d2bdfc09c43d1f36f21466565e",
+    "arxiv_source_url": "https://openalex.org/W4387294313"
+  },
+  "journal-122013": {
+    "source_url": "https://openalex.org/W7104512161",
+    "doi": "10.1214/25-aos2526",
+    "arxiv_url": "https://arxiv.org/abs/2212.11385v2",
+    "arxiv_title": "Online Statistical Inference in Decision Making with Matrix Context",
+    "arxiv_author_roster_hash": "4bd232678c3acd2b81137f2855122c64c68aba26af0bd3fe1ecdc0404536b7e6",
+    "arxiv_source_url": "https://openalex.org/W7104512161"
+  },
+  "journal-122015": {
+    "source_url": "https://openalex.org/W4414341587",
+    "doi": "10.1214/25-aos2512",
+    "arxiv_url": "https://arxiv.org/abs/2505.09496v4",
+    "arxiv_title": "REINFORCEMENT LEARNING FOR INDIVIDUAL OPTIMAL POLICY FROM HETEROGENEOUS DATA",
+    "arxiv_author_roster_hash": "9c48224253fb805ff645a00cc50470adeb9fbb71e2d1a81148b34ef56e8081a0",
+    "arxiv_source_url": "https://openalex.org/W4414341587"
+  },
+  "journal-122017": {
+    "source_url": "https://openalex.org/W4411707271",
+    "doi": "10.1214/25-aos2501",
+    "arxiv_url": "https://arxiv.org/abs/2203.01707v4",
+    "arxiv_title": "TESTING STATIONARITY AND CHANGE POINT DETECTION IN REINFORCEMENT LEARNING",
+    "arxiv_author_roster_hash": "21281ea2768811e1018e8fd0ec8a36bb7b9825a53cfee41c5a8bef8a627c847f",
+    "arxiv_source_url": "https://openalex.org/W4411707271"
+  },
+  "journal-122018": {
+    "source_url": "https://openalex.org/W4411707360",
+    "doi": "10.1214/25-aos2492",
+    "arxiv_url": "https://arxiv.org/abs/2305.05642v3",
+    "arxiv_title": "A duality framework for analyzing random feature and two-layer neural networks",
+    "arxiv_author_roster_hash": "8cfb5ac2a01c0b0fe9d8f62dd2d3de41db3c77572328717ba19591cd7c3c9b64",
+    "arxiv_source_url": "https://openalex.org/W4411707360"
+  },
+  "journal-122019": {
+    "source_url": "https://openalex.org/W4407557379",
+    "doi": "10.1214/24-aos2483",
+    "arxiv_url": "https://arxiv.org/abs/2209.11745v4",
+    "arxiv_title": "Unified Algorithms for RL with Decision-Estimation Coefficients: PAC, Reward-Free, Preference-Based Learning, and Beyond",
+    "arxiv_author_roster_hash": "ac86bbdfa51b009a6e24960adcf074f35a3b86fcafe830e769422106681523f5",
+    "arxiv_source_url": "https://openalex.org/W4407557379"
+  },
+  "journal-122020": {
+    "source_url": "https://openalex.org/W4407557354",
+    "doi": "10.1214/24-aos2475",
+    "arxiv_url": "https://arxiv.org/abs/2310.16203v2",
+    "arxiv_title": "Multivariate Dynamic Mediation Analysis under a Reinforcement Learning Framework",
+    "arxiv_author_roster_hash": "350f831205ff70f39e44701bf0e0742768340808854c64a15a110a55f2ec4a3b",
+    "arxiv_source_url": "https://openalex.org/W4407557354"
+  },
+  "journal-122021": {
+    "source_url": "https://openalex.org/W4407557405",
+    "doi": "10.1214/24-aos2468",
+    "arxiv_url": "https://arxiv.org/abs/2404.01245v4",
+    "arxiv_title": "A Statistical Framework of Watermarks for Large Language Models: Pivot, Detection Efficiency and Optimal Rules",
+    "arxiv_author_roster_hash": "665c8658bebb3695669e06ef754b9925d9b13c84e121599970e01ec72cacffd1",
+    "arxiv_source_url": "https://openalex.org/W4407557405"
   }
 }
