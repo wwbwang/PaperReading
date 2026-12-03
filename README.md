@@ -771,7 +771,9 @@ IEEE Xplore 的关键词补查按出版 DOI、文章编号和题名核对，只�
 
 CVPR 2025 主会和 CVPR 2026 Findings 分两批核对，累计分别补入 71 篇和 82 篇作者关键词。第二批分别新增 46 篇和 53 篇。关键词已加入搜索和词云。 [CVPR 2025 IEEE 关键词示例](https://ieeexplore.ieee.org/abstract/document/11092762/keywords) · [CVPR 2026 Findings IEEE 关键词示例](https://ieeexplore.ieee.org/abstract/document/11697898/keywords)
 
-12 月 3 日再从 IEEE Xplore 核实 CVPR 2025 主会 32 篇、CVPR 2026 Findings 38 篇及 ICCV 2025 主会 28 篇的作者关键词。三届分别累计收录 103、120 和 28 篇，新增词均可在 Keywords 搜索和主题词云中使用。 [CVPR 2025 示例](https://ieeexplore.ieee.org/abstract/document/11092413/keywords) · [CVPR 2026 Findings 示例](https://ieeexplore.ieee.org/abstract/document/11697661/keywords) · [ICCV 2025 示例](https://ieeexplore.ieee.org/abstract/document/11444012/keywords)
+12 月 3 日再从 IEEE Xplore 核实 CVPR 2025 主会 32 篇、CVPR 2026 Findings 38 篇及 ICCV 2025 的 28 篇论文（主会 26 篇、Findings 2 篇）的作者关键词。三届分别累计收录 103、120 和 28 篇，新增词均可在 Keywords 搜索和主题词云中使用。 [CVPR 2025 示例](https://ieeexplore.ieee.org/abstract/document/11092413/keywords) · [CVPR 2026 Findings 示例](https://ieeexplore.ieee.org/abstract/document/11697661/keywords) · [ICCV 2025 示例](https://ieeexplore.ieee.org/abstract/document/11444012/keywords)
+
+下一批补入 CVPR 2025 主会 37 篇、CVPR 2026 Findings 35 篇及 ICCV 2025 的 40 篇论文（主会 39 篇、Findings 1 篇）的作者关键词，累计分别为 140、155 和 68 篇。ICCV 另有 4 篇的 IEEE 题名经 DOI、出版记录和完整署名核对后加入搜索别名，其中 2 篇凭此关联补入原始关键词。 [CVPR 2025 示例](https://ieeexplore.ieee.org/abstract/document/11094308/keywords) · [CVPR 2026 Findings 示例](https://ieeexplore.ieee.org/abstract/document/11697796/keywords) · [ICCV 题名核对记录](library/iccv/2025/program-titles.jsonl)
 
 按 CVF 论文入口、IEEE DOI 和作者名单复核后，为 CVPR 2025 主会和 CVPR 2026 Findings 各补入 21 条可搜索的出版题名。OmniPSD 按 IEEE 和作者稿修正显示题名，保留 CVF 的 OminPSD 写法作为别名，并提供固定版作者稿入口。更新题名后可用 `--limit 0` 从已保存的 IEEE 页面重新核对关键词。 [IEEE 出版登记](https://doi.org/10.1109/cvprf71909.2026.00405) · [OmniPSD 作者稿](https://arxiv.org/abs/2512.09247v1)
 
