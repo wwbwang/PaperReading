@@ -385,6 +385,8 @@ CVPR 2026 Findings 本轮核对完成后，再次独立恢复全部 218 个文�
 
 更新 ACM Multimedia 2026 的资料入口后，再次独立恢复全部 218 个文件，确认可从论文快照恢复 S3Geo 的固定版 arXiv 链接。
 
+补入 CVPR 2025 的 245 篇作者关键词后，再次独立恢复 218 个文件，核对 156,249 条论文记录及其中 99,783 条带来源的关键词记录。
+
 ## 抓取、更新与运行
 
 抓取和服务脚本使用 Python 3.10+ 标准库；网站构建使用已安装的 Data 仪表盘组件及 Node.js 24。首次构建单篇阅读器时会按 `tools/reader/package-lock.json` 安装依赖，也可先运行 `npm ci --prefix tools/reader`。以下命令在项目根目录执行。抓取器默认年份为 **2027**；网站构建默认同时生成 **2026 和 2027**。
@@ -849,6 +851,8 @@ ICASSP 和 ICIP 的受邀期刊展示可用 `python -m scripts.collect_ieee_keyw
 同批核实 ICCV 2025 主会 133 篇作者关键词，该届累计 446 篇。 [ICCV 2025 关键词示例](https://ieeexplore.ieee.org/abstract/document/11444949/keywords)
 
 随后为 CVPR 2025 主会再核实 172 篇作者关键词，该届累计 675 篇。 [IEEE Xplore 关键词示例](https://ieeexplore.ieee.org/abstract/document/11092385/keywords)
+
+从 IEEE Xplore 再核实 CVPR 2025 主会 245 篇作者关键词，该届累计 920 篇。逐条核对 IEEE 文章编号、出版 DOI、原始关键词以及站内搜索索引。 [IEEE Xplore 关键词示例](https://ieeexplore.ieee.org/abstract/document/11092817/keywords)
 
 CVPR 2026 Findings 再核实 184 篇作者关键词，该赛道 941 篇论文中已有 668 篇附作者关键词。CVPR 2026 主会的词云继续从题名和摘要提取主题。 [IEEE Xplore 关键词示例](https://ieeexplore.ieee.org/abstract/document/11698263/keywords)
 
