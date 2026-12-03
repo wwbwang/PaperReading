@@ -391,6 +391,8 @@ CVPR 2026 Findings 本轮核对完成后，再次独立恢复全部 218 个文�
 
 补入 ICCV 2025 的下一批关键词后，再次独立恢复 218 个文件，核对了 156,249 条论文、100,026 条带关键词的记录以及 ICCV 2025 的全部题名别名。
 
+本轮补入 WACV 2026 作者关键词和 BMVC 2026 的 ForestMamba 扩展资料后，重新恢复 218 个文件并核对。论文总数为 156,249，其中 100,281 条提供关键词。WACV 的 366 条关键词和题名变体均通过复核，ForestMamba 的正式论文及作者稿链接也可从快照恢复。
+
 ## 抓取、更新与运行
 
 抓取和服务脚本使用 Python 3.10+ 标准库；网站构建使用已安装的 Data 仪表盘组件及 Node.js 24。首次构建单篇阅读器时会按 `tools/reader/package-lock.json` 安装依赖，也可先运行 `npm ci --prefix tools/reader`。以下命令在项目根目录执行。抓取器默认年份为 **2027**；网站构建默认同时生成 **2026 和 2027**。
@@ -865,6 +867,8 @@ CVPR 2026 Findings 再核实 184 篇作者关键词，该赛道 941 篇论文中
 ICCV 2025 主会再核实 184 篇作者关键词，该届累计 630 篇。CoTracker3 和 FinMMR 的 IEEE 题名与完整署名、出版 DOI、CVF 论文入口逐项核对，两个出版题名也可搜索。 [IEEE Xplore 关键词示例](https://ieeexplore.ieee.org/abstract/document/11444747/keywords) · [CoTracker3 出版记录](https://doi.org/10.1109/iccv51701.2025.00568) · [FinMMR 出版记录](https://doi.org/10.1109/iccv51701.2025.00311)
 
 再从 IEEE Xplore 核实 ICCV 2025 的 243 篇作者关键词，该届累计 873 篇。按论文 DOI、文章编号和完整署名核实 7 个 IEEE 题名变体，均可与原 CVF 题名分别检索到同一论文。 [Beyond the Frame 出版登记](https://doi.org/10.1109/iccv51701.2025.01330) · [Urban Scene Rendering 出版登记](https://doi.org/10.1109/iccv51701.2025.02698)
+
+从 IEEE Xplore 为 WACV 2026 再核实 255 篇作者关键词，该届累计 366 篇。PointSt3R、Conditional Fréchet Distance、VLMs Guided Interpretable Decision Making 和 DuPLUS 的 IEEE 题名经 DOI、文章编号和完整署名核对后加入搜索。 [PointSt3R 出版登记](https://doi.org/10.1109/wacv61042.2026.00717) · [DuPLUS 作者关键词](https://ieeexplore.ieee.org/abstract/document/11492698/keywords)
 
 CVPR 2026 Findings 已核查 941 篇对应的 IEEE 页面，最终有 694 篇收录作者关键词。另有一篇的 CVF 和 IEEE 版本页码一致，IEEE 与 Crossref 均列出 CVF 署名中的前四位作者。站内补入其 IEEE 关键词和可搜索题名，作者列表沿用 CVF 正式论文集。 [CVF Findings 论文集](https://openaccess.thecvf.com/CVPR2026F?day=all) · [IEEE 出版记录](https://doi.org/10.1109/cvprf71909.2026.00200)
 

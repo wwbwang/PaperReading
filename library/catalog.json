@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T23:46:35.368527+00:00",
+  "generated_at": "2026-12-03T23:50:01.949321+00:00",
   "venues": 24,
   "datasets": [
     {
@@ -5851,17 +5851,17 @@
       "source_label": "CVF 官方公开论文集",
       "status": "available",
       "message": "已缓存公开记录；字段覆盖见下方统计。",
-      "sha256": "9125428404a6e3bcbdb6c99cd4078c3bc19a731fd8366bc131bbc9f8b18e397f",
+      "sha256": "8c8ad012ed61107bab26f6bcf0b9ce798fe68a4bf3887d7d8ace714df89054f0",
       "paper_count": 831,
       "abstract_count": 831,
       "author_count": 831,
-      "keyword_count": 111,
+      "keyword_count": 366,
       "scored_count": 0,
       "keyword_supplement": "library/keywords/wacv-2026.jsonl",
       "preprint_abstract_count": 0,
       "external_abstract_count": 0,
       "manifest_path": "library/wacv/2026/manifest.json",
-      "manifest_sha256": "bb925019657c25faaa8907429e9777ae54ea84cd18821718befdc938826c76d9",
+      "manifest_sha256": "aab8cb66cf9fa1a952f7e760d448d9c75cbaded08376d179045527812923ff78",
       "raw_response_count": 832
     },
     {
