@@ -1,5 +1,5 @@
 {
-  "retrieved_at": "2026-12-02T08:43:27.287589+00:00",
+  "retrieved_at": "2026-12-03T05:52:40.394061+00:00",
   "sources": [
     {
       "url": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/7e9c2053258b1bdd32ff2654802cd594-Abstract-Conference.html",
@@ -20,6 +20,12 @@
     {
       "url": "https://openaccess.thecvf.com/content/CVPR2026/supplemental/Zhang_SpeeDiff_Scalable_Pixel-Anchored_CVPR_2026_supplemental.pdf",
       "retrieved_at": "2026-11-28"
+    },
+    {
+      "url": "https://www.unsw.edu.au/staff/yang-song",
+      "retrieved_at": "2026-12-03T05:52:40.394061+00:00",
+      "sha256": "5807c0d928429afb1768b68f3341abf99a73be8e8a288cf3d52214cfda91a210",
+      "bytes": 520046
     }
   ],
   "publications": [
@@ -143,6 +149,154 @@
         "https://yang-song.net/"
       ],
       "publisher_source_sha256": "07af99a1ba349c19525cf635ecb09cd05b1f3145481060f2bd3b63a958a7f6e0"
+    },
+    {
+      "key": "pr/2027/87e40e3539688ca232c8c1e5",
+      "title": "ADNet: A multi-domain benchmark for anomaly detection across 380 real-world categories",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://doi.org/10.1016/j.patcog.2026.114786",
+        "https://www.unsw.edu.au/staff/yang-song"
+      ],
+      "identity_evidence": "正式论文题名和 DOI 与新南威尔士大学同名作者的机构成果目录相符。"
+    },
+    {
+      "key": "aaai/2026/431a0bec02731a87d893052a",
+      "title": "Principles2Plan: LLM-Guided System for Operationalising Ethical Principles into Plans",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://doi.org/10.1609/aaai.v40i48.42402",
+        "https://www.unsw.edu.au/staff/yang-song"
+      ],
+      "identity_evidence": "正式论文题名和 DOI 与新南威尔士大学同名作者的机构成果目录相符。"
+    },
+    {
+      "key": "eccv/2026/e2d8a817d522b1a2d6a0d23a",
+      "title": "Hierarchical Prompt Injector for Domain Generalization Segmentation",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://link.springer.com/chapter/10.1007/978-3-032-37092-1_17",
+        "https://doi.org/10.1007/978-3-032-37092-1_17",
+        "https://www.unsw.edu.au/staff/yang-song"
+      ],
+      "identity_evidence": "正式论文题名和 DOI 与新南威尔士大学同名作者的机构成果目录相符。"
+    },
+    {
+      "key": "ijcai/2026/b484865370cf54875e5da519",
+      "title": "iFire AI: AI-powered Wildfire Simulation and 3D Immersive Visualisation",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://www.ijcai.org/proceedings/2026/804",
+        "https://doi.org/10.24963/ijcai.2026/804",
+        "https://www.unsw.edu.au/staff/yang-song"
+      ],
+      "identity_evidence": "正式论文题名和 DOI 与新南威尔士大学同名作者的机构成果目录相符。"
+    },
+    {
+      "key": "ijcv/2026/209ca1cbc6ae0c4272ea2128",
+      "title": "P-PatchDiff: Progressive Patch Diffusion Models for Low-Light Image Enhancement",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://doi.org/10.1007/s11263-026-02995-w",
+        "https://www.unsw.edu.au/staff/yang-song"
+      ],
+      "identity_evidence": "正式论文题名和 DOI 与新南威尔士大学同名作者的机构成果目录相符。"
+    },
+    {
+      "key": "pr/2026/c8fb38bee3bed8965a067c68",
+      "title": "RLU: Mitigating bias in dermatological disease diagnosis via robust bias-opposing learning-by-unlearning",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://doi.org/10.1016/j.patcog.2026.114660",
+        "https://www.unsw.edu.au/staff/yang-song"
+      ],
+      "identity_evidence": "正式论文题名和 DOI 与新南威尔士大学同名作者的机构成果目录相符。"
+    },
+    {
+      "key": "aaai/2025/5ee5cb434bbb2bb8a70d94f0",
+      "title": "GRPose: Learning Graph Relations for Human Image Generation with Pose Priors",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://doi.org/10.1609/aaai.v39i9.33032",
+        "https://www.unsw.edu.au/staff/yang-song"
+      ],
+      "identity_evidence": "正式论文题名和 DOI 与新南威尔士大学同名作者的机构成果目录相符。"
+    },
+    {
+      "key": "cvpr/2025/33410",
+      "title": "Interpretable Image Classification via Non-parametric Part Prototype Learning",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openaccess.thecvf.com/content/CVPR2025/html/Zhu_Interpretable_Image_Classification_via_Non-parametric_Part_Prototype_Learning_CVPR_2025_paper.html",
+        "https://doi.org/10.1109/CVPR52734.2025.00912",
+        "https://www.unsw.edu.au/staff/yang-song"
+      ],
+      "identity_evidence": "正式论文题名和 DOI 与新南威尔士大学同名作者的机构成果目录相符。"
+    },
+    {
+      "key": "cvpr/2025/34486",
+      "title": "MANTA: A Large-Scale Multi-View and Visual-Text Anomaly Detection Dataset for Tiny Objects",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openaccess.thecvf.com/content/CVPR2025/html/Fan_MANTA_A_Large-Scale_Multi-View_and_Visual-Text_Anomaly_Detection_Dataset_for_CVPR_2025_paper.html",
+        "https://doi.org/10.1109/CVPR52734.2025.02376",
+        "https://www.unsw.edu.au/staff/yang-song"
+      ],
+      "identity_evidence": "正式论文题名和 DOI 与新南威尔士大学同名作者的机构成果目录相符。"
+    },
+    {
+      "key": "cvpr/2025/32505",
+      "title": "Prototype-Based Image Prompting for Weakly Supervised Histopathological Image Segmentation",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openaccess.thecvf.com/content/CVPR2025/html/Tang_Prototype-Based_Image_Prompting_for_Weakly_Supervised_Histopathological_Image_Segmentation_CVPR_2025_paper.html",
+        "https://doi.org/10.1109/CVPR52734.2025.02818",
+        "https://www.unsw.edu.au/staff/yang-song"
+      ],
+      "identity_evidence": "正式论文题名和 DOI 与新南威尔士大学同名作者的机构成果目录相符。"
+    },
+    {
+      "key": "icassp/2025/e4fe00d4302162c4bb3b4d20",
+      "title": "Enhancing Change Detection in Remote Sensing: Integrating Synthetic Data with Semi-Supervised Learning",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://doi.org/10.1109/icassp49660.2025.10889224",
+        "https://doi.org/10.1109/ICASSP49660.2025.10889224",
+        "https://www.unsw.edu.au/staff/yang-song"
+      ],
+      "identity_evidence": "正式论文题名和 DOI 与新南威尔士大学同名作者的机构成果目录相符。"
+    },
+    {
+      "key": "iccv/2025/860",
+      "title": "Salvaging the Overlooked: Leveraging Class-Aware Contrastive Learning for Multi-Class Anomaly Detection",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openaccess.thecvf.com/content/ICCV2025/html/Fan_Salvaging_the_Overlooked_Leveraging_Class-Aware_Contrastive_Learning_for_Multi-Class_Anomaly_ICCV_2025_paper.html",
+        "https://doi.org/10.1109/ICCV51701.2025.01989",
+        "https://www.unsw.edu.au/staff/yang-song"
+      ],
+      "identity_evidence": "正式论文题名和 DOI 与新南威尔士大学同名作者的机构成果目录相符。"
+    },
+    {
+      "key": "ijcai/2025/00ef8d8a2b498db15d7f3335",
+      "title": "Multimodal Cancer Survival Analysis via Hypergraph Learning with Cross-Modality Rebalance",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://www.ijcai.org/proceedings/2025/201",
+        "https://doi.org/10.24963/ijcai.2025/201",
+        "https://www.unsw.edu.au/staff/yang-song"
+      ],
+      "identity_evidence": "正式论文题名和 DOI 与新南威尔士大学同名作者的机构成果目录相符。"
+    },
+    {
+      "key": "pr/2025/a3deb6afed1c6b77714cb68d",
+      "title": "Multi-modal hypergraph contrastive learning for medical image segmentation",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://doi.org/10.1016/j.patcog.2025.111544",
+        "https://www.unsw.edu.au/staff/yang-song"
+      ],
+      "identity_evidence": "正式论文题名和 DOI 与新南威尔士大学同名作者的机构成果目录相符。"
     }
   ]
 }

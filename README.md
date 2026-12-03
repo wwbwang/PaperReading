@@ -724,6 +724,8 @@ IEEE 出版登记的标题有时用 HTML 标签和换行标记缩写、上标和
 
 12 月 3 日再次复核港科大（广州）的三位关注作者，新增 6 条已核实关联，移除 20 条已确认属于同名作者的候选。朱磊补入 PosterReward、Static-to-Dynamic、SynerDetect 等论文。Tian Ye 的扩散模型数据集压缩工作在 CVPR 2026 的正式论文和 ICLR 2026 的撤回投稿各保留一条。作者跟踪合计 906 条已核实关联，622 条仍待核实。 [PosterReward 作者项目](https://github.com/MeiGen-AI/PosterReward) · [朱磊团队目录](https://sites.google.com/site/indexlzhu/publication-list) · [SynerDetect 正式论文](https://ojs.aaai.org/index.php/AAAI/article/download/37568/41530#page=1) · [Tian Ye 署名稿](https://arxiv.org/html/2507.05914v2)
 
+12 月 3 日按正式论文题名及 DOI 对照新南威尔士大学同名作者的成果目录，核实宋飏的 14 条同名候选并从其跟踪页移除。宋飏的 4 条已核实关联均保留，其候选减至 45 条。所有关注作者合计还有 608 条候选。 [UNSW 作者目录](https://www.unsw.edu.au/staff/yang-song) · [宋飏个人主页](https://yang-song.net/)
+
 ```bash
 # 论文库重建会同步更新作者索引；仅刷新首页及本地作者关联：
 python scripts/build_library.py --portal-only
