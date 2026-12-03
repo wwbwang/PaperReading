@@ -21,6 +21,13 @@ KEYWORDS_LABEL = re.compile(r"^(?:Key\s*words|Index Terms)\s*[:.—–-]\s*", re
 REQUEST_INTERVAL = 15
 
 
+def pace_requests(lock):
+    elapsed = max(0, time() - os.fstat(lock.fileno()).st_mtime)
+    sleep(max(0, REQUEST_INTERVAL - elapsed))
+    requested_at = time()
+    os.utime(lock.fileno(), (requested_at, requested_at))
+
+
 def author_keywords(html, paper):
     document = BeautifulSoup(html, "html.parser")
     article = document.select_one("article")
@@ -80,9 +87,7 @@ def main():
             pending = pending[:args.limit]
             counts = Counter()
             for checked, paper in enumerate(pending, 1):
-                elapsed = time() - os.fstat(lock.fileno()).st_mtime
-                sleep(max(0, REQUEST_INTERVAL - elapsed))
-                os.utime(lock.fileno())
+                pace_requests(lock)
                 status, row = collect(paper)
                 counts[status] += 1
                 if row:

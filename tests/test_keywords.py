@@ -1,6 +1,7 @@
 """Verify source keywords and authors survive the build without inflating bootstrap rows."""
 from contextlib import nullcontext
 import json
+import os
 import sqlite3
 import tempfile
 import unittest
@@ -19,6 +20,15 @@ ROOT = Path(__file__).resolve().parents[1]
 
 
 class KeywordTests(unittest.TestCase):
+    def test_arxiv_request_pacing_caps_a_future_lock_timestamp(self):
+        module = collect_arxiv_keywords
+        with tempfile.TemporaryFile() as lock:
+            os.utime(lock.fileno(), (1_000_000_000, 1_000_000_000))
+            with patch.object(module, "time", side_effect=[999_900_000, 999_900_015]), patch.object(module, "sleep") as wait:
+                module.pace_requests(lock)
+            wait.assert_called_once_with(module.REQUEST_INTERVAL)
+            self.assertEqual(os.fstat(lock.fileno()).st_mtime, 999_900_015)
+
     def test_arxiv_keywords_require_front_matter_for_the_matching_paper(self):
         front = '<h1 class="ltx_title_document">Image Restoration</h1>'
         terms = ('<div class="ltx_keywords"><h6>Index Terms:</h6>'
