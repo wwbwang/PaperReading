@@ -1412,7 +1412,14 @@
     "arxiv_url": "https://arxiv.org/abs/2611.06844v1",
     "arxiv_title": "Where to Connect? Boosting MLLMs via Dynamic Gated Pathways across ALL ViT and LLM Layers",
     "arxiv_author_roster_hash": "3b88e005722272571940f0394784606f48c9aa25d098cb3d195c29ea6dfeb5ac",
-    "source_url": "https://api.datacite.org/dois/10.48550/arxiv.2611.06844"
+    "source_url": "https://api.datacite.org/dois/10.48550/arxiv.2611.06844",
+    "related_source": {
+      "title": "Where to Connect? Boosting MLLMs via Dynamic Gated Pathways across ALL ViT and LLM Layers",
+      "original_url": "https://neurips.cc/virtual/2026/poster/153232",
+      "url": "https://neurips.cc/media/PosterPDFs/NeurIPS%202026/153232.png",
+      "label": "NeurIPS 官方海报",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/153232"
+    }
   },
   "NhA2qIjt4u": {
     "schedule_url": "https://neurips.cc/virtual/2026/poster/153129",
@@ -39211,7 +39218,14 @@
     "arxiv_url": "https://arxiv.org/abs/2607.07235v1",
     "arxiv_title": "ORCAID: Oblique Rule-Based Continuous-Action Interpretation for Deep RL Policies",
     "arxiv_author_roster_hash": "c7f21ae8e20d99ce0b8b6a066719fcd89ed187239d682cc3865bb6e7b15da2de",
-    "source_url": "https://api.datacite.org/dois/10.48550/arxiv.2607.07235"
+    "source_url": "https://api.datacite.org/dois/10.48550/arxiv.2607.07235",
+    "related_source": {
+      "title": "ORCAID: Oblique Rule-Based Continuous-Action Interpretation for Deep RL Policies",
+      "original_url": "https://openreview.net/forum?id=uSYUHzQCCR",
+      "url": "https://neurips.cc/media/PosterPDFs/NeurIPS%202026/148887.png",
+      "label": "NeurIPS 官方海报",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/148887"
+    }
   },
   "uSnERGG6v9": {
     "arxiv_url": "https://arxiv.org/abs/2602.12036v3",
@@ -72404,6 +72418,60 @@
       "url": "https://neurips.cc/media/neurips-2026/Slides/155923.pdf",
       "label": "NeurIPS 官方幻灯片",
       "evidence_url": "https://neurips.cc/virtual/2026/poster/155923"
+    }
+  },
+  "v1KHSSdzcM": {
+    "related_source": {
+      "title": "Brain2voice 2.0: High-performance voice synthesis brain-computer interface",
+      "original_url": "https://neurips.cc/virtual/2026/poster/148803",
+      "url": "https://neuroprosthetics-lab.github.io/brain2voice2.0/",
+      "label": "官方日程列出的资源",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/148803"
+    }
+  },
+  "a4poCCC5UA": {
+    "related_source": {
+      "title": "GenZ: Hybrid statistical–foundational models for knowledge discovery from real-valued multidimensional targets",
+      "original_url": "https://neurips.cc/virtual/2026/poster/151515",
+      "url": "https://neurips.cc/media/PosterPDFs/NeurIPS%202026/151515.png",
+      "label": "NeurIPS 官方海报",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/151515"
+    }
+  },
+  "xkNSMx4swk": {
+    "related_source": {
+      "title": "ECG Dataset with Multi-Expert Annotations and Delineations",
+      "original_url": "https://openreview.net/forum?id=xkNSMx4swk",
+      "url": "https://neurips.cc/media/PosterPDFs/NeurIPS%202026/138906.png",
+      "label": "NeurIPS 官方海报",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/138906"
+    }
+  },
+  "bJi84wx0rb": {
+    "related_source": {
+      "title": "CLUE: Correlated Latent Uncertainty for Single-Pass Deep Uncertainty Estimation",
+      "original_url": "https://neurips.cc/virtual/2026/poster/151334",
+      "url": "https://wangyucheng1234.github.io/clue/",
+      "label": "官方日程列出的资源",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/151334"
+    }
+  },
+  "PjMPnWAPNr": {
+    "related_source": {
+      "title": "Approximation Algorithms for GPU Pricing under Finite Capacity",
+      "original_url": "https://neurips.cc/virtual/2026/poster/152873",
+      "url": "https://neurips.cc/media/neurips-2026/Slides/152873_rgWJYoi.pdf",
+      "label": "NeurIPS 官方幻灯片",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/152873"
+    }
+  },
+  "kQIXcM905S": {
+    "related_source": {
+      "title": "Forest-Guided Semantic Transport for Label-Supervised Manifold Alignment",
+      "original_url": "https://neurips.cc/virtual/2026/poster/150137",
+      "url": "https://neurips.cc/media/PosterPDFs/NeurIPS%202026/150137.png",
+      "label": "NeurIPS 官方海报",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/150137"
     }
   }
 }

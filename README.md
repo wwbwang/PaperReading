@@ -164,6 +164,8 @@ NeurIPS 2025 的 Poster 筛选覆盖 5,703 篇，包括官方日程的 5,639 篇
 
 刷新 NeurIPS 官方日程时将上一版原始响应按 SHA-256 保存在 `library/neurips/<year>/raw/versions/`。各赛道日程数随结构化日程同步更新，会议录取和投稿统计保留各自的来源口径。
 
+NeurIPS 2026 的单篇海报补查按页面地址复用同一次核对结果。用 12 月 3 日版日程和本地记录重放，需查询的页面从 536 次降到 383 次，验证后的标签及待核验列表一致。
+
 NeurIPS 2025 已关联三赛道正式论文集的全部 5,823 篇，包括主赛道 5,286 篇、Datasets and Benchmarks 497 篇和 Position 40 篇。原先指向 OpenReview 投稿稿件的 5,774 个 PDF 入口已换为正式出版版，审稿论坛仍可访问。主赛道的 5,286 是论文集收录数。大会公布的 5,290 是录取数。Creative AI 的 64 篇使用独立论文集。运行 `python -m scripts.sync_neurips_proceedings_links --verify-unmatched` 可重新核对。 [三赛道论文集](https://proceedings.neurips.cc/paper_files/paper/2025/vol38-main-conference) · [Creative AI 论文集](https://proceedings.neurips.cc/paper_files/paper/2025) · [官方录取统计](https://media.neurips.cc/Conferences/NeurIPS2025/press/NeurIPS2025-Fact_Sheet.pdf)
 
 12 月 2 日 14:06 UTC 取回的结构化日程列出 7,895 篇主赛道论文，其中 112 篇 Oral 和 291 篇 Spotlight。评估与数据集及立场论文赛道仍分别为 970 篇和 137 篇。三篇此前只在单篇页核实的主赛道论文重新出现。另有一篇退出结构化列表，但其巴黎海报页仍列出展位 P145，口头报告页仍列出独立场次，两个标签均保留。 [结构化日程](https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json) · [海报详情](https://neurips.cc/virtual/2026/loc/paris/poster/153300) · [口头报告详情](https://neurips.cc/virtual/2026/loc/paris/oral/153301)
@@ -201,6 +203,8 @@ NeurIPS 2025 已关联三赛道正式论文集的全部 5,823 篇，包括主赛
 12 月 3 日 19:16 UTC 核对 NeurIPS 2026 官方日程。结构化日程列出主赛道 7,894 篇、评估与数据集赛道 970 篇、立场论文赛道 137 篇。另有两篇主赛道论文可从官方单篇页核实时段和展板。加上 Creative AI 的两项展示，Poster 筛选仍覆盖 9,001 篇。新增一份官方幻灯片与一张官方海报。两条非主赛道的 OpenReview 公开正文样本请求均返回 HTTP 403。[结构化日程](https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json) · [主赛道场次](https://neurips.cc/virtual/2026/poster/154051) · [官方幻灯片](https://neurips.cc/media/neurips-2026/Slides/155304.pdf) · [官方海报](https://neurips.cc/media/PosterPDFs/NeurIPS%202026/153086.png)
 
 12 月 3 日 20:16 UTC 复核时，结构化日程列出主赛道 7,894 篇、评估与数据集赛道 969 篇、立场论文赛道 137 篇。两篇主赛道论文和一篇评估与数据集论文的场次与展板由官方单篇页核实，Poster 筛选仍覆盖 9,001 篇。论文详情新增两张官方海报、两份幻灯片和两个官方日程列出的资源入口。 [结构化日程](https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json) · [主赛道海报一](https://neurips.cc/virtual/2026/poster/149713) · [主赛道海报二](https://neurips.cc/virtual/2026/poster/151677) · [评估与数据集海报](https://neurips.cc/virtual/2026/poster/139141)
+
+12 月 3 日 22:23 UTC 复核组委会新版日程。结构化日程列出主赛道 7,895 篇、评估与数据集赛道 970 篇、立场论文赛道 137 篇。8,998 篇研究论文有场次及展位，另有 1 篇从官方单篇页核实，加上 2 项 Creative AI 展示，Poster 筛选共 9,001 篇。新增 5 张官方海报、1 份幻灯片和 2 个日程资源入口。此前 21:51 UTC 取得的版本保存在原始来源档案。 [结构化日程](https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json) · [单篇海报页](https://neurips.cc/virtual/2026/poster/148696)
 
 NeurIPS 与 ICML 的 2025／2026 届共 **26,376 个 Oral、Spotlight 或 Poster 标签**可打开对应官方记录。同篇有口头和海报时，两个标签分别链接各自场次。NeurIPS 2025 在圣迭戈和墨西哥城均有口头场次的论文，标签优先打开主会场。6 篇立场论文的 Oral 标签连接大会列明其论文的两场专题讨论。ICML 的 Spotlight 指向官网标注该级别的海报页。可运行 `python scripts/sync_ml_presentation_links.py` 复核本地日程。 [NeurIPS 2025 日程](https://neurips.cc/virtual/2025/calendar) · [立场讨论一](https://neurips.cc/virtual/2025/panel/128225) · [立场讨论二](https://neurips.cc/virtual/2025/panel/128226) · [ICML 2025 日程](https://icml.cc/static/virtual/data/icml-2025-orals-posters.json) · [ICML 2026 日程](https://icml.cc/static/virtual/data/icml-2026-orals-posters.json)
 
@@ -364,6 +368,8 @@ python scripts/backup_papers.py restore .runtime/review-backups/paper-snapshots.
 12 月 3 日合入 CVPR、ICCV、ICASSP、ICIP 和 IEEE 期刊的作者关键词后，从新备份独立恢复并校验了 218 个文件。恢复后的目录有 156,249 条论文记录，其中 98,314 条有来源可核对的关键词。
 
 同日 CVPR 两届的下一批补录将关键词覆盖增至 98,603 篇。新版备份再次在独立目录恢复了全部 218 个文件。
+
+ICCV 2025 随后补入 133 篇作者关键词。独立恢复后的 218 个论文快照及来源文件覆盖 156,249 条记录，其中 98,736 条有来源可核对的关键词。
 
 ## 抓取、更新与运行
 
@@ -819,6 +825,8 @@ ICASSP 和 ICIP 的受邀期刊展示可用 `python -m scripts.collect_ieee_keyw
 另外补入 CVPR 2025 主会 54 篇及 ICCV 2025 主会 61 篇的作者关键词。ICIP 2025、ICIP 2026 与 ICASSP 2026 各有 20 条期刊展示补入 IEEE 作者关键词，ICASSP 2026 的另外 4 条来自 Springer 和 Elsevier 的正式论文页。期刊展示的 DOI 批次保留固定次序，继续补录时可复用已核实的 Crossref 响应。 [Springer 词条示例](https://link.springer.com/article/10.1186/s13636-025-00414-5#keywords) · [Elsevier 词条示例](https://www.sciencedirect.com/science/article/pii/S0165168425005365)
 
 12 月 3 日再从 IEEE Xplore 核实 CVPR 2025 主会 141 篇和 CVPR 2026 Findings 148 篇论文的作者关键词，两届分别累计 503 篇和 484 篇。每条关键词均核对出版 DOI、IEEE 文章编号和题名。 [CVPR 2026 Findings 示例](https://ieeexplore.ieee.org/abstract/document/11698261/keywords)
+
+同批核实 ICCV 2025 主会 133 篇作者关键词，该届累计 446 篇。 [ICCV 2025 关键词示例](https://ieeexplore.ieee.org/abstract/document/11444949/keywords)
 
 按 CVF 论文入口、IEEE DOI 和作者名单复核后，为 CVPR 2025 主会和 CVPR 2026 Findings 各补入 21 条可搜索的出版题名。OmniPSD 按 IEEE 和作者稿修正显示题名，保留 CVF 的 OminPSD 写法作为别名，并提供固定版作者稿入口。更新题名后可用 `--limit 0` 从已保存的 IEEE 页面重新核对关键词。 [IEEE 出版登记](https://doi.org/10.1109/cvprf71909.2026.00405) · [OmniPSD 作者稿](https://arxiv.org/abs/2512.09247v1)
 
