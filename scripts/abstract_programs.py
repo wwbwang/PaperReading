@@ -64,7 +64,8 @@ def collect_icip_2026_abstracts(rows, markup, put, title_key):
     by_workshop_identity = defaultdict(list)
     for row in rows:
         if row.get('status') == 'Satellite Workshop (program only)' and (roster := public_roster(row.get('authors'))):
-            by_workshop_identity[title_key(row['title']), roster].append(row)
+            for key in {title_key(title) for title in (row['title'], *row.get('title_aliases', ()))} - {''}:
+                by_workshop_identity[key, roster].append(row)
     for item in icip_2026_program_entries(markup):
         if not item['abstract']:
             continue
