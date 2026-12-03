@@ -1,4 +1,4 @@
-"""Import publicly released submissions and their public official reviews from a pinned track archive."""
+"""Import public submissions, official reviews, or author keywords from a pinned track archive."""
 import argparse
 from collections import Counter
 import json
@@ -7,12 +7,13 @@ import sys
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
+from scripts.abstract_backfill import read_entries, title_key
 from scripts.archive_ratings import note_scores
 from scripts.import_public_review_archive import check_archive
-from scripts.openreview_tracks import NEURIPS_TRACKS, REVIEW_VENUES
+from scripts.openreview_tracks import NEURIPS_TRACKS, REVIEW_VENUES, paper_review_track
 from scripts.paper_links import valid_forum, verified_links
 from scripts.review_text import public_notes, review_result, store_review_batch, unwrap
-from scripts.sync_library import base, write_json, write_papers
+from scripts.sync_library import Cache, base, write_json, write_papers
 from scripts.track_sources import ARCHIVES
 
 
@@ -107,9 +108,74 @@ def import_track(archive, path, root=ROOT):
     return report
 
 
+def import_keywords(archive, path, root=ROOT):
+    check_archive(path, archive.sha256)
+    library = root / "library"
+    edition = library / archive.venue / str(archive.year)
+    local = {row["id"]: row for row in read_entries(edition / "papers.jsonl")}
+    if not local:
+        raise ValueError(f"No local paper snapshot for {archive.venue} {archive.year}")
+    aliases = {link["forum_id"]: key for key, link in verified_links(archive.venue, archive.year, library / "paper-links").items()
+               if link.get("forum_id")}
+    target = library / "keywords" / f"{archive.venue}-{archive.year}.jsonl"
+    previous = {record["id"]: record for record in read_entries(target)}
+    site = f"https://{archive.venue}.cc"
+    year = archive.year
+    group_url = f"https://openreview.net/group?id={REVIEW_VENUES[archive.venue]}/{year}/{archive.track}"
+    program_source = f"{site}/static/virtual/data/{archive.venue}-{year}-orals-posters.json"
+    cache = Cache(edition / "raw")
+    events = {}
+    if cache.has(program_source):
+        for event in cache.json(program_source)["results"]:
+            if event.get("visible") is True and event.get("virtualsite_url"):
+                events[site + event["virtualsite_url"]] = event
+
+    new, renamed, unverified = {}, 0, []
+    with path.open() as stream:
+        for entry in map(json.loads, stream):
+            paper = released_submission(entry["note"], archive)
+            if not paper or not paper["keywords"]:
+                continue
+            forum = paper["id"]
+            key = aliases.get(forum, forum)
+            current = local.get(key)
+            if not current or current.get("keywords") or key in previous:
+                continue
+            rejected = current.get("status") in {"Reject", "Rejected"}
+            if rejected != (paper["status"] == "Reject") or paper_review_track(archive.venue, year, current) != archive.track:
+                unverified.append(forum)
+                continue
+            terms = [term.strip() for term in paper["keywords"].split(";") if term.strip()]
+            if not terms:
+                continue
+            record = dict(id=key, title=current["title"], keywords=terms,
+                          source_url=paper["paper_url"], archive_url=archive.url)
+            archive_title = title_key(paper["title"])
+            published_titles = {title_key(title) for title in (current["title"], *current.get("title_aliases", ()))}
+            if archive_title not in published_titles:
+                program_url = current.get("program_url")
+                event = events.get(program_url, {})
+                if (event.get("paper_url") != paper["paper_url"] or event.get("sourceurl") != group_url
+                        or title_key(event.get("name", "")) not in published_titles | {archive_title}):
+                    unverified.append(forum)
+                    continue
+                record.update(archive_title=paper["title"], program_url=program_url)
+                renamed += 1
+            if key in new:
+                raise ValueError(f"Duplicate keyword record for {key}")
+            new[key] = record
+    if new:
+        target.parent.mkdir(parents=True, exist_ok=True)
+        write_papers(target, (previous | new).values())
+    return {"archive": archive.filename, "imported": len(new), "verified_title_changes": renamed,
+            "unverified_forums": sorted(unverified)}
+
+
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("track", choices=ARCHIVES)
     parser.add_argument("archive", type=Path)
+    parser.add_argument("--keywords-only", action="store_true", help="Fill missing author keywords in existing papers")
     args = parser.parse_args()
-    print(json.dumps(import_track(ARCHIVES[args.track], args.archive), ensure_ascii=False, indent=2))
+    importer = import_keywords if args.keywords_only else import_track
+    print(json.dumps(importer(ARCHIVES[args.track], args.archive), ensure_ascii=False, indent=2))
