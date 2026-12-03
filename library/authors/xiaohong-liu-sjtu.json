@@ -1,5 +1,5 @@
 {
-  "retrieved_at": "2026-12-03T13:08:31.777667+00:00",
+  "retrieved_at": "2026-12-03T14:04:13.765119+00:00",
   "sources": [
     {
       "url": "https://www.cs.sjtu.edu.cn/en/jiaoshiml/liuxiaohong.html",
@@ -560,6 +560,32 @@
       ],
       "identity_evidence": "正式论文首页的 Xiaohong Liu 署上海交通大学，作者项目页可复核。",
       "publisher_source_sha256": "6b992610fd8d6ba8e9a6e35872cd1be7ec1777881ea2768ffad7630fa9b0bef8"
+    },
+    {
+      "title": "AnimateQR: Bridging Aesthetics and Functionality in Dynamic QR Code Generation",
+      "url": "https://papers.neurips.cc/paper_files/paper/2025/file/0524ee0a5f7b9f68eebe0b1740479491-Paper-Conference.pdf#page=1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=hhg1TPk3RG",
+        "https://papers.neurips.cc/paper_files/paper/2025/file/0524ee0a5f7b9f68eebe0b1740479491-Paper-Conference.pdf#page=1",
+        "https://jhc.sjtu.edu.cn/~xiaohongliu/publications/"
+      ],
+      "identity_evidence": "NeurIPS 正式论文首页列刘笑宏为通讯作者，单位为上海交通大学，与其学校论文目录的完整题名及署名一致。",
+      "venue": "NeurIPS 2025"
+    },
+    {
+      "title": "Q-Bench-Video: Benchmarking the Video Quality Understanding of LMMs",
+      "url": "https://openaccess.thecvf.com/content/CVPR2025/html/Zhang_Q-Bench-Video_Benchmark_the_Video_Quality_Understanding_of_LMMs_CVPR_2025_paper.html",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=VaUy5GZO3f",
+        "https://openaccess.thecvf.com/content/CVPR2025/html/Zhang_Q-Bench-Video_Benchmark_the_Video_Quality_Understanding_of_LMMs_CVPR_2025_paper.html",
+        "https://arxiv.org/abs/2409.20063v1",
+        "https://github.com/Q-Future/Q-Bench-Video",
+        "https://jhc.sjtu.edu.cn/~xiaohongliu/publications/"
+      ],
+      "identity_evidence": "ICLR 公开署名与固定版作者稿的全部作者一致。作者项目连接该稿和 CVPR 改题版，CVF 论文及学校档案核实刘笑宏身份。ICLR 记录沿用撤回状态。",
+      "venue": "ICLR 2025"
     }
   ],
   "excluded_records": [

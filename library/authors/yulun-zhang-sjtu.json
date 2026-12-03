@@ -1,5 +1,5 @@
 {
-  "retrieved_at": "2026-12-03T13:08:31.775613+00:00",
+  "retrieved_at": "2026-12-03T14:04:13.757626+00:00",
   "sources": [
     {
       "url": "https://cs.sjtu.edu.cn/en/jiaoshiml/zhangyulun.html",
@@ -979,6 +979,31 @@
         "https://cs.sjtu.edu.cn/en/jiaoshiml/zhangyulun.html"
       ],
       "identity_evidence": "NeurIPS 正式论文首页将张宇伦的单位标为上海交通大学。作者项目页按相同题名、完整署名和单位复核，并链接其个人主页。"
+    },
+    {
+      "title": "CondiQuant: Condition Number Based Low-Bit Quantization for Image Super-Resolution",
+      "url": "https://cs.sjtu.edu.cn/en/jiaoshiml/zhangyulun.html",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=UVpLVGFYS2",
+        "https://arxiv.org/html/2502.15478v1",
+        "https://cs.sjtu.edu.cn/en/jiaoshiml/zhangyulun.html"
+      ],
+      "identity_evidence": "上海交通大学档案列出同题作者稿。作者稿比公开投稿多列一位作者 Wenbo Li，其余署名顺序一致，张宇伦的共同通讯作者身份可由单位档案核对。",
+      "venue": "ICLR 2026"
+    },
+    {
+      "title": "Distillation-Free One-Step Diffusion for Real-World Image Super-Resolution",
+      "url": "https://cs.sjtu.edu.cn/jiaoshiml/zhangyulun.html",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=2ogxyVlHmi",
+        "https://arxiv.org/abs/2410.04224v1",
+        "https://cs.sjtu.edu.cn/jiaoshiml/zhangyulun.html",
+        "https://github.com/JianzeLi-114/D3SR"
+      ],
+      "identity_evidence": "上海交通大学档案列出的完整题名和署名与会议公开投稿一致。第一作者项目同时列出该题名和之后改题的 NeurIPS 版本，ICLR 记录沿用撤回状态。",
+      "venue": "ICLR 2025"
     }
   ],
   "excluded_records": [

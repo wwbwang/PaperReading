@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T13:08:42.154389+00:00",
+  "updated_at": "2026-12-03T14:04:25.025488+00:00",
   "years": [
     2025,
     2026,
@@ -12405,9 +12405,9 @@
         "https://sites.google.com/site/indexlzhu/publication-list": "numbered",
         "https://owen718.github.io/pubs/": "tian-ye"
       },
-      "evidence_retrieved_at": "2026-12-03T13:08:31.767588+00:00",
+      "evidence_retrieved_at": "2026-12-03T14:04:13.770241+00:00",
       "verifiedCount": 50,
-      "candidateCount": 19,
+      "candidateCount": 18,
       "papers": [
         {
           "key": "pr/2027/d28db330089c27d3e10c201e",
@@ -12698,30 +12698,6 @@
           "paper_url": "https://openaccess.thecvf.com/content/CVPR2026/html/Ye_UltraFlux_Data-Model_Co-Design_for_High-quality_Native_4K_Text-to-Image_Generation_across_CVPR_2026_paper.html",
           "arxiv_url": "https://arxiv.org/abs/2511.18050v1",
           "pdf_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Ye_UltraFlux_Data-Model_Co-Design_for_High-quality_Native_4K_Text-to-Image_Generation_across_CVPR_2026_paper.pdf",
-          "rating_mean": null,
-          "rating_count": 0,
-          "first_seen": "2026-11-24T11:41:30.588312+00:00"
-        },
-        {
-          "key": "eccv/2026/094eaf92ffb5cfd313841611",
-          "id": "094eaf92ffb5cfd313841611",
-          "title": "Dual Masked Generative Adversarial Transformer for Unsupervised Domain Adaptation",
-          "venue": "eccv",
-          "venueLabel": "ECCV",
-          "year": 2026,
-          "status": "Accepted",
-          "authors": [
-            "Lei Zhu",
-            "Xinxing Xu",
-            "Jun Zhou",
-            "Qiegen Liu",
-            "Rick Siow Mong Goh",
-            "Yong Liu"
-          ],
-          "identity": "candidate",
-          "evidence_url": "",
-          "paper_url": "https://link.springer.com/chapter/10.1007/978-3-032-37393-9_15",
-          "pdf_url": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/633.pdf",
           "rating_mean": null,
           "rating_count": 0,
           "first_seen": "2026-11-24T11:41:30.588312+00:00"
@@ -22634,9 +22610,9 @@
       "publications_url": "https://yulunzhang.com/publications/",
       "identity_verified_at": "2026-11-29",
       "publication_sources": {},
-      "evidence_retrieved_at": "2026-12-03T13:08:31.775613+00:00",
-      "verifiedCount": 108,
-      "candidateCount": 9,
+      "evidence_retrieved_at": "2026-12-03T14:04:13.757626+00:00",
+      "verifiedCount": 110,
+      "candidateCount": 7,
       "papers": [
         {
           "key": "aaai/2026/271dd40764977dcb141a85d9",
@@ -22950,8 +22926,8 @@
             "Linghe Kong",
             "Yulun Zhang"
           ],
-          "identity": "candidate",
-          "evidence_url": "",
+          "identity": "verified",
+          "evidence_url": "https://cs.sjtu.edu.cn/en/jiaoshiml/zhangyulun.html",
           "paper_url": "https://openreview.net/forum?id=UVpLVGFYS2",
           "pdf_url": "https://openreview.net/pdf?id=UVpLVGFYS2",
           "rating_mean": 4.5,
@@ -25113,8 +25089,8 @@
             "Yong Guo",
             "Xiaokang Yang"
           ],
-          "identity": "candidate",
-          "evidence_url": "",
+          "identity": "verified",
+          "evidence_url": "https://cs.sjtu.edu.cn/jiaoshiml/zhangyulun.html",
           "paper_url": "https://openreview.net/forum?id=2ogxyVlHmi",
           "pdf_url": "https://openreview.net/pdf?id=2ogxyVlHmi",
           "rating_mean": 4.75,
@@ -27468,9 +27444,9 @@
       "publications_url": "https://jhc.sjtu.edu.cn/~xiaohongliu/publications/",
       "identity_verified_at": "2026-11-29",
       "publication_sources": {},
-      "evidence_retrieved_at": "2026-12-03T13:08:31.777667+00:00",
-      "verifiedCount": 74,
-      "candidateCount": 20,
+      "evidence_retrieved_at": "2026-12-03T14:04:13.765119+00:00",
+      "verifiedCount": 76,
+      "candidateCount": 18,
       "papers": [
         {
           "key": "aaai/2026/271dd40764977dcb141a85d9",
@@ -29703,8 +29679,8 @@
             "Weisi Lin",
             "Guangtao Zhai"
           ],
-          "identity": "candidate",
-          "evidence_url": "",
+          "identity": "verified",
+          "evidence_url": "https://openaccess.thecvf.com/content/CVPR2025/html/Zhang_Q-Bench-Video_Benchmark_the_Video_Quality_Understanding_of_LMMs_CVPR_2025_paper.html",
           "paper_url": "https://openreview.net/forum?id=VaUy5GZO3f",
           "pdf_url": "https://openreview.net/pdf?id=VaUy5GZO3f",
           "rating_mean": 4.8,
@@ -29780,8 +29756,8 @@
             "Guangtao Zhai",
             "Xiaohong Liu"
           ],
-          "identity": "candidate",
-          "evidence_url": "",
+          "identity": "verified",
+          "evidence_url": "https://papers.neurips.cc/paper_files/paper/2025/file/0524ee0a5f7b9f68eebe0b1740479491-Paper-Conference.pdf#page=1",
           "paper_url": "https://openreview.net/forum?id=hhg1TPk3RG",
           "pdf_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/0524ee0a5f7b9f68eebe0b1740479491-Paper-Conference.pdf",
           "rating_mean": 4.0,

@@ -806,6 +806,8 @@ NeurIPS 2026 的 RipBench 已按正式日程、固定版作者稿与维尔茨堡
 
 NeurIPS 2025 正式论文首页确认张宇伦、刘笑宏和左旺孟的 8 条关联。按正式署名、单位及机构或作者档案排除 12 条同名候选。作者跟踪共 1,056 条已核实、241 条待核实。 [PMQ-VE 正式署名](https://proceedings.neurips.cc/paper_files/paper/2025/file/bcfdaf04b54a69f47623c973c864ee8d-Paper-Conference.pdf#page=1) · [刘笑宏机构档案](https://jhc.sjtu.edu.cn/~xiaohongliu/) · [哥伦比亚大学实验室](https://www.vagelos.columbia.edu/departments-centers/ophthalmology/research/research-labs/thakoor-lab) · [复旦大学同名作者论文目录](https://kay21s.github.io/)
 
+同日核实张宇伦和刘笑宏的另外 4 条关联，并从港科广朱磊的候选中移除 1 篇由南昌大学朱雷署名的 ECCV 论文。3 条 ICLR 记录继续显示原有拒稿、撤回状态。作者跟踪共 1,060 条已核实、236 条待核实。 [张宇伦机构论文目录](https://cs.sjtu.edu.cn/jiaoshiml/zhangyulun.html) · [AnimateQR 正式署名](https://papers.neurips.cc/paper_files/paper/2025/file/0524ee0a5f7b9f68eebe0b1740479491-Paper-Conference.pdf#page=1) · [ECCV 正式出版记录](https://link.springer.com/chapter/10.1007/978-3-032-37393-9_15)
+
 ```bash
 # 论文库重建会同步更新作者索引；仅刷新首页及本地作者关联：
 python scripts/build_library.py --portal-only

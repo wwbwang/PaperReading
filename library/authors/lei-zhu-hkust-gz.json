@@ -1,5 +1,5 @@
 {
-  "retrieved_at": "2026-12-03T13:08:31.767588+00:00",
+  "retrieved_at": "2026-12-03T14:04:13.770241+00:00",
   "sources": [
     {
       "url": "https://sites.google.com/site/indexlzhu/publication-list",
@@ -1709,6 +1709,18 @@
       "identity_evidence": "正式论文首页的 Lei Zhu 署同济大学，与同名作者的同济大学履历一致。",
       "publisher_source_sha256": "fad85cfab0d717d9402c2662a5cdcd29c12e1158fd019095112f7471fbd9ad93",
       "key": "neurips/2025/3fDypdR4VN"
+    },
+    {
+      "title": "Dual Masked Generative Adversarial Transformer for Unsupervised Domain Adaptation",
+      "url": "https://link.springer.com/chapter/10.1007/978-3-032-37393-9_15",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://link.springer.com/chapter/10.1007/978-3-032-37393-9_15",
+        "https://teacher.ncu.edu.cn/publish/093695/",
+        "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page/ZHU-Lei/leizhu"
+      ],
+      "identity_evidence": "Springer 的正式记录列南昌大学朱雷为第一及通讯作者。南昌大学个人档案列出相同题名与署名。",
+      "key": "eccv/2026/094eaf92ffb5cfd313841611"
     }
   ]
 }
