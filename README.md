@@ -227,10 +227,14 @@ python scripts/review_text.py --year 2027 --paper-id U1ObEVC4A7 --input /path/to
 python scripts/sync_review_text.py --year 2027 2026 --page-size 250
 python scripts/sync_review_text.py --year 2027 2026 --status
 python scripts/sync_review_text.py --venue neurips --year 2026 --page-size 100 --delay 2
+python scripts/sync_review_text.py --venue neurips --year 2026 --track Evaluations_and_Datasets_Track --max-pages 1
+python scripts/sync_review_text.py --venue neurips --year 2026 --track Position_Paper_Track --max-pages 1
 python scripts/sync_review_text.py --venue icml --year 2026 --track Position_Paper_Track
 ```
 
 批量同步按会议和 track 使用官方投稿分页，只处理公开论文的公开审稿。ICLR 的既有进度保存在 `.runtime/review-sync/<year>.json`，其他进度按会议、年份和 track 单独保存。`--max-pages N` 可分批暂停，重复执行会从上次完成的分页继续。`--refresh` 开始新一轮同步。官方限流、验证和登录失效都会记录为采集失败，供恢复后续传。
+
+指定赛道时只缓存该赛道官方审稿邀请对应的公开评审。固定归档导入还会核对论坛对应的本地赛道，并使用该归档登记的评分量表。分页完成只表示对照过公开投稿名单，正文是否已取得由覆盖统计单列。12 月 3 日复查 NeurIPS 2026 评估与数据集、立场论文各一个论坛，OpenReview 公开 notes 请求均返回 403，potentialpaper 均未返回投稿记录。使用当前浏览器试跑两赛道均停在首批，立场论文赛道仍要求浏览器验证。[评估与数据集公开审稿政策](https://neurips.cc/Conferences/2026/EvaluationsDatasetsReviewerGuidelines)
 
 NeurIPS 2026 主会已补入 7,896 篇论文的 24,706 条评分。`--scores-only` 从会议级接口批量补入评分，按 OpenReview 论文和审稿 ID 核对。已导入的评分与归档逐项一致时，补齐该条的原始审稿链接及 CC BY 4.0 授权。正文逐篇加载。网站上展开的审稿保存在本地，可供后续批量同步复用。安装 `requests` 时批量正文采集复用 HTTPS 连接。逐篇查询和批量脚本共用请求间隔，并遵循归档返回的限流时间。单篇网络重试用尽后继续处理后续论文，连续三篇遇到网络故障时暂停。正文批量同步每 25 篇保存一次。评分分布使用重新构建后的本地评分快照。[NeurIPS 2026 公开评审归档](https://potentialpaper.com/v/neurips/2026)
 

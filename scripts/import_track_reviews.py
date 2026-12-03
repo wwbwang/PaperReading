@@ -72,15 +72,15 @@ def import_track(archive, path, root=ROOT):
                 continue
             if paper["status"] == "Accepted" and not current:
                 raise ValueError(f"Index the published program before importing reviews for {forum}")
+            if current and paper_review_track(archive.venue, archive.year, current) != archive.track:
+                raise ValueError(f"Conflicting submission track for {forum}")
             if current and paper["status"] == "Accepted" and current.get("status") in {"Reject", "Rejected"}:
                 raise ValueError(f"Conflicting submission decision for {forum}")
             if paper["status"] == "Reject":
                 if current and current["status"] not in {"Reject", "Rejected"}:
                     raise ValueError(f"Conflicting submission decision for {forum}")
                 public.append(paper)
-            group = f"{REVIEW_VENUES[archive.venue]}/{archive.year}/{archive.track}/"
-            notes = [n for n in public_notes(entry.get("replies", []), archive.year, forum, archive.venue)
-                     if any(i.startswith(group) and i.endswith(("/Official_Review", "/Review")) for i in n["invitations"])]
+            notes = public_notes(entry.get("replies", []), archive.year, forum, archive.venue, track=archive.track)
             result = review_result(archive.year, forum, [{"notes": notes}], venue=archive.venue, transport="public_archive",
                                    retrieved_at=archive.date, archive_url=archive.url)
             count = sum(bool(n["sections"]) for n in result["reviews"])
@@ -97,7 +97,7 @@ def import_track(archive, path, root=ROOT):
         raise ValueError("No confirmed public review text in this release")
     for offset in range(0, len(batch), 100):
         store_review_batch(archive.year, batch[offset:offset + 100], root, venue=archive.venue, transport="public_archive",
-                           retrieved_at=archive.date, archive_url=archive.url)
+                           retrieved_at=archive.date, archive_url=archive.url, track=archive.track)
     for folder, rows in [(library / "openreview-submissions", public), (library / "ratings/tracks", scores)]:
         folder.mkdir(parents=True, exist_ok=True)
         write_papers(folder / f"{archive.filename}.jsonl", rows)

@@ -29,11 +29,12 @@ def score(value, maximum):
 
 
 def note_scores(year, forum, result, raw, venue="icml", *, track_archive=None):
-    source, _, highest = RELEASES[venue, year]
     if track_archive is not None:
         if (track_archive.venue, track_archive.year) != (venue, year):
             return []
         source, highest = track_archive.url, track_archive.maximum
+    else:
+        source, _, highest = RELEASES[venue, year]
     if (result.get("status") != "available" or result.get("paper_id") != forum or result.get("year") != year
             or result.get("archive_url") != source or result.get("transport") != "public_archive"):
         return []
@@ -45,7 +46,7 @@ def note_scores(year, forum, result, raw, venue="icml", *, track_archive=None):
     else:
         notes = [note for page in raw["pages"] for note in page["notes"]]
         records = []
-        for note in public_notes(notes, year, forum, venue):
+        for note in public_notes(notes, year, forum, venue, track=track_archive.track if track_archive else None):
             fields = {key: unwrap(value) for key, value in note["content"].items()}
             fields["rating"] = fields.get("overall_recommendation", fields.get("rating"))
             records.append((note["id"], reviewer_alias(note.get("signatures", [])), fields))

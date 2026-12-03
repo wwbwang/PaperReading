@@ -81,12 +81,15 @@ class SyncReviewTests(unittest.TestCase):
         links.mkdir()
         (links / "icml-2026.json").write_text('{"16":{"forum_id":"a"}}')
         data = page(["a"], count=1)
-        data["papers"][0]["notes"][0]["invitations"] = ["ICML.cc/2026/Position_Paper_Track/Submission1/-/Review"]
+        notes = data["papers"][0]["notes"]
+        notes[0]["invitations"] = ["ICML.cc/2026/Position_Paper_Track/Submission1/-/Review"]
+        notes.append(dict(notes[0], id="other-track", invitations=["ICML.cc/2026/Conference/Submission1/-/Review"]))
         self.mock_fetch.return_value = data
         state = sync.sync_year(2026, self.root, venue="icml", track="Position_Paper_Track")
         self.assertEqual(state["papers_with_text"], 1)
         self.assertEqual((state["status"], state["total_papers"], state["outside_snapshot"]), ("complete", 1, 0))
-        self.assertEqual(cached_review(2026, "a", self.root, venue="icml")[0]["status"], "available")
+        cached, _ = cached_review(2026, "a", self.root, venue="icml")
+        self.assertEqual([note["id"] for note in cached["reviews"]], ["review-a"])
         self.assertTrue((self.root / ".runtime/review-sync/icml-2026-Position_Paper_Track.json").is_file())
         self.assertFalse((self.root / ".runtime/review-sync/2026.json").exists())
 

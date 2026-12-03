@@ -24,10 +24,10 @@ async def fetch_submission_page(target, year, offset, limit, venue="iclr", track
     return await fetch_public_page(target, year, {
         "invitation": f"{REVIEW_VENUES[venue]}/{year}/{track}/-/Submission", "details": "directReplies",
         "offset": offset, "limit": limit, "sort": "number:asc",
-    }, venue=venue)
+    }, venue=venue, track=track)
 
 
-async def fetch_public_page(target, year, query, paper_id=None, venue="iclr"):
+async def fetch_public_page(target, year, query, paper_id=None, venue="iclr", *, track=None):
     # Filter before data leaves Chrome, including field-level reader restrictions.
     expression = """(async () => {
       if (location.pathname === '/login') return {status: 'login_required'};
@@ -80,7 +80,10 @@ async def fetch_public_page(target, year, query, paper_id=None, venue="iclr"):
         });
         return {status:'ok', papers, count:data.count, received:data.notes.length};
       } catch { return {status: 'unavailable'}; }
-    })()""".replace("ARGS", json.dumps([f"{REVIEW_VENUES[venue]}/{year}", query, paper_id, review_tracks(venue, year)]))
+    })()""".replace("ARGS", json.dumps([
+        f"{REVIEW_VENUES[venue]}/{year}", query, paper_id,
+        (track,) if track else review_tracks(venue, year),
+    ]))
     result = await browser_session.command("Runtime.evaluate", {
         "expression": expression, "returnByValue": True, "awaitPromise": True,
     }, target)

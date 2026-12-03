@@ -71,7 +71,7 @@ def sync_year(year, root=ROOT, *, venue="iclr", track="Conference", page_size=10
         covered |= ids & targets
         if migrate or state.get("storage") != "sqlite-v1":
             results = store_review_batch(year, [paper for paper in page["papers"] if paper["id"] in targets],
-                                         root, retrieved_at=page["retrieved_at"], venue=venue)
+                                         root, retrieved_at=page["retrieved_at"], venue=venue, track=track)
             if migrate:
                 state["papers_with_text"] += sum(result["status"] == "available" for result in results)
                 state["reviews"] += sum(bool(note["sections"]) for result in results for note in result["reviews"])
@@ -107,7 +107,7 @@ def sync_year(year, root=ROOT, *, venue="iclr", track="Conference", page_size=10
             if len(set(ids)) != len(ids) or seen.intersection(ids):
                 raise ValueError("Official pagination contains duplicate submissions; restart with --refresh")
             results = store_review_batch(year, [paper for paper in page["papers"] if paper["id"] in targets],
-                                         root, retrieved_at=page["retrieved_at"], venue=venue)
+                                         root, retrieved_at=page["retrieved_at"], venue=venue, track=track)
             with_text = sum(result["status"] == "available" for result in results)
             reviews = sum(bool(review["sections"]) for result in results for review in result["reviews"])
             seen.update(ids)

@@ -42,7 +42,7 @@ class TrackReviewTests(unittest.TestCase):
             library = root / "library"
             folder = library / "neurips/2025"
             folder.mkdir(parents=True)
-            (folder / "papers.jsonl").write_text('{"id":"40123","status":"Oral"}\n')
+            (folder / "papers.jsonl").write_text('{"id":"40123","status":"Oral","program_type":"Position Paper Track"}\n')
             (library / "paper-links").mkdir()
             (library / "paper-links/neurips-2025.json").write_text(json.dumps({"40123": {"forum_id": forum}}))
             source = root / "release.jsonl"
@@ -58,6 +58,31 @@ class TrackReviewTests(unittest.TestCase):
             self.assertEqual([(r["id"], [s["text"] for s in r["sections"]]) for r in result["reviews"]],
                              [("review1234", ["Public review."])])
             self.assertEqual(report["scored_notes"], 1)
+
+    def test_track_archive_without_a_conference_release_and_with_conflicting_local_track(self):
+        archive = replace(ARCHIVES["neuripspos2025"], year=2026, filename="test-track-release")
+        group = "NeurIPS.cc/2026/Position_Paper_Track"
+        paper = self.submission(group)
+        forum = paper["id"]
+        note = {"id": "review1234", "forum": forum, "invitations": [group + "/Submission7/-/Official_Review"],
+                "readers": ["everyone"], "content": {"rating": {"value": 4}, "summary": {"value": "Public review."}}}
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            library = root / "library"
+            folder = library / "neurips/2026"
+            folder.mkdir(parents=True)
+            local = folder / "papers.jsonl"
+            source = root / "release.jsonl"
+            source.write_text(json.dumps({"note": paper, "replies": [note]}) + "\n")
+            archive = replace(archive, sha256=hashlib.sha256(source.read_bytes()).hexdigest())
+            indexed = {"id": forum, "status": "Poster", "program_type": "Evaluations and Datasets Track"}
+            local.write_text(json.dumps(indexed) + "\n")
+            with self.assertRaisesRegex(ValueError, "Conflicting submission track"):
+                import_track(archive, source, root)
+            self.assertIsNone(cached_review(2026, forum, root, "neurips")[0])
+            indexed["program_type"] = "Position Paper Track"
+            local.write_text(json.dumps(indexed) + "\n")
+            self.assertEqual(import_track(archive, source, root)["scored_notes"], 1)
 
     def test_keyword_import_preserves_local_records_and_checks_changed_titles(self):
         archive = ARCHIVES["icmlpos2025"]

@@ -132,7 +132,8 @@ class BrowserReviewTests(unittest.IsolatedAsyncioTestCase):
                       "content": {"authors": {"value": "DO NOT EXPORT"}, "title": {"value": "Public title"},
                                   "abstract": {"value": "PRIVATE ABSTRACT", "readers": ["authors"]}},
                       "details": {"directReplies": [review, {**review, "id": "PRIVATE REVIEW", "readers": ["chairs"]},
-                          {**review, "id": "OTHER VENUE", "invitations": ["ICML.cc/2026/Conference/Submission1/-/Review"]}]}}
+                          {**review, "id": "OTHER VENUE", "invitations": ["ICML.cc/2026/Conference/Submission1/-/Review"]},
+                          {**review, "id": "OTHER TRACK", "invitations": ["NeurIPS.cc/2026/Position_Paper_Track/Submission1/-/Review"]}]}}
         script = "globalThis.location={pathname:'/forum'};globalThis.fetch=async(url,opts)=>{const q=new URL(url).searchParams;if(q.get('details')!=='directReplies'||q.get('offset')!=='100'||opts.credentials!=='include')throw Error('Invalid request');return {ok:true,status:200,headers:new Headers({'content-type':'application/json'}),json:async()=>(DATA)}};EXPR.then(r=>console.log(JSON.stringify(r)));"
         payload = {"count": 1000, "notes": [submission, {**submission, "id": "PRIVATE PAPER", "readers": ["chairs"]}]}
         expression = script.replace("DATA", json.dumps(payload)).replace("EXPR", captured["expression"])
@@ -141,7 +142,7 @@ class BrowserReviewTests(unittest.IsolatedAsyncioTestCase):
         self.assertEqual([paper["id"] for paper in result["papers"]], ["paper"])
         self.assertEqual(result["papers"][0]["title"], "Public title")
         self.assertEqual([note["id"] for note in result["papers"][0]["notes"]], ["review"])
-        for secret in ("PRIVATE FIELD", "PRIVATE REVIEW", "PRIVATE PAPER", "PRIVATE ABSTRACT", "OTHER VENUE", "DO NOT EXPORT"):
+        for secret in ("PRIVATE FIELD", "PRIVATE REVIEW", "PRIVATE PAPER", "PRIVATE ABSTRACT", "OTHER VENUE", "OTHER TRACK", "DO NOT EXPORT"):
             self.assertNotIn(secret, json.dumps(result))
         del submission["details"]
         expression = script.replace("DATA", json.dumps({"count": 1, "notes": [submission]})).replace("EXPR", captured["expression"])

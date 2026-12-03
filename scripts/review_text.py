@@ -88,11 +88,12 @@ def unwrap(value):
     return value.get("value") if isinstance(value, dict) else value
 
 
-def public_notes(notes, year, paper_id, venue="iclr"):
+def public_notes(notes, year, paper_id, venue="iclr", *, track=None):
     """Strip private notes and private fields before writing any cache."""
     domain = re.escape(REVIEW_VENUES[venue])
-    track = "(?:" + "|".join(map(re.escape, review_tracks(venue, year))) + ")"
-    invitation = re.compile(rf"{domain}/{year}/{track}/(?:Paper|Submission)\d+/-/(?:Official_Review|Review)")
+    tracks = (track,) if track else review_tracks(venue, year)
+    group = "(?:" + "|".join(map(re.escape, tracks)) + ")"
+    invitation = re.compile(rf"{domain}/{year}/{group}/(?:Paper|Submission)\d+/-/(?:Official_Review|Review)")
     result = []
     for note in notes:
         if (note.get("forum") != paper_id or note.get("ddate")
@@ -166,11 +167,12 @@ def store_reviews(year, paper_id, pages, root=ROOT, *, transport, retrieved_at=N
     return result
 
 
-def store_review_batch(year, papers, root=ROOT, *, retrieved_at, venue="iclr", transport="browser", archive_url=None):
+def store_review_batch(year, papers, root=ROOT, *, retrieved_at, venue="iclr", transport="browser", archive_url=None,
+                       track=None):
     """Commit a whole public batch together, avoiding thousands of small files."""
     rows, results = [], []
     for paper in papers:
-        notes = public_notes(paper["notes"], year, paper["id"], venue)
+        notes = public_notes(paper["notes"], year, paper["id"], venue, track=track)
         result = review_result(year, paper["id"], [{"notes": notes}], transport=transport, retrieved_at=retrieved_at, venue=venue, archive_url=archive_url)
         results.append(result)
         rows.append((paper["id"], datetime.fromisoformat(retrieved_at).timestamp(), json.dumps(result, ensure_ascii=False),
