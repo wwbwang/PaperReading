@@ -1,5 +1,5 @@
 {
-  "retrieved_at": "2026-12-03T16:03:59.046717+00:00",
+  "retrieved_at": "2026-12-03T16:18:04.671704+00:00",
   "sources": [
     {
       "url": "https://njusz.nju.edu.cn/4e/74/c53016a675444/page.htm",
@@ -1734,6 +1734,203 @@
         "https://njusz.nju.edu.cn/4e/74/c53016a675444/page.htm"
       ],
       "identity_evidence": "ICLR 公开投稿与作者稿的题名和七位作者一致，作者稿将该 Kai Zhang 列于中国科学技术大学。公开投稿的作者账户为 ~Kai_Zhang12，已核实的跟踪对象使用 ~Kai_Zhang8。"
+    },
+    {
+      "key": "iclr/2026/UK0j7E1f4i",
+      "title": "PhyX: Does Your Model Have the \"Wits\" for Physical Reasoning?",
+      "url": "https://phyx-bench.github.io/",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://phyx-bench.github.io/",
+        "https://openreview.net/forum?id=UK0j7E1f4i",
+        "https://arxiv.org/html/2505.15929v2",
+        "https://drogozhang.github.io/",
+        "https://njusz.nju.edu.cn/4e/74/c53016a675444/page.htm"
+      ],
+      "identity_evidence": "作者项目以作者序号标出 Kai Zhang 属于俄亥俄州立大学，并直接链接该作者个人主页。"
+    },
+    {
+      "key": "iclr/2026/PMDxFlbxaj",
+      "title": "UltraEdit: Training-, Subject-, and Memory-Free Lifelong Editing in Language Models",
+      "url": "https://arxiv.org/html/2505.14679v3",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://arxiv.org/html/2505.14679v3",
+        "https://openreview.net/forum?id=PMDxFlbxaj",
+        "https://openreview.net/forum?id=GoJLp3BlRV",
+        "https://drogozhang.github.io/",
+        "https://njusz.nju.edu.cn/4e/74/c53016a675444/page.htm"
+      ],
+      "identity_evidence": "四位作者与 ICLR 公开投稿一致。正式 TMLR 版本和同版作者稿将 Kai Zhang 列于俄亥俄州立大学。"
+    },
+    {
+      "key": "iclr/2026/Oboo6f5dQl",
+      "title": "EDCO: Dynamic Curriculum Orchestration for Domain-specific Large Language Model Fine-tuning",
+      "url": "https://proceedings.mlr.press/v306/pang26e.html",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://proceedings.mlr.press/v306/pang26e.html",
+        "https://openreview.net/forum?id=Oboo6f5dQl",
+        "https://arxiv.org/html/2601.03725v1",
+        "https://njusz.nju.edu.cn/4e/74/c53016a675444/page.htm"
+      ],
+      "identity_evidence": "ICLR 投稿和 ICML 正式版的题名、作者顺序及姓名变体对应。带单位的作者版将 Kai Zhang 列于华为。"
+    },
+    {
+      "key": "icml/2026/NiHC3GlPQU",
+      "title": "EDCO: Dynamic Curriculum Orchestration for Domain-specific Large Language Model Fine-tuning",
+      "url": "https://proceedings.mlr.press/v306/pang26e.html",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://proceedings.mlr.press/v306/pang26e.html",
+        "https://openreview.net/forum?id=NiHC3GlPQU",
+        "https://arxiv.org/html/2601.03725v1",
+        "https://njusz.nju.edu.cn/4e/74/c53016a675444/page.htm"
+      ],
+      "identity_evidence": "ICML 正式论文集列出完整署名，带单位的同题同署名作者版将 Kai Zhang 列于华为。"
+    },
+    {
+      "key": "neurips/2026/qu1GlOKsSN",
+      "title": "FAST-Brain: A Flow-Aligned Spatio-Temporal Surrogate Brain Model",
+      "url": "https://arxiv.org/html/2609.34354v1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://arxiv.org/html/2609.34354v1",
+        "https://neurips.cc/virtual/2026/poster/149330",
+        "https://njusz.nju.edu.cn/4e/74/c53016a675444/page.htm"
+      ],
+      "identity_evidence": "官方海报和作者稿题名及四位作者顺序相同。作者稿将 Kai Zhang 列于北卡罗来纳大学教堂山分校。"
+    },
+    {
+      "key": "neurips/2026/UlijzWpwGW",
+      "title": "OS-Omni: A Cross-Platform Benchmark for Generalist Computer-Using Agents",
+      "url": "https://arxiv.org/html/2611.34232v1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://arxiv.org/html/2611.34232v1",
+        "https://openreview.net/forum?id=UlijzWpwGW",
+        "https://neurips.cc/virtual/2026/poster/139359",
+        "https://os-copilot.github.io/OS-Omni-Home/",
+        "https://njusz.nju.edu.cn/4e/74/c53016a675444/page.htm"
+      ],
+      "identity_evidence": "作者的扩展稿沿用官方日程中的项目名和主要署名，作者表明确将 Kai Zhang 列于俄亥俄州立大学。"
+    },
+    {
+      "key": "iclr/2025/Yqte21dFVS",
+      "title": "Evaluating Graphical Perception of Large Multimodal Models",
+      "url": "https://arxiv.org/html/2503.10857v1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://arxiv.org/html/2503.10857v1",
+        "https://openreview.net/forum?id=Yqte21dFVS",
+        "https://github.com/microsoft/lmm-graphical-perception",
+        "https://arxiv.org/html/2411.06559v1",
+        "https://github.com/berenslab/iclr-dataset/blob/e1fc67e1553d20d3b60bb58000fe6a6e1a4d3063/data/iclr26v1.parquet",
+        "https://njusz.nju.edu.cn/4e/74/c53016a675444/page.htm"
+      ],
+      "identity_evidence": "后续作者稿与 ICLR 公开投稿具有相同的七位作者和项目仓库。公开投稿的 Kai Zhang 账户与 WebDreamer 的俄亥俄州立大学同名作者一致。"
+    },
+    {
+      "key": "iclr/2025/2jTdHYuguF",
+      "title": "MMMU-Pro: A More Robust Multi-discipline Multimodal Understanding Benchmark",
+      "url": "https://aclanthology.org/2025.acl-long.736/",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://aclanthology.org/2025.acl-long.736/",
+        "https://openreview.net/forum?id=2jTdHYuguF",
+        "https://arxiv.org/html/2409.02813v1",
+        "https://arxiv.org/html/2411.06559v1",
+        "https://github.com/berenslab/iclr-dataset/blob/e1fc67e1553d20d3b60bb58000fe6a6e1a4d3063/data/iclr26v1.parquet",
+        "https://njusz.nju.edu.cn/4e/74/c53016a675444/page.htm"
+      ],
+      "identity_evidence": "ACL 正式版与 ICLR 公开投稿的题名、主要作者和项目一致。2025 年公开投稿的 Kai Zhang 账户与 WebDreamer 的俄亥俄州立大学同名作者一致。"
+    },
+    {
+      "key": "iclr/2025/qBpYqQUFPx",
+      "title": "RetrievalAttention: Accelerating Long-Context LLM Inference via Vector Retrieval",
+      "url": "https://papers.nips.cc/paper_files/paper/2025/file/4e36d4049fb0fea195a8267c8dcd0824-Paper-Conference.pdf#page=1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://papers.nips.cc/paper_files/paper/2025/file/4e36d4049fb0fea195a8267c8dcd0824-Paper-Conference.pdf#page=1",
+        "https://openreview.net/forum?id=qBpYqQUFPx",
+        "https://njusz.nju.edu.cn/4e/74/c53016a675444/page.htm"
+      ],
+      "identity_evidence": "NeurIPS 正式版与 ICLR 公开投稿题名及十四位作者一致。正式论文的作者编号将 Kai Zhang 对应到复旦大学。"
+    },
+    {
+      "key": "iclr/2025/JDa5RiTIC7",
+      "title": "Simulate Before Act: Model-Based Planning for Web Agents",
+      "url": "https://arxiv.org/html/2411.06559v1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://arxiv.org/html/2411.06559v1",
+        "https://openreview.net/forum?id=JDa5RiTIC7",
+        "https://github.com/osu-nlp-group/webdreamer",
+        "https://openreview.net/forum?id=c617yA0HSq",
+        "https://github.com/berenslab/iclr-dataset/blob/e1fc67e1553d20d3b60bb58000fe6a6e1a4d3063/data/iclr26v1.parquet",
+        "https://njusz.nju.edu.cn/4e/74/c53016a675444/page.htm"
+      ],
+      "identity_evidence": "早期作者稿使用后续题名，十位作者及顺序与 ICLR 公开投稿一致。Kai Zhang 的单位为俄亥俄州立大学。"
+    },
+    {
+      "key": "iclr/2026/axRQkSzR5R",
+      "title": "BioDataLab: Towards Generalist Agents for Real-world Biological Data Engineering",
+      "url": "https://arxiv.org/html/2407.20271v1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://arxiv.org/html/2407.20271v1",
+        "https://openreview.net/forum?id=axRQkSzR5R",
+        "https://github.com/papercopilot/paperlists/blob/c1972ecffe42c402c3b840052d65a9d2159df6ae/iclr/iclr2026.json",
+        "https://github.com/berenslab/iclr-dataset/blob/e1fc67e1553d20d3b60bb58000fe6a6e1a4d3063/data/iclr26v1.parquet",
+        "https://openreview.net/forum?id=e6xFKjo4Cp",
+        "https://njusz.nju.edu.cn/4e/74/c53016a675444/page.htm"
+      ],
+      "identity_evidence": "ICLR 2026 公开投稿的题名和完整署名逐项对应。署名中的 ~Kai_Zhang12 与 ICLR 2025 公开投稿 e6xFKjo4Cp 是同一账户，后者作者稿明确标为中国科学技术大学。"
+    },
+    {
+      "key": "iclr/2026/KE43G03vI7",
+      "title": "Discovering and Leveraging Entropy-Complexity Relationships for Efficient Large Language Model Reasoning",
+      "url": "https://arxiv.org/html/2407.20271v1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://arxiv.org/html/2407.20271v1",
+        "https://openreview.net/forum?id=KE43G03vI7",
+        "https://github.com/papercopilot/paperlists/blob/c1972ecffe42c402c3b840052d65a9d2159df6ae/iclr/iclr2026.json",
+        "https://github.com/berenslab/iclr-dataset/blob/e1fc67e1553d20d3b60bb58000fe6a6e1a4d3063/data/iclr26v1.parquet",
+        "https://openreview.net/forum?id=e6xFKjo4Cp",
+        "https://njusz.nju.edu.cn/4e/74/c53016a675444/page.htm"
+      ],
+      "identity_evidence": "ICLR 2026 公开投稿的题名和完整署名逐项对应。署名中的 ~Kai_Zhang12 与 ICLR 2025 公开投稿 e6xFKjo4Cp 是同一账户，后者作者稿明确标为中国科学技术大学。"
+    },
+    {
+      "key": "iclr/2026/j8heF05dan",
+      "title": "EffSelect: Efficient Feature Value Selection for Deep Recommender Systems with Mini-Batch Training",
+      "url": "https://arxiv.org/html/2407.20271v1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://arxiv.org/html/2407.20271v1",
+        "https://openreview.net/forum?id=j8heF05dan",
+        "https://github.com/papercopilot/paperlists/blob/c1972ecffe42c402c3b840052d65a9d2159df6ae/iclr/iclr2026.json",
+        "https://github.com/berenslab/iclr-dataset/blob/e1fc67e1553d20d3b60bb58000fe6a6e1a4d3063/data/iclr26v1.parquet",
+        "https://openreview.net/forum?id=e6xFKjo4Cp",
+        "https://njusz.nju.edu.cn/4e/74/c53016a675444/page.htm"
+      ],
+      "identity_evidence": "ICLR 2026 公开投稿的题名和完整署名逐项对应。署名中的 ~Kai_Zhang12 与 ICLR 2025 公开投稿 e6xFKjo4Cp 是同一账户，后者作者稿明确标为中国科学技术大学。"
+    },
+    {
+      "key": "iclr/2026/fVz0UaZcrE",
+      "title": "Not All Code Helps: Disentangling the Impact of Code Data on Mathematical Reasoning in Large Language Models",
+      "url": "https://arxiv.org/html/2407.20271v1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://arxiv.org/html/2407.20271v1",
+        "https://openreview.net/forum?id=fVz0UaZcrE",
+        "https://github.com/papercopilot/paperlists/blob/c1972ecffe42c402c3b840052d65a9d2159df6ae/iclr/iclr2026.json",
+        "https://github.com/berenslab/iclr-dataset/blob/e1fc67e1553d20d3b60bb58000fe6a6e1a4d3063/data/iclr26v1.parquet",
+        "https://openreview.net/forum?id=e6xFKjo4Cp",
+        "https://njusz.nju.edu.cn/4e/74/c53016a675444/page.htm"
+      ],
+      "identity_evidence": "ICLR 2026 公开投稿的题名和完整署名逐项对应。署名中的 ~Kai_Zhang12 与 ICLR 2025 公开投稿 e6xFKjo4Cp 是同一账户，后者作者稿明确标为中国科学技术大学。"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "retrieved_at": "2026-12-03T14:53:56.992995+00:00",
+  "retrieved_at": "2026-12-03T16:18:04.720666+00:00",
   "sources": [
     {
       "url": "https://sites.google.com/site/indexlzhu/publication-list",
@@ -1861,6 +1861,19 @@
       ],
       "identity_evidence": "NeurIPS 官方日程中的共同第一作者 Lei Zhu 在个人主页列出相同论文及合作者，并公开记录本人任职于腾讯混元团队。该作者的档案与港科大（广州）的朱磊分属不同研究者。",
       "key": "neurips/2026/Wgm2AWIzrX"
+    },
+    {
+      "key": "iclr/2026/xbtPNDv58N",
+      "title": "Unlocking Graph Structure Learning with Tree-Guided Large Language Models",
+      "url": "https://arxiv.org/html/2503.21223v4",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://arxiv.org/html/2503.21223v4",
+        "https://openreview.net/forum?id=xbtPNDv58N",
+        "https://arxiv.org/abs/2503.21223",
+        "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page/ZHU-Lei/leizhu"
+      ],
+      "identity_evidence": "作者稿题名有变，沿用与 ICLR 公开投稿相同的六位作者。作者稿将 Zhu Lei 列于蚂蚁集团。"
     }
   ]
 }

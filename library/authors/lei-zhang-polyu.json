@@ -1,5 +1,5 @@
 {
-  "retrieved_at": "2026-12-03T16:03:59.048661+00:00",
+  "retrieved_at": "2026-12-03T16:18:04.698619+00:00",
   "sources": [
     {
       "url": "https://research.polyu.edu.hk/en/persons/lei-zhang-2/",
@@ -2559,6 +2559,102 @@
         "https://research.polyu.edu.hk/en/persons/lei-zhang-2/"
       ],
       "identity_evidence": "ICLR 2025 投稿的作者账户为 ~Lei_Zhang40。作者稿与正式发表的后续版本署名一致，并将此 Lei Zhang 列于亚利桑那州立大学。"
+    },
+    {
+      "key": "iclr/2026/EbV2YIKU9o",
+      "title": "3DRot: 3D Rotation Augmentation for RGB-Based 3D Tasks",
+      "url": "https://arxiv.org/html/2508.01423v1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://arxiv.org/html/2508.01423v1",
+        "https://openreview.net/forum?id=EbV2YIKU9o",
+        "https://arxiv.org/html/2410.13195v1",
+        "https://www.idea.edu.cn/lei-zhang-2",
+        "https://github.com/papercopilot/paperlists/blob/c1972ecffe42c402c3b840052d65a9d2159df6ae/iclr/iclr2026.json",
+        "https://github.com/berenslab/iclr-dataset/blob/e1fc67e1553d20d3b60bb58000fe6a6e1a4d3063/data/iclr26v1.parquet",
+        "https://openreview.net/forum?id=BWU6Xl1nD3",
+        "https://research.polyu.edu.hk/en/persons/lei-zhang-2/"
+      ],
+      "identity_evidence": "作者稿题名与四位署名和 ICLR 公开投稿一致。公开投稿的 Lei Zhang 账户与 UniG、Ctrl123 和 MotionCLR 的 IDEA 研究院同名作者一致。"
+    },
+    {
+      "key": "iclr/2025/CFOQd4tqn1",
+      "title": "Ctrl123: Consistent Novel View Synthesis via Closed-Loop Transcription",
+      "url": "https://arxiv.org/html/2403.10953v1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://arxiv.org/html/2403.10953v1",
+        "https://openreview.net/forum?id=CFOQd4tqn1",
+        "https://www.idea.edu.cn/lei-zhang-2",
+        "https://research.polyu.edu.hk/en/persons/lei-zhang-2/"
+      ],
+      "identity_evidence": "早期作者稿和 ICLR 公开投稿题名及八位作者一致。作者稿明确将 Lei Zhang 列于 IDEA 研究院。"
+    },
+    {
+      "key": "iclr/2025/ijQp6HA4rK",
+      "title": "MotionCLR: Motion Generation and Training-free Editing via Understanding Attention Mechanisms",
+      "url": "https://arxiv.org/html/2410.18977v1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://arxiv.org/html/2410.18977v1",
+        "https://openreview.net/forum?id=ijQp6HA4rK",
+        "https://github.com/IDEA-Research/MotionCLR",
+        "https://www.idea.edu.cn/lei-zhang-2",
+        "https://research.polyu.edu.hk/en/persons/lei-zhang-2/"
+      ],
+      "identity_evidence": "作者稿题名及五位作者和 ICLR 公开投稿一致。署名中的通讯作者属于 IDEA 研究院，研究院官方档案可对应同名作者。"
+    },
+    {
+      "key": "iclr/2025/BWU6Xl1nD3",
+      "title": "UniG: Modelling Unitary 3D Gaussians for View-consistent 3D Reconstruction",
+      "url": "https://arxiv.org/html/2410.13195v1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://arxiv.org/html/2410.13195v1",
+        "https://openreview.net/forum?id=BWU6Xl1nD3",
+        "https://kenkunliu.github.io/UniG/",
+        "https://www.idea.edu.cn/lei-zhang-2",
+        "https://research.polyu.edu.hk/en/persons/lei-zhang-2/"
+      ],
+      "identity_evidence": "作者稿与 ICLR 公开投稿题名及六位署名一致，明确将 Lei Zhang 列于 IDEA 研究院。"
+    },
+    {
+      "key": "iclr/2025/cfn2O1qvxp",
+      "title": "On-the-fly Preference Alignment via Principle-Guided Decoding",
+      "url": "https://arxiv.org/html/2502.14204v1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://arxiv.org/html/2502.14204v1",
+        "https://iclr.cc/virtual/2025/poster/29035",
+        "https://proceedings.iclr.cc/paper_files/paper/2025/hash/bcd1d7a599f33c06f06615429793c69b-Abstract-Conference.html",
+        "https://research.polyu.edu.hk/en/persons/lei-zhang-2/"
+      ],
+      "identity_evidence": "五位作者和题名与 ICLR 正式论文集一致。作者稿独立列出 Lei Zhang 的单位为中国科学技术大学。"
+    },
+    {
+      "key": "neurips/2026/HFNINKPSt6",
+      "title": "Simulation-free Unbalanced Dynamic Optimal Transport with General Growth Penalty",
+      "url": "https://arxiv.org/html/2609.04710v2",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://arxiv.org/html/2609.04710v2",
+        "https://neurips.cc/virtual/2026/poster/153960",
+        "https://research.polyu.edu.hk/en/persons/lei-zhang-2/"
+      ],
+      "identity_evidence": "题名和五位作者与官方日程一致，作者稿将 Lei Zhang 列于北京大学的数学和数据研究单位。"
+    },
+    {
+      "key": "neurips/2026/4uK1DB9ydR",
+      "title": "S$^2$-RL: Sample-Set Dual Reinforcement Learning for Generative Semantic Segmentation Dataset Distillation",
+      "url": "https://arxiv.org/html/2610.35491v1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://arxiv.org/html/2610.35491v1",
+        "https://neurips.cc/virtual/2026/poster/155529",
+        "https://00why00.github.io/S2RL/",
+        "https://research.polyu.edu.hk/en/persons/lei-zhang-2/"
+      ],
+      "identity_evidence": "作者稿与官方海报的标题及六位署名一致，通讯作者 Lei Zhang 的单位为西北工业大学。"
     }
   ]
 }

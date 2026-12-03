@@ -828,6 +828,8 @@ NeurIPS 2025 正式论文首页确认张宇伦、刘笑宏和左旺孟的 8 条�
 
 逐篇核对公开投稿的论坛编号、题名、完整署名和作者账户，并用已核实的正式论文或机构资料确认账户归属。ICLR 2025 采用固定版公开投稿归档，核实 12 条；ICLR 2026 采用会后公开快照，核实 23 条。另据正式论文和作者单位排除 4 条同名候选。27 位关注作者合计 1,149 条已核实、78 条待核实。 [ICLR 2025 公开投稿归档](https://github.com/berenslab/iclr-dataset/blob/e1fc67e1553d20d3b60bb58000fe6a6e1a4d3063/data/iclr26v1.parquet) · [ICLR 2026 固定快照](https://github.com/papercopilot/paperlists/blob/c1972ecffe42c402c3b840052d65a9d2159df6ae/iclr/iclr2026.json) · [ICLR 2026 公开署名政策](https://iclr.cc/Conferences/2026/AuthorGuide)
 
+按逐篇署名、单位和作者账户，排除张凯 14 条、张磊 7 条和朱磊 1 条同名候选。会议正式论文、早期公开投稿和作者稿分别保留各自的题名与署名。27 位关注作者合计 1,149 条已核实、56 条待核实。 [PhyX 作者项目](https://phyx-bench.github.io/) · [EDCO 的 ICML 正式版](https://proceedings.mlr.press/v306/pang26e.html) · [IDEA 研究院同名作者档案](https://www.idea.edu.cn/lei-zhang-2)
+
 ```bash
 # 论文库重建会同步更新作者索引；仅刷新首页及本地作者关联：
 python scripts/build_library.py --portal-only
