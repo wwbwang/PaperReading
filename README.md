@@ -363,7 +363,7 @@ python scripts/backup_papers.py restore .runtime/review-backups/paper-snapshots.
 
 12 月 3 日合入 CVPR、ICCV、ICASSP、ICIP 和 IEEE 期刊的作者关键词后，从新备份独立恢复并校验了 218 个文件。恢复后的目录有 156,249 条论文记录，其中 98,314 条有来源可核对的关键词。
 
-同日 CVPR 2025 的下一批补录将关键词覆盖增至 98,455 篇。新版备份再次在独立目录恢复了全部 218 个文件。
+同日 CVPR 两届的下一批补录将关键词覆盖增至 98,603 篇。新版备份再次在独立目录恢复了全部 218 个文件。
 
 ## 抓取、更新与运行
 
@@ -818,7 +818,7 @@ ICASSP 和 ICIP 的受邀期刊展示可用 `python -m scripts.collect_ieee_keyw
 
 另外补入 CVPR 2025 主会 54 篇及 ICCV 2025 主会 61 篇的作者关键词。ICIP 2025、ICIP 2026 与 ICASSP 2026 各有 20 条期刊展示补入 IEEE 作者关键词，ICASSP 2026 的另外 4 条来自 Springer 和 Elsevier 的正式论文页。期刊展示的 DOI 批次保留固定次序，继续补录时可复用已核实的 Crossref 响应。 [Springer 词条示例](https://link.springer.com/article/10.1186/s13636-025-00414-5#keywords) · [Elsevier 词条示例](https://www.sciencedirect.com/science/article/pii/S0165168425005365)
 
-12 月 3 日再从 IEEE Xplore 核实 CVPR 2025 主会 141 篇论文的作者关键词，该届累计 503 篇。每条关键词均核对出版 DOI、IEEE 文章编号和题名。
+12 月 3 日再从 IEEE Xplore 核实 CVPR 2025 主会 141 篇和 CVPR 2026 Findings 148 篇论文的作者关键词，两届分别累计 503 篇和 484 篇。每条关键词均核对出版 DOI、IEEE 文章编号和题名。 [CVPR 2026 Findings 示例](https://ieeexplore.ieee.org/abstract/document/11698261/keywords)
 
 按 CVF 论文入口、IEEE DOI 和作者名单复核后，为 CVPR 2025 主会和 CVPR 2026 Findings 各补入 21 条可搜索的出版题名。OmniPSD 按 IEEE 和作者稿修正显示题名，保留 CVF 的 OminPSD 写法作为别名，并提供固定版作者稿入口。更新题名后可用 `--limit 0` 从已保存的 IEEE 页面重新核对关键词。 [IEEE 出版登记](https://doi.org/10.1109/cvprf71909.2026.00405) · [OmniPSD 作者稿](https://arxiv.org/abs/2512.09247v1)
 
