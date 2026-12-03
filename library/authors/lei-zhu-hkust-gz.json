@@ -1955,6 +1955,37 @@
       "program_source_sha256": "6ec33883d339af81ee22958b718bab66b99a28d6ebb68db7c8c80b85c766addf",
       "program_author_id": 549730,
       "key": "neurips/2026/v5PEa9m3Q5"
+    },
+    {
+      "key": "neurips/2025/OryQSR2JUT",
+      "title": "OpenGU: A Comprehensive Benchmark for Graph Unlearning",
+      "url": "https://neurips.cc/virtual/2025/poster/121671",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://neurips.cc/virtual/2025/poster/121671",
+        "https://proceedings.neurips.cc/paper_files/paper/2025/hash/45d7dc2e7d8db0dbc13a88a4d6c08c5a-Abstract-Datasets_and_Benchmarks_Track.html",
+        "https://neurips.cc/static/virtual/data/neurips-2025-orals-posters.json",
+        "https://neurips.cc/api/miniconf/users/235756?format=json"
+      ],
+      "identity_evidence": "NeurIPS 论文集摘要页与官方日程均列出八位作者。日程将第五作者 LEI ZHU 标为蚂蚁集团，公开作者编号 235756。对应 PDF 首页只列六人，身份以列出完整名单的官方日程核对。",
+      "program_author_id": 235756,
+      "program_source_sha256": "73bbfc7fb9fbf4f52eae00cebe9cbc085f27493ee2294f2e29f326ef403986f8"
+    },
+    {
+      "key": "iclr/2025/M1mL9tneGL",
+      "title": "ART-FR: masked Auto-Regressive Transformer for Face Restoration",
+      "url": "https://arxiv.org/html/2509.17522v1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=M1mL9tneGL",
+        "https://github.com/berenslab/iclr-dataset/blob/e1fc67e1553d20d3b60bb58000fe6a6e1a4d3063/data/iclr26v1.parquet",
+        "https://github.com/papercopilot/paperlists/blob/c1972ecffe42c402c3b840052d65a9d2159df6ae/iclr/iclr2026.json",
+        "https://openreview.net/forum?id=Ylgds6UMxf",
+        "https://arxiv.org/html/2509.17522v1",
+        "https://hangzhouhe.com/"
+      ],
+      "identity_evidence": "ICLR 2025 固定公开记录与 ICLR 2026 的 Chat-CBM 使用同一公开账户 ~Lei_Zhu10。Chat-CBM 固定作者稿明确将该作者列于北京大学。",
+      "archived_author_index_sha256": "47a04232b1c229d81109a498da32dfbe0157d35d19941561924398a9106932e2"
     }
   ]
 }

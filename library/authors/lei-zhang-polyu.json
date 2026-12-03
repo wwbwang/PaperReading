@@ -2840,6 +2840,49 @@
       "program_source_sha256": "6ec33883d339af81ee22958b718bab66b99a28d6ebb68db7c8c80b85c766addf",
       "program_author_id": 558825,
       "key": "neurips/2026/HEjj1BD9e9"
+    },
+    {
+      "key": "icml/2026/TFhUQ6uFCP",
+      "title": "RuCL: Stratified Rubric-Based Curriculum Learning for Multimodal Large Language Model Reasoning",
+      "url": "https://icml.cc/virtual/2026/poster/63841",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://icml.cc/virtual/2026/poster/63841",
+        "https://openreview.net/forum?id=TFhUQ6uFCP",
+        "https://icml.cc/static/virtual/data/icml-2026-orals-posters.json",
+        "https://icml.cc/api/miniconf/users/155185?format=json",
+        "https://proceedings.mlr.press/v306/chen26bk.html",
+        "https://research.polyu.edu.hk/en/persons/lei-zhang-2/"
+      ],
+      "identity_evidence": "PMLR 论文集和 ICML 官方日程的完整署名一致。ICML 将第八作者 Lei Zhang 标为中科院深圳先进技术研究院，公开作者编号 155185。",
+      "program_author_id": 155185,
+      "program_source_sha256": "b1711de4e583723b579090a6fba17c11fa70792b29c3193779adc1dfb775ebf5"
+    },
+    {
+      "key": "pr/2026/c7548b783b3e727ffb469ae7",
+      "title": "Adaptive density clustering with differential privacy",
+      "url": "https://www.sciencedirect.com/science/article/abs/pii/S0031320326006175",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://www.sciencedirect.com/science/article/abs/pii/S0031320326006175",
+        "https://doi.org/10.1016/j.patcog.2026.113652",
+        "https://api.crossref.org/works/10.1016/j.patcog.2026.113652",
+        "https://research.polyu.edu.hk/en/persons/lei-zhang-2/"
+      ],
+      "identity_evidence": "Elsevier 的正式论文页面以相同的题名、DOI 和四位作者收录论文。该页作者简介明确将 Lei Zhang 标为河南大学计算机与信息工程学院教授。"
+    },
+    {
+      "key": "iclr/2026/TZBof1S00t",
+      "title": "Provably Communication-Efficient Federated Graph Neural Network",
+      "url": "https://arxiv.org/html/2605.26243v1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://arxiv.org/html/2605.26243v1",
+        "https://openreview.net/forum?id=TZBof1S00t",
+        "https://github.com/papercopilot/paperlists/blob/c1972ecffe42c402c3b840052d65a9d2159df6ae/iclr/iclr2026.json",
+        "https://research.polyu.edu.hk/en/persons/lei-zhang-2/"
+      ],
+      "identity_evidence": "ICLR 公开投稿与固定版作者稿采用相同顺序的六位署名，题名后续扩展。作者稿将 Lei Zhang 单列为北伊利诺伊大学。ICLR 对应公开账户为 ~Lei_Zhang26。"
     }
   ]
 }

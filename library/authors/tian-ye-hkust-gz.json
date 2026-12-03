@@ -800,6 +800,22 @@
       "program_source_sha256": "6ec33883d339af81ee22958b718bab66b99a28d6ebb68db7c8c80b85c766addf",
       "program_author_id": 533096,
       "key": "neurips/2026/KwlZaWL5xN"
+    },
+    {
+      "key": "neurips/2025/a61AArHrMO",
+      "title": "RAM-W600: A Multi-Task Wrist Dataset and Benchmark for Rheumatoid Arthritis",
+      "url": "https://neurips.cc/virtual/2025/poster/121569",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://neurips.cc/virtual/2025/poster/121569",
+        "https://proceedings.neurips.cc/paper_files/paper/2025/hash/92059c0ca1f2db0018e49b588d4f05e9-Abstract-Datasets_and_Benchmarks_Track.html",
+        "https://neurips.cc/static/virtual/data/neurips-2025-orals-posters.json",
+        "https://neurips.cc/api/miniconf/users/462186?format=json",
+        "https://ysongxiao.github.io/"
+      ],
+      "identity_evidence": "NeurIPS 正式论文集、官方日程与本地记录的完整署名一致。日程将第四作者 Ye Tian 标注为东京大学生产技术研究所，公开作者编号 462186。",
+      "program_author_id": 462186,
+      "program_source_sha256": "73bbfc7fb9fbf4f52eae00cebe9cbc085f27493ee2294f2e29f326ef403986f8"
     }
   ]
 }

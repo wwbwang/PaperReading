@@ -31790,5 +31790,23 @@
       "evidence_url": "https://proceedings.mlr.press/v306/wang26ep.html",
       "verification_note": "ICLR 公开投稿与 ICML 正式论文的全体署名和研究内容对应，正式出版版调整题名及两位作者的顺序。两版各自保留原有决定和署名。"
     }
+  },
+  "j3LVr6QNJR": {
+    "related_source": {
+      "title": "Hopformer: Homogeneity-Pursuit Transformer for Time Series Forecasting",
+      "original_url": "https://openreview.net/forum?id=j3LVr6QNJR",
+      "url": "https://arxiv.org/abs/2607.22299v1",
+      "label": "arXiv 作者稿",
+      "evidence_url": "https://arxiv.org/html/2607.22299v1"
+    }
+  },
+  "TZBof1S00t": {
+    "related_source": {
+      "title": "Provably Communication-Efficient Federated Graph Neural Network",
+      "original_url": "https://openreview.net/forum?id=TZBof1S00t",
+      "url": "https://arxiv.org/abs/2605.26243v1",
+      "label": "arXiv 作者稿",
+      "evidence_url": "https://arxiv.org/html/2605.26243v1"
+    }
   }
 }

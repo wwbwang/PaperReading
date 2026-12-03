@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T17:02:36.506629+00:00",
+  "updated_at": "2026-12-03T17:15:00.271207+00:00",
   "years": [
     2025,
     2026,
@@ -10486,7 +10486,7 @@
       },
       "evidence_retrieved_at": "2026-12-03T14:55:32.899343+00:00",
       "verifiedCount": 29,
-      "candidateCount": 2,
+      "candidateCount": 1,
       "papers": [
         {
           "key": "pr/2027/053452a77c0c82096cff77b0",
@@ -11289,32 +11289,6 @@
           "rating_mean": 4.333333333333333,
           "rating_count": 3,
           "first_seen": "2026-11-24T11:41:30.588312+00:00"
-        },
-        {
-          "key": "neurips/2025/a61AArHrMO",
-          "id": "a61AArHrMO",
-          "title": "RAM-W600: A Multi-Task Wrist Dataset and Benchmark for Rheumatoid Arthritis",
-          "venue": "neurips",
-          "venueLabel": "NeurIPS",
-          "year": 2025,
-          "status": "Poster",
-          "authors": [
-            "YANG SONGXIAO",
-            "Haolin Wang",
-            "Yao Fu",
-            "Ye Tian",
-            "Tamostu Kamishima",
-            "Masayuki Ikebe",
-            "Yafei Ou",
-            "Masatoshi Okutomi"
-          ],
-          "identity": "candidate",
-          "evidence_url": "",
-          "paper_url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/92059c0ca1f2db0018e49b588d4f05e9-Abstract-Datasets_and_Benchmarks_Track.html",
-          "pdf_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/92059c0ca1f2db0018e49b588d4f05e9-Paper-Datasets_and_Benchmarks_Track.pdf",
-          "rating_mean": 4.333333333333333,
-          "rating_count": 3,
-          "first_seen": "2026-11-26T06:41:22.340131+00:00"
         }
       ],
       "coverage": [
@@ -11850,7 +11824,7 @@
       },
       "evidence_retrieved_at": "2026-12-03T16:18:04.720666+00:00",
       "verifiedCount": 52,
-      "candidateCount": 2,
+      "candidateCount": 0,
       "papers": [
         {
           "key": "aaai/2026/599ab8c7efe2a3f1d9a4ec0f",
@@ -12997,30 +12971,6 @@
           "first_seen": "2026-11-24T11:41:30.588312+00:00"
         },
         {
-          "key": "iclr/2025/M1mL9tneGL",
-          "id": "M1mL9tneGL",
-          "title": "ART-FR: masked Auto-Regressive Transformer for Face Restoration",
-          "venue": "iclr",
-          "venueLabel": "ICLR",
-          "year": 2025,
-          "status": "Withdraw",
-          "authors": [
-            "Zhengjian Yao",
-            "JiaKui Hu",
-            "Lujia Jin",
-            "Lei Zhu",
-            "Hangzhou He",
-            "Yanye Lu"
-          ],
-          "identity": "candidate",
-          "evidence_url": "",
-          "paper_url": "https://openreview.net/forum?id=M1mL9tneGL",
-          "pdf_url": "https://openreview.net/pdf?id=M1mL9tneGL",
-          "rating_mean": 4.25,
-          "rating_count": 4,
-          "first_seen": "2026-11-24T11:41:30.588312+00:00"
-        },
-        {
           "key": "iclr/2025/HlvruwLQth",
           "id": "HlvruwLQth",
           "title": "Farther Than Mirror: Explore Pattern-Compensated Depth of Mirror with Temporal Changes for Video Mirror Detection",
@@ -13140,32 +13090,6 @@
           "rating_mean": 4.666666666666667,
           "rating_count": 3,
           "first_seen": "2026-11-24T11:41:30.588312+00:00"
-        },
-        {
-          "key": "neurips/2025/OryQSR2JUT",
-          "id": "OryQSR2JUT",
-          "title": "OpenGU: A Comprehensive Benchmark for Graph Unlearning",
-          "venue": "neurips",
-          "venueLabel": "NeurIPS",
-          "year": 2025,
-          "status": "Accepted",
-          "authors": [
-            "Bowen Fan",
-            "Yuming Ai",
-            "Xunkai Li",
-            "Zhilin Guo",
-            "LEI ZHU",
-            "Guang Zeng",
-            "Rong-Hua Li",
-            "Guoren Wang"
-          ],
-          "identity": "candidate",
-          "evidence_url": "",
-          "paper_url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/45d7dc2e7d8db0dbc13a88a4d6c08c5a-Abstract-Datasets_and_Benchmarks_Track.html",
-          "pdf_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/45d7dc2e7d8db0dbc13a88a4d6c08c5a-Paper-Datasets_and_Benchmarks_Track.pdf",
-          "rating_mean": 4.666666666666667,
-          "rating_count": 3,
-          "first_seen": "2026-11-26T06:41:22.340131+00:00"
         },
         {
           "key": "neurips/2025/Gt8iKyg12u",
@@ -15100,7 +15024,7 @@
       "publication_sources": {},
       "evidence_retrieved_at": "2026-12-03T16:27:11.317957+00:00",
       "verifiedCount": 82,
-      "candidateCount": 10,
+      "candidateCount": 7,
       "papers": [
         {
           "key": "aaai/2026/6fbb8e6b0344823abd786fec",
@@ -15844,30 +15768,6 @@
           "first_seen": "2026-11-29T05:53:24.825916+00:00"
         },
         {
-          "key": "iclr/2026/TZBof1S00t",
-          "id": "TZBof1S00t",
-          "title": "Provably Communication-Efficient Federated Graph Neural Network",
-          "venue": "iclr",
-          "venueLabel": "ICLR",
-          "year": 2026,
-          "status": "Reject",
-          "authors": [
-            "Zhishuai Guo",
-            "Wenhan Wu",
-            "Chen Chen",
-            "Lei Zhang",
-            "Olivera Kotevska",
-            "Ravi K Madduri"
-          ],
-          "identity": "candidate",
-          "evidence_url": "",
-          "paper_url": "https://openreview.net/forum?id=TZBof1S00t",
-          "pdf_url": "https://openreview.net/pdf?id=TZBof1S00t",
-          "rating_mean": 3.5,
-          "rating_count": 4,
-          "first_seen": "2026-11-29T05:53:24.825916+00:00"
-        },
-        {
           "key": "iclr/2026/N0Wh7ND71X",
           "id": "N0Wh7ND71X",
           "title": "Rethinking Learning-based Symmetric Cryptanalysis: a Theoretical Perspective",
@@ -16035,38 +15935,6 @@
           "evidence_url": "https://www4.comp.polyu.edu.hk/~cslzhang/papers.htm",
           "paper_url": "https://openreview.net/forum?id=czTbPdmvtT",
           "pdf_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/li26l/li26l.pdf",
-          "rating_mean": 4.0,
-          "rating_count": 4,
-          "first_seen": "2026-11-29T05:53:24.825916+00:00"
-        },
-        {
-          "key": "icml/2026/TFhUQ6uFCP",
-          "id": "TFhUQ6uFCP",
-          "title": "RuCL: Stratified Rubric-Based Curriculum Learning for Multimodal Large Language Model Reasoning",
-          "venue": "icml",
-          "venueLabel": "ICML",
-          "year": 2026,
-          "status": "Poster",
-          "authors": [
-            "Yukun Chen",
-            "Jiaming Li",
-            "Longze Chen",
-            "Ze Gong",
-            "Jingpeng Li",
-            "Zhen Qin",
-            "Hengyu Chang",
-            "Lei Zhang",
-            "Ancheng Xu",
-            "Zhihao Yang",
-            "Hamid Alinejad-Rokny",
-            "Qiang Qu",
-            "Bo Zheng",
-            "Min Yang"
-          ],
-          "identity": "candidate",
-          "evidence_url": "",
-          "paper_url": "https://openreview.net/forum?id=TFhUQ6uFCP",
-          "pdf_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/chen26bk/chen26bk.pdf",
           "rating_mean": 4.0,
           "rating_count": 4,
           "first_seen": "2026-11-29T05:53:24.825916+00:00"
@@ -16565,28 +16433,6 @@
           "evidence_url": "https://openaccess.thecvf.com/content/CVPR2026W/NTIRE/html/Qin_NTIRE_2026_The_3rd_Restore_Any_Image_Model_RAIM_Challenge_CVPRW_2026_paper.html",
           "paper_url": "https://openaccess.thecvf.com/content/CVPR2026W/NTIRE/html/Qin_NTIRE_2026_The_3rd_Restore_Any_Image_Model_RAIM_Challenge_CVPRW_2026_paper.html",
           "pdf_url": "https://openaccess.thecvf.com/content/CVPR2026W/NTIRE/papers/Qin_NTIRE_2026_The_3rd_Restore_Any_Image_Model_RAIM_Challenge_CVPRW_2026_paper.pdf",
-          "rating_mean": null,
-          "rating_count": 0,
-          "first_seen": "2026-11-29T05:53:24.825916+00:00"
-        },
-        {
-          "key": "pr/2026/c7548b783b3e727ffb469ae7",
-          "id": "c7548b783b3e727ffb469ae7",
-          "title": "Adaptive density clustering with differential privacy",
-          "venue": "pr",
-          "venueLabel": "Pattern Recognition",
-          "year": 2026,
-          "status": "Published",
-          "authors": [
-            "Wenbo Zhang",
-            "Xianyu Zuo",
-            "Yadi Wang",
-            "Lei Zhang"
-          ],
-          "identity": "candidate",
-          "evidence_url": "",
-          "paper_url": "https://doi.org/10.1016/j.patcog.2026.113652",
-          "pdf_url": "",
           "rating_mean": null,
           "rating_count": 0,
           "first_seen": "2026-11-29T05:53:24.825916+00:00"
@@ -18032,7 +17878,7 @@
       "publication_sources": {},
       "evidence_retrieved_at": "2026-12-03T16:27:11.317957+00:00",
       "verifiedCount": 31,
-      "candidateCount": 4,
+      "candidateCount": 3,
       "papers": [
         {
           "key": "acmmm/2026/577fa3a4765d3555529ace4d",
@@ -18239,30 +18085,6 @@
           "pdf_url": "",
           "rating_mean": null,
           "rating_count": 0,
-          "first_seen": "2026-11-29T05:53:24.825916+00:00"
-        },
-        {
-          "key": "iclr/2026/j3LVr6QNJR",
-          "id": "j3LVr6QNJR",
-          "title": "Hopformer: Homogeneity-Pursuit Transformer for Time Series Forecasting",
-          "venue": "iclr",
-          "venueLabel": "ICLR",
-          "year": 2026,
-          "status": "Withdraw",
-          "authors": [
-            "Wan Zhang",
-            "Qinjie Lin",
-            "Weijian Li",
-            "Chan Lee",
-            "Kai Zhang",
-            "Han Liu"
-          ],
-          "identity": "candidate",
-          "evidence_url": "",
-          "paper_url": "https://openreview.net/forum?id=j3LVr6QNJR",
-          "pdf_url": "https://openreview.net/pdf?id=j3LVr6QNJR",
-          "rating_mean": 4.0,
-          "rating_count": 4,
           "first_seen": "2026-11-29T05:53:24.825916+00:00"
         },
         {

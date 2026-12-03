@@ -114,6 +114,8 @@ ICLR 2026 的 340 条无正文记录为 223 篇初筛拒稿、117 篇撤稿。IC
 
 12 月 3 日 08:12 UTC 的上游更新保持论文 ID 与评分条数一致，18 篇的审稿总评分发生变化，20 篇由审稿中转为撤稿。复查后仍有 1 条评分缺对应正文。 [新版镜像](https://github.com/papercopilot/paperlists/commit/e18831d739d0fd5ea56fe0e5eec6d6e0698c8e04) · [逐条补录依据](library/review-coverage/iclr-2027-potentialpaper.json)
 
+12 月 3 日 16:12 UTC 的上游更新保持论文 ID 与评分条数一致。重新核对公开正文归档后，仍有 1 条历史评分缺对应正文。[新版镜像](https://github.com/papercopilot/paperlists/commit/398ee1088401eb52f24069e2293cb64e13889c91) · [核对记录](library/review-coverage/iclr-2027-potentialpaper.json)
+
 更新 Paper Copilot 评分快照后，可运行 `python -m scripts.import_iclr_2027_review_gaps` 补查已有公开正文的论文。该命令只查找当前快照中缺对应正文且匿名别名唯一的评分，保留已缓存的正文和评分。使用 `--captures` 可从保存的归档响应重放。补入的正文逐条显示归档链接和归档日期。
 
 有公开审稿政策的年份页在「数据来源与收录范围」显示已收录正文的论文数、待核验数量、本地统计日期和最新正文缓存日期，受邀期刊展示单列。展开后按已部署的论文快照读取本地审稿库，库有新写入时重新统计。NeurIPS 2025 和 2026 也按赛道展示，每个赛道以该赛道的本地论文数为分母。运行 `python scripts/review_coverage.py --write` 可更新库中的覆盖报告，下一次构建会把它写入离线快照。
@@ -269,7 +271,7 @@ python scripts/backup_reviews.py restore .runtime/review-backups/public-reviews.
 
 ## 当前数据
 
-已更新至 Paper Copilot **2026-12-03（UTC）**公开镜像的 **42,762** 篇主会记录，保存标题、完整英文摘要、OpenReview 页面、PDF 链接以及 **126,400** 条逐审稿人评分。08:12 UTC 版相较同日上一版，18 篇的审稿总评分有更新，20 篇从审稿中转为撤稿。
+已更新至 Paper Copilot **2026-12-03 16:12 UTC** 公开镜像的 **42,762** 篇主会记录，保存标题、完整英文摘要、OpenReview 页面、PDF 链接以及 **126,400** 条逐审稿人评分。相较同日 08:12 UTC 版，14 篇的逐审稿人评分有更新，16 篇从审稿中转为撤稿。
 
 | 项目 | 数量 |
 | --- | ---: |
@@ -278,8 +280,8 @@ python scripts/backup_reviews.py restore .runtime/review-backups/public-reviews.
 | 无评分论文 | 1,985 |
 | 审稿评分记录 | 126,400 |
 | 标题或摘要缺失 | 0 |
-| Active · 审稿中 | 33,305 |
-| Withdraw · 撤稿 | 7,253 |
+| Active · 审稿中 | 33,289 |
+| Withdraw · 撤稿 | 7,269 |
 | Desk Reject · 直接拒稿 | 2,204 |
 
 **ICLR 2027 使用原始 1–4 分尺度。** 2027 网站按实际出现的 **34 个精确均分**分别画柱。以评分总和/有效评分人数约分作为类别键，所有均分用两位小数标注（如 `2.33`、`2.00`），按数值从小到大等距展示。相同均分跨评分人数合并，显示舍入不影响计数或筛选。搜索、状态筛选和隐藏已读均保留完整均分轴，当前没有论文的均分显示零计数。缺失评分保持 `null`，不作为零分参与平均，无评分论文有独立入口。2026 也按该届原始评分尺度展示精确均分。
@@ -839,6 +841,8 @@ NeurIPS 2025 正式论文首页确认张宇伦、刘笑宏和左旺孟的 8 条�
 按期刊正式 DOI 和署名，以及作者单位与 ORCID 核实左旺孟的两篇 Pattern Recognition 论文和 Radu Timofte 的一篇论文。另按公开投稿账户、论文署名单位及期刊登记的姓和名，排除 13 条同名候选。27 位关注作者合计 1,152 条已核实、28 条待核实。[左旺孟论文的机构记录](https://scholars.hkbu.edu.hk/en/publications/spatially-adaptive-pyramid-feature-fusion-for-scale-aware-crowd-c/) · [Radu Timofte 的出版记录](https://doi.org/10.1016/j.patcog.2026.115363) · [UC San Diego 作者稿](https://arxiv.org/html/2601.13880v1)
 
 按 NeurIPS 2026 官方日程的论坛编号、完整署名和公开作者编号，核实左旺孟的 RoboExo、南大张凯的 Rectified Flow Transformers 论文和林达华的 Self-Calibrated GUI Reward Model。再按 NeurIPS 和 WACV 官方作者资料及单位排除 5 条同名候选。27 位关注作者合计 1,155 条已核实、20 条待核实。[RoboExo 官方海报](https://neurips.cc/virtual/2026/poster/154097) · [张凯的官方海报](https://neurips.cc/virtual/2026/poster/152751) · [林达华的官方海报](https://neurips.cc/virtual/2026/poster/153048) · [WACV 官方日程](https://wacv.thecvf.com/virtual/2027/poster/2105)
+
+按 NeurIPS 和 ICML 正式日程、期刊作者简介、ICLR 公开账户及固定版作者稿，排除 7 条同名候选。Hopformer 和 Federated Graph Neural Networks 的 ICLR 2026 详情增设作者稿入口，投稿状态和署名沿用各自的 ICLR 记录。27 位关注作者合计 1,155 条已核实、13 条待核实。[ICML 官方日程](https://icml.cc/virtual/2026/poster/63841) · [Hopformer 作者稿](https://arxiv.org/abs/2607.22299v1) · [Federated Graph Neural Networks 作者稿](https://arxiv.org/abs/2605.26243v1)
 
 ```bash
 # 论文库重建会同步更新作者索引；仅刷新首页及本地作者关联：

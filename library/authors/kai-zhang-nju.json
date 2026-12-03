@@ -1986,6 +1986,19 @@
         "https://njusz.nju.edu.cn/4e/74/c53016a675444/page.htm"
       ],
       "identity_evidence": "ICLR 正式论文首页按单位编号明确将本篇第二作者 Kai Zhang 标注为香港科技大学。"
+    },
+    {
+      "key": "iclr/2026/j3LVr6QNJR",
+      "title": "Hopformer: Homogeneity-Pursuit Transformer for Time Series Forecasting",
+      "url": "https://arxiv.org/html/2607.22299v1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://arxiv.org/html/2607.22299v1",
+        "https://openreview.net/forum?id=j3LVr6QNJR",
+        "https://github.com/papercopilot/paperlists/blob/c1972ecffe42c402c3b840052d65a9d2159df6ae/iclr/iclr2026.json",
+        "https://njusz.nju.edu.cn/4e/74/c53016a675444/page.htm"
+      ],
+      "identity_evidence": "ICLR 公开投稿与固定版作者稿题名相同、六位作者一致，排序有所调整。作者稿将 Kai Zhang 单列为北卡罗来纳大学教堂山分校。ICLR 对应公开账户为 ~Kai_Zhang2。"
     }
   ]
 }
