@@ -11,7 +11,8 @@ from time import sleep
 from urllib.request import build_opener
 
 from scripts.abstract_backfill import LIBRARY, ROOT, acquire, ieee_journal_article_numbers, read_entries, title_key
-from scripts.abstract_programs import ieee_document_metadata, plain
+from scripts.abstract_programs import ieee_publication_metadata, plain
+from scripts.paper_keywords import author_search_text
 from scripts.paper_links import publication_doi_links
 from scripts.paper_venues import VENUES, YEARS
 from scripts.sync_cvf_publication_dois import PROCEEDINGS, ieee_records
@@ -52,11 +53,47 @@ def article_numbers(edition, papers):
     return numbers
 
 
+def publisher_title_matches(paper, data, record, url, digest):
+    source_title = data.get("title")
+    if not isinstance(source_title, str):
+        return False, None
+    title = " ".join(plain(source_title).split())
+    title = re.sub(r"\$\\([A-Za-z]+)\$", r"\1", title)
+    paper_url = paper.get("paper_url")
+    same_record = record and record["program_url"] == paper_url
+    aliases = record["aliases"] if same_record else ()
+    existing = (paper["title"], *paper.get("title_aliases", ()), *aliases)
+    key = title_key(title)
+    if not key:
+        return False, None
+    if key in map(title_key, existing):
+        return True, None
+
+    # The DOI and article number already matched. Require the full author order
+    # before treating a different publisher title as a variant of this paper.
+    authors = [author_search_text(name) for name in paper.get("authors", ())]
+    entries = data.get("authors")
+    if not isinstance(entries, list) or not all(isinstance(entry, dict) for entry in entries):
+        return False, None
+    roster = [author_search_text(f'{entry.get("firstName") or ""} {entry.get("lastName") or ""}') for entry in entries]
+    if not authors or not all(authors) or authors != roster:
+        return False, None
+    if not paper_url or (record and not same_record):
+        return False, None
+    correction = record or dict(id=paper["id"], title=paper["title"], aliases=[], program_url=paper_url)
+    source = {"url": url, "doi": paper["doi"], "sha256": digest}
+    return True, {**correction, "aliases": [*correction["aliases"], title],
+                  "title_alias_sources": {**correction.get("title_alias_sources", {}), title: source}}
+
+
 def collect_edition(edition, cache, limit):
     venue, year = edition
     path = LIBRARY / "keywords" / f"{venue}-{year}.jsonl"
     prior = {row["id"]: row for row in read_entries(path)}
-    papers = read_entries(LIBRARY / venue / str(year) / "papers.jsonl")
+    directory = LIBRARY / venue / str(year)
+    papers = read_entries(directory / "papers.jsonl")
+    title_path = directory / "program-titles.jsonl"
+    title_records = {row["id"]: row for row in read_entries(title_path)}
     links = publication_doi_links(venue, year, papers)
     pending = []
     for paper in papers:
@@ -90,21 +127,30 @@ def collect_edition(edition, cache, limit):
                 if status and status[1] in ("403", "418", "429"):
                     return False
                 continue
-            titles = [paper["title"], *paper.get("title_aliases", ())]
-            data = ieee_document_metadata(raw.decode(errors="replace"), paper["doi"], number, titles, title_key)
+            data = ieee_publication_metadata(raw.decode(errors="replace"), paper["doi"], number)
             if data is None:
                 counts["unmatched"] += 1
                 continue
+            digest = sha256(raw).hexdigest()
+            matches, correction = publisher_title_matches(paper, data, title_records.get(paper["id"]), url, digest)
+            if not matches:
+                counts["unmatched"] += 1
+                continue
+            if correction:
+                title_records[paper["id"]] = correction
+                counts["title aliases"] += 1
             terms = author_keywords(data)
             if not terms:
                 counts["no author keywords"] += 1
                 continue
             prior[paper["id"]] = dict(id=paper["id"], title=paper["title"], keywords=terms,
                                         source_url=f"{url}/keywords", doi=paper["doi"], article_number=number,
-                                        source_sha256=sha256(raw).hexdigest(),
+                                        source_sha256=digest,
                                         verified_at=datetime.now(timezone.utc).date().isoformat())
             counts["added"] += 1
     finally:
+        if counts["title aliases"]:
+            write_papers(title_path, title_records.values())
         if counts["added"]:
             path.parent.mkdir(parents=True, exist_ok=True)
             write_papers(path, prior.values())

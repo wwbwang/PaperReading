@@ -11,6 +11,7 @@ from unittest.mock import Mock, patch
 from urllib.error import HTTPError, URLError
 
 from scripts import collect_arxiv_keywords, collect_ieee_keywords, collect_jmlr_keywords
+from scripts.abstract_programs import ieee_document_metadata
 from scripts.collect_eccv_keywords import PDFSizeLimit, fetch_manuscript, fetch_prefix, manuscript_keywords
 from scripts.paper_keywords import apply_manuscript_keywords, keyword_search_text, public_author_names
 
@@ -28,12 +29,45 @@ class KeywordTests(unittest.TestCase):
                              {"type": "Author Keywords", "kwd": ["Video restoration", "Noise &amp; blur"]}]}
         page = "xplGlobal.document.metadata = " + json.dumps(data) + ";"
         doi, title = data["doi"].lower(), "Image & Video Restoration"
-        metadata = module.ieee_document_metadata(page, doi, "12345", [title], module.title_key)
+        metadata = ieee_document_metadata(page, doi, "12345", [title], module.title_key)
         self.assertEqual(module.author_keywords(metadata), ["Video restoration", "Noise & blur"])
         for expected in ((doi + "0", "12345", title), (doi, "12346", title), (doi, "12345", "Another paper")):
             candidate_doi, number, candidate_title = expected
-            self.assertIsNone(module.ieee_document_metadata(page, candidate_doi, number, [candidate_title], module.title_key))
+            self.assertIsNone(ieee_document_metadata(page, candidate_doi, number, [candidate_title], module.title_key))
         self.assertEqual(module.author_keywords({"keywords": data["keywords"][:2]}), [])
+
+    def test_ieee_keywords_reconcile_a_title_variant_only_with_the_full_ordered_roster(self):
+        module = collect_ieee_keywords
+        authors = [{"firstName": "Zoë", "lastName": "Nguyen"}, {"firstName": "Alice", "lastName": "Wang"}]
+        with tempfile.TemporaryDirectory() as temp:
+            library = Path(temp)
+            edition = library / "iccv/2025"
+            edition.mkdir(parents=True)
+            papers = [{"id": str(i), "title": f"Conference title {i}", "doi": f"10.1109/iccv.2025.{i}",
+                       "paper_url": f"https://cvf.example/{i}", "authors": ["Zoë Nguyen", "Alice Wang"]}
+                      for i in range(1, 3)]
+            module.write_papers(edition / "papers.jsonl", papers)
+            existing = {"id": "1", "title": papers[0]["title"], "aliases": ["Earlier name"],
+                        "program_url": papers[0]["paper_url"], "title_source_url": papers[0]["paper_url"]}
+            module.write_papers(edition / "program-titles.jsonl", [existing])
+            sources = [dict(articleNumber=str(i), doi=paper["doi"], title=f"Publisher title {i}",
+                            authors=authors if i == 1 else authors[::-1],
+                            keywords=[{"type": "Author Keywords", "kwd": ["Video restoration"]}])
+                       for i, paper in enumerate(papers, 1)]
+            pages = [("xplGlobal.document.metadata = " + json.dumps(source) + ";").encode() for source in sources]
+            with patch.object(module, "LIBRARY", library), patch.object(module, "sleep"), \
+                    patch.object(module, "article_numbers", return_value={p["doi"]: p["id"] for p in papers}), \
+                    patch.object(module, "acquire", side_effect=pages):
+                self.assertTrue(module.collect_edition(("iccv", 2025), library, 2))
+            corrections = module.read_entries(edition / "program-titles.jsonl")
+            self.assertEqual(len(corrections), 1)
+            self.assertEqual(corrections[0]["title"], existing["title"])
+            self.assertEqual(corrections[0]["title_source_url"], existing["title_source_url"])
+            self.assertEqual(corrections[0]["aliases"], ["Earlier name", "Publisher title 1"])
+            self.assertEqual(corrections[0]["title_alias_sources"]["Publisher title 1"]["sha256"],
+                             module.sha256(pages[0]).hexdigest())
+            records = module.read_entries(library / "keywords/iccv-2025.jsonl")
+            self.assertEqual([(r["id"], r["keywords"]) for r in records], [("1", ["Video restoration"])])
 
     def test_arxiv_request_pacing_caps_a_future_lock_timestamp(self):
         module = collect_arxiv_keywords

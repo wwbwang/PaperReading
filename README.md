@@ -767,6 +767,8 @@ IJCV 和 ECCV 2026 优先使用 Springer 论文页展示的 Keywords 列表。IJ
 
 IEEE Xplore 的关键词补查按出版 DOI、文章编号和题名核对，只收录页面中标为 Author Keywords 的字段。运行 `python -m scripts.collect_ieee_keywords --editions tcsvt/2026 tpami/2026 icassp/2026 --limit 35` 可分批补查。`--limit` 限制每届的新增请求数，已保存的响应可直接复用。采集后运行对应届次的 `sync_library.py --apply-local` 和 `build_library.py` 更新网页。[IEEE 关键词字段说明](https://xplorestaging.ieee.org/Xplorehelp/ieee-xplore-training/working-with-documents)
 
+若 IEEE 的题名与已收录题名不同，采集器在核对同一 DOI、文章编号和完整署名顺序后，会保留 IEEE 题名作为搜索别名。别名和原始页面的 SHA-256 存入届次的 `program-titles.jsonl`。网页沿用原有显示题名。
+
 12 月 3 日从 IEEE Xplore 为 TCSVT 2026 的 44 篇、TPAMI 2026 的 36 篇及 ICASSP 2026 的 36 篇补入作者关键词，共 116 篇。各条保存 DOI、文章编号、关键词页面与原始响应 SHA-256。三个年份页现有 44、59、66 篇带来源的关键词。 [IEEE Xplore 关键词示例](https://ieeexplore.ieee.org/abstract/document/11187310/keywords)
 
 CVPR 2025 主会和 CVPR 2026 Findings 分两批核对，累计分别补入 71 篇和 82 篇作者关键词。第二批分别新增 46 篇和 53 篇。关键词已加入搜索和词云。 [CVPR 2025 IEEE 关键词示例](https://ieeexplore.ieee.org/abstract/document/11092762/keywords) · [CVPR 2026 Findings IEEE 关键词示例](https://ieeexplore.ieee.org/abstract/document/11697898/keywords)

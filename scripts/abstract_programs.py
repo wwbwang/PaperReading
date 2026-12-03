@@ -83,16 +83,22 @@ def plain(markup):
     return unescape(re.sub(r'<[^>]+>', '', markup)).strip()
 
 
-def ieee_document_metadata(page, doi, number, titles, title_key):
+def ieee_publication_metadata(page, doi, number):
     match = re.search(r'\bxplGlobal\.document\.metadata\s*=\s*(?=\{)', page)
     if match:
         try:
             data, _ = json.JSONDecoder().raw_decode(page, match.end())
         except ValueError:
             return None
-        if (str(data.get('doi', '')).lower() == doi and str(data.get('articleNumber')) == number
-                and title_key(data.get('title') or '') in {title_key(title) for title in titles}):
+        if str(data.get('doi', '')).lower() == doi and str(data.get('articleNumber')) == number:
             return data
+    return None
+
+
+def ieee_document_metadata(page, doi, number, titles, title_key):
+    data = ieee_publication_metadata(page, doi, number)
+    if data and title_key(data.get('title') or '') in {title_key(title) for title in titles}:
+        return data
     return None
 
 
