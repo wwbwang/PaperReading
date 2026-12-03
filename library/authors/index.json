@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T17:39:22.388098+00:00",
+  "updated_at": "2026-12-03T18:21:47.869746+00:00",
   "years": [
     2025,
     2026,
@@ -14955,7 +14955,7 @@
       "publication_sources": {},
       "evidence_retrieved_at": "2026-12-03T16:27:11.317957+00:00",
       "verifiedCount": 82,
-      "candidateCount": 6,
+      "candidateCount": 2,
       "papers": [
         {
           "key": "aaai/2026/6fbb8e6b0344823abd786fec",
@@ -15557,75 +15557,6 @@
           "pdf_url": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/220.pdf",
           "rating_mean": null,
           "rating_count": 0,
-          "first_seen": "2026-11-29T05:53:24.825916+00:00"
-        },
-        {
-          "key": "iclr/2026/LSZ0adCum7",
-          "id": "LSZ0adCum7",
-          "title": "CCR: A Continuous Composite Reward for Efficient Reinforcement Learning-Based Jailbreak Attacks",
-          "venue": "iclr",
-          "venueLabel": "ICLR",
-          "year": 2026,
-          "status": "Reject",
-          "authors": [
-            "Lei zhang",
-            "XuYang",
-            "Chenhang HE",
-            "ZhangSiCong"
-          ],
-          "identity": "candidate",
-          "evidence_url": "",
-          "paper_url": "https://openreview.net/forum?id=LSZ0adCum7",
-          "pdf_url": "https://openreview.net/pdf?id=LSZ0adCum7",
-          "rating_mean": 3.5,
-          "rating_count": 4,
-          "first_seen": "2026-11-29T05:53:24.825916+00:00"
-        },
-        {
-          "key": "iclr/2026/5WecBhuCyF",
-          "id": "5WecBhuCyF",
-          "title": "Curing the Transitivity Curse: Shortcut Logical Reasoning via A Priori Knowledge Compilation",
-          "venue": "iclr",
-          "venueLabel": "ICLR",
-          "year": 2026,
-          "status": "Withdraw",
-          "authors": [
-            "Xianjie Mo",
-            "Youcheng Pan",
-            "Yongshuai Hou",
-            "Lei Zhang",
-            "Zhiming Li",
-            "Yang Xiang"
-          ],
-          "identity": "candidate",
-          "evidence_url": "",
-          "paper_url": "https://openreview.net/forum?id=5WecBhuCyF",
-          "pdf_url": "https://openreview.net/pdf?id=5WecBhuCyF",
-          "rating_mean": 3.0,
-          "rating_count": 4,
-          "first_seen": "2026-11-29T05:53:24.825916+00:00"
-        },
-        {
-          "key": "iclr/2026/C8HtwYkNIP",
-          "id": "C8HtwYkNIP",
-          "title": "FlatPose: An Upsampling-Free Transformer for Human Pose Estimation",
-          "venue": "iclr",
-          "venueLabel": "ICLR",
-          "year": 2026,
-          "status": "Reject",
-          "authors": [
-            "Lei Zhang",
-            "Runze Hu",
-            "Xiaohui Chu",
-            "Hanlin Cui",
-            "Yan Zhang"
-          ],
-          "identity": "candidate",
-          "evidence_url": "",
-          "paper_url": "https://openreview.net/forum?id=C8HtwYkNIP",
-          "pdf_url": "https://openreview.net/pdf?id=C8HtwYkNIP",
-          "rating_mean": 3.5,
-          "rating_count": 4,
           "first_seen": "2026-11-29T05:53:24.825916+00:00"
         },
         {
@@ -16802,30 +16733,6 @@
           "first_seen": "2026-11-29T05:53:24.825916+00:00"
         },
         {
-          "key": "iclr/2025/Bx5kcMkb8l",
-          "id": "Bx5kcMkb8l",
-          "title": "No Factor Left Behind: Towards arbitrary amount of factors in the medical cohort analysis",
-          "venue": "iclr",
-          "venueLabel": "ICLR",
-          "year": 2025,
-          "status": "Withdraw",
-          "authors": [
-            "Xuehai Wang",
-            "Xiangdong Wang",
-            "Hongyi Luo",
-            "Lei Zhang",
-            "Ping Zu",
-            "Peng Zhu"
-          ],
-          "identity": "candidate",
-          "evidence_url": "",
-          "paper_url": "https://openreview.net/forum?id=Bx5kcMkb8l",
-          "pdf_url": "https://openreview.net/pdf?id=Bx5kcMkb8l",
-          "rating_mean": 3.0,
-          "rating_count": 3,
-          "first_seen": "2026-11-29T05:53:24.825916+00:00"
-        },
-        {
           "key": "iclr/2025/iDe1mtxqK5",
           "id": "iDe1mtxqK5",
           "title": "Spatial-Mamba: Effective Visual State Space Models via Structure-Aware State Fusion",
@@ -17786,7 +17693,7 @@
       "publication_sources": {},
       "evidence_retrieved_at": "2026-12-03T16:27:11.317957+00:00",
       "verifiedCount": 31,
-      "candidateCount": 1,
+      "candidateCount": 0,
       "papers": [
         {
           "key": "acmmm/2026/577fa3a4765d3555529ace4d",
@@ -18016,31 +17923,6 @@
           "paper_url": "https://openreview.net/forum?id=qDg8KNq0Fm",
           "pdf_url": "https://openreview.net/pdf?id=qDg8KNq0Fm",
           "rating_mean": 4.0,
-          "rating_count": 4,
-          "first_seen": "2026-11-29T05:53:24.825916+00:00"
-        },
-        {
-          "key": "iclr/2026/Ty1Dflkz2J",
-          "id": "Ty1Dflkz2J",
-          "title": "Not All Experts and Tokens Matter: Selective Token-guided Expert Pruning for MoE",
-          "venue": "iclr",
-          "venueLabel": "ICLR",
-          "year": 2026,
-          "status": "Withdraw",
-          "authors": [
-            "Zeliang Zong",
-            "Kai Zhang",
-            "Yarong Wang",
-            "Zheyang Li",
-            "Wenming Tan",
-            "Ye Ren",
-            "Jilin Hu"
-          ],
-          "identity": "candidate",
-          "evidence_url": "",
-          "paper_url": "https://openreview.net/forum?id=Ty1Dflkz2J",
-          "pdf_url": "https://openreview.net/pdf?id=Ty1Dflkz2J",
-          "rating_mean": 4.5,
           "rating_count": 4,
           "first_seen": "2026-11-29T05:53:24.825916+00:00"
         },

@@ -31808,5 +31808,16 @@
       "label": "arXiv 作者稿",
       "evidence_url": "https://arxiv.org/html/2605.26243v1"
     }
+  },
+  "Ty1Dflkz2J": {
+    "related_source": {
+      "title": "Not All Experts and Tokens Matter: Selective Token-guided Expert Pruning for MoE",
+      "original_url": "https://openreview.net/forum?id=Ty1Dflkz2J",
+      "url": "https://proceedings.mlr.press/v306/zong26b.html",
+      "label": "ICML 2026 正式论文",
+      "verified_at": "2026-12-03",
+      "evidence_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/zong26b/zong26b.pdf#page=1",
+      "verification_note": "ICML 正式论文延续公开投稿的 STEP 方法和核心实验，并保留六位原作者。两个版本的题名、署名和会议状态分别展示。"
+    }
   }
 }

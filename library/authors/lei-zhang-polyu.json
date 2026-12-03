@@ -2898,6 +2898,63 @@
       ],
       "identity_evidence": "ICLR 公开投稿及 IACR 固定版作者稿的题名和五人署名顺序一致。第四作者 Lei Zhang 在该版本署名中国科学院软件研究所与密码科学技术国家重点实验室；ICLR 对应公开账户为 ~Lei_Zhang105。",
       "archived_author_index_sha256": "3f5dd3a3b6279b8807cc2390974f2073fbb42cce7c52c8aa4a937c661a602165"
+    },
+    {
+      "key": "iclr/2026/5WecBhuCyF",
+      "title": "Curing the Transitivity Curse: Shortcut Logical Reasoning via A Priori Knowledge Compilation",
+      "url": "https://openreview.net/forum?id=5WecBhuCyF",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=5WecBhuCyF",
+        "https://github.com/papercopilot/paperlists/blob/c1972ecffe42c402c3b840052d65a9d2159df6ae/iclr/iclr2026.json",
+        "https://proceedings.iclr.cc/paper_files/paper/2026/file/60f9118a849e8e9a0c67e2a36ad80ebf-Paper-Conference.pdf#page=1",
+        "https://research.polyu.edu.hk/en/persons/lei-zhang-2/"
+      ],
+      "identity_evidence": "固定版公开投稿归档的论坛 ID、题名和全体署名与本站记录一致。该署名使用 ~Lei_Zhang87。作为跟踪对象的公开账户 ~Lei_Zhang2 已用同一会议中 Many-for-Many 的正式署名和单位对应。",
+      "archived_author_index_sha256": "3f5dd3a3b6279b8807cc2390974f2073fbb42cce7c52c8aa4a937c661a602165"
+    },
+    {
+      "key": "iclr/2026/C8HtwYkNIP",
+      "title": "FlatPose: An Upsampling-Free Transformer for Human Pose Estimation",
+      "url": "https://openreview.net/forum?id=C8HtwYkNIP",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=C8HtwYkNIP",
+        "https://github.com/papercopilot/paperlists/blob/c1972ecffe42c402c3b840052d65a9d2159df6ae/iclr/iclr2026.json",
+        "https://proceedings.iclr.cc/paper_files/paper/2026/file/60f9118a849e8e9a0c67e2a36ad80ebf-Paper-Conference.pdf#page=1",
+        "https://research.polyu.edu.hk/en/persons/lei-zhang-2/"
+      ],
+      "identity_evidence": "固定版公开投稿归档的论坛 ID、题名和全体署名与本站记录一致。该署名使用 ~Lei_Zhang98。作为跟踪对象的公开账户 ~Lei_Zhang2 已用同一会议中 Many-for-Many 的正式署名和单位对应。",
+      "archived_author_index_sha256": "3f5dd3a3b6279b8807cc2390974f2073fbb42cce7c52c8aa4a937c661a602165"
+    },
+    {
+      "key": "iclr/2026/LSZ0adCum7",
+      "title": "CCR: A Continuous Composite Reward for Efficient Reinforcement Learning-Based Jailbreak Attacks",
+      "url": "https://openreview.net/forum?id=LSZ0adCum7",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=LSZ0adCum7",
+        "https://github.com/papercopilot/paperlists/blob/c1972ecffe42c402c3b840052d65a9d2159df6ae/iclr/iclr2026.json",
+        "https://proceedings.iclr.cc/paper_files/paper/2026/file/60f9118a849e8e9a0c67e2a36ad80ebf-Paper-Conference.pdf#page=1",
+        "https://research.polyu.edu.hk/en/persons/lei-zhang-2/"
+      ],
+      "identity_evidence": "固定版公开投稿归档的论坛 ID、题名和全体署名与本站记录一致。该署名使用 ~Lei_zhang106。作为跟踪对象的公开账户 ~Lei_Zhang2 已用同一会议中 Many-for-Many 的正式署名和单位对应。",
+      "archived_author_index_sha256": "3f5dd3a3b6279b8807cc2390974f2073fbb42cce7c52c8aa4a937c661a602165"
+    },
+    {
+      "key": "iclr/2025/Bx5kcMkb8l",
+      "title": "No Factor Left Behind: Towards arbitrary amount of factors in the medical cohort analysis",
+      "url": "https://jn.nutrition.org/article/S0022-3166%2826%2900250-6/abstract",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=Bx5kcMkb8l",
+        "https://github.com/berenslab/iclr-dataset/blob/e1fc67e1553d20d3b60bb58000fe6a6e1a4d3063/data/iclr26v1.parquet",
+        "https://proceedings.iclr.cc/paper_files/paper/2026/file/60f9118a849e8e9a0c67e2a36ad80ebf-Paper-Conference.pdf#page=1",
+        "https://research.polyu.edu.hk/en/persons/lei-zhang-2/",
+        "https://jn.nutrition.org/article/S0022-3166%2826%2900250-6/abstract"
+      ],
+      "identity_evidence": "固定版公开投稿归档的论坛 ID、题名和全体署名与本站记录一致。该署名使用 ~Lei_Zhang82。跟踪对象使用 ~Lei_Zhang2，已按 ICLR 2026 的 Many-for-Many 正式署名和单位核对。期刊正式署名显示，这篇投稿中的三位作者也共同参与了安徽医科大学的队列研究。",
+      "archived_author_index_sha256": "47a04232b1c229d81109a498da32dfbe0157d35d19941561924398a9106932e2"
     }
   ]
 }

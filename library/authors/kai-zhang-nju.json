@@ -2032,6 +2032,22 @@
       "identity_evidence": "出版 DOI、题名和四人署名顺序与本地记录一致。出版页将第二作者 Kai Zhang 和第三作者 Yong Yang 标为共同单位 c，作者索引为天津工业大学计算机科学与技术学院；Yong Yang 的校方主页可核对该单位。",
       "publisher_source_sha256": "cfef9f8a0d6c675d96bb83466374635d35defb346fc8736526784e414a2f0dde",
       "authorship_index_sha256": "2909657acea4e0d974d1f39e90f227a3e72f4623dd38c33aaced63ed0ec8dda7"
+    },
+    {
+      "key": "iclr/2026/Ty1Dflkz2J",
+      "title": "Not All Experts and Tokens Matter: Selective Token-guided Expert Pruning for MoE",
+      "url": "https://proceedings.mlr.press/v306/zong26b.html",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=Ty1Dflkz2J",
+        "https://github.com/papercopilot/paperlists/blob/c1972ecffe42c402c3b840052d65a9d2159df6ae/iclr/iclr2026.json",
+        "https://proceedings.iclr.cc/paper_files/paper/2026/file/93c359aee19c98479ec144ae221ac368-Paper-Conference.pdf#page=1",
+        "https://njusz.nju.edu.cn/4e/74/c53016a675444/page.htm",
+        "https://proceedings.mlr.press/v306/zong26b.html",
+        "https://raw.githubusercontent.com/mlresearch/v306/main/assets/zong26b/zong26b.pdf#page=1"
+      ],
+      "identity_evidence": "固定版公开投稿归档的论坛 ID、题名和全体署名与本站记录一致。该署名使用 ~Kai_Zhang9。作为跟踪对象的公开账户 ~Kai_Zhang8 已用同一会议中 One-Step Flow 的正式署名和单位对应。后续 ICML 论文延续 STEP 方法、核心实验和六位原作者，Kai Zhang 的正式署名单位包含海康威视。",
+      "archived_author_index_sha256": "3f5dd3a3b6279b8807cc2390974f2073fbb42cce7c52c8aa4a937c661a602165"
     }
   ]
 }

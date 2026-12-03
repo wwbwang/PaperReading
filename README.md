@@ -860,6 +860,8 @@ NeurIPS 2025 正式论文首页确认张宇伦、刘笑宏和左旺孟的 8 条�
 
 按 DOI、完整署名和作者单位排除 4 条 Pattern Recognition 同名记录，按 ICLR 的已公开投稿账户和固定版署名来源排除 2 条同名记录。27 位关注作者合计 1,155 条已核实、7 条待核实。论文详情保留原公开署名。[期刊出版登记示例](https://api.crossref.org/works/10.1016/j.patcog.2026.114901) · [ICLR 2025 公开投稿归档](https://github.com/berenslab/iclr-dataset/blob/e1fc67e1553d20d3b60bb58000fe6a6e1a4d3063/data/iclr26v1.parquet) · [IACR 作者稿](https://eprint.iacr.org/2025/1306)
 
+继续核对 ICLR 公开投稿的论坛、题名、完整署名和作者账户，排除 5 条使用其他账户的同名记录。剩余 2 条题名与公开署名已核对，作者身份待确认。STEP 的 ICLR 撤回投稿现可打开后续 ICML 2026 正式论文，两个版本分别保留自身的题名、署名与状态。[ICLR 2026 固定快照](https://github.com/papercopilot/paperlists/blob/c1972ecffe42c402c3b840052d65a9d2159df6ae/iclr/iclr2026.json) · [STEP 的 ICML 正式版](https://proceedings.mlr.press/v306/zong26b.html)
+
 ```bash
 # 论文库重建会同步更新作者索引；仅刷新首页及本地作者关联：
 python scripts/build_library.py --portal-only
