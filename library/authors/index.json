@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T09:02:29.799400+00:00",
+  "updated_at": "2026-12-03T09:18:03.676316+00:00",
   "years": [
     2025,
     2026,
@@ -39098,6 +39098,7 @@
           "identity": "candidate",
           "evidence_url": "",
           "paper_url": "https://openreview.net/forum?id=UL7UbwuqbU",
+          "arxiv_url": "https://arxiv.org/abs/2611.15574v1",
           "pdf_url": "https://openreview.net/pdf?id=UL7UbwuqbU",
           "rating_mean": null,
           "rating_count": 0,
