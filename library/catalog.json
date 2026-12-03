@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T11:39:33.156361+00:00",
+  "generated_at": "2026-12-03T11:56:19.677511+00:00",
   "venues": 24,
   "datasets": [
     {
@@ -175,7 +175,7 @@
       ],
       "status": "available",
       "message": "已缓存公开记录；字段覆盖见下方统计。",
-      "sha256": "dfccfc556f7ab1fe72010bf1742ba1bfdb8a6298d236d6369e5318016c053e33",
+      "sha256": "7427bf4a2426b013f7313d7fcf5468a46053697b24e8006a8de5d3de5e45acd4",
       "paper_count": 1519,
       "abstract_count": 1519,
       "author_count": 1519,
@@ -186,7 +186,7 @@
       "preprint_abstract_count": 0,
       "external_abstract_count": 0,
       "manifest_path": "library/acmmm/2025/manifest.json",
-      "manifest_sha256": "2103896c11f37da561e95efaa2f045d57ed222ed43cde99e4a94de52f985278b",
+      "manifest_sha256": "ef3953ddfcb97494fb4b27fa4fa53050bb312ce2ff539ef954c93390f5fcb379",
       "raw_response_count": 18
     },
     {

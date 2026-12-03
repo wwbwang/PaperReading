@@ -24884,6 +24884,7 @@
       "Satellite Workshop": "https://2026.ieeeicip.org/satellite-workshops/",
       "Runner-Up": "https://www.ieeecfm.org/",
       "Challenge Winner": "https://2026.ieeeicip.org/grand-challenges/",
+      "Challenge Third Place": "https://platform-challenges.philab.esa.int/clear-sar/leaderboard",
       "Show & Tell": "https://2026.ieeeicip.org/ieee-icip-2026-daily-program/",
       "Grand Challenge": "https://2026.ieeeicip.org/grand-challenges/"
     },
@@ -25928,6 +25929,9 @@
         "icip-2026-challenge-4004": "https://keti.re.kr/dept/press.php?at=view&idx=148358",
         "icip-2026-challenge-4060": "https://d-itlab.co.jp/en/news/#:~:text=Urban%20Elements%20ReID%20Challenge%202026",
         "icip-2026-challenge-4313": "https://it.linkedin.com/in/elena-chiricallo#:~:text=AIC-IBH%20from%20Egypt"
+      },
+      "Challenge Third Place": {
+        "icip-2026-challenge-4116": "https://platform-challenges.philab.esa.int/clear-sar/leaderboard"
       },
       "Show & Tell": {
         "166aad26dd30a040ba9d3b45": "https://2026.ieeeicip.org/ieee-icip-2026-daily-program/#paper-4503",
