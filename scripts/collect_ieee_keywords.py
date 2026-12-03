@@ -61,7 +61,7 @@ def article_numbers(edition, papers):
     return numbers
 
 
-def presentation_article_numbers(papers, cache, *, cached_only):
+def presentation_article_numbers(papers, unresolved, cache, *, cached_only):
     """Resolve journal talks through their exact publication DOIs."""
     pending = {p["doi"]: {title_key(t) for t in (p["title"], *p.get("title_aliases", ()))}
                for p in papers if re.fullmatch(r"10\.1109/[a-z0-9._-]+", p["doi"])}
@@ -69,7 +69,10 @@ def presentation_article_numbers(papers, cache, *, cached_only):
     dois = sorted(pending)
     for start in range(0, len(dois), 25):
         batch = dois[start:start + 25]
-        params = {"filter": ",".join(f"doi:{doi}" for doi in batch), "rows": len(batch), "select": "DOI,title,resource"}
+        # Keep batches stable as papers acquire keywords, so the same deposits can be replayed.
+        if unresolved.isdisjoint(batch):
+            continue
+        params = {"filter": ",".join(f"doi:{doi}" for doi in batch), "rows": len(batch), "select": "DOI,title,resource,author"}
         url = "https://api.crossref.org/works?" + urlencode(params)
         if cached_only and not cache.has(url):
             continue
@@ -81,7 +84,7 @@ def presentation_article_numbers(papers, cache, *, cached_only):
             seen.add(doi)
             title = title_key((work.get("title") or [""])[0])
             primary = (work.get("resource") or {}).get("primary") or {}
-            if title and title in pending[doi] and (match := IEEE_ARTICLE_URL.fullmatch(primary.get("URL") or "")):
+            if doi in unresolved and title and title in pending[doi] and (match := IEEE_ARTICLE_URL.fullmatch(primary.get("URL") or "")):
                 numbers[doi] = match[1]
     return numbers
 
@@ -128,22 +131,23 @@ def collect_edition(edition, cache, limit, *, journal_presentations=False):
     title_path = directory / "program-titles.jsonl"
     title_records = {row["id"]: row for row in read_entries(title_path)}
     links = publication_doi_links(venue, year, papers)
-    pending = []
+    candidates = []
     for paper in papers:
         if journal_presentations and paper.get("status") != "Journal Presentation":
             continue
         doi = (paper.get("doi") or links.get(paper["id"], "").removeprefix("https://doi.org/")).lower()
-        if doi.startswith("10.1109/") and paper["id"] not in prior and not paper.get("keywords"):
-            pending.append({**paper, "doi": doi})
+        if doi.startswith("10.1109/"):
+            candidates.append({**paper, "doi": doi})
+    pending = [p for p in candidates if p["id"] not in prior and not p.get("keywords")]
     if not pending:
         print(f"{venue}/{year}: no remaining IEEE records with verified DOI", flush=True)
         return True
 
     numbers = article_numbers(edition, pending)
     if journal_presentations:
-        unresolved = [p for p in pending if p["doi"] not in numbers]
+        unresolved = {p["doi"] for p in pending} - numbers.keys()
         crossref = Cache(directory / "raw", opener=build_opener())
-        numbers.update(presentation_article_numbers(unresolved, crossref, cached_only=limit == 0))
+        numbers.update(presentation_article_numbers(candidates, unresolved, crossref, cached_only=limit == 0))
     eligible = [paper for paper in pending if paper["doi"] in numbers]
     print(f"{venue}/{year}: {len(eligible)} pending papers with an IEEE article number", flush=True)
     counts = Counter()

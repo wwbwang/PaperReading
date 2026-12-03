@@ -53,14 +53,19 @@ class KeywordTests(unittest.TestCase):
             self.assertEqual(module.article_numbers(("icip", 2026), [direct, other]), {direct["doi"]: "11369868"})
 
         cache = Mock()
+        unresolved = {other["doi"]}
         cache.has.return_value = False
-        self.assertEqual(module.presentation_article_numbers([other], cache, cached_only=True), {})
+        self.assertEqual(module.presentation_article_numbers([direct, other], unresolved, cache, cached_only=True), {})
         cache.json.assert_not_called()
+        url = cache.has.call_args.args[0]
         cache.json.return_value = {"message": {"items": [deposit]}}
-        self.assertEqual(module.presentation_article_numbers([other], cache, cached_only=False), {other["doi"]: "11492626"})
-        self.assertIn("doi%3A10.1109%2Ftci.2026.3673616", cache.json.call_args.args[0])
+        self.assertEqual(module.presentation_article_numbers([direct, other], unresolved, cache, cached_only=False),
+                         {other["doi"]: "11492626"})
+        cache.json.assert_called_once_with(url)
+        self.assertIn("doi%3A10.1109%2Ftip.2026.3653202", url)
+        self.assertIn("doi%3A10.1109%2Ftci.2026.3673616", url)
         cache.json.return_value = {"message": {"items": [{**deposit, "title": ["Different work"]}]}}
-        self.assertEqual(module.presentation_article_numbers([other], cache, cached_only=False), {})
+        self.assertEqual(module.presentation_article_numbers([direct, other], unresolved, cache, cached_only=False), {})
 
     def test_ieee_keywords_reconcile_a_title_variant_only_with_the_full_ordered_roster(self):
         module = collect_ieee_keywords
