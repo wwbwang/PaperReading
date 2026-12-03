@@ -72335,5 +72335,23 @@
       "label": "NeurIPS 官方海报",
       "evidence_url": "https://neurips.cc/virtual/2026/poster/150943"
     }
+  },
+  "6ZgRA8gi3F": {
+    "related_source": {
+      "title": "Nearly Optimal Fixed-Confidence Best-Arm Identification with 1-Bit Feedback",
+      "original_url": "https://neurips.cc/virtual/2026/poster/155304",
+      "url": "https://neurips.cc/media/neurips-2026/Slides/155304.pdf",
+      "label": "NeurIPS 官方幻灯片",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/155304"
+    }
+  },
+  "O4bPbWcKFK": {
+    "related_source": {
+      "title": "LongScape: Advancing Long-Horizon Embodied World Models with Context-Aware MoE",
+      "original_url": "https://neurips.cc/virtual/2026/poster/153086",
+      "url": "https://neurips.cc/media/PosterPDFs/NeurIPS%202026/153086.png",
+      "label": "NeurIPS 官方海报",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/153086"
+    }
   }
 }
