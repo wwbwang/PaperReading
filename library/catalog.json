@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T02:37:50.513409+00:00",
+  "generated_at": "2026-12-03T02:59:19.124743+00:00",
   "venues": 24,
   "datasets": [
     {
@@ -4830,11 +4830,11 @@
       "label": "Pattern Recognition",
       "kind": "journal",
       "homepage": "https://www.sciencedirect.com/journal/pattern-recognition",
-      "retrieved_at": "2026-12-02T23:33:24.069287+00:00",
+      "retrieved_at": "2026-12-03T02:58:33.480694+00:00",
       "errors": [],
       "official_coverage_verified": false,
       "review_policy": "仅展示来源提供的公开评分和正文；缺失不计为零分。",
-      "api_reported_count": 2619,
+      "api_reported_count": 2616,
       "abstract_enrichment_error": null,
       "source_label": "Crossref 出版机构元数据；OpenAlex 摘要（按已发表 DOI 精确关联）",
       "abstract_enriched_count": 117,
@@ -4843,13 +4843,13 @@
       "publication_supplement": "library/publications/pr-2026.jsonl",
       "abstract_supplement": "library/abstracts/pr-2026.jsonl",
       "keyword_supplement": "library/keywords/pr-2026.jsonl",
-      "sha256": "41db0377d0325b6f3c98b7c638e24faa72f75867a0ce1c1d16f8711c6706c0dc",
-      "paper_count": 2591,
+      "sha256": "1e9bb2d51b035e405ef68ea65ddf8b9d9663646d072dd232d5ec3f940ae561b3",
+      "paper_count": 2592,
       "preprint_abstract_count": 15,
-      "abstract_count": 727,
+      "abstract_count": 728,
       "external_abstract_count": 1836,
-      "author_count": 2591,
-      "keyword_count": 20,
+      "author_count": 2592,
+      "keyword_count": 23,
       "scored_count": 0,
       "attempted_sources": [
         "https://api.crossref.org/journals/0031-3203/works?filter=from-pub-date%3A2026-01-01%2Cuntil-pub-date%3A2026-12-31%2Ctype%3Ajournal-article&rows=1000&cursor=%2A",
@@ -4869,7 +4869,7 @@
         "https://api.openalex.org/works?filter=primary_location.source.issn%3A0031-3203%2Cpublication_year%3A2026&per-page=200&page=9&select=doi%2Cabstract_inverted_index%2Cprimary_location"
       ],
       "manifest_path": "library/pr/2026/manifest.json",
-      "manifest_sha256": "2bbf294fbf41c7440aa77d945be39705850177ccb348cc6227c831915391a431",
+      "manifest_sha256": "423e76cc17b86867de1d30b6e7d399464fbdede641028de660667954e3a18e1a",
       "raw_response_count": 15
     },
     {
@@ -4878,7 +4878,7 @@
       "label": "Pattern Recognition",
       "kind": "journal",
       "homepage": "https://www.sciencedirect.com/journal/pattern-recognition",
-      "retrieved_at": "2026-12-02T23:34:09.979041+00:00",
+      "retrieved_at": "2026-12-03T02:44:08.554699+00:00",
       "errors": [],
       "official_coverage_verified": false,
       "review_policy": "仅展示来源提供的公开评分和正文；缺失不计为零分。",
@@ -4891,20 +4891,20 @@
       "publication_supplement": "library/publications/pr-2027.jsonl",
       "abstract_supplement": "library/abstracts/pr-2027.jsonl",
       "keyword_supplement": "library/keywords/pr-2027.jsonl",
-      "sha256": "4cfc1a2abc794e04dbe7e03ec11b63e5d567bd2139a99cac92d3e3663ca7dce0",
+      "sha256": "1d84f1b39bf4bf2ad9f76e8a58c90681223ef8e4f7fe071563bb4d16c0a9d6c5",
       "paper_count": 696,
       "preprint_abstract_count": 6,
       "abstract_count": 175,
       "external_abstract_count": 510,
       "author_count": 696,
-      "keyword_count": 9,
+      "keyword_count": 13,
       "scored_count": 0,
       "attempted_sources": [
         "https://api.crossref.org/journals/0031-3203/works?filter=from-pub-date%3A2027-01-01%2Cuntil-pub-date%3A2027-12-31%2Ctype%3Ajournal-article&rows=1000&cursor=%2A",
         "https://api.openalex.org/works?filter=primary_location.source.issn%3A0031-3203%2Cpublication_year%3A2027&per-page=200&page=1&select=doi%2Cabstract_inverted_index%2Cprimary_location"
       ],
       "manifest_path": "library/pr/2027/manifest.json",
-      "manifest_sha256": "815467ac86f0bff299804b9c8befe3b619f73a0b31b1fc6de2bc148975dcc1b0",
+      "manifest_sha256": "201aed8a68a7921c677ecfbc95e47a39ab55b830891b046f13643b7d0723d5fb",
       "raw_response_count": 2
     },
     {

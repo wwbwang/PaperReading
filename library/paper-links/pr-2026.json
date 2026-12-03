@@ -1615,5 +1615,25 @@
       "evidence_url": "https://www.sciencedirect.com/science/article/abs/pii/S0031320326003109",
       "verified_at": "2026-12-02"
     }
+  },
+  "e7e868113451f9cd81efb35e": {
+    "related_source": {
+      "title": "GasSeg: A lightweight real-time infrared gas segmentation network for edge devices",
+      "original_url": "https://doi.org/10.1016/j.patcog.2025.111931",
+      "url": "https://github.com/FisherYuuri/GasSeg",
+      "label": "作者代码和数据",
+      "evidence_url": "https://github.com/FisherYuuri/GasSeg/blob/cf52d5bb025d5ca8b6daa0e29a33b56909bc072f/README.md#citation",
+      "verified_at": "2026-12-03"
+    }
+  },
+  "1d14ba1a528940f0d73413a9": {
+    "related_source": {
+      "title": "FaceEditor: Text-driven and mask-constrained face attribute editing",
+      "original_url": "https://doi.org/10.1016/j.patcog.2026.113559",
+      "url": "https://github.com/Zlin0530/FaceEditor",
+      "label": "作者代码",
+      "evidence_url": "https://orca.cardiff.ac.uk/id/eprint/186087/",
+      "verified_at": "2026-12-03"
+    }
   }
 }
