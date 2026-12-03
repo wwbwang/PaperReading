@@ -1160,5 +1160,27 @@
       "evidence_url": "https://www-lmd.ist.hokudai.ac.jp/news/23831/",
       "verification_note": "北海道大学实验室的 ACCV 2026 公告列出同题和全部五位作者，与官方日程一致。"
     }
+  },
+  "42Rq7mpp9K": {
+    "related_source": {
+      "title": "VERTAG: Visual Examiner Rationales for Trademarks with Atomic Grounding",
+      "original_url": "https://openreview.net/forum?id=42Rq7mpp9K",
+      "url": "https://github.com/spaces-lalala/VERTAG",
+      "label": "作者代码与项目介绍",
+      "evidence_url": "https://accv2026.org/conference-program/#poster-1:~:text=P1-95",
+      "verified_at": "2026-12-03",
+      "verification_note": "作者仓库与官方日程的题名、七位作者及届次一致；仓库公开方法介绍、评测资源与代码，论文入口标为待发布。"
+    }
+  },
+  "1NHCa9HBlL": {
+    "related_source": {
+      "title": "Borrowed Realism: Ground-Truth Leakage in Token-Curated Autoregressive Video Generation",
+      "original_url": "https://openreview.net/forum?id=1NHCa9HBlL",
+      "url": "https://www.linkedin.com/posts/nirmal-adhikari-74b6211a3_%3F%3F%3F%3F-%3F%3F%3F%3F-accepted-4-papers-that-activity-7508010805137764352-oTRW",
+      "label": "第一作者录取说明",
+      "evidence_url": "https://accv2026.org/conference-program/#poster-1:~:text=P1-79",
+      "verified_at": "2026-12-03",
+      "verification_note": "第一作者的 ACCV 2026 录取说明与官方日程中的完整题名和七位作者一致。"
+    }
   }
 }

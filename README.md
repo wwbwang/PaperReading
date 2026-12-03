@@ -538,6 +538,8 @@ ACCV 2026 再补入 5 个作者资料入口。Robust Local Optimization 和 Chai
 
 12 月 3 日再查，CVF 论文集仍返回 404。按 212 条缺少可读摘要的记录及已知旧题名核对 DataCite 的 arXiv 登记，本次未匹配到新的作者稿。逐篇核实另补入一条作者目录的摘要入口和三条作者或院校的论文目录入口，剩 211 条暂缺摘要。另用 ACCV 2024 官方论文集的首、中、末三篇实测了现有摘要和 PDF 导入流程。 [CVF 往届论文集](https://openaccess.thecvf.com/ACCV2024?day=all) · [北海道大学录取说明](https://www-lmd.ist.hokudai.ac.jp/news/23831/) · [中研院论文目录](https://homepage.citi.sinica.edu.tw/pages/pullpull/publications_en.html)
 
+按官方日程题名及完整署名，为 VERTAG 补入作者发布的代码、方法介绍与评测资源入口，为 Borrowed Realism 补入第一作者的录取说明。两篇的正式摘要仍待公开。 [VERTAG 作者仓库](https://github.com/spaces-lalala/VERTAG) · [ACCV 官方日程](https://accv2026.org/conference-program/)
+
 ACCV 全量同步时同时读取录取名单和日程。日程变动会更新展示类型，已有论文 ID 继续有效。论文暂时从日程移除时，按录取记录、题名和全体作者核对后保留已有 OpenReview 链接。已核实的旧日程题名可用于重新关联 CVF 摘要及 PDF。遇到名单缺失或与日程无法逐篇对应时，保留上次可用的快照。
 
 12 月 1 日再核对 ACCV 2026 和 WACV 2027 的公开来源，两届 CVF 论文集入口仍未上线，WACV 官方日程仍有 1,069 篇。补入 CrossDD 和 PRISM 的固定 arXiv 入口。PRISM 的预印本把正式日程中的 Nitin Patel 写作 Nitin Singh Patel，题名、内容和其他作者一致。Will It Render? 的 arXiv 版多列一位作者，SoccerNet 2026 报告的预印本有几位作者的姓名写法不同，两篇均单独标注作者稿。DuoMamba 补入作者团队成果目录，摘要仍待公开来源。[CrossDD](https://arxiv.org/abs/2611.39264v1) · [PRISM 官方日程](https://wacv.thecvf.com/virtual/2027/poster/1709) · [PRISM 作者稿](https://arxiv.org/abs/2611.39900v1) · [Will It Render? 作者稿](https://arxiv.org/abs/2611.40949v1) · [SoccerNet 作者目录](https://jyrao.github.io/publication/2026-07-08-soccernet-2026-challenges-results) · [DuoMamba 作者团队目录](https://suanlab.com/publication/#:~:text=DuoMamba)
@@ -712,6 +714,8 @@ NTIRE 2026 的 195-2、203-2、260-1、268-2 海报可打开正式挑战报告�
 NTIRE 2026 的奖项筛选新增 20 条论文或海报记录上的 22 项挑战赛获奖标签。按组委会证书的具体赛道及获奖人，与 CVF 正式论文或主办方赛报核对。WaveletSR 在两个赛道分别获第一、第三，保留两个标签。海报和单篇阅读页的奖项标签直接链接对应证书页。[组委会证书](https://cvlai.net/ntire/2026/NTIRE2026awards_certificates.pdf)
 
 海报 195-2 的详情已链接 CVF 官方挑战报告第 7.3 节。报告的参考文献 [85] 列出海报原题和两位作者，站内仍保留官方海报日程作为原始记录。[官方挑战报告](https://openaccess.thecvf.com/content/CVPR2026W/NTIRE/papers/Seizinger_The_First_Controllable_Bokeh_Rendering_Challenge_at_NTIRE_2026_CVPRW_2026_paper.pdf#page=6)
+
+复核 NTIRE 2026 赛报第 4.4 节，将海报 268-2 的链接标签更正为 YuFans。ICASSP 2026 第 18819 号卫星工作坊报告另提供同一团队的 EUSIPCO 2025 相关论文入口，报告摘要仍待公开。 [NTIRE 赛报第 4.4 节](https://arxiv.org/html/2604.10532v1#S4.SS4) · [ICASSP 官方场次](https://cmsworkshops.com/ICASSP2026/view_session.php?SessionID=1540) · [EUSIPCO 正式论文](https://eurasip.org/Proceedings/Eusipco/Eusipco2025/pdfs/0001273.pdf#page=1)
 
 AIM 2025 的 CVF 论文集收录 23 篇，均列入官方海报日程，其中 19 篇有展板号、11 篇同时有口头报告。另收录 AIM 50、51、54、56 四项与 Mobile AI 联合的挑战报告。四项均有官方口头报告和海报场次，站内展示日程所列姓名。AIM 50 与 AIM 54 在站内展示同一挑战的正式报告摘要。两篇报告发布于 CVPR 2025 Mobile AI Workshop，详情链接到 CVF 可查看正式题名和完整署名。AIM 51 与 AIM 56 的正式出版及摘要待核实。 12 月 1 日核对，Mobile AI 2025 官网所链的移动端去噪与扩散赛页面均已显示 2026 年，本站保留 AIM 2025 日程的原记录。 [Mobile AI 2025 挑战目录](https://ai-benchmark.com/workshops/mai/2025/)海报 AIM 15 的旧题名 *Self-Controlled Diffusion for Denoising in Scientific Imaging* 可搜索到正式发表的 DIFFRACT，论文详情也提供 arXiv 入口。[官方日程](https://cvlai.net/aim/2025/#schedule) · [CVF 论文集](https://openaccess.thecvf.com/ICCV2025_workshops/AIM) · [arXiv 版本记录](https://arxiv.org/abs/2504.16951)
 

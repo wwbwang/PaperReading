@@ -7218,5 +7218,16 @@
       "url": "https://github.com/Keyan786/EEG-AAD-ICASSP-2026-CHALLENEGE",
       "label": "作者代码"
     }
+  },
+  "icassp-2026-program-18819": {
+    "related_source": {
+      "title": "A Dynamic Time Warping Application to Enhance Spacecraft Navigation in Lunar Environments",
+      "original_url": "https://cmsworkshops.com/ICASSP2026/view_paper.php?PaperNum=18819",
+      "url": "https://eurasip.org/Proceedings/Eusipco/Eusipco2025/pdfs/0001273.pdf#page=1",
+      "label": "同一团队的 EUSIPCO 2025 相关论文",
+      "evidence_url": "https://cmsworkshops.com/ICASSP2026/view_session.php?SessionID=1540",
+      "verified_at": "2026-12-03",
+      "verification_note": "同组作者的 EUSIPCO 2025 论文提供时间规整与 GNSS 导航的相关研究。该入口保留论文原有会议年份和题名，ICASSP 2026 报告摘要仍待核实。"
+    }
   }
 }
