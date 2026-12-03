@@ -26,12 +26,17 @@ export function ReviewTable({ paper, reviews, fields, metadata }) {
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState("");
   const request = useRef(null);
+  const unmatchedHeading = useRef(null);
   const notes = (result?.reviews ?? []).filter(note => note.sections.length);
   const columns = fields?.length ? fields : ["rating"];
   const { byScore, unmatched } = matchReviewNotes(reviews, notes);
   const attempted = result || error || busy;
   const needsVerification = ["verification_required", "login_required"].includes(result?.browser_status);
   const sourceUrl = needsVerification ? paper.paper_url : result?.source_url || paper.paper_url;
+  const showUnmatched = unmatched.length ? () => {
+    unmatchedHeading.current?.focus({ preventScroll: true });
+    unmatchedHeading.current?.scrollIntoView({ block: "nearest" });
+  } : undefined;
 
   async function load(refresh = false) {
     if (request.current || (result && !refresh)) return;
@@ -64,10 +69,13 @@ export function ReviewTable({ paper, reviews, fields, metadata }) {
         <caption className="iclr-sr-only">{paper.title} 的评分和公开评价，点击首列评分展开评价</caption>
         <thead><tr>{columns.map(field => <th key={field} scope="col">{field === "rating" ? "总评分" : field[0].toUpperCase() + field.slice(1)}</th>)}</tr></thead>
         <tbody>{reviews.map((review, i) =>
-          <ReviewPreview key={`${i}-${review.reviewer}`} review={review} notes={byScore[i]} index={i} fields={columns} result={result} load={load} />)}</tbody>
+          <ReviewPreview key={`${i}-${review.reviewer}`} review={review} notes={byScore[i]} index={i} fields={columns}
+            result={result} load={load} showUnmatched={showUnmatched} />)}</tbody>
       </table></div>}
     {unmatched.length > 0 && <div className="iclr-review-body">
-      {reviews.length > 0 && <h4>其他公开审稿意见</h4>}
+      {reviews.length > 0 && <h4 ref={unmatchedHeading} tabIndex={-1}>
+        {unmatched.length === notes.length ? "公开审稿意见" : "其他公开审稿意见"}
+      </h4>}
       <ReviewList notes={unmatched} />
     </div>}
     {sourceUrl && (error || result?.status === "empty" || needsVerification) && <p><a href={sourceUrl}
@@ -75,7 +83,7 @@ export function ReviewTable({ paper, reviews, fields, metadata }) {
   </>;
 }
 
-function ReviewPreview({ review, notes, index, fields, result, load }) {
+function ReviewPreview({ review, notes, index, fields, result, load, showUnmatched }) {
   const [open, setOpen] = useState(false);
   const panelId = useId();
   const [firstField, ...otherFields] = fields;
@@ -91,7 +99,10 @@ function ReviewPreview({ review, notes, index, fields, result, load }) {
     </tr>
     {open && <tr className="iclr-review-detail-row"><td colSpan={fields.length}>
       <div id={panelId} className="iclr-review-body" role="region" aria-label={label}>
-        {result?.status === "available" && !notes.length && <p className="iclr-muted">未找到能与这条评分快照对应的公开评价。</p>}
+        {result?.status === "available" && !notes.length && <>
+          <p className="iclr-muted">这条评分快照尚未关联到审稿正文。</p>
+          {showUnmatched && <button type="button" className="iclr-button" onClick={showUnmatched}>查看本篇公开审稿意见</button>}
+        </>}
         <ReviewNotes notes={notes} snapshotRating={review.rating} />
       </div>
     </td></tr>}
