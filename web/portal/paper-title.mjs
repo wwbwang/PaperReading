@@ -1,4 +1,4 @@
-import { abstractParts, normalizeTex } from "/author-assets/abstract-math.mjs";
+import { abstractParts, mathOptions, normalizeTex } from "/author-assets/abstract-math.mjs";
 
 function appendParts(node, parts, katex) {
   for (const part of parts) {
@@ -11,7 +11,7 @@ function appendParts(node, parts, katex) {
       node.append(part.text);
     } else {
       const span = document.createElement("span");
-      try { katex.render(normalizeTex(part.tex), span, { trust: false, throwOnError: true, strict: "ignore", maxExpand: 1000, maxSize: 20 }); }
+      try { katex.render(normalizeTex(part.tex), span, mathOptions(part.display)); }
       catch { span.textContent = part.source; }
       node.append(span);
     }

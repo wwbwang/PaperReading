@@ -46,8 +46,25 @@ export function reflowAbstractText(text) {
 // Some public reviews contain a literal extra escape before text/formatting
 // commands. Repair those commands for display without decoding TeX row breaks.
 export function normalizeTex(tex) {
+  const wrapped = /^\\\(([\s\S]*?)\\\)$/.exec(tex.trim());
+  if (wrapped && !/\\[()]/.test(wrapped[1])) tex = wrapped[1];
   return tex.replace(/(?<!\\)\\\\(?=(?:textbf|textit|textnormal|textrm|textsf|texttt|mathbf|mathrm|mathit|mathcal|mathbb|boldsymbol|operatorname|frac|dfrac|tfrac|sqrt)\b)/g, "\\")
     .replace(/(?<!\\)\\(textemdash|textendash)\b(?:\{\})?/g, (_, name) => `\\text{${dashes[name]}}`);
+}
+
+export function mathOptions(displayMode) {
+  return {
+    displayMode, output: "htmlAndMathml", trust: false,
+    throwOnError: true, strict: "ignore", maxExpand: 1000, maxSize: 20,
+    // KaTeX extends the supplied object with macros defined by the source.
+    // Give each formula its own object so definitions cannot leak between papers.
+    macros: {
+      "\\mbox": "\\text{#1}",
+      "\\ensuremath": "\\text{\\(#1\\)}",
+      "\\textless": "\\text{<}",
+      "\\textgreater": "\\text{>}",
+    },
+  };
 }
 
 function escaped(text, index) {

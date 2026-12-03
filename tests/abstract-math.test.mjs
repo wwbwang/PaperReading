@@ -1,6 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { abstractParts, normalizeTex, reflowAbstractText, unwrapLatexAbstract } from "../web/src/content/dashboard/abstract-math.mjs";
+import { abstractParts, mathOptions, normalizeTex, reflowAbstractText, unwrapLatexAbstract } from "../web/src/content/dashboard/abstract-math.mjs";
 import katex from "../web/src/content/assets/katex/katex.mjs";
 
 test("LaTeX abstract wrappers preserve all paragraphs and formulas", () => {
@@ -66,6 +66,37 @@ test("literal double-escaped review formatting renders without changing matrix r
   assert.equal(normalizeTex(matrix), matrix);
   const newlineThenCommand = String.raw`a\\\textbf{b}`;
   assert.equal(normalizeTex(newlineThenCommand), newlineThenCommand);
+});
+
+test("nested typewriter styles render without losing bold or italic", () => {
+  for (const [tex, style] of [
+    [String.raw`\texttt{\textbf{Honey}}`, "texttt textbf"],
+    [String.raw`\textbf{\texttt{foo\_ bar}}`, "texttt textbf"],
+    [String.raw`\texttt{\textit{italic \textbf{bold}}}`, "texttt textbf textit"],
+  ]) {
+    const source = "$" + tex + "$";
+    const [part] = abstractParts(source);
+    assert.equal(part.source, source);
+    assert.ok(katex.renderToString(normalizeTex(part.tex), mathOptions(false)).includes(style));
+  }
+});
+
+test("redundant inline delimiters and standard author commands render as math", () => {
+  const [part] = abstractParts(String.raw`$\( O(n^3) \)$`);
+  assert.equal(normalizeTex(part.tex).trim(), "O(n^3)");
+  assert.match(katex.renderToString(normalizeTex(part.tex), mathOptions(false)), /<msup>/);
+  const text = String.raw`\mbox{RadDiff}\,\textless\,\ensuremath{x_2}\,\textgreater`;
+  const html = katex.renderToString(normalizeTex(text), mathOptions(false));
+  assert.match(html, /<mtext>RadDiff<\/mtext>/);
+  assert.match(html, /&lt;/);
+  assert.match(html, /<msub>/);
+  assert.match(html, /&gt;/);
+});
+
+test("custom definitions stay local to the formula that declares them", () => {
+  const options = mathOptions(false);
+  katex.renderToString(String.raw`\gdef\paperLocal{x}\paperLocal`, options);
+  assert.throws(() => katex.renderToString(String.raw`\paperLocal`, mathOptions(false)), /Undefined control sequence/);
 });
 
 test("inline and display math, escaped delimiters, braces, and paragraphs", () => {

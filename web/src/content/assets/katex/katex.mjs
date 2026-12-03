@@ -3628,6 +3628,11 @@ function setFontMetrics(fontName, metrics) {
  * built using `Make extended_metrics`.
  */
 function getCharacterMetrics(character, font, mode) {
+  // PaperReading: browsers synthesize bold and italic in KaTeX_Typewriter.
+  // Use that family's regular metrics when the styled variants lack a table.
+  if (!fontMetricsData[font] && /^Typewriter-(?:Bold|Italic|BoldItalic)$/.test(font)) {
+    font = "Typewriter-Regular";
+  }
   if (!fontMetricsData[font]) {
     throw new Error("Font metrics not found for font: " + font + ".");
   }
