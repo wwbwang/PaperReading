@@ -2819,5 +2819,32 @@
       "label": "官方日程列出的资源",
       "evidence_url": "https://wacv.thecvf.com/virtual/2027/poster/2196"
     }
+  },
+  "2c9176c19b50356c4a750c19": {
+    "related_source": {
+      "title": "When Iteration Cannot Help: Single-Pass Missing-Modality MRI Synthesis and What Actually Limits It",
+      "original_url": "https://wacv.thecvf.com/virtual/2027/poster/2238",
+      "url": "https://github.com/genmilab/PRIMED",
+      "label": "官方日程列出的资源",
+      "evidence_url": "https://wacv.thecvf.com/virtual/2027/poster/2238"
+    }
+  },
+  "4d02d0252433b2ce1fdcea3c": {
+    "related_source": {
+      "title": "VoD-3DGS: View-Dependent Opacity for 3D Gaussian Splatting In the Wild",
+      "original_url": "https://wacv.thecvf.com/virtual/2027/poster/1712",
+      "url": "https://futuramistic.github.io/vod/",
+      "label": "官方日程列出的资源",
+      "evidence_url": "https://wacv.thecvf.com/virtual/2027/poster/1712"
+    }
+  },
+  "b6ad7fe84600f43c1ff1c0cc": {
+    "related_source": {
+      "title": "An Annotation-Free Framework for Model Ranking in Unlabeled Target Environments via Generative Surrogates",
+      "original_url": "https://wacv.thecvf.com/virtual/2027/poster/2491",
+      "url": "https://github.com/sronast/vmr_wacv",
+      "label": "官方日程列出的资源",
+      "evidence_url": "https://wacv.thecvf.com/virtual/2027/poster/2491"
+    }
   }
 }

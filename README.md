@@ -540,6 +540,8 @@ WACV 2027 本地保留 1,075 篇记录，其中 408 篇可直接打开 arXiv。1
 
 12 月 1 日再核对 arXiv 元数据。ACCV 2026 的 MFilter 新增固定版本入口，题名和作者名单与官方日程匹配。WACV 2027 补入 9 个单独标注的作者稿入口，包括 SCCV-6D、MADJEPA 和 Rain Beyond Streaks。逐篇核对了题名、摘要内容、主要署名及作者稿所列会议年份，详情沿用官方日程的作者和摘要。[MFilter 作者稿](https://arxiv.org/abs/2611.37076v1) · [SCCV-6D 作者稿](https://arxiv.org/abs/2611.25819v1) · [MADJEPA 作者稿](https://arxiv.org/abs/2611.25194v2) · [WACV 官方日程](https://wacv.thecvf.com/virtual/2027)
 
+12 月 3 日核对 WACV 2027 的 1,069 条官方日程，新增 PRIMED、VoD-3DGS 和 Generative Surrogates 的项目入口。按题名及完整署名关联，当届 CVF 正式论文集仍未上线。 [WACV 官方录取名单](https://wacv.thecvf.com/Conferences/2027/AcceptedPapers)
+
 WACV 2027 论文集上线后，运行 `python scripts/sync_library.py --venues wacv --years 2027 --refresh-sources` 从 CVF 更新。正式论文按当前或已核实的旧日程题名与完整署名唯一对应时，沿用论文 ID，保留书签、阅读状态和已核实的项目及代码入口。列表展示出版题名，日程题名仍可搜索。正式摘要缺失时，继续展示已有的日程摘要及其来源。匹配到正式论文的历史记录会移除已失效的日程链接。[WACV 官方发布安排](https://wacv.thecvf.com/Conferences/2027/AuthorGuides)
 
 WACV 2027 的历史记录 Sparse Groundings 已关联 ICML 2026 Mechanistic Interpretability 工作坊官方海报。按相同题名、共同作者和摘要内容核对两版。工作坊版另列一位作者。论文详情保留 WACV 历史记录的署名和待核实状态。[工作坊官方海报](https://mechinterpworkshop.com/posters/virtual/#:~:text=Sparse%20Groundings) · [作者主页](https://pipeparodi.com/)
@@ -727,6 +729,8 @@ python scripts/author_tracking.py --refresh-profiles
 `library/conference-statistics.json` 保存每届会议的核实数字、统计口径、来源和核实日期。缺少官方总投稿数时，首页显示带“收录”标记的本地论文数，详情页的数据来源栏注明收录范围。录取优先使用已核实数字，其次使用标为“本地”的录取记录数。评审结果待定时显示“待定”。只有同口径的录取和投稿数都已核实时才计算录取率。更新官方投稿数后，重新构建对应的会议与年份以同步首页和详情页。
 
 AAAI 2027 主技术赛道暂按作者公开转述的通知统计显示 **5,545 篇录取、42,024 篇全文送审，送审录取率 13.19%**。主页标明「作者披露」，详情列出统计来源与大会通知日程。正式逐篇录取名单仍待会议发布。 [作者 Akshay Vyas](https://akshay25vyas.github.io/#publications) · [作者 Tanjim Ahmed](https://bd.linkedin.com/in/tanjim-ahmed-6a6456279) · [AAAI 官方通知日程](https://aaai.org/conference/aaai/aaai-27/main-technical-track-call/)
+
+12 月 3 日，Crossref 的 AAAI 出版目录仍无 2027 年论文。组委会要求录取论文于 12 月 14 日提交定稿，正式论文由 AAAI Digital Library 发布。 [AAAI 官方出版安排](https://aaai.org/conference/aaai/aaai-27/paper-publication-and-conference-attendance/)
 
 ICML 2025 的官方 Fact Sheet 公布主会录取 3,260 篇、录取率约 27%；RIKEN AIP 公告明确分母为 12,107 篇，计算为 26.93%。本地论文目录还收录立场论文、同意公开的拒稿及受邀期刊论文。首页主赛道录取率使用会议统计，论文页显示本地收录范围。
 
