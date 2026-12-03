@@ -22,7 +22,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 from scripts.daily_papers import refresh_daily_feed_periodically
 from scripts.openreview_tracks import paper_review_track
-from scripts.paper_links import publication_exclusions, valid_forum
+from scripts.paper_links import program_resource_url, publication_exclusions, valid_forum, verified_links
 from scripts.review_text import REVIEW_VENUES, retrieve
 from scripts.review_coverage import live_coverage
 from scripts.paper_keywords import author_search_text, keyword_search_text
@@ -32,7 +32,7 @@ from scripts.snapshot_indexes import index_available, open_search_index
 from scripts.search_index import exclude_rows, search_paper_ids, search_rows
 from scripts.search_subtopics import expand_parent, expansion_candidates, matched_direction, matches_parent
 from scripts.browser_viewer import proxy_browser
-from scripts.paper_venues import valid_dataset
+from scripts.paper_venues import VENUES, valid_dataset
 
 
 def dashboard_snapshot_name(path, file_version):
@@ -520,8 +520,7 @@ class DashboardHandler(SimpleHTTPRequestHandler):
                             self.end_headers()
                             return None
                     source_year, source_id = key
-                self.send_error(404, "Unknown paper in this edition")
-                return None
+                return self.unavailable_paper(venue, year, paper_id)
             record = json.loads(row[0])
             template = (root / "_paper-reader.html").read_text()
         except (OSError, sqlite3.Error, ValueError):
@@ -531,10 +530,39 @@ class DashboardHandler(SimpleHTTPRequestHandler):
         payload = json.dumps({**record, "metadata": metadata}, ensure_ascii=False, separators=(",", ":")).replace("<", "\\u003c")
         fields = {"__TITLE__": html.escape(record["paper"]["title"]), "__PAPER__": payload}
         body = re.sub(r"__TITLE__|__PAPER__", lambda match: fields[match[0]], template).encode()
+        return self.paper_html(200, body)
+
+    def unavailable_paper(self, venue, year, paper_id):
+        edition = html.escape(f"{VENUES[venue][0]} {year}")
+        link = verified_links(venue, year).get(paper_id, {})
+        source = program_resource_url(link.get("paper_url"))
+        forum = link.get("forum_id") or (paper_id if venue == "iclr" else "")
+        if not source and valid_forum(forum):
+            source = f"https://openreview.net/forum?id={forum}"
+        source_link = f'<a href="{html.escape(source)}">在原始来源查找 ↗</a>' if source else ""
+        body = f"""<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>论文暂未收录 · PaperReading</title>
+<link rel="stylesheet" href="/library.css">
+<header class="topbar"><a class="brand" href="/">PaperReading</a></header>
+<main>
+  <header class="library-intro"><div><h1>论文暂未收录</h1><p>{edition}</p></div></header>
+  <section class="empty-state">
+    <p>当前快照找不到这篇论文。</p>
+    <p><a href="/{venue}/{year}/">返回 {edition}</a> · <a href="/reading-list/">待阅读</a>
+      {f' · {source_link}' if source_link else ''}</p>
+  </section>
+</main>
+</html>"""
+        return self.paper_html(404, body.encode())
+
+    def paper_html(self, status, body):
         compressed = self.accepts_gzip()
         if compressed:
             body = gzip.compress(body, compresslevel=3)
-        self.send_response(200)
+        self.send_response(status)
         self.send_header("Content-Type", "text/html; charset=utf-8")
         self.send_header("Content-Length", str(len(body)))
         self.send_header("Cache-Control", "no-cache")

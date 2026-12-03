@@ -170,6 +170,36 @@ class PaperReadingTests(unittest.TestCase):
             with self.client.open(self.url + "/iclr/2027/?paper=older") as response:
                 self.assertEqual(response.url, self.url + "/iclr/2027/?paper=xyz")
 
+    def test_missing_bookmark_shows_edition_and_an_available_source(self):
+        venue = Path(self.temp.name) / "cvpr/2027"
+        venue.mkdir(parents=True)
+        self.addCleanup(shutil.rmtree, venue)
+        shutil.copyfile(Path(self.temp.name) / "iclr/2027/_reader.sqlite3", venue / "_reader.sqlite3")
+        forum = "abCDe12345"
+        official = "https://example.org/paper?id=1&source=proceedings"
+        links = {"older": {"paper_url": official}, "unsafe": {"paper_url": "javascript:alert(1)"}}
+        for path, source in (
+            (f"iclr/2027/?paper={forum}", f"https://openreview.net/forum?id={forum}"),
+            ("cvpr/2027/?paper=older", official.replace("&", "&amp;")),
+            (f"cvpr/2027/?paper={forum}", ""),
+            ("cvpr/2027/?paper=unsafe", ""),
+        ):
+            with self.subTest(path=path), patch("scripts.serve_paperreading.verified_links", return_value=links):
+                with self.assertRaises(HTTPError) as error:
+                    self.client.open(Request(f"{self.url}/{path}", headers={"Accept-Encoding": "gzip"}))
+                with error.exception as response:
+                    self.assertEqual(response.code, 404)
+                    self.assertEqual(response.headers["Content-Encoding"], "gzip")
+                    body = gzip.decompress(response.read()).decode()
+                self.assertIn("当前快照找不到这篇论文", body)
+                self.assertIn(f'href="/{path.split("?")[0]}"', body)
+                self.assertIn('href="/reading-list/"', body)
+                if source:
+                    self.assertIn(f'href="{source}"', body)
+                else:
+                    self.assertNotIn("在原始来源查找", body)
+                self.assertNotIn("Full abstract.", body)
+
     def test_paper_detail_is_small_and_scoped_to_edition_and_revision(self):
         path = self.url + "/api/paper-detail?"
         params = dict(conference="iclr", year=2027, revision=self.revision, paper_id="xyz")
