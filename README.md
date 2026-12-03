@@ -357,6 +357,8 @@ python scripts/backup_papers.py restore .runtime/review-backups/paper-snapshots.
 
 同日合入新登记的期刊论文和 IEEE 作者关键词后，备份覆盖 156,249 条记录，其中 97,708 条有关键词。218 个文件均通过独立恢复，恢复数据中的三本 IEEE 期刊摘要计数与线上快照一致。
 
+补齐下一批 IEEE 作者词后，备份中的关键词覆盖增至 97,976 篇。再次独立恢复全部 218 个文件，并核对本次更新的四届会议的作者词覆盖数。
+
 ## 抓取、更新与运行
 
 抓取和服务脚本使用 Python 3.10+ 标准库；网站构建使用已安装的 Data 仪表盘组件及 Node.js 24。首次构建单篇阅读器时会按 `tools/reader/package-lock.json` 安装依赖，也可先运行 `npm ci --prefix tools/reader`。以下命令在项目根目录执行。抓取器默认年份为 **2027**；网站构建默认同时生成 **2026 和 2027**。
@@ -797,6 +799,8 @@ CVPR 2025 主会和 CVPR 2026 Findings 分两批核对，累计分别补入 71 �
 另一批 IEEE 补入 CVPR 2025 主会 37 篇、CVPR 2026 Findings 40 篇、ICCV 2025 的 40 篇及 WACV 2026 主会 45 篇，覆盖数分别为 207、232、144 和 45 篇。ICCV 两篇的 IEEE 题名在核对文章编号、DOI 和完整署名后成为可搜索的别名。[ICCV 题名核对记录](library/iccv/2025/program-titles.jsonl)
 
 12 月 3 日再从 IEEE Xplore 补入 150 篇论文的作者关键词，分别来自 CVPR 2025 主会 33 篇、CVPR 2026 Findings 36 篇、ICCV 2025 主会 42 篇和 WACV 2025 主会 39 篇。ICCV 与 WACV 各新增一个经 DOI、文章编号和完整署名核对的可搜索题名。 [CVPR Findings 词条示例](https://ieeexplore.ieee.org/abstract/document/11698322/keywords) · [WACV 词条示例](https://ieeexplore.ieee.org/abstract/document/10943501/keywords)
+
+同日再补入 CVPR 2025 主会 68 篇、CVPR 2026 Findings 68 篇、ICCV 2025 主会 66 篇和 WACV 2026 主会 66 篇的作者关键词。IEEE 将多项作者词用分号合成一项时，采集器逐词展开。用 `--limit 0` 重读已有页面，补回当中 10 篇此前遗漏的词组。 [CVPR 作者词示例](https://ieeexplore.ieee.org/abstract/document/11094819/keywords) · [ICCV 作者词示例](https://ieeexplore.ieee.org/abstract/document/11443324/keywords)
 
 按 CVF 论文入口、IEEE DOI 和作者名单复核后，为 CVPR 2025 主会和 CVPR 2026 Findings 各补入 21 条可搜索的出版题名。OmniPSD 按 IEEE 和作者稿修正显示题名，保留 CVF 的 OminPSD 写法作为别名，并提供固定版作者稿入口。更新题名后可用 `--limit 0` 从已保存的 IEEE 页面重新核对关键词。 [IEEE 出版登记](https://doi.org/10.1109/cvprf71909.2026.00405) · [OmniPSD 作者稿](https://arxiv.org/abs/2512.09247v1)
 
