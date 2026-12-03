@@ -1,3 +1,5 @@
+import { PAPER_READING_PREFIX, READING_GROUPS_KEY } from "./paper-reading-state.mjs";
+
 let dismissMenu;
 
 export function openReadingGroupMenu(event, reading, paper, onChange) {
@@ -15,7 +17,11 @@ export function openReadingGroupMenu(event, reading, paper, onChange) {
   const menu = document.createElement("div");
   menu.popover = "manual";
   const listeners = new AbortController();
+  const attachment = new MutationObserver(() => {
+    if (!trigger.isConnected) dismiss();
+  });
   function dismiss() {
+    attachment.disconnect();
     listeners.abort();
     menu.remove();
     dismissMenu = undefined;
@@ -71,6 +77,10 @@ export function openReadingGroupMenu(event, reading, paper, onChange) {
   document.addEventListener("pointerdown", event => {
     if (!menu.contains(event.target)) dismiss();
   }, { capture: true, signal: listeners.signal });
+  window.addEventListener("storage", event => {
+    if (event.key === null || event.key === READING_GROUPS_KEY || event.key.startsWith(PAPER_READING_PREFIX)) dismiss();
+  }, { signal: listeners.signal });
+  window.addEventListener("pagehide", dismiss, { signal: listeners.signal });
   document.addEventListener("keydown", event => {
     if (event.key === "Escape") {
       event.preventDefault();
@@ -79,6 +89,7 @@ export function openReadingGroupMenu(event, reading, paper, onChange) {
     }
   }, { signal: listeners.signal });
   document.body.append(menu);
+  attachment.observe(document.body, { childList: true, subtree: true });
   dismissMenu = dismiss;
   menu.showPopover();
   const bounds = trigger.getBoundingClientRect();
