@@ -752,7 +752,7 @@ python scripts/author_tracking.py --refresh-profiles
 
 `library/conference-statistics.json` 保存每届会议的核实数字、统计口径、来源和核实日期。缺少官方总投稿数时，首页显示带“收录”标记的本地论文数，详情页的数据来源栏注明收录范围。录取优先使用已核实数字，其次使用标为“本地”的录取记录数。评审结果待定时显示“待定”。只有同口径的录取和投稿数都已核实时才计算录取率。更新官方投稿数后，重新构建对应的会议与年份以同步首页和详情页。
 
-AAAI 2027 主技术赛道暂按作者公开转述的通知统计显示 **5,545 篇录取、42,024 篇全文送审，送审录取率 13.19%**。主页标明「作者披露」，详情列出统计来源与大会通知日程。正式逐篇录取名单仍待会议发布。 [作者 Akshay Vyas](https://akshay25vyas.github.io/#publications) · [作者 Tanjim Ahmed](https://bd.linkedin.com/in/tanjim-ahmed-6a6456279) · [AAAI 官方通知日程](https://aaai.org/conference/aaai/aaai-27/main-technical-track-call/)
+AAAI 2027 主技术赛道暂按作者公开转述的通知统计显示 **5,545 篇录取、42,024 篇全文送审，送审录取率 13.19%**。RWTH Aachen 的录取团队公告亦公布相同数字。主页标明「作者披露」，详情列出统计来源与大会通知日程。正式逐篇录取名单仍待会议发布。 [RWTH Aachen 录取团队公告](https://moves.rwth-aachen.de/news/2026-12-01-paper-accepted-at-aaai-27/) · [作者 Akshay Vyas](https://akshay25vyas.github.io/#publications) · [作者 Tanjim Ahmed](https://bd.linkedin.com/in/tanjim-ahmed-6a6456279) · [AAAI 官方通知日程](https://aaai.org/conference/aaai/aaai-27/main-technical-track-call/)
 
 12 月 3 日，Crossref 的 AAAI 出版目录仍无 2027 年论文。组委会要求录取论文于 12 月 14 日提交定稿，正式论文由 AAAI Digital Library 发布。 [AAAI 官方出版安排](https://aaai.org/conference/aaai/aaai-27/paper-publication-and-conference-attendance/)
 

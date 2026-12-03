@@ -340,9 +340,13 @@
     "submitted": 42024,
     "submitted_label": "送审",
     "author_reported_statistics": true,
-    "scope": "AAAI 2027 主技术赛道的录取和全文送审数由不同论文的作者公开转述。大会公告和逐篇录取名单仍待发布",
-    "verified_at": "2026-12-02",
+    "scope": "AAAI 2027 主技术赛道的录取和全文送审数来自论文作者公开披露，RWTH Aachen 录取团队亦公布了相同数字。大会统计公告和逐篇录取名单仍待发布。",
+    "verified_at": "2026-12-03",
     "sources": [
+      {
+        "label": "RWTH Aachen 录取团队公告（5,545 篇录取，42,024 篇投稿）",
+        "url": "https://moves.rwth-aachen.de/news/2026-12-01-paper-accepted-at-aaai-27/"
+      },
       {
         "label": "Akshay Vyas 的公开录取说明",
         "url": "https://akshay25vyas.github.io/#publications"
