@@ -613,7 +613,15 @@
   "dBCQGaTEVl": {
     "arxiv_url": "https://arxiv.org/abs/2607.25390v1",
     "arxiv_title": "Noise-Free One-Step LoRA for Task-Driven Image Restoration with Diffusion Priors",
-    "arxiv_author_roster_hash": "8847d820c9c089e8106014dc2d257812acfc55e7c3528b80a36816938ac9b47c"
+    "arxiv_author_roster_hash": "8847d820c9c089e8106014dc2d257812acfc55e7c3528b80a36816938ac9b47c",
+    "related_source": {
+      "title": "Noise-Free One-Step LoRA for Task-Driven Image Restoration with Diffusion Priors",
+      "original_url": "https://openreview.net/forum?id=dBCQGaTEVl",
+      "url": "https://github.com/JaehaKim97/NOLA-IR",
+      "label": "作者公开代码与模型",
+      "evidence_url": "https://jaehakim97.github.io/",
+      "verified_at": "2026-12-03"
+    }
   },
   "fGQZ4Vuryo": {
     "arxiv_author_roster_hash": "c329c27ef7e33671214e0ba226104ea7d5fafd531795b832155682b9c04d325f",
@@ -1092,5 +1100,35 @@
     "arxiv_title": "Label by Looking, Steer by Thinking: Visual Concept Labeling and Intervention",
     "arxiv_author_roster_hash": "ebeec4aa4f14ad055ae40fd01474c7508c95632ad2dfd35604a0fc6203963262",
     "source_url": "https://arxiv.org/abs/2612.00783v1"
+  },
+  "V4GJXoWu9T": {
+    "related_source": {
+      "title": "Learning Across Layers and Time for Deepfake Detection",
+      "original_url": "https://openreview.net/forum?id=V4GJXoWu9T",
+      "url": "https://github.com/Krishna-Nohwal/Learning-Across-Layers-and-Time-for-Deepfake-Detection",
+      "label": "作者公开代码",
+      "evidence_url": "https://manifund.org/projects/travel-funds-for-undergrad-to-present-research-paper--accv-2026-in-osaka-japan",
+      "verified_at": "2026-12-03"
+    }
+  },
+  "Ycee9ImetL": {
+    "related_source": {
+      "title": "MomentumDiff: Risk-Adaptive Momentum and Tangent-Projected Safety Priors for End-to-End Diffusion Planning",
+      "original_url": "https://openreview.net/forum?id=Ycee9ImetL",
+      "url": "https://github.com/solecnugit/MomentumDiff",
+      "label": "作者公开的复现代码（简化版）",
+      "evidence_url": "https://github.com/solecnugit/MomentumDiff/blob/main/CITATION.cff",
+      "verified_at": "2026-12-03"
+    }
+  },
+  "a3nZvPq0h0": {
+    "related_source": {
+      "title": "MACRO: Occlusion-Robust Single-Shot Whole-Body Mesh Recovery via Multi-Anchor Context Refinement",
+      "original_url": "https://openreview.net/forum?id=a3nZvPq0h0",
+      "url": "https://github.com/Siroming/MACRO-ACCV2026",
+      "label": "作者公开代码",
+      "evidence_url": "https://github.com/Siroming/MACRO-ACCV2026#citation",
+      "verified_at": "2026-12-03"
+    }
   }
 }

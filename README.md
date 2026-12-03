@@ -490,6 +490,8 @@ EviGraph 添加作者实验室发布的 MIRU 2026 日语报告摘要入口。两
 
 ACCV 2026 再补入 5 个作者资料入口。Robust Local Optimization 和 Chain-of-Prompts 提供作者项目页，DiffGround 与 MSO-Diff 的仓库标注为暂未发布代码。VDRShadow 的作者机构公告使用先前题名，已按五位作者和官方日程中的题名变体关联。该记录的摘要仍待公开。[Robust Local Optimization 作者项目](https://localoptimizationdoneright.github.io/) · [Chain-of-Prompts 作者项目](https://shjo-april.github.io/Chain-of-Prompts/) · [VDRShadow 作者机构公告](https://www.meiji.ac.jp/cip/english/news/2026/g7jb3t0000000b6c.html)
 
+12 月 3 日按论文首页题名与全部署名补入 PhysGA 和 TAOSV 的摘要、原始关键词及上海交大作者实验室托管的 PDF。两条记录均保存 PDF 的 SHA-256。另为 MACRO、MomentumDiff、Learning Across Layers and Time、NOLA-IR 补入作者仓库，MomentumDiff 标为简化版复现代码。378 篇中仍有 212 篇暂缺可核实的摘要。 [上海交大实验室论文目录](https://cvl.sjtu.edu.cn/publications/paper) · [官方日程](https://accv2026.org/conference-program/) · [逐篇资源关联](library/paper-links/accv-2026.json)
+
 ACCV 全量同步时同时读取录取名单和日程。日程变动会更新展示类型，已有论文 ID 继续有效。论文暂时从日程移除时，按录取记录、题名和全体作者核对后保留已有 OpenReview 链接。已核实的旧日程题名可用于重新关联 CVF 摘要及 PDF。遇到名单缺失或与日程无法逐篇对应时，保留上次可用的快照。
 
 12 月 1 日再核对 ACCV 2026 和 WACV 2027 的公开来源，两届 CVF 论文集入口仍未上线，WACV 官方日程仍有 1,069 篇。补入 CrossDD 和 PRISM 的固定 arXiv 入口。PRISM 的预印本把正式日程中的 Nitin Patel 写作 Nitin Singh Patel，题名、内容和其他作者一致。Will It Render? 的 arXiv 版多列一位作者，SoccerNet 2026 报告的预印本有几位作者的姓名写法不同，两篇均单独标注作者稿。DuoMamba 补入作者团队成果目录，摘要仍待公开来源。[CrossDD](https://arxiv.org/abs/2611.39264v1) · [PRISM 官方日程](https://wacv.thecvf.com/virtual/2027/poster/1709) · [PRISM 作者稿](https://arxiv.org/abs/2611.39900v1) · [Will It Render? 作者稿](https://arxiv.org/abs/2611.40949v1) · [SoccerNet 作者目录](https://jyrao.github.io/publication/2026-07-08-soccernet-2026-challenges-results) · [DuoMamba 作者团队目录](https://suanlab.com/publication/#:~:text=DuoMamba)
