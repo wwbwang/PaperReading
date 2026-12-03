@@ -431,6 +431,195 @@
     "arxiv_verification": "题名和完整署名",
     "doi": "10.1145/3767308.3836288"
   },
+  "acmmm-2026-mfp6034": {
+    "arxiv_url": "https://arxiv.org/abs/2510.27571v1",
+    "arxiv_title": "Towards Universal Video Retrieval: Generalizing Video Embedding via Synthesized Multimodal Pyramid Curriculum",
+    "arxiv_author_roster_hash": "420628340ebde3e376efdc09f0a6f27a266c052d5edc831fd001b6ce1a5041c3",
+    "source_url": "https://api.datacite.org/dois/10.48550/arXiv.2510.27571",
+    "related_source": {
+      "title": "Towards Universal Video Retrieval: Generalizing Video Embedding via Synthesized Multimodal Pyramid Curriculum",
+      "original_url": "https://2026.acmmm.org/site/technical-programme.html#entry-session-80",
+      "url": "https://gzn00417.github.io/GVE/",
+      "label": "作者项目页",
+      "evidence_url": "https://gzn00417.github.io/GVE/"
+    }
+  },
+  "acmmm-2026-mfp7051": {
+    "related_source": {
+      "title": "GIFGuard: Proactive Forensics against Deepfakes in Facial GIFs via Spatiotemporal Watermarking",
+      "original_url": "https://2026.acmmm.org/site/technical-programme.html#entry-session-75",
+      "url": "https://github.com/vpsg-research/GIFGuard",
+      "label": "官方日程列出的资源",
+      "evidence_url": "https://2026.acmmm.org/site/technical-programme.html#entry-session-75",
+      "listed_url": "https://github.com/vpsg-research/GIFGuard",
+      "source_url": "https://2026.acmmm.org/site/program-data.json",
+      "source_sha256": "08e2976ecba2d0d535000b0935f41c85076ec674e518a1df2c5843d9bde4d083"
+    },
+    "arxiv_url": "https://arxiv.org/abs/2604.26519v2",
+    "arxiv_title": "GIFGuard: Proactive Forensics against Deepfakes in Facial GIFs via Spatiotemporal Watermarking",
+    "arxiv_author_roster_hash": "eb61c8c4b02900aed7fcd94bf488afe41a164518ba5502148f0a8d60cbe48044",
+    "source_url": "https://api.datacite.org/dois/10.48550/arXiv.2604.26519"
+  },
+  "acmmm-2026-mfp7062": {
+    "related_source": {
+      "title": "GUMix-RS: Training-Free, Zero-Shot Open-Vocabulary Segmentation for Remote Sensing Images",
+      "original_url": "https://2026.acmmm.org/site/technical-programme.html#entry-session-40",
+      "url": "https://github.com/akuan1234/gumix_rs",
+      "label": "官方日程列出的资源",
+      "evidence_url": "https://2026.acmmm.org/site/technical-programme.html#entry-session-40",
+      "listed_url": "https://github.com/akuan1234/gumix_rs",
+      "source_url": "https://2026.acmmm.org/site/program-data.json",
+      "source_sha256": "08e2976ecba2d0d535000b0935f41c85076ec674e518a1df2c5843d9bde4d083"
+    }
+  },
+  "acmmm-2026-mfp7067": {
+    "related_source": {
+      "title": "OPERA: Offline Policy-guided Expert Routing and Adaptation for Universal Biomedical Image Analysis",
+      "original_url": "https://2026.acmmm.org/site/technical-programme.html#entry-session-12",
+      "url": "https://github.com/HUANGLIZI/OPERA",
+      "label": "官方日程列出的资源",
+      "evidence_url": "https://2026.acmmm.org/site/technical-programme.html#entry-session-12",
+      "listed_url": "https://github.com/HUANGLIZI/OPERA",
+      "source_url": "https://2026.acmmm.org/site/program-data.json",
+      "source_sha256": "08e2976ecba2d0d535000b0935f41c85076ec674e518a1df2c5843d9bde4d083"
+    },
+    "arxiv_url": "https://arxiv.org/abs/2607.25108v1",
+    "arxiv_title": "OPERA: Offline Policy-guided Expert Routing and Adaptation for Universal Biomedical Image Analysis",
+    "arxiv_author_roster_hash": "fdae53090747bd2858a32ee8b8b8b60086b07ec6a1915f01b8fc51f767453dd9",
+    "source_url": "https://api.datacite.org/dois/10.48550/arXiv.2607.25108"
+  },
+  "acmmm-2026-mfp7812": {
+    "related_source": {
+      "title": "Towards Expressive and Faithful Audio-to-Image Generation: A Unified Multimodal Dataset and Synthesis Framework",
+      "original_url": "https://2026.acmmm.org/site/technical-programme.html#entry-session-58",
+      "url": "https://github.com/gdx012/A2I-Generation",
+      "label": "官方日程列出的资源",
+      "evidence_url": "https://2026.acmmm.org/site/technical-programme.html#entry-session-58",
+      "listed_url": "https://github.com/gdx012/A2I-Generation",
+      "source_url": "https://2026.acmmm.org/site/program-data.json",
+      "source_sha256": "08e2976ecba2d0d535000b0935f41c85076ec674e518a1df2c5843d9bde4d083"
+    },
+    "arxiv_url": "https://arxiv.org/abs/2608.09529v1",
+    "arxiv_title": "Towards Expressive and Faithful Audio-to-Image Generation: A Unified Multimodal Dataset and Synthesis Framework",
+    "arxiv_author_roster_hash": "9bc4c45f46aedab1f5aaab59efdd2f5e4872a723c91df8f8da9029a2993b38bd",
+    "source_url": "https://api.datacite.org/dois/10.48550/arXiv.2608.09529"
+  },
+  "acmmm-2026-mfp7817": {
+    "related_source": {
+      "title": "FasterGS: Workload-Balanced Gaussian Splatting for Faster Training and Rendering",
+      "original_url": "https://2026.acmmm.org/site/technical-programme.html#entry-session-234",
+      "url": "https://github.com/GoogolplexGoodenough/FasterGS",
+      "label": "官方日程列出的资源",
+      "evidence_url": "https://2026.acmmm.org/site/technical-programme.html#entry-session-234",
+      "listed_url": "https://github.com/GoogolplexGoodenough/FasterGS",
+      "source_url": "https://2026.acmmm.org/site/program-data.json",
+      "source_sha256": "08e2976ecba2d0d535000b0935f41c85076ec674e518a1df2c5843d9bde4d083"
+    }
+  },
+  "acmmm-2026-mfp7859": {
+    "related_source": {
+      "title": "HybridSplat: Fast Reflection-baked Gaussian Tracing using Hybrid Splatting",
+      "original_url": "https://2026.acmmm.org/site/technical-programme.html#entry-session-234",
+      "url": "https://aetheryne.github.io/HybridSplat-Page/",
+      "label": "官方日程列出的资源",
+      "evidence_url": "https://2026.acmmm.org/site/technical-programme.html#entry-session-234",
+      "listed_url": "https://aetheryne.github.io/HybridSplat-Page/",
+      "source_url": "https://2026.acmmm.org/site/program-data.json",
+      "source_sha256": "08e2976ecba2d0d535000b0935f41c85076ec674e518a1df2c5843d9bde4d083"
+    }
+  },
+  "acmmm-2026-mfp7860": {
+    "related_source": {
+      "title": "Preserving Structural Integrity: A Structure-Aware Framework for Underwater Perception",
+      "original_url": "https://2026.acmmm.org/site/technical-programme.html#entry-session-58",
+      "url": "https://github.com/xsml1/SATNet",
+      "label": "官方日程列出的资源",
+      "evidence_url": "https://2026.acmmm.org/site/technical-programme.html#entry-session-58",
+      "listed_url": "https://github.com/xsml1/SATNet",
+      "source_url": "https://2026.acmmm.org/site/program-data.json",
+      "source_sha256": "08e2976ecba2d0d535000b0935f41c85076ec674e518a1df2c5843d9bde4d083"
+    }
+  },
+  "acmmm-2026-mfp7881": {
+    "related_source": {
+      "title": "Scientific Graphics Program Synthesis via Dual Self-Consistency Reinforcement Learning",
+      "original_url": "https://2026.acmmm.org/site/technical-programme.html#entry-session-171",
+      "url": "https://github.com/JackieForest/SciTikZ",
+      "label": "官方日程列出的资源",
+      "evidence_url": "https://2026.acmmm.org/site/technical-programme.html#entry-session-75",
+      "listed_url": "https://github.com/JackieForest/SciTikZ",
+      "source_url": "https://2026.acmmm.org/site/program-data.json",
+      "source_sha256": "08e2976ecba2d0d535000b0935f41c85076ec674e518a1df2c5843d9bde4d083"
+    },
+    "arxiv_url": "https://arxiv.org/abs/2604.06079v2",
+    "arxiv_title": "Scientific Graphics Program Synthesis via Dual Self-Consistency Reinforcement Learning",
+    "arxiv_author_roster_hash": "2cfb90d87ebec04433efaf7493229eb8044f5d71b2389e015abe054d68575aec",
+    "source_url": "https://api.datacite.org/dois/10.48550/arXiv.2604.06079"
+  },
+  "acmmm-2026-mfp8176": {
+    "related_source": {
+      "title": "AREMamba: Artifact-Robust Emotion Mamba for Unified EEG Denoising and Affective Computing",
+      "original_url": "https://2026.acmmm.org/site/technical-programme.html#entry-session-52",
+      "url": "https://github.com/PaperCode-ARE/AREMamba",
+      "label": "官方日程列出的资源",
+      "evidence_url": "https://2026.acmmm.org/site/technical-programme.html#entry-session-52",
+      "listed_url": "https://github.com/PaperCode-ARE/AREMamba/tree/master",
+      "source_url": "https://2026.acmmm.org/site/program-data.json",
+      "source_sha256": "08e2976ecba2d0d535000b0935f41c85076ec674e518a1df2c5843d9bde4d083"
+    }
+  },
+  "acmmm-2026-mfp8202": {
+    "related_source": {
+      "title": "Bipartite World Modeling: Unifying Egocentric and Allocentric Dynamics for Embodied Target Tracking",
+      "original_url": "https://2026.acmmm.org/site/technical-programme.html#entry-session-13",
+      "url": "https://github.com/JahaoZhang/Bipartite-World-Modeling-for-EVT",
+      "label": "官方日程列出的资源",
+      "evidence_url": "https://2026.acmmm.org/site/technical-programme.html#entry-session-13",
+      "listed_url": "https://github.com/JahaoZhang/Bipartite-World-Modeling-for-EVT",
+      "source_url": "https://2026.acmmm.org/site/program-data.json",
+      "source_sha256": "08e2976ecba2d0d535000b0935f41c85076ec674e518a1df2c5843d9bde4d083"
+    }
+  },
+  "acmmm-2026-mfp8248": {
+    "related_source": {
+      "title": "HE-L2M: Hierarchical Editable Lyric-to-Melody Generation with Structural Conditioning",
+      "original_url": "https://2026.acmmm.org/site/technical-programme.html#entry-session-80",
+      "url": "https://lichaiustc.github.io/HE-L2M/",
+      "label": "官方日程列出的资源",
+      "evidence_url": "https://2026.acmmm.org/site/technical-programme.html#entry-session-80",
+      "listed_url": "https://lichaiustc.github.io/HE-L2M/",
+      "source_url": "https://2026.acmmm.org/site/program-data.json",
+      "source_sha256": "08e2976ecba2d0d535000b0935f41c85076ec674e518a1df2c5843d9bde4d083"
+    }
+  },
+  "acmmm-2026-mfp8269": {
+    "related_source": {
+      "title": "MPRL: Multimodal Predicate Rule Learning for Multimodal Knowledge Graph Reasoning",
+      "original_url": "https://2026.acmmm.org/site/technical-programme.html#entry-session-75",
+      "url": "https://github.com/majh3/MPRL",
+      "label": "官方日程列出的资源",
+      "evidence_url": "https://2026.acmmm.org/site/technical-programme.html#entry-session-75",
+      "listed_url": "https://github.com/majh3/MPRL",
+      "source_url": "https://2026.acmmm.org/site/program-data.json",
+      "source_sha256": "08e2976ecba2d0d535000b0935f41c85076ec674e518a1df2c5843d9bde4d083"
+    }
+  },
+  "acmmm-2026-mfp8312": {
+    "related_source": {
+      "title": "PVDetector: Detecting Prompt Injection Attacks on Purpose-Specific LLM Agents through Policy-Violation Concept Analysis",
+      "original_url": "https://2026.acmmm.org/site/technical-programme.html#entry-session-40",
+      "url": "https://github.com/Claresigle/PVDetector",
+      "label": "官方日程列出的资源",
+      "evidence_url": "https://2026.acmmm.org/site/technical-programme.html#entry-session-40",
+      "listed_url": "https://github.com/Claresigle/PVDetector",
+      "source_url": "https://2026.acmmm.org/site/program-data.json",
+      "source_sha256": "08e2976ecba2d0d535000b0935f41c85076ec674e518a1df2c5843d9bde4d083"
+    },
+    "arxiv_url": "https://arxiv.org/abs/2607.12624v1",
+    "arxiv_title": "PVDetector: Detecting Prompt Injection Attacks on Purpose-Specific LLM Agents through Policy-Violation Concept Analysis",
+    "arxiv_author_roster_hash": "73fa49c5d3181efaf1e5fa74bf2e3fde5f9e10c9a186ff6c9bf37cf1ac5e64bc",
+    "source_url": "https://api.datacite.org/dois/10.48550/arXiv.2607.12624"
+  },
   "ae8b78d258d77d9a75c17df3": {
     "arxiv_author_roster_hash": "720e1fc83de6786a9694c34e991c6eb3ddb41ff26cc67a48391249b3bf390bae",
     "arxiv_preprint_title": "From Cheap Fakes to Pure Synthesis: Addressing the New Era of T2V Fake News Videos",

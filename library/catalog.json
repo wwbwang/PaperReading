@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T22:24:32.930281+00:00",
+  "generated_at": "2026-12-03T22:37:21.410985+00:00",
   "venues": 24,
   "datasets": [
     {
@@ -203,7 +203,7 @@
       ],
       "status": "available",
       "message": "已缓存公开记录；字段覆盖见下方统计。",
-      "sha256": "7ff2d476a3f60bf16bdaf6addc49d58c45faf6d1b84dd639f79e300fc128722f",
+      "sha256": "b403055ca1d0c635e76f32db0bc929278a42ac627147bec4752bf4305022cf36",
       "paper_count": 1974,
       "abstract_count": 1974,
       "author_count": 1974,
@@ -215,7 +215,7 @@
       "coverage_note": "已按 ACM MM 官方日程核对 1,703 篇主赛道论文。有正式 DOI 的记录使用出版社登记信息，仅见于日程的论文附官方日程链接。论文目录另含其他赛道和部分同期活动。",
       "external_abstract_count": 0,
       "manifest_path": "library/acmmm/2026/manifest.json",
-      "manifest_sha256": "b515a0fe63ef2302bcbfb4ad267227dff82de694b084def821a443469398527e",
+      "manifest_sha256": "9e089e49b919757cad3c96985ab418681e6fe6d0adf60a422cb2b51883ae365d",
       "raw_response_count": 14
     },
     {
@@ -432,11 +432,11 @@
       "source_label": "Paper Copilot 公开镜像 · 已核对 CVF 论文集",
       "status": "available",
       "message": "已缓存公开记录；字段覆盖见下方统计。",
-      "sha256": "276b8c154d6e858368bc40c1db34ea529d3a12f97b7bf99811a924d6edab3c95",
+      "sha256": "2116b84a80fb67dc4f3fa794260a9ee5cd8c7fd25b71d7b574c679f0637a398e",
       "paper_count": 2871,
       "abstract_count": 2871,
       "author_count": 2871,
-      "keyword_count": 503,
+      "keyword_count": 675,
       "scored_count": 0,
       "abstract_supplement": "library/abstracts/cvpr-2025.jsonl",
       "program_supplement": "library/presentations/cvpr-2025-papers.jsonl",
@@ -445,7 +445,7 @@
       "external_abstract_count": 0,
       "keyword_supplement": "library/keywords/cvpr-2025.jsonl",
       "manifest_path": "library/cvpr/2025/manifest.json",
-      "manifest_sha256": "00a38f3dc27296dd1067f31ff9af91ace3c4ff4a6d61ebbdffdac99f697be897",
+      "manifest_sha256": "258651cc63d85f3a6b046547135fd75598740d9b5ada657109d5944b0d253af4",
       "raw_response_count": 2
     },
     {
