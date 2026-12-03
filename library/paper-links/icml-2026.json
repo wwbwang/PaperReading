@@ -12087,7 +12087,12 @@
     "forum_id": "CZCXz5cBXR",
     "pdf_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/zhang26dm/zhang26dm.pdf",
     "publisher_url": "https://proceedings.mlr.press/v306/zhang26dm.html",
-    "schedule_url": "https://icml.cc/virtual/2026/poster/65539"
+    "schedule_url": "https://icml.cc/virtual/2026/poster/65539",
+    "arxiv_url": "https://arxiv.org/abs/2510.00948v3",
+    "arxiv_title": "InfVSR: Toward Consistency-Driven Streaming Generative Video Super-Resolution",
+    "arxiv_author_roster_hash": "875fdc43aeba5f76fb1cf205aa78213ca205e831feca9499fdc54c6283f8f2d3",
+    "arxiv_source_url": "https://proceedings.mlr.press/v306/zhang26dm.html",
+    "arxiv_verified_at": "2026-12-03"
   },
   "Ca0cQbhA0T": {
     "forum_id": "Ca0cQbhA0T",
@@ -15310,7 +15315,12 @@
       "url": "https://icml.cc/media/PosterPDFs/ICML%202026/65212.png",
       "label": "ICML 官方海报",
       "evidence_url": "https://icml.cc/virtual/2026/poster/65212"
-    }
+    },
+    "arxiv_url": "https://arxiv.org/abs/2602.11564v1",
+    "arxiv_title": "LUVE : Latent-Cascaded Ultra-High-Resolution Video Generation with Dual Frequency Experts",
+    "arxiv_author_roster_hash": "7cbe3219f8eb3cbcce1142e1179eb4ed271fab1b678643212c55fef186317a8c",
+    "arxiv_source_url": "https://proceedings.mlr.press/v306/zhao26d.html",
+    "arxiv_verified_at": "2026-12-03"
   },
   "FlIaRXdJ1b": {
     "forum_id": "FlIaRXdJ1b",
