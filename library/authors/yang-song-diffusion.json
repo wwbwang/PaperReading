@@ -1,5 +1,5 @@
 {
-  "retrieved_at": "2026-12-03T14:17:01.488042+00:00",
+  "retrieved_at": "2026-12-03T14:34:37.056140+00:00",
   "sources": [
     {
       "url": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/7e9c2053258b1bdd32ff2654802cd594-Abstract-Conference.html",
@@ -581,6 +581,34 @@
       "identity_evidence": "正式论文首页的署名与单位编号将该作者关联至快手科技。",
       "publisher_source_sha256": "cb18f3d21d8bff994b8e26b9f85392f26653ab8c48d33629807d6682650e4479",
       "key": "iclr/2025/ztzZDzgfrh"
+    },
+    {
+      "title": "GVPO: Group Variance Policy Optimization for Large Language Model Post-Training",
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/f21a76d688be0553c943a6b6c1d4bb1f-Paper-Conference.pdf#page=1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=cCYUFaR6En",
+        "https://proceedings.neurips.cc/paper_files/paper/2025/file/f21a76d688be0553c943a6b6c1d4bb1f-Paper-Conference.pdf#page=1",
+        "https://raw.githubusercontent.com/mlresearch/v267/main/assets/hong25i/hong25i.pdf#page=1",
+        "https://ojs.aaai.org/index.php/AAAI/article/download/34558/36713#page=1",
+        "https://yang-song.net/"
+      ],
+      "identity_evidence": "NeurIPS 正式论文的 Yang Song 与 Yuzhong Hong、Junwei Bao 和 Hongfei Jiang 同署作业帮；该组作者的相同署名和单位也见于 ICML 和 AAAI 正式论文。",
+      "key": "neurips/2025/cCYUFaR6En"
+    },
+    {
+      "title": "Aligning Language Models for Lyric-to-Melody Generation with Rule-Based Musical Constraints",
+      "url": "https://api.crossref.org/works/10.1109/icassp55912.2026.11462728",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://doi.org/10.1109/icassp55912.2026.11462728",
+        "https://api.crossref.org/works/10.1109/icassp55912.2026.11462728",
+        "https://proceedings.neurips.cc/paper_files/paper/2025/file/f21a76d688be0553c943a6b6c1d4bb1f-Paper-Conference.pdf#page=1",
+        "https://ojs.aaai.org/index.php/AAAI/article/download/34558/36713#page=1",
+        "https://yang-song.net/"
+      ],
+      "identity_evidence": "IEEE 出版登记将同名作者 Yang Song 的单位列为作业帮教育科技，作业帮同名作者的署名另见于 NeurIPS 和 AAAI 正式论文。",
+      "key": "icassp/2026/570a34b1bba773d0884f1da3"
     }
   ]
 }

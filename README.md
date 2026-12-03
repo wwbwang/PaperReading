@@ -810,6 +810,8 @@ NeurIPS 2025 正式论文首页确认张宇伦、刘笑宏和左旺孟的 8 条�
 
 按正式论文的作者单位、机构档案及改题前后的署名再核实 19 条关联，排除 12 条同名候选，合计 1,079 条已核实、205 条待核实。NTIRE 2025 的三个挑战报告按官方赛报与日程核实组织者身份。ICLR 初稿在其他会议改题发表时，作者跟踪同时保留早期投稿及其原有决定。 [NTIRE 2025 官方日程](https://cvlai.net/ntire/2025/) · [OmniBal 正式论文](https://proceedings.mlr.press/v267/yao25d.html) · [华东师大同名作者档案](https://faculty.ecnu.edu.cn/_s16/zk2/main.psp)
 
+同日继续按出版 DOI、正式署名、单位和 ORCID 核实左旺孟、刘笑宏的 6 条关联，并排除 Tian Ye、朱磊、宋飏和港理工张磊的 15 条同名候选。27 位关注作者合计 1,085 条已核实、184 条待核实。 [ICASSP 官方日程](https://cmsworkshops.com/ICASSP2026/view_paper.php?PaperNum=10103&bare=1) · [Q-Eval+ 出版登记](https://api.crossref.org/works/10.1109/tpami.2026.3751387) · [ACM 出版署名与 ORCID](https://api.crossref.org/works/10.1145/3767308.3836215) · [西北工业大学同名作者档案](https://sites.google.com/site/leizhanghyperspectral/home)
+
 ```bash
 # 论文库重建会同步更新作者索引；仅刷新首页及本地作者关联：
 python scripts/build_library.py --portal-only

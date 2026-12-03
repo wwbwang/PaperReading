@@ -1,5 +1,5 @@
 {
-  "retrieved_at": "2026-12-03T14:17:49.863535+00:00",
+  "retrieved_at": "2026-12-03T14:34:37.056140+00:00",
   "sources": [
     {
       "url": "https://sites.google.com/site/indexlzhu/publication-list",
@@ -1735,6 +1735,76 @@
       "identity_evidence": "WACV 正式论文在 A*STAR 名下列出第一作者 Lei Zhu。南昌大学朱雷的教师目录明确列出该正式题名和作者组。",
       "key": "wacv/2025/cf956db2e7",
       "publisher_source_sha256": "92b29227e2b9df19bcb6eeb6b9a439e3043f90130b51d188d5ecf5ba553370e2"
+    },
+    {
+      "title": "BLM\n                    1\n                    : A Boundless Large Model for Cross-Space, Cross-Task, and Cross-Embodiment Learning",
+      "url": "https://api.crossref.org/works/10.1145/3767308.3836215",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://doi.org/10.1145/3767308.3836215",
+        "https://api.crossref.org/works/10.1145/3767308.3836215",
+        "https://orcid.org/0000-0002-2993-7142",
+        "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page/ZHU-Lei/leizhu"
+      ],
+      "identity_evidence": "ACM 出版方按该 DOI 登记的作者 Lei Zhu 关联同济大学及 ORCID 0000-0002-2993-7142。",
+      "key": "acmmm/2026/30ec9b13e0ca3bf394802899"
+    },
+    {
+      "title": "Prompt-Enhanced Multi-Modal Cross-Region POI Recommendations",
+      "url": "https://api.crossref.org/works/10.1109/tmm.2026.3688388",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://doi.org/10.1109/tmm.2026.3688388",
+        "https://api.crossref.org/works/10.1109/tmm.2026.3688388",
+        "https://www.zzmylq.com/",
+        "https://orcid.org/0000-0002-2993-7142",
+        "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page/ZHU-Lei/leizhu"
+      ],
+      "identity_evidence": "IEEE 出版登记把 Lei Zhu 关联至同济大学计算机科学与技术学院，合作者 Yang Xu 的成果页列出同题及相同署名。",
+      "key": "tmm/2026/507d8c203d47279311e013ea"
+    },
+    {
+      "title": "VAGA: Multi-Granular Visual-Augmented Generative Alignment for Image-Text Retrieval",
+      "url": "https://api.crossref.org/works/10.1109/tmm.2026.3718638",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://doi.org/10.1109/tmm.2026.3718638",
+        "https://api.crossref.org/works/10.1109/tmm.2026.3718638",
+        "https://api.crossref.org/works/10.1109/tmm.2026.3688388",
+        "https://www.zzmylq.com/",
+        "https://orcid.org/0000-0002-2993-7142",
+        "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page/ZHU-Lei/leizhu"
+      ],
+      "identity_evidence": "IEEE 出版登记把 Lei Zhu 关联至同济大学，合作者 Yang Xu 和 Huaxiang Zhang 与另外一篇登记为同济大学的同名作者论文重复出现。",
+      "key": "tmm/2026/856b1cd3e669f1ba4e5f0bd8"
+    },
+    {
+      "title": "Learning Semantic Facial Descriptors for Accurate Face Animation",
+      "url": "https://api.crossref.org/works/10.1109/icassp49660.2025.10889019",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://doi.org/10.1109/icassp49660.2025.10889019",
+        "https://api.crossref.org/works/10.1109/icassp49660.2025.10889019",
+        "https://ieeexplore.ieee.org/document/10889019",
+        "https://storage.googleapis.com/lacuna-pdfs-lunar-airport-385023/pdfs/87/ab/87abc021600085a2b4ae6c14bfdd2a9842c6e0326df3102121bf79a0406afdd7.pdf#page=1",
+        "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page/ZHU-Lei/leizhu"
+      ],
+      "identity_evidence": "IEEE 出版登记和论文首页将第一作者 Lei Zhu 及合作者列于北京大学深圳研究生院超高清沉浸式媒体技术广东省重点实验室。",
+      "key": "icassp/2025/ae7f854c552cd0b339d3cdd2"
+    },
+    {
+      "title": "Improving Subgraph Extraction for Graph Invariant Learning via Graph Sinkhorn Attention",
+      "url": "https://api.crossref.org/works/10.1109/tpami.2026.3654544",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://doi.org/10.1109/tpami.2026.3654544",
+        "https://api.crossref.org/works/10.1109/tpami.2026.3654544",
+        "https://pubmed.ncbi.nlm.nih.gov/41538338/",
+        "https://proceedings.nips.cc/paper_files/paper/2023/file/a48ad12d588c597f4725a8b84af647b5-Paper-Datasets_and_Benchmarks.pdf#page=1",
+        "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page/ZHU-Lei/leizhu"
+      ],
+      "identity_evidence": "IEEE 出版登记将作者 Lei Zhu 标为蚂蚁集团，题名和署名与 PubMed 的出版记录一致。该同名作者的蚂蚁集团署名也见于 NeurIPS 正式论文。",
+      "key": "tpami/2026/6fcc75f0c56e8b8760f8601d"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "retrieved_at": "2026-12-03T14:17:49.863535+00:00",
+  "retrieved_at": "2026-12-03T14:34:37.056140+00:00",
   "sources": [
     {
       "url": "https://owen718.github.io/pubs/",
@@ -547,6 +547,48 @@
       "identity_evidence": "NeurIPS 正式论文按作者单位编号将 Ye Tian 列在北京大学。北京大学团队档案和同组的公开学术履历确认该同名研究者。",
       "key": "neurips/2025/wPdBe9zxNr",
       "publisher_source_sha256": "ff26a59446f6c43914b3db3147cf2ae0b15864ff7559b3a61644ac98c51642af"
+    },
+    {
+      "title": "Dilated Array Scheme Based on Asymmetrically Defined Cumulants with Moving Platform",
+      "url": "https://www.cmsworkshops.com/ICASSP2026/view_paper.php?PaperNum=2599",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://doi.org/10.1109/icassp55912.2026.11460833",
+        "https://www.cmsworkshops.com/ICASSP2026/view_paper.php?PaperNum=2599",
+        "https://api.crossref.org/works/10.1109/icassp55912.2026.11460833",
+        "https://eprints.whiterose.ac.uk/id/eprint/190409/1/Localization_of_Mixed_Far-field_and_Near-field_Incoherently_Distributed_Sources_Using_Two-stage_RARE_Estimator.pdf#page=14",
+        "https://owen718.github.io/"
+      ],
+      "identity_evidence": "IEEE 正式日程与出版登记均将 Ye Tian 列于宁波大学，与合作者 Hua Chen、Wei Liu 和 Gang Wang 的其他阵列信号处理论文及作者履历一致。",
+      "key": "icassp/2026/42725d29ac10803dd9ca69fe"
+    },
+    {
+      "title": "Fourth-Order Cumulant Based 3-D Near-Field Underdetermined Parameter Estimation With Exact Spatial Propagation Model",
+      "url": "https://api.crossref.org/works/10.1109/icassp49660.2025.10890452",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://doi.org/10.1109/icassp49660.2025.10890452",
+        "https://api.crossref.org/works/10.1109/icassp49660.2025.10890452",
+        "https://research.polyu.edu.hk/en/publications/fourth-order-cumulant-based-3-d-near-field-underdetermined-parame-2/",
+        "https://www.cmsworkshops.com/ICASSP2026/view_paper.php?PaperNum=2599",
+        "https://owen718.github.io/"
+      ],
+      "identity_evidence": "IEEE 正式出版登记将 Ye Tian 列于宁波大学电子电气工程与计算机学院，署名中的 Hua Chen、Wei Liu 和 Gang Wang 也出现在同一团队下一届的正式日程。",
+      "key": "icassp/2025/cc705a7a2bf80a87f052c117"
+    },
+    {
+      "title": "Seaf: Semantic-Aware Frame Selection for Long-form Video Understanding",
+      "url": "https://www.cmsworkshops.com/ICASSP2026/view_paper.php?PaperNum=12708",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://doi.org/10.1109/icassp55912.2026.11462183",
+        "https://www.cmsworkshops.com/ICASSP2026/view_paper.php?PaperNum=12708",
+        "https://api.crossref.org/works/10.1109/icassp55912.2026.11462183",
+        "https://nephele-project.eu/sites/nephele/files/public/content-files/2024/ijcnn_2023_programpdf_b9b6517337.pdf#page=123",
+        "https://owen718.github.io/"
+      ],
+      "identity_evidence": "IEEE 当届日程和出版登记均将 Ye Tian 列于北京邮电大学。较早的 IJCNN 正式日程记载此人与 Mengyu Yang、Lanshan Zhang 和 Wendong Wang 同署北京邮电大学。",
+      "key": "icassp/2026/ea2ccf77c419bebf1e7a225a"
     }
   ]
 }

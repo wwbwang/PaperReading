@@ -1,5 +1,5 @@
 {
-  "retrieved_at": "2026-12-03T14:17:49.863535+00:00",
+  "retrieved_at": "2026-12-03T14:34:37.056140+00:00",
   "sources": [
     {
       "url": "https://research.polyu.edu.hk/en/persons/lei-zhang-2/",
@@ -2428,6 +2428,79 @@
       "identity_evidence": "NeurIPS 正式论文首页将 Lei Zhang 列为中科院深圳先进院及国科大作者，同组作者杨敏的目录列出同一题名。",
       "key": "neurips/2025/4iehXI36QG",
       "publisher_source_sha256": "757473041cf86ffd159cc3f7accfdae7558b0d37c5aad544cf8564f0996ac286"
+    },
+    {
+      "title": "Physics-Informed Dataset Distillation",
+      "url": "https://api.crossref.org/works/10.1109/tpami.2026.3741107",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://doi.org/10.1109/tpami.2026.3741107",
+        "https://api.crossref.org/works/10.1109/tpami.2026.3741107",
+        "https://www.leizhang.tk/selected%20publications.html",
+        "https://pubmed.ncbi.nlm.nih.gov/42848574/",
+        "https://www4.comp.polyu.edu.hk/~cslzhang/"
+      ],
+      "identity_evidence": "IEEE 出版登记将 Lei Zhang 署名于重庆大学，重庆大学教授张磊的成果目录按同一题名及两位作者列出论文。",
+      "key": "tpami/2026/6de9f5aa977843661efde537"
+    },
+    {
+      "title": "Multi-scale feature extraction and fusion with attention interaction for RGB-T tracking",
+      "url": "https://www.sciencedirect.com/science/article/pii/S003132032400668X",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://doi.org/10.1016/j.patcog.2024.110917",
+        "https://www.sciencedirect.com/science/article/pii/S003132032400668X",
+        "https://api.crossref.org/works/10.1016/j.patcog.2024.110917",
+        "https://sites.google.com/site/leizhanghyperspectral/home",
+        "https://www4.comp.polyu.edu.hk/~cslzhang/"
+      ],
+      "identity_evidence": "Elsevier 正式论文的作者介绍将 Lei Zhang 列为西北工业大学计算机学院教授，其博士毕业年份、阿德莱德大学及 IIAI 履历与本人主页一致。",
+      "key": "pr/2025/d15378669d16ef40ebb93ab0"
+    },
+    {
+      "title": "Do it yourself dynamic single image super resolution network via ODE",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0031320325006478",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://doi.org/10.1016/j.patcog.2025.111987",
+        "https://www.sciencedirect.com/science/article/pii/S0031320325006478",
+        "https://api.crossref.org/works/10.1016/j.patcog.2025.111987",
+        "https://www.sciencedirect.com/science/article/pii/S003132032400668X",
+        "https://sites.google.com/site/leizhanghyperspectral/home",
+        "https://www4.comp.polyu.edu.hk/~cslzhang/"
+      ],
+      "identity_evidence": "正式论文的 Lei Zhang 与西北工业大学团队的 Wei Wei、Yanning Zhang 共同署名；同一署名组合及西北工业大学作者身份出现在该团队另一篇 Elsevier 正式论文。",
+      "key": "pr/2026/46a2394b8e626a7fb228413c"
+    },
+    {
+      "title": "Domain consistency learning for continual test-time adaptation in image semantic segmentation",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0031320325002456",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://doi.org/10.1016/j.patcog.2025.111585",
+        "https://www.sciencedirect.com/science/article/pii/S0031320325002456",
+        "https://api.crossref.org/works/10.1016/j.patcog.2025.111585",
+        "https://www.sciencedirect.com/science/article/pii/S003132032400668X",
+        "https://sites.google.com/site/leizhanghyperspectral/home",
+        "https://www4.comp.polyu.edu.hk/~cslzhang/"
+      ],
+      "identity_evidence": "Elsevier 正式论文将 Lei Zhang、Wei Wei 和 Yanning Zhang 列在同一单位编号下，三人共同署名的另一篇正式论文及作者主页确认其西北工业大学身份。",
+      "key": "pr/2025/573e97238062408125907835"
+    },
+    {
+      "title": "AMG-Net: A multitask network with adaptive mutual guidance for Semantic Change Detection",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0031320326014226",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://doi.org/10.1016/j.patcog.2026.114458",
+        "https://www.sciencedirect.com/science/article/pii/S0031320326014226",
+        "https://api.crossref.org/works/10.1016/j.patcog.2026.114458",
+        "https://www.sciencedirect.com/science/article/pii/S0031320325002456",
+        "https://sites.google.com/site/leizhanghyperspectral/home",
+        "https://www4.comp.polyu.edu.hk/~cslzhang/"
+      ],
+      "identity_evidence": "Elsevier 正式署名列出 Lei Zhang、Wei Wei、Chen Ding 和 Yanning Zhang，与西北工业大学张磊及其团队在同刊发表的语义分割论文署名对应。",
+      "key": "pr/2026/d3788c2678f97171b0fbde4c"
     }
   ]
 }

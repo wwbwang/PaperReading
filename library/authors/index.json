@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T14:33:00.833599+00:00",
+  "updated_at": "2026-12-03T14:34:47.161281+00:00",
   "years": [
     2025,
     2026,
@@ -10513,9 +10513,9 @@
         "https://owen718.github.io/pubs/": "tian-ye",
         "https://sites.google.com/site/indexlzhu/publication-list": "numbered"
       },
-      "evidence_retrieved_at": "2026-12-03T14:17:49.863535+00:00",
+      "evidence_retrieved_at": "2026-12-03T14:34:37.056140+00:00",
       "verifiedCount": 28,
-      "candidateCount": 20,
+      "candidateCount": 17,
       "papers": [
         {
           "key": "pr/2027/053452a77c0c82096cff77b0",
@@ -10731,54 +10731,6 @@
           "evidence_url": "",
           "paper_url": "https://link.springer.com/chapter/10.1007/978-3-032-37132-4_31",
           "pdf_url": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/2287.pdf",
-          "rating_mean": null,
-          "rating_count": 0,
-          "first_seen": "2026-11-24T11:41:30.588312+00:00"
-        },
-        {
-          "key": "icassp/2026/42725d29ac10803dd9ca69fe",
-          "id": "42725d29ac10803dd9ca69fe",
-          "title": "Dilated Array Scheme Based on Asymmetrically Defined Cumulants with Moving Platform",
-          "venue": "icassp",
-          "venueLabel": "ICASSP",
-          "year": 2026,
-          "status": "Published",
-          "authors": [
-            "Haodong Guo",
-            "Hua Chen",
-            "Wei Liu",
-            "Ye Tian",
-            "Gang Wang",
-            "Hing Cheung So"
-          ],
-          "identity": "candidate",
-          "evidence_url": "",
-          "paper_url": "https://doi.org/10.1109/icassp55912.2026.11460833",
-          "pdf_url": "",
-          "rating_mean": null,
-          "rating_count": 0,
-          "first_seen": "2026-11-24T11:41:30.588312+00:00"
-        },
-        {
-          "key": "icassp/2026/ea2ccf77c419bebf1e7a225a",
-          "id": "ea2ccf77c419bebf1e7a225a",
-          "title": "Seaf: Semantic-Aware Frame Selection for Long-form Video Understanding",
-          "venue": "icassp",
-          "venueLabel": "ICASSP",
-          "year": 2026,
-          "status": "Published",
-          "authors": [
-            "Mengyu Yang",
-            "Ye Tian",
-            "Lanshan Zhang",
-            "Deli Yu",
-            "å Peizhuang Cong",
-            "Wendong Wang"
-          ],
-          "identity": "candidate",
-          "evidence_url": "",
-          "paper_url": "https://doi.org/10.1109/icassp55912.2026.11462183",
-          "pdf_url": "",
           "rating_mean": null,
           "rating_count": 0,
           "first_seen": "2026-11-24T11:41:30.588312+00:00"
@@ -11470,30 +11422,6 @@
           "evidence_url": "https://sites.google.com/site/indexlzhu/publication-list",
           "paper_url": "https://openaccess.thecvf.com/content/CVPR2025/html/Lai_SnowMaster_Comprehensive_Real-world_Image_Desnowing_via_MLLM_with_Multi-Model_Feedback_CVPR_2025_paper.html",
           "pdf_url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Lai_SnowMaster_Comprehensive_Real-world_Image_Desnowing_via_MLLM_with_Multi-Model_Feedback_CVPR_2025_paper.pdf",
-          "rating_mean": null,
-          "rating_count": 0,
-          "first_seen": "2026-11-24T11:41:30.588312+00:00"
-        },
-        {
-          "key": "icassp/2025/cc705a7a2bf80a87f052c117",
-          "id": "cc705a7a2bf80a87f052c117",
-          "title": "Fourth-Order Cumulant Based 3-D Near-Field Underdetermined Parameter Estimation With Exact Spatial Propagation Model",
-          "venue": "icassp",
-          "venueLabel": "ICASSP",
-          "year": 2025,
-          "status": "Published",
-          "authors": [
-            "Longsheng Jin",
-            "Hua Chen",
-            "Jiaxiong Fang",
-            "Wei Liu",
-            "Ye Tian",
-            "Gang Wang"
-          ],
-          "identity": "candidate",
-          "evidence_url": "",
-          "paper_url": "https://doi.org/10.1109/icassp49660.2025.10890452",
-          "pdf_url": "",
           "rating_mean": null,
           "rating_count": 0,
           "first_seen": "2026-11-24T11:41:30.588312+00:00"
@@ -12325,9 +12253,9 @@
         "https://sites.google.com/site/indexlzhu/publication-list": "numbered",
         "https://owen718.github.io/pubs/": "tian-ye"
       },
-      "evidence_retrieved_at": "2026-12-03T14:17:49.863535+00:00",
+      "evidence_retrieved_at": "2026-12-03T14:34:37.056140+00:00",
       "verifiedCount": 50,
-      "candidateCount": 17,
+      "candidateCount": 12,
       "papers": [
         {
           "key": "pr/2027/d28db330089c27d3e10c201e",
@@ -12430,42 +12358,6 @@
           "evidence_url": "https://arxiv.org/html/2601.12080v1",
           "paper_url": "https://doi.org/10.1609/aaai.v40i16.38367",
           "pdf_url": "https://ojs.aaai.org/index.php/AAAI/article/download/38367/42329",
-          "rating_mean": null,
-          "rating_count": 0,
-          "first_seen": "2026-11-24T11:41:30.588312+00:00"
-        },
-        {
-          "key": "acmmm/2026/30ec9b13e0ca3bf394802899",
-          "id": "30ec9b13e0ca3bf394802899",
-          "title": "BLM\n                    1\n                    : A Boundless Large Model for Cross-Space, Cross-Task, and Cross-Embodiment Learning",
-          "venue": "acmmm",
-          "venueLabel": "ACM MM",
-          "year": 2026,
-          "status": "Published",
-          "authors": [
-            "Wentao Tan",
-            "Bowen Wang",
-            "Heng Zhi",
-            "Chenyv Liu",
-            "Zhe Li",
-            "Jian Liu",
-            "Zengrong Lin",
-            "Yukun Dai",
-            "Yipeng Chen",
-            "Wenjie Yang",
-            "Enci Xie",
-            "Hao Xue",
-            "Baixu Ji",
-            "Chen Xu",
-            "Zhibin Wang",
-            "Tianshi Wang",
-            "Lei Zhu",
-            "Heng Tao Shen"
-          ],
-          "identity": "candidate",
-          "evidence_url": "",
-          "paper_url": "https://doi.org/10.1145/3767308.3836215",
-          "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3767308.3836215",
           "rating_mean": null,
           "rating_count": 0,
           "first_seen": "2026-11-24T11:41:30.588312+00:00"
@@ -13280,30 +13172,6 @@
           "first_seen": "2026-11-24T11:41:30.588312+00:00"
         },
         {
-          "key": "tmm/2026/507d8c203d47279311e013ea",
-          "id": "507d8c203d47279311e013ea",
-          "title": "Prompt-Enhanced Multi-Modal Cross-Region POI Recommendations",
-          "venue": "tmm",
-          "venueLabel": "TMM",
-          "year": 2026,
-          "status": "Published",
-          "authors": [
-            "Chengmei Peng",
-            "Yang Xu",
-            "Lei Zhu",
-            "Fengling Li",
-            "Huaxiang Zhang",
-            "Zhigang Ma"
-          ],
-          "identity": "candidate",
-          "evidence_url": "",
-          "paper_url": "https://doi.org/10.1109/tmm.2026.3688388",
-          "pdf_url": "",
-          "rating_mean": null,
-          "rating_count": 0,
-          "first_seen": "2026-11-24T11:41:30.588312+00:00"
-        },
-        {
           "key": "tmm/2026/37bbe927183bbb2f0c6b1403",
           "id": "37bbe927183bbb2f0c6b1403",
           "title": "Temporal Prompt Learning With Depth Memory for Video Mirror Detection",
@@ -13323,54 +13191,6 @@
           "identity": "verified",
           "evidence_url": "https://sites.google.com/site/indexlzhu/publication-list",
           "paper_url": "https://doi.org/10.1109/tmm.2025.3623544",
-          "pdf_url": "",
-          "rating_mean": null,
-          "rating_count": 0,
-          "first_seen": "2026-11-24T11:41:30.588312+00:00"
-        },
-        {
-          "key": "tmm/2026/856b1cd3e669f1ba4e5f0bd8",
-          "id": "856b1cd3e669f1ba4e5f0bd8",
-          "title": "VAGA: Multi-Granular Visual-Augmented Generative Alignment for Image-Text Retrieval",
-          "venue": "tmm",
-          "venueLabel": "TMM",
-          "year": 2026,
-          "status": "Published",
-          "authors": [
-            "Hengchang Wang",
-            "Li Liu",
-            "Huaxiang Zhang",
-            "Lei Zhu",
-            "Xiaojun Chang",
-            "Yang Xu"
-          ],
-          "identity": "candidate",
-          "evidence_url": "",
-          "paper_url": "https://doi.org/10.1109/tmm.2026.3718638",
-          "pdf_url": "",
-          "rating_mean": null,
-          "rating_count": 0,
-          "first_seen": "2026-11-24T11:41:30.588312+00:00"
-        },
-        {
-          "key": "tpami/2026/6fcc75f0c56e8b8760f8601d",
-          "id": "6fcc75f0c56e8b8760f8601d",
-          "title": "Improving Subgraph Extraction for Graph Invariant Learning via Graph Sinkhorn Attention",
-          "venue": "tpami",
-          "venueLabel": "TPAMI",
-          "year": 2026,
-          "status": "Published",
-          "authors": [
-            "Junchi Yan",
-            "Fangyu Ding",
-            "Jiawei Sun",
-            "Zhaoping Hu",
-            "Yunyi Zhou",
-            "Lei Zhu"
-          ],
-          "identity": "candidate",
-          "evidence_url": "",
-          "paper_url": "https://doi.org/10.1109/tpami.2026.3654544",
           "pdf_url": "",
           "rating_mean": null,
           "rating_count": 0,
@@ -13633,30 +13453,6 @@
           "evidence_url": "https://sites.google.com/site/indexlzhu/publication-list",
           "paper_url": "https://openaccess.thecvf.com/content/CVPR2025/html/Lai_SnowMaster_Comprehensive_Real-world_Image_Desnowing_via_MLLM_with_Multi-Model_Feedback_CVPR_2025_paper.html",
           "pdf_url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Lai_SnowMaster_Comprehensive_Real-world_Image_Desnowing_via_MLLM_with_Multi-Model_Feedback_CVPR_2025_paper.pdf",
-          "rating_mean": null,
-          "rating_count": 0,
-          "first_seen": "2026-11-24T11:41:30.588312+00:00"
-        },
-        {
-          "key": "icassp/2025/ae7f854c552cd0b339d3cdd2",
-          "id": "ae7f854c552cd0b339d3cdd2",
-          "title": "Learning Semantic Facial Descriptors for Accurate Face Animation",
-          "venue": "icassp",
-          "venueLabel": "ICASSP",
-          "year": 2025,
-          "status": "Published",
-          "authors": [
-            "Lei Zhu",
-            "Yuanqi Chen",
-            "Xiaohang Liu",
-            "Thomas H. Li",
-            "Ge Li"
-          ],
-          "identity": "candidate",
-          "evidence_url": "",
-          "paper_url": "https://doi.org/10.1109/icassp49660.2025.10889019",
-          "arxiv_url": "https://arxiv.org/abs/2501.17718v1",
-          "pdf_url": "",
           "rating_mean": null,
           "rating_count": 0,
           "first_seen": "2026-11-24T11:41:30.588312+00:00"
@@ -15174,9 +14970,9 @@
       "publications_url": "https://yang-song.net/publications/",
       "identity_verified_at": "2026-11-28",
       "publication_sources": {},
-      "evidence_retrieved_at": "2026-12-03T14:17:01.488042+00:00",
+      "evidence_retrieved_at": "2026-12-03T14:34:37.056140+00:00",
       "verifiedCount": 5,
-      "candidateCount": 24,
+      "candidateCount": 22,
       "papers": [
         {
           "key": "wacv/2027/ba33d67fa2ff43ab2b109c6b",
@@ -15323,30 +15119,6 @@
           "rating_mean": null,
           "rating_count": 0,
           "first_seen": "2026-11-29T12:18:20.109196+00:00"
-        },
-        {
-          "key": "icassp/2026/570a34b1bba773d0884f1da3",
-          "id": "570a34b1bba773d0884f1da3",
-          "title": "Aligning Language Models for Lyric-to-Melody Generation with Rule-Based Musical Constraints",
-          "venue": "icassp",
-          "venueLabel": "ICASSP",
-          "year": 2026,
-          "status": "Published",
-          "authors": [
-            "Hao Meng",
-            "Siyuan Zheng",
-            "Shuran Zhou",
-            "Qiangqiang Wang",
-            "Yang Song"
-          ],
-          "identity": "candidate",
-          "evidence_url": "",
-          "paper_url": "https://doi.org/10.1109/icassp55912.2026.11462728",
-          "arxiv_url": "https://arxiv.org/abs/2604.18489v1",
-          "pdf_url": "",
-          "rating_mean": null,
-          "rating_count": 0,
-          "first_seen": "2026-11-28T06:37:31.282827+00:00"
         },
         {
           "key": "iclr/2026/tMRTMdi5Hz",
@@ -15807,31 +15579,6 @@
           "paper_url": "https://iclr.cc/virtual/2025/poster/29963",
           "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2025/file/7e9c2053258b1bdd32ff2654802cd594-Paper-Conference.pdf",
           "rating_mean": 9.2,
-          "rating_count": 5,
-          "first_seen": "2026-11-28T06:37:31.282827+00:00"
-        },
-        {
-          "key": "neurips/2025/cCYUFaR6En",
-          "id": "cCYUFaR6En",
-          "title": "GVPO: Group Variance Policy Optimization for Large Language Model Post-Training",
-          "venue": "neurips",
-          "venueLabel": "NeurIPS",
-          "year": 2025,
-          "status": "Poster",
-          "authors": [
-            "Kaichen Zhang",
-            "Yuzhong Hong",
-            "Junwei Bao",
-            "Hongfei Jiang",
-            "yang song",
-            "Hong Dingqian",
-            "Hui Xiong"
-          ],
-          "identity": "candidate",
-          "evidence_url": "",
-          "paper_url": "https://openreview.net/forum?id=cCYUFaR6En",
-          "pdf_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/f21a76d688be0553c943a6b6c1d4bb1f-Paper-Conference.pdf",
-          "rating_mean": 4.2,
           "rating_count": 5,
           "first_seen": "2026-11-28T06:37:31.282827+00:00"
         },
@@ -16443,9 +16190,9 @@
       "publications_url": "https://www4.comp.polyu.edu.hk/~cslzhang/papers.htm",
       "identity_verified_at": "2026-11-29",
       "publication_sources": {},
-      "evidence_retrieved_at": "2026-12-03T14:17:49.863535+00:00",
+      "evidence_retrieved_at": "2026-12-03T14:34:37.056140+00:00",
       "verifiedCount": 81,
-      "candidateCount": 39,
+      "candidateCount": 34,
       "papers": [
         {
           "key": "aaai/2026/6fbb8e6b0344823abd786fec",
@@ -18257,53 +18004,6 @@
           "first_seen": "2026-11-29T05:53:24.825916+00:00"
         },
         {
-          "key": "pr/2026/d3788c2678f97171b0fbde4c",
-          "id": "d3788c2678f97171b0fbde4c",
-          "title": "AMG-Net: A multitask network with adaptive mutual guidance for Semantic Change Detection",
-          "venue": "pr",
-          "venueLabel": "Pattern Recognition",
-          "year": 2026,
-          "status": "Published",
-          "authors": [
-            "Yuduo Bian",
-            "Wei Wei",
-            "Chen Ding",
-            "Lei Zhang",
-            "Jiangbin Zheng",
-            "Yanning Zhang"
-          ],
-          "identity": "candidate",
-          "evidence_url": "",
-          "paper_url": "https://doi.org/10.1016/j.patcog.2026.114458",
-          "pdf_url": "",
-          "rating_mean": null,
-          "rating_count": 0,
-          "first_seen": "2026-11-29T05:53:24.825916+00:00"
-        },
-        {
-          "key": "pr/2026/46a2394b8e626a7fb228413c",
-          "id": "46a2394b8e626a7fb228413c",
-          "title": "Do it yourself dynamic single image super resolution network via ODE",
-          "venue": "pr",
-          "venueLabel": "Pattern Recognition",
-          "year": 2026,
-          "status": "Published",
-          "authors": [
-            "Xiao Zhang",
-            "Zhen Zhang",
-            "Wei Wei",
-            "Lei Zhang",
-            "Yanning Zhang"
-          ],
-          "identity": "candidate",
-          "evidence_url": "",
-          "paper_url": "https://doi.org/10.1016/j.patcog.2025.111987",
-          "pdf_url": "",
-          "rating_mean": null,
-          "rating_count": 0,
-          "first_seen": "2026-11-29T05:53:24.825916+00:00"
-        },
-        {
           "key": "tcsvt/2026/e1c6ed9eb6ce64032250b35d",
           "id": "e1c6ed9eb6ce64032250b35d",
           "title": "IR-SPC: Image Restoration With Starting Point Controlled Diffusion Model",
@@ -18321,26 +18021,6 @@
           "identity": "candidate",
           "evidence_url": "",
           "paper_url": "https://doi.org/10.1109/tcsvt.2026.3686668",
-          "pdf_url": "",
-          "rating_mean": null,
-          "rating_count": 0,
-          "first_seen": "2026-11-29T05:53:24.825916+00:00"
-        },
-        {
-          "key": "tpami/2026/6de9f5aa977843661efde537",
-          "id": "6de9f5aa977843661efde537",
-          "title": "Physics-Informed Dataset Distillation",
-          "venue": "tpami",
-          "venueLabel": "TPAMI",
-          "year": 2026,
-          "status": "Published",
-          "authors": [
-            "Lisheng Wen",
-            "Lei Zhang"
-          ],
-          "identity": "candidate",
-          "evidence_url": "",
-          "paper_url": "https://doi.org/10.1109/tpami.2026.3741107",
           "pdf_url": "",
           "rating_mean": null,
           "rating_count": 0,
@@ -19455,51 +19135,6 @@
           "evidence_url": "https://openaccess.thecvf.com/content/CVPR2025W/NTIRE/html/Liang_NTIRE_2025_the_2nd_Restore_Any_Image_Model_RAIM_in_CVPRW_2025_paper.html",
           "paper_url": "https://openaccess.thecvf.com/content/CVPR2025W/NTIRE/html/Liang_NTIRE_2025_the_2nd_Restore_Any_Image_Model_RAIM_in_CVPRW_2025_paper.html",
           "pdf_url": "https://openaccess.thecvf.com/content/CVPR2025W/NTIRE/papers/Liang_NTIRE_2025_the_2nd_Restore_Any_Image_Model_RAIM_in_CVPRW_2025_paper.pdf",
-          "rating_mean": null,
-          "rating_count": 0,
-          "first_seen": "2026-11-29T05:53:24.825916+00:00"
-        },
-        {
-          "key": "pr/2025/573e97238062408125907835",
-          "id": "573e97238062408125907835",
-          "title": "Domain consistency learning for continual test-time adaptation in image semantic segmentation",
-          "venue": "pr",
-          "venueLabel": "Pattern Recognition",
-          "year": 2025,
-          "status": "Published",
-          "authors": [
-            "Yanyu Ye",
-            "Wei Wei",
-            "Lei Zhang",
-            "Chen Ding",
-            "Yanning Zhang"
-          ],
-          "identity": "candidate",
-          "evidence_url": "",
-          "paper_url": "https://doi.org/10.1016/j.patcog.2025.111585",
-          "pdf_url": "",
-          "rating_mean": null,
-          "rating_count": 0,
-          "first_seen": "2026-11-29T05:53:24.825916+00:00"
-        },
-        {
-          "key": "pr/2025/d15378669d16ef40ebb93ab0",
-          "id": "d15378669d16ef40ebb93ab0",
-          "title": "Multi-scale feature extraction and fusion with attention interaction for RGB-T tracking",
-          "venue": "pr",
-          "venueLabel": "Pattern Recognition",
-          "year": 2025,
-          "status": "Published",
-          "authors": [
-            "Haijiao Xing",
-            "Wei Wei",
-            "Lei Zhang",
-            "Yanning Zhang"
-          ],
-          "identity": "candidate",
-          "evidence_url": "",
-          "paper_url": "https://doi.org/10.1016/j.patcog.2024.110917",
-          "pdf_url": "",
           "rating_mean": null,
           "rating_count": 0,
           "first_seen": "2026-11-29T05:53:24.825916+00:00"
