@@ -477,6 +477,8 @@ Crossref 期刊同步会核对分页返回的唯一 DOI 数量。刷新同一来
 
 处理期刊发表年份变更时，先刷新新年份，再运行 `python -m scripts.reconcile_journal_years --venue pr --from-year 2026 --to-year 2027`，随后构建两年页面。脚本要求两届快照的 DOI、题名和完整署名相符，且 Crossref 的新出版登记时间晚于原登记。摘要、PDF、关键词或已显示的相关资源尚未迁入时，保留两条记录供核对。相关资源按网站使用的同一规则核验。已确认迁移的记录沿用论文 ID，旧书签与阅读状态归入新年份。
 
+12 月 3 日重新核对已登记的正式卷期，补入 TPAMI 2026、TIP 2026、TCSVT 2026 各 4、4、10 篇，以及 Pattern Recognition 2026 的 2 篇。Pattern Recognition 另有 2 篇由 2026 年提前出版转入 2027 年卷期，保留原论文 ID、阅读状态和摘要入口。IJCV、TMM 与 TCI 在已核对的 2026 年正式卷期中没有新的待补 DOI。 [TPAMI 出版登记](https://api.crossref.org/works/10.1109/TPAMI.2026.3760225) · [Pattern Recognition 卷期变更示例](https://api.crossref.org/works/10.1016/j.patcog.2026.115405)
+
 随后为 TPAMI 2026 的一篇图域适配论文补入固定 arXiv 摘要入口。Chat-Edit-3D++ 的作者稿采用 CC BY 4.0，摘要已补入站内并标注出处。两篇的正式署名仍采用出版登记。 [图域适配作者稿](https://arxiv.org/abs/2611.40711v1) · [Chat-Edit-3D++ 作者稿](https://arxiv.org/abs/2608.29137v1) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 
 北京时间 12 月 3 日，从已核实的固定版 arXiv 作者稿补入 ICIP 2026 的 137 篇、TPAMI 2026 的 23 篇和 ICASSP 2026 的 30 篇的 Keywords 或 Index Terms。论文详情链接到逐篇作者稿，已有出版方关键词优先。安装 `beautifulsoup4` 后，运行 `python -m scripts.collect_arxiv_keywords --editions icip/2026` 可继续核对已关联的稿件，随后用 `python scripts/sync_library.py --apply-local --venues icip --years 2026` 合入快照。采集按 arXiv 公布的 15 秒爬取间隔逐篇进行，遇到 HTTP 429 停止。 [关键词示例](https://arxiv.org/html/2612.01327v1) · [arXiv 爬取规则](https://arxiv.org/robots.txt)

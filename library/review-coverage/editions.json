@@ -2,10 +2,10 @@
   "checked_at": "2026-12-03",
   "measure": "按届次及论文 ID 计数。会议审稿覆盖数使用可追溯的公开评审段落。受邀期刊展示、MLRC 复现展示与仅日程收录的演示另计。",
   "totals": {
-    "papers": 156229,
+    "papers": 156249,
     "with_text": 96209,
     "checked_empty": 2477,
-    "without_verified_result": 57116,
+    "without_verified_result": 57136,
     "review_notes": 338301,
     "journal_presentations": 409,
     "demo_presentations": 2,
@@ -13,10 +13,10 @@
   },
   "by_policy": {
     "confidential_process": {
-      "papers": 13302,
+      "papers": 13304,
       "with_text": 0,
       "checked_empty": 0,
-      "without_verified_result": 13302,
+      "without_verified_result": 13304,
       "review_notes": 0
     },
     "no_snapshot": {
@@ -27,10 +27,10 @@
       "review_notes": 0
     },
     "release_unconfirmed": {
-      "papers": 25812,
+      "papers": 25830,
       "with_text": 0,
       "checked_empty": 0,
-      "without_verified_result": 25605,
+      "without_verified_result": 25623,
       "review_notes": 0,
       "journal_presentations": 205,
       "demo_presentations": 2
@@ -1018,13 +1018,13 @@
         "label": "官方规定审稿流程保密。尚未核实决定后由会议或出版方统一公开评审。",
         "url": "https://www.elsevier.com/about/policies-and-standards/publishing-ethics"
       },
-      "papers": 698,
+      "papers": 700,
       "with_text": 0,
       "checked_empty": 0,
-      "without_verified_result": 698,
+      "without_verified_result": 700,
       "review_notes": 0,
       "publisher_metadata": {
-        "examined_local_dois": 698,
+        "examined_local_dois": 700,
         "article_review_links": {}
       }
     },
@@ -1162,13 +1162,13 @@
         "label": "公开资料介绍了论文或评审流程，尚未核实面向公众的逐篇审稿正文来源。",
         "url": "https://journals.ieeeauthorcenter.ieee.org/submit-your-article-for-peer-review/about-the-peer-review-process/"
       },
-      "papers": 1675,
+      "papers": 1685,
       "with_text": 0,
       "checked_empty": 0,
-      "without_verified_result": 1675,
+      "without_verified_result": 1685,
       "review_notes": 0,
       "publisher_metadata": {
-        "examined_local_dois": 1675,
+        "examined_local_dois": 1685,
         "article_review_links": {}
       }
     },
@@ -1215,13 +1215,13 @@
         "label": "公开资料介绍了论文或评审流程，尚未核实面向公众的逐篇审稿正文来源。",
         "url": "https://journals.ieeeauthorcenter.ieee.org/submit-your-article-for-peer-review/about-the-peer-review-process/"
       },
-      "papers": 870,
+      "papers": 874,
       "with_text": 0,
       "checked_empty": 0,
-      "without_verified_result": 870,
+      "without_verified_result": 874,
       "review_notes": 0,
       "publisher_metadata": {
-        "examined_local_dois": 870,
+        "examined_local_dois": 874,
         "article_review_links": {}
       }
     },
@@ -1321,13 +1321,13 @@
         "label": "公开资料介绍了论文或评审流程，尚未核实面向公众的逐篇审稿正文来源。",
         "url": "https://journals.ieeeauthorcenter.ieee.org/submit-your-article-for-peer-review/about-the-peer-review-process/"
       },
-      "papers": 1363,
+      "papers": 1367,
       "with_text": 0,
       "checked_empty": 0,
-      "without_verified_result": 1363,
+      "without_verified_result": 1367,
       "review_notes": 0,
       "publisher_metadata": {
-        "examined_local_dois": 1363,
+        "examined_local_dois": 1367,
         "article_review_links": {}
       }
     },
