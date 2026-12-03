@@ -6,10 +6,32 @@ from unittest.mock import Mock, patch
 
 from scripts.abstract_preprints import roster_signature
 from scripts.paper_links import publication_doi_links, valid_forum, verified_links
+from scripts.sync_cvf_publication_dois import match_records
 from scripts.sync_library import mirror, repair_mirror_links
 
 
 class PaperLinkTests(unittest.TestCase):
+    def test_cvf_doi_match_requires_evidence_for_pagination_differences(self):
+        url = "https://openaccess.thecvf.com/example.html"
+        paper = {"id": "paper", "paper_url": url, "title": "A paper",
+                 "authors": ["Ann Smith", "Bing Chen", "Cara Example"]}
+        record = {"title": [paper["title"]],
+                  "author": [{"name": n} for n in ("Ann Smith", "Bing Chen", "Cara Updated")]}
+        doi = "10.1109/conference.123"
+        pages = {url: (100, 109)}
+        for registered, offsets, method in [
+            ("111-120", (0, 11), "title_and_author_agreement_with_page_offset"),
+            ("1-10", (0,), "title_and_author_agreement_with_local_pagination"),
+        ]:
+            with self.subTest(registered=registered):
+                result = match_records([paper], pages, {doi: dict(record, page=registered)}, {}, offsets)
+                self.assertEqual(result[doi]["match"], method)
+                self.assertEqual(result[doi]["pages"], "100-109")
+        with self.assertRaisesRegex(ValueError, "No verified DOI"):
+            match_records([paper], pages, {doi: dict(record, page="111-120")}, {})
+        with self.assertRaisesRegex(ValueError, "No verified DOI"):
+            match_records([paper], pages, {doi: dict(record, page="1-9")}, {})
+
     def test_publication_doi_is_added_only_when_distinct_from_primary_page(self):
         doi = "10.24963/ijcai.2025/243"
         source = "https://www.ijcai.org/proceedings/2025/243"
