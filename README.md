@@ -726,6 +726,8 @@ IEEE 出版登记的标题有时用 HTML 标签和换行标记缩写、上标和
 
 12 月 3 日按正式论文题名及 DOI 对照新南威尔士大学同名作者的成果目录，核实宋飏的 14 条同名候选并从其跟踪页移除。宋飏的 4 条已核实关联均保留，其候选减至 45 条。所有关注作者合计还有 608 条候选。 [UNSW 作者目录](https://www.unsw.edu.au/staff/yang-song) · [宋飏个人主页](https://yang-song.net/)
 
+12 月 3 日按正式论文首页、赛报组织者名单与出版方登记复核张磊、张凯和左旺孟的跟踪记录。新增 22 条已核实关联，移除 74 条同名候选，全部关注作者合计 928 条已核实、512 条待核实。VideoITG 的 CVPR 正式论文与 ICLR 撤回投稿分别保留原状态。 [VideoITG 作者项目](https://nvlabs.github.io/VideoITG/) · [RAIM 赛报及署名](https://openaccess.thecvf.com/content/CVPR2025W/NTIRE/papers/Liang_NTIRE_2025_the_2nd_Restore_Any_Image_Model_RAIM_in_CVPRW_2025_paper.pdf#page=7) · [张凯个人主页](https://cszn.github.io/) · [左旺孟机构档案](https://homepage.hit.edu.cn/wangmengzuo?lang=zh)
+
 ```bash
 # 论文库重建会同步更新作者索引；仅刷新首页及本地作者关联：
 python scripts/build_library.py --portal-only

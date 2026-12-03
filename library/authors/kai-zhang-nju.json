@@ -1,5 +1,5 @@
 {
-  "retrieved_at": "2026-12-02T08:43:27.287589+00:00",
+  "retrieved_at": "2026-12-03T06:07:33.389422+00:00",
   "sources": [
     {
       "url": "https://njusz.nju.edu.cn/4e/74/c53016a675444/page.htm",
@@ -78,6 +78,138 @@
       "title": "Adversarial Score Distillation for Stable One-Step Diffusion in Real-World Image Super-Resolution",
       "venue": "Lecture Notes in Computer Science 2026",
       "url": "https://doi.org/10.1007/978-3-032-37196-6_20"
+    },
+    {
+      "title": "DORNet: A Degradation Oriented and Regularized Network for Blind Depth Super-Resolution",
+      "venue": "CVPR 2025",
+      "url": "https://openaccess.thecvf.com/content/CVPR2025/html/Wang_DORNet_A_Degradation_Oriented_and_Regularized_Network_for_Blind_Depth_CVPR_2025_paper.html",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openaccess.thecvf.com/content/CVPR2025/html/Wang_DORNet_A_Degradation_Oriented_and_Regularized_Network_for_Blind_Depth_CVPR_2025_paper.html",
+        "https://openaccess.thecvf.com/content/CVPR2025/papers/Wang_DORNet_A_Degradation_Oriented_and_Regularized_Network_for_Blind_Depth_CVPR_2025_paper.pdf#page=1",
+        "https://cszn.github.io/"
+      ],
+      "identity_evidence": "正式论文首页及作者单位将 Kai Zhang 关联至南京大学。",
+      "publisher_source_sha256": "3fd907104652441891156b80f586755090c9789c894ebbe6626b2e4e4285aa13"
+    },
+    {
+      "title": "Joint Geometric and Trajectory Consistency Learning for One-Step Real-World Super-Resolution",
+      "venue": "ICML 2026",
+      "url": "https://openreview.net/forum?id=ujZ7Swx14s",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=ujZ7Swx14s",
+        "https://raw.githubusercontent.com/mlresearch/v306/main/assets/deng26e/deng26e.pdf#page=1",
+        "https://proceedings.mlr.press/v306/deng26e.html",
+        "https://blazedengcy.github.io/",
+        "https://cszn.github.io/"
+      ],
+      "identity_evidence": "正式论文首页及作者单位将 Kai Zhang 关联至南京大学。",
+      "publisher_source_sha256": "53982099171eff6f2c68d9053bdd40d9065ecd877560ebd26e17da9ae2f47627"
+    },
+    {
+      "title": "Toward A New Training Strategy For Controllable Blind Image Denoising: Exploiting Mismatched Noise Level Map",
+      "venue": "ICASSP 2026",
+      "url": "https://doi.org/10.1109/icassp55912.2026.11464710",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://doi.org/10.1109/icassp55912.2026.11464710",
+        "https://api.crossref.org/works/10.1109/icassp55912.2026.11464710",
+        "https://njusz.nju.edu.cn/4e/74/c53016a675444/page.htm"
+      ],
+      "identity_evidence": "核对正式题名及出版 DOI 后，出版方登记中的作者单位为 Nanjing University,School of Intelligence Science and Technology，与关注档案相符。",
+      "publisher_source_sha256": "1d7898671699d82ce478c966c66c516aa518aeb0096eb21828a88b851f686c1e"
+    },
+    {
+      "title": "Adapting Pre-Trained Diffusion Model for Blind Image Denoising Via Noise Compensation and Timestep Prediction",
+      "venue": "ICIP 2026",
+      "url": "https://doi.org/10.1109/icip61757.2026.11630269",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://doi.org/10.1109/icip61757.2026.11630269",
+        "https://api.crossref.org/works/10.1109/icip61757.2026.11630269",
+        "https://njusz.nju.edu.cn/4e/74/c53016a675444/page.htm"
+      ],
+      "identity_evidence": "核对正式题名及出版 DOI 后，出版方登记中的作者单位为 Nanjing University，与关注档案相符。",
+      "publisher_source_sha256": "8abfe13a7748a31bba29e83ff1866ff3e8fd53b896a975b38d9e6a12f3a8cc33"
+    },
+    {
+      "title": "DVDPEC: Driving-Video Dehazing via Position Embedding-Based Codebook",
+      "venue": "TCSVT 2026",
+      "url": "https://doi.org/10.1109/tcsvt.2026.3655103",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://doi.org/10.1109/tcsvt.2026.3655103",
+        "https://api.crossref.org/works/10.1109/tcsvt.2026.3655103",
+        "https://njusz.nju.edu.cn/4e/74/c53016a675444/page.htm"
+      ],
+      "identity_evidence": "核对正式题名及出版 DOI 后，出版方登记中的作者单位为 PCA Laboratory, School of Intelligence Science and Technology, Nanjing University, Suzhou, China，与关注档案相符。",
+      "publisher_source_sha256": "d02e681c8932658c7232d4373c117c12e9f6e87759c431b121b518ca9aa235aa"
+    },
+    {
+      "title": "Deep LoRA-Unfolding Networks for Image Restoration",
+      "venue": "TIP 2026",
+      "url": "https://doi.org/10.1109/tip.2026.3661406",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://doi.org/10.1109/tip.2026.3661406",
+        "https://api.crossref.org/works/10.1109/tip.2026.3661406",
+        "https://njusz.nju.edu.cn/4e/74/c53016a675444/page.htm"
+      ],
+      "identity_evidence": "核对正式题名及出版 DOI 后，出版方登记中的作者单位为 School of Intelligence Science and Technology, Nanjing University, Suzhou, China，与关注档案相符。",
+      "publisher_source_sha256": "dd38a1e3ff366389c29ce3c9df94c24b322e5cabedceb4783d0799d44c8ef0ca"
+    },
+    {
+      "title": "Rethinking Omni Spatial-Frequency Representation for Efficient Face Super-Resolution",
+      "venue": "TIP 2026",
+      "url": "https://doi.org/10.1109/tip.2026.3730840",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://doi.org/10.1109/tip.2026.3730840",
+        "https://api.crossref.org/works/10.1109/tip.2026.3730840",
+        "https://njusz.nju.edu.cn/4e/74/c53016a675444/page.htm"
+      ],
+      "identity_evidence": "核对正式题名及出版 DOI 后，出版方登记中的作者单位为 Nanjing University，与关注档案相符。",
+      "publisher_source_sha256": "93c46b70afd236f3d6945c99230dc224960f5d607b3729fb2eab29baedcb443a"
+    },
+    {
+      "title": "Toward Realistic Low-Light Image Enhancement via ISP-Driven Data Modeling",
+      "venue": "TIP 2026",
+      "url": "https://doi.org/10.1109/tip.2026.3733679",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://doi.org/10.1109/tip.2026.3733679",
+        "https://api.crossref.org/works/10.1109/tip.2026.3733679",
+        "https://njusz.nju.edu.cn/4e/74/c53016a675444/page.htm"
+      ],
+      "identity_evidence": "核对正式题名及出版 DOI 后，出版方登记中的作者单位为 Nanjing University，与关注档案相符。",
+      "publisher_source_sha256": "923f2371ca2fc0c126b26e35c56f5ff58ab66dae6451394178c0cc4386f78501"
+    },
+    {
+      "title": "From Zero to Detail: A Progressive Spectral Decoupling Paradigm for UHD Image Restoration With New Benchmark",
+      "venue": "TPAMI 2026",
+      "url": "https://doi.org/10.1109/tpami.2026.3691530",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://doi.org/10.1109/tpami.2026.3691530",
+        "https://api.crossref.org/works/10.1109/tpami.2026.3691530",
+        "https://njusz.nju.edu.cn/4e/74/c53016a675444/page.htm"
+      ],
+      "identity_evidence": "核对正式题名及出版 DOI 后，出版方登记中的作者单位为 Nanjing University，与关注档案相符。",
+      "publisher_source_sha256": "d39dd3094141b6b4785b9f310f3361b13851815600925452685092e0b545e331"
+    },
+    {
+      "title": "MAT: Multi-Range Attention Transformer for Efficient Image Super-Resolution",
+      "venue": "TCSVT 2025",
+      "url": "https://doi.org/10.1109/tcsvt.2025.3553135",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://doi.org/10.1109/tcsvt.2025.3553135",
+        "https://api.crossref.org/works/10.1109/tcsvt.2025.3553135",
+        "https://njusz.nju.edu.cn/4e/74/c53016a675444/page.htm"
+      ],
+      "identity_evidence": "核对正式题名及出版 DOI 后，出版方登记中的作者单位为 School of Intelligence Science and Technology, Nanjing University, Suzhou, China，与关注档案相符。",
+      "publisher_source_sha256": "7bcd311186141286293465fb6b57b67a729c91989272a065863d07ccc9500c87"
     }
   ],
   "excluded_records": [
@@ -398,6 +530,377 @@
         "https://njusz.nju.edu.cn/4e/74/c53016a675444/page.htm"
       ],
       "bibliography_source_sha256": "29c1a0bba2d3f662132471464596ba60f2a0d4edf04575d6bcfa7cd4de03bf50"
+    },
+    {
+      "key": "bmvc/2026/bmvc-2026-1714",
+      "title": "Gland-Boundary Structure-Aware Networks for Generalizable Gleason Grading",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://bmvc2026.bmva.org/proceedings/papers/paper_01714/",
+        "https://www.bmva-archive.org.uk/bmvc/2026/assets/papers/01714.pdf#page=1"
+      ],
+      "identity_evidence": "正式论文首页将同名作者列在清华大学深圳国际研究生院的署名下。",
+      "publisher_source_sha256": "4740c37d52df6ec140183d861d725cf5cd215d7b28d8b22a918d9c0435a16c16"
+    },
+    {
+      "key": "cvpr/2026/c2c2b107c9d5747e1cbe40bf",
+      "title": "ADSeeker: A Knowledge-Grounded Reasoning Framework for Industry Anomaly Detection and Reasoning",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_ADSeeker_A_Knowledge-Grounded_Reasoning_Framework_for_Industry_Anomaly_Detection_and_CVPR_2026_paper.html",
+        "https://openaccess.thecvf.com/content/CVPR2026/papers/Zhang_ADSeeker_A_Knowledge-Grounded_Reasoning_Framework_for_Industry_Anomaly_Detection_and_CVPR_2026_paper.pdf#page=1"
+      ],
+      "identity_evidence": "正式论文首页将同名作者列在山东大学的署名下。",
+      "publisher_source_sha256": "96349da0c8a894d737807fb0ff9bf3f3eb2a75eafcb0d7a9b870fdab8745a14e"
+    },
+    {
+      "key": "cvpr/2026/fc25c2bfa79502d9caabf673",
+      "title": "CausalVAD: De-confounding End-to-End Autonomous Driving via Causal Intervention",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openaccess.thecvf.com/content/CVPR2026/html/Tang_CausalVAD_De-confounding_End-to-End_Autonomous_Driving_via_Causal_Intervention_CVPR_2026_paper.html",
+        "https://openaccess.thecvf.com/content/CVPR2026/papers/Tang_CausalVAD_De-confounding_End-to-End_Autonomous_Driving_via_Causal_Intervention_CVPR_2026_paper.pdf#page=1"
+      ],
+      "identity_evidence": "正式论文首页将同名作者列在华东师范大学的署名下。",
+      "publisher_source_sha256": "bc3b9ef8a0be31cc4ecb6d95eb5fc02b5fa0331f03d74ef6d0068e9ccdbdd91b"
+    },
+    {
+      "key": "cvpr/2026/d57a99cc8c431047d72d78cf",
+      "title": "E-RayZer: Self-supervised 3D Reconstruction as Spatial Visual Pre-training",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openaccess.thecvf.com/content/CVPR2026/html/Zhao_E-RayZer_Self-supervised_3D_Reconstruction_as_Spatial_Visual_Pre-training_CVPR_2026_paper.html",
+        "https://openaccess.thecvf.com/content/CVPR2026/papers/Zhao_E-RayZer_Self-supervised_3D_Reconstruction_as_Spatial_Visual_Pre-training_CVPR_2026_paper.pdf#page=1",
+        "https://kai-46.github.io/website/"
+      ],
+      "identity_evidence": "正式论文首页将同名作者列在Adobe Research的署名下。",
+      "publisher_source_sha256": "2d93e060741f5de83c33aae15a959717a76e0fe157dddcf52672eee6cbf851b0"
+    },
+    {
+      "key": "cvpr/2026/723d7f4fb7bd426eac28c2d4",
+      "title": "From Pixel to Precision: Enhancing Handwritten Mathematical Expression Recognition with Image-Level Reward",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openaccess.thecvf.com/content/CVPR2026/html/Liu_From_Pixel_to_Precision_Enhancing_Handwritten_Mathematical_Expression_Recognition_with_CVPR_2026_paper.html",
+        "https://openaccess.thecvf.com/content/CVPR2026/papers/Liu_From_Pixel_to_Precision_Enhancing_Handwritten_Mathematical_Expression_Recognition_with_CVPR_2026_paper.pdf#page=1",
+        "https://cs.ustc.edu.cn/2023/0614/c23240a605918/page.htm"
+      ],
+      "identity_evidence": "正式论文首页将同名作者列在中国科学技术大学的署名下。",
+      "publisher_source_sha256": "3240fed6444a96a7bd64b70ef47a0285102583b5ff4f0f72e746032f927e6398"
+    },
+    {
+      "key": "cvpr/2026/a91cd96a1e12f48518a22499",
+      "title": "GauMVC: Generative Decoupled Gaussian Representation for Human-centric Multi-view Video Compression",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openaccess.thecvf.com/content/CVPR2026/html/Yan_GauMVC_Generative_Decoupled_Gaussian_Representation_for_Human-centric_Multi-view_Video_Compression_CVPR_2026_paper.html",
+        "https://openaccess.thecvf.com/content/CVPR2026/papers/Yan_GauMVC_Generative_Decoupled_Gaussian_Representation_for_Human-centric_Multi-view_Video_Compression_CVPR_2026_paper.pdf#page=1",
+        "https://arxiv.org/abs/2611.15670"
+      ],
+      "identity_evidence": "正式论文首页将同名作者列在字节跳动的署名下。",
+      "publisher_source_sha256": "07d803a52f14d454693754aae204d23eb27e2809cd6d76e87065114dc6db3250"
+    },
+    {
+      "key": "cvpr/2026/8a1d6663e52dfa75c8f4c319",
+      "title": "High Resolution Neural Video Coding with Bi-directional Confidence-Guided Reference Information Modeling",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openaccess.thecvf.com/content/CVPR2026/html/Ye_High_Resolution_Neural_Video_Coding_with_Bi-directional_Confidence-Guided_Reference_Information_CVPR_2026_paper.html",
+        "https://openaccess.thecvf.com/content/CVPR2026/papers/Ye_High_Resolution_Neural_Video_Coding_with_Bi-directional_Confidence-Guided_Reference_Information_CVPR_2026_paper.pdf#page=1",
+        "https://arxiv.org/abs/2611.15670"
+      ],
+      "identity_evidence": "正式论文首页将同名作者列在字节跳动的署名下。",
+      "publisher_source_sha256": "ae9045fcddb90fd59e53a6a3f0fce496e0df8dcf390945d6bed57f578d348c05"
+    },
+    {
+      "key": "cvpr/2026/efe0b26514f014823f975e4b",
+      "title": "One Layer's Trash is Another Layer's Treasure: Adaptive Layer-wise Visual Token Selection in LVLMs",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openaccess.thecvf.com/content/CVPR2026/html/Chen_One_Layers_Trash_is_Another_Layers_Treasure_Adaptive_Layer-wise_Visual_CVPR_2026_paper.html",
+        "https://openaccess.thecvf.com/content/CVPR2026/papers/Chen_One_Layers_Trash_is_Another_Layers_Treasure_Adaptive_Layer-wise_Visual_CVPR_2026_paper.pdf#page=1"
+      ],
+      "identity_evidence": "正式论文首页将同名作者列在华东师范大学和海康威视研究院的署名下。",
+      "publisher_source_sha256": "5653c8a0a8d633c33904a6ca6e0fa00753fa223d1ca15cc898e886fe6b8100ac"
+    },
+    {
+      "key": "cvpr/2026/839fad144b6b0a6903d7e34d",
+      "title": "Self-Evaluation Unlocks Any-Step Text-to-Image Generation",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openaccess.thecvf.com/content/CVPR2026/html/Yu_Self-Evaluation_Unlocks_Any-Step_Text-to-Image_Generation_CVPR_2026_paper.html",
+        "https://openaccess.thecvf.com/content/CVPR2026/papers/Yu_Self-Evaluation_Unlocks_Any-Step_Text-to-Image_Generation_CVPR_2026_paper.pdf#page=1",
+        "https://kai-46.github.io/website/"
+      ],
+      "identity_evidence": "正式论文首页将同名作者列在Adobe Research的署名下。",
+      "publisher_source_sha256": "1feb329c738af4112f8dc6dc3e8fa26fd58a77dbde9eeb3a51b962fe75c7ddd4"
+    },
+    {
+      "key": "eccv/2026/d002f0ffd897a58cd2cf2a73",
+      "title": "SplatPainter: Interactive Authoring of 3D Gaussians from 2D Edits via Test-Time Training",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://link.springer.com/chapter/10.1007/978-3-032-37324-3_22",
+        "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/8346.pdf#page=1",
+        "https://kai-46.github.io/website/"
+      ],
+      "identity_evidence": "正式论文首页将同名作者列在Adobe Research的署名下。",
+      "publisher_source_sha256": "cc61dc385799c039a7bc978c6cf8d60b694e779d2331fb964e93ef14111a6793"
+    },
+    {
+      "key": "ijcai/2026/b744673b3f69b1c316c45757",
+      "title": "LFS: Learnable Frame Selector for Event-Aware and Temporally Diverse Video Captioning",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://www.ijcai.org/proceedings/2026/107",
+        "https://www.ijcai.org/proceedings/2026/0107.pdf#page=1"
+      ],
+      "identity_evidence": "正式论文首页将同名作者列在华为技术有限公司的署名下。",
+      "publisher_source_sha256": "be51d74351fafb43ab40f7a37c74f0080ab101644061db5e331508898ce5d394"
+    },
+    {
+      "key": "ijcai/2026/d9c85cfa35be8b9058a5becc",
+      "title": "Trust, but Verify: Uncertainty-Driven Evidential Multimodal Representation Learning",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://www.ijcai.org/proceedings/2026/128",
+        "https://www.ijcai.org/proceedings/2026/0128.pdf#page=1",
+        "https://cs.ustc.edu.cn/2023/0614/c23240a605918/page.htm"
+      ],
+      "identity_evidence": "正式论文首页将同名作者列在中国科学技术大学的署名下。",
+      "publisher_source_sha256": "c567f016b1cd5c0881e80ac00ef7bfd40c6f7565d48357f426bcff017219c183"
+    },
+    {
+      "key": "wacv/2026/ffa986b1750df0777944cdc5",
+      "title": "From Darkness to Detail: Frequency-Aware SSMs for Low-Light Vision",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openaccess.thecvf.com/content/WACV2026/html/Adhikarla_From_Darkness_to_Detail_Frequency-Aware_SSMs_for_Low-Light_Vision_WACV_2026_paper.html",
+        "https://openaccess.thecvf.com/content/WACV2026/papers/Adhikarla_From_Darkness_to_Detail_Frequency-Aware_SSMs_for_Low-Light_Vision_WACV_2026_paper.pdf#page=1"
+      ],
+      "identity_evidence": "正式论文首页将同名作者列在里海大学的署名下。",
+      "publisher_source_sha256": "c3a72654a2a29f6738c3d7300b35213349c70e6c669a503806d6ac126d79cf53"
+    },
+    {
+      "key": "cvpr/2025/34412",
+      "title": "Buffer Anytime: Zero-Shot Video Depth and Normal from Image Priors",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openaccess.thecvf.com/content/CVPR2025/html/Kuang_Buffer_Anytime_Zero-Shot_Video_Depth_and_Normal_from_Image_Priors_CVPR_2025_paper.html",
+        "https://openaccess.thecvf.com/content/CVPR2025/papers/Kuang_Buffer_Anytime_Zero-Shot_Video_Depth_and_Normal_from_Image_Priors_CVPR_2025_paper.pdf#page=1",
+        "https://kai-46.github.io/website/"
+      ],
+      "identity_evidence": "正式论文首页将同名作者列在Adobe Research的署名下。",
+      "publisher_source_sha256": "b5981b19f198dcc5dfd064a527cea45b3c0d90b678c422bb7908194588b31431"
+    },
+    {
+      "key": "cvpr/2025/34626",
+      "title": "ECVC: Exploiting Non-Local Correlations in Multiple Frames for Contextual Video Compression",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openaccess.thecvf.com/content/CVPR2025/html/Jiang_ECVC_Exploiting_Non-Local_Correlations_in_Multiple_Frames_for_Contextual_Video_CVPR_2025_paper.html",
+        "https://openaccess.thecvf.com/content/CVPR2025/papers/Jiang_ECVC_Exploiting_Non-Local_Correlations_in_Multiple_Frames_for_Contextual_Video_CVPR_2025_paper.pdf#page=1",
+        "https://arxiv.org/abs/2611.15670"
+      ],
+      "identity_evidence": "正式论文首页将同名作者列在字节跳动的署名下。",
+      "publisher_source_sha256": "56aaef73685e51e038e2d04d7e872cab82026bceaed2cc674ef0d97b6ceffdec"
+    },
+    {
+      "key": "cvpr/2025/33520",
+      "title": "Generating 3D-Consistent Videos from Unposed Internet Photos",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openaccess.thecvf.com/content/CVPR2025/html/Chou_Generating_3D-Consistent_Videos_from_Unposed_Internet_Photos_CVPR_2025_paper.html",
+        "https://openaccess.thecvf.com/content/CVPR2025/papers/Chou_Generating_3D-Consistent_Videos_from_Unposed_Internet_Photos_CVPR_2025_paper.pdf#page=1",
+        "https://kai-46.github.io/website/"
+      ],
+      "identity_evidence": "正式论文首页将同名作者列在Adobe Research的署名下。",
+      "publisher_source_sha256": "9c0cfe642d122584c67cb78d32a652b4496a04c22f3c8edfd3af72299e94b02e"
+    },
+    {
+      "key": "cvpr/2025/33564",
+      "title": "MegaSynth: Scaling Up 3D Scene Reconstruction with Synthesized Data",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openaccess.thecvf.com/content/CVPR2025/html/Jiang_MegaSynth_Scaling_Up_3D_Scene_Reconstruction_with_Synthesized_Data_CVPR_2025_paper.html",
+        "https://openaccess.thecvf.com/content/CVPR2025/papers/Jiang_MegaSynth_Scaling_Up_3D_Scene_Reconstruction_with_Synthesized_Data_CVPR_2025_paper.pdf#page=1",
+        "https://kai-46.github.io/website/"
+      ],
+      "identity_evidence": "正式论文首页将同名作者列在Adobe Research的署名下。",
+      "publisher_source_sha256": "608252b958312af10eb15890080fb07345baa852734ac061b2c3901952870029"
+    },
+    {
+      "key": "cvpr/2025/32750",
+      "title": "Turbo3D: Ultra-fast Text-to-3D Generation",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openaccess.thecvf.com/content/CVPR2025/html/Hu_Turbo3D_Ultra-fast_Text-to-3D_Generation_CVPR_2025_paper.html",
+        "https://openaccess.thecvf.com/content/CVPR2025/papers/Hu_Turbo3D_Ultra-fast_Text-to-3D_Generation_CVPR_2025_paper.pdf#page=1",
+        "https://kai-46.github.io/website/"
+      ],
+      "identity_evidence": "正式论文首页将同名作者列在Adobe Research的署名下。",
+      "publisher_source_sha256": "9e9a8132229b88ac007f4a306746b3a695f1c3409c4929697059c56ff04196c7"
+    },
+    {
+      "key": "iccv/2025/399",
+      "title": "Baking Gaussian Splatting into Diffusion Denoiser for Fast and Scalable Single-stage Image-to-3D Generation and Reconstruction",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openaccess.thecvf.com/content/ICCV2025/html/Cai_Baking_Gaussian_Splatting_into_Diffusion_Denoiser_for_Fast_and_Scalable_ICCV_2025_paper.html",
+        "https://openaccess.thecvf.com/content/ICCV2025/papers/Cai_Baking_Gaussian_Splatting_into_Diffusion_Denoiser_for_Fast_and_Scalable_ICCV_2025_paper.pdf#page=1",
+        "https://kai-46.github.io/website/"
+      ],
+      "identity_evidence": "正式论文首页将同名作者列在Adobe Research的署名下。",
+      "publisher_source_sha256": "a3e1d0fe3d2d9db21cc2d0ac47528dc6c5132bf4c3f33542b8ecc34433c7fdfc"
+    },
+    {
+      "key": "ijcai/2025/4764b4af2ee7398b1dde8cb3",
+      "title": "WDMIR: Wavelet-Driven Multimodal Intent Recognition",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://www.ijcai.org/proceedings/2025/582",
+        "https://www.ijcai.org/proceedings/2025/0582.pdf#page=1",
+        "https://cs.ustc.edu.cn/2023/0614/c23240a605918/page.htm"
+      ],
+      "identity_evidence": "正式论文首页将同名作者列在中国科学技术大学的署名下。",
+      "publisher_source_sha256": "839623f9bf8f3d67e3a5764ba02ad37ce4aa2555b210b5be78f47771cfe0a67d"
+    },
+    {
+      "key": "icml/2026/4iupzej9nT",
+      "title": "Less Token, More Signal: MoE Expert Pruning via Critical Token Selection",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=4iupzej9nT",
+        "https://raw.githubusercontent.com/mlresearch/v306/main/assets/zong26b/zong26b.pdf#page=1"
+      ],
+      "identity_evidence": "正式论文首页将同名作者列在华东师范大学和海康威视研究院的署名下。",
+      "publisher_source_sha256": "d782bb74e4b2c15c5737915f08efd0e6e93628586592c5a9c71e24eb03f2664b"
+    },
+    {
+      "key": "icassp/2026/0bf473388a14d0963d16b7cb",
+      "title": "Chnerv: Condition Enhanced Hybrid Neural Representation for Videos",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://doi.org/10.1109/icassp55912.2026.11462194",
+        "https://api.crossref.org/works/10.1109/icassp55912.2026.11462194",
+        "https://arxiv.org/abs/2611.15670",
+        "https://openaccess.thecvf.com/content/CVPR2025/papers/Jiang_ECVC_Exploiting_Non-Local_Correlations_in_Multiple_Frames_for_Contextual_Video_CVPR_2025_paper.pdf"
+      ],
+      "identity_evidence": "正式题名及 DOI 对应的出版方登记将同名作者关联至 Bytedance Inc,USA。",
+      "publisher_source_sha256": "eeb70a9441bb7388d6df5352f423fb716f94f4b59673242f5fc6dd8ef2fce7cc"
+    },
+    {
+      "key": "icassp/2025/6a08fda3b43e5d5a7d62d2ab",
+      "title": "Cross-Component Residual Prediction for Geometry-Based Point Cloud Compression",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://doi.org/10.1109/icassp49660.2025.10889670",
+        "https://api.crossref.org/works/10.1109/icassp49660.2025.10889670",
+        "https://arxiv.org/abs/2611.15670",
+        "https://openaccess.thecvf.com/content/CVPR2025/papers/Jiang_ECVC_Exploiting_Non-Local_Correlations_in_Multiple_Frames_for_Contextual_Video_CVPR_2025_paper.pdf"
+      ],
+      "identity_evidence": "正式题名及 DOI 对应的出版方登记将同名作者关联至 Bytedance Inc.,San Diego,CA,USA,92122。",
+      "publisher_source_sha256": "18501672897ffd5518469cbbead1995867b17b38dbe2fab507fd7e4c1a636ee1"
+    },
+    {
+      "key": "icassp/2025/b879c80b5726da71211b2410",
+      "title": "Low Complexity Super Resolution for Resampling-based Video Coding",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://doi.org/10.1109/icassp49660.2025.10888826",
+        "https://api.crossref.org/works/10.1109/icassp49660.2025.10888826",
+        "https://arxiv.org/abs/2611.15670",
+        "https://openaccess.thecvf.com/content/CVPR2025/papers/Jiang_ECVC_Exploiting_Non-Local_Correlations_in_Multiple_Frames_for_Contextual_Video_CVPR_2025_paper.pdf"
+      ],
+      "identity_evidence": "正式题名及 DOI 对应的出版方登记将同名作者关联至 Bytedance Inc.,Multimedia Lab。",
+      "publisher_source_sha256": "33f922090f021893b689fc50b139d1b9fcefc39dcff7750f436688c344909b55"
+    },
+    {
+      "key": "icip/2025/22a098799583d691821e8270",
+      "title": "Boosted Affine Motion Compensation For Geometric Partitioning Mode",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://doi.org/10.1109/icip55913.2025.11084496",
+        "https://api.crossref.org/works/10.1109/icip55913.2025.11084496",
+        "https://arxiv.org/abs/2611.15670",
+        "https://openaccess.thecvf.com/content/CVPR2025/papers/Jiang_ECVC_Exploiting_Non-Local_Correlations_in_Multiple_Frames_for_Contextual_Video_CVPR_2025_paper.pdf"
+      ],
+      "identity_evidence": "正式题名及 DOI 对应的出版方登记将同名作者关联至 Bytedance Inc.,Multimedia Lab。",
+      "publisher_source_sha256": "1f5af472a8082fcbeb2a0756f76bd27f89a6df97c3be6715b049178d3129914b"
+    },
+    {
+      "key": "icip/2025/cdbfad6a0a2191e7b0c07e38",
+      "title": "Rate-Distortion Optimized Chroma Quantization for Point Cloud Compression",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://doi.org/10.1109/icip55913.2025.11084373",
+        "https://api.crossref.org/works/10.1109/icip55913.2025.11084373",
+        "https://arxiv.org/abs/2611.15670",
+        "https://openaccess.thecvf.com/content/CVPR2025/papers/Jiang_ECVC_Exploiting_Non-Local_Correlations_in_Multiple_Frames_for_Contextual_Video_CVPR_2025_paper.pdf"
+      ],
+      "identity_evidence": "正式题名及 DOI 对应的出版方登记将同名作者关联至 Bytedance Inc.,San Diego,CA,USA,92122。",
+      "publisher_source_sha256": "397460212ca0232b2ef329fb68ea3d0b5bd7db6c18c42810733e9c26587e570c"
+    },
+    {
+      "key": "icip/2025/38281d679e36bb0eebdfc915",
+      "title": "Weighted Average Prediction for Region Adaptive Hierarchical Transform in Solid Geometry Point Cloud Compression",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://doi.org/10.1109/icip55913.2025.11084698",
+        "https://api.crossref.org/works/10.1109/icip55913.2025.11084698",
+        "https://arxiv.org/abs/2611.15670",
+        "https://openaccess.thecvf.com/content/CVPR2025/papers/Jiang_ECVC_Exploiting_Non-Local_Correlations_in_Multiple_Frames_for_Contextual_Video_CVPR_2025_paper.pdf"
+      ],
+      "identity_evidence": "正式题名及 DOI 对应的出版方登记将同名作者关联至 Bytedance Inc.。",
+      "publisher_source_sha256": "f7ff6f0c456bc8a5f4ffff036b6032a4e22dc74ec7d9748bb5a20892974afcc3"
+    },
+    {
+      "key": "siggraph/2025/a252d072e6",
+      "title": "Neural BRDF Importance Sampling by Reparameterization",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://doi.org/10.1145/3721238.3730679",
+        "https://api.crossref.org/works/10.1145/3721238.3730679",
+        "https://orcid.org/0000-0002-1727-1689",
+        "https://kai-46.github.io/website/"
+      ],
+      "identity_evidence": "正式题名及 DOI 对应的出版方登记将同名作者关联至 Adobe Research, San Jose, USA。",
+      "publisher_source_sha256": "1b0c904d854dca9211ea79f3fbe2e16992e72462a3d54863084985fe460b17dd"
+    },
+    {
+      "key": "siggraph/2026/papers_1067",
+      "title": "OmniRoam: World Wandering via Long-Horizon Panoramic Video Generation",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://doi.org/10.1145/3799902.3811180",
+        "https://api.crossref.org/works/10.1145/3799902.3811180",
+        "https://orcid.org/0000-0002-1727-1689",
+        "https://kai-46.github.io/website/"
+      ],
+      "identity_evidence": "正式题名及 DOI 对应的出版方登记将同名作者关联至 Adobe Research, San Jose, USA。",
+      "publisher_source_sha256": "0d573f8619fef65b2b41ed540d6b490d95a014b8d0ed412fcb24c2f8d2e16ff6"
+    },
+    {
+      "key": "tcsvt/2026/8aec4d69f4dab2d4a1579edc",
+      "title": "TMamba: Global Channel-Location Token Interaction for Multi-Modality Image Fusion",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://doi.org/10.1109/tcsvt.2026.3691760",
+        "https://api.crossref.org/works/10.1109/tcsvt.2026.3691760"
+      ],
+      "identity_evidence": "正式题名及 DOI 对应的出版方登记将同名作者关联至 Uncrewed System Research Institute, Northwestern Polytechnical University。",
+      "publisher_source_sha256": "5dede10ed2b04d1cb1482a832f10a09af65fc8c72b45cc63cf01b6854def2e9f"
+    },
+    {
+      "key": "tip/2026/0bdd7ed7e3adc14167cafac6",
+      "title": "ThermalGate-GS: Frequency-Gated Graph Splatting for Thermal Novel View Synthesis",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://doi.org/10.1109/tip.2026.3713021",
+        "https://api.crossref.org/works/10.1109/tip.2026.3713021"
+      ],
+      "identity_evidence": "正式题名及 DOI 对应的出版方登记将同名作者关联至 Northwestern Polytechnical University。",
+      "publisher_source_sha256": "e0732c2e61f39af2bdf106b387ee60d92fba19ae455896a76fca310df9725bc5"
     }
   ]
 }

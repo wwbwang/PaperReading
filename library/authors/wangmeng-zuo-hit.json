@@ -1,5 +1,5 @@
 {
-  "retrieved_at": "2026-11-29T06:28:24.766734+00:00",
+  "retrieved_at": "2026-12-03T06:08:04.370572+00:00",
   "sources": [
     {
       "url": "https://homepage.hit.edu.cn/wangmengzuo?lang=zh",
@@ -436,6 +436,58 @@
       "title": "VitaGlyph: Vitalizing Artistic Typography with Flexible Dual-branch Diffusion Models",
       "venue": "WACV 2026",
       "url": "https://openaccess.thecvf.com/content/WACV2026/html/Feng_VitaGlyph_Vitalizing_Artistic_Typography_with_Flexible_Dual-branch_Diffusion_Models_WACV_2026_paper.html"
+    },
+    {
+      "title": "Consistent Monocular Depth Estimation with Contact Region Boundary-Aware Refinement",
+      "venue": "ECCV 2026",
+      "url": "https://link.springer.com/chapter/10.1007/978-3-032-37624-4_10",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://link.springer.com/chapter/10.1007/978-3-032-37624-4_10",
+        "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/6965.pdf#page=1",
+        "https://homepage.hit.edu.cn/wangmengzuo?lang=zh"
+      ],
+      "identity_evidence": "正式论文首页将 Wangmeng Zuo 的署名关联至哈尔滨工业大学。",
+      "publisher_source_sha256": "9c1cb8dbd09fe16661b40088c1083343718fed374543f726ff07fd141dfe63ee"
+    },
+    {
+      "title": "Illuminating Unified Multimodal Model for Free-form Interleaved Text-Image Generation",
+      "venue": "ECCV 2026",
+      "url": "https://link.springer.com/chapter/10.1007/978-3-032-37032-7_29",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://link.springer.com/chapter/10.1007/978-3-032-37032-7_29",
+        "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/7335.pdf#page=1",
+        "https://homepage.hit.edu.cn/wangmengzuo?lang=zh"
+      ],
+      "identity_evidence": "正式论文首页将 Wangmeng Zuo 的署名关联至哈尔滨工业大学。",
+      "publisher_source_sha256": "be4faf2c86115bf1a4144356cb49e72ba1419ef15a8a177cb7f9344e1091c571"
+    },
+    {
+      "title": "PhysChoreo: Physics-Controllable Video Generation with Part-Aware Semantic Grounding",
+      "venue": "ECCV 2026",
+      "url": "https://link.springer.com/chapter/10.1007/978-3-032-36984-0_9",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://link.springer.com/chapter/10.1007/978-3-032-36984-0_9",
+        "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/9135.pdf#page=1",
+        "https://homepage.hit.edu.cn/wangmengzuo?lang=zh"
+      ],
+      "identity_evidence": "正式论文首页将 Wangmeng Zuo 的署名关联至哈尔滨工业大学。",
+      "publisher_source_sha256": "748a7fadb7d11ce5536c19142b3e19fca4778ac5f217b69be5f2b892474af002"
+    },
+    {
+      "title": "LaverNet: Lightweight All-in-one Video Restoration via Selective Propagation",
+      "venue": "TPAMI 2026",
+      "url": "https://doi.org/10.1109/tpami.2026.3750371",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://doi.org/10.1109/tpami.2026.3750371",
+        "https://api.crossref.org/works/10.1109/tpami.2026.3750371",
+        "https://homepage.hit.edu.cn/wangmengzuo?lang=zh"
+      ],
+      "identity_evidence": "正式题名及 DOI 对应的 IEEE 出版登记将 Wangmeng Zuo 的署名关联至哈尔滨工业大学。",
+      "publisher_source_sha256": "5a47a0f0853b1bb6b09a4fc1dc7b75cb8261f5bbd68f7da1f5d57b081e92eb7f"
     }
   ]
 }
