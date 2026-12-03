@@ -767,6 +767,8 @@ IEEE Xplore 的关键词补查按出版 DOI、文章编号和题名核对，只�
 
 12 月 3 日从 IEEE Xplore 为 TCSVT 2026 的 44 篇、TPAMI 2026 的 36 篇及 ICASSP 2026 的 36 篇补入作者关键词，共 116 篇。各条保存 DOI、文章编号、关键词页面与原始响应 SHA-256。三个年份页现有 44、59、66 篇带来源的关键词。 [IEEE Xplore 关键词示例](https://ieeexplore.ieee.org/abstract/document/11187310/keywords)
 
+同日核对 CVPR 2025 主会的 37 篇和 CVPR 2026 Findings 的 35 篇，分别补入 25 篇和 29 篇作者关键词。两批记录已加入关键词搜索和词云。 [CVPR 2025 IEEE 关键词示例](https://ieeexplore.ieee.org/abstract/document/11092762/keywords) · [CVPR 2026 Findings IEEE 关键词示例](https://ieeexplore.ieee.org/abstract/document/11697898/keywords)
+
 2026-11-27 核对了 ECCV 2026 收录的 2,835 篇记录。其中 2,374 篇有来源可查的关键词，另外 461 篇的 Springer 章节快照均未列出关键词栏。按会议 PDF 可检索的文本复核了其中 237 篇，232 篇未命中 “Keywords”，另外 5 篇只在正文中提到该词。剩余 224 篇中，223 篇未能检索 PDF，1 篇只有出版页入口。这些记录继续使用题名和摘要生成词云主题。[出版页示例](https://link.springer.com/chapter/10.1007/978-3-032-37211-6_10) · [正文提及关键词的 PDF 示例](https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/9008.pdf)
 
 PDF 开头不足以解析前两页时，可加 `--complete` 抓取并验证大小不超过 32 MiB 的完整官方 PDF。完整模式也会读取正文，用同一篇论文中的拼写还原换行拆开的关键词。
