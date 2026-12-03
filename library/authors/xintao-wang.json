@@ -1,5 +1,5 @@
 {
-  "retrieved_at": "2026-12-03T04:34:48.854365+00:00",
+  "retrieved_at": "2026-12-03T07:55:49.564663+00:00",
   "sources": [
     {
       "url": "https://xpixel.group/publication.html",
@@ -655,6 +655,19 @@
         "https://github.com/KlingAIResearch/DeScore",
         "https://neurips.cc/virtual/2026/poster/149446"
       ]
+    },
+    {
+      "title": "Any2Caption: Interpreting Any Condition to Dense Caption for Enhancing Controllable Video Generation",
+      "venue": "IJCV 2026",
+      "url": "https://link.springer.com/article/10.1007/s11263-026-03121-6#Aff2",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://link.springer.com/article/10.1007/s11263-026-03121-6#Aff2",
+        "https://sqwu.top/Any2Cap/",
+        "https://xinntao.github.io/"
+      ],
+      "identity_evidence": "出版方逐篇页面的正式题名和作者单位均匹配，署名 Xintao Wang 对应 Kuaishou Technology。第一作者项目的 Xintao Wang 署名链接到关注作者本人主页。",
+      "publisher_source_sha256": "b15a1a1422901a76a2f67d187fe1c2287aaad57c8599bec203aa2e44345b6144"
     }
   ],
   "excluded_records": [

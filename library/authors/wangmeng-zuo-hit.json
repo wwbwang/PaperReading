@@ -1,5 +1,5 @@
 {
-  "retrieved_at": "2026-12-03T06:08:04.370572+00:00",
+  "retrieved_at": "2026-12-03T07:55:49.556776+00:00",
   "sources": [
     {
       "url": "https://homepage.hit.edu.cn/wangmengzuo?lang=zh",
@@ -488,6 +488,103 @@
       ],
       "identity_evidence": "正式题名及 DOI 对应的 IEEE 出版登记将 Wangmeng Zuo 的署名关联至哈尔滨工业大学。",
       "publisher_source_sha256": "5a47a0f0853b1bb6b09a4fc1dc7b75cb8261f5bbd68f7da1f5d57b081e92eb7f"
+    },
+    {
+      "title": "InstanceControl: Controllable Complex Image Generation without Instance Labeling",
+      "venue": "ECCV 2026",
+      "url": "https://link.springer.com/chapter/10.1007/978-3-032-37242-0_9#Aff13",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://link.springer.com/chapter/10.1007/978-3-032-37242-0_9#Aff13",
+        "https://homepage.hit.edu.cn/wangmengzuo?lang=zh"
+      ],
+      "identity_evidence": "出版方逐篇页面的正式题名和作者单位均匹配，署名 Wangmeng Zuo 对应 Harbin Institute of Technology。",
+      "publisher_source_sha256": "c4174b309bfea7d6a2826320326c7022c4614b2ebeb64feca2f7b9e0b6581e38"
+    },
+    {
+      "title": "ScrollScape: Unlocking 32K Image Generation With Video Diffusion Priors",
+      "venue": "ECCV 2026",
+      "url": "https://link.springer.com/chapter/10.1007/978-3-032-37553-7_15#Aff13",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://link.springer.com/chapter/10.1007/978-3-032-37553-7_15#Aff13",
+        "https://homepage.hit.edu.cn/wangmengzuo?lang=zh"
+      ],
+      "identity_evidence": "出版方逐篇页面的正式题名和作者单位均匹配，署名 Wangmeng Zuo 对应 Harbin Institute of Technology。",
+      "publisher_source_sha256": "c94da13d8422b81f25e6f00d4c7053100da6edb63aa5169b6679daf30a2f66ca"
+    },
+    {
+      "title": "FaverNet: All-in-One Video Restoration via Frequency-Discriminative Conditioning",
+      "venue": "IJCV 2026",
+      "url": "https://link.springer.com/article/10.1007/s11263-026-02977-y#Aff3",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://link.springer.com/article/10.1007/s11263-026-02977-y#Aff3",
+        "https://homepage.hit.edu.cn/wangmengzuo?lang=zh"
+      ],
+      "identity_evidence": "出版方逐篇页面的正式题名和作者单位均匹配，署名 Wangmeng Zuo 对应 Harbin Institute of Technology。",
+      "publisher_source_sha256": "4a7cdb6f429c5629e27af565f6e328447b276833e3f10b523280a0e954230e55"
+    },
+    {
+      "title": "Learning from History: Task-agnostic Model Contrastive Learning for Image Restoration",
+      "venue": "IJCV 2026",
+      "url": "https://link.springer.com/article/10.1007/s11263-025-02669-z#Aff1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://link.springer.com/article/10.1007/s11263-025-02669-z#Aff1",
+        "https://homepage.hit.edu.cn/wangmengzuo?lang=zh"
+      ],
+      "identity_evidence": "出版方逐篇页面的正式题名和作者单位均匹配，署名 Wangmeng Zuo 对应 Harbin Institute of Technology。",
+      "publisher_source_sha256": "2c83a43afed109df08e9705f0eb1bbbe3037017d809434530bf414a974ab3e40"
+    },
+    {
+      "title": "Diffusion-Enhanced Test-Time Adaptation with Text and Image Augmentation",
+      "venue": "IJCV 2025",
+      "url": "https://link.springer.com/article/10.1007/s11263-025-02412-8#Aff3",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://link.springer.com/article/10.1007/s11263-025-02412-8#Aff3",
+        "https://homepage.hit.edu.cn/wangmengzuo?lang=zh"
+      ],
+      "identity_evidence": "出版方逐篇页面的正式题名和作者单位均匹配，署名 Wangmeng Zuo 对应 Harbin Institute of Technology。",
+      "publisher_source_sha256": "6569ae45d2e023be129eea9792e0130bd0988a1de0b69a49bd956c66d02a0331"
+    },
+    {
+      "title": "Reblurring-Guided Single Image Defocus Deblurring: A Learning Framework with Misaligned Training Pairs",
+      "venue": "IJCV 2025",
+      "url": "https://link.springer.com/article/10.1007/s11263-025-02522-3#Aff2",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://link.springer.com/article/10.1007/s11263-025-02522-3#Aff2",
+        "https://homepage.hit.edu.cn/wangmengzuo?lang=zh"
+      ],
+      "identity_evidence": "出版方逐篇页面的正式题名和作者单位均匹配，署名 Wangmeng Zuo 对应 Harbin Institute of Technology。",
+      "publisher_source_sha256": "824501cd76ef3f72bcde61cb0faf5130dfe1b4bfb966ac0b2cf18e917b3d2050"
+    },
+    {
+      "title": "ILD: Image-Level Labels Driven Active Learning Object Detection",
+      "venue": "TCSVT 2026",
+      "url": "https://doi.org/10.1109/tcsvt.2025.3613389",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://doi.org/10.1109/tcsvt.2025.3613389",
+        "https://api.crossref.org/works/10.1109/tcsvt.2025.3613389",
+        "https://homepage.hit.edu.cn/wangmengzuo?lang=zh"
+      ],
+      "identity_evidence": "IEEE 按正式出版 DOI 登记的题名及署名匹配，Wangmeng Zuo 的单位与机构档案一致。",
+      "publisher_source_sha256": "4e21267d16755ad52ca2616a91851116494f51d9292aeeeca5e3b4242132795b"
+    },
+    {
+      "title": "Deblur4DGS: 4D Gaussian Splatting from Blurry Monocular Video",
+      "venue": "AAAI 2026",
+      "url": "https://ojs.aaai.org/index.php/AAAI/article/download/38047/42009#page=1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://ojs.aaai.org/index.php/AAAI/article/download/38047/42009#page=1",
+        "https://doi.org/10.1609/aaai.v40i13.38047",
+        "https://homepage.hit.edu.cn/wangmengzuo?lang=zh"
+      ],
+      "identity_evidence": "AAAI 正式论文首页按 DOI 与正式署名核对。该页列出 Wangmeng Zuo 的哈尔滨工业大学单位。"
     }
   ]
 }

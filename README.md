@@ -734,6 +734,8 @@ IEEE 出版登记的标题有时用 HTML 标签和换行标记缩写、上标和
 
 12 月 3 日再按正式论文首页、出版方登记与作者院校档案复核张磊和张凯。新增 4 条已核实关联，排除 29 条同名候选，全部关注作者合计 932 条已核实、479 条待核实。张凯新增 AAAI 2025 的低光增强、ICCV 2025 的 STAR 和 ICIP 2026 的 A²SR。张磊新增 ICLR 2026 的公开撤回投稿，沿用该投稿状态。[AAAI 正式署名](https://ojs.aaai.org/index.php/AAAI/article/download/32617/34772#page=1) · [STAR 正式署名](https://openaccess.thecvf.com/content/ICCV2025/papers/Xie_STAR_Spatial-Temporal_Augmentation_with_Text-to-Video_Models_for_Real-World_Video_Super-Resolution_ICCV_2025_paper.pdf#page=1) · [A²SR 出版登记](https://api.crossref.org/works/10.1109/icip61757.2026.11630461) · [港理工张磊论文目录](https://www4.comp.polyu.edu.hk/~cslzhang/papers.htm)
 
+同日按出版方列出的署名和单位、官方日程及作者项目复核董超、王鑫涛、王利民、左旺孟和 Radu Timofte 的 20 条关联。作者跟踪合计 952 条已核实、459 条待核实。[PartCHOI 正式出版页](https://link.springer.com/chapter/10.1007/978-3-032-37350-2_5) · [Any2Caption 正式出版页](https://link.springer.com/article/10.1007/s11263-026-03121-6) · [Any2Caption 作者项目](https://sqwu.top/Any2Cap/) · [Deblur4DGS 正式署名](https://ojs.aaai.org/index.php/AAAI/article/download/38047/42009#page=1) · [ICIP 官方日程](https://cmsworkshops.com/ICIP2025/view_paper.php?PaperNum=2705)
+
 ```bash
 # 论文库重建会同步更新作者索引；仅刷新首页及本地作者关联：
 python scripts/build_library.py --portal-only

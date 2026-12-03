@@ -1,5 +1,5 @@
 {
-  "retrieved_at": "2026-12-03T04:34:48.854365+00:00",
+  "retrieved_at": "2026-12-03T07:55:49.567772+00:00",
   "sources": [
     {
       "url": "https://xpixel.group/publication.html",
@@ -527,6 +527,18 @@
         "https://openaccess.thecvf.com/content/CVPR2026W/NTIRE/html/Wang_BDPSR_Bridging_the_Degradation_and_Preference_Gaps_in_Real-World_Image_CVPRW_2026_paper.html",
         "https://people.ucas.ac.cn/~chaodong"
       ]
+    },
+    {
+      "title": "PartCHOI: Part-Aware Guidance for Clothed Human-Object Interaction Generation",
+      "venue": "ECCV 2026",
+      "url": "https://link.springer.com/chapter/10.1007/978-3-032-37350-2_5#Aff17",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://link.springer.com/chapter/10.1007/978-3-032-37350-2_5#Aff17",
+        "https://people.ucas.ac.cn/~chaodong"
+      ],
+      "identity_evidence": "出版方逐篇页面的正式题名和作者单位均匹配，署名 Chao Dong 对应 Shenzhen Institutes of Advanced Technology。",
+      "publisher_source_sha256": "346e2d704a42544b31dbb1af43f93995f5eeda1e718ed5193cb4c386a23b493d"
     }
   ]
 }

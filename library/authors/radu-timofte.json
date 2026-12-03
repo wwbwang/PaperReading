@@ -1,5 +1,5 @@
 {
-  "retrieved_at": "2026-11-29T06:28:24.766734+00:00",
+  "retrieved_at": "2026-12-03T07:55:49.559971+00:00",
   "sources": [
     {
       "url": "https://www.informatik.uni-wuerzburg.de/computervision/",
@@ -807,6 +807,120 @@
         "https://www.informatik.uni-wuerzburg.de/computervision/"
       ],
       "verification_note": "官方日程按报告编号列出完整题名、作者和维尔茨堡大学署名。该条目按日程报告收录。"
+    },
+    {
+      "title": "DASR+: Training Domain Distance Aware Network for Unsupervised Image Super-Resolution",
+      "venue": "IJCV 2026",
+      "url": "https://link.springer.com/article/10.1007/s11263-026-02822-2#Aff5",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://link.springer.com/article/10.1007/s11263-026-02822-2#Aff5",
+        "https://www.informatik.uni-wuerzburg.de/computervision/"
+      ],
+      "identity_evidence": "出版方逐篇页面的正式题名和作者单位均匹配，署名 Radu Timofte 对应 University of Würzburg。",
+      "publisher_source_sha256": "f3f6d8b0f274ffb66d475d767429338254c7ae24f4cd7aeead1bddb3eadad270"
+    },
+    {
+      "title": "Parameterized Low-Rank Regularizer for High-dimensional Visual Data",
+      "venue": "IJCV 2025",
+      "url": "https://link.springer.com/article/10.1007/s11263-025-02569-2#Aff8",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://link.springer.com/article/10.1007/s11263-025-02569-2#Aff8",
+        "https://www.informatik.uni-wuerzburg.de/computervision/"
+      ],
+      "identity_evidence": "出版方逐篇页面的正式题名和作者单位均匹配，署名 Radu Timofte 对应 University of Würzburg。",
+      "publisher_source_sha256": "92b547ecd74b100c0e09cab99acd20ada3fec64ad942fd6c931bb75f2c11b03c"
+    },
+    {
+      "title": "Mixture-of-Experts-Based Entropy Model for Learned Image Compression",
+      "venue": "ICIP 2026",
+      "url": "https://doi.org/10.1109/icip61757.2026.11629927",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://doi.org/10.1109/icip61757.2026.11629927",
+        "https://api.crossref.org/works/10.1109/icip61757.2026.11629927",
+        "https://www.informatik.uni-wuerzburg.de/computervision/"
+      ],
+      "identity_evidence": "IEEE 按正式出版 DOI 登记的题名及署名匹配，Radu Timofte 的单位与机构档案一致。",
+      "publisher_source_sha256": "f560b08de08f154d76a7b02af3e43afe97d91ac06ff62e9b136947e1e4bcc03d"
+    },
+    {
+      "title": "Multiple Scale Latents for Learned Image Compression",
+      "venue": "ICIP 2026",
+      "url": "https://doi.org/10.1109/icip61757.2026.11630511",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://doi.org/10.1109/icip61757.2026.11630511",
+        "https://api.crossref.org/works/10.1109/icip61757.2026.11630511",
+        "https://www.informatik.uni-wuerzburg.de/computervision/"
+      ],
+      "identity_evidence": "IEEE 按正式出版 DOI 登记的题名及署名匹配，Radu Timofte 的单位与机构档案一致。",
+      "publisher_source_sha256": "e8ead4a39e59ce67d64f7de478e682de7a62f6f57583ec9bfd9eabec1005a5c2"
+    },
+    {
+      "title": "The RealDefocus Benchmark for Defocus Deblurring",
+      "venue": "ICIP 2026",
+      "url": "https://doi.org/10.1109/icip61757.2026.11630040",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://doi.org/10.1109/icip61757.2026.11630040",
+        "https://api.crossref.org/works/10.1109/icip61757.2026.11630040",
+        "https://www.informatik.uni-wuerzburg.de/computervision/"
+      ],
+      "identity_evidence": "IEEE 按正式出版 DOI 登记的题名及署名匹配，Radu Timofte 的单位与机构档案一致。",
+      "publisher_source_sha256": "49edd95743124c4e052e968a82e83c381a6c82ac520cb23fcb01f8ff69134b27"
+    },
+    {
+      "title": "When Simplicity Wins: Bottleneck-Aware Context Modeling for Lightweight Semantic Segmentation",
+      "venue": "ICIP 2026",
+      "url": "https://doi.org/10.1109/icip61757.2026.11629861",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://doi.org/10.1109/icip61757.2026.11629861",
+        "https://api.crossref.org/works/10.1109/icip61757.2026.11629861",
+        "https://www.informatik.uni-wuerzburg.de/computervision/"
+      ],
+      "identity_evidence": "IEEE 按正式出版 DOI 登记的题名及署名匹配，Radu Timofte 的单位与机构档案一致。",
+      "publisher_source_sha256": "508b95599ef629235983ff18ac60b74744fb544a4fc9e0055e3e4ef9eb7a4b23"
+    },
+    {
+      "title": "LeMoRe: Learn More Details for Lightweight Semantic Segmentation",
+      "venue": "ICIP 2025",
+      "url": "https://doi.org/10.1109/icip55913.2025.11084523",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://doi.org/10.1109/icip55913.2025.11084523",
+        "https://api.crossref.org/works/10.1109/icip55913.2025.11084523",
+        "https://www.informatik.uni-wuerzburg.de/computervision/"
+      ],
+      "identity_evidence": "IEEE 按正式出版 DOI 登记的题名及署名匹配，Radu Timofte 的单位与机构档案一致。",
+      "publisher_source_sha256": "1789893bed4fb214d3bf84d3b60c61c31979e8dc4ade3a1159f122c14bf3d0f1"
+    },
+    {
+      "title": "Reverse Distillation Based Detection of Anomalies on a Newly Developed Fabric Dataset",
+      "venue": "ICIP 2025",
+      "url": "https://doi.org/10.1109/icip55913.2025.11084434",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://doi.org/10.1109/icip55913.2025.11084434",
+        "https://api.crossref.org/works/10.1109/icip55913.2025.11084434",
+        "https://www.informatik.uni-wuerzburg.de/computervision/"
+      ],
+      "identity_evidence": "IEEE 按正式出版 DOI 登记的题名及署名匹配，Radu Timofte 的单位与机构档案一致。",
+      "publisher_source_sha256": "d897cd271c8df4a9285ebb0b07e45c8baeeb4f8f7d3692dacf28399b33ce13fd"
+    },
+    {
+      "title": "Fast Iterative Enhancement for Image Signal Processing",
+      "venue": "ICIP 2025",
+      "url": "https://cmsworkshops.com/ICIP2025/view_paper.php?PaperNum=2705",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://cmsworkshops.com/ICIP2025/view_paper.php?PaperNum=2705",
+        "https://doi.org/10.1109/icip55913.2025.11084331",
+        "https://www.informatik.uni-wuerzburg.de/computervision/"
+      ],
+      "identity_evidence": "官方会议逐篇日程列出同题、Marcos Conde 与 Radu Timofte 的正式署名，并注明维尔茨堡大学单位。"
     }
   ]
 }

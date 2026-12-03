@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T07:22:16.286467+00:00",
+  "updated_at": "2026-12-03T07:56:56.512054+00:00",
   "years": [
     2025,
     2026,
@@ -33,9 +33,9 @@
         "https://zhiyuanyou.github.io/": "zhiyuan",
         "https://www.jasongt.com/publications": "jinjin"
       },
-      "evidence_retrieved_at": "2026-12-03T04:34:48.854365+00:00",
-      "verifiedCount": 24,
-      "candidateCount": 3,
+      "evidence_retrieved_at": "2026-12-03T07:55:49.567772+00:00",
+      "verifiedCount": 25,
+      "candidateCount": 2,
       "papers": [
         {
           "key": "cvpr/2026/cba2a646886581507f45a517",
@@ -163,8 +163,8 @@
             "Chang Liu",
             "Chao Dong"
           ],
-          "identity": "candidate",
-          "evidence_url": "",
+          "identity": "verified",
+          "evidence_url": "https://link.springer.com/chapter/10.1007/978-3-032-37350-2_5#Aff17",
           "paper_url": "https://link.springer.com/chapter/10.1007/978-3-032-37350-2_5",
           "pdf_url": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/7463.pdf",
           "rating_mean": null,
@@ -7707,9 +7707,9 @@
       "publications_url": "https://xinntao.github.io/",
       "identity_verified_at": "2026-11-29",
       "publication_sources": {},
-      "evidence_retrieved_at": "2026-12-03T04:34:48.854365+00:00",
-      "verifiedCount": 49,
-      "candidateCount": 9,
+      "evidence_retrieved_at": "2026-12-03T07:55:49.564663+00:00",
+      "verifiedCount": 50,
+      "candidateCount": 8,
       "papers": [
         {
           "key": "cvpr/2026/5a33f8fe4d6f73302a2dfcf7",
@@ -8609,8 +8609,8 @@
             "Hao Fei",
             "Tat-seng Chua"
           ],
-          "identity": "candidate",
-          "evidence_url": "",
+          "identity": "verified",
+          "evidence_url": "https://link.springer.com/article/10.1007/s11263-026-03121-6#Aff2",
           "paper_url": "https://doi.org/10.1007/s11263-026-03121-6",
           "pdf_url": "https://link.springer.com/content/pdf/10.1007/s11263-026-03121-6.pdf",
           "rating_mean": null,
@@ -35532,9 +35532,9 @@
       "publications_url": "https://orcid.org/0000-0002-3330-783X",
       "identity_verified_at": "2026-11-29",
       "publication_sources": {},
-      "evidence_retrieved_at": "2026-12-03T06:08:04.370572+00:00",
-      "verifiedCount": 67,
-      "candidateCount": 48,
+      "evidence_retrieved_at": "2026-12-03T07:55:49.556776+00:00",
+      "verifiedCount": 75,
+      "candidateCount": 40,
       "papers": [
         {
           "key": "pr/2027/f7b2e6754b5432c72aecbda3",
@@ -35596,8 +35596,8 @@
             "Zifei Yan",
             "Wangmeng Zuo"
           ],
-          "identity": "candidate",
-          "evidence_url": "",
+          "identity": "verified",
+          "evidence_url": "https://ojs.aaai.org/index.php/AAAI/article/download/38047/42009#page=1",
           "paper_url": "https://doi.org/10.1609/aaai.v40i13.38047",
           "pdf_url": "https://ojs.aaai.org/index.php/AAAI/article/download/38047/42009",
           "rating_mean": null,
@@ -36170,8 +36170,8 @@
             "Ming LIU",
             "Wangmeng Zuo"
           ],
-          "identity": "candidate",
-          "evidence_url": "",
+          "identity": "verified",
+          "evidence_url": "https://link.springer.com/chapter/10.1007/978-3-032-37242-0_9#Aff13",
           "paper_url": "https://link.springer.com/chapter/10.1007/978-3-032-37242-0_9",
           "pdf_url": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/8872.pdf",
           "rating_mean": null,
@@ -36219,8 +36219,8 @@
             "Ruyi Zhang",
             "Wangmeng Zuo"
           ],
-          "identity": "candidate",
-          "evidence_url": "",
+          "identity": "verified",
+          "evidence_url": "https://link.springer.com/chapter/10.1007/978-3-032-37553-7_15#Aff13",
           "paper_url": "https://link.springer.com/chapter/10.1007/978-3-032-37553-7_15",
           "arxiv_url": "https://arxiv.org/abs/2603.24270v3",
           "pdf_url": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/3789.pdf",
@@ -36499,8 +36499,8 @@
             "Wangmeng Zuo",
             "Xi Peng"
           ],
-          "identity": "candidate",
-          "evidence_url": "",
+          "identity": "verified",
+          "evidence_url": "https://link.springer.com/article/10.1007/s11263-026-02977-y#Aff3",
           "paper_url": "https://doi.org/10.1007/s11263-026-02977-y",
           "pdf_url": "https://link.springer.com/content/pdf/10.1007/s11263-026-02977-y.pdf",
           "rating_mean": null,
@@ -36522,8 +36522,8 @@
             "Xianming Liu",
             "Wangmeng Zuo"
           ],
-          "identity": "candidate",
-          "evidence_url": "",
+          "identity": "verified",
+          "evidence_url": "https://link.springer.com/article/10.1007/s11263-025-02669-z#Aff1",
           "paper_url": "https://doi.org/10.1007/s11263-025-02669-z",
           "pdf_url": "https://link.springer.com/content/pdf/10.1007/s11263-025-02669-z.pdf",
           "rating_mean": null,
@@ -36771,8 +36771,8 @@
             "Yongqiang Li",
             "Wangmeng Zuo"
           ],
-          "identity": "candidate",
-          "evidence_url": "",
+          "identity": "verified",
+          "evidence_url": "https://doi.org/10.1109/tcsvt.2025.3613389",
           "paper_url": "https://doi.org/10.1109/tcsvt.2025.3613389",
           "pdf_url": "",
           "rating_mean": null,
@@ -37791,8 +37791,8 @@
             "Rick Siow Mong Goh",
             "Yong Liu"
           ],
-          "identity": "candidate",
-          "evidence_url": "",
+          "identity": "verified",
+          "evidence_url": "https://link.springer.com/article/10.1007/s11263-025-02412-8#Aff3",
           "paper_url": "https://doi.org/10.1007/s11263-025-02412-8",
           "arxiv_url": "https://arxiv.org/abs/2412.09706v2",
           "pdf_url": "https://link.springer.com/content/pdf/10.1007/s11263-025-02412-8.pdf",
@@ -37816,8 +37816,8 @@
             "Jin Li",
             "Wangmeng Zuo"
           ],
-          "identity": "candidate",
-          "evidence_url": "",
+          "identity": "verified",
+          "evidence_url": "https://link.springer.com/article/10.1007/s11263-025-02522-3#Aff2",
           "paper_url": "https://doi.org/10.1007/s11263-025-02522-3",
           "arxiv_url": "https://arxiv.org/abs/2409.17792v2",
           "pdf_url": "https://link.springer.com/content/pdf/10.1007/s11263-025-02522-3.pdf",
@@ -38971,9 +38971,9 @@
       "publications_url": "https://orcid.org/0000-0002-1478-0402",
       "identity_verified_at": "2026-11-29",
       "publication_sources": {},
-      "evidence_retrieved_at": "2026-11-29T06:28:24.766734+00:00",
-      "verifiedCount": 106,
-      "candidateCount": 20,
+      "evidence_retrieved_at": "2026-12-03T07:55:49.559971+00:00",
+      "verifiedCount": 115,
+      "candidateCount": 11,
       "papers": [
         {
           "key": "pr/2027/78e7867c7099a9fde5f6c067",
@@ -39222,8 +39222,8 @@
             "Jonas Brenig",
             "Radu Timofte"
           ],
-          "identity": "candidate",
-          "evidence_url": "",
+          "identity": "verified",
+          "evidence_url": "https://doi.org/10.1109/icip61757.2026.11629927",
           "paper_url": "https://doi.org/10.1109/icip61757.2026.11629927",
           "arxiv_url": "https://arxiv.org/abs/2608.10947v1",
           "pdf_url": "",
@@ -39243,8 +39243,8 @@
             "Jonas Brenig",
             "Radu Timofte"
           ],
-          "identity": "candidate",
-          "evidence_url": "",
+          "identity": "verified",
+          "evidence_url": "https://doi.org/10.1109/icip61757.2026.11630511",
           "paper_url": "https://doi.org/10.1109/icip61757.2026.11630511",
           "arxiv_url": "https://arxiv.org/abs/2608.10952v1",
           "pdf_url": "",
@@ -39265,8 +39265,8 @@
             "Zhuyun Zhou",
             "Radu Timofte"
           ],
-          "identity": "candidate",
-          "evidence_url": "",
+          "identity": "verified",
+          "evidence_url": "https://doi.org/10.1109/icip61757.2026.11630040",
           "paper_url": "https://doi.org/10.1109/icip61757.2026.11630040",
           "arxiv_url": "https://arxiv.org/abs/2607.21078v1",
           "pdf_url": "",
@@ -39288,8 +39288,8 @@
             "Zongwei Wu",
             "Radu Timofte"
           ],
-          "identity": "candidate",
-          "evidence_url": "",
+          "identity": "verified",
+          "evidence_url": "https://doi.org/10.1109/icip61757.2026.11629861",
           "paper_url": "https://doi.org/10.1109/icip61757.2026.11629861",
           "arxiv_url": "https://arxiv.org/abs/2608.18979v1",
           "pdf_url": "",
@@ -39468,8 +39468,8 @@
             "Hengjie Song",
             "Shuhang Gu"
           ],
-          "identity": "candidate",
-          "evidence_url": "",
+          "identity": "verified",
+          "evidence_url": "https://link.springer.com/article/10.1007/s11263-026-02822-2#Aff5",
           "paper_url": "https://doi.org/10.1007/s11263-026-02822-2",
           "pdf_url": "https://link.springer.com/content/pdf/10.1007/s11263-026-02822-2.pdf",
           "rating_mean": null,
@@ -43249,8 +43249,8 @@
             "Marcos V. Conde",
             "Radu Timofte"
           ],
-          "identity": "candidate",
-          "evidence_url": "",
+          "identity": "verified",
+          "evidence_url": "https://cmsworkshops.com/ICIP2025/view_paper.php?PaperNum=2705",
           "paper_url": "https://doi.org/10.1109/icip55913.2025.11084331",
           "pdf_url": "",
           "rating_mean": null,
@@ -43271,8 +43271,8 @@
             "Zongwei Wu",
             "Radu Timofte"
           ],
-          "identity": "candidate",
-          "evidence_url": "",
+          "identity": "verified",
+          "evidence_url": "https://doi.org/10.1109/icip55913.2025.11084523",
           "paper_url": "https://doi.org/10.1109/icip55913.2025.11084523",
           "arxiv_url": "https://arxiv.org/abs/2505.23093v1",
           "pdf_url": "",
@@ -43292,8 +43292,8 @@
             "Christian Jaspert",
             "Radu Timofte"
           ],
-          "identity": "candidate",
-          "evidence_url": "",
+          "identity": "verified",
+          "evidence_url": "https://doi.org/10.1109/icip55913.2025.11084434",
           "paper_url": "https://doi.org/10.1109/icip55913.2025.11084434",
           "pdf_url": "",
           "rating_mean": null,
@@ -43359,8 +43359,8 @@
             "Radu Timofte",
             "Luc Van Gool"
           ],
-          "identity": "candidate",
-          "evidence_url": "",
+          "identity": "verified",
+          "evidence_url": "https://link.springer.com/article/10.1007/s11263-025-02569-2#Aff8",
           "paper_url": "https://doi.org/10.1007/s11263-025-02569-2",
           "pdf_url": "https://link.springer.com/content/pdf/10.1007/s11263-025-02569-2.pdf",
           "rating_mean": null,
@@ -51640,9 +51640,9 @@
       "publications_url": "https://wanglimin.github.io/publication.html",
       "identity_verified_at": "2026-11-29",
       "publication_sources": {},
-      "evidence_retrieved_at": "2026-11-29T06:41:32.888615+00:00",
-      "verifiedCount": 78,
-      "candidateCount": 14,
+      "evidence_retrieved_at": "2026-12-03T07:55:49.571299+00:00",
+      "verifiedCount": 79,
+      "candidateCount": 13,
       "papers": [
         {
           "key": "aaai/2026/3f50b21b5bbeba74f224786b",
@@ -53655,8 +53655,8 @@
             "Ruoxi Jia",
             "Jungong Han"
           ],
-          "identity": "candidate",
-          "evidence_url": "",
+          "identity": "verified",
+          "evidence_url": "https://link.springer.com/article/10.1007/s11263-025-02722-x#Aff5",
           "paper_url": "https://doi.org/10.1007/s11263-025-02722-x",
           "pdf_url": "https://link.springer.com/content/pdf/10.1007/s11263-025-02722-x.pdf",
           "rating_mean": null,

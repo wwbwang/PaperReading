@@ -1,5 +1,5 @@
 {
-  "retrieved_at": "2026-11-29T06:41:32.888615+00:00",
+  "retrieved_at": "2026-12-03T07:55:49.571299+00:00",
   "sources": [
     {
       "url": "https://cs.nju.edu.cn/2f/cc/c2639a274380/page.htm",
@@ -457,6 +457,18 @@
       "title": "E$$^2$$MA-VFI: Enhancing Video Frame Interpolation with Inter-Frame Attention",
       "venue": "International Journal of Computer Vision 2026",
       "url": "https://doi.org/10.1007/s11263-026-03101-w"
+    },
+    {
+      "title": "Guest Editorial: Special Issue on Visual Datasets",
+      "venue": "IJCV 2025",
+      "url": "https://link.springer.com/article/10.1007/s11263-025-02722-x#Aff5",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://link.springer.com/article/10.1007/s11263-025-02722-x#Aff5",
+        "https://cs.nju.edu.cn/2f/cc/c2639a274380/page.htm"
+      ],
+      "identity_evidence": "出版方逐篇页面的正式题名和作者单位均匹配，署名 Limin Wang 对应 Nanjing University。",
+      "publisher_source_sha256": "af62a913f2bb33386ad0fc192317bff519cf4e0ba7ee8c7034e9069726d948fa"
     }
   ]
 }
