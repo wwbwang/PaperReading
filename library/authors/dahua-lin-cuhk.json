@@ -1,5 +1,5 @@
 {
-  "retrieved_at": "2026-12-03T14:17:01.488042+00:00",
+  "retrieved_at": "2026-12-03T15:25:02.009169+00:00",
   "sources": [
     {
       "url": "https://research.cuhk.edu.hk/en/persons/dahua-lin/",
@@ -794,6 +794,173 @@
       ],
       "identity_evidence": "出版 DOI 的题名与全体署名匹配固定版作者稿，固定版中林达华的单位为香港中文大学，第一作者目录也列出 TPAMI 记录。",
       "venue": "TPAMI 2026"
+    },
+    {
+      "title": "BoostStep: Boosting Mathematical Capability of Large Language Models via Step-aligned In Context Learning",
+      "venue": "ICLR 2026",
+      "url": "https://arxiv.org/html/2501.03226v1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=TXJ7vLgOS4",
+        "https://arxiv.org/html/2501.03226v1",
+        "https://github.com/beichenzbc/BoostStep",
+        "https://research.cuhk.edu.hk/en/persons/dahua-lin/"
+      ],
+      "identity_evidence": "公开投稿与固定作者稿的九位作者同序，均使用按步骤检索示例的 BoostStep。作者稿将 Dahua Lin 署名于香港中文大学及上海人工智能实验室。",
+      "key": "iclr/2026/TXJ7vLgOS4"
+    },
+    {
+      "title": "ChangingGrounding: 3D Visual Grounding in Changing Scenes",
+      "venue": "ICLR 2026",
+      "url": "https://hm123450.github.io/CGB/",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=CU8HVTe9Oh",
+        "https://hm123450.github.io/CGB/",
+        "https://arxiv.org/abs/2510.14965v1",
+        "https://research.cuhk.edu.hk/en/persons/dahua-lin/"
+      ],
+      "identity_evidence": "作者项目和公开投稿题名及七位作者同序。项目标注 Dahua Lin 的香港中文大学和上海人工智能实验室单位。",
+      "key": "iclr/2026/CU8HVTe9Oh"
+    },
+    {
+      "title": "PermaVid: Consistent Video Generation Across Edits via Disentangled Context Memory",
+      "venue": "NeurIPS 2026",
+      "url": "https://ys-imtech.github.io/projects/PermaVid/",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://neurips.cc/virtual/2026/poster/154286",
+        "https://ys-imtech.github.io/projects/PermaVid/",
+        "https://arxiv.org/html/2606.16449v2",
+        "https://research.cuhk.edu.hk/en/persons/dahua-lin/"
+      ],
+      "identity_evidence": "NeurIPS 日程与作者项目的六位作者同序，作者项目把第五作者标为香港中文大学并链接其主页。",
+      "key": "neurips/2026/Ex3Eiix1Bn"
+    },
+    {
+      "title": "ROLLVERIFY: BRIDGING EFFICIENCY AND ACCURACY IN LONG-TAIL ROLLOUT REINFORCEMENT LEARNING",
+      "venue": "NeurIPS 2026",
+      "url": "https://arxiv.org/html/2610.09914v1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://neurips.cc/virtual/2026/poster/154033",
+        "https://arxiv.org/html/2610.09914v1",
+        "https://research.cuhk.edu.hk/en/persons/dahua-lin/"
+      ],
+      "identity_evidence": "日程中的 Jinru Tan 使用 Jingru 拼写，其余署名与固定版本对应。作者稿以商汤研究团队和作者机构邮箱标识 Dahua Lin。",
+      "key": "neurips/2026/GlTTkoAAWX"
+    },
+    {
+      "title": "Visual-ERM: Reward Modeling for Visual Equivalence",
+      "venue": "NeurIPS 2026",
+      "url": "https://arxiv.org/html/2603.13224v1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://neurips.cc/virtual/2026/poster/150941",
+        "https://arxiv.org/html/2603.13224v1",
+        "https://research.cuhk.edu.hk/en/persons/dahua-lin/"
+      ],
+      "identity_evidence": "NeurIPS 日程与固定版作者稿题名相同。作者稿在 Penghui Yang 和 Jiaqi Wang 之间另列 Jianze Liang，Dahua Lin 的单位为香港中文大学和上海人工智能实验室。",
+      "key": "neurips/2026/eAUzimU47c"
+    },
+    {
+      "title": "Deciphering Cross-Modal Alignment in Large Vision-Language Models with Modality Integration Rate",
+      "venue": "ICLR 2025",
+      "url": "https://arxiv.org/abs/2410.07167v1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=uQEsLZU15E",
+        "https://arxiv.org/abs/2410.07167v1",
+        "https://github.com/shikiw/Modality-Integration-Rate",
+        "https://openaccess.thecvf.com/content/ICCV2025/html/Huang_Deciphering_Cross-Modal_Alignment_in_Large_Vision-Language_Models_via_Modality_Integration_ICCV_2025_paper.html",
+        "https://research.cuhk.edu.hk/en/persons/dahua-lin/"
+      ],
+      "identity_evidence": "公开 ICLR 投稿与作者稿及作者仓库中的九人同序，作者仓库标注上海人工智能实验室。ICCV 正式论文署名已调整，此关联对应 ICLR 原记录。",
+      "key": "iclr/2025/uQEsLZU15E"
+    },
+    {
+      "title": "DualFocus: Integrating Macro and Micro Perspectives in Multi-modal Large Language Models",
+      "venue": "ICLR 2025",
+      "url": "https://arxiv.org/html/2402.14767v1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=NBgB5xirgp",
+        "https://arxiv.org/html/2402.14767v1",
+        "https://github.com/InternLM/InternLM-XComposer/tree/main/projects/DualFocus",
+        "https://research.cuhk.edu.hk/en/persons/dahua-lin/"
+      ],
+      "identity_evidence": "公开投稿与固定作者稿题名及五人顺序相同。作者稿及团队项目均列出 Dahua Lin，作者稿标注上海人工智能实验室。",
+      "key": "iclr/2025/NBgB5xirgp"
+    },
+    {
+      "title": "PyramidDrop: Accelerating Your Large Vision-Language Models via Pyramid Visual Redundancy Reduction",
+      "venue": "ICLR 2025",
+      "url": "https://arxiv.org/html/2410.17247v1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=5ncdKonxd4",
+        "https://arxiv.org/html/2410.17247v1",
+        "https://openaccess.thecvf.com/content/CVPR2025/papers/Xing_Conical_Visual_Concentration_for_Efficient_Large_Vision-Language_Models_CVPR_2025_paper.pdf#page=1",
+        "https://research.cuhk.edu.hk/en/persons/dahua-lin/"
+      ],
+      "identity_evidence": "ICLR 投稿与作者稿为同题十一人。CVPR 正式版改用 Conical Visual Concentration 题名，仍为同一组作者并列出 Dahua Lin 的香港中文大学单位。",
+      "key": "iclr/2025/5ncdKonxd4"
+    },
+    {
+      "title": "SongComposer: A Large Language Model for Lyric and Melody Composition in Song Generation",
+      "venue": "ICLR 2025",
+      "url": "https://aclanthology.org/2025.acl-long.352.pdf#page=1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=rMR2P8e0Zx",
+        "https://aclanthology.org/2025.acl-long.352.pdf#page=1",
+        "https://github.com/pjlab-songcomposer/songcomposer",
+        "https://research.cuhk.edu.hk/en/persons/dahua-lin/"
+      ],
+      "identity_evidence": "ACL 正式版使用调整后的题名，九位署名与公开 ICLR 投稿同序，正式首页将 Dahua Lin 标为香港中文大学及上海人工智能实验室。",
+      "key": "iclr/2025/rMR2P8e0Zx"
+    },
+    {
+      "title": "Tailor3D: Customized 3D Assets Editing and Generation with Dual-Side Images",
+      "venue": "ICLR 2025",
+      "url": "https://github.com/Qi-Zhangyang/Tailor3D",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=SJqoP0rp8w",
+        "https://github.com/Qi-Zhangyang/Tailor3D",
+        "https://arxiv.org/abs/2407.06191v1",
+        "https://research.cuhk.edu.hk/en/persons/dahua-lin/"
+      ],
+      "identity_evidence": "项目和公开投稿的十位作者与题名一致。作者项目标明 Dahua Lin 的香港中文大学和上海人工智能实验室单位。",
+      "key": "iclr/2025/SJqoP0rp8w"
+    },
+    {
+      "title": "Unearthing Large Scale Domain-Specific Knowledge from Public Corpora",
+      "venue": "ICLR 2025",
+      "url": "https://arxiv.org/html/2401.14624v1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=8EM1A6qfX5",
+        "https://arxiv.org/html/2401.14624v1",
+        "https://ngc7292.github.io/en/",
+        "https://research.cuhk.edu.hk/en/persons/dahua-lin/"
+      ],
+      "identity_evidence": "第一作者目录使用相同题名和八位署名。固定作者稿在主标题前加 Query of CC，保留相同作者名单。",
+      "key": "iclr/2025/8EM1A6qfX5"
+    },
+    {
+      "title": "VEnhancer: Generative Space-Time Enhancement for Video Generation",
+      "venue": "ICLR 2025",
+      "url": "https://vchitect.github.io/VEnhancer-project/",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=Ysdo3fyD4Q",
+        "https://vchitect.github.io/VEnhancer-project/",
+        "https://arxiv.org/abs/2407.07667v1",
+        "https://research.cuhk.edu.hk/en/persons/dahua-lin/"
+      ],
+      "identity_evidence": "作者项目与公开 ICLR 投稿的九人同序，Dahua Lin 的单位标为香港中文大学。",
+      "key": "iclr/2025/Ysdo3fyD4Q"
     }
   ]
 }

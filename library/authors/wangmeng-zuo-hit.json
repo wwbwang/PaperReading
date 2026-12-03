@@ -1,5 +1,5 @@
 {
-  "retrieved_at": "2026-12-03T14:32:10.048396+00:00",
+  "retrieved_at": "2026-12-03T15:25:02.009169+00:00",
   "sources": [
     {
       "url": "https://homepage.hit.edu.cn/wangmengzuo?lang=zh",
@@ -968,6 +968,35 @@
       ],
       "identity_evidence": "IEEE 出版登记与第一作者吴小禾成果页的题名、全体署名和顺序一致。吴小禾的主页将合作者 Wangmeng Zuo 明确链接到哈尔滨工业大学的左旺孟。",
       "venue": "TMM 2026"
+    },
+    {
+      "title": "DreamLite: A Lightweight On-Device Unified Model for Image Generation and Editing",
+      "venue": "ECCV 2026",
+      "url": "https://link.springer.com/chapter/10.1007/978-3-032-37174-4_13",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://link.springer.com/chapter/10.1007/978-3-032-37174-4_13",
+        "https://carlofkl.github.io/Kailai_Feng_Academic_CV.html",
+        "https://github.com/unityeagleai/dreamlite",
+        "https://homepage.hit.edu.cn/wangmengzuo?lang=zh"
+      ],
+      "identity_evidence": "Springer 章节的八人署名列 Wangmeng Zuo 为末位作者。第一作者简历明确其为哈尔滨工业大学导师，团队仓库也确认该导师参与此项工作。",
+      "key": "eccv/2026/1d50ee0cd6fcbdcf2aa984b3"
+    },
+    {
+      "title": "PhysWorld: From Real Videos to World Models of Deformable Objects via Physics-Aware Demonstration Synthesis",
+      "venue": "ICLR 2026",
+      "url": "https://physworld.github.io/",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=dggfgPzGFW",
+        "https://physworld.github.io/",
+        "https://arxiv.org/abs/2510.21447v1",
+        "https://cszhilu1998.github.io/",
+        "https://homepage.hit.edu.cn/wangmengzuo?lang=zh"
+      ],
+      "identity_evidence": "公开投稿与早期作者稿六人同序，项目最新署名另列 Xiaohe Wu。作者项目明确 Wangmeng Zuo 的哈尔滨工业大学单位。",
+      "key": "iclr/2026/dggfgPzGFW"
     }
   ]
 }

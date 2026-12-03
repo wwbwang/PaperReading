@@ -1,5 +1,5 @@
 {
-  "retrieved_at": "2026-12-03T14:17:01.488042+00:00",
+  "retrieved_at": "2026-12-03T15:25:02.009169+00:00",
   "sources": [
     {
       "url": "https://cs.nju.edu.cn/2f/cc/c2639a274380/page.htm",
@@ -508,6 +508,65 @@
       ],
       "identity_evidence": "ICLR 投稿与 CVPR 版的全部作者，以及 Tra-MoE 方法和跨域轨迹预测内容对应。王利民的论文目录列出 CVPR 正式版。",
       "venue": "ICLR 2025"
+    },
+    {
+      "title": "VideoCap-R1: Enhancing MLLMs for Video Captioning via Structured Thinking",
+      "venue": "ICLR 2026",
+      "url": "https://arxiv.org/html/2506.01725v1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=oUBdqPNSiM",
+        "https://arxiv.org/html/2506.01725v1",
+        "https://www.sciencedirect.com/science/article/pii/S1077314226002729",
+        "https://zhilind.github.io/",
+        "https://cs.nju.edu.cn/2f/cc/c2639a274380/page.htm"
+      ],
+      "identity_evidence": "公开 ICLR 投稿与固定作者稿的十一位作者同序。CVIU 正式版调整部分署名与题名，Limin Wang 仍为末位作者。",
+      "key": "iclr/2026/oUBdqPNSiM"
+    },
+    {
+      "title": "Learning Goal-Oriented Language-Guided Navigation with Self-Improving Demonstrations at Scale",
+      "venue": "ICLR 2026",
+      "url": "https://arxiv.org/html/2509.24910v1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=wvT56qK50w",
+        "https://arxiv.org/html/2509.24910v1",
+        "https://github.com/OpenGVLab/SID-VLN",
+        "https://zunwang1.github.io/",
+        "https://cs.nju.edu.cn/2f/cc/c2639a274380/page.htm"
+      ],
+      "identity_evidence": "公开投稿与作者稿同题，公开投稿额外列出 Ziyang Gong。作者稿将 Limin Wang 署名于南京大学及上海人工智能实验室。",
+      "key": "iclr/2026/wvT56qK50w"
+    },
+    {
+      "title": "RotPruner: Large Language Model Pruning in Rotated Space",
+      "venue": "ICLR 2025",
+      "url": "https://chx7514.github.io/",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=wV9iMiyQcc",
+        "https://chx7514.github.io/",
+        "https://wanglimin.github.io/",
+        "https://cs.nju.edu.cn/2f/cc/c2639a274380/page.htm"
+      ],
+      "identity_evidence": "公开稿的第一作者在本人主页列出 RotPruner，并明确链接南京大学导师王利民。公开投稿两位作者与该身份关系吻合。",
+      "key": "iclr/2025/wV9iMiyQcc"
+    },
+    {
+      "title": "Efficient Low-rank and Sparse Approximation and Adaptation for Large Language Models",
+      "venue": "ICLR 2026",
+      "url": "https://chx7514.github.io/",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=FcQdppbqDo",
+        "https://chx7514.github.io/",
+        "https://openreview.net/pdf/0ea544f151d4f4a655a17ed7b67987747932f419.pdf#page=1",
+        "https://wanglimin.github.io/",
+        "https://cs.nju.edu.cn/2f/cc/c2639a274380/page.htm"
+      ],
+      "identity_evidence": "公开投稿首页把方法简称为 ELSA，第一作者主页列出 ELSA 并将导师 Limin Wang 链接至南京大学王利民。",
+      "key": "iclr/2026/FcQdppbqDo"
     }
   ]
 }

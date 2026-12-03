@@ -822,6 +822,8 @@ NeurIPS 2025 正式论文首页确认张宇伦、刘笑宏和左旺孟的 8 条�
 
 按公开署名、作者单位及团队资料又核实 6 条关联，并从南大张凯、港理工张磊和上海交大刘笑宏的跟踪页排除 13 条同名记录。合计 1,095 条已核实、147 条待核实。Dog-IQA 与 LLM-IQA 的两条公开投稿沿用各自题名和决定。 [MeshLRM 作者项目](https://sarahweiii.github.io/meshlrm/) · [Solving Football 正式署名](https://proceedings.iclr.cc/paper_files/paper/2026/file/0df745d55f0c45ffc3d408a27cb1785f-Paper-Conference.pdf#page=1) · [Dog-IQA 作者稿](https://arxiv.org/html/2410.02505v1)
 
+按会议公开署名、作者单位和团队资料核实林达华、王利民和左旺孟的 18 条候选，合计 1,113 条已核实、129 条待核实。DreamLite 的详情和作者搜索采用 Springer 正式章节的八人名单，继续保留大会日程入口。 [DreamLite 正式论文集](https://link.springer.com/chapter/10.1007/978-3-032-37174-4_13) · [PermaVid 作者项目](https://ys-imtech.github.io/projects/PermaVid/) · [SID 作者稿](https://arxiv.org/html/2509.24910v1)
+
 ```bash
 # 论文库重建会同步更新作者索引；仅刷新首页及本地作者关联：
 python scripts/build_library.py --portal-only
