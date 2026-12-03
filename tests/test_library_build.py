@@ -99,6 +99,41 @@ class LibraryBuildTests(unittest.TestCase):
             self.assertEqual(content_path.read_bytes(), content)
             self.assertEqual(page.read_bytes(), original)
 
+    def test_dashboard_delivery_shows_large_snapshot_preview_without_changing_canonical_html(self):
+        with tempfile.TemporaryDirectory() as directory:
+            dist = Path(directory)
+            folder = dist / "edition"
+            folder.mkdir()
+            snapshot = f"snapshot.{'0' * 64}.json"
+            (folder / snapshot).write_text(json.dumps({
+                "iclr": {"conference": "ICLR 2027"}, "queries": {"papers": {"rows": [
+                    {"id": "lower", "title": "Second", "rating_mean": 2},
+                    {"id": "highest", "title": "<Scored>", "rating_mean": 3.75},
+                    {"id": "missing", "title": "Missing", "rating_mean": None},
+                ]}},
+            }))
+            runtime = "window.app = true;"
+            runtime_hash = hashlib.sha256(runtime.encode()).hexdigest()
+            original = (f'<head><meta name="data-app-runtime-sha256" content="{runtime_hash}">'
+                        '<meta name="data-app-bootstrap" content="deferred-content-v1">'
+                        f'<meta name="data-app-local-snapshot" content="{snapshot}"></head>'
+                        '<div data-data-status role="status">Loading dashboard…</div>'
+                        f'<script>{runtime}</script><script>window.ready = true;</script>')
+            index = folder / "index.html"
+            index.write_text(original)
+            build.prepare_dashboard_delivery(folder, dist)
+            page = folder / "_dashboard.html"
+            self.assertNotIn('id="paperreading-preview"', page.read_text())
+            with patch.object(build, "LARGE_SNAPSHOT_BYTES", 1):
+                build.prepare_dashboard_delivery(folder, dist)
+            delivered = page.read_text()
+            self.assertIn('3 篇论文 · 2 篇有评分', delivered)
+            self.assertIn('href="?paper=highest">&lt;Scored&gt;</a><span>3.75</span>', delivered)
+            self.assertLess(delivered.index('?paper=highest'), delivered.index('?paper=lower'))
+            self.assertNotIn('?paper=missing', delivered)
+            self.assertIn('aria-labelledby="paperreading-preview-title" hidden', delivered)
+            self.assertEqual(index.read_text(), original)
+
     def test_portal_html_refresh_preserves_an_open_response(self):
         with tempfile.TemporaryDirectory() as directory:
             page = Path(directory) / "index.html"

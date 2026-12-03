@@ -5,6 +5,7 @@ import argparse
 import base64
 import errno
 import hashlib
+from heapq import nlargest
 import html
 import json
 import os
@@ -32,7 +33,7 @@ from scripts.paper_links import matched_related_source, valid_forum, verified_li
 from scripts.paper_topics import prepare_snapshot_ranking
 from scripts.search_index import MIN_INDEXED_PAPERS, prepare_search_index
 from scripts.snapshot_chunks import reuse_latest_chunks
-from scripts.build_iclr_web import compress, installed_builder, snapshot as iclr_snapshot, ARTIFACT_IDS
+from scripts.build_iclr_web import compress, installed_builder, snapshot as iclr_snapshot, ARTIFACT_IDS, LARGE_SNAPSHOT_BYTES
 from scripts.author_tracking import build_tracking
 from scripts.review_coverage import review_policy
 
@@ -408,14 +409,50 @@ def dashboard_bootstrap(directory):
     return match[1].decode("ascii") if match else None
 
 
+def dashboard_preview(snapshot):
+    data = json.loads(snapshot.read_bytes())
+    rows = data["queries"]["papers"]["rows"]
+    scored = sum(row["rating_mean"] is not None for row in rows)
+    counts = f"{len(rows):,} 篇论文" + (f" · {scored:,} 篇有评分" if scored else "")
+    measured = (row for row in rows if row["rating_mean"] is not None and re.fullmatch(r"[A-Za-z0-9_-]{1,100}", row["id"]))
+    papers = nlargest(5, measured, key=lambda row: row["rating_mean"])
+    links = "".join(f'<li><a href="?paper={row["id"]}">{html.escape(row["title"])}</a>'
+                    f'<span>{row["rating_mean"]:.2f}</span></li>' for row in papers)
+    return f'''<section id="paperreading-preview" aria-labelledby="paperreading-preview-title" hidden>
+<nav aria-label="论文库导航"><a href="/">← 论文库首页</a><a href="/reading-list/">待阅读</a></nav>
+<h1 id="paperreading-preview-title">{html.escape(data["iclr"]["conference"])}</h1>
+<p>{counts}</p>
+{f'<h2>高分论文</h2><ul>{links}</ul>' if links else ''}
+</section>
+<style>
+#paperreading-preview {{ box-sizing: border-box; width: min(100%, 1080px); padding: 12px 16px; color: var(--text); }}
+#paperreading-preview a {{ color: var(--text); text-decoration: none; }}
+#paperreading-preview a:hover, #paperreading-preview a:focus-visible {{ color: var(--chart-1); text-decoration: underline; }}
+#paperreading-preview nav {{ display: flex; gap: 20px; margin-bottom: 24px; font-size: 14px; }}
+#paperreading-preview h1 {{ font-size: 30px; margin: 0 0 10px; }}
+#paperreading-preview p {{ margin: 0 0 24px; color: var(--secondary); text-align: left; }}
+#paperreading-preview h2 {{ font-size: 17px; margin-bottom: 6px; }}
+#paperreading-preview ul {{ list-style: none; padding: 0; margin: 0; }}
+#paperreading-preview li {{ display: flex; justify-content: space-between; gap: 16px; padding: 11px 0; border-bottom: 1px solid var(--border); }}
+#paperreading-preview li a {{ overflow-wrap: anywhere; }}
+#paperreading-preview li span {{ flex: none; font-variant-numeric: tabular-nums; }}
+</style>'''
+
+
 def prepare_dashboard_delivery(folder, dist):
     """Give the local server a cacheable version of the verified dashboard."""
     path = folder / "index.html"
     online = folder / "_dashboard.html"
     assets = dist / "dashboard-assets"
+    snapshot_name = dashboard_bootstrap(folder)
+    snapshot = folder / snapshot_name if snapshot_name else None
+    preview = snapshot is not None and snapshot.is_file() and snapshot.stat().st_size >= LARGE_SNAPSHOT_BYTES
     if online.is_file() and online.stat().st_mtime_ns >= path.stat().st_mtime_ns:
-        names = re.findall(r'<script defer src="/dashboard-assets/([a-f0-9]{64}\.js)"', online.read_text())
-        if len(names) == 2 and all((assets / name).is_file() and (assets / name).stat().st_size for name in names):
+        previous = online.read_text()
+        names = re.findall(r'<script defer src="/dashboard-assets/([a-f0-9]{64}\.js)"', previous)
+        has_preview = '<div data-data-status><section id="paperreading-preview"' in previous
+        if (preview == has_preview and len(names) == 2
+                and all((assets / name).is_file() and (assets / name).stat().st_size for name in names)):
             compress(online)
             return
     original = path.read_text()
@@ -439,6 +476,18 @@ def prepare_dashboard_delivery(folder, dist):
         tags.append(f'<script defer src="/dashboard-assets/{name}" integrity="sha256-{integrity}"></script>')
     page = re.sub(r"<script>.*?</script>", "", original, flags=re.S)
     page = page.replace("<head>", "<head>\n" + "\n".join(tags), 1)
+    if preview:
+        status = '<div data-data-status role="status">Loading dashboard…</div>'
+        page = page.replace(status, '<div data-data-status>' + dashboard_preview(snapshot) + '''
+<p role="status">正在加载筛选和完整论文列表…</p>
+</div>
+<script>
+try {
+  if (!history.state?.paperreadingFilters && localStorage.getItem("paperreading.hide-read.v1") !== "1") {
+    document.getElementById("paperreading-preview").hidden = false;
+  }
+} catch { /* Wait for the full dashboard when saved preferences are unavailable. */ }
+</script>''', 1)
     publish_html(online, page)
     compress(online)
 
