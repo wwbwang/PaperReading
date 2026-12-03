@@ -41,6 +41,27 @@ class KeywordTests(unittest.TestCase):
         self.assertEqual(collect_ieee_keywords.author_keywords({"keywords": groups}),
                          ["Event cameras", "human pose estimation", "Noise & blur"])
 
+    def test_ieee_journal_presentation_resolves_direct_links_and_verified_deposits(self):
+        module = collect_ieee_keywords
+        direct = {"doi": "10.1109/tip.2026.3653202", "title": "Direct paper",
+                  "paper_url": "https://ieeexplore.ieee.org/document/11369868"}
+        other = {"doi": "10.1109/tci.2026.3673616", "title": "Local title",
+                 "title_aliases": ["Publisher title"]}
+        deposit = {"DOI": other["doi"].upper(), "title": ["Publisher title"],
+                   "resource": {"primary": {"URL": "https://ieeexplore.ieee.org/document/11492626/"}}}
+        with patch.object(module, "ieee_journal_article_numbers", return_value={}):
+            self.assertEqual(module.article_numbers(("icip", 2026), [direct, other]), {direct["doi"]: "11369868"})
+
+        cache = Mock()
+        cache.has.return_value = False
+        self.assertEqual(module.presentation_article_numbers([other], cache, cached_only=True), {})
+        cache.json.assert_not_called()
+        cache.json.return_value = {"message": {"items": [deposit]}}
+        self.assertEqual(module.presentation_article_numbers([other], cache, cached_only=False), {other["doi"]: "11492626"})
+        self.assertIn("doi%3A10.1109%2Ftci.2026.3673616", cache.json.call_args.args[0])
+        cache.json.return_value = {"message": {"items": [{**deposit, "title": ["Different work"]}]}}
+        self.assertEqual(module.presentation_article_numbers([other], cache, cached_only=False), {})
+
     def test_ieee_keywords_reconcile_a_title_variant_only_with_the_full_ordered_roster(self):
         module = collect_ieee_keywords
         authors = [{"firstName": "Zoë", "lastName": "Nguyen"}, {"firstName": "Alice", "lastName": "Wang"}]

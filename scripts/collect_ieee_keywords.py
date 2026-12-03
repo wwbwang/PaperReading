@@ -8,6 +8,7 @@ from hashlib import sha256
 from pathlib import Path
 import re
 from time import sleep
+from urllib.parse import urlencode
 from urllib.request import build_opener
 
 from scripts.abstract_backfill import LIBRARY, ROOT, acquire, ieee_journal_article_numbers, read_entries, title_key
@@ -17,6 +18,8 @@ from scripts.paper_links import publication_doi_links
 from scripts.paper_venues import VENUES, YEARS
 from scripts.sync_cvf_publication_dois import PROCEEDINGS, ieee_records
 from scripts.sync_library import Cache, write_papers
+
+IEEE_ARTICLE_URL = re.compile(r"https://ieeexplore\.ieee\.org/(?:abstract/)?document/(\d+)/?")
 
 
 def author_keywords(data):
@@ -47,12 +50,39 @@ def article_numbers(edition, papers):
                 if doi not in wanted:
                     continue
                 primary = (work.get("resource") or {}).get("primary") or {}
-                if match := re.fullmatch(r"https://ieeexplore\.ieee\.org/document/(\d+)/?", primary.get("URL") or ""):
+                if match := IEEE_ARTICLE_URL.fullmatch(primary.get("URL") or ""):
                     numbers[doi] = match[1]
     for paper in papers:
         doi = paper["doi"]
+        if match := IEEE_ARTICLE_URL.fullmatch(paper.get("paper_url") or ""):
+            numbers.setdefault(doi, match[1])
         if match := re.fullmatch(r"10\.1109/[^/\s]+\.\d{4}\.(\d{8})", doi):
             numbers.setdefault(doi, match[1])
+    return numbers
+
+
+def presentation_article_numbers(papers, cache, *, cached_only):
+    """Resolve journal talks through their exact publication DOIs."""
+    pending = {p["doi"]: {title_key(t) for t in (p["title"], *p.get("title_aliases", ()))}
+               for p in papers if re.fullmatch(r"10\.1109/[a-z0-9._-]+", p["doi"])}
+    numbers = {}
+    dois = sorted(pending)
+    for start in range(0, len(dois), 25):
+        batch = dois[start:start + 25]
+        params = {"filter": ",".join(f"doi:{doi}" for doi in batch), "rows": len(batch), "select": "DOI,title,resource"}
+        url = "https://api.crossref.org/works?" + urlencode(params)
+        if cached_only and not cache.has(url):
+            continue
+        seen = set()
+        for work in cache.json(url)["message"]["items"]:
+            doi = work["DOI"].lower()
+            if doi not in batch or doi in seen:
+                raise ValueError("Crossref returned an unexpected or repeated presentation DOI")
+            seen.add(doi)
+            title = title_key((work.get("title") or [""])[0])
+            primary = (work.get("resource") or {}).get("primary") or {}
+            if title and title in pending[doi] and (match := IEEE_ARTICLE_URL.fullmatch(primary.get("URL") or "")):
+                numbers[doi] = match[1]
     return numbers
 
 
@@ -89,7 +119,7 @@ def publisher_title_matches(paper, data, record, url, digest):
                   "title_alias_sources": {**correction.get("title_alias_sources", {}), title: source}}
 
 
-def collect_edition(edition, cache, limit):
+def collect_edition(edition, cache, limit, *, journal_presentations=False):
     venue, year = edition
     path = LIBRARY / "keywords" / f"{venue}-{year}.jsonl"
     prior = {row["id"]: row for row in read_entries(path)}
@@ -100,6 +130,8 @@ def collect_edition(edition, cache, limit):
     links = publication_doi_links(venue, year, papers)
     pending = []
     for paper in papers:
+        if journal_presentations and paper.get("status") != "Journal Presentation":
+            continue
         doi = (paper.get("doi") or links.get(paper["id"], "").removeprefix("https://doi.org/")).lower()
         if doi.startswith("10.1109/") and paper["id"] not in prior and not paper.get("keywords"):
             pending.append({**paper, "doi": doi})
@@ -108,6 +140,10 @@ def collect_edition(edition, cache, limit):
         return True
 
     numbers = article_numbers(edition, pending)
+    if journal_presentations:
+        unresolved = [p for p in pending if p["doi"] not in numbers]
+        crossref = Cache(directory / "raw", opener=build_opener())
+        numbers.update(presentation_article_numbers(unresolved, crossref, cached_only=limit == 0))
     eligible = [paper for paper in pending if paper["doi"] in numbers]
     print(f"{venue}/{year}: {len(eligible)} pending papers with an IEEE article number", flush=True)
     counts = Counter()
@@ -163,8 +199,11 @@ def collect_edition(edition, cache, limit):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--editions", nargs="+", required=True, choices=[f"{venue}/{year}" for venue in VENUES for year in YEARS])
+    parser.add_argument("--editions", nargs="+", required=True, metavar="VENUE/YEAR",
+                        choices=[f"{venue}/{year}" for venue in VENUES for year in YEARS])
     parser.add_argument("--limit", type=int, help="Maximum new IEEE requests per edition; saved responses are always checked")
+    parser.add_argument("--journal-presentations", action="store_true",
+                        help="Only check journal presentations, resolving their publication DOIs through Crossref")
     parser.add_argument("--cache", type=Path, default=ROOT / ".runtime/abstract-sources")
     args = parser.parse_args()
     if args.limit is not None and args.limit < 0:
@@ -176,7 +215,7 @@ def main():
         fcntl.flock(lock, fcntl.LOCK_EX)
         for edition in args.editions:
             venue, year = edition.split("/")
-            if not collect_edition((venue, int(year)), args.cache, args.limit):
+            if not collect_edition((venue, int(year)), args.cache, args.limit, journal_presentations=args.journal_presentations):
                 break
 
 
