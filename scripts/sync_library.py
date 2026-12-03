@@ -943,6 +943,9 @@ def merge_program_papers(venue, year, rows, path=None):
                 if same_id["title"] != prior_title and not verified_earlier_title:
                     raise ValueError(f"Conflicting program ID: {paper['id']}")
                 updated["title"] = paper["title"]
+                updated["title_aliases"] = list(dict.fromkeys(
+                    alias for alias in (*same_id.get("title_aliases", ()), same_id["title"])
+                    if alias != paper["title"]))
             for field in ("authors", "keywords", "abstract", "pdf_url", "doi"):
                 if paper.get(field) and not same_id.get(field):
                     updated[field] = paper[field]

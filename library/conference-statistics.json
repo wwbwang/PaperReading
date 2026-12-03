@@ -2,8 +2,8 @@
   "cvpr/2025": {
     "accepted": 2878,
     "submitted": 13008,
-    "scope": "CVPR 2025 主会录取决定按组委会手册统计。CVF 公开论文集和官方日程各列出 2,871 篇",
-    "verified_at": "2026-11-27",
+    "scope": "CVPR 2025 主会录取决定按组委会手册统计。CVF 公开论文集、官方日程及 IEEE 的出版登记均可核对到 2,871 篇研究论文。出版登记另外包含 10 条卷首及卷末材料",
+    "verified_at": "2026-12-03",
     "sources": [
       {
         "label": "组委会主会手册，第 3 页",
@@ -16,6 +16,10 @@
       {
         "label": "官方主会日程",
         "url": "https://cvpr.thecvf.com/Conferences/2025/AcceptedPapers"
+      },
+      {
+        "label": "IEEE 主会论文集的 Crossref 出版登记",
+        "url": "https://api.crossref.org/works?filter=prefix%3A10.1109%2Ccontainer-title%3A2025%20IEEE%2FCVF%20Conference%20on%20Computer%20Vision%20and%20Pattern%20Recognition%20%28CVPR%29%2Ctype%3Aproceedings-article&rows=0"
       }
     ]
   },

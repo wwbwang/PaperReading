@@ -455,6 +455,23 @@ class LibraryTests(unittest.TestCase):
             sync.retain_cvf_program_ids(papers[1:], path)
             self.assertEqual([p["id"] for p in papers], ["one", "stable", "three"])
 
+    def test_publication_merge_keeps_verified_preprint_title_searchable(self):
+        paper = dict(base("cvpr", 2025, "stable", "Program title", "https://example.com/paper"),
+                     authors=["Example Author"], title_aliases=["Earlier preprint"])
+        publication = dict(paper, title="Proceedings title", previous_title=paper["title"], doi="10.1109/example")
+        arxiv_url = "https://arxiv.org/abs/2505.01234v1"
+        source = {"arxiv_title": paper["title"], "arxiv_url": arxiv_url,
+                  "arxiv_author_roster_hash": sync.roster_signature(paper["authors"])}
+        with tempfile.TemporaryDirectory() as folder:
+            path = Path(folder) / "publications.jsonl"
+            path.write_text(json.dumps(publication) + "\n")
+            self.assertEqual(merge_program_papers("cvpr", 2025, [paper], path), 1)
+            self.assertEqual(merge_program_papers("cvpr", 2025, [paper], path), 0)
+        with patch.object(sync, "verified_links", return_value={paper["id"]: source}):
+            sync.repair_mirror_links("cvpr", 2025, [paper])
+        self.assertEqual(paper["title_aliases"], ["Earlier preprint", "Program title"])
+        self.assertEqual(paper["arxiv_url"], arxiv_url)
+
     def test_ijcv_keywords_use_the_visible_list_and_require_exact_doi(self):
         doi = "10.1007/s11263-026-02801-7"
         page = (f'<meta name="citation_doi" content="{doi}"/>'
