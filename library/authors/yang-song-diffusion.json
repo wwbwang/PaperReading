@@ -889,6 +889,40 @@
       "program_source_sha256": "edb5dab4c85d2c4d60ec81e1eaa24d2fd6eaa6b406c47e5c54236fa9d91fba74",
       "program_author_id": 11343,
       "key": "wacv/2027/ba33d67fa2ff43ab2b109c6b"
+    },
+    {
+      "key": "iclr/2025/7DY2DFDT0T",
+      "title": "EfficientSkip: Efficiently Transforming Dense LLMs into Sparse Variants",
+      "url": "https://github.com/berenslab/iclr-dataset/blob/e1fc67e1553d20d3b60bb58000fe6a6e1a4d3063/data/iclr26v1.parquet",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://github.com/berenslab/iclr-dataset/blob/e1fc67e1553d20d3b60bb58000fe6a6e1a4d3063/data/iclr26v1.parquet",
+        "https://openreview.net/forum?id=7DY2DFDT0T",
+        "https://openreview.net/forum?id=RQPSPGpBOP",
+        "https://proceedings.iclr.cc/paper_files/paper/2025/file/0769598fdeb4f23ee86fec1bc0777f44-Paper-Conference.pdf#page=1",
+        "https://arxiv.org/html/2410.09181v1",
+        "https://yang-song.net/"
+      ],
+      "identity_evidence": "ICLR 公开投稿归档中，题名、论坛和三人署名顺序均一致。该文的 Yang Song 使用公开作者账户 ~Yang_Song21。ICLR 同届另一篇已正式发表的论文 RQPSPGpBOP 使用同一账户，论文和固定版作者稿将该作者标注为新加坡国立大学。",
+      "archived_author_index_sha256": "47a04232b1c229d81109a498da32dfbe0157d35d19941561924398a9106932e2"
+    },
+    {
+      "key": "pr/2025/9c4a9b7151bf7ca7bb051eba",
+      "title": "Frequency domain-based latent diffusion model for underwater image enhancement",
+      "url": "https://www.sciencedirect.com/science/article/pii/S003132032400949X",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://www.sciencedirect.com/science/article/pii/S003132032400949X",
+        "https://api.crossref.org/works/10.1016/j.patcog.2024.111198",
+        "https://api.openalex.org/works/https://doi.org/10.1016/j.patcog.2024.111198?select=id,doi,title,authorships",
+        "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4871194",
+        "https://orcid.org/0000-0002-9477-567X",
+        "https://dblp.org/pid/24/4470-15.html",
+        "https://yang-song.net/"
+      ],
+      "identity_evidence": "出版 DOI、题名和七人署名顺序与本地记录一致。论文第七作者 Yang Song 的署名单位是宁波大学信息科学与工程学院，ORCID 为 0000-0002-9477-567X。SSRN 作者稿、ORCID 与 DBLP 的公开书目可用于核对题名及身份。",
+      "publisher_source_sha256": "74ba3063f1f18ea79ebecbe70f8a9267b3bec60110ece667cff3af7b82917a8b",
+      "authorship_index_sha256": "bf635f2f909d239cf943918c772fd5759f4c2e7bcd3c07675bc10342bcfa8bc7"
     }
   ]
 }

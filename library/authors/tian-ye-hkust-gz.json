@@ -816,6 +816,23 @@
       "identity_evidence": "NeurIPS 正式论文集、官方日程与本地记录的完整署名一致。日程将第四作者 Ye Tian 标注为东京大学生产技术研究所，公开作者编号 462186。",
       "program_author_id": 462186,
       "program_source_sha256": "73bbfc7fb9fbf4f52eae00cebe9cbc085f27493ee2294f2e29f326ef403986f8"
+    },
+    {
+      "key": "pr/2027/053452a77c0c82096cff77b0",
+      "title": "From alignment to decision: Page-matching supervision and consistency-shaped fusion for phishing detection",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0031320326018650",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://www.sciencedirect.com/science/article/pii/S0031320326018650",
+        "https://api.crossref.org/works/10.1016/j.patcog.2026.114901",
+        "https://api.openalex.org/works/https://doi.org/10.1016/j.patcog.2026.114901?select=id,doi,title,authorships",
+        "https://arxiv.org/html/2504.16449v1",
+        "https://onlinelibrary.wiley.com/doi/abs/10.1155/2021/6662337",
+        "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page/TIAN-Ye/tianye"
+      ],
+      "identity_evidence": "出版 DOI、题名和五人署名顺序与本地记录一致。该文第二作者 Ye Tian 的署名单位是西安电子科技大学杭州研究院，ORCID 为 0000-0003-0608-8544。作者公开的另一篇论文以相同单位署名，且有 Yanbin Wang 和 Jianguo Sun 两位共同作者。",
+      "publisher_source_sha256": "553783a13d06445a0226f91a04c098aad2fe7ee89f352e5fe881deae980de51e",
+      "authorship_index_sha256": "c5b4019f83775b01c41f279aa8d0af3b3f2e594385396500cbd5da650030db3e"
     }
   ]
 }

@@ -307,7 +307,7 @@ python scripts/backup_reviews.py restore .runtime/review-backups/public-reviews.
 | `iclr2027/reviews.csv` | 每行一位匿名审稿人的分值，通过 `paper_id` 关联论文 |
 | `iclr2027/manifest.json` | 年份、尺度、来源、数量、缺失情况及文件校验和 |
 | `iclr2027/validation.json` | 原始镜像到导出的全量核对结果 |
-| `iclr2027/raw/papercopilot.json` | 原始公开镜像，210,746,612 字节 |
+| `iclr2027/raw/papercopilot.json` | 原始公开镜像，210,744,598 字节 |
 | `iclr2027/raw/papercopilot_source.json` | 固定版本、下载时间及 SHA-256 |
 
 `id` 是 OpenReview forum ID；`paper_url` 是讨论页，`pdf_url` 是按 forum ID 构造的官方 PDF 地址，尚未逐篇验证可下载性。`ratings` 与 `reviews` 按位置对应，`rating_mean` 为非空总评分的算术平均。镜像没有提供 review note ID，因此 `review_id`、`review_url` 保持为空；匿名审稿人代号不代表真实身份。`retrieved_at` 是本地获取时间，不是评分修改时间。
@@ -336,6 +336,8 @@ python scripts/backup_papers.py restore .runtime/review-backups/paper-snapshots.
 2026-12-03 重新生成并独立恢复两份本地备份。论文包核对了 217 个文件及 156,065 条论文记录，包含 ICML 两届修订后的题名、署名和 PDF 入口，以及 TIP、TPAMI 2026 新补入的 PubMed 摘要。审稿包通过 213 个文件校验，其中 7 个 SQLite 数据库共 98,714 条缓存记录。
 
 同日更新论文备份到 156,067 条记录，并在独立目录恢复核对 217 个文件。ICLR 2025 的正式 PDF 与原审稿论坛关联保存在恢复后的规范化论文中，ICLR 2026 的对应记录随仓库版本保存。
+
+同日将论文备份更新至 16:12 UTC 的 ICLR 2027 镜像版本，恢复后复核全部 217 个文件和 156,067 条目录记录。ICLR 2027 的 42,762 个论坛、126,400 条评分和撤稿状态与发布的快照一致。
 
 ## 抓取、更新与运行
 
@@ -843,6 +845,8 @@ NeurIPS 2025 正式论文首页确认张宇伦、刘笑宏和左旺孟的 8 条�
 按 NeurIPS 2026 官方日程的论坛编号、完整署名和公开作者编号，核实左旺孟的 RoboExo、南大张凯的 Rectified Flow Transformers 论文和林达华的 Self-Calibrated GUI Reward Model。再按 NeurIPS 和 WACV 官方作者资料及单位排除 5 条同名候选。27 位关注作者合计 1,155 条已核实、20 条待核实。[RoboExo 官方海报](https://neurips.cc/virtual/2026/poster/154097) · [张凯的官方海报](https://neurips.cc/virtual/2026/poster/152751) · [林达华的官方海报](https://neurips.cc/virtual/2026/poster/153048) · [WACV 官方日程](https://wacv.thecvf.com/virtual/2027/poster/2105)
 
 按 NeurIPS 和 ICML 正式日程、期刊作者简介、ICLR 公开账户及固定版作者稿，排除 7 条同名候选。Hopformer 和 Federated Graph Neural Networks 的 ICLR 2026 详情增设作者稿入口，投稿状态和署名沿用各自的 ICLR 记录。27 位关注作者合计 1,155 条已核实、13 条待核实。[ICML 官方日程](https://icml.cc/virtual/2026/poster/63841) · [Hopformer 作者稿](https://arxiv.org/abs/2607.22299v1) · [Federated Graph Neural Networks 作者稿](https://arxiv.org/abs/2605.26243v1)
+
+按 DOI、完整署名和作者单位排除 4 条 Pattern Recognition 同名记录，按 ICLR 的已公开投稿账户和固定版署名来源排除 2 条同名记录。27 位关注作者合计 1,155 条已核实、7 条待核实。论文详情保留原公开署名。[期刊出版登记示例](https://api.crossref.org/works/10.1016/j.patcog.2026.114901) · [ICLR 2025 公开投稿归档](https://github.com/berenslab/iclr-dataset/blob/e1fc67e1553d20d3b60bb58000fe6a6e1a4d3063/data/iclr26v1.parquet) · [IACR 作者稿](https://eprint.iacr.org/2025/1306)
 
 ```bash
 # 论文库重建会同步更新作者索引；仅刷新首页及本地作者关联：

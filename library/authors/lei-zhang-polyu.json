@@ -2883,6 +2883,21 @@
         "https://research.polyu.edu.hk/en/persons/lei-zhang-2/"
       ],
       "identity_evidence": "ICLR 公开投稿与固定版作者稿采用相同顺序的六位署名，题名后续扩展。作者稿将 Lei Zhang 单列为北伊利诺伊大学。ICLR 对应公开账户为 ~Lei_Zhang26。"
+    },
+    {
+      "key": "iclr/2026/N0Wh7ND71X",
+      "title": "Rethinking Learning-based Symmetric Cryptanalysis: a Theoretical Perspective",
+      "url": "https://eprint.iacr.org/2025/1306",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://eprint.iacr.org/2025/1306",
+        "https://opencryptology.org/2025/1306/versions/20260428T172000Z.pdf#page=1",
+        "https://openreview.net/forum?id=N0Wh7ND71X",
+        "https://github.com/papercopilot/paperlists/blob/c1972ecffe42c402c3b840052d65a9d2159df6ae/iclr/iclr2026.json",
+        "https://research.polyu.edu.hk/en/persons/lei-zhang-2/"
+      ],
+      "identity_evidence": "ICLR 公开投稿及 IACR 固定版作者稿的题名和五人署名顺序一致。第四作者 Lei Zhang 在该版本署名中国科学院软件研究所与密码科学技术国家重点实验室；ICLR 对应公开账户为 ~Lei_Zhang105。",
+      "archived_author_index_sha256": "3f5dd3a3b6279b8807cc2390974f2073fbb42cce7c52c8aa4a937c661a602165"
     }
   ]
 }

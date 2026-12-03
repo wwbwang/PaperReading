@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T17:15:00.271207+00:00",
+  "updated_at": "2026-12-03T17:34:25.846574+00:00",
   "years": [
     2025,
     2026,
@@ -10486,31 +10486,8 @@
       },
       "evidence_retrieved_at": "2026-12-03T14:55:32.899343+00:00",
       "verifiedCount": 29,
-      "candidateCount": 1,
+      "candidateCount": 0,
       "papers": [
-        {
-          "key": "pr/2027/053452a77c0c82096cff77b0",
-          "id": "053452a77c0c82096cff77b0",
-          "title": "From alignment to decision: Page-matching supervision and consistency-shaped fusion for phishing detection",
-          "venue": "pr",
-          "venueLabel": "Pattern Recognition",
-          "year": 2027,
-          "status": "Published",
-          "authors": [
-            "Yumin Zhang",
-            "Ye Tian",
-            "Cuitong Ji",
-            "Yanbin Wang",
-            "Jianguo Sun"
-          ],
-          "identity": "candidate",
-          "evidence_url": "",
-          "paper_url": "https://doi.org/10.1016/j.patcog.2026.114901",
-          "pdf_url": "",
-          "rating_mean": null,
-          "rating_count": 0,
-          "first_seen": "2026-11-24T11:41:30.588312+00:00"
-        },
         {
           "key": "cvpr/2026/3a519b3627b2e7f613ec271c",
           "id": "3a519b3627b2e7f613ec271c",
@@ -14292,7 +14269,7 @@
       "publication_sources": {},
       "evidence_retrieved_at": "2026-12-03T16:27:11.317957+00:00",
       "verifiedCount": 6,
-      "candidateCount": 2,
+      "candidateCount": 0,
       "papers": [
         {
           "key": "cvpr/2026/17f081ad0a154a3c033a964f",
@@ -14342,27 +14319,6 @@
           "pdf_url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Zhang_Improving_Diffusion_Inverse_Problem_Solving_with_Decoupled_Noise_Annealing_CVPR_2025_paper.pdf",
           "rating_mean": null,
           "rating_count": 0,
-          "first_seen": "2026-11-28T06:37:31.282827+00:00"
-        },
-        {
-          "key": "iclr/2025/7DY2DFDT0T",
-          "id": "7DY2DFDT0T",
-          "title": "EfficientSkip: Efficiently Transforming Dense LLMs into Sparse Variants",
-          "venue": "iclr",
-          "venueLabel": "ICLR",
-          "year": 2025,
-          "status": "Withdraw",
-          "authors": [
-            "Yang Song",
-            "Wei Li",
-            "Yang You"
-          ],
-          "identity": "candidate",
-          "evidence_url": "",
-          "paper_url": "https://openreview.net/forum?id=7DY2DFDT0T",
-          "pdf_url": "https://openreview.net/pdf?id=7DY2DFDT0T",
-          "rating_mean": 2.5,
-          "rating_count": 4,
           "first_seen": "2026-11-28T06:37:31.282827+00:00"
         },
         {
@@ -14464,31 +14420,6 @@
           "pdf_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/d5bda93cd36f470fc9b175bbcd9cddab-Paper-Conference.pdf",
           "rating_mean": 4.25,
           "rating_count": 4,
-          "first_seen": "2026-11-28T06:37:31.282827+00:00"
-        },
-        {
-          "key": "pr/2025/9c4a9b7151bf7ca7bb051eba",
-          "id": "9c4a9b7151bf7ca7bb051eba",
-          "title": "Frequency domain-based latent diffusion model for underwater image enhancement",
-          "venue": "pr",
-          "venueLabel": "Pattern Recognition",
-          "year": 2025,
-          "status": "Published",
-          "authors": [
-            "Jingyu Song",
-            "Haiyong Xu",
-            "Gangyi Jiang",
-            "Mei Yu",
-            "Yeyao Chen",
-            "Ting Luo",
-            "Yang Song"
-          ],
-          "identity": "candidate",
-          "evidence_url": "",
-          "paper_url": "https://doi.org/10.1016/j.patcog.2024.111198",
-          "pdf_url": "",
-          "rating_mean": null,
-          "rating_count": 0,
           "first_seen": "2026-11-28T06:37:31.282827+00:00"
         }
       ],
@@ -15024,7 +14955,7 @@
       "publication_sources": {},
       "evidence_retrieved_at": "2026-12-03T16:27:11.317957+00:00",
       "verifiedCount": 82,
-      "candidateCount": 7,
+      "candidateCount": 6,
       "papers": [
         {
           "key": "aaai/2026/6fbb8e6b0344823abd786fec",
@@ -15764,29 +15695,6 @@
           "paper_url": "https://openreview.net/forum?id=RHJVkaIYYa",
           "pdf_url": "https://openreview.net/pdf?id=RHJVkaIYYa",
           "rating_mean": 3.0,
-          "rating_count": 4,
-          "first_seen": "2026-11-29T05:53:24.825916+00:00"
-        },
-        {
-          "key": "iclr/2026/N0Wh7ND71X",
-          "id": "N0Wh7ND71X",
-          "title": "Rethinking Learning-based Symmetric Cryptanalysis: a Theoretical Perspective",
-          "venue": "iclr",
-          "venueLabel": "ICLR",
-          "year": 2026,
-          "status": "Withdraw",
-          "authors": [
-            "Yufei Yuan",
-            "Haiyi Xu",
-            "Jiaye Teng",
-            "Lei Zhang",
-            "Wenling Wu"
-          ],
-          "identity": "candidate",
-          "evidence_url": "",
-          "paper_url": "https://openreview.net/forum?id=N0Wh7ND71X",
-          "pdf_url": "https://openreview.net/pdf?id=N0Wh7ND71X",
-          "rating_mean": 3.5,
           "rating_count": 4,
           "first_seen": "2026-11-29T05:53:24.825916+00:00"
         },
@@ -17878,7 +17786,7 @@
       "publication_sources": {},
       "evidence_retrieved_at": "2026-12-03T16:27:11.317957+00:00",
       "verifiedCount": 31,
-      "candidateCount": 3,
+      "candidateCount": 1,
       "papers": [
         {
           "key": "acmmm/2026/577fa3a4765d3555529ace4d",
@@ -18333,29 +18241,6 @@
           "first_seen": "2026-11-29T05:53:24.825916+00:00"
         },
         {
-          "key": "pr/2026/85ade57c99bea46dc3af328a",
-          "id": "85ade57c99bea46dc3af328a",
-          "title": "DUMIR: Dynamic Uncertainty-Aware Multimodal Intent Recognition",
-          "venue": "pr",
-          "venueLabel": "Pattern Recognition",
-          "year": 2026,
-          "status": "Published",
-          "authors": [
-            "Weiyin Gong",
-            "Kai Zhang",
-            "Xinjie Sun",
-            "Yanghai Zhang",
-            "Hui Li"
-          ],
-          "identity": "candidate",
-          "evidence_url": "",
-          "paper_url": "https://doi.org/10.1016/j.patcog.2026.114474",
-          "pdf_url": "",
-          "rating_mean": null,
-          "rating_count": 0,
-          "first_seen": "2026-11-29T05:53:24.825916+00:00"
-        },
-        {
           "key": "pr/2026/20f49e0e319b449cd10d7c94",
           "id": "20f49e0e319b449cd10d7c94",
           "title": "IHMambaSR: An importance-guided hierarchical mamba with dynamic prompt for single image super-resolution",
@@ -18373,28 +18258,6 @@
           "identity": "verified",
           "evidence_url": "https://doi.org/10.1016/j.patcog.2026.113057",
           "paper_url": "https://doi.org/10.1016/j.patcog.2026.113057",
-          "pdf_url": "",
-          "rating_mean": null,
-          "rating_count": 0,
-          "first_seen": "2026-11-29T05:53:24.825916+00:00"
-        },
-        {
-          "key": "pr/2026/3a989730aea98a626885a22d",
-          "id": "3a989730aea98a626885a22d",
-          "title": "PCFFusion: Progressive cross-modal feature fusion network for infrared and visible images",
-          "venue": "pr",
-          "venueLabel": "Pattern Recognition",
-          "year": 2026,
-          "status": "Published",
-          "authors": [
-            "Shuying Huang",
-            "Kai Zhang",
-            "Yong Yang",
-            "Weiguo Wan"
-          ],
-          "identity": "candidate",
-          "evidence_url": "",
-          "paper_url": "https://doi.org/10.1016/j.patcog.2025.112419",
           "pdf_url": "",
           "rating_mean": null,
           "rating_count": 0,
