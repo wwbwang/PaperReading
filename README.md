@@ -76,7 +76,7 @@ OpenReview 固定版公开投稿归档为 ICML 2025、ICML 2026 和 NeurIPS 2025
 
 ## 作者搜索
 
-顶部 **作者搜索** 支持姓名部分匹配，忽略大小写、全角/半角、分隔符和常见拉丁字母重音，例如输入 Rafal Scherer 可找到 Rafał Scherer。多个词按 AND 匹配、顺序不限，且必须命中同一位作者。多词拉丁字母姓名从每个姓名词的开头匹配，输入 `Cha Don` 能找到 Chao Dong。作者条件与标题/摘要、Keywords、投稿状态、均分和结果内搜索取交集，同时更新相应统计、分布和列表。展开论文可查看原始作者姓名。
+顶部 **作者搜索** 支持姓名部分匹配，忽略大小写、全角/半角、分隔符和常见拉丁字母重音，例如输入 Rafal Scherer 可找到 Rafał Scherer。多个词按 AND 匹配、顺序不限，且必须命中同一位作者。多词拉丁字母姓名从每个姓名词的开头匹配，输入 `Cha Don` 能找到 Chao Dong。作者条件与标题/摘要、Keywords、投稿状态、均分和结果内搜索取交集，同时更新相应统计、分布和列表。修改作者后回到第一页，重置筛选会清除作者条件。展开论文可查看原始作者姓名。
 
 作者仅使用会议公开名单；镜像名单按 forum ID 关联并核验 SHA-256，不从预印本或论文题目推断身份。ICLR 2026 有 19,813 / 19,814 篇提供作者。ICLR 2027 的 12 月 3 日镜像没有会议正式作者名单。网页根据当前快照提示作者覆盖情况，导入 OpenReview 正式署名并重建后会自动启用搜索。[ICLR 官方作者指南](https://iclr.cc/Conferences/2027/AuthorGuidelines#reviewing-process)
 
@@ -376,6 +376,8 @@ ICCV 2025 随后补入 133 篇作者关键词。独立恢复后的 218 个论文
 补入 CVPR 2026 Findings 的下一批作者关键词后再次独立恢复这 218 个文件。恢复目录共 156,249 条记录，其中 99,092 条有来源可核对的关键词。CVPR 2026 的 668 条作者关键词均与逐篇来源记录一致。
 
 再补入 ICCV 2025 主会的 184 篇作者关键词后，独立恢复了全部 218 个文件。恢复目录共 156,249 条记录，其中 99,276 条有来源可核对的关键词。
+
+CVPR 2026 Findings 本轮核对完成后，再次独立恢复全部 218 个文件，确认 156,249 条论文记录及其中 99,302 条带关键词的记录可恢复。
 
 ## 抓取、更新与运行
 
@@ -841,6 +843,8 @@ ICASSP 和 ICIP 的受邀期刊展示可用 `python -m scripts.collect_ieee_keyw
 CVPR 2026 Findings 再核实 184 篇作者关键词，该赛道 941 篇论文中已有 668 篇附作者关键词。CVPR 2026 主会的词云继续从题名和摘要提取主题。 [IEEE Xplore 关键词示例](https://ieeexplore.ieee.org/abstract/document/11698263/keywords)
 
 ICCV 2025 主会再核实 184 篇作者关键词，该届累计 630 篇。CoTracker3 和 FinMMR 的 IEEE 题名与完整署名、出版 DOI、CVF 论文入口逐项核对，两个出版题名也可搜索。 [IEEE Xplore 关键词示例](https://ieeexplore.ieee.org/abstract/document/11444747/keywords) · [CoTracker3 出版记录](https://doi.org/10.1109/iccv51701.2025.00568) · [FinMMR 出版记录](https://doi.org/10.1109/iccv51701.2025.00311)
+
+CVPR 2026 Findings 已核查 941 篇对应的 IEEE 页面，最终有 694 篇收录作者关键词。另有一篇的 CVF 和 IEEE 版本页码一致，IEEE 与 Crossref 均列出 CVF 署名中的前四位作者。站内补入其 IEEE 关键词和可搜索题名，作者列表沿用 CVF 正式论文集。 [CVF Findings 论文集](https://openaccess.thecvf.com/CVPR2026F?day=all) · [IEEE 出版记录](https://doi.org/10.1109/cvprf71909.2026.00200)
 
 按 CVF 论文入口、IEEE DOI 和作者名单复核后，为 CVPR 2025 主会和 CVPR 2026 Findings 各补入 21 条可搜索的出版题名。OmniPSD 按 IEEE 和作者稿修正显示题名，保留 CVF 的 OminPSD 写法作为别名，并提供固定版作者稿入口。更新题名后可用 `--limit 0` 从已保存的 IEEE 页面重新核对关键词。 [IEEE 出版登记](https://doi.org/10.1109/cvprf71909.2026.00405) · [OmniPSD 作者稿](https://arxiv.org/abs/2512.09247v1)
 
