@@ -2038,8 +2038,8 @@
       "title": "FVBench: Benchmarking Deepfake Video Detection Capability of Large Multimodal Models",
       "original_url": "https://cvpr.thecvf.com/virtual/2026/poster/39030",
       "url": "https://github.com/IntMeGroup/FVBench",
-      "label": "作者发布的代码与数据",
-      "verified_at": "2026-11-29",
+      "label": "作者仓库（代码和数据待发布）",
+      "verified_at": "2026-12-03",
       "evidence_url": "https://minxiongkuo.github.io/publication.html"
     }
   },
@@ -20206,9 +20206,10 @@
     "related_source": {
       "title": "SAM2Text: Towards Prompt-Free and Multi-Resolution Video Scene Text Segmentation",
       "original_url": "https://cvpr.thecvf.com/virtual/2026/poster/38558",
-      "url": "https://ia.cas.cn/xwzx/ttxw/202603/t20260317_8160775.html#:~:text=SAM2Text",
-      "label": "作者机构项目介绍",
-      "verified_at": "2026-11-29"
+      "url": "https://github.com/insuper-zhang/SAM2Text#download",
+      "label": "作者发布的 STS-SynthV 数据集说明",
+      "verified_at": "2026-12-03",
+      "evidence_url": "https://ia.cas.cn/xwzx/ttxw/202603/t20260317_8160775.html#:~:text=SAM2Text"
     }
   },
   "b30c9044329f7f590fc44fe9": {
