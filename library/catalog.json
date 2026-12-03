@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T14:41:23.766050+00:00",
+  "generated_at": "2026-12-03T15:23:39.558383+00:00",
   "venues": 24,
   "datasets": [
     {
@@ -534,7 +534,7 @@
       "source_label": "ECCV 官方录用名单与 Springer 正式论文集",
       "status": "available",
       "message": "已缓存公开记录；字段覆盖见下方统计。",
-      "sha256": "1c82828087a08cd8155ae720f7f9f3ccb4cf296b017275a67ad8bc62f6ab6b7a",
+      "sha256": "0adf1947080fafe967943c10497dd2e0c7a4079680479370bb63bfcdeeae3ca3",
       "paper_count": 2835,
       "abstract_count": 2835,
       "author_count": 2835,
@@ -3255,7 +3255,7 @@
       "publication_supplement": "library/publications/eccv-2026.jsonl",
       "publication_link_supplement": "library/paper-links/eccv-2026.json",
       "manifest_path": "library/eccv/2026/manifest.json",
-      "manifest_sha256": "ca0223c336b3af40e56cde3cd8aed73b851421e32bc9855c276a1b8ac4683215",
+      "manifest_sha256": "624faf84a856ddca09be32b49f2c68f8ed429d06f1f3dce798f871dd1510fd0e",
       "raw_response_count": 5826
     },
     {
