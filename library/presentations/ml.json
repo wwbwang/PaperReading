@@ -80440,7 +80440,7 @@
   },
   "neurips/2026": {
     "source": "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
-    "scheduleNote": "按官方结构化日程的论坛 ID 合并场次。主赛道日程共 7,895 篇，含 113 篇 Oral、291 篇 Spotlight。Evaluations and Datasets 日程共 970 篇，含 15 篇 Oral、32 篇 Spotlight。Position 日程共 137 篇，含 5 篇 Oral、11 篇 Spotlight。结构化日程列出 8,998 篇有海报场次和展位的研究论文。",
+    "scheduleNote": "按官方结构化日程的论坛 ID 合并场次。主赛道日程共 7,895 篇，含 113 篇 Oral、291 篇 Spotlight。Evaluations and Datasets 日程共 970 篇，含 15 篇 Oral、32 篇 Spotlight。Position 日程共 137 篇，含 5 篇 Oral、11 篇 Spotlight。结构化日程列出 8,998 篇有海报场次和展位的研究论文。另有 1 篇主赛道海报已通过官方单篇页面核对。",
     "mainPosterPages": {
       "1NNDe1C284": "https://neurips.cc/virtual/2026/poster/155984",
       "82yEbCFK30": "https://neurips.cc/virtual/2026/poster/155141",
@@ -80457,7 +80457,8 @@
       "u8WasX4zQq": "https://neurips.cc/virtual/2026/loc/sydney/poster/148934",
       "M3Ecn7ndl6": "https://neurips.cc/virtual/2026/loc/paris/poster/153344",
       "44Ctpt6ZWD": "https://neurips.cc/virtual/2026/loc/sydney/poster/155642",
-      "MHeZHmPRnt": "https://neurips.cc/virtual/2026/loc/paris/poster/153300"
+      "MHeZHmPRnt": "https://neurips.cc/virtual/2026/loc/paris/poster/153300",
+      "MDWlBA1fMo": "https://neurips.cc/virtual/2026/loc/sydney/poster/153315"
     },
     "note": "Journal Presentation 筛选覆盖官方邀请名单的 88 篇论文，含 1 篇场次待核实，MLRC 复现赛道单列。邀请公告将 DINOv3 列在 JMLR 分组，详情的发表期刊按论文出版版本标为 TMLR。Creative AI 的 24 条记录提供逐篇来源，其中 2 条来自官方海报日程，21 条来自 Lacuna 公开索引，1 条来自作者项目。",
     "groupSources": {
@@ -87031,6 +87032,7 @@
         "cC5lywZ79h",
         "cCEnSuNLxJ",
         "cCWvLZocDZ",
+        "cDRO2AY7N6",
         "cDWOMIJrbJ",
         "cELixXL3SO",
         "cEP6vewR7h",
@@ -90481,7 +90483,7 @@
     },
     "verified_at": "2026-12-02",
     "officialCounts": {
-      "Poster": 9000
+      "Poster": 9001
     },
     "mainOralPages": {
       "MHeZHmPRnt": "https://neurips.cc/virtual/2026/loc/paris/oral/153301"
@@ -93678,7 +93680,7 @@
         "MCPaZwUbx2": "https://neurips.cc/virtual/2026/poster/153318",
         "MCqeT1uJm2": "https://neurips.cc/virtual/2026/poster/153317",
         "MDNitDIl0Q": "https://neurips.cc/virtual/2026/poster/153316",
-        "MDWlBA1fMo": "https://neurips.cc/virtual/2026/poster/153315",
+        "MDWlBA1fMo": "https://neurips.cc/virtual/2026/loc/sydney/poster/153315",
         "MDf0kUD4oe": "https://neurips.cc/virtual/2026/poster/153314",
         "MF2F6p7JOi": "https://neurips.cc/virtual/2026/poster/153313",
         "MFTBJfrkL4": "https://neurips.cc/virtual/2026/poster/153312",
@@ -96042,6 +96044,7 @@
         "cC5lywZ79h": "https://neurips.cc/virtual/2026/poster/151202",
         "cCEnSuNLxJ": "https://neurips.cc/virtual/2026/poster/139250",
         "cCWvLZocDZ": "https://neurips.cc/virtual/2026/poster/151201",
+        "cDRO2AY7N6": "https://neurips.cc/virtual/2026/poster/151200",
         "cDWOMIJrbJ": "https://neurips.cc/virtual/2026/poster/151199",
         "cELixXL3SO": "https://neurips.cc/virtual/2026/poster/151198",
         "cEP6vewR7h": "https://neurips.cc/virtual/2026/poster/151197",

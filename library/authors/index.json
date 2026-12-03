@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T00:35:47.522703+00:00",
+  "updated_at": "2026-12-03T02:19:13.560783+00:00",
   "years": [
     2025,
     2026,
@@ -17035,7 +17035,7 @@
           "venue": "neurips",
           "venueLabel": "NeurIPS",
           "year": 2026,
-          "status": "Accepted",
+          "status": "Poster",
           "authors": [
             "Junze Wang",
             "Lei Fan",

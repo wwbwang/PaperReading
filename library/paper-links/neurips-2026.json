@@ -8359,7 +8359,14 @@
     "arxiv_url": "https://arxiv.org/abs/2606.21683v2",
     "arxiv_title": "Finite-Sample Performance of Gradient Descent in Logistic Regression with Gaussian Design",
     "arxiv_author_roster_hash": "013a88c2e540eb1f365078945e29fe7a3f2fb9203166ef8a9fe55099d3176571",
-    "source_url": "https://api.datacite.org/dois/10.48550/arxiv.2606.21683"
+    "source_url": "https://api.datacite.org/dois/10.48550/arxiv.2606.21683",
+    "related_source": {
+      "title": "Finite-Sample Performance of Gradient Descent in Logistic Regression with Gaussian Design",
+      "original_url": "https://neurips.cc/virtual/2026/poster/155399",
+      "url": "https://neurips.cc/media/PosterPDFs/NeurIPS%202026/155399.png",
+      "label": "NeurIPS 官方海报",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/155399"
+    }
   },
   "5ygNle8IdK": {
     "arxiv_url": "https://arxiv.org/abs/2605.15187v1",
@@ -18443,7 +18450,14 @@
     "arxiv_url": "https://arxiv.org/abs/2610.09409v1",
     "arxiv_title": "Stability and Diversity of Networked Self-Consuming Generative Ecosystems",
     "arxiv_author_roster_hash": "81ba3d8278cd558b42538c4ffe49e478f67d879cb5b8ce7a66ca8d807ee338a1",
-    "source_url": "https://api.datacite.org/dois/10.48550/arxiv.2610.09409"
+    "source_url": "https://api.datacite.org/dois/10.48550/arxiv.2610.09409",
+    "related_source": {
+      "title": "Stability and Diversity of Networked Self-Consuming Generative Ecosystems",
+      "original_url": "https://neurips.cc/virtual/2026/poster/153225",
+      "url": "https://neurips.cc/media/PosterPDFs/NeurIPS%202026/153225.png",
+      "label": "NeurIPS 官方海报",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/153225"
+    }
   },
   "MrZTwGqEdZ": {
     "arxiv_url": "https://arxiv.org/abs/2508.11624v2",
@@ -26417,7 +26431,14 @@
     "arxiv_url": "https://arxiv.org/abs/2602.05339v2",
     "arxiv_title": "Consistency-Preserving Concept Erasure via Unsafe–Safe Pairing and Directional Fisher-Weighted Adaptation",
     "arxiv_author_roster_hash": "b6e2f378e8a9935bfa1565babbfdbae8692eaa9c0f7220412d93e4d086f1028e",
-    "source_url": "https://api.datacite.org/dois/10.48550/arxiv.2602.05339"
+    "source_url": "https://api.datacite.org/dois/10.48550/arxiv.2602.05339",
+    "related_source": {
+      "title": "Consistency-Preserving Concept Erasure via Unsafe–Safe Pairing and Directional Fisher-Weighted Adaptation",
+      "original_url": "https://openreview.net/forum?id=aHNQKnXHXJ",
+      "url": "https://neurips.cc/media/PosterPDFs/NeurIPS%202026/151483.png",
+      "label": "NeurIPS 官方海报",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/151483"
+    }
   },
   "aHSKeImV3Z": {
     "arxiv_url": "https://arxiv.org/abs/2606.19476v1",
@@ -38601,7 +38622,14 @@
     "arxiv_url": "https://arxiv.org/abs/2610.09415v1",
     "arxiv_title": "Self-Consuming Generative Models with Co-Evolving Human Preferences",
     "arxiv_author_roster_hash": "75722f8cca276b8eedd3b71213d662ea7f1d60824f195c009337e11c93ab77ea",
-    "source_url": "https://api.datacite.org/dois/10.48550/arxiv.2610.09415"
+    "source_url": "https://api.datacite.org/dois/10.48550/arxiv.2610.09415",
+    "related_source": {
+      "title": "Self-Consuming Generative Models with Co-Evolving Human Preferences",
+      "original_url": "https://openreview.net/forum?id=tsXMIKjzrO",
+      "url": "https://neurips.cc/media/PosterPDFs/NeurIPS%202026/148960.png",
+      "label": "NeurIPS 官方海报",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/148960"
+    }
   },
   "tuVOBgviZm": {
     "arxiv_url": "https://arxiv.org/abs/2604.07238v2",
@@ -40117,7 +40145,14 @@
     "arxiv_url": "https://arxiv.org/abs/2605.09654v2",
     "arxiv_title": "Metropolis-Adjusted Diffusion Models",
     "arxiv_author_roster_hash": "2252db68f92631cdb756d2aab8b4e71f00b1136858c02e37cb19de8bfe044da4",
-    "source_url": "https://api.datacite.org/dois/10.48550/arxiv.2605.09654"
+    "source_url": "https://api.datacite.org/dois/10.48550/arxiv.2605.09654",
+    "related_source": {
+      "title": "Metropolis-Adjusted Diffusion Models",
+      "original_url": "https://neurips.cc/virtual/2026/poster/148667",
+      "url": "https://neurips.cc/media/neurips-2026/Slides/148667_YyA5US3.pdf",
+      "label": "NeurIPS 官方幻灯片",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/148667"
+    }
   },
   "w38FoBClqc": {
     "arxiv_url": "https://arxiv.org/abs/2611.12702v1",
@@ -69500,6 +69535,60 @@
       "url": "https://neurips.cc/media/PosterPDFs/NeurIPS%202026/150818.png",
       "label": "NeurIPS 官方海报",
       "evidence_url": "https://neurips.cc/virtual/2026/poster/150818"
+    }
+  },
+  "DMCfSv0RJb": {
+    "related_source": {
+      "title": "Multi-Stage Planning from Single-Stage Data: Reinforcement Learning Helps Composition but Requires Anchoring",
+      "original_url": "https://neurips.cc/virtual/2026/poster/154469",
+      "url": "https://neurips.cc/media/PosterPDFs/NeurIPS%202026/154469.png",
+      "label": "NeurIPS 官方海报",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/154469"
+    }
+  },
+  "08X5C49LWf": {
+    "related_source": {
+      "title": "Verifying Agents in Rubric-Graded Environments",
+      "original_url": "https://openreview.net/forum?id=08X5C49LWf",
+      "url": "https://huggingface.co/datasets/handshake-ai-research/BankerVerifierBench",
+      "label": "官方日程列出的资源",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/139856"
+    }
+  },
+  "RZTeyoxP6N": {
+    "related_source": {
+      "title": "VerifyThisBench: Joint Evaluation of Code, Specifications, and Proofs",
+      "original_url": "https://openreview.net/forum?id=RZTeyoxP6N",
+      "url": "https://neurips.cc/media/PosterPDFs/NeurIPS%202026/139424.png",
+      "label": "NeurIPS 官方海报",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/139424"
+    }
+  },
+  "Ox9slbd8dG": {
+    "related_source": {
+      "title": "AEGIS: Almost Surely Safe Offline Reinforcement Learning",
+      "original_url": "https://openreview.net/forum?id=Ox9slbd8dG",
+      "url": "https://neurips.cc/media/PosterPDFs/NeurIPS%202026/152975.png",
+      "label": "NeurIPS 官方海报",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/152975"
+    }
+  },
+  "bzk5V7Yzwg": {
+    "related_source": {
+      "title": "DNS-Calibrated Local Stochastic Transition Closure for PDE-Free Long-Horizon Turbulence Diffusion",
+      "original_url": "https://openreview.net/forum?id=bzk5V7Yzwg",
+      "url": "https://neurips.cc/media/PosterPDFs/NeurIPS%202026/151224.png",
+      "label": "NeurIPS 官方海报",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/151224"
+    }
+  },
+  "2wrNMRgCc2": {
+    "related_source": {
+      "title": "GramStatTexNet: Efficient, Interpretable, and Neuro-Inspired Texture Analysis-by-Synthesis",
+      "original_url": "https://neurips.cc/virtual/2026/poster/155778",
+      "url": "https://vdutell.github.io/gstn/",
+      "label": "官方日程列出的资源",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/155778"
     }
   }
 }
