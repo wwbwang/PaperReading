@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T14:55:43.356287+00:00",
+  "updated_at": "2026-12-03T15:18:21.026754+00:00",
   "years": [
     2025,
     2026,
@@ -15808,9 +15808,9 @@
       "publications_url": "https://www4.comp.polyu.edu.hk/~cslzhang/papers.htm",
       "identity_verified_at": "2026-11-29",
       "publication_sources": {},
-      "evidence_retrieved_at": "2026-12-03T14:34:37.056140+00:00",
+      "evidence_retrieved_at": "2026-12-03T15:18:09.728604+00:00",
       "verifiedCount": 81,
-      "candidateCount": 34,
+      "candidateCount": 32,
       "papers": [
         {
           "key": "aaai/2026/6fbb8e6b0344823abd786fec",
@@ -16821,28 +16821,6 @@
           "pdf_url": "https://openreview.net/pdf?id=N0Wh7ND71X",
           "rating_mean": 3.5,
           "rating_count": 4,
-          "first_seen": "2026-11-29T05:53:24.825916+00:00"
-        },
-        {
-          "key": "iclr/2026/vRwuBOxbsJ",
-          "id": "vRwuBOxbsJ",
-          "title": "Solving Football by Exploiting Equilibrium Structure of 2p0s Differential Games with One-Sided Information",
-          "venue": "iclr",
-          "venueLabel": "ICLR",
-          "year": 2026,
-          "status": "Poster",
-          "authors": [
-            "Mukesh Ghimire",
-            "Lei Zhang",
-            "Zhe Xu",
-            "Yi Ren"
-          ],
-          "identity": "candidate",
-          "evidence_url": "",
-          "paper_url": "https://openreview.net/forum?id=vRwuBOxbsJ",
-          "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/0df745d55f0c45ffc3d408a27cb1785f-Paper-Conference.pdf",
-          "rating_mean": 5.2,
-          "rating_count": 5,
           "first_seen": "2026-11-29T05:53:24.825916+00:00"
         },
         {
@@ -18366,28 +18344,6 @@
           "first_seen": "2026-11-29T05:53:24.825916+00:00"
         },
         {
-          "key": "icml/2025/iDnwpbn20h",
-          "id": "iDnwpbn20h",
-          "title": "A Scalable Solver for 2p0s Differential Games with One-Sided Payoff Information and Continuous Actions, States, and Time",
-          "venue": "icml",
-          "venueLabel": "ICML",
-          "year": 2025,
-          "status": "Reject",
-          "authors": [
-            "Mukesh Ghimire",
-            "Lei Zhang",
-            "Zhe Xu",
-            "Yi Ren"
-          ],
-          "identity": "candidate",
-          "evidence_url": "",
-          "paper_url": "https://openreview.net/forum?id=iDnwpbn20h",
-          "pdf_url": "https://openreview.net/pdf?id=iDnwpbn20h",
-          "rating_mean": 2.6666666666666665,
-          "rating_count": 3,
-          "first_seen": "2026-11-29T05:53:24.825916+00:00"
-        },
-        {
           "key": "ijcv/2025/b5c8e983a81feb37bc5cce94",
           "id": "b5c8e983a81feb37bc5cce94",
           "title": "TokenPacker: Efficient Visual Projector for Multimodal LLM",
@@ -19334,9 +19290,9 @@
       "publications_url": "https://cszn.github.io/",
       "identity_verified_at": "2026-11-29",
       "publication_sources": {},
-      "evidence_retrieved_at": "2026-12-03T14:17:49.863535+00:00",
+      "evidence_retrieved_at": "2026-12-03T15:18:09.728604+00:00",
       "verifiedCount": 30,
-      "candidateCount": 33,
+      "candidateCount": 23,
       "papers": [
         {
           "key": "acmmm/2026/577fa3a4765d3555529ace4d",
@@ -19678,76 +19634,6 @@
           "first_seen": "2026-11-29T05:53:24.825916+00:00"
         },
         {
-          "key": "iclr/2026/nsmow1yhEE",
-          "id": "nsmow1yhEE",
-          "title": "Is Extending Modality The Right Path Towards Omni-Modality?",
-          "venue": "iclr",
-          "venueLabel": "ICLR",
-          "year": 2026,
-          "status": "Reject",
-          "authors": [
-            "Tinghui Zhu",
-            "Kai Zhang",
-            "Muhao Chen",
-            "Yu Su"
-          ],
-          "identity": "candidate",
-          "evidence_url": "",
-          "paper_url": "https://openreview.net/forum?id=nsmow1yhEE",
-          "pdf_url": "https://openreview.net/pdf?id=nsmow1yhEE",
-          "rating_mean": 3.5,
-          "rating_count": 4,
-          "first_seen": "2026-11-29T05:53:24.825916+00:00"
-        },
-        {
-          "key": "iclr/2026/1VgUoPfl3z",
-          "id": "1VgUoPfl3z",
-          "title": "KnapFormer: An Online Load Balancer for Efficient Diffusion Transformers Training",
-          "venue": "iclr",
-          "venueLabel": "ICLR",
-          "year": 2026,
-          "status": "Reject",
-          "authors": [
-            "Kai Zhang",
-            "Peng Wang",
-            "Sai Bi",
-            "Jianming Zhang",
-            "Yuanjun Xiong"
-          ],
-          "identity": "candidate",
-          "evidence_url": "",
-          "paper_url": "https://openreview.net/forum?id=1VgUoPfl3z",
-          "pdf_url": "https://openreview.net/pdf?id=1VgUoPfl3z",
-          "rating_mean": 4.5,
-          "rating_count": 4,
-          "first_seen": "2026-11-29T05:53:24.825916+00:00"
-        },
-        {
-          "key": "iclr/2026/QpYBbBZHoF",
-          "id": "QpYBbBZHoF",
-          "title": "LLaVA-Critic-R1: Your Critic Model is Secretly a Strong Policy Model",
-          "venue": "iclr",
-          "venueLabel": "ICLR",
-          "year": 2026,
-          "status": "Reject",
-          "authors": [
-            "Xiyao Wang",
-            "Chunyuan Li",
-            "Jianwei Yang",
-            "Kai Zhang",
-            "Bo Liu",
-            "Tianyi Xiong",
-            "Furong Huang"
-          ],
-          "identity": "candidate",
-          "evidence_url": "",
-          "paper_url": "https://openreview.net/forum?id=QpYBbBZHoF",
-          "pdf_url": "https://openreview.net/pdf?id=QpYBbBZHoF",
-          "rating_mean": 4.5,
-          "rating_count": 4,
-          "first_seen": "2026-11-29T05:53:24.825916+00:00"
-        },
-        {
           "key": "iclr/2026/sIOgOQttFQ",
           "id": "sIOgOQttFQ",
           "title": "MegaFlow: Large-Scale Distributed Orchestration System for the Agentic Era",
@@ -19921,30 +19807,6 @@
           "first_seen": "2026-11-29T05:53:24.825916+00:00"
         },
         {
-          "key": "iclr/2026/1vAte8dsap",
-          "id": "1vAte8dsap",
-          "title": "pi-Flow: Policy-Based Few-Step Generation via Imitation Distillation",
-          "venue": "iclr",
-          "venueLabel": "ICLR",
-          "year": 2026,
-          "status": "Poster",
-          "authors": [
-            "Hansheng Chen",
-            "Kai Zhang",
-            "Hao Tan",
-            "Leonidas Guibas",
-            "Gordon Wetzstein",
-            "Sai Bi"
-          ],
-          "identity": "candidate",
-          "evidence_url": "",
-          "paper_url": "https://openreview.net/forum?id=1vAte8dsap",
-          "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/f593c9c251d4d7cf14d4ab9861dfb7eb-Paper-Conference.pdf",
-          "rating_mean": 6.0,
-          "rating_count": 4,
-          "first_seen": "2026-11-29T05:53:24.825916+00:00"
-        },
-        {
           "key": "iclr/2026/XAXT7A8EWh",
           "id": "XAXT7A8EWh",
           "title": "Post-Training Quantization for Video Matting",
@@ -19965,39 +19827,6 @@
           "paper_url": "https://openreview.net/forum?id=XAXT7A8EWh",
           "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/65e876f6a98c6799d0b3145966dd73e2-Paper-Conference.pdf",
           "rating_mean": 5.5,
-          "rating_count": 4,
-          "first_seen": "2026-11-29T05:53:24.825916+00:00"
-        },
-        {
-          "key": "iclr/2026/XQfRnmOzY8",
-          "id": "XQfRnmOzY8",
-          "title": "TemporalBench: Evaluating Fine-Grained Temporal Dynamics Understanding for Multimodal Models",
-          "venue": "iclr",
-          "venueLabel": "ICLR",
-          "year": 2026,
-          "status": "Withdraw",
-          "authors": [
-            "Mu Cai",
-            "Reuben Tan",
-            "Jianrui Zhang",
-            "Bocheng Zou",
-            "Kai Zhang",
-            "Feng Yao",
-            "Fangrui Zhu",
-            "Jing Gu",
-            "Yiwu Zhong",
-            "Yuzhang Shang",
-            "Yao Dou",
-            "Jaden Park",
-            "Jianfeng Gao",
-            "Yong Jae Lee",
-            "Jianwei Yang"
-          ],
-          "identity": "candidate",
-          "evidence_url": "",
-          "paper_url": "https://openreview.net/forum?id=XQfRnmOzY8",
-          "pdf_url": "https://openreview.net/pdf?id=XQfRnmOzY8",
-          "rating_mean": 4.0,
           "rating_count": 4,
           "first_seen": "2026-11-29T05:53:24.825916+00:00"
         },
@@ -20104,33 +19933,6 @@
           "pdf_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/zhao26d/zhao26d.pdf",
           "rating_mean": 3.75,
           "rating_count": 4,
-          "first_seen": "2026-11-29T05:53:24.825916+00:00"
-        },
-        {
-          "key": "neurips/2026/FHgXFf6vU1",
-          "id": "FHgXFf6vU1",
-          "title": "Autonomous Continual Learning for Environment Adaptation of Computer-Use Agents",
-          "venue": "neurips",
-          "venueLabel": "NeurIPS",
-          "year": 2026,
-          "status": "Poster",
-          "authors": [
-            "Tianci Xue",
-            "Zeyi Liao",
-            "Tianneng Shi",
-            "Zilu Wang",
-            "Kai Zhang",
-            "Dawn Song",
-            "Yu Su",
-            "Huan Sun"
-          ],
-          "identity": "candidate",
-          "evidence_url": "",
-          "paper_url": "https://neurips.cc/virtual/2026/poster/154225",
-          "arxiv_url": "https://arxiv.org/abs/2602.10356v2",
-          "pdf_url": "https://openreview.net/pdf?id=FHgXFf6vU1",
-          "rating_mean": 4.333333333333333,
-          "rating_count": 3,
           "first_seen": "2026-11-29T05:53:24.825916+00:00"
         },
         {
@@ -20265,43 +20067,6 @@
           "pdf_url": "https://openreview.net/pdf?id=UlijzWpwGW",
           "rating_mean": null,
           "rating_count": 0,
-          "first_seen": "2026-11-29T05:53:24.825916+00:00"
-        },
-        {
-          "key": "neurips/2026/eKFW4EIOJx",
-          "id": "eKFW4EIOJx",
-          "title": "Quest: Training Frontier Deep Research Agents with Fully Synthetic Tasks",
-          "venue": "neurips",
-          "venueLabel": "NeurIPS",
-          "year": 2026,
-          "status": "Poster",
-          "authors": [
-            "Jian Xie",
-            "Tianhe Lin",
-            "Zilu Wang",
-            "Yuting Ning",
-            "Yuekun Yao",
-            "Tianci Xue",
-            "Zhehao Zhang",
-            "Zhongyang Li",
-            "Kai Zhang",
-            "Yufan Wu",
-            "Shijie Chen",
-            "Boyu Gou",
-            "Mingzhe Han",
-            "Yifei Wang",
-            "Vint Lee",
-            "Xinpeng Wei",
-            "XJ Wang",
-            "Yu Su",
-            "Huan Sun"
-          ],
-          "identity": "candidate",
-          "evidence_url": "",
-          "paper_url": "https://neurips.cc/virtual/2026/poster/150926",
-          "pdf_url": "https://openreview.net/pdf?id=eKFW4EIOJx",
-          "rating_mean": 4.333333333333333,
-          "rating_count": 3,
           "first_seen": "2026-11-29T05:53:24.825916+00:00"
         },
         {
@@ -20754,33 +20519,6 @@
           "first_seen": "2026-11-29T05:53:24.825916+00:00"
         },
         {
-          "key": "iclr/2025/R1rNN22IoP",
-          "id": "R1rNN22IoP",
-          "title": "MeshLRM: Large Reconstruction Model for High-Quality Meshes",
-          "venue": "iclr",
-          "venueLabel": "ICLR",
-          "year": 2025,
-          "status": "Reject",
-          "authors": [
-            "Xinyue Wei",
-            "Kai Zhang",
-            "Sai Bi",
-            "Hao Tan",
-            "Fujun Luan",
-            "Valentin Deschaintre",
-            "Kalyan Sunkavalli",
-            "Hao Su",
-            "Zexiang Xu"
-          ],
-          "identity": "candidate",
-          "evidence_url": "",
-          "paper_url": "https://openreview.net/forum?id=R1rNN22IoP",
-          "pdf_url": "https://openreview.net/pdf?id=R1rNN22IoP",
-          "rating_mean": 6.25,
-          "rating_count": 4,
-          "first_seen": "2026-11-29T05:53:24.825916+00:00"
-        },
-        {
           "key": "iclr/2025/2jTdHYuguF",
           "id": "2jTdHYuguF",
           "title": "MMMU-Pro: A More Robust Multi-discipline Multimodal Understanding Benchmark",
@@ -20894,39 +20632,6 @@
           "first_seen": "2026-11-29T05:53:24.825916+00:00"
         },
         {
-          "key": "iclr/2025/Wto5U7q6I2",
-          "id": "Wto5U7q6I2",
-          "title": "TemporalBench: Towards Fine-grained Temporal Understanding for Multimodal Video Models",
-          "venue": "iclr",
-          "venueLabel": "ICLR",
-          "year": 2025,
-          "status": "Withdraw",
-          "authors": [
-            "Mu Cai",
-            "Reuben Tan",
-            "Jianrui Zhang",
-            "Bocheng Zou",
-            "Kai Zhang",
-            "Feng Yao",
-            "Fangrui Zhu",
-            "Jing Gu",
-            "Yiwu Zhong",
-            "Yuzhang Shang",
-            "Yao Dou",
-            "Jaden Park",
-            "Jianfeng Gao",
-            "Yong Jae Lee",
-            "Jianwei Yang"
-          ],
-          "identity": "candidate",
-          "evidence_url": "",
-          "paper_url": "https://openreview.net/forum?id=Wto5U7q6I2",
-          "pdf_url": "https://openreview.net/pdf?id=Wto5U7q6I2",
-          "rating_mean": 4.2,
-          "rating_count": 5,
-          "first_seen": "2026-11-29T05:53:24.825916+00:00"
-        },
-        {
           "key": "neurips/2025/nlQRra0OLH",
           "id": "nlQRra0OLH",
           "title": "A Unified Solution to Video Fusion: From Multi-Frame Learning to Benchmarking",
@@ -20949,33 +20654,6 @@
           "paper_url": "https://openreview.net/forum?id=nlQRra0OLH",
           "pdf_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/baaa7b5b5bbaadca5023e1ab909b8af5-Paper-Conference.pdf",
           "rating_mean": 5.25,
-          "rating_count": 4,
-          "first_seen": "2026-11-29T05:53:24.825916+00:00"
-        },
-        {
-          "key": "neurips/2025/qae8I9PSoo",
-          "id": "qae8I9PSoo",
-          "title": "Test-Time Training Done Right",
-          "venue": "neurips",
-          "venueLabel": "NeurIPS",
-          "year": 2025,
-          "status": "Reject",
-          "authors": [
-            "Tianyuan Zhang",
-            "Sai Bi",
-            "Yicong Hong",
-            "Kai Zhang",
-            "Fujun Luan",
-            "Songlin Yang",
-            "Kalyan Sunkavalli",
-            "William T. Freeman",
-            "Hao Tan"
-          ],
-          "identity": "candidate",
-          "evidence_url": "",
-          "paper_url": "https://openreview.net/forum?id=qae8I9PSoo",
-          "pdf_url": "https://openreview.net/pdf?id=qae8I9PSoo",
-          "rating_mean": 3.75,
           "rating_count": 4,
           "first_seen": "2026-11-29T05:53:24.825916+00:00"
         },
@@ -21535,9 +21213,9 @@
       "publications_url": "https://yulunzhang.com/publications/",
       "identity_verified_at": "2026-11-29",
       "publication_sources": {},
-      "evidence_retrieved_at": "2026-12-03T14:17:01.488042+00:00",
-      "verifiedCount": 113,
-      "candidateCount": 4,
+      "evidence_retrieved_at": "2026-12-03T15:18:09.728604+00:00",
+      "verifiedCount": 114,
+      "candidateCount": 3,
       "papers": [
         {
           "key": "aaai/2026/271dd40764977dcb141a85d9",
@@ -22029,8 +21707,8 @@
             "Linghe Kong",
             "Yulun Zhang"
           ],
-          "identity": "candidate",
-          "evidence_url": "",
+          "identity": "verified",
+          "evidence_url": "https://arxiv.org/html/2410.02505v1",
           "paper_url": "https://openreview.net/forum?id=raBRIPsdVb",
           "pdf_url": "https://openreview.net/pdf?id=raBRIPsdVb",
           "rating_mean": 2.5,
@@ -26369,9 +26047,9 @@
       "publications_url": "https://jhc.sjtu.edu.cn/~xiaohongliu/publications/",
       "identity_verified_at": "2026-11-29",
       "publication_sources": {},
-      "evidence_retrieved_at": "2026-12-03T14:32:10.048396+00:00",
-      "verifiedCount": 79,
-      "candidateCount": 15,
+      "evidence_retrieved_at": "2026-12-03T15:18:09.728604+00:00",
+      "verifiedCount": 83,
+      "candidateCount": 10,
       "papers": [
         {
           "key": "aaai/2026/271dd40764977dcb141a85d9",
@@ -26963,8 +26641,8 @@
             "Yulun Zhang",
             "Xiaokang Yang"
           ],
-          "identity": "candidate",
-          "evidence_url": "",
+          "identity": "verified",
+          "evidence_url": "https://arxiv.org/html/2509.22244v1",
           "paper_url": "https://openreview.net/forum?id=5HjayIPPjA",
           "pdf_url": "https://openreview.net/pdf?id=5HjayIPPjA",
           "rating_mean": null,
@@ -27046,8 +26724,8 @@
             "Linghe Kong",
             "Yulun Zhang"
           ],
-          "identity": "candidate",
-          "evidence_url": "",
+          "identity": "verified",
+          "evidence_url": "https://arxiv.org/html/2410.02505v1",
           "paper_url": "https://openreview.net/forum?id=raBRIPsdVb",
           "pdf_url": "https://openreview.net/pdf?id=raBRIPsdVb",
           "rating_mean": 2.5,
@@ -27443,8 +27121,8 @@
             "Yuewen Cao",
             "Xiaohong Liu"
           ],
-          "identity": "candidate",
-          "evidence_url": "",
+          "identity": "verified",
+          "evidence_url": "https://arxiv.org/html/2605.16842v1",
           "paper_url": "https://openreview.net/forum?id=24mJNRxaLs",
           "arxiv_url": "https://arxiv.org/abs/2605.16842v1",
           "pdf_url": "https://openreview.net/pdf?id=24mJNRxaLs",
@@ -28525,8 +28203,8 @@
             "Linghe Kong",
             "Yulun Zhang"
           ],
-          "identity": "candidate",
-          "evidence_url": "",
+          "identity": "verified",
+          "evidence_url": "https://arxiv.org/html/2410.02505v1",
           "paper_url": "https://openreview.net/forum?id=U3EzVIsyiP",
           "pdf_url": "https://openreview.net/pdf?id=U3EzVIsyiP",
           "rating_mean": 4.75,
@@ -28722,31 +28400,6 @@
           "pdf_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/76227feb18ea0ee40bd15cf02c33e18e-Paper-Conference.pdf",
           "rating_mean": 4.0,
           "rating_count": 4,
-          "first_seen": "2026-11-29T06:25:55.647941+00:00"
-        },
-        {
-          "key": "neurips/2025/8CKhxBaWO5",
-          "id": "8CKhxBaWO5",
-          "title": "MedSG-Bench: A Benchmark for Medical Image Sequences Grounding",
-          "venue": "neurips",
-          "venueLabel": "NeurIPS",
-          "year": 2025,
-          "status": "Spotlight",
-          "authors": [
-            "Jingkun Yue",
-            "Siqi Zhang",
-            "Zinan Jia",
-            "Huihuan Xu",
-            "Zongbo Han",
-            "Xiaohong Liu",
-            "Guangyu Wang"
-          ],
-          "identity": "candidate",
-          "evidence_url": "",
-          "paper_url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/6c22b0280d0d7d9e0c3126b1e92df1a0-Abstract-Datasets_and_Benchmarks_Track.html",
-          "pdf_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/6c22b0280d0d7d9e0c3126b1e92df1a0-Paper-Datasets_and_Benchmarks_Track.pdf",
-          "rating_mean": 4.666666666666667,
-          "rating_count": 3,
           "first_seen": "2026-11-29T06:25:55.647941+00:00"
         },
         {
@@ -34917,9 +34570,9 @@
       "publications_url": "https://orcid.org/0000-0002-1478-0402",
       "identity_verified_at": "2026-11-29",
       "publication_sources": {},
-      "evidence_retrieved_at": "2026-12-03T09:43:32.116122+00:00",
-      "verifiedCount": 123,
-      "candidateCount": 3,
+      "evidence_retrieved_at": "2026-12-03T15:18:09.728604+00:00",
+      "verifiedCount": 124,
+      "candidateCount": 2,
       "papers": [
         {
           "key": "pr/2027/78e7867c7099a9fde5f6c067",
@@ -35322,8 +34975,8 @@
             "Radu Timofte",
             "Rizwan Ali Naqvi"
           ],
-          "identity": "candidate",
-          "evidence_url": "",
+          "identity": "verified",
+          "evidence_url": "https://arxiv.org/html/2509.17792v1",
           "paper_url": "https://openreview.net/forum?id=4fhbxglvYs",
           "pdf_url": "https://openreview.net/pdf?id=4fhbxglvYs",
           "rating_mean": 4.0,

@@ -1,5 +1,5 @@
 {
-  "retrieved_at": "2026-12-03T09:43:32.116122+00:00",
+  "retrieved_at": "2026-12-03T15:18:09.728604+00:00",
   "sources": [
     {
       "url": "https://www.informatik.uni-wuerzburg.de/computervision/",
@@ -1022,6 +1022,21 @@
         "https://www.informatik.uni-wuerzburg.de/computervision/"
       ],
       "identity_evidence": "PMLR 论文集与合作者目录均列出正式题名及两位作者，合作者目录回链同一论坛。固定版作者稿注明两人的维尔茨堡大学计算机视觉实验室单位。"
+    },
+    {
+      "title": "Degradation-Aware All-in-One Image Restoration via Latent Prior Encoding",
+      "url": "https://arxiv.org/html/2509.17792v1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=4fhbxglvYs",
+        "https://arxiv.org/html/2509.17792v1",
+        "https://github.com/sharif-apu/DAIR",
+        "https://wrz1015.rz.uni-wuerzburg.de/oeh/10030400",
+        "https://www.informatik.uni-wuerzburg.de/computervision/"
+      ],
+      "identity_evidence": "公开投稿与同题作者稿均列 Radu Timofte 及同一团队。固定作者稿将 Radu Timofte 列为通讯作者，Fayaz Ali 在作者稿中使用完整姓氏 Dharejo，二人均可在维尔茨堡大学同一实验室目录查到。",
+      "key": "iclr/2026/4fhbxglvYs",
+      "venue": "ICLR 2026"
     }
   ]
 }

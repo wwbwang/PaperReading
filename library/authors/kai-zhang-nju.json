@@ -1,5 +1,5 @@
 {
-  "retrieved_at": "2026-12-03T14:17:49.863535+00:00",
+  "retrieved_at": "2026-12-03T15:18:09.728604+00:00",
   "sources": [
     {
       "url": "https://njusz.nju.edu.cn/4e/74/c53016a675444/page.htm",
@@ -1583,6 +1583,144 @@
       "identity_evidence": "AAAI 正式论文将 Kai Zhang 归入 Adobe Research 作者组，与该机构同名研究者的公开履历相符。",
       "key": "aaai/2025/9161cd48dac99248c686a867",
       "publisher_source_sha256": "270b6da8d3556d8ebd959fee7a25b78c248c04d51b4325ec851d92d67d679e92"
+    },
+    {
+      "title": "KnapFormer: An Online Load Balancer for Efficient Diffusion Transformers Training",
+      "url": "https://arxiv.org/html/2508.06001v1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=1VgUoPfl3z",
+        "https://arxiv.org/html/2508.06001v1",
+        "https://github.com/Kai-46/KnapFormer",
+        "https://kai-46.github.io/website/",
+        "https://njusz.nju.edu.cn/4e/74/c53016a675444/page.htm"
+      ],
+      "identity_evidence": "同题作者稿的五位作者与公开投稿一致，第一作者使用 Adobe Research 署名，其主页链接发布该工作代码的 Kai-46 账号。",
+      "key": "iclr/2026/1VgUoPfl3z"
+    },
+    {
+      "title": "pi-Flow: Policy-Based Few-Step Generation via Imitation Distillation",
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/f593c9c251d4d7cf14d4ab9861dfb7eb-Paper-Conference.pdf#page=1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=1vAte8dsap",
+        "https://proceedings.iclr.cc/paper_files/paper/2026/file/f593c9c251d4d7cf14d4ab9861dfb7eb-Paper-Conference.pdf#page=1",
+        "https://github.com/Lakonik/LakonLab",
+        "https://kai-46.github.io/website/",
+        "https://njusz.nju.edu.cn/4e/74/c53016a675444/page.htm"
+      ],
+      "identity_evidence": "正式论文与作者仓库中的六人署名一致，作者仓库将 Kai Zhang 标为 Adobe Research。",
+      "key": "iclr/2026/1vAte8dsap"
+    },
+    {
+      "title": "MeshLRM: Large Reconstruction Model for High-Quality Meshes",
+      "url": "https://arxiv.org/pdf/2404.12385v1#page=1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=R1rNN22IoP",
+        "https://arxiv.org/pdf/2404.12385v1#page=1",
+        "https://sarahweiii.github.io/meshlrm/",
+        "https://kai-46.github.io/website/",
+        "https://njusz.nju.edu.cn/4e/74/c53016a675444/page.htm"
+      ],
+      "identity_evidence": "公开投稿的九位作者与作者项目和固定版作者稿一致。项目中的 Kai Zhang 为 Adobe Research，与 Sai Bi、Hao Tan 等共同署名。",
+      "key": "iclr/2025/R1rNN22IoP"
+    },
+    {
+      "title": "Test-Time Training Done Right",
+      "url": "https://github.com/a1600012888/LaCT",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=qae8I9PSoo",
+        "https://github.com/a1600012888/LaCT",
+        "https://kai-46.github.io/website/",
+        "https://njusz.nju.edu.cn/4e/74/c53016a675444/page.htm"
+      ],
+      "identity_evidence": "公开投稿和第一作者代码仓库列出同一组九位作者。仓库中的作者单位编号将 Kai Zhang 归于 Adobe Research。",
+      "key": "neurips/2025/qae8I9PSoo"
+    },
+    {
+      "title": "Is Extending Modality The Right Path Towards Omni-Modality?",
+      "url": "https://openreview.net/pdf/40c18265f2e738962189df5b02032cc6600d3d4f.pdf#page=1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=nsmow1yhEE",
+        "https://openreview.net/pdf/40c18265f2e738962189df5b02032cc6600d3d4f.pdf#page=1",
+        "https://drogozhang.github.io/files/cv_open.pdf",
+        "https://njusz.nju.edu.cn/4e/74/c53016a675444/page.htm"
+      ],
+      "identity_evidence": "ICLR 工作坊公开署名与该主会投稿的题名和四人名单相同，署名单位及邮件对应俄亥俄州立大学的 Kai Zhang。",
+      "key": "iclr/2026/nsmow1yhEE"
+    },
+    {
+      "title": "LLaVA-Critic-R1: Your Critic Model is Secretly a Strong Policy Model",
+      "url": "https://arxiv.org/html/2509.00676v1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=QpYBbBZHoF",
+        "https://arxiv.org/html/2509.00676v1",
+        "https://drogozhang.github.io/files/cv_open.pdf",
+        "https://njusz.nju.edu.cn/4e/74/c53016a675444/page.htm"
+      ],
+      "identity_evidence": "同题作者稿七位作者与公开投稿一致，其中 Kai Zhang 的单位为俄亥俄州立大学。",
+      "key": "iclr/2026/QpYBbBZHoF"
+    },
+    {
+      "title": "TemporalBench: Towards Fine-grained Temporal Understanding for Multimodal Video Models",
+      "url": "https://arxiv.org/html/2410.10818",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=Wto5U7q6I2",
+        "https://arxiv.org/html/2410.10818",
+        "https://temporalbench.github.io/",
+        "https://drogozhang.github.io/files/cv_open.pdf",
+        "https://njusz.nju.edu.cn/4e/74/c53016a675444/page.htm"
+      ],
+      "identity_evidence": "两次公开撤回投稿与作者项目的十五人名单一致。题名在版本之间有变化，作者稿将第五作者 Kai Zhang 署名于俄亥俄州立大学。",
+      "key": "iclr/2025/Wto5U7q6I2"
+    },
+    {
+      "title": "TemporalBench: Evaluating Fine-Grained Temporal Dynamics Understanding for Multimodal Models",
+      "url": "https://arxiv.org/html/2410.10818",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=XQfRnmOzY8",
+        "https://arxiv.org/html/2410.10818",
+        "https://temporalbench.github.io/",
+        "https://drogozhang.github.io/files/cv_open.pdf",
+        "https://njusz.nju.edu.cn/4e/74/c53016a675444/page.htm"
+      ],
+      "identity_evidence": "两次公开撤回投稿与作者项目的十五人名单一致。题名在版本之间有变化，作者稿将第五作者 Kai Zhang 署名于俄亥俄州立大学。",
+      "key": "iclr/2026/XQfRnmOzY8"
+    },
+    {
+      "title": "Autonomous Continual Learning for Environment Adaptation of Computer-Use Agents",
+      "url": "https://github.com/OSU-NLP-Group/ACuRL",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://neurips.cc/virtual/2026/poster/154225",
+        "https://github.com/OSU-NLP-Group/ACuRL",
+        "https://xuetianci.github.io/publications/",
+        "https://arxiv.org/html/2602.10356v2",
+        "https://drogozhang.github.io/files/cv_open.pdf",
+        "https://njusz.nju.edu.cn/4e/74/c53016a675444/page.htm"
+      ],
+      "identity_evidence": "第一作者目录和俄亥俄州立大学团队项目列出同题八人署名。Kai Zhang 在项目与作者稿中对应俄亥俄州立大学。",
+      "key": "neurips/2026/FHgXFf6vU1"
+    },
+    {
+      "title": "Quest: Training Frontier Deep Research Agents with Fully Synthetic Tasks",
+      "url": "https://arxiv.org/html/2605.24218",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://neurips.cc/virtual/2026/poster/150926",
+        "https://arxiv.org/html/2605.24218",
+        "https://bpb-us-w2.wpmucdn.com/u.osu.edu/dist/f/66654/files/2026/11/CV_HuanSun_20261112.pdf#page=2",
+        "https://drogozhang.github.io/files/cv_open.pdf",
+        "https://njusz.nju.edu.cn/4e/74/c53016a675444/page.htm"
+      ],
+      "identity_evidence": "NeurIPS 日程的题名和十九位作者与共同作者的机构简历一致，作者稿将 Kai Zhang 列入俄亥俄州立大学团队。",
+      "key": "neurips/2026/eKFW4EIOJx"
     }
   ]
 }

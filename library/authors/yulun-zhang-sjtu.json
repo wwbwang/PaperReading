@@ -1,5 +1,5 @@
 {
-  "retrieved_at": "2026-12-03T14:17:01.488042+00:00",
+  "retrieved_at": "2026-12-03T15:18:09.728604+00:00",
   "sources": [
     {
       "url": "https://cs.sjtu.edu.cn/en/jiaoshiml/zhangyulun.html",
@@ -1048,6 +1048,21 @@
       "identity_evidence": "CVF 正式赛报列张宇伦为真实人脸复原赛道组织者及通讯作者，官方工作坊日程列为上海交通大学。",
       "venue": "NTIRE 2025",
       "publisher_source_sha256": "51a957180cef54edd2643fcdb211ba9bacf181e553c58001bd6bfd43deebca51"
+    },
+    {
+      "title": "LLM-IQA: Standard-guided MLLM for Mix-grained Image Quality Assessment",
+      "url": "https://arxiv.org/html/2410.02505v1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=raBRIPsdVb",
+        "https://arxiv.org/html/2410.02505v1",
+        "https://kai-liu.cn/publications/",
+        "https://openreview.net/pdf/6302d1cf0ae8d6b1c17df480476bd9cb70b0da00.pdf#page=1",
+        "https://cs.sjtu.edu.cn/en/jiaoshiml/zhangyulun.html"
+      ],
+      "identity_evidence": "LLM-IQA 公开投稿与 Dog-IQA 作者稿的八人姓名及顺序一致，两版摘要都描述相同的标准引导评分和局部及全图聚合步骤。作者跟踪保留投稿题名与原决定。",
+      "key": "iclr/2026/raBRIPsdVb",
+      "venue": "ICLR 2026"
     }
   ],
   "excluded_records": [

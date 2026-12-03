@@ -820,6 +820,8 @@ NeurIPS 2025 正式论文首页确认张宇伦、刘笑宏和左旺孟的 8 条�
 
 按会议公开署名、正式出版单位及作者团队资料再核实 4 条历史关联，涉及王鑫涛、朱磊和 Tian Ye。另排除 14 条可区分的同名候选，合计 1,089 条已核实、166 条待核实。改题发表的工作保留 ICLR 公开投稿的题名、署名和原决定。 [S2-UniSeg 正式署名](https://ojs.aaai.org/index.php/AAAI/article/download/38105/42067#page=1) · [SAMTok 正式署名](https://openaccess.thecvf.com/content/CVPR2026/papers/Zhou_SAMTok_Representing_Any_Mask_with_Two_Words_CVPR_2026_paper.pdf#page=1) · [ProAct 正式署名](https://raw.githubusercontent.com/mlresearch/v306/main/assets/zhu26bj/zhu26bj.pdf#page=1) · [FlowFace 正式出版页](https://link.springer.com/chapter/10.1007/978-3-032-37132-4_31)
 
+按公开署名、作者单位及团队资料又核实 6 条关联，并从南大张凯、港理工张磊和上海交大刘笑宏的跟踪页排除 13 条同名记录。合计 1,095 条已核实、147 条待核实。Dog-IQA 与 LLM-IQA 的两条公开投稿沿用各自题名和决定。 [MeshLRM 作者项目](https://sarahweiii.github.io/meshlrm/) · [Solving Football 正式署名](https://proceedings.iclr.cc/paper_files/paper/2026/file/0df745d55f0c45ffc3d408a27cb1785f-Paper-Conference.pdf#page=1) · [Dog-IQA 作者稿](https://arxiv.org/html/2410.02505v1)
+
 ```bash
 # 论文库重建会同步更新作者索引；仅刷新首页及本地作者关联：
 python scripts/build_library.py --portal-only

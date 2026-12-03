@@ -1,5 +1,5 @@
 {
-  "retrieved_at": "2026-12-03T14:34:37.056140+00:00",
+  "retrieved_at": "2026-12-03T15:18:09.728604+00:00",
   "sources": [
     {
       "url": "https://research.polyu.edu.hk/en/persons/lei-zhang-2/",
@@ -2501,6 +2501,33 @@
       ],
       "identity_evidence": "Elsevier 正式署名列出 Lei Zhang、Wei Wei、Chen Ding 和 Yanning Zhang，与西北工业大学张磊及其团队在同刊发表的语义分割论文署名对应。",
       "key": "pr/2026/d3788c2678f97171b0fbde4c"
+    },
+    {
+      "title": "Solving Football by Exploiting Equilibrium Structure of 2p0s Differential Games with One-Sided Information",
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/0df745d55f0c45ffc3d408a27cb1785f-Paper-Conference.pdf#page=1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=vRwuBOxbsJ",
+        "https://proceedings.iclr.cc/paper_files/paper/2026/file/0df745d55f0c45ffc3d408a27cb1785f-Paper-Conference.pdf#page=1",
+        "https://designinformaticslab.github.io/",
+        "https://research.polyu.edu.hk/en/persons/lei-zhang-2/"
+      ],
+      "identity_evidence": "ICLR 2026 正式论文将 Lei Zhang 署名于普渡大学。合作者的亚利桑那州立大学实验室目录列有该论文和这位赴普渡做博士后的同名成员。",
+      "key": "iclr/2026/vRwuBOxbsJ"
+    },
+    {
+      "title": "A Scalable Solver for 2p0s Differential Games with One-Sided Payoff Information and Continuous Actions, States, and Time",
+      "url": "https://arxiv.org/html/2502.00560v1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=iDnwpbn20h",
+        "https://arxiv.org/html/2502.00560v1",
+        "https://proceedings.mlr.press/v242/zhang24f/zhang24f.pdf#page=1",
+        "https://designinformaticslab.github.io/",
+        "https://research.polyu.edu.hk/en/persons/lei-zhang-2/"
+      ],
+      "identity_evidence": "对应早期作者稿的四位作者与公开投稿逐一相同，Lei Zhang 署名于亚利桑那州立大学，与同一小组在 PMLR 的公开署名一致。",
+      "key": "icml/2025/iDnwpbn20h"
     }
   ]
 }

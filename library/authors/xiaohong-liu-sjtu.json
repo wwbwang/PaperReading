@@ -1,5 +1,5 @@
 {
-  "retrieved_at": "2026-12-03T14:32:10.048396+00:00",
+  "retrieved_at": "2026-12-03T15:18:09.728604+00:00",
   "sources": [
     {
       "url": "https://www.cs.sjtu.edu.cn/en/jiaoshiml/liuxiaohong.html",
@@ -627,6 +627,63 @@
       ],
       "identity_evidence": "IEEE 出版登记列出 Xiaohong Liu，第一作者公开确认 Q-Eval+ 发表。此前正式会议论文 Q-Eval-100K 的署名有同一作者团队中的七位共同作者，刘笑宏的机构主页和团队论文对应上海交通大学。",
       "venue": "TPAMI 2026"
+    },
+    {
+      "title": "FlashEdit: Decoupling Speed, Structure, and Semantics for Precise Image Editing",
+      "url": "https://arxiv.org/html/2509.22244v1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=5HjayIPPjA",
+        "https://arxiv.org/html/2509.22244v1",
+        "https://github.com/JunyiWuCode/FlashEdit",
+        "https://www.cs.sjtu.edu.cn/en/jiaoshiml/liuxiaohong.html"
+      ],
+      "identity_evidence": "公开撤回投稿、作者稿和第一作者项目的七人署名一致。作者稿列上海交大团队，与刘笑宏和张宇伦的机构档案相符。",
+      "key": "iclr/2026/5HjayIPPjA",
+      "venue": "ICLR 2026"
+    },
+    {
+      "title": "Dog-IQA: Standard-guided Zero-shot MLLM for Mix-grained Image Quality Assessment",
+      "url": "https://arxiv.org/html/2410.02505v1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=U3EzVIsyiP",
+        "https://arxiv.org/html/2410.02505v1",
+        "https://kai-liu.cn/publications/",
+        "https://www.cs.sjtu.edu.cn/en/jiaoshiml/liuxiaohong.html"
+      ],
+      "identity_evidence": "公开撤回投稿与第一作者目录及固定作者稿的题名、八人署名一致，作者稿及机构资料对应上海交大团队。",
+      "key": "iclr/2025/U3EzVIsyiP",
+      "venue": "ICLR 2025"
+    },
+    {
+      "title": "LLM-IQA: Standard-guided MLLM for Mix-grained Image Quality Assessment",
+      "url": "https://arxiv.org/html/2410.02505v1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=raBRIPsdVb",
+        "https://arxiv.org/html/2410.02505v1",
+        "https://kai-liu.cn/publications/",
+        "https://openreview.net/pdf/6302d1cf0ae8d6b1c17df480476bd9cb70b0da00.pdf#page=1",
+        "https://www.cs.sjtu.edu.cn/en/jiaoshiml/liuxiaohong.html"
+      ],
+      "identity_evidence": "LLM-IQA 公开投稿与 Dog-IQA 作者稿的八人姓名及顺序一致，两版摘要都描述相同的标准引导评分和局部及全图聚合步骤。作者跟踪保留投稿题名与原决定。",
+      "key": "iclr/2026/raBRIPsdVb",
+      "venue": "ICLR 2026"
+    },
+    {
+      "title": "Sketch Then Paint: Hierarchical Reinforcement Learning for Diffusion Multi-Modal Large Language Models",
+      "url": "https://arxiv.org/html/2605.16842v1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=24mJNRxaLs",
+        "https://arxiv.org/html/2605.16842v1",
+        "https://neurips.cc/virtual/2026/poster/155890",
+        "https://www.cs.sjtu.edu.cn/en/jiaoshiml/liuxiaohong.html"
+      ],
+      "identity_evidence": "官方录取记录和作者稿题名相同，作者稿另列 Qi Qin。其余作者顺序一致，作者稿通讯署名将 Xiaohong Liu 列于上海交通大学和上海创新院。",
+      "key": "neurips/2026/24mJNRxaLs",
+      "venue": "NeurIPS 2026"
     }
   ],
   "excluded_records": [
@@ -653,6 +710,19 @@
       ],
       "identity_evidence": "AAAI 正式论文的编号署名及通讯信息将该同名作者对应至伦敦大学学院癌症研究所。与上海交通大学的刘笑宏机构档案交叉核对。",
       "key": "aaai/2025/0d5d5e225473e5c70e32f9c8"
+    },
+    {
+      "title": "MedSG-Bench: A Benchmark for Medical Image Sequences Grounding",
+      "url": "https://arxiv.org/pdf/2505.11852v1#page=1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://proceedings.neurips.cc/paper_files/paper/2025/hash/6c22b0280d0d7d9e0c3126b1e92df1a0-Abstract-Datasets_and_Benchmarks_Track.html",
+        "https://arxiv.org/pdf/2505.11852v1#page=1",
+        "https://arxiv.org/html/2611.11140v1",
+        "https://www.cs.sjtu.edu.cn/en/jiaoshiml/liuxiaohong.html"
+      ],
+      "identity_evidence": "同题作者稿的完整署名与正式论文集一致，首页单位编号将 Xiaohong Liu 列于深圳大学医学部华南医院。该同名作者在这支团队的另一篇署名稿中也列于该院医学人工智能研究所。",
+      "key": "neurips/2025/8CKhxBaWO5"
     }
   ]
 }
