@@ -30,22 +30,23 @@ def paper_keys(title, authors):
     return title_key(title), byline
 
 
-def proceedings_entries(content, year):
+def proceedings_entries(content, year, publisher=PUBLISHER, tracks=("Conference",)):
     page = BeautifulSoup(content, "html.parser")
-    pattern = re.compile(rf"/paper_files/paper/{year}/hash/([a-f0-9]{{32}})-Abstract-Conference\.html")
+    track_pattern = "|".join(re.escape(track) for track in tracks)
+    pattern = re.compile(rf"/paper_files/paper/{year}/hash/([a-f0-9]{{32}})-Abstract-({track_pattern})\.html")
     entries = {}
     for card in page.select(".paper-content"):
         anchor = card.select_one('a[title="paper title"]')
         byline = card.select_one(".paper-authors")
         match = pattern.fullmatch(anchor.get("href", "")) if anchor and byline else None
         if not match or match[1] in entries:
-            raise ValueError(f"Unexpected or repeated ICLR {year} proceedings listing")
+            raise ValueError(f"Unexpected or repeated {publisher} {year} proceedings listing")
         key = paper_keys(anchor.get_text(" ", strip=True), byline.get_text(" ", strip=True).split(", "))
-        pdf = f"{PUBLISHER}/paper_files/paper/{year}/file/{match[1]}-Paper-Conference.pdf"
-        entries[match[1]] = (key, PUBLISHER + match[0], pdf)
+        pdf = f"{publisher}/paper_files/paper/{year}/file/{match[1]}-Paper-{match[2]}.pdf"
+        entries[match[1]] = (key, publisher + match[0], pdf)
     count = re.search(r"\b(\d+) papers\b", page.get_text(" ", strip=True))
     if not entries or not count or len(entries) != int(count[1]):
-        raise ValueError(f"Incomplete ICLR {year} proceedings index")
+        raise ValueError(f"Incomplete {publisher} {year} proceedings index")
     return entries
 
 
@@ -128,9 +129,9 @@ def verify_abstract(paper, page, pdf, source):
             "pdf_evidence_sha256": sha256(source).hexdigest(), "abstract_similarity": round(similarity, 4)}
 
 
-def match_unlinked_abstracts(papers, records, entries, cache, index_digest):
+def match_unlinked_abstracts(papers, records, entries, cache, index_digest, publisher=PUBLISHER):
     existing = {row["pdf_url"] for row in records.values() if row.get("pdf_url")}
-    existing.update(paper["pdf_url"] for paper in papers if paper.get("pdf_url", "").startswith(PUBLISHER))
+    existing.update(paper["pdf_url"] for paper in papers if paper.get("pdf_url", "").startswith(publisher + "/"))
     by_title = defaultdict(list)
     for (title, _), page, pdf in entries.values():
         by_title[title].append((page, pdf))
@@ -164,6 +165,18 @@ def match_unlinked_abstracts(papers, records, entries, cache, index_digest):
                                         "index_sha256": index_digest}
 
 
+def save_proceedings_links(path, records):
+    with NamedTemporaryFile("w", encoding="utf-8", dir=path.parent, delete=False) as stream:
+        staged = Path(stream.name)
+        try:
+            for row in sorted(records.values(), key=lambda row: row["id"]):
+                stream.write(json.dumps(row, ensure_ascii=False) + "\n")
+            stream.close()
+            staged.replace(path)
+        finally:
+            staged.unlink(missing_ok=True)
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--years", type=int, choices=(2025, 2026), nargs="+", default=(2025, 2026))
@@ -187,15 +200,7 @@ def main():
         before = sum(bool(row.get("pdf_url")) for row in previous.values())
         after = sum(bool(row.get("pdf_url")) for row in results.values())
         if after != before:
-            with NamedTemporaryFile("w", encoding="utf-8", dir=folder, delete=False) as stream:
-                staged = Path(stream.name)
-                try:
-                    for row in sorted(results.values(), key=lambda row: row["id"]):
-                        stream.write(json.dumps(row, ensure_ascii=False) + "\n")
-                    stream.close()
-                    staged.replace(path)
-                finally:
-                    staged.unlink(missing_ok=True)
+            save_proceedings_links(path, results)
         print(f"ICLR {year}: {after - before} added, {after} linked, {len(entries)} proceedings entries")
 
 

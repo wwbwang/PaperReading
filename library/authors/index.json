@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T12:45:29.835583+00:00",
+  "updated_at": "2026-12-03T13:04:06.724147+00:00",
   "years": [
     2025,
     2026,
@@ -1771,7 +1771,7 @@
           "identity": "verified",
           "evidence_url": "https://lvminzhang.com/",
           "paper_url": "https://openreview.net/forum?id=J8JCF64aEn",
-          "pdf_url": "https://openreview.net/pdf?id=J8JCF64aEn",
+          "pdf_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/2bde8fef08f7ebe42b584266cbcfc909-Paper-Conference.pdf",
           "rating_mean": 5.0,
           "rating_count": 4,
           "first_seen": "2026-11-18T02:36:20.803235+00:00"
@@ -4907,7 +4907,7 @@
           "identity": "verified",
           "evidence_url": "https://zhiyuanyou.github.io/",
           "paper_url": "https://openreview.net/forum?id=WlrmpjocNe",
-          "pdf_url": "https://openreview.net/pdf?id=WlrmpjocNe",
+          "pdf_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/beb667eee2fecb594dc3154950ef7aa4-Paper-Conference.pdf",
           "rating_mean": 4.5,
           "rating_count": 4,
           "first_seen": "2026-11-18T02:36:20.803235+00:00"
@@ -4932,7 +4932,7 @@
           "identity": "verified",
           "evidence_url": "https://zhiyuanyou.github.io/",
           "paper_url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/1bdcb065d40203a00bd39831153338bb-Abstract-Datasets_and_Benchmarks_Track.html",
-          "pdf_url": "https://openreview.net/pdf?id=wEH5YGPSTx",
+          "pdf_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/1bdcb065d40203a00bd39831153338bb-Paper-Datasets_and_Benchmarks_Track.pdf",
           "rating_mean": 4.5,
           "rating_count": 4,
           "first_seen": "2026-11-26T06:41:22.340131+00:00"
@@ -9185,7 +9185,7 @@
           "identity": "verified",
           "evidence_url": "https://gongyeliu.github.io/Flow-GRPO/",
           "paper_url": "https://openreview.net/forum?id=oCBKGw5HNf",
-          "pdf_url": "https://openreview.net/pdf?id=oCBKGw5HNf",
+          "pdf_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/3a10c46572628d58cb44fb705f25cbbf-Paper-Conference.pdf",
           "rating_mean": 4.6,
           "rating_count": 5,
           "first_seen": "2026-11-18T03:05:07.745498+00:00"
@@ -9220,7 +9220,7 @@
           "identity": "verified",
           "evidence_url": "https://gongyeliu.github.io/videoalign/",
           "paper_url": "https://openreview.net/forum?id=nHkg4yc7SP",
-          "pdf_url": "https://openreview.net/pdf?id=nHkg4yc7SP",
+          "pdf_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/76227feb18ea0ee40bd15cf02c33e18e-Paper-Conference.pdf",
           "rating_mean": 4.0,
           "rating_count": 4,
           "first_seen": "2026-11-18T03:05:07.745498+00:00"
@@ -9254,7 +9254,7 @@
           "identity": "verified",
           "evidence_url": "https://github.com/NJU-LINK/MVU-Eval",
           "paper_url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/4dbb159f2c68b359b3b6ed7dd039481c-Abstract-Datasets_and_Benchmarks_Track.html",
-          "pdf_url": "https://openreview.net/pdf?id=UZD5CQV6f9",
+          "pdf_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/4dbb159f2c68b359b3b6ed7dd039481c-Paper-Datasets_and_Benchmarks_Track.pdf",
           "rating_mean": 4.5,
           "rating_count": 4,
           "first_seen": "2026-11-26T06:41:22.340131+00:00"
@@ -11842,7 +11842,7 @@
           "identity": "candidate",
           "evidence_url": "",
           "paper_url": "https://openreview.net/forum?id=L0xZPXT3le",
-          "pdf_url": "https://openreview.net/pdf?id=L0xZPXT3le",
+          "pdf_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/f1320d2e2842169c6fc89dcbd80e94d0-Paper-Conference.pdf",
           "rating_mean": 4.0,
           "rating_count": 4,
           "first_seen": "2026-11-24T11:41:30.588312+00:00"
@@ -11868,7 +11868,7 @@
           "identity": "candidate",
           "evidence_url": "",
           "paper_url": "https://openreview.net/forum?id=VN5bMTfSZS",
-          "pdf_url": "https://openreview.net/pdf?id=VN5bMTfSZS",
+          "pdf_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/3b13a29a93c85055e82e3b69881ebb37-Paper-Conference.pdf",
           "rating_mean": 4.75,
           "rating_count": 4,
           "first_seen": "2026-11-24T11:41:30.588312+00:00"
@@ -11894,7 +11894,7 @@
           "identity": "candidate",
           "evidence_url": "",
           "paper_url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/92059c0ca1f2db0018e49b588d4f05e9-Abstract-Datasets_and_Benchmarks_Track.html",
-          "pdf_url": "https://openreview.net/pdf?id=a61AArHrMO",
+          "pdf_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/92059c0ca1f2db0018e49b588d4f05e9-Paper-Datasets_and_Benchmarks_Track.pdf",
           "rating_mean": 4.333333333333333,
           "rating_count": 3,
           "first_seen": "2026-11-26T06:41:22.340131+00:00"
@@ -14100,7 +14100,7 @@
           "identity": "candidate",
           "evidence_url": "",
           "paper_url": "https://openreview.net/forum?id=FAeU7516MR",
-          "pdf_url": "https://openreview.net/pdf?id=FAeU7516MR",
+          "pdf_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/b637af7745d3ad4cb0b9cdaa056ab41e-Paper-Conference.pdf",
           "rating_mean": 4.4,
           "rating_count": 5,
           "first_seen": "2026-11-24T11:41:30.588312+00:00"
@@ -14126,7 +14126,7 @@
           "identity": "candidate",
           "evidence_url": "",
           "paper_url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/45d7dc2e7d8db0dbc13a88a4d6c08c5a-Abstract-Datasets_and_Benchmarks_Track.html",
-          "pdf_url": "https://openreview.net/pdf?id=OryQSR2JUT",
+          "pdf_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/45d7dc2e7d8db0dbc13a88a4d6c08c5a-Paper-Datasets_and_Benchmarks_Track.pdf",
           "rating_mean": 4.666666666666667,
           "rating_count": 3,
           "first_seen": "2026-11-26T06:41:22.340131+00:00"
@@ -14149,7 +14149,7 @@
           "identity": "candidate",
           "evidence_url": "",
           "paper_url": "https://openreview.net/forum?id=3fDypdR4VN",
-          "pdf_url": "https://openreview.net/pdf?id=3fDypdR4VN",
+          "pdf_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/68fa5b1f1c024639685be9668fd5dc32-Paper-Conference.pdf",
           "rating_mean": 4.6,
           "rating_count": 5,
           "first_seen": "2026-11-24T11:41:30.588312+00:00"
@@ -14170,7 +14170,7 @@
           "identity": "verified",
           "evidence_url": "https://sites.google.com/site/indexlzhu/publication-list",
           "paper_url": "https://openreview.net/forum?id=Gt8iKyg12u",
-          "pdf_url": "https://openreview.net/pdf?id=Gt8iKyg12u",
+          "pdf_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/201408406e0c5cf7626c4baeae6eaadd-Paper-Conference.pdf",
           "rating_mean": 4.0,
           "rating_count": 4,
           "first_seen": "2026-11-24T11:41:30.588312+00:00"
@@ -14842,7 +14842,7 @@
           "identity": "verified",
           "evidence_url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/19eae75beed66321d62272e794a9c2ac-Abstract-Conference.html",
           "paper_url": "https://openreview.net/forum?id=RlqYCpTu1P",
-          "pdf_url": "https://openreview.net/pdf?id=RlqYCpTu1P",
+          "pdf_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/19eae75beed66321d62272e794a9c2ac-Paper-Conference.pdf",
           "rating_mean": 5.0,
           "rating_count": 4,
           "first_seen": "2026-11-28T06:37:31.282827+00:00"
@@ -16032,7 +16032,7 @@
           "identity": "candidate",
           "evidence_url": "",
           "paper_url": "https://openreview.net/forum?id=cCYUFaR6En",
-          "pdf_url": "https://openreview.net/pdf?id=cCYUFaR6En",
+          "pdf_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/f21a76d688be0553c943a6b6c1d4bb1f-Paper-Conference.pdf",
           "rating_mean": 4.2,
           "rating_count": 5,
           "first_seen": "2026-11-28T06:37:31.282827+00:00"
@@ -16061,7 +16061,7 @@
           "identity": "candidate",
           "evidence_url": "",
           "paper_url": "https://openreview.net/forum?id=ghybX0Qlls",
-          "pdf_url": "https://openreview.net/pdf?id=ghybX0Qlls",
+          "pdf_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/011864a6ed5c1e1c8f580f2578985109-Paper-Conference.pdf",
           "rating_mean": 4.75,
           "rating_count": 4,
           "first_seen": "2026-11-28T06:37:31.282827+00:00"
@@ -16084,7 +16084,7 @@
           "identity": "verified",
           "evidence_url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/d5bda93cd36f470fc9b175bbcd9cddab-Abstract-Conference.html",
           "paper_url": "https://openreview.net/forum?id=U7ab14f4YQ",
-          "pdf_url": "https://openreview.net/pdf?id=U7ab14f4YQ",
+          "pdf_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/d5bda93cd36f470fc9b175bbcd9cddab-Paper-Conference.pdf",
           "rating_mean": 4.25,
           "rating_count": 4,
           "first_seen": "2026-11-28T06:37:31.282827+00:00"
@@ -19444,7 +19444,7 @@
           "identity": "verified",
           "evidence_url": "https://www4.comp.polyu.edu.hk/~cslzhang/papers.htm",
           "paper_url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/4e60c211b3aec6cf8e4866893931efa6-Abstract-Datasets_and_Benchmarks_Track.html",
-          "pdf_url": "https://openreview.net/pdf?id=ZSUpwHviwS",
+          "pdf_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/4e60c211b3aec6cf8e4866893931efa6-Paper-Datasets_and_Benchmarks_Track.pdf",
           "rating_mean": 4.333333333333333,
           "rating_count": 3,
           "first_seen": "2026-11-29T05:53:24.825916+00:00"
@@ -19468,7 +19468,7 @@
           "identity": "verified",
           "evidence_url": "https://www4.comp.polyu.edu.hk/~cslzhang/papers.htm",
           "paper_url": "https://openreview.net/forum?id=JxBA9OJExP",
-          "pdf_url": "https://openreview.net/pdf?id=JxBA9OJExP",
+          "pdf_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/b44ae90136013a8d0e2d24f6015b6097-Paper-Conference.pdf",
           "rating_mean": 4.75,
           "rating_count": 4,
           "first_seen": "2026-11-29T05:53:24.825916+00:00"
@@ -19496,7 +19496,7 @@
           "identity": "candidate",
           "evidence_url": "",
           "paper_url": "https://openreview.net/forum?id=crPlJvwHhS",
-          "pdf_url": "https://openreview.net/pdf?id=crPlJvwHhS",
+          "pdf_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/99b419554537c66bf27e5eb7a74c7de4-Paper-Conference.pdf",
           "rating_mean": 4.75,
           "rating_count": 4,
           "first_seen": "2026-11-29T05:53:24.825916+00:00"
@@ -19522,7 +19522,7 @@
           "identity": "verified",
           "evidence_url": "https://www4.comp.polyu.edu.hk/~cslzhang/papers.htm",
           "paper_url": "https://openreview.net/forum?id=45bQUVXmwl",
-          "pdf_url": "https://openreview.net/pdf?id=45bQUVXmwl",
+          "pdf_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/fae0a4535196bf7715c1aef2ccfe283f-Paper-Conference.pdf",
           "rating_mean": 4.25,
           "rating_count": 4,
           "first_seen": "2026-11-29T05:53:24.825916+00:00"
@@ -19544,7 +19544,7 @@
           "identity": "verified",
           "evidence_url": "https://www4.comp.polyu.edu.hk/~cslzhang/papers.htm",
           "paper_url": "https://openreview.net/forum?id=BxoEDR2yQM",
-          "pdf_url": "https://openreview.net/pdf?id=BxoEDR2yQM",
+          "pdf_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/10831838f1cdd8fcba90188e88e7a121-Paper-Conference.pdf",
           "rating_mean": 4.25,
           "rating_count": 4,
           "first_seen": "2026-11-29T05:53:24.825916+00:00"
@@ -19567,7 +19567,7 @@
           "identity": "verified",
           "evidence_url": "https://www4.comp.polyu.edu.hk/~cslzhang/papers.htm",
           "paper_url": "https://openreview.net/forum?id=utA0BT3BKF",
-          "pdf_url": "https://openreview.net/pdf?id=utA0BT3BKF",
+          "pdf_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/3fb97beb678a1c46bf25f40b3a8c6f98-Paper-Conference.pdf",
           "rating_mean": 4.5,
           "rating_count": 4,
           "first_seen": "2026-11-29T05:53:24.825916+00:00"
@@ -19591,7 +19591,7 @@
           "identity": "verified",
           "evidence_url": "https://www4.comp.polyu.edu.hk/~cslzhang/papers.htm",
           "paper_url": "https://openreview.net/forum?id=aAhhMr0TX9",
-          "pdf_url": "https://openreview.net/pdf?id=aAhhMr0TX9",
+          "pdf_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/b238324b309da12c7446d92c14db9f7e-Paper-Conference.pdf",
           "rating_mean": 4.25,
           "rating_count": 4,
           "first_seen": "2026-11-29T05:53:24.825916+00:00"
@@ -19616,7 +19616,7 @@
           "identity": "candidate",
           "evidence_url": "",
           "paper_url": "https://openreview.net/forum?id=spjAvoZpVW",
-          "pdf_url": "https://openreview.net/pdf?id=spjAvoZpVW",
+          "pdf_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/af02e21b3fa2baccf341c0080b4e263a-Paper-Conference.pdf",
           "rating_mean": 4.5,
           "rating_count": 4,
           "first_seen": "2026-11-29T05:53:24.825916+00:00"
@@ -19640,7 +19640,7 @@
           "identity": "verified",
           "evidence_url": "https://www4.comp.polyu.edu.hk/~cslzhang/papers.htm",
           "paper_url": "https://openreview.net/forum?id=aqtVpWl0gI",
-          "pdf_url": "https://openreview.net/pdf?id=aqtVpWl0gI",
+          "pdf_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/fc28053a08f59fccb48b11f2e31e81c7-Paper-Conference.pdf",
           "rating_mean": 4.25,
           "rating_count": 4,
           "first_seen": "2026-11-29T05:53:24.825916+00:00"
@@ -19671,7 +19671,7 @@
           "identity": "candidate",
           "evidence_url": "",
           "paper_url": "https://openreview.net/forum?id=4iehXI36QG",
-          "pdf_url": "https://openreview.net/pdf?id=4iehXI36QG",
+          "pdf_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/e92381dba235a8309f08ce46376189a9-Paper-Conference.pdf",
           "rating_mean": 4.25,
           "rating_count": 4,
           "first_seen": "2026-11-29T05:53:24.825916+00:00"
@@ -19693,7 +19693,7 @@
           "identity": "candidate",
           "evidence_url": "",
           "paper_url": "https://openreview.net/forum?id=TlYLJFTTX7",
-          "pdf_url": "https://openreview.net/pdf?id=TlYLJFTTX7",
+          "pdf_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/f5dbd98d426772945099ccace06418ba-Paper-Conference.pdf",
           "rating_mean": 3.75,
           "rating_count": 4,
           "first_seen": "2026-11-29T05:53:24.825916+00:00"
@@ -19721,7 +19721,7 @@
           "identity": "verified",
           "evidence_url": "https://www4.comp.polyu.edu.hk/~cslzhang/papers.htm",
           "paper_url": "https://openreview.net/forum?id=p4jKtPCcUh",
-          "pdf_url": "https://openreview.net/pdf?id=p4jKtPCcUh",
+          "pdf_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/8a7495d84596b831dbdd938453bd3697-Paper-Conference.pdf",
           "rating_mean": 4.0,
           "rating_count": 3,
           "first_seen": "2026-11-29T05:53:24.825916+00:00"
@@ -19745,7 +19745,7 @@
           "identity": "verified",
           "evidence_url": "https://www4.comp.polyu.edu.hk/~cslzhang/papers.htm",
           "paper_url": "https://openreview.net/forum?id=EkoAKNikAj",
-          "pdf_url": "https://openreview.net/pdf?id=EkoAKNikAj",
+          "pdf_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/6afae862e1abc2ea396c5e842be54a52-Paper-Conference.pdf",
           "rating_mean": 4.75,
           "rating_count": 4,
           "first_seen": "2026-11-29T05:53:24.825916+00:00"
@@ -19770,7 +19770,7 @@
           "identity": "candidate",
           "evidence_url": "",
           "paper_url": "https://openreview.net/forum?id=QynKUq9X3L",
-          "pdf_url": "https://openreview.net/pdf?id=QynKUq9X3L",
+          "pdf_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/07bc722f08f096e6ea7ee99349ff0a86-Paper-Conference.pdf",
           "rating_mean": 4.0,
           "rating_count": 4,
           "first_seen": "2026-11-29T05:53:24.825916+00:00"
@@ -19793,7 +19793,7 @@
           "identity": "candidate",
           "evidence_url": "",
           "paper_url": "https://openreview.net/forum?id=VD22PY0fZm",
-          "pdf_url": "https://openreview.net/pdf?id=VD22PY0fZm",
+          "pdf_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/7fcf047b35bff71349c1c26c9e1cbd5b-Paper-Conference.pdf",
           "rating_mean": 4.0,
           "rating_count": 4,
           "first_seen": "2026-11-29T05:53:24.825916+00:00"
@@ -19820,7 +19820,7 @@
           "identity": "candidate",
           "evidence_url": "",
           "paper_url": "https://openreview.net/forum?id=6qBK9ePmtM",
-          "pdf_url": "https://openreview.net/pdf?id=6qBK9ePmtM",
+          "pdf_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/c0738aa38761763709fcb10fe0b3cca1-Paper-Conference.pdf",
           "rating_mean": 4.333333333333333,
           "rating_count": 3,
           "first_seen": "2026-11-29T05:53:24.825916+00:00"
@@ -19843,7 +19843,7 @@
           "identity": "verified",
           "evidence_url": "https://www4.comp.polyu.edu.hk/~cslzhang/papers.htm",
           "paper_url": "https://openreview.net/forum?id=uL7lCOHtiZ",
-          "pdf_url": "https://openreview.net/pdf?id=uL7lCOHtiZ",
+          "pdf_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/7f8f7bf2d357a09bdffff04b2e0f5c4e-Paper-Conference.pdf",
           "rating_mean": 4.5,
           "rating_count": 4,
           "first_seen": "2026-11-29T05:53:24.825916+00:00"
@@ -22221,7 +22221,7 @@
           "identity": "candidate",
           "evidence_url": "",
           "paper_url": "https://openreview.net/forum?id=3i53Z6g6j4",
-          "pdf_url": "https://openreview.net/pdf?id=3i53Z6g6j4",
+          "pdf_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/753d9584b57ba01a10482f1ea7734a89-Paper-Conference.pdf",
           "rating_mean": 3.75,
           "rating_count": 4,
           "first_seen": "2026-11-29T05:53:24.825916+00:00"
@@ -22247,7 +22247,7 @@
           "identity": "verified",
           "evidence_url": "https://papers.nips.cc/paper_files/paper/2025/file/baaa7b5b5bbaadca5023e1ab909b8af5-Paper-Conference.pdf#page=1",
           "paper_url": "https://openreview.net/forum?id=nlQRra0OLH",
-          "pdf_url": "https://openreview.net/pdf?id=nlQRra0OLH",
+          "pdf_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/baaa7b5b5bbaadca5023e1ab909b8af5-Paper-Conference.pdf",
           "rating_mean": 5.25,
           "rating_count": 4,
           "first_seen": "2026-11-29T05:53:24.825916+00:00"
@@ -22279,7 +22279,7 @@
           "identity": "candidate",
           "evidence_url": "",
           "paper_url": "https://openreview.net/forum?id=iQHuVNte6w",
-          "pdf_url": "https://openreview.net/pdf?id=iQHuVNte6w",
+          "pdf_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/a79054a9da91d73ed3cb1a9e87d7cd2d-Paper-Conference.pdf",
           "rating_mean": 4.75,
           "rating_count": 4,
           "first_seen": "2026-11-29T05:53:24.825916+00:00"
@@ -22305,7 +22305,7 @@
           "identity": "candidate",
           "evidence_url": "",
           "paper_url": "https://openreview.net/forum?id=6MUgQXkxIC",
-          "pdf_url": "https://openreview.net/pdf?id=6MUgQXkxIC",
+          "pdf_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/314116cd378bab6283ae19c07a4ea367-Paper-Conference.pdf",
           "rating_mean": 4.25,
           "rating_count": 4,
           "first_seen": "2026-11-29T05:53:24.825916+00:00"
@@ -22344,7 +22344,7 @@
           "identity": "candidate",
           "evidence_url": "",
           "paper_url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/63092d79154adebd7305dfd498cbff70-Abstract-Datasets_and_Benchmarks_Track.html",
-          "pdf_url": "https://openreview.net/pdf?id=dB6W56wQL9",
+          "pdf_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/63092d79154adebd7305dfd498cbff70-Paper-Datasets_and_Benchmarks_Track.pdf",
           "rating_mean": 4.5,
           "rating_count": 4,
           "first_seen": "2026-11-29T05:53:24.825916+00:00"
@@ -22376,7 +22376,7 @@
           "identity": "candidate",
           "evidence_url": "",
           "paper_url": "https://openreview.net/forum?id=8z3cOVER4z",
-          "pdf_url": "https://openreview.net/pdf?id=8z3cOVER4z",
+          "pdf_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/4e36d4049fb0fea195a8267c8dcd0824-Paper-Conference.pdf",
           "rating_mean": 4.5,
           "rating_count": 4,
           "first_seen": "2026-11-29T05:53:24.825916+00:00"
@@ -25823,7 +25823,7 @@
           "identity": "candidate",
           "evidence_url": "",
           "paper_url": "https://openreview.net/forum?id=nlQRra0OLH",
-          "pdf_url": "https://openreview.net/pdf?id=nlQRra0OLH",
+          "pdf_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/baaa7b5b5bbaadca5023e1ab909b8af5-Paper-Conference.pdf",
           "rating_mean": 5.25,
           "rating_count": 4,
           "first_seen": "2026-11-29T06:08:18.283107+00:00"
@@ -25848,7 +25848,7 @@
           "identity": "verified",
           "evidence_url": "https://yulunzhang.com/publications/#chen2025dove",
           "paper_url": "https://openreview.net/forum?id=DkJImu7t3A",
-          "pdf_url": "https://openreview.net/pdf?id=DkJImu7t3A",
+          "pdf_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/7b04ec5f2b89d7f601382c422dfe07af-Paper-Conference.pdf",
           "rating_mean": 4.25,
           "rating_count": 4,
           "first_seen": "2026-11-29T06:08:18.283107+00:00"
@@ -25874,7 +25874,7 @@
           "identity": "verified",
           "evidence_url": "https://yulunzhang.com/publications/#gong2025haodifg",
           "paper_url": "https://openreview.net/forum?id=P382qaxvjc",
-          "pdf_url": "https://openreview.net/pdf?id=P382qaxvjc",
+          "pdf_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/4cfd33a5a12d92eb198885d3253a0b5e-Paper-Conference.pdf",
           "rating_mean": 4.25,
           "rating_count": 4,
           "first_seen": "2026-11-29T06:08:18.283107+00:00"
@@ -25906,7 +25906,7 @@
           "identity": "verified",
           "evidence_url": "https://yulunzhang.com/publications/#cai2025omnivcus",
           "paper_url": "https://openreview.net/forum?id=iQHuVNte6w",
-          "pdf_url": "https://openreview.net/pdf?id=iQHuVNte6w",
+          "pdf_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/a79054a9da91d73ed3cb1a9e87d7cd2d-Paper-Conference.pdf",
           "rating_mean": 4.75,
           "rating_count": 4,
           "first_seen": "2026-11-29T06:08:18.283107+00:00"
@@ -25933,7 +25933,7 @@
           "identity": "verified",
           "evidence_url": "https://yulunzhang.com/publications/#guo2025oscar",
           "paper_url": "https://openreview.net/forum?id=uodE9CAXaF",
-          "pdf_url": "https://openreview.net/pdf?id=uodE9CAXaF",
+          "pdf_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/7b372097a499ce99a4b1e41feb79493a-Paper-Conference.pdf",
           "rating_mean": 4.25,
           "rating_count": 4,
           "first_seen": "2026-11-29T06:08:18.283107+00:00"
@@ -25961,7 +25961,7 @@
           "identity": "candidate",
           "evidence_url": "",
           "paper_url": "https://openreview.net/forum?id=NJoDGAnhWB",
-          "pdf_url": "https://openreview.net/pdf?id=NJoDGAnhWB",
+          "pdf_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/bcfdaf04b54a69f47623c973c864ee8d-Paper-Conference.pdf",
           "rating_mean": 4.5,
           "rating_count": 4,
           "first_seen": "2026-11-29T06:08:18.283107+00:00"
@@ -25987,7 +25987,7 @@
           "identity": "verified",
           "evidence_url": "https://yulunzhang.com/publications/#li2024distillation-free",
           "paper_url": "https://openreview.net/forum?id=0M1gi4P4ka",
-          "pdf_url": "https://openreview.net/pdf?id=0M1gi4P4ka",
+          "pdf_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/c1ba41c694834aeef91ae161711d4939-Paper-Conference.pdf",
           "rating_mean": 4.25,
           "rating_count": 4,
           "first_seen": "2026-11-29T06:08:18.283107+00:00"
@@ -30113,7 +30113,7 @@
           "identity": "candidate",
           "evidence_url": "",
           "paper_url": "https://openreview.net/forum?id=hhg1TPk3RG",
-          "pdf_url": "https://openreview.net/pdf?id=hhg1TPk3RG",
+          "pdf_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/0524ee0a5f7b9f68eebe0b1740479491-Paper-Conference.pdf",
           "rating_mean": 4.0,
           "rating_count": 4,
           "first_seen": "2026-11-29T06:25:55.647941+00:00"
@@ -30148,7 +30148,7 @@
           "identity": "candidate",
           "evidence_url": "",
           "paper_url": "https://openreview.net/forum?id=nHkg4yc7SP",
-          "pdf_url": "https://openreview.net/pdf?id=nHkg4yc7SP",
+          "pdf_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/76227feb18ea0ee40bd15cf02c33e18e-Paper-Conference.pdf",
           "rating_mean": 4.0,
           "rating_count": 4,
           "first_seen": "2026-11-29T06:25:55.647941+00:00"
@@ -30173,7 +30173,7 @@
           "identity": "candidate",
           "evidence_url": "",
           "paper_url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/6c22b0280d0d7d9e0c3126b1e92df1a0-Abstract-Datasets_and_Benchmarks_Track.html",
-          "pdf_url": "https://openreview.net/pdf?id=8CKhxBaWO5",
+          "pdf_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/6c22b0280d0d7d9e0c3126b1e92df1a0-Paper-Datasets_and_Benchmarks_Track.pdf",
           "rating_mean": 4.666666666666667,
           "rating_count": 3,
           "first_seen": "2026-11-29T06:25:55.647941+00:00"
@@ -30200,7 +30200,7 @@
           "identity": "candidate",
           "evidence_url": "",
           "paper_url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/ab16cc8f472cf94b282dbff7b99f5f8e-Abstract-Datasets_and_Benchmarks_Track.html",
-          "pdf_url": "https://openreview.net/pdf?id=NdgdyOx7Yg",
+          "pdf_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/ab16cc8f472cf94b282dbff7b99f5f8e-Paper-Datasets_and_Benchmarks_Track.pdf",
           "rating_mean": 4.75,
           "rating_count": 4,
           "first_seen": "2026-11-29T06:25:55.647941+00:00"
@@ -35228,7 +35228,7 @@
           "identity": "candidate",
           "evidence_url": "",
           "paper_url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/5acd3c628aa1819fbf07c39ef73e7285-Abstract-Datasets_and_Benchmarks_Track.html",
-          "pdf_url": "https://openreview.net/pdf?id=2XstFOMwp4",
+          "pdf_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/5acd3c628aa1819fbf07c39ef73e7285-Paper-Datasets_and_Benchmarks_Track.pdf",
           "rating_mean": 4.5,
           "rating_count": 4,
           "first_seen": "2026-11-29T06:25:55.647941+00:00"
@@ -35262,7 +35262,7 @@
           "identity": "candidate",
           "evidence_url": "",
           "paper_url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/313d6659e6532e6ba192dfb910d4261e-Abstract-Datasets_and_Benchmarks_Track.html",
-          "pdf_url": "https://openreview.net/pdf?id=AIOq1vWSgK",
+          "pdf_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/313d6659e6532e6ba192dfb910d4261e-Paper-Datasets_and_Benchmarks_Track.pdf",
           "rating_mean": 4.833333333333333,
           "rating_count": 6,
           "first_seen": "2026-11-29T06:25:55.647941+00:00"
@@ -35286,7 +35286,7 @@
           "identity": "candidate",
           "evidence_url": "",
           "paper_url": "https://openreview.net/forum?id=aAhhMr0TX9",
-          "pdf_url": "https://openreview.net/pdf?id=aAhhMr0TX9",
+          "pdf_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/b238324b309da12c7446d92c14db9f7e-Paper-Conference.pdf",
           "rating_mean": 4.25,
           "rating_count": 4,
           "first_seen": "2026-11-29T06:25:55.647941+00:00"
@@ -35311,7 +35311,7 @@
           "identity": "candidate",
           "evidence_url": "",
           "paper_url": "https://openreview.net/forum?id=wdyOwMISSR",
-          "pdf_url": "https://openreview.net/pdf?id=wdyOwMISSR",
+          "pdf_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/1d83ad88759cef8192451543e5d59bf6-Paper-Conference.pdf",
           "rating_mean": 4.0,
           "rating_count": 4,
           "first_seen": "2026-11-29T06:25:55.647941+00:00"
@@ -35335,7 +35335,7 @@
           "identity": "candidate",
           "evidence_url": "",
           "paper_url": "https://openreview.net/forum?id=KOebVBmhqx",
-          "pdf_url": "https://openreview.net/pdf?id=KOebVBmhqx",
+          "pdf_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/2f46ef5725a8eca24f7f24a17955ad1a-Paper-Conference.pdf",
           "rating_mean": 4.0,
           "rating_count": 4,
           "first_seen": "2026-11-29T06:25:55.647941+00:00"
@@ -44354,7 +44354,7 @@
           "identity": "verified",
           "evidence_url": "https://www.mmlab-ntu.com/person/ccloy/publication_year.html",
           "paper_url": "https://openreview.net/forum?id=OnViSNPqbT",
-          "pdf_url": "https://openreview.net/pdf?id=OnViSNPqbT",
+          "pdf_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/47fc64d05a394955b1ae2487bfef1ab0-Paper-Conference.pdf",
           "rating_mean": 4.5,
           "rating_count": 4,
           "first_seen": "2026-11-29T06:25:55.647941+00:00"
@@ -48273,7 +48273,7 @@
           "identity": "verified",
           "evidence_url": "https://doi.org/10.52202/085713-1564",
           "paper_url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/42ffaddcc6edc9fb05ff9f9b49fca700-Abstract-Datasets_and_Benchmarks_Track.html",
-          "pdf_url": "https://openreview.net/pdf?id=ByEZnKp4tf",
+          "pdf_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/42ffaddcc6edc9fb05ff9f9b49fca700-Paper-Datasets_and_Benchmarks_Track.pdf",
           "rating_mean": 4.75,
           "rating_count": 4,
           "first_seen": "2026-11-29T06:41:38.312096+00:00"
@@ -48301,7 +48301,7 @@
           "identity": "verified",
           "evidence_url": "https://doi.org/10.52202/085713-1517",
           "paper_url": "https://openreview.net/forum?id=6BHDre6WQW",
-          "pdf_url": "https://openreview.net/pdf?id=6BHDre6WQW",
+          "pdf_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/410bbba8388369d8bb5875544d1d4428-Paper-Conference.pdf",
           "rating_mean": 3.8,
           "rating_count": 5,
           "first_seen": "2026-11-29T06:41:38.312096+00:00"
@@ -48329,7 +48329,7 @@
           "identity": "verified",
           "evidence_url": "https://doi.org/10.52202/085713-4831",
           "paper_url": "https://openreview.net/forum?id=koG76YqOwo",
-          "pdf_url": "https://openreview.net/pdf?id=koG76YqOwo",
+          "pdf_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/d4ecde5d18d36150c529d1b9c5f0d727-Paper-Conference.pdf",
           "rating_mean": 5.0,
           "rating_count": 5,
           "first_seen": "2026-11-29T06:41:38.312096+00:00"
@@ -48354,7 +48354,7 @@
           "identity": "verified",
           "evidence_url": "https://doi.org/10.52202/085713-4671",
           "paper_url": "https://openreview.net/forum?id=BcYfsMMpV1",
-          "pdf_url": "https://openreview.net/pdf?id=BcYfsMMpV1",
+          "pdf_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/cc83e97320000f4e08cb9e293b12cf7e-Paper-Conference.pdf",
           "rating_mean": 4.25,
           "rating_count": 4,
           "first_seen": "2026-11-29T06:41:38.312096+00:00"
@@ -48380,7 +48380,7 @@
           "identity": "verified",
           "evidence_url": "https://doi.org/10.52202/085713-3164",
           "paper_url": "https://openreview.net/forum?id=baNBqpzvMT",
-          "pdf_url": "https://openreview.net/pdf?id=baNBqpzvMT",
+          "pdf_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/87e4f12ba93d03011deb2a9d15535045-Paper-Conference.pdf",
           "rating_mean": 3.75,
           "rating_count": 4,
           "first_seen": "2026-11-29T06:41:38.312096+00:00"
@@ -48408,7 +48408,7 @@
           "identity": "verified",
           "evidence_url": "https://doi.org/10.52202/085713-4169",
           "paper_url": "https://openreview.net/forum?id=zIFuLxUAu9",
-          "pdf_url": "https://openreview.net/pdf?id=zIFuLxUAu9",
+          "pdf_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/b5dc49f44db2fadc5c4d717c57f4a424-Paper-Conference.pdf",
           "rating_mean": 4.25,
           "rating_count": 4,
           "first_seen": "2026-11-29T06:41:38.312096+00:00"
@@ -48433,7 +48433,7 @@
           "identity": "verified",
           "evidence_url": "https://doi.org/10.52202/085713-1651",
           "paper_url": "https://openreview.net/forum?id=HbTxc6U1fO",
-          "pdf_url": "https://openreview.net/pdf?id=HbTxc6U1fO",
+          "pdf_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/467655d26fcc207bca08915dc91964c6-Paper-Conference.pdf",
           "rating_mean": 5.0,
           "rating_count": 4,
           "first_seen": "2026-11-29T06:41:38.312096+00:00"
@@ -51149,7 +51149,7 @@
           "identity": "verified",
           "evidence_url": "https://wanglimin.github.io/publication.html",
           "paper_url": "https://openreview.net/forum?id=X2xLfqX24x",
-          "pdf_url": "https://openreview.net/pdf?id=X2xLfqX24x",
+          "pdf_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/833295cb9278a3ba973842a94ea68e3c-Paper-Conference.pdf",
           "rating_mean": 4.25,
           "rating_count": 4,
           "first_seen": "2026-11-29T06:41:38.312096+00:00"
@@ -51176,7 +51176,7 @@
           "identity": "verified",
           "evidence_url": "https://wanglimin.github.io/publication.html",
           "paper_url": "https://openreview.net/forum?id=LKAp7Dknxf",
-          "pdf_url": "https://openreview.net/pdf?id=LKAp7Dknxf",
+          "pdf_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/e7472cd89ea183344ed81244a4ba991e-Paper-Conference.pdf",
           "rating_mean": 4.0,
           "rating_count": 4,
           "first_seen": "2026-11-29T06:41:38.312096+00:00"
@@ -51199,7 +51199,7 @@
           "identity": "verified",
           "evidence_url": "https://wanglimin.github.io/publication.html",
           "paper_url": "https://openreview.net/forum?id=yqBIKzTFT8",
-          "pdf_url": "https://openreview.net/pdf?id=yqBIKzTFT8",
+          "pdf_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/fd34c036d2408625ff7afcb4af134475-Paper-Conference.pdf",
           "rating_mean": 4.0,
           "rating_count": 4,
           "first_seen": "2026-11-29T06:41:38.312096+00:00"
@@ -51231,7 +51231,7 @@
           "identity": "verified",
           "evidence_url": "https://wanglimin.github.io/publication.html",
           "paper_url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/2a80c10b1fd6a6488a96cc1f4fbacc84-Abstract-Datasets_and_Benchmarks_Track.html",
-          "pdf_url": "https://openreview.net/pdf?id=Ub196uN2Hz",
+          "pdf_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/2a80c10b1fd6a6488a96cc1f4fbacc84-Paper-Datasets_and_Benchmarks_Track.pdf",
           "rating_mean": 4.75,
           "rating_count": 4,
           "first_seen": "2026-11-29T06:41:38.312096+00:00"
@@ -51261,7 +51261,7 @@
           "identity": "verified",
           "evidence_url": "https://wanglimin.github.io/publication.html",
           "paper_url": "https://openreview.net/forum?id=9loSPaBwGO",
-          "pdf_url": "https://openreview.net/pdf?id=9loSPaBwGO",
+          "pdf_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/6dd91fec726dbed8915a1fbadd91d1d2-Paper-Conference.pdf",
           "rating_mean": 4.75,
           "rating_count": 4,
           "first_seen": "2026-11-29T06:41:38.312096+00:00"
@@ -51288,7 +51288,7 @@
           "identity": "verified",
           "evidence_url": "https://wanglimin.github.io/publication.html",
           "paper_url": "https://openreview.net/forum?id=oVDAfLuRie",
-          "pdf_url": "https://openreview.net/pdf?id=oVDAfLuRie",
+          "pdf_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/acb94e709f02895fd98b5867f0b184f3-Paper-Conference.pdf",
           "rating_mean": 4.25,
           "rating_count": 4,
           "first_seen": "2026-11-29T06:41:38.312096+00:00"
@@ -52312,7 +52312,7 @@
           "identity": "verified",
           "evidence_url": "https://openreview.net/forum?id=45bQUVXmwl",
           "paper_url": "https://openreview.net/forum?id=45bQUVXmwl",
-          "pdf_url": "https://openreview.net/pdf?id=45bQUVXmwl",
+          "pdf_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/fae0a4535196bf7715c1aef2ccfe283f-Paper-Conference.pdf",
           "rating_mean": 4.25,
           "rating_count": 4,
           "first_seen": "2026-11-29T07:22:22.948429+00:00"
@@ -52334,7 +52334,7 @@
           "identity": "verified",
           "evidence_url": "https://openreview.net/forum?id=BxoEDR2yQM",
           "paper_url": "https://openreview.net/forum?id=BxoEDR2yQM",
-          "pdf_url": "https://openreview.net/pdf?id=BxoEDR2yQM",
+          "pdf_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/10831838f1cdd8fcba90188e88e7a121-Paper-Conference.pdf",
           "rating_mean": 4.25,
           "rating_count": 4,
           "first_seen": "2026-11-29T07:22:22.948429+00:00"
@@ -52358,7 +52358,7 @@
           "identity": "verified",
           "evidence_url": "https://openreview.net/forum?id=aqtVpWl0gI",
           "paper_url": "https://openreview.net/forum?id=aqtVpWl0gI",
-          "pdf_url": "https://openreview.net/pdf?id=aqtVpWl0gI",
+          "pdf_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/fc28053a08f59fccb48b11f2e31e81c7-Paper-Conference.pdf",
           "rating_mean": 4.25,
           "rating_count": 4,
           "first_seen": "2026-11-29T07:22:22.948429+00:00"

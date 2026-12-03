@@ -160,6 +160,27 @@ class LibraryTests(unittest.TestCase):
         self.assertEqual((paper["pdf_url"], paper["review_forum_id"]), (pdf, forum))
         self.assertNotIn("review_forum_id", foreign)
 
+    def test_proceedings_index_uses_the_published_track_for_each_pdf(self):
+        from scripts.sync_iclr_proceedings_links import proceedings_entries
+
+        publisher = "https://proceedings.neurips.cc"
+        tracks = {"Conference": "a" * 32, "Datasets_and_Benchmarks_Track": "b" * 32,
+                  "Position_Paper_Track": "c" * 32}
+        cards = [
+            f'<div class="paper-content"><a title="paper title" '
+            f'href="/paper_files/paper/2025/hash/{identifier}-Abstract-{track}.html">{track}</a>'
+            '<p class="paper-authors">Alice Example, Bob Example</p></div>'
+            for track, identifier in tracks.items()
+        ]
+        index = ("3 papers" + "".join(cards)).encode()
+        entries = proceedings_entries(index, 2025, publisher, tracks)
+        self.assertEqual(set(entries), set(tracks.values()))
+        for track, identifier in tracks.items():
+            self.assertEqual(entries[identifier][2],
+                             f"{publisher}/paper_files/paper/2025/file/{identifier}-Paper-{track}.pdf")
+        with self.assertRaisesRegex(ValueError, "Incomplete"):
+            proceedings_entries(index.replace(b"3 papers", b"4 papers"), 2025, publisher, tracks)
+
     def test_proceedings_abstract_requires_agreement_on_article_and_pdf(self):
         from scripts.sync_iclr_proceedings_links import verify_abstract
 
