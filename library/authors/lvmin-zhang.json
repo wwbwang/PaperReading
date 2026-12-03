@@ -1,5 +1,5 @@
 {
-  "retrieved_at": "2026-11-18T02:38:39.034465+00:00",
+  "retrieved_at": "2026-12-03T04:34:48.854365+00:00",
   "sources": [
     {
       "url": "https://lvminzhang.com/",
@@ -153,6 +153,50 @@
       "title": "Style Transfer for Anime Sketches with Enhanced Residual U-net and Auxiliary Classifier GAN",
       "venue": "Asian Conference on Pattern Recognition (ACPR) 2017 Spotlight (5%)",
       "url": "https://lvminzhang.com/"
+    },
+    {
+      "title": "Taming Flow-based I2V Models for Creative Video Editing",
+      "venue": "ICLR 2026",
+      "url": "https://arxiv.org/abs/2509.21917",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://arxiv.org/abs/2509.21917",
+        "https://openreview.net/forum?id=ITvVX8jaOM",
+        "https://lvminzhang.com/"
+      ]
+    },
+    {
+      "title": "Scaling In-the-Wild Training for Diffusion-based Illumination Harmonization and Editing by Imposing Consistent Light Transport",
+      "venue": "ICLR 2025",
+      "url": "https://lvminzhang.com/",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://lvminzhang.com/",
+        "https://iclr.cc/virtual/2025/poster/28002",
+        "https://researchportal.hkust.edu.hk/en/publications/scaling-in-the-wild-training-for-diffusion-based-illumination-har/"
+      ]
+    },
+    {
+      "title": "Frame Context Packing and Drift Prevention in Next-Frame-Prediction Video Diffusion Models",
+      "venue": "NeurIPS 2025",
+      "url": "https://lvminzhang.com/",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://lvminzhang.com/",
+        "https://openreview.net/forum?id=J8JCF64aEn",
+        "https://proceedings.neurips.cc/paper_files/paper/2025/file/2bde8fef08f7ebe42b584266cbcfc909-Paper-Conference.pdf"
+      ]
+    },
+    {
+      "title": "Generating Past and Future in Digital Painting Processes",
+      "venue": "SIGGRAPH 2025",
+      "url": "https://lvminzhang.com/",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://lvminzhang.com/",
+        "https://doi.org/10.1145/3731160",
+        "https://lllyasviel.github.io/paints_alter_web/paints_alter.pdf"
+      ]
     }
   ]
 }

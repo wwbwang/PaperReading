@@ -1,5 +1,5 @@
 {
-  "retrieved_at": "2026-12-01T11:57:54.272462+00:00",
+  "retrieved_at": "2026-12-03T04:34:48.854365+00:00",
   "sources": [
     {
       "url": "https://xpixel.group/publication.html",
@@ -608,6 +608,52 @@
         "https://cinemaster-dev.github.io/",
         "https://xinntao.github.io/",
         "https://doi.org/10.1145/3721238.3730755"
+      ]
+    },
+    {
+      "title": "DiffMoE: Dynamic Token Selection for Scalable Diffusion Transformers",
+      "venue": "ICLR 2026",
+      "url": "https://github.com/KlingAIResearch/DiffMoE",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://github.com/KlingAIResearch/DiffMoE",
+        "https://openreview.net/forum?id=ANKQqRicBM",
+        "https://xinntao.github.io/"
+      ]
+    },
+    {
+      "title": "RelightMaster: Precise Video Relighting with Multi-plane Light Images",
+      "venue": "ICLR 2026",
+      "url": "https://arxiv.org/html/2511.06271",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://arxiv.org/html/2511.06271",
+        "https://openreview.net/forum?id=CwVv9Yfq5e",
+        "https://xinntao.github.io/"
+      ]
+    },
+    {
+      "title": "UniMMVSR: A Unified Multi-Modal Framework for Cascaded Video Super-Resolution",
+      "venue": "ICLR 2026",
+      "url": "https://github.com/ShianDu/UniMMVSR",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://github.com/ShianDu/UniMMVSR",
+        "https://openreview.net/forum?id=EbbCRpnOaC",
+        "https://xinntao.github.io/"
+      ]
+    },
+    {
+      "title": "Think, then Score: Decoupled Reasoning and Scoring for Video Reward Modeling",
+      "venue": "NeurIPS 2026",
+      "url": "https://arxiv.org/html/2605.05922",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://arxiv.org/html/2605.05922",
+        "https://openreview.net/forum?id=q1K2PuBRd7",
+        "https://xinntao.github.io/",
+        "https://github.com/KlingAIResearch/DeScore",
+        "https://neurips.cc/virtual/2026/poster/149446"
       ]
     }
   ],

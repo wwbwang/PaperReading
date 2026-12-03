@@ -1,5 +1,5 @@
 {
-  "retrieved_at": "2026-11-18T02:38:40.319148+00:00",
+  "retrieved_at": "2026-12-03T04:34:48.854365+00:00",
   "sources": [
     {
       "url": "https://vision.insait.ai/publications/",
@@ -56,6 +56,30 @@
       "title": "Diffbir: Toward blind image restoration with generative diffusion prior",
       "venue": "European Conference on Computer Vision (ECCV), 2024",
       "url": "https://xpixel.group/2024/09/02/Diffbir-ECCV.html?src=lab"
+    },
+    {
+      "title": "VEnhancer: Generative Space-Time Enhancement for Video Generation",
+      "venue": "ICLR 2025",
+      "url": "https://0x3f3f3f3fun.github.io/",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://0x3f3f3f3fun.github.io/",
+        "https://openreview.net/forum?id=Ysdo3fyD4Q",
+        "https://vchitect.github.io/VEnhancer-project/"
+      ]
+    },
+    {
+      "title": "UHR-ASR: Context-Aware Diffusion Model for Ultra-High-Resolution Super-Resolution",
+      "venue": "TCSVT 2026",
+      "url": "https://ieeexplore.ieee.org/document/11690961/",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://ieeexplore.ieee.org/document/11690961/",
+        "https://doi.org/10.1109/tcsvt.2026.3733789",
+        "https://api.crossref.org/works/10.1109%2Ftcsvt.2026.3733789",
+        "https://0x3f3f3f3fun.github.io/",
+        "https://zhiyuanyou.github.io/"
+      ]
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "retrieved_at": "2026-11-18T02:38:40.210402+00:00",
+  "retrieved_at": "2026-12-03T04:34:48.854365+00:00",
   "sources": [
     {
       "url": "https://vision.insait.ai/publications/",
@@ -161,6 +161,18 @@
       "title": "Position: Evaluation of Visual Processing Should Be Human-Centered, Not Metric-Centered",
       "venue": "Neural Information Processing Systems (NeurIPS), 2026, Position Paper Track",
       "url": "https://www.jasongt.com/publications"
+    },
+    {
+      "title": "PhotoAgent: Exploratory Visual Aesthetic Planning with Large Vision Models",
+      "venue": "ICML 2026",
+      "url": "https://zhiyuanyou.github.io/",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://zhiyuanyou.github.io/",
+        "https://openreview.net/forum?id=Ws8swqL5ob",
+        "https://proceedings.mlr.press/v306/yao26r.html",
+        "https://openreview.net/forum?id=K1X9Y20fQI"
+      ]
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "retrieved_at": "2026-12-02T08:43:27.287589+00:00",
+  "retrieved_at": "2026-12-03T04:34:48.854365+00:00",
   "sources": [
     {
       "url": "https://vision.insait.ai/publications/",
@@ -369,6 +369,39 @@
         "https://www.jasongt.com/publications"
       ],
       "publisher_source_sha256": "b8ccf159a24c6a70912edd6dfa1843e379ef3323f698e80c00a4bc04473ce90a"
+    },
+    {
+      "title": "LM4LV: A Frozen Large Language Model for Low-level Vision Tasks",
+      "venue": "ICLR 2025",
+      "url": "https://arxiv.org/html/2405.15734",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://arxiv.org/html/2405.15734",
+        "https://openreview.net/forum?id=ZAx5DxAucB",
+        "https://www.jasongt.com/publications"
+      ]
+    },
+    {
+      "title": "PhotoArtAgent: Intelligent Photo Retouching with Language Model-based Artist Agent",
+      "venue": "ICLR 2026",
+      "url": "https://vision.insait.ai/publications/intelligent-photo-retouching-with-language-model-based-artist-agents/",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://vision.insait.ai/publications/intelligent-photo-retouching-with-language-model-based-artist-agents/",
+        "https://openreview.net/forum?id=7LH3Jzc7b9",
+        "https://arxiv.org/html/2505.23130"
+      ]
+    },
+    {
+      "title": "Position: Agentic Systems Constitute a Key Component of Next-Generation Intelligent Image Processing",
+      "venue": "NeurIPS 2025",
+      "url": "https://arxiv.org/html/2505.16007",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://arxiv.org/html/2505.16007",
+        "https://openreview.net/forum?id=nKpmLCN0Q9",
+        "https://www.jasongt.com/publications"
+      ]
     }
   ]
 }

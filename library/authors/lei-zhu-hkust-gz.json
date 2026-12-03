@@ -1,5 +1,5 @@
 {
-  "retrieved_at": "2026-12-02T13:32:37.442461+00:00",
+  "retrieved_at": "2026-12-03T04:34:48.854365+00:00",
   "sources": [
     {
       "url": "https://sites.google.com/site/indexlzhu/publication-list",
@@ -925,6 +925,18 @@
       "verification_urls": [
         "https://neurips.cc/virtual/2026/poster/152037",
         "https://w2genai-lab.github.io/LucidNFT/",
+        "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page/ZHU-Lei/leizhu"
+      ]
+    },
+    {
+      "title": "PhotoArtAgent: Intelligent Photo Retouching with Language Model-based Artist Agent",
+      "venue": "ICLR 2026",
+      "url": "https://arxiv.org/html/2505.23130",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://arxiv.org/html/2505.23130",
+        "https://openreview.net/forum?id=7LH3Jzc7b9",
+        "https://vision.insait.ai/publications/intelligent-photo-retouching-with-language-model-based-artist-agents/",
         "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page/ZHU-Lei/leizhu"
       ]
     }

@@ -712,6 +712,8 @@ IEEE 出版登记的标题有时用 HTML 标签和换行标记缩写、上标和
 
 同日按 NeurIPS 2026 日程的新题名和完整署名，将 LucidNFT 关联到费崧、Tian Ye 和朱磊。EditMGT 的作者项目和 CVPR 论文集均列出港科大（广州）的 Tian Ye，同题同署名的 ICLR 2026 公开投稿沿用原决定。另排除费崧的 4 条同名候选，逐篇证据保存在作者档案。[LucidNFT 作者项目](https://w2genai-lab.github.io/LucidNFT/) · [EditMGT 作者项目](https://github.com/weichow23/editmgt) · [中科院软件所成果公告](https://www.iscas.cas.cn/xwdt2016/kyjz2016/202601/t20260115_8108660.html)
 
+12 月 3 日按正式署名、作者主页、项目和机构出版记录核实 26 条作者关联，涉及 12 位关注作者。作者跟踪共有 900 条已核实关联，648 条继续待核实。PhotoAgent 的 ICLR 2026 投稿和 ICML 2026 Spotlight 分别显示原有状态。Lvmin Zhang、Fanghua Yu、林心淇、Jingyun Liang 和岳宗胜在当前快照中的同名候选已核实完毕。 [PhotoAgent 正式论文集](https://proceedings.mlr.press/v306/yao26r.html) · [Lvmin Zhang 作者目录](https://lvminzhang.com/) · [UHR-ASR 出版记录](https://ieeexplore.ieee.org/document/11690961/) · [SeedVR2 作者项目](https://github.com/IceClear/SeedVR2)
+
 王鑫涛的论文依据其个人主页与合作者项目中的作者主页链接、单位或合作名单，核对正式会议的完整题名和公开署名。已确认属于复旦同名作者的记录及来源也保存在 `library/authors/xintao-wang.json`。自动刷新会保留带逐篇核验链接的记录。[王鑫涛个人主页](https://xinntao.github.io/) · [ShotStream 作者项目](https://luo0207.github.io/ShotStream/) · [同名作者核对示例](https://empgseed-seed.github.io/)
 
 ```bash

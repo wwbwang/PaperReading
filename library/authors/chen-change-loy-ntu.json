@@ -1,5 +1,5 @@
 {
-  "retrieved_at": "2026-12-02T08:43:27.287589+00:00",
+  "retrieved_at": "2026-12-03T04:34:48.854365+00:00",
   "sources": [
     {
       "url": "https://www.mmlab-ntu.com/person/ccloy/index.html",
@@ -318,6 +318,18 @@
         "https://www.mmlab-ntu.com/person/ccloy/publication_year.html"
       ],
       "publisher_source_sha256": "c8444e184bd3454c336c9dd501008938be562628a3293bb45a503950bab30f86"
+    },
+    {
+      "title": "GaussianAnything: Interactive Point Cloud Flow Matching for 3D Generation",
+      "venue": "ICLR 2025",
+      "url": "https://nirvanalan.github.io/projects/GA/",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://nirvanalan.github.io/projects/GA/",
+        "https://iclr.cc/virtual/2025/poster/29781",
+        "https://proceedings.iclr.cc/paper_files/paper/2025/hash/f26119b4ffe38c24d97e4c49d334b99e-Abstract-Conference.html",
+        "https://www.mmlab-ntu.com/person/ccloy/"
+      ]
     }
   ]
 }

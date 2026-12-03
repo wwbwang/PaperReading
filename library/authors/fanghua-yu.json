@@ -1,5 +1,5 @@
 {
-  "retrieved_at": "2026-12-01T11:57:54.272462+00:00",
+  "retrieved_at": "2026-12-03T04:34:48.854365+00:00",
   "sources": [
     {
       "url": "https://vision.insait.ai/publications/",
@@ -90,6 +90,19 @@
         "https://liangbinxie.github.io/",
         "https://proceedings.iclr.cc/paper_files/paper/2026/hash/876b45367d9069f0e91e359c57155ab1-Abstract-Conference.html",
         "https://openreview.net/forum?id=ZnwBhBZhFb"
+      ]
+    },
+    {
+      "title": "UHR-ASR: Context-Aware Diffusion Model for Ultra-High-Resolution Super-Resolution",
+      "venue": "TCSVT 2026",
+      "url": "https://ieeexplore.ieee.org/document/11690961/",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://ieeexplore.ieee.org/document/11690961/",
+        "https://doi.org/10.1109/tcsvt.2026.3733789",
+        "https://api.crossref.org/works/10.1109%2Ftcsvt.2026.3733789",
+        "https://xpixel.group/2009/03/10/fanghuayu.html",
+        "https://proceedings.iclr.cc/paper_files/paper/2026/hash/876b45367d9069f0e91e359c57155ab1-Abstract-Conference.html"
       ]
     }
   ]

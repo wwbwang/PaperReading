@@ -1,5 +1,5 @@
 {
-  "retrieved_at": "2026-11-29T06:28:24.766734+00:00",
+  "retrieved_at": "2026-12-03T04:34:48.854365+00:00",
   "sources": [
     {
       "url": "https://jingyunliang.github.io/",
@@ -45,6 +45,17 @@
       "title": "A Unified Framework for Event-Based Frame Interpolation With Ad-Hoc Deblurring in the Wild",
       "venue": "TPAMI 2025",
       "url": "https://pubmed.ncbi.nlm.nih.gov/40030478/"
+    },
+    {
+      "title": "Hierarchical Information Flow for Generalized Efficient Image Restoration",
+      "venue": "ICLR 2025",
+      "url": "https://arxiv.org/html/2411.18588",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://arxiv.org/html/2411.18588",
+        "https://openreview.net/forum?id=C0Ubo0XBPn",
+        "https://jingyunliang.github.io/"
+      ]
     }
   ]
 }

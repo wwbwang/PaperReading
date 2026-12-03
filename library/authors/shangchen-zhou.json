@@ -1,5 +1,5 @@
 {
-  "retrieved_at": "2026-11-29T06:28:24.766734+00:00",
+  "retrieved_at": "2026-12-03T04:34:48.854365+00:00",
   "sources": [
     {
       "url": "https://profiles.imperial.ac.uk/s.zhou1/about",
@@ -121,6 +121,30 @@
       "title": "Precise Object and Effect Removal with Adaptive Target-Aware Attention",
       "venue": "CVPR 2026",
       "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Zhao_Precise_Object_and_Effect_Removal_with_Adaptive_Target-Aware_Attention_CVPR_2026_paper.html"
+    },
+    {
+      "title": "CuDi: Curve Distillation for Efficient and Controllable Exposure Adjustment",
+      "venue": "TPAMI 2026",
+      "url": "https://arxiv.org/html/2207.14273",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://arxiv.org/html/2207.14273",
+        "https://doi.org/10.1109/tpami.2026.3700822",
+        "https://api.crossref.org/works/10.1109%2Ftpami.2026.3700822",
+        "https://shangchenzhou.com/"
+      ]
+    },
+    {
+      "title": "GaussianAnything: Interactive Point Cloud Flow Matching for 3D Generation",
+      "venue": "ICLR 2025",
+      "url": "https://nirvanalan.github.io/projects/GA/",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://nirvanalan.github.io/projects/GA/",
+        "https://iclr.cc/virtual/2025/poster/29781",
+        "https://proceedings.iclr.cc/paper_files/paper/2025/hash/f26119b4ffe38c24d97e4c49d334b99e-Abstract-Conference.html",
+        "https://shangchenzhou.com/"
+      ]
     }
   ]
 }
