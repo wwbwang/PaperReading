@@ -4224,7 +4224,14 @@
     "arxiv_url": "https://arxiv.org/abs/2605.06145v2",
     "arxiv_title": "Unifying Goal-Conditioned RL and Unsupervised Skill Learning via Control-Maximization",
     "arxiv_author_roster_hash": "8bfb9ff3de8f61c3af539f3a231d641c8286736969b165553fe37862911eea93",
-    "source_url": "https://api.datacite.org/dois/10.48550/arxiv.2605.06145"
+    "source_url": "https://api.datacite.org/dois/10.48550/arxiv.2605.06145",
+    "related_source": {
+      "title": "Unifying Goal-Conditioned RL and Unsupervised Skill Learning via Control-Maximization",
+      "original_url": "https://neurips.cc/virtual/2026/poster/153300",
+      "url": "https://neurips.cc/media/neurips-2026/Slides/153300.pdf",
+      "label": "NeurIPS 官方幻灯片",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/153300"
+    }
   },
   "M1eBc5lFuT": {
     "schedule_url": "https://neurips.cc/virtual/2026/poster/153350",
@@ -14736,7 +14743,14 @@
     "arxiv_url": "https://arxiv.org/abs/2611.10494v1",
     "arxiv_title": "Generalized Laplacian in Spectral Seriation on Manifold Data",
     "arxiv_author_roster_hash": "aad960262ac2111ff7c28a44be380a2a8fb63080323d36cf4e4e34dd23cd907b",
-    "source_url": "https://api.datacite.org/dois/10.48550/arxiv.2611.10494"
+    "source_url": "https://api.datacite.org/dois/10.48550/arxiv.2611.10494",
+    "related_source": {
+      "title": "Generalized Laplacian in Spectral Seriation on Manifold Data",
+      "original_url": "https://openreview.net/forum?id=GZLpAjTrJj",
+      "url": "https://neurips.cc/media/PosterPDFs/NeurIPS%202026/154052.png",
+      "label": "NeurIPS 官方海报",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/154052"
+    }
   },
   "GbhCgaAr80": {
     "arxiv_url": "https://arxiv.org/abs/2605.17333v2",
@@ -20139,7 +20153,14 @@
     "arxiv_url": "https://arxiv.org/abs/2605.22852v1",
     "arxiv_title": "Expressive Power of Deep Homomorphism Networks over Relational Databases",
     "arxiv_author_roster_hash": "dd6e30a32f3f439905d79b1be7d1af4c1765186b953563e7000aed5053ba076d",
-    "source_url": "https://api.datacite.org/dois/10.48550/arxiv.2605.22852"
+    "source_url": "https://api.datacite.org/dois/10.48550/arxiv.2605.22852",
+    "related_source": {
+      "title": "Expressive Power of Deep Homomorphism Networks over Relational Databases",
+      "original_url": "https://neurips.cc/virtual/2026/poster/152909",
+      "url": "https://neurips.cc/media/PosterPDFs/NeurIPS%202026/152909.png",
+      "label": "NeurIPS 官方海报",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/152909"
+    }
   },
   "PUqSH8cFqy": {
     "arxiv_url": "https://arxiv.org/abs/2606.12373v1",
@@ -23597,7 +23618,14 @@
     "arxiv_url": "https://arxiv.org/abs/2610.12242v1",
     "arxiv_title": "TokenRouter: Efficient Serving System for Token-Level LLM Routing",
     "arxiv_author_roster_hash": "d911450e3e28132143456608448fb0200740924bd02a06e3cdd9dde9d1ddf88f",
-    "source_url": "https://api.datacite.org/dois/10.48550/arxiv.2610.12242"
+    "source_url": "https://api.datacite.org/dois/10.48550/arxiv.2610.12242",
+    "related_source": {
+      "title": "TokenRouter: Efficient Serving System for Token-Level LLM Routing",
+      "original_url": "https://neurips.cc/virtual/2026/poster/152140",
+      "url": "https://neurips.cc/media/neurips-2026/Slides/152140.pdf",
+      "label": "NeurIPS 官方幻灯片",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/152140"
+    }
   },
   "VEHUg2tjj5": {
     "arxiv_url": "https://arxiv.org/abs/2601.21951v3",
@@ -27455,7 +27483,14 @@
     "arxiv_url": "https://arxiv.org/abs/2610.34828v1",
     "arxiv_title": "Transporting Quantiles to Codebook: Scalable Vector Quantization without Codebook Collapse",
     "arxiv_author_roster_hash": "331c2ada54404112eed7fbc2b69991ba8008a341857ab0ffb6c58c679f3c4946",
-    "source_url": "https://api.datacite.org/dois/10.48550/arxiv.2610.34828"
+    "source_url": "https://api.datacite.org/dois/10.48550/arxiv.2610.34828",
+    "related_source": {
+      "title": "Transporting Quantiles to Codebook: Scalable Vector Quantization without Codebook Collapse",
+      "original_url": "https://neurips.cc/virtual/2026/poster/151282",
+      "url": "https://neurips.cc/media/PosterPDFs/NeurIPS%202026/151282.png",
+      "label": "NeurIPS 官方海报",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/151282"
+    }
   },
   "bYvc7h5vZg": {
     "arxiv_url": "https://arxiv.org/abs/2509.04194v3",
@@ -41645,7 +41680,14 @@
     "arxiv_url": "https://arxiv.org/abs/2601.21619v2",
     "arxiv_title": "On the Overscaling Curse of Parallel Thinking: System Efficacy Contradicts Sample Efficiency",
     "arxiv_author_roster_hash": "fd02e46282c1160dd2ce7762bfb35649536913d041fc1937fce1a1618c43711c",
-    "source_url": "https://api.datacite.org/dois/10.48550/arxiv.2601.21619"
+    "source_url": "https://api.datacite.org/dois/10.48550/arxiv.2601.21619",
+    "related_source": {
+      "title": "On the Overscaling Curse of Parallel Thinking: System Efficacy Contradicts Sample Efficiency",
+      "original_url": "https://openreview.net/forum?id=yLcpYgtJ0Z",
+      "url": "https://neurips.cc/media/neurips-2026/Slides/148376.pdf",
+      "label": "NeurIPS 官方幻灯片",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/148376"
+    }
   },
   "yLutWZN8IE": {
     "arxiv_url": "https://arxiv.org/abs/2610.01927v1",
@@ -72135,6 +72177,42 @@
       "url": "https://neurips.cc/media/PosterPDFs/NeurIPS%202026/152614.png",
       "label": "NeurIPS 官方海报",
       "evidence_url": "https://neurips.cc/virtual/2026/poster/152614"
+    }
+  },
+  "fQrMmdCmbG": {
+    "related_source": {
+      "title": "SelfGuard: Self-Supervised Deviation Modeling for Multi-Modal Jailbreak Detection",
+      "original_url": "https://neurips.cc/virtual/2026/poster/150784",
+      "url": "https://neurips.cc/media/PosterPDFs/NeurIPS%202026/150784.png",
+      "label": "NeurIPS 官方海报",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/150784"
+    }
+  },
+  "fPIgwuSCOy": {
+    "related_source": {
+      "title": "Co-PiLOT: Constrained Physics-Informed Latent Optimization for Target-Driven Inverse Design",
+      "original_url": "https://openreview.net/forum?id=fPIgwuSCOy",
+      "url": "https://github.com/mahishguru/meridian",
+      "label": "官方日程列出的资源",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/150787"
+    }
+  },
+  "ZHES5sAMwo": {
+    "related_source": {
+      "title": "Toward Physical Recursive Self-Improvement: A Call for Body-Control Co-Design for Humanoid Robot",
+      "original_url": "https://openreview.net/forum?id=ZHES5sAMwo",
+      "url": "https://neurips.cc/media/PosterPDFs/NeurIPS%202026/140051.png",
+      "label": "NeurIPS 官方海报",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/140051"
+    }
+  },
+  "C61SqbC0JZ": {
+    "related_source": {
+      "title": "Graph-Based Stochastic-Power-UCT: Monte-Carlo Graph Search with Power Mean Estimation",
+      "original_url": "https://neurips.cc/virtual/2026/poster/154641",
+      "url": "https://neurips.cc/media/PosterPDFs/NeurIPS%202026/154641.png",
+      "label": "NeurIPS 官方海报",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/154641"
     }
   }
 }
