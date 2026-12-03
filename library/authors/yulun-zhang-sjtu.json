@@ -1,5 +1,5 @@
 {
-  "retrieved_at": "2026-12-03T10:55:00.173479+00:00",
+  "retrieved_at": "2026-12-03T12:05:07.781814+00:00",
   "sources": [
     {
       "url": "https://cs.sjtu.edu.cn/en/jiaoshiml/zhangyulun.html",
@@ -719,6 +719,241 @@
       ],
       "identity_evidence": "ICLR 2026 与 NeurIPS 2026 记录各有正式公开署名，分别与固定作者稿 v1、v3 的完整署名一致。两版均为上海交通大学 Yulun Zhang 通讯。v3 新增合作者 Kai Liu。",
       "venue": "ICLR 2026"
+    },
+    {
+      "title": "AdaSVD: Singular Value Decomposition with Adaptive Mechanisms for Large Multimodal Models",
+      "url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Li_AdaSVD_Singular_Value_Decomposition_with_Adaptive_Mechanisms_for_Large_Multimodal_CVPR_2026_paper.pdf#page=1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openaccess.thecvf.com/content/CVPR2026/html/Li_AdaSVD_Singular_Value_Decomposition_with_Adaptive_Mechanisms_for_Large_Multimodal_CVPR_2026_paper.html",
+        "https://openaccess.thecvf.com/content/CVPR2026/papers/Li_AdaSVD_Singular_Value_Decomposition_with_Adaptive_Mechanisms_for_Large_Multimodal_CVPR_2026_paper.pdf#page=1",
+        "https://cs.sjtu.edu.cn/en/jiaoshiml/zhangyulun.html"
+      ],
+      "identity_evidence": "正式论文首页用单位序号 1 将 Yulun Zhang 关联至上海交通大学。",
+      "venue": "CVPR 2026"
+    },
+    {
+      "title": "Detail Matters: Mamba-Inspired Joint Unfolding Network for Snapshot Spectral Compressive Imaging",
+      "url": "https://ojs.aaai.org/index.php/AAAI/article/download/32707/34862#page=1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://doi.org/10.1609/aaai.v39i6.32707",
+        "https://ojs.aaai.org/index.php/AAAI/article/download/32707/34862#page=1",
+        "https://cs.sjtu.edu.cn/en/jiaoshiml/zhangyulun.html"
+      ],
+      "identity_evidence": "正式论文首页用单位序号 3 将 Yulun Zhang 关联至上海交通大学。",
+      "venue": "AAAI 2025"
+    },
+    {
+      "title": "Dual-branch Graph Feature Learning for NLOS Imaging",
+      "url": "https://ojs.aaai.org/index.php/AAAI/article/download/32757/34912#page=1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://doi.org/10.1609/aaai.v39i7.32757",
+        "https://ojs.aaai.org/index.php/AAAI/article/download/32757/34912#page=1",
+        "https://cs.sjtu.edu.cn/en/jiaoshiml/zhangyulun.html"
+      ],
+      "identity_evidence": "正式论文首页用单位序号 4 将 Yulun Zhang 关联至上海交通大学。",
+      "venue": "AAAI 2025"
+    },
+    {
+      "title": "Low-Light Image Enhancement via Generative Perceptual Priors",
+      "url": "https://ojs.aaai.org/index.php/AAAI/article/download/33168/35323#page=1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://doi.org/10.1609/aaai.v39i10.33168",
+        "https://ojs.aaai.org/index.php/AAAI/article/download/33168/35323#page=1",
+        "https://cs.sjtu.edu.cn/en/jiaoshiml/zhangyulun.html"
+      ],
+      "identity_evidence": "正式论文首页用单位序号 2 将 Yulun Zhang 关联至上海交通大学。",
+      "venue": "AAAI 2025"
+    },
+    {
+      "title": "Prior-guided Hierarchical Harmonization Network for Efficient Image Dehazing",
+      "url": "https://ojs.aaai.org/index.php/AAAI/article/download/32756/34911#page=1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://doi.org/10.1609/aaai.v39i7.32756",
+        "https://ojs.aaai.org/index.php/AAAI/article/download/32756/34911#page=1",
+        "https://cs.sjtu.edu.cn/en/jiaoshiml/zhangyulun.html"
+      ],
+      "identity_evidence": "正式论文首页用单位序号 4 将 Yulun Zhang 关联至上海交通大学。",
+      "venue": "AAAI 2025"
+    },
+    {
+      "title": "Complexity Experts are Task-Discriminative Learners for Any Image Restoration",
+      "url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Zamfir_Complexity_Experts_are_Task-Discriminative_Learners_for_Any_Image_Restoration_CVPR_2025_paper.pdf#page=1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openaccess.thecvf.com/content/CVPR2025/html/Zamfir_Complexity_Experts_are_Task-Discriminative_Learners_for_Any_Image_Restoration_CVPR_2025_paper.html",
+        "https://openaccess.thecvf.com/content/CVPR2025/papers/Zamfir_Complexity_Experts_are_Task-Discriminative_Learners_for_Any_Image_Restoration_CVPR_2025_paper.pdf#page=1",
+        "https://cs.sjtu.edu.cn/en/jiaoshiml/zhangyulun.html"
+      ],
+      "identity_evidence": "正式论文首页用单位序号 3 将 Yulun Zhang 关联至上海交通大学。",
+      "venue": "CVPR 2025"
+    },
+    {
+      "title": "DnLUT: Ultra-Efficient Color Image Denoising via Channel-Aware Lookup Tables",
+      "url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Yang_DnLUT_Ultra-Efficient_Color_Image_Denoising_via_Channel-Aware_Lookup_Tables_CVPR_2025_paper.pdf#page=1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openaccess.thecvf.com/content/CVPR2025/html/Yang_DnLUT_Ultra-Efficient_Color_Image_Denoising_via_Channel-Aware_Lookup_Tables_CVPR_2025_paper.html",
+        "https://openaccess.thecvf.com/content/CVPR2025/papers/Yang_DnLUT_Ultra-Efficient_Color_Image_Denoising_via_Channel-Aware_Lookup_Tables_CVPR_2025_paper.pdf#page=1",
+        "https://cs.sjtu.edu.cn/en/jiaoshiml/zhangyulun.html"
+      ],
+      "identity_evidence": "正式论文首页用单位序号 2 将 Yulun Zhang 关联至上海交通大学。",
+      "venue": "CVPR 2025"
+    },
+    {
+      "title": "MambaIRv2: Attentive State Space Restoration",
+      "url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Guo_MambaIRv2_Attentive_State_Space_Restoration_CVPR_2025_paper.pdf#page=1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openaccess.thecvf.com/content/CVPR2025/html/Guo_MambaIRv2_Attentive_State_Space_Restoration_CVPR_2025_paper.html",
+        "https://openaccess.thecvf.com/content/CVPR2025/papers/Guo_MambaIRv2_Attentive_State_Space_Restoration_CVPR_2025_paper.pdf#page=1",
+        "https://cs.sjtu.edu.cn/en/jiaoshiml/zhangyulun.html"
+      ],
+      "identity_evidence": "正式论文首页用单位序号 3 将 Yulun Zhang 关联至上海交通大学。",
+      "venue": "CVPR 2025"
+    },
+    {
+      "title": "Proximal Algorithm Unrolling: Flexible and Efficient Reconstruction Networks for Single-Pixel Imaging",
+      "url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Wang_Proximal_Algorithm_Unrolling_Flexible_and_Efficient_Reconstruction_Networks_for_Single-Pixel_CVPR_2025_paper.pdf#page=1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openaccess.thecvf.com/content/CVPR2025/html/Wang_Proximal_Algorithm_Unrolling_Flexible_and_Efficient_Reconstruction_Networks_for_Single-Pixel_CVPR_2025_paper.html",
+        "https://openaccess.thecvf.com/content/CVPR2025/papers/Wang_Proximal_Algorithm_Unrolling_Flexible_and_Efficient_Reconstruction_Networks_for_Single-Pixel_CVPR_2025_paper.pdf#page=1",
+        "https://cs.sjtu.edu.cn/en/jiaoshiml/zhangyulun.html"
+      ],
+      "identity_evidence": "正式论文首页用单位序号 3 将 Yulun Zhang 关联至上海交通大学。",
+      "venue": "CVPR 2025"
+    },
+    {
+      "title": "Baking Gaussian Splatting into Diffusion Denoiser for Fast and Scalable Single-stage Image-to-3D Generation and Reconstruction",
+      "url": "https://openaccess.thecvf.com/content/ICCV2025/papers/Cai_Baking_Gaussian_Splatting_into_Diffusion_Denoiser_for_Fast_and_Scalable_ICCV_2025_paper.pdf#page=1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openaccess.thecvf.com/content/ICCV2025/html/Cai_Baking_Gaussian_Splatting_into_Diffusion_Denoiser_for_Fast_and_Scalable_ICCV_2025_paper.html",
+        "https://openaccess.thecvf.com/content/ICCV2025/papers/Cai_Baking_Gaussian_Splatting_into_Diffusion_Denoiser_for_Fast_and_Scalable_ICCV_2025_paper.pdf#page=1",
+        "https://cs.sjtu.edu.cn/en/jiaoshiml/zhangyulun.html"
+      ],
+      "identity_evidence": "正式论文首页用单位序号 4 将 Yulun Zhang 关联至上海交通大学。",
+      "venue": "ICCV 2025"
+    },
+    {
+      "title": "DPoser-X: Diffusion Model as Robust 3D Whole-body Human Pose Prior",
+      "url": "https://openaccess.thecvf.com/content/ICCV2025/papers/Lu_DPoser-X_Diffusion_Model_as_Robust_3D_Whole-body_Human_Pose_Prior_ICCV_2025_paper.pdf#page=1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openaccess.thecvf.com/content/ICCV2025/html/Lu_DPoser-X_Diffusion_Model_as_Robust_3D_Whole-body_Human_Pose_Prior_ICCV_2025_paper.html",
+        "https://openaccess.thecvf.com/content/ICCV2025/papers/Lu_DPoser-X_Diffusion_Model_as_Robust_3D_Whole-body_Human_Pose_Prior_ICCV_2025_paper.pdf#page=1",
+        "https://cs.sjtu.edu.cn/en/jiaoshiml/zhangyulun.html"
+      ],
+      "identity_evidence": "正式论文首页用单位序号 7 将 Yulun Zhang 关联至上海交通大学。",
+      "venue": "ICCV 2025"
+    },
+    {
+      "title": "Low-Light Image Enhancement Using Event-Based Illumination Estimation",
+      "url": "https://openaccess.thecvf.com/content/ICCV2025/papers/Sun_Low-Light_Image_Enhancement_Using_Event-Based_Illumination_Estimation_ICCV_2025_paper.pdf#page=1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openaccess.thecvf.com/content/ICCV2025/html/Sun_Low-Light_Image_Enhancement_Using_Event-Based_Illumination_Estimation_ICCV_2025_paper.html",
+        "https://openaccess.thecvf.com/content/ICCV2025/papers/Sun_Low-Light_Image_Enhancement_Using_Event-Based_Illumination_Estimation_ICCV_2025_paper.pdf#page=1",
+        "https://cs.sjtu.edu.cn/en/jiaoshiml/zhangyulun.html"
+      ],
+      "identity_evidence": "正式论文首页用单位序号 4 将 Yulun Zhang 关联至上海交通大学。",
+      "venue": "ICCV 2025"
+    },
+    {
+      "title": "The First Challenge on Mobile Real-World Image Super-Resolution at NTIRE 2026: Benchmark Results and Method Overview",
+      "url": "https://openaccess.thecvf.com/content/CVPR2026W/NTIRE/papers/Li_The_First_Challenge_on_Mobile_Real-World_Image_Super-Resolution_at_NTIRE_CVPRW_2026_paper.pdf#page=1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openaccess.thecvf.com/content/CVPR2026W/NTIRE/html/Li_The_First_Challenge_on_Mobile_Real-World_Image_Super-Resolution_at_NTIRE_CVPRW_2026_paper.html",
+        "https://openaccess.thecvf.com/content/CVPR2026W/NTIRE/papers/Li_The_First_Challenge_on_Mobile_Real-World_Image_Super-Resolution_at_NTIRE_CVPRW_2026_paper.pdf#page=1",
+        "https://arxiv.org/html/2604.17306v1",
+        "https://cvlai.net/ntire/2026/",
+        "https://cs.sjtu.edu.cn/en/jiaoshiml/zhangyulun.html"
+      ],
+      "identity_evidence": "CVF 正式论文将 Yulun Zhang 列为组织者和通讯作者。同题作者稿的组织者名单、合作者及通讯信息与作者档案对应。",
+      "venue": "NTIRE 2026"
+    },
+    {
+      "title": "The First Challenge on Remote Sensing Infrared Image Super-Resolution at NTIRE 2026: Benchmark Results and Method Overview",
+      "url": "https://openaccess.thecvf.com/content/CVPR2026W/NTIRE/papers/Liu_The_First_Challenge_on_Remote_Sensing_Infrared_Image_Super-Resolution_at_CVPRW_2026_paper.pdf#page=1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openaccess.thecvf.com/content/CVPR2026W/NTIRE/html/Liu_The_First_Challenge_on_Remote_Sensing_Infrared_Image_Super-Resolution_at_CVPRW_2026_paper.html",
+        "https://openaccess.thecvf.com/content/CVPR2026W/NTIRE/papers/Liu_The_First_Challenge_on_Remote_Sensing_Infrared_Image_Super-Resolution_at_CVPRW_2026_paper.pdf#page=1",
+        "https://arxiv.org/html/2604.21312v1",
+        "https://cvlai.net/ntire/2026/",
+        "https://cs.sjtu.edu.cn/en/jiaoshiml/zhangyulun.html"
+      ],
+      "identity_evidence": "CVF 正式论文将 Yulun Zhang 列为组织者和通讯作者。同题作者稿的组织者名单、合作者及通讯信息与作者档案对应。",
+      "venue": "NTIRE 2026"
+    },
+    {
+      "title": "The Second Challenge on Real-World Face Restoration at NTIRE 2026: Methods and Results",
+      "url": "https://openaccess.thecvf.com/content/CVPR2026W/NTIRE/papers/Wang_The_Second_Challenge_on_Real-World_Face_Restoration_at_NTIRE_2026_CVPRW_2026_paper.pdf#page=1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openaccess.thecvf.com/content/CVPR2026W/NTIRE/html/Wang_The_Second_Challenge_on_Real-World_Face_Restoration_at_NTIRE_2026_CVPRW_2026_paper.html",
+        "https://openaccess.thecvf.com/content/CVPR2026W/NTIRE/papers/Wang_The_Second_Challenge_on_Real-World_Face_Restoration_at_NTIRE_2026_CVPRW_2026_paper.pdf#page=1",
+        "https://arxiv.org/html/2604.10532v1",
+        "https://cvlai.net/ntire/2026/",
+        "https://cs.sjtu.edu.cn/en/jiaoshiml/zhangyulun.html"
+      ],
+      "identity_evidence": "CVF 正式论文将 Yulun Zhang 列为组织者和通讯作者。同题作者稿的组织者名单、合作者及通讯信息与作者档案对应。",
+      "venue": "NTIRE 2026"
+    },
+    {
+      "title": "Grounding-IQA: Grounding Multimodal Language Model for Image Quality Assessment",
+      "url": "https://zheng-chen.cn/Grounding-IQA/",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=yEpE0QPpf8",
+        "https://zheng-chen.cn/Grounding-IQA/",
+        "https://proceedings.iclr.cc/paper_files/paper/2026/hash/42f23b6ed414b846a46c8db43509cb92-Abstract-Conference.html",
+        "https://cs.sjtu.edu.cn/en/jiaoshiml/zhangyulun.html"
+      ],
+      "identity_evidence": "ICLR 正式论文与共同第一作者项目的完整署名一致。项目单独标明 Yulun Zhang 的上海交通大学单位并链接其个人档案。",
+      "venue": "ICLR 2026"
+    },
+    {
+      "title": "Quantized Visual Geometry Grounded Transformer",
+      "url": "https://arxiv.org/html/2509.21302v1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=Xzcllrc6gb",
+        "https://arxiv.org/html/2509.21302v1",
+        "https://cs.sjtu.edu.cn/en/jiaoshiml/zhangyulun.html"
+      ],
+      "identity_evidence": "ICLR 公开作者名单与固定作者稿的全体署名对应，作者稿标明 Yulun Zhang 的上海交通大学单位。",
+      "venue": "ICLR 2026"
+    },
+    {
+      "title": "QuantSparse: Comprehensively Compressing Video Diffusion Transformer with Model Quantization and Attention Sparsification",
+      "url": "https://arxiv.org/html/2509.23681v1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=4TAG3aQljJ",
+        "https://arxiv.org/html/2509.23681v1",
+        "https://cs.sjtu.edu.cn/en/jiaoshiml/zhangyulun.html"
+      ],
+      "identity_evidence": "ICLR 公开作者名单与固定作者稿的全体署名对应，作者稿标明 Yulun Zhang 的上海交通大学单位。",
+      "venue": "ICLR 2026"
+    },
+    {
+      "title": "VividFace: High-Quality and Efficient One-Step Diffusion For Video Face Enhancement",
+      "url": "https://arxiv.org/pdf/2509.23584v1#page=1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=qCEfTg5nUx",
+        "https://arxiv.org/pdf/2509.23584v1#page=1",
+        "https://cs.sjtu.edu.cn/en/jiaoshiml/zhangyulun.html"
+      ],
+      "identity_evidence": "固定作者稿题名及九位作者与 ICLR 公开撤回稿一致。首页将 Yulun Zhang 的单位列为上海交通大学。",
+      "venue": "ICLR 2026"
     }
   ],
   "excluded_records": [
@@ -734,6 +969,20 @@
         "https://rainy-london.github.io/LightAIR/"
       ],
       "publisher_source_sha256": "13001144d9f719233b09f55f05ea1bfd244e9575442a73d43d6261a88f4acb75"
+    },
+    {
+      "title": "Online Guidance Graph Optimization for Lifelong Multi-Agent Path Finding",
+      "url": "https://ojs.aaai.org/index.php/AAAI/article/download/33614/35769#page=1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://doi.org/10.1609/aaai.v39i14.33614",
+        "https://ojs.aaai.org/index.php/AAAI/article/download/33614/35769#page=1",
+        "https://yulunzhang.net/",
+        "https://www.cs.sjtu.edu.cn/en/jiaoshiml/zhangyulun.html",
+        "https://cs.sjtu.edu.cn/en/jiaoshiml/zhangyulun.html"
+      ],
+      "identity_evidence": "正式论文作者为卡内基梅隆大学机器人研究所的同名研究者，其个人档案列出该论文及卡内基梅隆大学学籍。上海交通大学的机构档案所列学术经历对应另一位作者。",
+      "key": "aaai/2025/33f8da934d406f6925d8e4c3"
     }
   ]
 }

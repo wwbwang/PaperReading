@@ -1,5 +1,5 @@
 {
-  "retrieved_at": "2026-12-03T08:10:41.542788+00:00",
+  "retrieved_at": "2026-12-03T12:09:37.549807+00:00",
   "sources": [
     {
       "url": "https://research.cuhk.edu.hk/en/persons/dahua-lin/",
@@ -740,6 +740,20 @@
       ],
       "identity_evidence": "大学机构档案确认 ORCID；作者在该档案登记的官方会议页面所列题名及署名与本地记录一致。",
       "publisher_source_sha256": "f447864b90d4a3e14c0f7513b384e402023ce303112fe45fb6e320170418a5cc"
+    },
+    {
+      "title": "MinerU2.5-Pro: Pushing the Limit of Document Parsing via a Calibrated Evaluation-Data Flywheel",
+      "url": "https://neurips.cc/virtual/2026/poster/139545",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=JfJ4tqahba",
+        "https://neurips.cc/virtual/2026/poster/139545",
+        "https://arxiv.org/pdf/2604.04771v1#page=1",
+        "https://orcid.org/0000-0002-8865-7896",
+        "https://research.cuhk.edu.hk/en/persons/dahua-lin/"
+      ],
+      "identity_evidence": "NeurIPS Spotlight 日程与作者稿对应，多位主要作者及 Dahua Lin 的署名一致。作者稿用早期副题，标注 Dahua Lin 为上海人工智能实验室通讯作者，其公开 ORCID 记录列出该任职。",
+      "venue": "NeurIPS 2026"
     }
   ]
 }

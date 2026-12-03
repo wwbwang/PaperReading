@@ -1,5 +1,5 @@
 {
-  "retrieved_at": "2026-12-03T09:02:17.959536+00:00",
+  "retrieved_at": "2026-12-03T12:05:07.781814+00:00",
   "sources": [
     {
       "url": "https://homepage.hit.edu.cn/wangmengzuo?lang=zh",
@@ -687,6 +687,66 @@
       ],
       "identity_evidence": "会议海报名单与正式 DOI 均公开列出 Wangmeng Zuo。作者稿在同一题名下明确列出其哈尔滨工业大学单位，并比正式名单多列一位共同作者。",
       "venue": "AAAI 2025 正式论文"
+    },
+    {
+      "title": "LoViC: Efficient Long Video Generation with Context Compression",
+      "url": "https://openaccess.thecvf.com/content/CVPR2026F/papers/Jiang_LoViC_Efficient_Long_Video_Generation_with_Context_Compression_CVPRF_2026_paper.pdf#page=1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openaccess.thecvf.com/content/CVPR2026F/html/Jiang_LoViC_Efficient_Long_Video_Generation_with_Context_Compression_CVPRF_2026_paper.html",
+        "https://openaccess.thecvf.com/content/CVPR2026F/papers/Jiang_LoViC_Efficient_Long_Video_Generation_with_Context_Compression_CVPRF_2026_paper.pdf#page=1",
+        "https://homepage.hit.edu.cn/wangmengzuo?lang=zh"
+      ],
+      "identity_evidence": "CVPR Findings 正式论文首页将通讯作者 Wangmeng Zuo 署名为哈尔滨工业大学。",
+      "venue": "CVPR 2026"
+    },
+    {
+      "title": "Color3D: Controllable and Consistent 3D Colorization with Personalized Colorizer",
+      "url": "https://arxiv.org/pdf/2510.10152v1#page=1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=2aPK9PxPUq",
+        "https://arxiv.org/pdf/2510.10152v1#page=1",
+        "https://homepage.hit.edu.cn/wangmengzuo?lang=zh"
+      ],
+      "identity_evidence": "ICLR 正式署名与固定作者稿的完整署名一致，作者稿注明 Wangmeng Zuo 的哈尔滨工业大学单位。",
+      "venue": "ICLR 2026"
+    },
+    {
+      "title": "PreferThinker: Reasoning-based Personalized Image Preference Assessment",
+      "url": "https://arxiv.org/html/2511.00609v1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=iFrdyBKMff",
+        "https://arxiv.org/html/2511.00609v1",
+        "https://homepage.hit.edu.cn/wangmengzuo?lang=zh"
+      ],
+      "identity_evidence": "会议公开署名与作者稿、作者项目的完整署名一致，作者稿注明 Wangmeng Zuo 的哈尔滨工业大学单位。",
+      "venue": "ICLR 2026"
+    },
+    {
+      "title": "SelfDRSC++: Self-supervised dual reversed rolling shutter correction via video interpolation",
+      "url": "https://arxiv.org/html/2408.11411v2",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://doi.org/10.1016/j.patcog.2026.114636",
+        "https://arxiv.org/html/2408.11411v2",
+        "https://homepage.hit.edu.cn/wangmengzuo?lang=zh"
+      ],
+      "identity_evidence": "正式出版 DOI、题名及六位署名均与固定版作者稿核对一致。作者稿列出 Wangmeng Zuo 的哈尔滨工业大学单位。",
+      "venue": "Pattern Recognition 2026"
+    },
+    {
+      "title": "OPERA: An Agent for Image Restoration with End-to-End Planning–Execution Optimization",
+      "url": "https://arxiv.org/html/2605.22104v1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openreview.net/forum?id=r7MoK2h7x4",
+        "https://arxiv.org/html/2605.22104v1",
+        "https://homepage.hit.edu.cn/wangmengzuo?lang=zh"
+      ],
+      "identity_evidence": "会议正式署名与固定作者稿对应，日程题名省略 Joint。作者稿将通讯作者 Wangmeng Zuo 署名为哈尔滨工业大学。",
+      "venue": "NeurIPS 2026"
     }
   ]
 }

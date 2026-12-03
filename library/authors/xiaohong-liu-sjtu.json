@@ -1,5 +1,5 @@
 {
-  "retrieved_at": "2026-12-02T08:43:27.287589+00:00",
+  "retrieved_at": "2026-12-03T12:05:07.781814+00:00",
   "sources": [
     {
       "url": "https://www.cs.sjtu.edu.cn/en/jiaoshiml/liuxiaohong.html",
@@ -522,6 +522,44 @@
         "https://jhc.sjtu.edu.cn/~xiaohongliu/papers/2025CMCBench.pdf"
       ],
       "publisher_source_sha256": "08ce810541cd2609ac0d4cfb55ebb198f5c8998efc443c48e9e3cd28f3976402"
+    },
+    {
+      "title": "Learning to Wander: Improving the Global Image Geolocation Ability of LMMs via Actionable Reasoning",
+      "url": "https://openaccess.thecvf.com/content/CVPR2026F/papers/Zheng_Learning_to_Wander_Improving_the_Global_Image_Geolocation_Ability_of_CVPRF_2026_paper.pdf#page=1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openaccess.thecvf.com/content/CVPR2026F/html/Zheng_Learning_to_Wander_Improving_the_Global_Image_Geolocation_Ability_of_CVPRF_2026_paper.html",
+        "https://openaccess.thecvf.com/content/CVPR2026F/papers/Zheng_Learning_to_Wander_Improving_the_Global_Image_Geolocation_Ability_of_CVPRF_2026_paper.pdf#page=1",
+        "https://www.cs.sjtu.edu.cn/en/jiaoshiml/liuxiaohong.html"
+      ],
+      "identity_evidence": "CVPR Findings 正式论文首页将 Xiaohong Liu 列在上海交通大学，同一作者的机构档案与论文署名对应。",
+      "venue": "CVPR 2026"
+    }
+  ],
+  "excluded_records": [
+    {
+      "title": "MULTIBENCH++: A Unified and Comprehensive Multimodal Fusion Benchmarking Across Specialized Domains",
+      "url": "https://ojs.aaai.org/index.php/AAAI/article/download/39963/43924#page=1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://doi.org/10.1609/aaai.v40i32.39963",
+        "https://ojs.aaai.org/index.php/AAAI/article/download/39963/43924#page=1",
+        "https://www.cs.sjtu.edu.cn/en/jiaoshiml/liuxiaohong.html"
+      ],
+      "identity_evidence": "AAAI 正式论文的编号署名及通讯信息将该同名作者对应至深圳大学医学人工智能研究所。与上海交通大学的刘笑宏机构档案交叉核对。",
+      "key": "aaai/2026/54908b9fa914ae3e3758f628"
+    },
+    {
+      "title": "CoPRA: Bridging Cross-domain Pretrained Sequence Models with Complex Structures for Protein-RNA Binding Affinity Prediction",
+      "url": "https://ojs.aaai.org/index.php/AAAI/article/download/32001/34156#page=1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://doi.org/10.1609/aaai.v39i1.32001",
+        "https://ojs.aaai.org/index.php/AAAI/article/download/32001/34156#page=1",
+        "https://www.cs.sjtu.edu.cn/en/jiaoshiml/liuxiaohong.html"
+      ],
+      "identity_evidence": "AAAI 正式论文的编号署名及通讯信息将该同名作者对应至伦敦大学学院癌症研究所。与上海交通大学的刘笑宏机构档案交叉核对。",
+      "key": "aaai/2025/0d5d5e225473e5c70e32f9c8"
     }
   ]
 }

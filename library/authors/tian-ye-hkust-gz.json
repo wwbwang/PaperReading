@@ -1,5 +1,5 @@
 {
-  "retrieved_at": "2026-12-03T10:55:00.184447+00:00",
+  "retrieved_at": "2026-12-03T12:09:37.544828+00:00",
   "sources": [
     {
       "url": "https://owen718.github.io/pubs/",
@@ -275,6 +275,19 @@
       ],
       "identity_evidence": "香港浸会大学的正式成果记录与 IEEE 出版 DOI 核对一致，Tian Ye 的作者履历收录该篇 TPAMI 论文，固定版作者稿标明其香港科技大学（广州）单位。",
       "venue": "TPAMI 2026"
+    },
+    {
+      "title": "Bringing RNNs Back to Efficient Open-Ended Video Understanding",
+      "url": "https://openaccess.thecvf.com/content/ICCV2025/papers/Xu_Bringing_RNNs_Back_to_Efficient_Open-Ended_Video_Understanding_ICCV_2025_paper.pdf#page=1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openaccess.thecvf.com/content/ICCV2025/html/Xu_Bringing_RNNs_Back_to_Efficient_Open-Ended_Video_Understanding_ICCV_2025_paper.html",
+        "https://openaccess.thecvf.com/content/ICCV2025/papers/Xu_Bringing_RNNs_Back_to_Efficient_Open-Ended_Video_Understanding_ICCV_2025_paper.pdf#page=1",
+        "https://weilixu.com/assets/pdf/LongVidRWKV.pdf#page=1",
+        "https://owen718.github.io/"
+      ],
+      "identity_evidence": "CVF 正式论文首页将 Tian Ye 的单位列为香港科技大学（广州）。第一作者公开稿与正式论文的六位作者及单位一致。",
+      "venue": "ICCV 2025"
     }
   ],
   "excluded_records": [
@@ -383,6 +396,19 @@
       "identity_evidence": "PMLR 正式论文将通讯作者 Ye Tian 的单位和联系信息列为北京邮电大学。",
       "publisher_source_sha256": "da448348620dc3cc5273421ca24bd809880cc6d2ce739d4fba73e64feb169ffa",
       "key": "icml/2026/pt7x2tJm4L"
+    },
+    {
+      "title": "PocketLLM: Ultimate Compression of Large Language Models via Meta Networks",
+      "url": "https://ojs.aaai.org/index.php/AAAI/article/download/40610/44571#page=1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://doi.org/10.1609/aaai.v40i39.40610",
+        "https://ojs.aaai.org/index.php/AAAI/article/download/40610/44571#page=1",
+        "https://arxiv.org/html/2511.17637v1",
+        "https://owen718.github.io/"
+      ],
+      "identity_evidence": "AAAI 正式论文及同题作者稿将第一作者署名为 Ye Tian，单位为华为诺亚方舟实验室。此记录是由姓氏和名字互换检出的同名候选。",
+      "key": "aaai/2026/419d100932110aaea1049a53"
     }
   ]
 }

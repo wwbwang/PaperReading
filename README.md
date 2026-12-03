@@ -784,6 +784,8 @@ NeurIPS 2026 的 RipBench 已按正式日程、固定版作者稿与维尔茨堡
 
 同日又从 ICML 正式论文、作者团队材料与不同届次的公开署名中核实 8 条关联，排除 25 条同名候选，合计 1,015 条已核实、329 条待核实。QuantDemoire 和 VideoEval 的各届记录沿用各自的署名和决定。InfVSR 与 LUVE 的详情已加入按正式题名和全体署名核对的固定 arXiv 版本。 [InfVSR 正式论文](https://proceedings.mlr.press/v306/zhang26dm.html) · [LUVE 正式论文](https://proceedings.mlr.press/v306/zhao26d.html) · [QuantDemoire 作者稿](https://arxiv.org/abs/2510.04066v3) · [VideoEval 团队项目](https://github.com/MCG-NJU/VideoEval)
 
+12 月 3 日按正式论文首页、公开署名和机构档案，核实张宇伦、左旺孟、刘笑宏、Tian Ye 和林达华的 27 条论文关联，排除 4 条同名候选。作者跟踪共 1,042 条已核实、298 条待核实。张宇伦的 19 条包括 3 项 NTIRE 组委会报告；VividFace 保留 ICLR 撤回状态。MinerU2.5-Pro 采用 NeurIPS 日程题名，林达华的上海人工智能实验室署名通过固定作者稿及 ORCID 记录核实。 [Grounding-IQA 作者项目](https://zheng-chen.cn/Grounding-IQA/) · [LoViC 正式论文](https://openaccess.thecvf.com/content/CVPR2026F/papers/Jiang_LoViC_Efficient_Long_Video_Generation_with_Context_Compression_CVPRF_2026_paper.pdf#page=1) · [Tian Ye 正式署名](https://openaccess.thecvf.com/content/ICCV2025/papers/Xu_Bringing_RNNs_Back_to_Efficient_Open-Ended_Video_Understanding_ICCV_2025_paper.pdf#page=1) · [林达华 ORCID](https://orcid.org/0000-0002-8865-7896)
+
 ```bash
 # 论文库重建会同步更新作者索引；仅刷新首页及本地作者关联：
 python scripts/build_library.py --portal-only
