@@ -189,7 +189,11 @@ def openalex_abstract(index):
     words = sorted((position, word) for word, positions in index.items() for position in positions)
     if any(position != expected for expected, (position, _) in enumerate(words)):
         return ''
-    return ' '.join(word for _, word in words)
+    text = ' '.join(word for _, word in words)
+    # Some indexed records start at the acknowledgments section of the paper.
+    if re.match(r'^Acknowledg(?:e)?ments?[.:\s–—-]*(?:This (?:work|research|study)\b|The authors\b)', text, re.I):
+        return ''
+    return text
 
 
 def openalex_doi_url(doi):

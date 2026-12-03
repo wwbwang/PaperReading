@@ -406,6 +406,13 @@ class AbstractBackfillTests(unittest.TestCase):
         self.assertEqual(openalex_abstract({'a': [0, 2], 'b': [1]}), 'a b a')
         self.assertEqual(openalex_abstract({'a': [0, 2]}), '')
 
+    def test_openalex_ignores_misfiled_acknowledgments(self):
+        for text in ('AcknowledgmentThis work has received funding.',
+                     'Acknowledgements: The authors thank the reviewers.'):
+            self.assertEqual(openalex_abstract({word: [i] for i, word in enumerate(text.split())}), '')
+        text = 'Acknowledgment of reviewer feedback improves reproducibility.'
+        self.assertEqual(openalex_abstract({word: [i] for i, word in enumerate(text.split())}), text)
+
     def test_openalex_backfill_checks_both_doi_and_title(self):
         from scripts.abstract_backfill import from_openalex, openalex_doi_url
 
