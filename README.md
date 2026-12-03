@@ -389,6 +389,8 @@ CVPR 2026 Findings 本轮核对完成后，再次独立恢复全部 218 个文�
 
 补入 CVPR 2025 的 245 篇作者关键词后，再次独立恢复 218 个文件，核对 156,249 条论文记录及其中 99,783 条带来源的关键词记录。
 
+补入 ICCV 2025 的下一批关键词后，再次独立恢复 218 个文件，核对了 156,249 条论文、100,026 条带关键词的记录以及 ICCV 2025 的全部题名别名。
+
 ## 抓取、更新与运行
 
 抓取和服务脚本使用 Python 3.10+ 标准库；网站构建使用已安装的 Data 仪表盘组件及 Node.js 24。首次构建单篇阅读器时会按 `tools/reader/package-lock.json` 安装依赖，也可先运行 `npm ci --prefix tools/reader`。以下命令在项目根目录执行。抓取器默认年份为 **2027**；网站构建默认同时生成 **2026 和 2027**。
@@ -859,6 +861,8 @@ ICASSP 和 ICIP 的受邀期刊展示可用 `python -m scripts.collect_ieee_keyw
 CVPR 2026 Findings 再核实 184 篇作者关键词，该赛道 941 篇论文中已有 668 篇附作者关键词。CVPR 2026 主会的词云继续从题名和摘要提取主题。 [IEEE Xplore 关键词示例](https://ieeexplore.ieee.org/abstract/document/11698263/keywords)
 
 ICCV 2025 主会再核实 184 篇作者关键词，该届累计 630 篇。CoTracker3 和 FinMMR 的 IEEE 题名与完整署名、出版 DOI、CVF 论文入口逐项核对，两个出版题名也可搜索。 [IEEE Xplore 关键词示例](https://ieeexplore.ieee.org/abstract/document/11444747/keywords) · [CoTracker3 出版记录](https://doi.org/10.1109/iccv51701.2025.00568) · [FinMMR 出版记录](https://doi.org/10.1109/iccv51701.2025.00311)
+
+再从 IEEE Xplore 核实 ICCV 2025 的 243 篇作者关键词，该届累计 873 篇。按论文 DOI、文章编号和完整署名核实 7 个 IEEE 题名变体，均可与原 CVF 题名分别检索到同一论文。 [Beyond the Frame 出版登记](https://doi.org/10.1109/iccv51701.2025.01330) · [Urban Scene Rendering 出版登记](https://doi.org/10.1109/iccv51701.2025.02698)
 
 CVPR 2026 Findings 已核查 941 篇对应的 IEEE 页面，最终有 694 篇收录作者关键词。另有一篇的 CVF 和 IEEE 版本页码一致，IEEE 与 Crossref 均列出 CVF 署名中的前四位作者。站内补入其 IEEE 关键词和可搜索题名，作者列表沿用 CVF 正式论文集。 [CVF Findings 论文集](https://openaccess.thecvf.com/CVPR2026F?day=all) · [IEEE 出版记录](https://doi.org/10.1109/cvprf71909.2026.00200)
 
