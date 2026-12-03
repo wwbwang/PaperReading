@@ -35665,7 +35665,14 @@
     "arxiv_url": "https://arxiv.org/abs/2611.14731v1",
     "arxiv_title": "A New Framework for Quantum Reinforcement Learning",
     "arxiv_author_roster_hash": "fa964089486f277f082119033aa254a0b5ef380fe8dcf6c7683ffea2dfefa223",
-    "source_url": "https://api.datacite.org/dois/10.48550/arxiv.2611.14731"
+    "source_url": "https://api.datacite.org/dois/10.48550/arxiv.2611.14731",
+    "related_source": {
+      "title": "A New Framework for Quantum Reinforcement Learning",
+      "original_url": "https://neurips.cc/virtual/2026/poster/149569",
+      "url": "https://neurips.cc/media/PosterPDFs/NeurIPS%202026/149569.png",
+      "label": "NeurIPS 官方海报",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/149569"
+    }
   },
   "pBNwXqI5Q2": {
     "arxiv_url": "https://arxiv.org/abs/2611.04352v1",
@@ -69725,6 +69732,33 @@
       "url": "https://github.com/XiuchuanLi/NeurIPS2026-agnostic-proxy",
       "label": "官方摘要列出的代码",
       "evidence_url": "https://neurips.cc/virtual/2026/poster/149771"
+    }
+  },
+  "7TZx0YOrdx": {
+    "related_source": {
+      "title": "Towards Better Generalization in Lifelong Person Re-Identification with Flatness-Aware Learning",
+      "original_url": "https://neurips.cc/virtual/2026/poster/155207",
+      "url": "https://neurips.cc/media/PosterPDFs/NeurIPS%202026/155207.png",
+      "label": "NeurIPS 官方海报",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/155207"
+    }
+  },
+  "blZs0Iw2sU": {
+    "related_source": {
+      "title": "MetaPI: Constructing Prompt Injection Benchmarks from Any Agent Benchmarks",
+      "original_url": "https://openreview.net/forum?id=blZs0Iw2sU",
+      "url": "https://neurips.cc/media/PosterPDFs/NeurIPS%202026/139257.png",
+      "label": "NeurIPS 官方海报",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/139257"
+    }
+  },
+  "jsG2UV3YqP": {
+    "related_source": {
+      "title": "Extending ROC Analysis to Uncertainty-Aware Risk Prediction with an Interval-Based AUC (iAUC)",
+      "original_url": "https://neurips.cc/virtual/2026/poster/150218",
+      "url": "https://neurips.cc/media/PosterPDFs/NeurIPS%202026/150218.png",
+      "label": "NeurIPS 官方海报",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/150218"
     }
   }
 }
