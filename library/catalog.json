@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T23:37:02.263436+00:00",
+  "generated_at": "2026-12-03T23:46:35.368527+00:00",
   "venues": 24,
   "datasets": [
     {
@@ -383,7 +383,7 @@
       "source_label": "会议官方录用名单／论文集",
       "status": "available",
       "message": "已缓存公开记录；字段覆盖见下方统计。",
-      "sha256": "528b27cd188d09362a1f7c2c466a9a5f5aafbab459c42c34514afd29ca6d7449",
+      "sha256": "f468c325effdff606af364129025a6aa5d04ab208ad1d11ad338562af38566db",
       "paper_count": 405,
       "abstract_count": 405,
       "author_count": 405,
@@ -394,7 +394,7 @@
       "preprint_abstract_count": 0,
       "external_abstract_count": 0,
       "manifest_path": "library/bmvc/2026/manifest.json",
-      "manifest_sha256": "4314e172dd9e4387c94d7fa193057fff37c6b5560030bf8f223adc8504726317",
+      "manifest_sha256": "1637a1454fc947dc6525bfe195650ab7e12d3129943974e7598a1fef0cfee69a",
       "raw_response_count": 1
     },
     {

@@ -2,7 +2,7 @@ const AWARDS = [
   "Best Paper", "Best Paper Honorable Mention", "Best Paper (Algorithms)", "Best Paper (Applications)",
   "Outstanding Paper", "Outstanding Position Paper", "Outstanding Position Paper Honorable Mention",
   "Best Student Paper", "Best Student Paper Honorable Mention", "Best Industry Paper", "Best Industry Paper Finalist", "Best Poster", "Best Presentation",
-  "Best Work in Progress Paper",
+  "Best Work in Progress Paper", "Sustainability Research Award",
   "Best Open Source Software", "Best Interactive Art", "Honorable Mention – Interactive Art",
   "Best Demo", "Best Demo Runner-Up", "Best Demo Finalist", "Most Popular Demo", "Best Interactive Experience Demo",
   "Student Abstract Award", "Doctoral Consortium Best Poster",

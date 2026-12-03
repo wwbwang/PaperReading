@@ -1627,11 +1627,13 @@
     },
     "officialCounts": {
       "Oral": 25,
-      "Poster": 379
+      "Poster": 379,
+      "Sustainability Research Award": 1
     },
     "groupSources": {
       "Oral": "https://bmvc2026.bmva.org/programme/programme/",
-      "Poster": "https://bmvc2026.bmva.org/programme/programme/"
+      "Poster": "https://bmvc2026.bmva.org/programme/programme/",
+      "Sustainability Research Award": "https://thanhhff.github.io/assets/pdf/award/2026_11_BMVC.pdf"
     },
     "authoritative": [
       "Oral"
@@ -1643,6 +1645,9 @@
       "https://bmvc2026.bmva.org/programme/wednesday/"
     ],
     "groupIds": {
+      "Sustainability Research Award": [
+        "bmvc-2026-225"
+      ],
       "Poster": [
         "bmvc-2026-9",
         "bmvc-2026-12",
@@ -2025,8 +2030,11 @@
         "bmvc-2026-1868"
       ]
     },
-    "note": "按官方逐日日程的论文编号核对，六场海报有 379 篇，五场口头报告有 25 篇。录取名单和正式论文集另列第 37 号论文，尚未核实其展示场次。",
+    "note": "按官方逐日日程的论文编号核对，六场海报有 379 篇，五场口头报告有 25 篇。录取名单和正式论文集另列第 37 号论文，尚未核实其展示场次。Sustainability Research Award 按大会与 Lloyds Banking Group 共同颁发的证书核对。",
     "groupEvidence": {
+      "Sustainability Research Award": {
+        "bmvc-2026-225": "https://thanhhff.github.io/assets/pdf/award/2026_11_BMVC.pdf"
+      },
       "Oral": {
         "bmvc-2026-1015": "https://bmvc2026.bmva.org/programme/tuesday/#:~:text=Gated%20Spatial%20Redundancy%20Projection%20for%20Pathology%20Transformer%20Attentions",
         "bmvc-2026-1046": "https://bmvc2026.bmva.org/programme/wednesday/#:~:text=CANDLE%3A%20Test%2DTime%20Debiasing%20of%20CLIP%20Against%20Typographic%20Attacks%20by%20Suppressing%20Text%2DSpotting%20Bias",

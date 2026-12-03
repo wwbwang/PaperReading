@@ -1,0 +1,15 @@
+{
+  "bmvc-2026-225": {
+    "arxiv_url": "https://arxiv.org/abs/2606.01549v2",
+    "arxiv_title": "ForestMamba: Sparse Mamba with Geometry-guided Queries for 3D Forest Point Cloud Segmentation",
+    "arxiv_author_roster_hash": "e0a3e97e826ffeec90db6dbbf1eac02d5407c2a524e85d35aa68c5bec848ab49",
+    "related_source": {
+      "title": "ForestMamba: Sparse Mamba with Geometry-guided Queries for 3D Forest Point Cloud Segmentation",
+      "original_url": "https://bmvc2026.bmva.org/proceedings/papers/paper_00225/",
+      "url": "https://github.com/thanhhff/ForestMamba",
+      "label": "作者代码",
+      "evidence_url": "https://arxiv.org/abs/2606.01549v2",
+      "verification_note": "BMVA 正式论文与固定版 arXiv 的题名及七位作者一致，作者稿直接链接此代码仓库。"
+    }
+  }
+}
