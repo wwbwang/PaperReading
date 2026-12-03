@@ -763,6 +763,8 @@ IJCV 和 ECCV 2026 优先使用 Springer 论文页展示的 Keywords 列表。IJ
 
 已保存逐篇关键词来源的记录，在展开详情和单篇阅读页提供「关键词来源」链接。链接指向核对过的出版方页面或作者稿。
 
+IEEE Xplore 的关键词补查按出版 DOI、文章编号和题名核对，只收录页面中标为 Author Keywords 的字段。运行 `python -m scripts.collect_ieee_keywords --editions tcsvt/2026 tpami/2026 icassp/2026 --limit 35` 可分批补查。`--limit` 限制每届的新增请求数，已保存的响应可直接复用。采集后运行对应届次的 `sync_library.py --apply-local` 和 `build_library.py` 更新网页。[IEEE 关键词字段说明](https://xplorestaging.ieee.org/Xplorehelp/ieee-xplore-training/working-with-documents)
+
 2026-11-27 核对了 ECCV 2026 收录的 2,835 篇记录。其中 2,374 篇有来源可查的关键词，另外 461 篇的 Springer 章节快照均未列出关键词栏。按会议 PDF 可检索的文本复核了其中 237 篇，232 篇未命中 “Keywords”，另外 5 篇只在正文中提到该词。剩余 224 篇中，223 篇未能检索 PDF，1 篇只有出版页入口。这些记录继续使用题名和摘要生成词云主题。[出版页示例](https://link.springer.com/chapter/10.1007/978-3-032-37211-6_10) · [正文提及关键词的 PDF 示例](https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/9008.pdf)
 
 PDF 开头不足以解析前两页时，可加 `--complete` 抓取并验证大小不超过 32 MiB 的完整官方 PDF。完整模式也会读取正文，用同一篇论文中的拼写还原换行拆开的关键词。

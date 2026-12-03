@@ -10,7 +10,7 @@ from ssl import SSLEOFError
 from unittest.mock import Mock, patch
 from urllib.error import HTTPError, URLError
 
-from scripts import collect_arxiv_keywords, collect_jmlr_keywords
+from scripts import collect_arxiv_keywords, collect_ieee_keywords, collect_jmlr_keywords
 from scripts.collect_eccv_keywords import PDFSizeLimit, fetch_manuscript, fetch_prefix, manuscript_keywords
 from scripts.paper_keywords import apply_manuscript_keywords, keyword_search_text, public_author_names
 
@@ -20,6 +20,21 @@ ROOT = Path(__file__).resolve().parents[1]
 
 
 class KeywordTests(unittest.TestCase):
+    def test_ieee_keywords_require_the_publication_and_author_group(self):
+        module = collect_ieee_keywords
+        data = {"articleNumber": 12345, "doi": "10.1109/Test.2026.100", "title": "Image &amp; Video Restoration",
+                "keywords": [{"type": "IEEE Keywords", "kwd": ["Training"]},
+                             {"type": "Index Terms", "kwd": ["Image processing"]},
+                             {"type": "Author Keywords", "kwd": ["Video restoration", "Noise &amp; blur"]}]}
+        page = "xplGlobal.document.metadata = " + json.dumps(data) + ";"
+        doi, title = data["doi"].lower(), "Image & Video Restoration"
+        metadata = module.ieee_document_metadata(page, doi, "12345", [title], module.title_key)
+        self.assertEqual(module.author_keywords(metadata), ["Video restoration", "Noise & blur"])
+        for expected in ((doi + "0", "12345", title), (doi, "12346", title), (doi, "12345", "Another paper")):
+            candidate_doi, number, candidate_title = expected
+            self.assertIsNone(module.ieee_document_metadata(page, candidate_doi, number, [candidate_title], module.title_key))
+        self.assertEqual(module.author_keywords({"keywords": data["keywords"][:2]}), [])
+
     def test_arxiv_request_pacing_caps_a_future_lock_timestamp(self):
         module = collect_arxiv_keywords
         with tempfile.TemporaryFile() as lock:

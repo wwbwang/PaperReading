@@ -83,6 +83,19 @@ def plain(markup):
     return unescape(re.sub(r'<[^>]+>', '', markup)).strip()
 
 
+def ieee_document_metadata(page, doi, number, titles, title_key):
+    match = re.search(r'\bxplGlobal\.document\.metadata\s*=\s*(?=\{)', page)
+    if match:
+        try:
+            data, _ = json.JSONDecoder().raw_decode(page, match.end())
+        except ValueError:
+            return None
+        if (str(data.get('doi', '')).lower() == doi and str(data.get('articleNumber')) == number
+                and title_key(data.get('title') or '') in {title_key(title) for title in titles}):
+            return data
+    return None
+
+
 def collect_ieee_abstracts(targets, fetch, put, title_key, *, journal_numbers=None):
     journal_numbers = journal_numbers or {}
     for rows in targets.values():
@@ -100,17 +113,11 @@ def collect_ieee_abstracts(targets, fetch, put, title_key, *, journal_numbers=No
                 if any(f'HTTP {code}' in str(exc) for code in (403, 418, 429)):
                     return
                 continue
-            match = re.search(r'\bxplGlobal\.document\.metadata\s*=\s*(?=\{)', page)
-            if not match:
-                continue
-            try:
-                data, _ = json.JSONDecoder().raw_decode(page, match.end())
-            except ValueError:
+            data = ieee_document_metadata(page, doi, number, [row['title']], title_key)
+            if not data:
                 continue
             text = data.get('abstract')
-            if (str(data.get('doi', '')).lower() == doi and str(data.get('articleNumber')) == number
-                    and title_key(data.get('title') or '') == title_key(row['title'])
-                    and isinstance(text, str) and text.strip() and not text.rstrip().endswith(('…', '...'))):
+            if isinstance(text, str) and text.strip() and not text.rstrip().endswith(('…', '...')):
                 put(row, text, 'IEEE Xplore 官方摘要', url)
 
 
