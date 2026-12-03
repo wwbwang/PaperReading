@@ -767,7 +767,7 @@ IEEE Xplore 的关键词补查按出版 DOI、文章编号和题名核对，只�
 
 12 月 3 日从 IEEE Xplore 为 TCSVT 2026 的 44 篇、TPAMI 2026 的 36 篇及 ICASSP 2026 的 36 篇补入作者关键词，共 116 篇。各条保存 DOI、文章编号、关键词页面与原始响应 SHA-256。三个年份页现有 44、59、66 篇带来源的关键词。 [IEEE Xplore 关键词示例](https://ieeexplore.ieee.org/abstract/document/11187310/keywords)
 
-同日核对 CVPR 2025 主会的 37 篇和 CVPR 2026 Findings 的 35 篇，分别补入 25 篇和 29 篇作者关键词。两批记录已加入关键词搜索和词云。 [CVPR 2025 IEEE 关键词示例](https://ieeexplore.ieee.org/abstract/document/11092762/keywords) · [CVPR 2026 Findings IEEE 关键词示例](https://ieeexplore.ieee.org/abstract/document/11697898/keywords)
+CVPR 2025 主会和 CVPR 2026 Findings 分两批核对，累计分别补入 71 篇和 82 篇作者关键词。第二批分别新增 46 篇和 53 篇。关键词已加入搜索和词云。 [CVPR 2025 IEEE 关键词示例](https://ieeexplore.ieee.org/abstract/document/11092762/keywords) · [CVPR 2026 Findings IEEE 关键词示例](https://ieeexplore.ieee.org/abstract/document/11697898/keywords)
 
 按 CVF 论文入口、IEEE DOI 和作者名单复核后，为 CVPR 2025 主会和 CVPR 2026 Findings 各补入 21 条可搜索的出版题名。OmniPSD 按 IEEE 和作者稿修正显示题名，保留 CVF 的 OminPSD 写法作为别名，并提供固定版作者稿入口。更新题名后可用 `--limit 0` 从已保存的 IEEE 页面重新核对关键词。 [IEEE 出版登记](https://doi.org/10.1109/cvprf71909.2026.00405) · [OmniPSD 作者稿](https://arxiv.org/abs/2512.09247v1)
 

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T20:06:52.019185+00:00",
+  "generated_at": "2026-12-03T20:14:36.893504+00:00",
   "venues": 24,
   "datasets": [
     {
@@ -432,11 +432,11 @@
       "source_label": "Paper Copilot 公开镜像 · 已核对 CVF 论文集",
       "status": "available",
       "message": "已缓存公开记录；字段覆盖见下方统计。",
-      "sha256": "1a98d3a84d751c66b8a1ad5c65ac2b1735be52bbe32f9e4f2dbc137075a50bd3",
+      "sha256": "8a79c287c5043f6ea869c5b818984899c2aec5fd71de3542f4d9c9941713aabf",
       "paper_count": 2871,
       "abstract_count": 2871,
       "author_count": 2871,
-      "keyword_count": 25,
+      "keyword_count": 71,
       "scored_count": 0,
       "abstract_supplement": "library/abstracts/cvpr-2025.jsonl",
       "program_supplement": "library/presentations/cvpr-2025-papers.jsonl",
@@ -445,7 +445,7 @@
       "external_abstract_count": 0,
       "keyword_supplement": "library/keywords/cvpr-2025.jsonl",
       "manifest_path": "library/cvpr/2025/manifest.json",
-      "manifest_sha256": "63fc1e741ac22eb9ae5f187aa6cc91b196eb431bb9d76f8fcddbfb19e5a27022",
+      "manifest_sha256": "19a24ffefc27912065aec89a743832a3205fc220856376984fd135825603bfad",
       "raw_response_count": 2
     },
     {
@@ -461,11 +461,11 @@
       "source_label": "CVF 官方公开论文集",
       "status": "available",
       "message": "已缓存公开记录；字段覆盖见下方统计。",
-      "sha256": "256d137e5dd34faf71f0b72a0f73689755d47b6d8af8b6dd6b4ece97f304e975",
+      "sha256": "95db4740b8a4639c646461b0f409230510b72066c9ffa0c207f37544597b2751",
       "paper_count": 5011,
       "abstract_count": 5011,
       "author_count": 5011,
-      "keyword_count": 29,
+      "keyword_count": 82,
       "scored_count": 0,
       "program_supplement": "library/presentations/cvpr-2026-papers.jsonl",
       "preprint_abstract_count": 0,
@@ -475,7 +475,7 @@
       "publication_supplement": "library/publications/cvpr-2026.jsonl",
       "keyword_supplement": "library/keywords/cvpr-2026.jsonl",
       "manifest_path": "library/cvpr/2026/manifest.json",
-      "manifest_sha256": "d3fbd8a4c35a8b44eccce156c0327622dd8c0fc17540e04fba2189ba72b2b4a1",
+      "manifest_sha256": "7a134583a7cd4ea4bafebd6b394221f4a4089eca812ae6bdee133402d263afca",
       "raw_response_count": 4985
     },
     {
