@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T16:38:04.134672+00:00",
+  "updated_at": "2026-12-03T16:54:54.292722+00:00",
   "years": [
     2025,
     2026,
@@ -7686,7 +7686,7 @@
       "publication_sources": {},
       "evidence_retrieved_at": "2026-12-03T16:03:59.053810+00:00",
       "verifiedCount": 57,
-      "candidateCount": 1,
+      "candidateCount": 0,
       "papers": [
         {
           "key": "cvpr/2026/5a33f8fe4d6f73302a2dfcf7",
@@ -8240,35 +8240,6 @@
           "paper_url": "https://openreview.net/forum?id=deplugB2m5",
           "pdf_url": "https://openreview.net/pdf?id=deplugB2m5",
           "rating_mean": 4.5,
-          "rating_count": 4,
-          "first_seen": "2026-11-18T03:05:07.745498+00:00"
-        },
-        {
-          "key": "iclr/2026/QpKXNYtF3x",
-          "id": "QpKXNYtF3x",
-          "title": "OS-Catalyst: Advancing Computer-Using Agents Efficiency through Adaptive Action Compression",
-          "venue": "iclr",
-          "venueLabel": "ICLR",
-          "year": 2026,
-          "status": "Withdraw",
-          "authors": [
-            "Xinfeng Yuan",
-            "Qiushi Sun",
-            "Yinghao Chen",
-            "Rui Li",
-            "Xuetian Chen",
-            "Siyu Yuan",
-            "Xintao Wang",
-            "Zichen Ding",
-            "Zonglin Li",
-            "Biqing Qi",
-            "Deqing Yang"
-          ],
-          "identity": "candidate",
-          "evidence_url": "",
-          "paper_url": "https://openreview.net/forum?id=QpKXNYtF3x",
-          "pdf_url": "https://openreview.net/pdf?id=QpKXNYtF3x",
-          "rating_mean": 3.5,
           "rating_count": 4,
           "first_seen": "2026-11-18T03:05:07.745498+00:00"
         },
@@ -10515,7 +10486,7 @@
       },
       "evidence_retrieved_at": "2026-12-03T14:55:32.899343+00:00",
       "verifiedCount": 29,
-      "candidateCount": 4,
+      "candidateCount": 3,
       "papers": [
         {
           "key": "pr/2027/053452a77c0c82096cff77b0",
@@ -10733,29 +10704,6 @@
           "paper_url": "https://openreview.net/forum?id=qrCAGOE483",
           "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/8ac80f6cdd1fffc43a4ba4ba49f40186-Paper-Conference.pdf",
           "rating_mean": 5.5,
-          "rating_count": 4,
-          "first_seen": "2026-11-24T11:41:30.588312+00:00"
-        },
-        {
-          "key": "iclr/2026/5882BZyFdS",
-          "id": "5882BZyFdS",
-          "title": "MultiLifeQA: A Multidimensional Lifestyle Question Answering Benchmark for Comprehensive Health Reasoning with LLMs",
-          "venue": "iclr",
-          "venueLabel": "ICLR",
-          "year": 2026,
-          "status": "Withdraw",
-          "authors": [
-            "Ye Tian",
-            "Zihao Wang",
-            "Onat Gungor",
-            "Xiaoran Fan",
-            "Tajana Rosing"
-          ],
-          "identity": "candidate",
-          "evidence_url": "",
-          "paper_url": "https://openreview.net/forum?id=5882BZyFdS",
-          "pdf_url": "https://openreview.net/pdf?id=5882BZyFdS",
-          "rating_mean": 2.0,
           "rating_count": 4,
           "first_seen": "2026-11-24T11:41:30.588312+00:00"
         },
@@ -11927,31 +11875,8 @@
       },
       "evidence_retrieved_at": "2026-12-03T16:18:04.720666+00:00",
       "verifiedCount": 52,
-      "candidateCount": 7,
+      "candidateCount": 3,
       "papers": [
-        {
-          "key": "pr/2027/d28db330089c27d3e10c201e",
-          "id": "d28db330089c27d3e10c201e",
-          "title": "SpikeHSA: Heterogeneous Space-Aligned Spiking Hashing for cross-modal retrieval",
-          "venue": "pr",
-          "venueLabel": "Pattern Recognition",
-          "year": 2027,
-          "status": "Published",
-          "authors": [
-            "Zhen Zhang",
-            "Yaochen Yang",
-            "Wenxin Huang",
-            "Lei Zhu",
-            "Xian Zhong"
-          ],
-          "identity": "candidate",
-          "evidence_url": "",
-          "paper_url": "https://doi.org/10.1016/j.patcog.2026.114979",
-          "pdf_url": "",
-          "rating_mean": null,
-          "rating_count": 0,
-          "first_seen": "2026-11-24T11:41:30.588312+00:00"
-        },
         {
           "key": "aaai/2026/599ab8c7efe2a3f1d9a4ec0f",
           "id": "599ab8c7efe2a3f1d9a4ec0f",
@@ -12237,33 +12162,6 @@
           "pdf_url": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/73.pdf",
           "rating_mean": null,
           "rating_count": 0,
-          "first_seen": "2026-11-24T11:41:30.588312+00:00"
-        },
-        {
-          "key": "iclr/2026/isNjWnVsUR",
-          "id": "isNjWnVsUR",
-          "title": "Anchor Frame Bridging for Coherent First-Last Frame Video Generation",
-          "venue": "iclr",
-          "venueLabel": "ICLR",
-          "year": 2026,
-          "status": "Poster",
-          "authors": [
-            "Xuehan Hou",
-            "Meng Fan",
-            "Pengchong Qiao",
-            "Zesen Cheng",
-            "Yian Zhao",
-            "Lei Zhu",
-            "Kaiwen Cheng",
-            "Chang Liu",
-            "Jie Chen"
-          ],
-          "identity": "candidate",
-          "evidence_url": "",
-          "paper_url": "https://openreview.net/forum?id=isNjWnVsUR",
-          "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/87654b1ef6dd2412c71a538944bafe07-Paper-Conference.pdf",
-          "rating_mean": 5.0,
-          "rating_count": 4,
           "first_seen": "2026-11-24T11:41:30.588312+00:00"
         },
         {
@@ -12617,53 +12515,6 @@
           "pdf_url": "https://openreview.net/pdf?id=fGUaeL5g1k",
           "rating_mean": 4.666666666666667,
           "rating_count": 3,
-          "first_seen": "2026-11-24T11:41:30.588312+00:00"
-        },
-        {
-          "key": "pr/2026/dff51904772b0e0010fbadaf",
-          "id": "dff51904772b0e0010fbadaf",
-          "title": "Prior-informed generative hashing under non-ideal semantic manifolds for cross-modal retrieval",
-          "venue": "pr",
-          "venueLabel": "Pattern Recognition",
-          "year": 2026,
-          "status": "Published",
-          "authors": [
-            "Zequn Wang",
-            "Fengling Li",
-            "Tianshi Wang",
-            "Guohua Dong",
-            "Guoli Yang",
-            "Lei Zhu"
-          ],
-          "identity": "candidate",
-          "evidence_url": "",
-          "paper_url": "https://doi.org/10.1016/j.patcog.2026.114345",
-          "pdf_url": "",
-          "rating_mean": null,
-          "rating_count": 0,
-          "first_seen": "2026-11-24T11:41:30.588312+00:00"
-        },
-        {
-          "key": "pr/2026/183abc0a7847582c2cdae4d0",
-          "id": "183abc0a7847582c2cdae4d0",
-          "title": "Unified stable and generalizable online hashing for cross-modal retrieval",
-          "venue": "pr",
-          "venueLabel": "Pattern Recognition",
-          "year": 2026,
-          "status": "Published",
-          "authors": [
-            "Yang Sun",
-            "Tianshi Wang",
-            "Fengling Li",
-            "Guohua Dong",
-            "Lei Zhu"
-          ],
-          "identity": "candidate",
-          "evidence_url": "",
-          "paper_url": "https://doi.org/10.1016/j.patcog.2026.114053",
-          "pdf_url": "",
-          "rating_mean": null,
-          "rating_count": 0,
           "first_seen": "2026-11-24T11:41:30.588312+00:00"
         },
         {
@@ -14566,7 +14417,7 @@
       "publication_sources": {},
       "evidence_retrieved_at": "2026-12-03T16:27:11.317957+00:00",
       "verifiedCount": 6,
-      "candidateCount": 6,
+      "candidateCount": 4,
       "papers": [
         {
           "key": "wacv/2027/ba33d67fa2ff43ab2b109c6b",
@@ -14619,29 +14470,6 @@
           "first_seen": "2026-11-28T06:37:31.282827+00:00"
         },
         {
-          "key": "cvpr/2026/e935562f5669aff6775eaad9",
-          "id": "e935562f5669aff6775eaad9",
-          "title": "Uncertainty-Aware Cross-Modal Opinion Interaction: A General Frameworkfor Visible-Infrared Vehicle and Person Re-Identification",
-          "venue": "cvpr",
-          "venueLabel": "CVPR",
-          "year": 2026,
-          "status": "Findings",
-          "authors": [
-            "Shihao Shan",
-            "Hongying Liu",
-            "Fanhua Shang",
-            "Qian Wang",
-            "Yang Song"
-          ],
-          "identity": "candidate",
-          "evidence_url": "",
-          "paper_url": "https://openaccess.thecvf.com/content/CVPR2026F/html/Shan_Uncertainty-Aware_Cross-Modal_Opinion_Interaction_A_General_Frameworkfor_Visible-Infrared_Vehicle_and_CVPRF_2026_paper.html",
-          "pdf_url": "https://openaccess.thecvf.com/content/CVPR2026F/papers/Shan_Uncertainty-Aware_Cross-Modal_Opinion_Interaction_A_General_Frameworkfor_Visible-Infrared_Vehicle_and_CVPRF_2026_paper.pdf",
-          "rating_mean": null,
-          "rating_count": 0,
-          "first_seen": "2026-11-29T12:18:20.109196+00:00"
-        },
-        {
           "key": "neurips/2026/Bg2k6Fsw2a",
           "id": "Bg2k6Fsw2a",
           "title": "HPE: Hallucinated Positive Entanglement for Backdoor Attacks in Federated Self-Supervised Learning",
@@ -14666,29 +14494,6 @@
           "pdf_url": "https://openreview.net/pdf?id=Bg2k6Fsw2a",
           "rating_mean": 3.3333333333333335,
           "rating_count": 3,
-          "first_seen": "2026-11-28T06:37:31.282827+00:00"
-        },
-        {
-          "key": "pr/2026/b4fe7efbdb0dfe4874d9e810",
-          "id": "b4fe7efbdb0dfe4874d9e810",
-          "title": "Cooperative meta-learning for incremental few-shot object detection in open urban environments",
-          "venue": "pr",
-          "venueLabel": "Pattern Recognition",
-          "year": 2026,
-          "status": "Published",
-          "authors": [
-            "Yuan Li",
-            "Chengyuan Zhang",
-            "Song Yang",
-            "Yin Zhang",
-            "Lin Yuanbo Wu"
-          ],
-          "identity": "candidate",
-          "evidence_url": "",
-          "paper_url": "https://doi.org/10.1016/j.patcog.2026.114275",
-          "pdf_url": "",
-          "rating_mean": null,
-          "rating_count": 0,
           "first_seen": "2026-11-28T06:37:31.282827+00:00"
         },
         {
@@ -15395,7 +15200,7 @@
       "publication_sources": {},
       "evidence_retrieved_at": "2026-12-03T16:27:11.317957+00:00",
       "verifiedCount": 82,
-      "candidateCount": 14,
+      "candidateCount": 11,
       "papers": [
         {
           "key": "aaai/2026/6fbb8e6b0344823abd786fec",
@@ -16022,32 +15827,6 @@
           "first_seen": "2026-11-29T05:53:24.825916+00:00"
         },
         {
-          "key": "iclr/2026/tKz0XEaZXw",
-          "id": "tKz0XEaZXw",
-          "title": "Co-EditBench: Human-Aligned Benchmark for Instruction-Based Image Editing with Multi-Dimensional Assessment",
-          "venue": "iclr",
-          "venueLabel": "ICLR",
-          "year": 2026,
-          "status": "Reject",
-          "authors": [
-            "Bowen Fu",
-            "pengxin zhan",
-            "Jiaqi Tang",
-            "Qing-Guo Chen",
-            "Guo-Hua Wang",
-            "Liangfu Cao",
-            "Lei Zhang",
-            "Wei Wei"
-          ],
-          "identity": "candidate",
-          "evidence_url": "",
-          "paper_url": "https://openreview.net/forum?id=tKz0XEaZXw",
-          "pdf_url": "https://openreview.net/pdf?id=tKz0XEaZXw",
-          "rating_mean": 5.0,
-          "rating_count": 4,
-          "first_seen": "2026-11-29T05:53:24.825916+00:00"
-        },
-        {
           "key": "iclr/2026/5WecBhuCyF",
           "id": "5WecBhuCyF",
           "title": "Curing the Transitivity Curse: Shortcut Logical Reasoning via A Priori Knowledge Compilation",
@@ -16068,27 +15847,6 @@
           "paper_url": "https://openreview.net/forum?id=5WecBhuCyF",
           "pdf_url": "https://openreview.net/pdf?id=5WecBhuCyF",
           "rating_mean": 3.0,
-          "rating_count": 4,
-          "first_seen": "2026-11-29T05:53:24.825916+00:00"
-        },
-        {
-          "key": "iclr/2026/qimCdFEgQU",
-          "id": "qimCdFEgQU",
-          "title": "Epigraph-Based Multigrid PINNs for Two-Player General-Sum Differential Games",
-          "venue": "iclr",
-          "venueLabel": "ICLR",
-          "year": 2026,
-          "status": "Reject",
-          "authors": [
-            "Lei Zhang",
-            "Xuefeng Wang",
-            "Ahmed H Qureshi"
-          ],
-          "identity": "candidate",
-          "evidence_url": "",
-          "paper_url": "https://openreview.net/forum?id=qimCdFEgQU",
-          "pdf_url": "https://openreview.net/pdf?id=qimCdFEgQU",
-          "rating_mean": 5.0,
           "rating_count": 4,
           "first_seen": "2026-11-29T05:53:24.825916+00:00"
         },
@@ -16954,29 +16712,6 @@
           "identity": "candidate",
           "evidence_url": "",
           "paper_url": "https://doi.org/10.1016/j.patcog.2026.113652",
-          "pdf_url": "",
-          "rating_mean": null,
-          "rating_count": 0,
-          "first_seen": "2026-11-29T05:53:24.825916+00:00"
-        },
-        {
-          "key": "tcsvt/2026/e1c6ed9eb6ce64032250b35d",
-          "id": "e1c6ed9eb6ce64032250b35d",
-          "title": "IR-SPC: Image Restoration With Starting Point Controlled Diffusion Model",
-          "venue": "tcsvt",
-          "venueLabel": "TCSVT",
-          "year": 2026,
-          "status": "Published",
-          "authors": [
-            "Cheng Yang",
-            "Lijing Liang",
-            "Shuo Liu",
-            "Lei Zhang",
-            "Zhixun Su"
-          ],
-          "identity": "candidate",
-          "evidence_url": "",
-          "paper_url": "https://doi.org/10.1109/tcsvt.2026.3686668",
           "pdf_url": "",
           "rating_mean": null,
           "rating_count": 0,
@@ -18423,7 +18158,7 @@
       "publication_sources": {},
       "evidence_retrieved_at": "2026-12-03T16:27:11.317957+00:00",
       "verifiedCount": 30,
-      "candidateCount": 7,
+      "candidateCount": 5,
       "papers": [
         {
           "key": "acmmm/2026/577fa3a4765d3555529ace4d",
@@ -19226,51 +18961,6 @@
           "paper_url": "https://openreview.net/forum?id=BpKbKeY0La",
           "pdf_url": "https://openreview.net/pdf?id=BpKbKeY0La",
           "rating_mean": 5.0,
-          "rating_count": 5,
-          "first_seen": "2026-11-29T05:53:24.825916+00:00"
-        },
-        {
-          "key": "iclr/2025/GI5cgzVjK6",
-          "id": "GI5cgzVjK6",
-          "title": "LLM Cascade with Multi-Objective Optimal Consideration",
-          "venue": "iclr",
-          "venueLabel": "ICLR",
-          "year": 2025,
-          "status": "Reject",
-          "authors": [
-            "Kai Zhang",
-            "Liqian Peng",
-            "Congchao Wang",
-            "Alec Go",
-            "Xiaozhong Liu"
-          ],
-          "identity": "candidate",
-          "evidence_url": "",
-          "paper_url": "https://openreview.net/forum?id=GI5cgzVjK6",
-          "pdf_url": "https://openreview.net/pdf?id=GI5cgzVjK6",
-          "rating_mean": 3.5,
-          "rating_count": 4,
-          "first_seen": "2026-11-29T05:53:24.825916+00:00"
-        },
-        {
-          "key": "iclr/2025/ZuazHmXTns",
-          "id": "ZuazHmXTns",
-          "title": "Problem-Parameter-Free Federated Learning",
-          "venue": "iclr",
-          "venueLabel": "ICLR",
-          "year": 2025,
-          "status": "Oral",
-          "authors": [
-            "Wenjing Yan",
-            "Kai Zhang",
-            "Xiaolu Wang",
-            "Xuanyu Cao"
-          ],
-          "identity": "candidate",
-          "evidence_url": "",
-          "paper_url": "https://iclr.cc/virtual/2025/poster/29194",
-          "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2025/file/f2543511e5f4d4764857f9ad833a977d-Paper-Conference.pdf",
-          "rating_mean": 7.6,
           "rating_count": 5,
           "first_seen": "2026-11-29T05:53:24.825916+00:00"
         },
@@ -29775,8 +29465,8 @@
       "identity_verified_at": "2026-11-29",
       "publication_sources": {},
       "evidence_retrieved_at": "2026-12-03T16:03:59.051787+00:00",
-      "verifiedCount": 112,
-      "candidateCount": 3,
+      "verifiedCount": 114,
+      "candidateCount": 1,
       "papers": [
         {
           "key": "pr/2027/f7b2e6754b5432c72aecbda3",
@@ -29793,8 +29483,8 @@
             "Yanli Ji",
             "Wangmeng Zuo"
           ],
-          "identity": "candidate",
-          "evidence_url": "",
+          "identity": "verified",
+          "evidence_url": "https://doi.org/10.1016/j.patcog.2026.115229",
           "paper_url": "https://doi.org/10.1016/j.patcog.2026.115229",
           "pdf_url": "",
           "rating_mean": null,
@@ -32365,8 +32055,8 @@
             "PongChi Yuen",
             "Shanshan Zhang"
           ],
-          "identity": "candidate",
-          "evidence_url": "",
+          "identity": "verified",
+          "evidence_url": "https://doi.org/10.1016/j.patcog.2025.111832",
           "paper_url": "https://doi.org/10.1016/j.patcog.2025.111832",
           "pdf_url": "",
           "rating_mean": null,
@@ -33213,8 +32903,8 @@
       "identity_verified_at": "2026-11-29",
       "publication_sources": {},
       "evidence_retrieved_at": "2026-12-03T16:03:59.051031+00:00",
-      "verifiedCount": 125,
-      "candidateCount": 1,
+      "verifiedCount": 126,
+      "candidateCount": 0,
       "papers": [
         {
           "key": "pr/2027/78e7867c7099a9fde5f6c067",
@@ -33236,8 +32926,8 @@
             "Radu Timofte",
             "Rynson W.H. Lau"
           ],
-          "identity": "candidate",
-          "evidence_url": "",
+          "identity": "verified",
+          "evidence_url": "https://doi.org/10.1016/j.patcog.2026.115363",
           "paper_url": "https://doi.org/10.1016/j.patcog.2026.115363",
           "pdf_url": "",
           "rating_mean": null,

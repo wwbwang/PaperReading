@@ -834,6 +834,31 @@
         "https://yang-song.net/"
       ],
       "identity_evidence": "本篇公开投稿的全部署名和题名与会后快照对应。~Yang_Song6 与 ICLR 2025 的 Making Transformer Decoders Better Differentiable Indexers 是同一公开作者账户，后者正式论文首页列出的联系域名指向另一位同名作者。"
+    },
+    {
+      "key": "cvpr/2026/e935562f5669aff6775eaad9",
+      "title": "Uncertainty-Aware Cross-Modal Opinion Interaction: A General Frameworkfor Visible-Infrared Vehicle and Person Re-Identification",
+      "url": "https://openaccess.thecvf.com/content/CVPR2026F/papers/Shan_Uncertainty-Aware_Cross-Modal_Opinion_Interaction_A_General_Frameworkfor_Visible-Infrared_Vehicle_and_CVPRF_2026_paper.pdf#page=1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openaccess.thecvf.com/content/CVPR2026F/papers/Shan_Uncertainty-Aware_Cross-Modal_Opinion_Interaction_A_General_Frameworkfor_Visible-Infrared_Vehicle_and_CVPRF_2026_paper.pdf#page=1",
+        "https://openaccess.thecvf.com/content/CVPR2026F/html/Shan_Uncertainty-Aware_Cross-Modal_Opinion_Interaction_A_General_Frameworkfor_Visible-Infrared_Vehicle_and_CVPRF_2026_paper.html",
+        "https://yang-song.net/"
+      ],
+      "identity_evidence": "CVF 正式论文首页署名及单位编号明确将末位作者 Yang Song 标注为蚂蚁集团智能设备部门。"
+    },
+    {
+      "key": "pr/2026/b4fe7efbdb0dfe4874d9e810",
+      "title": "Cooperative meta-learning for incremental few-shot object detection in open urban environments",
+      "url": "https://doi.org/10.1016/j.patcog.2026.114275",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://doi.org/10.1016/j.patcog.2026.114275",
+        "https://api.crossref.org/works/10.1016/j.patcog.2026.114275",
+        "https://yang-song.net/"
+      ],
+      "identity_evidence": "Crossref 正式出版登记区分姓与名。该篇第三作者的姓为 Yang、名为 Song。关注作者的姓为 Song，两位作者的英文名顺序相反。",
+      "publisher_source_sha256": "0078208d406c15172d00d16366b9aa10673ce80883c3f6ec03645b907cc62465"
     }
   ]
 }

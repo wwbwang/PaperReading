@@ -2782,6 +2782,48 @@
         "https://research.polyu.edu.hk/en/persons/lei-zhang-2/"
       ],
       "identity_evidence": "本篇公开投稿与 Activation Steering with a Feedback Controller 使用同一个作者账户 ~Lei_Zhang104。后者的发表版本明确标为新加坡国立大学数学系。"
+    },
+    {
+      "key": "iclr/2026/tKz0XEaZXw",
+      "title": "Co-EditBench: Human-Aligned Benchmark for Instruction-Based Image Editing with Multi-Dimensional Assessment",
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/201e691e8a0940291dc591eb0439a789-Paper-Conference.pdf#page=1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://proceedings.iclr.cc/paper_files/paper/2026/file/201e691e8a0940291dc591eb0439a789-Paper-Conference.pdf#page=1",
+        "https://openreview.net/forum?id=tKz0XEaZXw",
+        "https://research.polyu.edu.hk/en/persons/lei-zhang-2/",
+        "https://github.com/papercopilot/paperlists/blob/c1972ecffe42c402c3b840052d65a9d2159df6ae/iclr/iclr2026.json",
+        "https://openreview.net/forum?id=ds5w2xth93"
+      ],
+      "identity_evidence": "两篇 ICLR 投稿都由公开账户 ~Lei_Zhang28 署名为 Lei Zhang。Representation Alignment 的正式论文首页明确将此人标注为西北工业大学。"
+    },
+    {
+      "key": "iclr/2026/qimCdFEgQU",
+      "title": "Epigraph-Based Multigrid PINNs for Two-Player General-Sum Differential Games",
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/979d5a0ecc2cc3653928c5b793fc416b-Paper-Conference.pdf#page=1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://proceedings.iclr.cc/paper_files/paper/2026/file/979d5a0ecc2cc3653928c5b793fc416b-Paper-Conference.pdf#page=1",
+        "https://openreview.net/forum?id=qimCdFEgQU",
+        "https://research.polyu.edu.hk/en/persons/lei-zhang-2/",
+        "https://proceedings.iclr.cc/paper_files/paper/2026/file/150398ac1ba98266532afa20c3eaf303-Paper-Conference.pdf#page=1",
+        "https://github.com/papercopilot/paperlists/blob/c1972ecffe42c402c3b840052d65a9d2159df6ae/iclr/iclr2026.json",
+        "https://openreview.net/forum?id=7N0ugLE17t"
+      ],
+      "identity_evidence": "两篇 ICLR 投稿都由公开账户 ~Lei_Zhang40 署名为 Lei Zhang。Continuous-Time Value Iteration 的正式论文首页将此人标注为普渡大学。"
+    },
+    {
+      "key": "tcsvt/2026/e1c6ed9eb6ce64032250b35d",
+      "title": "IR-SPC: Image Restoration With Starting Point Controlled Diffusion Model",
+      "url": "https://api.crossref.org/works/10.1109/tcsvt.2026.3686668",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://api.crossref.org/works/10.1109/tcsvt.2026.3686668",
+        "https://doi.org/10.1109/tcsvt.2026.3686668",
+        "https://ieeexplore.ieee.org/document/11493554/",
+        "https://research.polyu.edu.hk/en/persons/lei-zhang-2/"
+      ],
+      "identity_evidence": "按题名及 DOI 核对 IEEE 的出版登记。登记将本篇第四作者 Lei Zhang 单独标为大连理工大学，合作者均使用同校单位。"
     }
   ]
 }

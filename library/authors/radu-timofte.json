@@ -1053,6 +1053,22 @@
         "https://iclr.cc/Conferences/2026/AuthorGuide#:~:text=All%20submitted%20papers"
       ],
       "identity_evidence": "公开投稿的题名和完整作者顺序与本地记录一致。作者账户 ~Radu_Timofte1 与已独立核实的公开投稿 YK9G4Htdew 一致。"
+    },
+    {
+      "title": "Bilateral RGB-Event guidance for low-light image enhancement",
+      "url": "https://doi.org/10.1016/j.patcog.2026.115363",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://doi.org/10.1016/j.patcog.2026.115363",
+        "https://api.crossref.org/works/10.1016/j.patcog.2026.115363",
+        "https://api.openalex.org/works/https://doi.org/10.1016/j.patcog.2026.115363?select=doi,title,authorships",
+        "https://orcid.org/0000-0002-1478-0402",
+        "https://openaccess.thecvf.com/content/ACCV2020/papers/Buhler_DeepSEE_Deep_Disentangled_Semantic_Explorative_Extreme_Super-Resolution_ACCV_2020_paper.pdf#page=1"
+      ],
+      "identity_evidence": "Crossref 正式 DOI、题名和完整署名与本地记录一致。按该作者在名单中的位置核对 OpenAlex 保存的原始单位和 ORCID，确认其对应 University of Würzburg 的公开作者档案。",
+      "publisher_source_sha256": "47e4f2d60f950f4e30bc673e1dc2f049fe13c309db699fadf968301d2ba49874",
+      "authorship_index_sha256": "2a7d24bf7714253f6de1bb4c7ab23a05efc964bf441dfc9a2a2c62e014b0146a",
+      "venue": "Pattern Recognition 2027"
     }
   ]
 }

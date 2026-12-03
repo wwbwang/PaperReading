@@ -824,6 +824,21 @@
         "https://neph0s.github.io/",
         "https://openreview.net/forum?id=I88toT6Leg"
       ]
+    },
+    {
+      "key": "iclr/2026/QpKXNYtF3x",
+      "title": "OS-Catalyst: Advancing Computer-Using Agents Efficiency through Adaptive Action Compression",
+      "url": "https://arxiv.org/html/2509.18052",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://arxiv.org/html/2509.18052",
+        "https://openreview.net/forum?id=QpKXNYtF3x",
+        "https://neph0s.github.io/",
+        "https://xinntao.github.io/",
+        "https://github.com/papercopilot/paperlists/blob/c1972ecffe42c402c3b840052d65a9d2159df6ae/iclr/iclr2026.json",
+        "https://openreview.net/forum?id=I88toT6Leg"
+      ],
+      "identity_evidence": "本篇与 The PIMMUR Principles 在 ICLR 2026 公开记录中使用同一署名及账户 ~Xintao_Wang2。PIMMUR 的署名将此人列在复旦大学，作者学术主页可进一步核对。"
     }
   ]
 }

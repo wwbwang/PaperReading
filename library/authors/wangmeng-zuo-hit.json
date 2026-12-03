@@ -1071,6 +1071,39 @@
         "https://proceedings.iclr.cc/paper_files/paper/2025/file/a063ec362f0f0e9cfebd82236e7d6ee5-Paper-Conference.pdf#page=1"
       ],
       "identity_evidence": "公开投稿的题名和完整作者顺序与本地记录一致。作者账户 ~Wangmeng_Zuo3 与已独立核实的公开投稿 7pDI74iOyu 一致。"
+    },
+    {
+      "title": "TI-CLIP: Learning customized classname for zero-shot anomaly detection",
+      "url": "https://doi.org/10.1016/j.patcog.2026.115229",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://doi.org/10.1016/j.patcog.2026.115229",
+        "https://api.crossref.org/works/10.1016/j.patcog.2026.115229",
+        "https://api.openalex.org/works/https://doi.org/10.1016/j.patcog.2026.115229?select=doi,title,authorships",
+        "https://orcid.org/0000-0002-3330-783X",
+        "https://www.ecva.net/papers/eccv_2018/papers_ECCV/papers/Xiaoming_Li_Learning_Warped_Guidance_ECCV_2018_paper.pdf#page=1"
+      ],
+      "identity_evidence": "Crossref 正式 DOI、题名和完整署名与本地记录一致。按该作者在名单中的位置核对 OpenAlex 保存的原始单位和 ORCID，确认其对应 Harbin Institute of Technology 的公开作者档案。",
+      "publisher_source_sha256": "aa465933cb67ac7b5f59120e726aa7c1eb334a7f16bda018700e3a0dd388f3a5",
+      "authorship_index_sha256": "e0e9b79d6803d564876d000c35bd4d2941618f2550026cb02a309677002fb909",
+      "venue": "Pattern Recognition 2027"
+    },
+    {
+      "title": "Spatially adaptive pyramid feature fusion for scale-aware crowd counting",
+      "url": "https://doi.org/10.1016/j.patcog.2025.111832",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://doi.org/10.1016/j.patcog.2025.111832",
+        "https://api.crossref.org/works/10.1016/j.patcog.2025.111832",
+        "https://api.openalex.org/works/https://doi.org/10.1016/j.patcog.2025.111832?select=doi,title,authorships",
+        "https://orcid.org/0000-0002-3330-783X",
+        "https://www.ecva.net/papers/eccv_2018/papers_ECCV/papers/Xiaoming_Li_Learning_Warped_Guidance_ECCV_2018_paper.pdf#page=1",
+        "https://scholars.hkbu.edu.hk/en/publications/spatially-adaptive-pyramid-feature-fusion-for-scale-aware-crowd-c/"
+      ],
+      "identity_evidence": "Crossref 正式 DOI、题名和完整署名与本地记录一致。按该作者在名单中的位置核对 OpenAlex 保存的原始单位和 ORCID，确认其对应 Harbin Institute of Technology 的公开作者档案。",
+      "publisher_source_sha256": "c09afe7865f5f959191f87ab90173b1eb5a05bbda91903865898300231bf4a53",
+      "authorship_index_sha256": "dc26141ba7679484638139ad99f3c7121d1e3557e256e1dd0fec69fe40023f1d",
+      "venue": "Pattern Recognition 2025"
     }
   ]
 }

@@ -834,6 +834,8 @@ NeurIPS 2025 正式论文首页确认张宇伦、刘笑宏和左旺孟的 8 条�
 
 按会议正式论文的署名单位和 ICLR 公开投稿账户复核，排除张磊 9 条、张凯 1 条、宋飏 2 条同名候选。27 位关注作者合计 1,149 条已核实、44 条待核实。[ICLR 正式论文](https://proceedings.iclr.cc/paper_files/paper/2025/file/7b5ae891000049b91b3b62de596b1560-Paper-Conference.pdf#page=1) · [MegaFlow 作者稿](https://arxiv.org/html/2601.07526v1) · [RipSeg 团队和署名单位](https://arxiv.org/html/2508.13401v2#S3.T2)
 
+按期刊正式 DOI 和署名，以及作者单位与 ORCID 核实左旺孟的两篇 Pattern Recognition 论文和 Radu Timofte 的一篇论文。另按公开投稿账户、论文署名单位及期刊登记的姓和名，排除 13 条同名候选。27 位关注作者合计 1,152 条已核实、28 条待核实。[左旺孟论文的机构记录](https://scholars.hkbu.edu.hk/en/publications/spatially-adaptive-pyramid-feature-fusion-for-scale-aware-crowd-c/) · [Radu Timofte 的出版记录](https://doi.org/10.1016/j.patcog.2026.115363) · [UC San Diego 作者稿](https://arxiv.org/html/2601.13880v1)
+
 ```bash
 # 论文库重建会同步更新作者索引；仅刷新首页及本地作者关联：
 python scripts/build_library.py --portal-only

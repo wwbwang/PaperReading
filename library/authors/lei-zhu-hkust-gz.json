@@ -1874,6 +1874,72 @@
         "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page/ZHU-Lei/leizhu"
       ],
       "identity_evidence": "作者稿题名有变，沿用与 ICLR 公开投稿相同的六位作者。作者稿将 Zhu Lei 列于蚂蚁集团。"
+    },
+    {
+      "key": "iclr/2026/isNjWnVsUR",
+      "title": "Anchor Frame Bridging for Coherent First-Last Frame Video Generation",
+      "url": "https://arxiv.org/html/2601.01749v1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://arxiv.org/html/2601.01749v1",
+        "https://openreview.net/forum?id=isNjWnVsUR",
+        "https://proceedings.iclr.cc/paper_files/paper/2026/hash/87654b1ef6dd2412c71a538944bafe07-Abstract-Conference.html",
+        "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page/ZHU-Lei/leizhu",
+        "https://github.com/papercopilot/paperlists/blob/c1972ecffe42c402c3b840052d65a9d2159df6ae/iclr/iclr2026.json",
+        "https://openreview.net/forum?id=4EIhhQ3bSc"
+      ],
+      "identity_evidence": "两篇 ICLR 投稿都由同一公开账户 ~Lei_Zhu18 署名为 Lei Zhu。MANGO 的确名作者稿明确标注此作者的单位为北京大学及 IDEA。"
+    },
+    {
+      "title": "SpikeHSA: Heterogeneous Space-Aligned Spiking Hashing for cross-modal retrieval",
+      "url": "https://doi.org/10.1016/j.patcog.2026.114979",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://doi.org/10.1016/j.patcog.2026.114979",
+        "https://api.crossref.org/works/10.1016/j.patcog.2026.114979",
+        "https://api.openalex.org/works/https://doi.org/10.1016/j.patcog.2026.114979?select=doi,title,authorships",
+        "https://orcid.org/0000-0002-2993-7142",
+        "https://cs.tongji.edu.cn/info/1061/3378.htm",
+        "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page/ZHU-Lei/leizhu"
+      ],
+      "identity_evidence": "Crossref 正式 DOI、题名和完整署名与本地记录一致。按该作者在名单中的位置核对 OpenAlex 保存的原始单位和 ORCID，确认其对应 Tongji University 的公开作者档案。",
+      "publisher_source_sha256": "258bedda0a91e94d5170f80e4491ed3e7b2f712f9b68132c6f3c93e20031e3b0",
+      "authorship_index_sha256": "793a9475c27c9557f9c5c36871f50c2943afd35f96699b96e877c70dee62577b",
+      "key": "pr/2027/d28db330089c27d3e10c201e"
+    },
+    {
+      "title": "Prior-informed generative hashing under non-ideal semantic manifolds for cross-modal retrieval",
+      "url": "https://doi.org/10.1016/j.patcog.2026.114345",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://doi.org/10.1016/j.patcog.2026.114345",
+        "https://api.crossref.org/works/10.1016/j.patcog.2026.114345",
+        "https://api.openalex.org/works/https://doi.org/10.1016/j.patcog.2026.114345?select=doi,title,authorships",
+        "https://orcid.org/0000-0002-2993-7142",
+        "https://cs.tongji.edu.cn/info/1061/3378.htm",
+        "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page/ZHU-Lei/leizhu"
+      ],
+      "identity_evidence": "Crossref 正式 DOI、题名和完整署名与本地记录一致。按该作者在名单中的位置核对 OpenAlex 保存的原始单位和 ORCID，确认其对应 Tongji University 的公开作者档案。",
+      "publisher_source_sha256": "523793446940df5184ea2ad3a727fb90e5cacb9835cf6ac10952ad0233807c4f",
+      "authorship_index_sha256": "759d51ed7b1564d2f35a7d89535f425c66c47992ea9435330721510f439de9fa",
+      "key": "pr/2026/dff51904772b0e0010fbadaf"
+    },
+    {
+      "title": "Unified stable and generalizable online hashing for cross-modal retrieval",
+      "url": "https://doi.org/10.1016/j.patcog.2026.114053",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://doi.org/10.1016/j.patcog.2026.114053",
+        "https://api.crossref.org/works/10.1016/j.patcog.2026.114053",
+        "https://api.openalex.org/works/https://doi.org/10.1016/j.patcog.2026.114053?select=doi,title,authorships",
+        "https://orcid.org/0000-0002-2993-7142",
+        "https://cs.tongji.edu.cn/info/1061/3378.htm",
+        "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page/ZHU-Lei/leizhu"
+      ],
+      "identity_evidence": "Crossref 正式 DOI、题名和完整署名与本地记录一致。按该作者在名单中的位置核对 OpenAlex 保存的原始单位和 ORCID，确认其对应 Tongji University 的公开作者档案。",
+      "publisher_source_sha256": "d6162210bff4628ff95e0e0db3018ddb4c61a99ac01b8862935655c5e2be0c34",
+      "authorship_index_sha256": "c3043aaaf51ed3dcf85bb9ce6f6c9d06565c01d4407baace9d2d80d9b71d5e53",
+      "key": "pr/2026/183abc0a7847582c2cdae4d0"
     }
   ]
 }

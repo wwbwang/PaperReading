@@ -1944,6 +1944,32 @@
         "https://njusz.nju.edu.cn/4e/74/c53016a675444/page.htm"
       ],
       "identity_evidence": "ICLR 公开投稿的 Kai Zhang 账户为 ~Kai_Zhang45。论文作者稿按署名单列此 Kai Zhang 的单位为阿里巴巴集团。"
+    },
+    {
+      "key": "iclr/2025/GI5cgzVjK6",
+      "title": "LLM Cascade with Multi-Objective Optimal Consideration",
+      "url": "https://arxiv.org/html/2410.08014v1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://arxiv.org/html/2410.08014v1",
+        "https://openreview.net/forum?id=GI5cgzVjK6",
+        "https://njusz.nju.edu.cn/4e/74/c53016a675444/page.htm",
+        "https://research.google/pubs/privacy-preserved-llm-cascade-via-cot-enhanced-policy-learning/"
+      ],
+      "identity_evidence": "作者稿题名及全体署名与公开投稿一致，首页将第一作者 Kai Zhang 列于伍斯特理工学院，并注明该工作在 Google AIR 实习期间开展。"
+    },
+    {
+      "key": "iclr/2025/ZuazHmXTns",
+      "title": "Problem-Parameter-Free Federated Learning",
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2025/file/f2543511e5f4d4764857f9ad833a977d-Paper-Conference.pdf#page=1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://proceedings.iclr.cc/paper_files/paper/2025/file/f2543511e5f4d4764857f9ad833a977d-Paper-Conference.pdf#page=1",
+        "https://iclr.cc/virtual/2025/poster/29194",
+        "https://researchportal.hkust.edu.hk/en/publications/problem-parameter-free-federated-learning/",
+        "https://njusz.nju.edu.cn/4e/74/c53016a675444/page.htm"
+      ],
+      "identity_evidence": "ICLR 正式论文首页按单位编号明确将本篇第二作者 Kai Zhang 标注为香港科技大学。"
     }
   ]
 }

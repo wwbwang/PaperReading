@@ -771,6 +771,20 @@
       "identity_evidence": "PMLR 正式论文首页把 Ye Tian 标为第二作者单位腾讯深圳，与 Xuantang Xiong、Zhengyou Zhang 等人使用同一单位编号。该同名作者的腾讯机器人团队署名也见于其他公开成果。",
       "key": "icml/2026/YUQPbg4sQz",
       "publisher_source_sha256": "880345a504fd06ca3fdb3f29fe707250a46e60bc3b87343787be795f8e8c93bd"
+    },
+    {
+      "key": "iclr/2026/5882BZyFdS",
+      "title": "MultiLifeQA: A Multidimensional Lifestyle Question Answering Benchmark for Comprehensive Health Reasoning with LLMs",
+      "url": "https://arxiv.org/html/2601.13880v1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://arxiv.org/html/2601.13880v1",
+        "https://openreview.net/forum?id=5882BZyFdS",
+        "https://cns.ucsd.edu/people/student-profiles/",
+        "https://yetianucsd.github.io/",
+        "https://github.com/papercopilot/paperlists/blob/c1972ecffe42c402c3b840052d65a9d2159df6ae/iclr/iclr2026.json"
+      ],
+      "identity_evidence": "ICLR 公开投稿题名为 MultiLifeQA，LifeAgentBench 第一版作者稿使用相同顺序的五位署名。作者稿明确标注 Ye Tian 为 UC San Diego，校内档案确认其导师也是本篇共同作者 Tajana Rosing。"
     }
   ]
 }
