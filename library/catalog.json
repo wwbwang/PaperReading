@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T03:52:36.773106+00:00",
+  "generated_at": "2026-12-03T05:06:08.654685+00:00",
   "venues": 24,
   "datasets": [
     {
@@ -5546,11 +5546,11 @@
       "status": "available",
       "message": "已缓存公开记录；字段覆盖见下方统计。",
       "abstract_supplement": "library/abstracts/tip-2026.jsonl",
-      "sha256": "5637fe2a78ccae4e7b0f7fde7af9c8b584eeade8aeb3a309bc2d6960ab2e5f01",
+      "sha256": "2f04090ed288089a5842573d025ad9571d81e590019c3d7b8d78838b4f077804",
       "paper_count": 870,
       "preprint_abstract_count": 1,
       "abstract_count": 861,
-      "external_abstract_count": 1,
+      "external_abstract_count": 2,
       "author_count": 870,
       "keyword_count": 7,
       "scored_count": 0,
@@ -5564,7 +5564,7 @@
       ],
       "keyword_supplement": "library/keywords/tip-2026.jsonl",
       "manifest_path": "library/tip/2026/manifest.json",
-      "manifest_sha256": "8a3f03644e25909ee26cad6425e99308c62a1086770b72b27272c8821f4e1759",
+      "manifest_sha256": "cc0fb3532293c9ec3fe1417e74a8648dc868b3c88af260eb9a01218266cda60e",
       "raw_response_count": 6
     },
     {

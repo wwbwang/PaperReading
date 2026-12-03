@@ -428,7 +428,7 @@ arXiv 元数据刷新会重新核对自动按题名和作者匹配的记录。�
 
 从作者 PDF 提取摘要需要 Poppler 的 `pdftotext`。缺少该工具时，多来源批处理会继续核对其他来源，并报告 PDF 步骤未执行。
 
-自动补查读取目录记录的快照路径，并跳过已核实的勘误、撤除通知、社论和编者按。2026 年 12 月 3 日逐条核对了 156,094 条记录，其中 152,766 条有站内摘要，74 条单独展示作者稿摘要，2,949 条提供外部摘要入口。剩余 305 条含 49 条出版通知和编辑文章。其余 256 条中，ACCV 2026 有 212 条，ICIP 2026 有 19 条。Pattern Recognition 2025–2027 缺少三种摘要入口的 19 条均为已核实的出版通知。
+自动补查读取目录记录的快照路径，并跳过已核实的勘误、撤除通知、社论和编者按。2026 年 12 月 3 日逐条核对了 156,094 条记录，其中 152,766 条有站内摘要，74 条单独展示作者稿摘要，2,950 条提供外部摘要入口。剩余 304 条含 49 条出版通知和编辑文章。其余 255 条中，ACCV 2026 有 212 条，ICIP 2026 有 19 条。Pattern Recognition 2025–2027 缺少三种摘要入口的 19 条均为已核实的出版通知。
 
 期刊详情中的 OpenAlex 摘要附该论文的索引记录。早期快照已记录 OpenAlex 来源但缺少逐篇链接时，由本地出版 DOI 生成入口。摘要文本仍取自本地快照。[OpenAlex DOI 查询说明](https://help.openalex.org/data/works/dois/)
 
@@ -475,6 +475,8 @@ TPAMI、IJCV、TIP、TMM、TCSVT 和 TCI 的 2025–2026 年论文已补入 2,24
 12 月 3 日补入《Pattern Recognition》两篇论文的作者资源。DyGC 仓库由出版页指向，已公开实现。FMaMIL 项目列出正式 DOI 和完整作者名单，目前仅有 README，页面标注代码待发布。 [DyGC 出版页](https://www.sciencedirect.com/science/article/abs/pii/S0031320326011349) · [FMaMIL 作者项目](https://github.com/chenghangbei0702/FMaMIL)
 
 IJCV 的更正通知、客座社论和编者按，以及 TPAMI 的社论，依据出版方记录显示各自的类型。详情页会注明出版页面未列摘要的记录。用 `python scripts/verify_ijcv_notices.py` 可离线复核 IJCV 的原始页面、DOI 和条目类型。
+
+TIP 2026 的 PatchTraj 增加固定版本的 arXiv 摘要入口。期刊版题名有变化，在早期稿的五位作者之后增列 Bo Du。HomeFit-MD 可打开第一作者讨论该数据集的博士论文记录。另两篇缺摘要的论文补入作者目录，目录列有完整署名，正式摘要仍待公开来源。 [PatchTraj 作者稿](https://arxiv.org/abs/2507.19119v3) · [HomeFit-MD 博士论文记录](https://orca.cardiff.ac.uk/id/eprint/189711/) · [点云配准作者目录](https://guijiejie.github.io/publications.html) · [聚类论文作者目录](https://shizhehu.github.io/Selected-Journal-Papers)
 
 BMVC 2025 的 276 篇论文使用正式论文集逐篇公开的作者名单。按主会逐日日程核对了 244 篇海报和 31 篇口头报告，并按官网标注 Best Paper、Best Poster 和 Best Presentation。第 705 号仅见于可选海报名单，口头报告时段与海报参与情况待核实。[正式论文集](https://bmvc2025.bmva.org/proceedings/conference-proceedings/) · [官方日程](https://bmvc2025.bmva.org/programme/programme/) · [官网获奖名单](https://bmvc2025.bmva.org/)
 
