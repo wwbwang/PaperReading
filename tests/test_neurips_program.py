@@ -141,18 +141,26 @@ class NeurIPSProgramTests(unittest.TestCase):
                 "01234abcde": "https://neurips.cc/virtual/2026/poster/101",
             }
             refreshed["mainOralPages"] = {"a09876bcde": "https://neurips.cc/virtual/2026/oral/100"}
+            refreshed["datasetPosterPages"] = {"dataset001": "https://neurips.cc/virtual/2026/poster/200"}
             path.write_text(json.dumps({"neurips/2026": refreshed}))
             sync_presentation_ids([event, dict(spotlight, poster_position=None)],
                                   {"main": "Main Conference Track"}, path, creative_posters={"creative01"})
             refreshed = json.loads(path.read_text())["neurips/2026"]
-            self.assertEqual(refreshed["groupIds"]["Poster"], ["a09876bcde", "abcdefghij", "creative01"])
+            self.assertEqual(refreshed["groupIds"]["Poster"], ["a09876bcde", "abcdefghij", "creative01", "dataset001"])
             self.assertEqual(refreshed["groupIds"]["Oral"], ["a09876bcde", "abcdefghij"])
             self.assertEqual(refreshed["groupEvidence"]["Oral"], refreshed["mainOralPages"])
+            self.assertEqual(refreshed["groupEvidence"]["Poster"]["dataset001"],
+                             refreshed["datasetPosterPages"]["dataset001"])
             self.assertIn("另有 1 篇主赛道海报已通过官方单篇页面核对", refreshed["scheduleNote"])
-            sync_presentation_ids([event, spotlight, poster], {"main": "Main Conference Track"}, path)
+            self.assertIn("另有 1 篇 Evaluations and Datasets 海报已通过官方单篇页面核对", refreshed["scheduleNote"])
+            dataset = dict(poster, sourceurl="dataset", decision="Accept (poster)", poster_position=None,
+                           paper_url="https://openreview.net/forum?id=dataset001")
+            sync_presentation_ids([event, spotlight, poster, dataset],
+                                  {"main": "Main Conference Track", "dataset": "Evaluations and Datasets Track"}, path)
             refreshed = json.loads(path.read_text())["neurips/2026"]
             self.assertEqual(refreshed["groupIds"]["Oral"], ["abcdefghij"])
             self.assertEqual(refreshed["groupEvidence"]["Oral"], {})
+            self.assertNotIn("dataset001", refreshed["groupIds"]["Poster"])
 
     def test_renamed_paper_requires_matching_forum_and_program(self):
         track = "https://openreview.net/group?id=NeurIPS.cc/2026/Conference"

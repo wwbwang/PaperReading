@@ -16805,7 +16805,14 @@
     "arxiv_url": "https://arxiv.org/abs/2606.25178v2",
     "arxiv_title": "Transferability for General Reasoning: An Automated Curriculum for Multi-Domain RLVR",
     "arxiv_author_roster_hash": "101126e21a86f3848bd0454c52715b3680abe39b50b4630628128bd72a804034",
-    "source_url": "https://api.datacite.org/dois/10.48550/arxiv.2606.25178"
+    "source_url": "https://api.datacite.org/dois/10.48550/arxiv.2606.25178",
+    "related_source": {
+      "title": "Transferability for General Reasoning: An Automated Curriculum for Multi-Domain RLVR",
+      "original_url": "https://openreview.net/forum?id=K8uod6RgUG",
+      "url": "https://neurips.cc/media/PosterPDFs/NeurIPS%202026/153605.png",
+      "label": "NeurIPS 官方海报",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/153605"
+    }
   },
   "KAUv6pGFCz": {
     "arxiv_url": "https://arxiv.org/abs/2610.32147v1",
@@ -20269,7 +20276,14 @@
     "arxiv_url": "https://arxiv.org/abs/2603.02950v2",
     "arxiv_title": "Path Dependence under Adaptive AI Delegation",
     "arxiv_author_roster_hash": "67486c131611b53a001d840ec107c774d36019e19bfe56e4b21cc1d756661545",
-    "source_url": "https://api.datacite.org/dois/10.48550/arxiv.2603.02950"
+    "source_url": "https://api.datacite.org/dois/10.48550/arxiv.2603.02950",
+    "related_source": {
+      "title": "Path Dependence under Adaptive AI Delegation",
+      "original_url": "https://neurips.cc/virtual/2026/poster/152872",
+      "url": "https://neurips.cc/media/neurips-2026/Slides/152872.pdf",
+      "label": "NeurIPS 官方幻灯片",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/152872"
+    }
   },
   "Pko5Y47PI3": {
     "arxiv_url": "https://arxiv.org/abs/2610.24590v1",
@@ -23166,7 +23180,14 @@
     "arxiv_url": "https://arxiv.org/abs/2611.13675v2",
     "arxiv_title": "OpticalRAG: Pixel-Space Compression for Token-Efficient Retrieval-Augmented Generation",
     "arxiv_author_roster_hash": "ad676a1218f7ec03efd13686f4001db3437bc0f44a5deb40ca938d49e22b4ca2",
-    "source_url": "https://api.datacite.org/dois/10.48550/arxiv.2611.13675"
+    "source_url": "https://api.datacite.org/dois/10.48550/arxiv.2611.13675",
+    "related_source": {
+      "title": "OpticalRAG: Pixel-Space Compression for Token-Efficient Retrieval-Augmented Generation",
+      "original_url": "https://neurips.cc/virtual/2026/poster/152209",
+      "url": "https://neurips.cc/media/PosterPDFs/NeurIPS%202026/152209.png",
+      "label": "NeurIPS 官方海报",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/152209"
+    }
   },
   "UmYyYHEj9P": {
     "arxiv_url": "https://arxiv.org/abs/2605.26379v2",
@@ -41119,7 +41140,14 @@
     "arxiv_url": "https://arxiv.org/abs/2610.18856v1",
     "arxiv_title": "Exact Topological Compliance: Generating Persistence-Equivalent Graphs",
     "arxiv_author_roster_hash": "014d22d6237946fa36bf7bc1da0c0b00b9a2e835e7ae1439222cd6f758b19b66",
-    "source_url": "https://api.datacite.org/dois/10.48550/arxiv.2610.18856"
+    "source_url": "https://api.datacite.org/dois/10.48550/arxiv.2610.18856",
+    "related_source": {
+      "title": "Exact Topological Compliance: Generating Persistence-Equivalent Graphs",
+      "original_url": "https://openreview.net/forum?id=xcQkqD4abA",
+      "url": "https://github.com/Aalto-QuML/ExactCompliance",
+      "label": "官方日程列出的资源",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/148463"
+    }
   },
   "xesmedbJGk": {
     "arxiv_url": "https://arxiv.org/abs/2610.23975v2",
@@ -69589,6 +69617,114 @@
       "url": "https://vdutell.github.io/gstn/",
       "label": "官方日程列出的资源",
       "evidence_url": "https://neurips.cc/virtual/2026/poster/155778"
+    }
+  },
+  "gIxG2mgvoJ": {
+    "related_source": {
+      "title": "Chebyshev Differential Flows for Shape Matching and Interpolation with Endpoint Guidance",
+      "original_url": "https://openreview.net/forum?id=gIxG2mgvoJ",
+      "url": "https://neurips.cc/media/PosterPDFs/NeurIPS%202026/150678.png",
+      "label": "NeurIPS 官方海报",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/150678"
+    }
+  },
+  "CnO0wbQ24u": {
+    "related_source": {
+      "title": "Ferrogen: Generative Pipeline for Guided Search of Novel Ferroelectric Material for Logic and Memory",
+      "original_url": "https://neurips.cc/virtual/2026/poster/154544",
+      "url": "https://neurips.cc/media/PosterPDFs/NeurIPS%202026/154544.png",
+      "label": "NeurIPS 官方海报",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/154544"
+    }
+  },
+  "LUGEM2rYcv": {
+    "related_source": {
+      "title": "Ledger: A Path-Validated, Database-Grounded Benchmark for Enterprise Web Agents",
+      "original_url": "https://openreview.net/forum?id=LUGEM2rYcv",
+      "url": "https://neurips.cc/media/PosterPDFs/NeurIPS%202026/139511.png",
+      "label": "NeurIPS 官方海报",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/139511"
+    }
+  },
+  "lKq7IpwC03": {
+    "related_source": {
+      "title": "Beyond Raw Context Transfer: Representation-based Federated Retrieval-Augmented Generation",
+      "original_url": "https://neurips.cc/virtual/2026/poster/150023",
+      "url": "https://neurips.cc/media/PosterPDFs/NeurIPS%202026/150023.png",
+      "label": "NeurIPS 官方海报",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/150023"
+    }
+  },
+  "ufZDbHJ06x": {
+    "related_source": {
+      "title": "What Arranges Features in Activation Space?  Non-Classical Predictive Geometry in Next-Token Predictors",
+      "original_url": "https://openreview.net/forum?id=ufZDbHJ06x",
+      "url": "https://neurips.cc/media/PosterPDFs/NeurIPS%202026/148855.png",
+      "label": "NeurIPS 官方海报",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/148855"
+    }
+  },
+  "ahE8Fplb25": {
+    "related_source": {
+      "title": "Unsupervised Concept Discovery with Dirichlet Concept Diffusion Models",
+      "original_url": "https://neurips.cc/virtual/2026/poster/151439",
+      "url": "https://neurips.cc/media/PosterPDFs/NeurIPS%202026/151439.png",
+      "label": "NeurIPS 官方海报",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/151439"
+    }
+  },
+  "RGQy0JzzUL": {
+    "related_source": {
+      "title": "SSDGExplainer: Structure-Semantic Dual-Guided Explainer for Graph Neural Networks",
+      "original_url": "https://neurips.cc/virtual/2026/poster/152672",
+      "url": "https://neurips.cc/media/PosterPDFs/NeurIPS%202026/152672.png",
+      "label": "NeurIPS 官方海报",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/152672"
+    }
+  },
+  "k72oka2LYR": {
+    "related_source": {
+      "title": "Too Aligned to be Real: Detecting AI-Generated Images via Cross-modal Alignment Shift",
+      "original_url": "https://neurips.cc/virtual/2026/poster/150179",
+      "url": "https://neurips.cc/media/PosterPDFs/NeurIPS%202026/150179.png",
+      "label": "NeurIPS 官方海报",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/150179"
+    }
+  },
+  "bO6CYKnaZo": {
+    "related_source": {
+      "title": "The road reaches every place, the short cut only one: Self-Adversarial Shortcut Mitigation for AI-Generated Image Detection",
+      "original_url": "https://neurips.cc/virtual/2026/poster/151317",
+      "url": "https://neurips.cc/media/PosterPDFs/NeurIPS%202026/151317.png",
+      "label": "NeurIPS 官方海报",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/151317"
+    }
+  },
+  "PrL4Tfo9jW": {
+    "related_source": {
+      "title": "Adaptive LLM Routing for Multi-Turn Conversations with Continuously Evolving User Queries",
+      "original_url": "https://neurips.cc/virtual/2026/poster/152859",
+      "url": "https://neurips.cc/media/PosterPDFs/NeurIPS%202026/152859.png",
+      "label": "NeurIPS 官方海报",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/152859"
+    }
+  },
+  "tPE2kMl83k": {
+    "related_source": {
+      "title": "NesyProAct: Proactive Neural-Symbolic Control for Web Agents",
+      "original_url": "https://neurips.cc/virtual/2026/poster/149026",
+      "url": "https://haorentang.github.io/NesyProAct/",
+      "label": "官方日程列出的资源",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/149026"
+    }
+  },
+  "nQbOFhMDIB": {
+    "related_source": {
+      "title": "Causal Effect Identification with a Single Agnostic Proxy",
+      "original_url": "https://neurips.cc/virtual/2026/poster/149771",
+      "url": "https://github.com/XiuchuanLi/NeurIPS2026-agnostic-proxy",
+      "label": "官方摘要列出的代码",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/149771"
     }
   }
 }

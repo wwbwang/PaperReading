@@ -197,9 +197,12 @@ def sync_presentation_ids(events, tracks, path, *, creative_posters=(), creative
     if not all(names.values()) or forums["Oral"] & forums["Spotlight"]:
         raise ValueError("Incomplete or conflicting NeurIPS presentation labels")
     scheduled_posters = len(forums["Poster"])
-    detail_only = {label: {forum: url for forum, url in edition.get(f"main{label}Pages", {}).items()
-                           if not any(forum in ids for ids in track_forums.values())}
-                   for label in ("Poster", "Oral")}
+    scheduled_forums = set().union(*track_forums.values())
+    main_pages = {label: {forum: url for forum, url in edition.get(f"main{label}Pages", {}).items()
+                          if forum not in scheduled_forums} for label in ("Poster", "Oral")}
+    dataset_posters = {forum: url for forum, url in edition.get("datasetPosterPages", {}).items()
+                       if forum not in scheduled_forums}
+    detail_only = {**main_pages, "Poster": {**main_pages["Poster"], **dataset_posters}}
     for label, pages in detail_only.items():
         forums[label].update(pages)
     forums["Poster"].update(creative_posters)
@@ -229,8 +232,9 @@ def sync_presentation_ids(events, tracks, path, *, creative_posters=(), creative
         f"Evaluations and Datasets 日程共 {len(datasets):,} 篇，含 {counts(datasets)}。"
         f"Position 日程共 {len(position):,} 篇，含 {counts(position)}。"
         f"结构化日程列出 {scheduled_posters:,} 篇有海报场次和展位的研究论文。"
-        + (f"另有 {len(detail_only['Poster']):,} 篇主赛道海报已通过官方单篇页面核对。" if detail_only["Poster"] else "")
-        + (f"另有 {len(detail_only['Oral']):,} 篇主赛道口头报告已通过官方单篇页面核对。" if detail_only["Oral"] else "")
+        + (f"另有 {len(main_pages['Poster']):,} 篇主赛道海报已通过官方单篇页面核对。" if main_pages["Poster"] else "")
+        + (f"另有 {len(dataset_posters):,} 篇 Evaluations and Datasets 海报已通过官方单篇页面核对。" if dataset_posters else "")
+        + (f"另有 {len(main_pages['Oral']):,} 篇主赛道口头报告已通过官方单篇页面核对。" if main_pages["Oral"] else "")
     )
     if any(edition.get(field) != values for field, values in updated.items()):
         edition.update(updated)
