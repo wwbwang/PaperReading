@@ -424,7 +424,7 @@ arXiv 元数据刷新会重新核对自动按题名和作者匹配的记录。�
 
 从作者 PDF 提取摘要需要 Poppler 的 `pdftotext`。缺少该工具时，多来源批处理会继续核对其他来源，并报告 PDF 步骤未执行。
 
-自动补查读取目录记录的快照路径，并跳过已核实的勘误、撤除通知、社论和编者按。2026 年 12 月 1 日核对时，47 条此类记录没有摘要。其余仍没有站内摘要、作者预印本摘要或外部摘要入口的记录有 251 条，其中 ACCV 2026 有 222 条，ICIP 2026 有 16 条。
+自动补查读取目录记录的快照路径，并跳过已核实的勘误、撤除通知、社论和编者按。2026 年 12 月 3 日逐条核对了 156,094 条记录，其中 152,766 条有站内摘要，74 条单独展示作者稿摘要，2,949 条提供外部摘要入口。剩余 305 条含 49 条出版通知和编辑文章。其余 256 条中，ACCV 2026 有 212 条，ICIP 2026 有 19 条。Pattern Recognition 2025–2027 缺少三种摘要入口的 19 条均为已核实的出版通知。
 
 期刊详情中的 OpenAlex 摘要附该论文的索引记录。早期快照已记录 OpenAlex 来源但缺少逐篇链接时，由本地出版 DOI 生成入口。摘要文本仍取自本地快照。[OpenAlex DOI 查询说明](https://help.openalex.org/data/works/dois/)
 
@@ -467,6 +467,8 @@ Pattern Recognition 2027 的 PIT 按期刊、文章编号、完整题名和署�
 Pattern Recognition 的已核实记录在论文详情和单篇阅读页提供独立的 arXiv 入口。候选先由 OpenAlex 的出版 DOI 和题名关联，再用固定的 arXiv 元数据核对版本。arXiv 未登记出版 DOI 时要求题名与完整作者名单均匹配。出版方的开放 PDF 另按 Crossref 登记的文章编号核对。逐篇链接记录在 `library/paper-links/pr-*.json`，原始 OpenAlex 响应位于 `library/raw/pr-openalex/`。[arXiv 元数据版本 313](https://www.kaggle.com/datasets/Cornell-University/arxiv/versions/313)
 
 TPAMI、IJCV、TIP、TMM、TCSVT 和 TCI 的 2025–2026 年论文已补入 2,247 个 arXiv 阅读入口。运行 `python -m scripts.sync_journal_arxiv_links --venues tpami ijcv tip tmm tcsvt tci --years 2025 2026` 可复查。先按正式出版 DOI 从 OpenAlex 取候选，再以 arXiv 版本元数据核对。arXiv 未登记出版 DOI 时要求同题、完整作者匹配且发表信息无冲突。链接固定至已核实的版本，证据保存在 `library/paper-links/`。同步时给 `python scripts/sync_library.py --apply-local` 和 `python scripts/build_library.py` 传相同的会议或期刊及年份参数。论文正式作者仍采用出版记录。[OpenAlex 字段说明](https://help.openalex.org/data/works/attributes/) · [arXiv API](https://info.arxiv.org/help/api/user-manual.html)
+
+12 月 3 日补入《Pattern Recognition》两篇论文的作者资源。DyGC 仓库由出版页指向，已公开实现。FMaMIL 项目列出正式 DOI 和完整作者名单，目前仅有 README，页面标注代码待发布。 [DyGC 出版页](https://www.sciencedirect.com/science/article/abs/pii/S0031320326011349) · [FMaMIL 作者项目](https://github.com/chenghangbei0702/FMaMIL)
 
 IJCV 的更正通知、客座社论和编者按，以及 TPAMI 的社论，依据出版方记录显示各自的类型。详情页会注明出版页面未列摘要的记录。用 `python scripts/verify_ijcv_notices.py` 可离线复核 IJCV 的原始页面、DOI 和条目类型。
 

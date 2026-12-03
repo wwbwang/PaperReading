@@ -1635,5 +1635,25 @@
       "evidence_url": "https://orca.cardiff.ac.uk/id/eprint/186087/",
       "verified_at": "2026-12-03"
     }
+  },
+  "338498e85364dad0b407ce65": {
+    "related_source": {
+      "title": "FMaMIL: Synergistic spatial-frequency Mamba multi-instance learning for weakly supervised pathology lesion segmentation",
+      "original_url": "https://doi.org/10.1016/j.patcog.2026.113442",
+      "url": "https://github.com/chenghangbei0702/FMaMIL",
+      "label": "作者项目（代码待发布）",
+      "evidence_url": "https://github.com/chenghangbei0702/FMaMIL",
+      "verified_at": "2026-12-03"
+    }
+  },
+  "7c5b2ec85211ab438caae062": {
+    "related_source": {
+      "title": "Evolution-consistent dynamic graph condensation",
+      "original_url": "https://doi.org/10.1016/j.patcog.2026.114169",
+      "url": "https://github.com/CharliedoD/DyGC",
+      "label": "作者公开代码",
+      "evidence_url": "https://www.sciencedirect.com/science/article/abs/pii/S0031320326011349",
+      "verified_at": "2026-12-03"
+    }
   }
 }
