@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T13:02:48.368236+00:00",
+  "generated_at": "2026-12-03T13:31:01.996136+00:00",
   "venues": 24,
   "datasets": [
     {
@@ -3479,9 +3479,9 @@
       ],
       "status": "available",
       "message": "已缓存公开记录；字段覆盖见下方统计。",
-      "sha256": "e5f1ebb556798d62dd18abc356f9e1ce1d715da3d7bfd42efc06ea9f33493c4a",
+      "sha256": "b6091ebe9dddf96e8b8533c92820f1b094143652c243fbf56c2064eb7feb9d3e",
       "paper_count": 903,
-      "abstract_count": 882,
+      "abstract_count": 883,
       "author_count": 903,
       "keyword_count": 139,
       "scored_count": 0,
@@ -3492,7 +3492,7 @@
       "coverage_note": "官网录取名单含 649 篇常规及特别场次论文，含 635 篇已关联出版 DOI 的论文，另有 14 篇按录取名单收录。另单列 30 篇期刊论文展示和 62 条一页摘要。展示类型按官网逐日日程标注。",
       "keyword_supplement": "library/keywords/icip-2026.jsonl",
       "manifest_path": "library/icip/2026/manifest.json",
-      "manifest_sha256": "b2b6498598d7293bb00025a7e9e0460f0357345e7e12610cd7c9e5c4a7a95900",
+      "manifest_sha256": "749207dbaeffd0f4a635a832d8b5deb1efaad1054ca720b76ec9d2f59d38e124",
       "raw_response_count": 2
     },
     {
@@ -4892,11 +4892,11 @@
       "publication_supplement": "library/publications/pr-2027.jsonl",
       "abstract_supplement": "library/abstracts/pr-2027.jsonl",
       "keyword_supplement": "library/keywords/pr-2027.jsonl",
-      "sha256": "1d84f1b39bf4bf2ad9f76e8a58c90681223ef8e4f7fe071563bb4d16c0a9d6c5",
+      "sha256": "dc831f9a12676c4814232afb02b633759865e53e75551fe41edb9fd3b4962642",
       "paper_count": 696,
-      "preprint_abstract_count": 6,
+      "preprint_abstract_count": 8,
       "abstract_count": 175,
-      "external_abstract_count": 510,
+      "external_abstract_count": 508,
       "author_count": 696,
       "keyword_count": 13,
       "scored_count": 0,
@@ -4905,7 +4905,7 @@
         "https://api.openalex.org/works?filter=primary_location.source.issn%3A0031-3203%2Cpublication_year%3A2027&per-page=200&page=1&select=doi%2Cabstract_inverted_index%2Cprimary_location"
       ],
       "manifest_path": "library/pr/2027/manifest.json",
-      "manifest_sha256": "201aed8a68a7921c677ecfbc95e47a39ab55b830891b046f13643b7d0723d5fb",
+      "manifest_sha256": "1428f8b2445313f70451e984df9e81b0e2999acbee7ecef101f8e25f9627df9c",
       "raw_response_count": 2
     },
     {

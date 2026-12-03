@@ -456,6 +456,8 @@ Crossref 期刊同步会核对分页返回的唯一 DOI 数量。刷新同一来
 
 arXiv 元数据刷新会重新核对自动按题名和作者匹配的记录。已经通过出版 DOI、作者项目页或其他证据独立核实的预印本保留原始关联。11 月 28 日的 Cornell 快照 v314 未为 ACCV 2026 或 Pattern Recognition 2025–2027 补入新摘要。
 
+12 月 3 日按正式题名和全体公开署名，为《Pattern Recognition》2027 卷期的 MCSP 和 AGPO 补入 arXiv 固定版摘要。详情将其标为作者稿，并保留出版 DOI。此次复查 arXiv 近期相关分类的 1,128 条记录，ACCV 2026 唯一命中缺正式摘要的记录是此前已收录的 RECAL-Bench 作者稿。CVF 主会论文集入口仍返回 404。 [MCSP 作者稿](https://arxiv.org/abs/2612.02959v1) · [AGPO 作者稿](https://arxiv.org/abs/2612.02955v1) · [ACCV 论文集发布安排](https://accv2026.org/submissions/author-guidelines/)
+
 从作者 PDF 提取摘要需要 Poppler 的 `pdftotext`。缺少该工具时，多来源批处理会继续核对其他来源，并报告 PDF 步骤未执行。
 
 自动补查读取目录记录的快照路径，并跳过已核实的勘误、撤除通知、社论和编者按。2026 年 12 月 3 日核对的 156,065 条记录中，152,759 条有站内摘要，68 条单独展示作者稿摘要，2,945 条提供外部摘要入口。另有 49 条出版通知和编辑文章未提供摘要。其余 244 条缺少可读摘要，其中 ACCV 2026 有 211 条，ICIP 2026 有 17 条。Pattern Recognition 2025–2027 缺少三种摘要入口的 19 条均为已核实的出版通知。
@@ -655,6 +657,8 @@ ICIP 2026 的 Satellite Workshop 筛选已覆盖站内全部 143 项工作坊报
 12 月 1 日再补入三篇工作坊摘要。HydroImaging 的两篇按编号、题名和作者核对至固定版本的 arXiv 作者稿，时间分辨成像的第 4128 号报告补入 Heriot-Watt 大学知识库摘要。三份作者稿均标注 CC BY 4.0。HydroImaging 第 3956 号报告可另打开纽卡斯尔大学论文记录，摘要和全文仍待公开。 [HydroImaging 官方日程](https://hydroimaging.github.io/#schedule) · [野火检测作者稿](https://arxiv.org/abs/2606.10174v3) · [Hydro-Dataset 作者稿](https://arxiv.org/abs/2611.10992v1) · [Heriot-Watt 大学知识库](https://researchportal.hw.ac.uk/en/publications/generative-point-cloud-priors-for-deblurring-and-super-resolution/) · [纽卡斯尔大学论文记录](https://eprints.ncl.ac.uk/312762)
 
 ICIP 2026 另有四项工作坊报告的公开摘要保存在作者或机构页面。列表和详情直接显示外部摘要入口，覆盖统计将这四条单列。没有出版 DOI 的条目按本地记录 ID、官方日程入口、题名和作者名单核对。 [Strathprints 两项报告](https://strathprints.strath.ac.uk/97419/) · [中央大学 IRIS Lab](https://irislab.cau.ac.kr/2026/06/27/workshop-icipw26.html) · [Xi Zhang 的论文目录](https://xzhang9308.github.io/publications/#zhu2026prunewithconfidence)
+
+12 月 3 日从 ICIP 官方逐日日程补入 Coding for Machines 工作坊第 4337 号报告的摘要及场次入口。两份官方日程分别使用 Operation 和 Operations，按已核实的题名变体与九位作者关联到原记录。 [ICIP 第 4337 号报告](https://2026.ieeeicip.org/ieee-icip-2026-daily-program/#paper-4337)
 
 ICIP 2026 一页摘要录取名单中的 TV 去噪参数选择报告补入 Hossein Javidnia 的相关 IEEE Signal Processing Letters 论文入口。期刊题名、作者和 DOI 按出版登记与作者仓库核对。会议报告的正式摘要仍待核实。[期刊论文](https://doi.org/10.1109/LSP.2026.3709728) · [作者代码说明](https://github.com/hosseinjavidnia/ra-mc-sure-denoising)
 
