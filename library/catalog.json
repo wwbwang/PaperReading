@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T22:59:24.809534+00:00",
+  "generated_at": "2026-12-03T23:10:18.462695+00:00",
   "venues": 24,
   "datasets": [
     {
@@ -5825,17 +5825,17 @@
       "source_label": "Paper Copilot 公开镜像 · 已核对 CVF 论文集",
       "status": "available",
       "message": "已缓存公开记录；字段覆盖见下方统计。",
-      "sha256": "abeb0d5a0665c26030ad435dba6eb00c0821ba6f6718421ebf27ae1ba3df5602",
+      "sha256": "d027d99b7ead34ca88b0d7513d40b34c8f622f555137164c044565e6e2b4aa1f",
       "paper_count": 929,
       "abstract_count": 929,
       "author_count": 929,
-      "keyword_count": 79,
+      "keyword_count": 315,
       "scored_count": 0,
       "keyword_supplement": "library/keywords/wacv-2025.jsonl",
       "preprint_abstract_count": 0,
       "external_abstract_count": 0,
       "manifest_path": "library/wacv/2025/manifest.json",
-      "manifest_sha256": "1a1987d5de847115c4e59e809e7d0e3dd4cac7bd2caa583296a1f590d8ca5633",
+      "manifest_sha256": "2053517019c6e6254b46a7a63bfd5f7ed1a8c99c312007f986c376d497e4c1c4",
       "raw_response_count": 2
     },
     {

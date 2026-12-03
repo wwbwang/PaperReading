@@ -379,6 +379,8 @@ ICCV 2025 随后补入 133 篇作者关键词。独立恢复后的 218 个论文
 
 CVPR 2026 Findings 本轮核对完成后，再次独立恢复全部 218 个文件，确认 156,249 条论文记录及其中 99,302 条带关键词的记录可恢复。
 
+补入 WACV 2025 的下一批作者关键词后，独立恢复了全部 218 个文件，核对 156,249 条论文记录，其中 99,538 条带有可溯源的关键词。
+
 ## 抓取、更新与运行
 
 抓取和服务脚本使用 Python 3.10+ 标准库；网站构建使用已安装的 Data 仪表盘组件及 Node.js 24。首次构建单篇阅读器时会按 `tools/reader/package-lock.json` 安装依赖，也可先运行 `npm ci --prefix tools/reader`。以下命令在项目根目录执行。抓取器默认年份为 **2027**；网站构建默认同时生成 **2026 和 2027**。
@@ -847,6 +849,8 @@ CVPR 2026 Findings 再核实 184 篇作者关键词，该赛道 941 篇论文中
 ICCV 2025 主会再核实 184 篇作者关键词，该届累计 630 篇。CoTracker3 和 FinMMR 的 IEEE 题名与完整署名、出版 DOI、CVF 论文入口逐项核对，两个出版题名也可搜索。 [IEEE Xplore 关键词示例](https://ieeexplore.ieee.org/abstract/document/11444747/keywords) · [CoTracker3 出版记录](https://doi.org/10.1109/iccv51701.2025.00568) · [FinMMR 出版记录](https://doi.org/10.1109/iccv51701.2025.00311)
 
 CVPR 2026 Findings 已核查 941 篇对应的 IEEE 页面，最终有 694 篇收录作者关键词。另有一篇的 CVF 和 IEEE 版本页码一致，IEEE 与 Crossref 均列出 CVF 署名中的前四位作者。站内补入其 IEEE 关键词和可搜索题名，作者列表沿用 CVF 正式论文集。 [CVF Findings 论文集](https://openaccess.thecvf.com/CVPR2026F?day=all) · [IEEE 出版记录](https://doi.org/10.1109/cvprf71909.2026.00200)
+
+WACV 2025 主会再核实 236 篇作者关键词，累计 315 篇。另按 IEEE 的 DOI、完整署名和文章编号核对 J-Invariant Volume Shuffle 的出版题名，两个题名均可搜索。 [IEEE Xplore 关键词示例](https://ieeexplore.ieee.org/abstract/document/10944024/keywords)
 
 按 CVF 论文入口、IEEE DOI 和作者名单复核后，为 CVPR 2025 主会和 CVPR 2026 Findings 各补入 21 条可搜索的出版题名。OmniPSD 按 IEEE 和作者稿修正显示题名，保留 CVF 的 OminPSD 写法作为别名，并提供固定版作者稿入口。更新题名后可用 `--limit 0` 从已保存的 IEEE 页面重新核对关键词。 [IEEE 出版登记](https://doi.org/10.1109/cvprf71909.2026.00405) · [OmniPSD 作者稿](https://arxiv.org/abs/2512.09247v1)
 
