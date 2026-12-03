@@ -1546,9 +1546,9 @@ def sync_one(venue, year, tree, refresh=False, refresh_sources=False):
             pdf_changes = recover_cached_acm_pdfs(cache, papers) if venue == "acmmm" and not refresh_sources else 0
             score_changes = apply_archive_ratings(venue, year, papers, DATA)
             title_changes = apply_program_titles(directory, papers)
-            author_changes = apply_program_authors(directory, papers)
             keyword_changes = apply_manuscript_keywords(papers, keyword_path) if has_keywords else 0
             cvf_changes, coverage = audit_cvf_mirror(cache, venue, year, papers, cached_only=True) if check_cvf else (0, {})
+            author_changes = apply_program_authors(directory, papers)
             if has_findings:
                 coverage["findings_count"] = findings_count
             if coverage or pdf_changes:
@@ -1690,7 +1690,6 @@ def sync_one(venue, year, tree, refresh=False, refresh_sources=False):
     apply_publication_notices(venue, rows, year=year, directory=abstract_path.parent)
     apply_external_abstracts(venue, year, rows, abstract_path.parent)
     apply_program_titles(directory, rows)
-    apply_program_authors(directory, rows)
     if keyword_path.is_file() and apply_manuscript_keywords(rows, keyword_path):
         meta["keyword_supplement"] = f"library/keywords/{keyword_path.name}"
     apply_archive_ratings(venue, year, rows, DATA)
@@ -1700,6 +1699,7 @@ def sync_one(venue, year, tree, refresh=False, refresh_sources=False):
             meta.update(coverage)
         except (OSError, ValueError) as error:
             meta["errors"].append(f"CVF proceedings: {type(error).__name__}: {error}")
+    apply_program_authors(directory, rows)
     if venue == "siggraph":
         meta.update(siggraph_publication_coverage(year, rows))
     for paper in rows:

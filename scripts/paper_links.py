@@ -2,9 +2,10 @@
 import json
 import re
 from pathlib import Path
-from urllib.parse import parse_qs, urlsplit
+from urllib.parse import parse_qs, quote, urlsplit
 
 LINKS = Path(__file__).resolve().parents[1] / "library/paper-links"
+PUBLICATION_DOI = re.compile(r"10\.[0-9]{4,}/[^\s\\\x00-\x1f\x7f]+", re.I)
 
 
 def valid_forum(value):
@@ -56,19 +57,33 @@ def verified_links(venue, year, directory=LINKS):
 
 
 def publication_doi_links(venue, year, papers, directory=LINKS.parent / "publications"):
+    """Show a DOI alongside a distinct primary paper page."""
     path = directory / f"{venue}-{year}-dois.jsonl"
-    if not path.is_file():
-        return {}
     associations = {}
     dois = set()
-    with path.open() as stream:
-        for record in map(json.loads, stream):
-            doi, url = record["doi"], record["paper_url"]
-            if not re.fullmatch(r"10\.1109/[a-z0-9.]+", doi) or doi in dois or url in associations:
-                raise ValueError(f"Invalid or duplicate publication DOI in {path.name}")
-            associations[url] = f"https://doi.org/{doi}"
-            dois.add(doi)
-    return {paper["id"]: link for paper in papers if (link := associations.get(paper.get("paper_url")))}
+    if path.is_file():
+        with path.open() as stream:
+            for record in map(json.loads, stream):
+                doi, url = record["doi"], record["paper_url"]
+                urls = {url, record.get("indexed_url") or url}
+                if not re.fullmatch(r"10\.1109/[a-z0-9.]+", doi) or doi in dois or urls.intersection(associations):
+                    raise ValueError(f"Invalid or duplicate publication DOI in {path.name}")
+                associations.update(dict.fromkeys(urls, doi))
+                dois.add(doi)
+    result = {}
+    for paper in papers:
+        primary = paper.get("paper_url") or ""
+        registered = (paper.get("doi") or "").strip()
+        matched = associations.get(primary)
+        if matched and registered and matched.casefold() != registered.casefold():
+            raise ValueError(f"Publication DOI conflicts with {path.name} for {paper['id']}")
+        doi = matched or registered
+        if not PUBLICATION_DOI.fullmatch(doi) or any(part in {".", ".."} for part in doi.split("/")):
+            continue
+        link = "https://doi.org/" + quote(doi, safe="/:()")
+        if primary.casefold() not in {link.casefold(), ("https://doi.org/" + doi).casefold()}:
+            result[paper["id"]] = link
+    return result
 
 
 def matched_related_source(paper, record):

@@ -223,7 +223,7 @@ def snapshot(venue, year, assets):
     arxiv_sources = arxiv_source_links(papers)
     if arxiv_sources:
         revision_inputs["arxiv_sources"] = arxiv_sources
-    publication_dois = publication_doi_links(venue, year, papers)
+    publication_dois = publication_doi_links(venue, year, papers, ROOT / "library/publications")
     if publication_dois:
         revision_inputs["publication_dois"] = publication_dois
     related_sources = {paper["id"]: source for paper in papers

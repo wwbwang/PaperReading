@@ -1,13 +1,41 @@
 import json
+from pathlib import Path
+from tempfile import TemporaryDirectory
 import unittest
 from unittest.mock import Mock, patch
 
 from scripts.abstract_preprints import roster_signature
-from scripts.paper_links import valid_forum, verified_links
+from scripts.paper_links import publication_doi_links, valid_forum, verified_links
 from scripts.sync_library import mirror, repair_mirror_links
 
 
 class PaperLinkTests(unittest.TestCase):
+    def test_publication_doi_is_added_only_when_distinct_from_primary_page(self):
+        doi = "10.24963/ijcai.2025/243"
+        source = "https://www.ijcai.org/proceedings/2025/243"
+        papers = [
+            {"id": "additional", "paper_url": source, "doi": doi},
+            {"id": "already_linked", "paper_url": f"https://doi.org/{doi}", "doi": doi},
+            {"id": "malformed", "paper_url": source, "doi": "10.24963/../document"},
+            {"id": "encoded", "paper_url": source, "doi": "10.5555/a#b?c"},
+        ]
+        self.assertEqual(publication_doi_links("ijcai", 2025, papers), {
+            "additional": "https://doi.org/" + doi,
+            "encoded": "https://doi.org/10.5555/a%23b%3Fc",
+        })
+
+    def test_ledger_doi_applies_to_verified_index_alias_and_rejects_a_conflict(self):
+        record = {"paper_url": "https://example.org/published",
+                  "indexed_url": "https://example.org/indexed", "doi": "10.1109/conf.2026.12345"}
+        paper = {"id": "article", "paper_url": record["indexed_url"]}
+        with TemporaryDirectory() as directory:
+            path = Path(directory)
+            (path / "cvpr-2026-dois.jsonl").write_text(json.dumps(record) + "\n")
+            self.assertEqual(publication_doi_links("cvpr", 2026, [paper], path),
+                             {"article": "https://doi.org/" + record["doi"]})
+            with self.assertRaisesRegex(ValueError, "conflicts"):
+                publication_doi_links("cvpr", 2026, [dict(paper, doi="10.1109/other.2026.12345")], path)
+
     def test_schedule_ids_never_generate_openreview_pdfs(self):
         cache = Mock()
         cache.get.return_value = json.dumps([

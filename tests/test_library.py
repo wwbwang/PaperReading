@@ -764,6 +764,13 @@ class LibraryTests(unittest.TestCase):
                                      {**paper, "pdf_url": "https://openaccess.thecvf.com" + pdf,
                                       "authors": ["Public Author"]})
                     self.assertEqual(result["mirror-only"], extra)
+                correction = {"id": paper["id"], "title": paper["title"], "program_url": paper["paper_url"],
+                              "previous_authors": ["Public Author"], "authors": ["Published Author"]}
+                (folder / "program-authors.jsonl").write_text(json.dumps(correction) + "\n")
+                for _ in range(2):
+                    sync_one("wacv", 2025, {})
+                    corrected = {row["id"]: row for row in map(json.loads, papers_path.read_text().splitlines())}
+                    self.assertEqual(corrected["mirror-id"]["authors"], ["Published Author"])
                 network.assert_not_called()
 
     def test_local_cvpr_findings_preserve_main_decisions_and_saved_abstracts(self):
