@@ -432,7 +432,7 @@ arXiv 元数据刷新会重新核对自动按题名和作者匹配的记录。�
 
 从作者 PDF 提取摘要需要 Poppler 的 `pdftotext`。缺少该工具时，多来源批处理会继续核对其他来源，并报告 PDF 步骤未执行。
 
-自动补查读取目录记录的快照路径，并跳过已核实的勘误、撤除通知、社论和编者按。2026 年 12 月 3 日逐条核对了 156,094 条记录，其中 152,766 条有站内摘要，74 条单独展示作者稿摘要，2,950 条提供外部摘要入口。剩余 304 条含 49 条出版通知和编辑文章。其余 255 条中，ACCV 2026 有 212 条，ICIP 2026 有 19 条。Pattern Recognition 2025–2027 缺少三种摘要入口的 19 条均为已核实的出版通知。
+自动补查读取目录记录的快照路径，并跳过已核实的勘误、撤除通知、社论和编者按。2026 年 12 月 3 日核对的 156,065 条记录中，152,739 条有站内摘要，74 条单独展示作者稿摘要，2,950 条提供外部摘要入口。另有 49 条出版通知和编辑文章未提供摘要。其余 253 条缺少可读摘要，其中 ACCV 2026 有 212 条，ICIP 2026 有 17 条。Pattern Recognition 2025–2027 缺少三种摘要入口的 19 条均为已核实的出版通知。
 
 期刊详情中的 OpenAlex 摘要附该论文的索引记录。早期快照已记录 OpenAlex 来源但缺少逐篇链接时，由本地出版 DOI 生成入口。摘要文本仍取自本地快照。[OpenAlex DOI 查询说明](https://help.openalex.org/data/works/dois/)
 
@@ -608,11 +608,11 @@ ICIP 2025 的 **174 个 Oral、36 个 Spotlight、338 个 Poster 和 28 个期�
 
 ICIP 2025 另收录 IEEE ICIPW 独立论文集的 131 篇文章。IEEE 在 Crossref 登记 138 条，剔除封面、目录和作者索引等 7 条资料。摘要按出版 DOI 和题名与 OpenAlex 逐篇核对。工作坊可在「奖项与展示」中筛选，主会录取统计沿用普通论文赛道口径。[IEEE 工作坊出版登记](https://api.crossref.org/works?filter=prefix%3A10.1109%2Ccontainer-title%3A2025+IEEE+International+Conference+on+Image+Processing+Workshops+%28ICIPW%29%2Ctype%3Aproceedings-article&rows=250)
 
-ICIP 2026 的 HydroImaging 工作坊页面列出 12 项具名报告。补入主会逐日日程中的 4355 和 4362 后，已核对到 14 项，均有正式公开署名和日程编号。正式出版状态按逐篇出版记录核对。[HydroImaging 官方日程](https://hydroimaging.github.io/#schedule)
+ICIP 2026 的 HydroImaging 工作坊页面列出 12 项具名报告。会议逐日日程中的第 4355 和 4362 号报告与工作坊日程的编号和完整署名一致，题名存在拼写差异。现已各合并为一个条目，保留官方摘要、两版题名、两份日程入口及旧链接跳转。正式出版状态按逐篇出版记录核对。[HydroImaging 官方日程](https://hydroimaging.github.io/#schedule) · [第 4355 号报告](https://2026.ieeeicip.org/ieee-icip-2026-daily-program/#paper-4355) · [第 4362 号报告](https://2026.ieeeicip.org/ieee-icip-2026-daily-program/#paper-4362)
 
 12 月 2 日从 ICIP 官方逐日日程新增 117 条卫星工作坊研究报告及摘要，按报告编号去重并保留正式公开署名。另为 19 条已有记录补入日程摘要，其中 16 条此前没有可读摘要。录取统计沿用常规与特别场次口径。运行 `python -m scripts.sync_icip_workshops` 可补入新日程记录，`python scripts/abstract_backfill.py --editions icip/2026 --sources programs` 可复查已有条目的摘要。[ICIP 官方逐日日程](https://2026.ieeeicip.org/ieee-icip-2026-daily-program/)
 
-ICIP 2026 的 Satellite Workshop 筛选已覆盖站内全部 145 项工作坊报告。573 项 Poster、119 项 Oral、77 项 Spotlight、18 项 Top 3% 和 28 项期刊展示的标签直达官方日程。另两项期刊展示保留录取名单和正式出版链接。LBDL II 的 4332 号报告可打开作者公开的工作坊稿，按会议报告编号、题名和署名核对。 [ICIP 官方逐日日程](https://2026.ieeeicip.org/ieee-icip-2026-daily-program/) · [作者公开工作坊稿](https://zenodo.org/records/21336890)
+ICIP 2026 的 Satellite Workshop 筛选已覆盖站内全部 143 项工作坊报告。573 项 Poster、119 项 Oral、77 项 Spotlight、18 项 Top 3% 和 28 项期刊展示的标签直达官方日程。另两项期刊展示保留录取名单和正式出版链接。LBDL II 的 4332 号报告可打开作者公开的工作坊稿，按会议报告编号、题名和署名核对。 [ICIP 官方逐日日程](https://2026.ieeeicip.org/ieee-icip-2026-daily-program/) · [作者公开工作坊稿](https://zenodo.org/records/21336890)
 
 12 月 1 日再补入三篇工作坊摘要。HydroImaging 的两篇按编号、题名和作者核对至固定版本的 arXiv 作者稿，时间分辨成像的第 4128 号报告补入 Heriot-Watt 大学知识库摘要。三份作者稿均标注 CC BY 4.0。HydroImaging 第 3956 号报告可另打开纽卡斯尔大学论文记录，摘要和全文仍待公开。 [HydroImaging 官方日程](https://hydroimaging.github.io/#schedule) · [野火检测作者稿](https://arxiv.org/abs/2606.10174v3) · [Hydro-Dataset 作者稿](https://arxiv.org/abs/2611.10992v1) · [Heriot-Watt 大学知识库](https://researchportal.hw.ac.uk/en/publications/generative-point-cloud-priors-for-deblurring-and-super-resolution/) · [纽卡斯尔大学论文记录](https://eprints.ncl.ac.uk/312762)
 

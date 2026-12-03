@@ -895,5 +895,23 @@
       "label": "作者公开工作坊稿（Zenodo）",
       "evidence_url": "https://event.icip2026.exordo.com/presentation/4332/4332-collaborative-perception-for-autonomous-driving-from-virtual-to-real-datasets"
     }
+  },
+  "icip-2026-workshop-4355": {
+    "related_source": {
+      "title": "Weighted Prompt Ensembles for Fine-Grained Zero-Shot Surface-Water Feature Classification in Aerial Images with RemoteCLIP",
+      "original_url": "https://2026.ieeeicip.org/ieee-icip-2026-daily-program/#paper-4355",
+      "url": "https://hydroimaging.github.io/#schedule:~:text=Paper%204355",
+      "label": "HydroImaging 工作坊日程",
+      "verified_at": "2026-12-03"
+    }
+  },
+  "icip-2026-workshop-4362": {
+    "related_source": {
+      "title": "Spatiotemporal Raster Analysis of CMIP6 Freeze--Thaw Dynamics in Cold-Climate Regions",
+      "original_url": "https://2026.ieeeicip.org/ieee-icip-2026-daily-program/#paper-4362",
+      "url": "https://hydroimaging.github.io/#schedule:~:text=Paper%204362",
+      "label": "HydroImaging 工作坊日程",
+      "verified_at": "2026-12-03"
+    }
   }
 }
