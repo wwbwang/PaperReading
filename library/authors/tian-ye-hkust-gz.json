@@ -1,5 +1,5 @@
 {
-  "retrieved_at": "2026-12-02T13:32:37.442461+00:00",
+  "retrieved_at": "2026-12-03T10:46:36.097851+00:00",
   "sources": [
     {
       "url": "https://owen718.github.io/pubs/",
@@ -235,6 +235,46 @@
         "https://ruihuangai.github.io/"
       ],
       "identity_evidence": "早期稿与本地正式公开投稿的题名和九位作者一致，稿件列出 Tian Ye 的港科广单位。"
+    },
+    {
+      "title": "Dehaze-RetinexGAN: Real-World Image Dehazing via Retinex-based Generative Adversarial Network",
+      "url": "https://ojs.aaai.org/index.php/AAAI/article/download/32862/35017#page=1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://doi.org/10.1609/aaai.v39i8.32862",
+        "https://ojs.aaai.org/index.php/AAAI/article/download/32862/35017#page=1",
+        "https://owen718.github.io/"
+      ],
+      "identity_evidence": "AAAI 正式署名及单位联系方式与香港科技大学（广州）的 Tian Ye 档案一致。",
+      "publisher_source_sha256": "052b642f4dbbde98f55acc6b7c10dbe957b8c7d1cf83d6f6bae94c39f82481bd",
+      "venue": "AAAI 2025"
+    },
+    {
+      "title": "DPLUT: Unsupervised Low-light Image Enhancement with Lookup Tables and Diffusion Priors",
+      "url": "https://ojs.aaai.org/index.php/AAAI/article/download/32565/34720#page=1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://doi.org/10.1609/aaai.v39i5.32565",
+        "https://ojs.aaai.org/index.php/AAAI/article/download/32565/34720#page=1",
+        "https://owen718.github.io/"
+      ],
+      "identity_evidence": "AAAI 正式论文将 Tian Ye 与合作者 Sixiang Chen 一并署名为香港科技大学（广州）。",
+      "publisher_source_sha256": "ad2fbeadfb8332b8c4d937fea147ec5e2b0b56638330428935221cced7d7a258",
+      "venue": "AAAI 2025"
+    },
+    {
+      "title": "Improved and Accelerated Text-to-Image Generation With Collect, Reflect, and Refine",
+      "url": "https://scholars.hkbu.edu.hk/en/publications/improved-and-accelerated-text-to-image-generation-with-collect-re/",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://doi.org/10.1109/tpami.2026.3674984",
+        "https://scholars.hkbu.edu.hk/en/publications/improved-and-accelerated-text-to-image-generation-with-collect-re/",
+        "https://owen718.github.io/resources/_gen/assets/resume_cv_tianye_2026.pdf#page=2",
+        "https://arxiv.org/html/2503.09662v1",
+        "https://owen718.github.io/"
+      ],
+      "identity_evidence": "香港浸会大学的正式成果记录与 IEEE 出版 DOI 核对一致，Tian Ye 的作者履历收录该篇 TPAMI 论文，固定版作者稿标明其香港科技大学（广州）单位。",
+      "venue": "TPAMI 2026"
     }
   ],
   "excluded_records": [

@@ -1,5 +1,5 @@
 {
-  "retrieved_at": "2026-12-03T09:02:17.946833+00:00",
+  "retrieved_at": "2026-12-03T10:46:36.097851+00:00",
   "sources": [
     {
       "url": "https://research.polyu.edu.hk/en/persons/lei-zhang-2/",
@@ -541,6 +541,19 @@
         "https://www4.comp.polyu.edu.hk/~cslzhang/papers.htm"
       ],
       "identity_evidence": "ICLR 公开撤回记录列出 Jinrui Zhang、Xindong Zhang 和 Lei Zhang。三人均在同题作者项目与港理工张磊的成果目录中，项目明确标注 Lei Zhang 的港理工单位。"
+    },
+    {
+      "title": "SyncNoise: Geometrically Consistent Noise Prediction for Instruction-based 3D Editing",
+      "url": "https://ojs.aaai.org/index.php/AAAI/article/download/32519/34674#page=1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://doi.org/10.1609/aaai.v39i5.32519",
+        "https://ojs.aaai.org/index.php/AAAI/article/download/32519/34674#page=1",
+        "https://research.polyu.edu.hk/en/persons/lei-zhang-2/"
+      ],
+      "identity_evidence": "AAAI 正式论文通讯作者的香港理工大学与 OPPO 研究院署名及联系信息对应港理工张磊。",
+      "publisher_source_sha256": "0b01b8116de54a071bf6360d43f79561b7a250cccd132947a60c800faba30d8b",
+      "venue": "AAAI 2025"
     }
   ],
   "excluded_records": [
@@ -1904,6 +1917,112 @@
       ],
       "identity_evidence": "正式论文与作者项目的署名均将同名作者列在 IDEA 研究院。作者项目链接至其独立的学术档案。",
       "key": "aaai/2025/872cd56e8fa1ea6fbc749fdf"
+    },
+    {
+      "title": "T-Rex-Omni: Integrating Negative Visual Prompt in Generic Object Detection",
+      "url": "https://ojs.aaai.org/index.php/AAAI/article/download/38371/42333#page=1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://doi.org/10.1609/aaai.v40i16.38371",
+        "https://ojs.aaai.org/index.php/AAAI/article/download/38371/42333#page=1",
+        "https://www.idea.edu.cn/lei-zhang-2",
+        "https://research.polyu.edu.hk/en/persons/lei-zhang-2/"
+      ],
+      "identity_evidence": "AAAI 正式论文的通讯作者署名及联系信息对应 IDEA 研究院张磊。",
+      "publisher_source_sha256": "d71e2862cb741945b72e041af6828ca3d5d4f587489b62f9b9ff225692c8f695",
+      "key": "aaai/2026/2841dd0a6e7b70740eca03db"
+    },
+    {
+      "title": "Adversarial Contrastive Graph Augmentation with Counterfactual Regularization",
+      "url": "https://ojs.aaai.org/index.php/AAAI/article/download/34101/36256#page=1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://doi.org/10.1609/aaai.v39i18.34101",
+        "https://ojs.aaai.org/index.php/AAAI/article/download/34101/36256#page=1",
+        "https://research.polyu.edu.hk/en/persons/lei-zhang-2/"
+      ],
+      "identity_evidence": "AAAI 正式论文将 Lei Zhang 列为深圳大学计算机与软件学院，使用该校联系信息。",
+      "publisher_source_sha256": "9b53f02d158af9b008ee65acc1b4f34a481a455dd1c21cb252e769783faf2b07",
+      "key": "aaai/2025/3e7174f55d0974e44be75224"
+    },
+    {
+      "title": "CustomContrast: A Multilevel Contrastive Perspective for Subject-Driven Text-to-Image Customization",
+      "url": "https://ojs.aaai.org/index.php/AAAI/article/download/32210/34365#page=1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://doi.org/10.1609/aaai.v39i2.32210",
+        "https://ojs.aaai.org/index.php/AAAI/article/download/32210/34365#page=1",
+        "https://research.polyu.edu.hk/en/persons/lei-zhang-2/"
+      ],
+      "identity_evidence": "AAAI 正式署名及联系方式将 Lei Zhang 列为中国科学技术大学。",
+      "publisher_source_sha256": "3993651ca195e98500979c7e65394ef8d19d5fe87265a13496c2ed3f2041fcb7",
+      "key": "aaai/2025/665fdcb52c5d464570904bbd"
+    },
+    {
+      "title": "Hierarchical Context Pruning: Optimizing Real-World Code Completion with Repository-Level Pretrained Code LLMs",
+      "url": "https://ojs.aaai.org/index.php/AAAI/article/download/34782/36937#page=1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://doi.org/10.1609/aaai.v39i24.34782",
+        "https://ojs.aaai.org/index.php/AAAI/article/download/34782/36937#page=1",
+        "https://research.polyu.edu.hk/en/persons/lei-zhang-2/"
+      ],
+      "identity_evidence": "AAAI 正式论文将第一作者 Lei Zhang 署名为深圳先进院、中国科学院大学及浙江师范大学相关实验室。",
+      "publisher_source_sha256": "4879d1aab9f52538e14b33114cd810484e7b08d9e58927cb64ddec59bb096638",
+      "key": "aaai/2025/34887e74860cc33e053d7e4d"
+    },
+    {
+      "title": "Multi-Edge Reinforced Collaborative Data Acquisition for Continuous Video Analytics by Prioritizing Quality over Quantity",
+      "url": "https://ojs.aaai.org/index.php/AAAI/article/download/32095/34250#page=1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://doi.org/10.1609/aaai.v39i1.32095",
+        "https://ojs.aaai.org/index.php/AAAI/article/download/32095/34250#page=1",
+        "https://research.polyu.edu.hk/en/persons/lei-zhang-2/"
+      ],
+      "identity_evidence": "AAAI 正式论文首页的第一作者 Lei Zhang 与通讯作者 Guanyu Gao 均为南京理工大学。",
+      "publisher_source_sha256": "4ac2c069f5c7721922ccfe919812370719ed18d33321ffeb8e1501273cca0f3e",
+      "key": "aaai/2025/43d51ebfd576c81b96d55b66"
+    },
+    {
+      "title": "SLRL: Semi-Supervised Local Community Detection Based on Reinforcement Learning",
+      "url": "https://ojs.aaai.org/index.php/AAAI/article/download/32044/34199#page=1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://doi.org/10.1609/aaai.v39i1.32044",
+        "https://ojs.aaai.org/index.php/AAAI/article/download/32044/34199#page=1",
+        "https://research.polyu.edu.hk/en/persons/lei-zhang-2/"
+      ],
+      "identity_evidence": "AAAI 正式论文将 Lei Zhang 列为安徽大学计算机科学与技术学院，使用该校联系信息。",
+      "publisher_source_sha256": "ba306ba6ba345ebb797a8b49b2914a8074e69c2a0ef709067603ce845868aff0",
+      "key": "aaai/2025/3d500c3b43e5b3585254840b"
+    },
+    {
+      "title": "Fine-Tuning Language Models with Collaborative and Semantic Experts",
+      "url": "https://ojs.aaai.org/index.php/AAAI/article/download/34753/36908#page=1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://doi.org/10.1609/aaai.v39i24.34753",
+        "https://ojs.aaai.org/index.php/AAAI/article/download/34753/36908#page=1",
+        "https://research.polyu.edu.hk/en/persons/lei-zhang-2/"
+      ],
+      "identity_evidence": "AAAI 正式论文将 Lei Zhang 列为中国科学院深圳先进技术研究院和中国科学院大学。",
+      "publisher_source_sha256": "9076a62053eaeb83484e92b7a88185cc825478a74d50fe57626d341898b32a07",
+      "key": "aaai/2025/619e5c9354dac23a57435f3a"
+    },
+    {
+      "title": "GapMatch: Bridging Instance and Model Perturbations for Enhanced Semi-Supervised Medical Image Segmentation",
+      "url": "https://ojs.aaai.org/index.php/AAAI/article/download/33919/36074#page=1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://doi.org/10.1609/aaai.v39i16.33919",
+        "https://ojs.aaai.org/index.php/AAAI/article/download/33919/36074#page=1",
+        "https://ai.scu.edu.cn/info/1237/1185.htm",
+        "https://research.polyu.edu.hk/en/persons/lei-zhang-2/"
+      ],
+      "identity_evidence": "AAAI 正式论文通讯作者的单位和联系信息对应四川大学人工智能学院张蕾。",
+      "publisher_source_sha256": "b4666098d3b62b9ff3f2fde67719009a3e6960beb47939056265fc5d2010b472",
+      "key": "aaai/2025/b6faa69a04aa83de06bf0a2c"
     }
   ]
 }

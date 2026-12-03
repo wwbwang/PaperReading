@@ -1,5 +1,5 @@
 {
-  "retrieved_at": "2026-12-03T09:02:17.947227+00:00",
+  "retrieved_at": "2026-12-03T10:46:36.097851+00:00",
   "sources": [
     {
       "url": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/7e9c2053258b1bdd32ff2654802cd594-Abstract-Conference.html",
@@ -348,6 +348,100 @@
       ],
       "identity_evidence": "正式论文将 Yang Song 列在字节跳动，联系方式与其推荐系统论文的正式署名一致。关注作者的主页列有不同的研究任职经历。",
       "key": "aaai/2026/bbd8a64346a74ee3f2e40488"
+    },
+    {
+      "title": "Large Language Model Meets Graph Neural Network in Knowledge Distillation",
+      "url": "https://ojs.aaai.org/index.php/AAAI/article/download/33901/36056#page=1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://doi.org/10.1609/aaai.v39i16.33901",
+        "https://ojs.aaai.org/index.php/AAAI/article/download/33901/36056#page=1",
+        "https://yang-song.net/"
+      ],
+      "identity_evidence": "AAAI 正式论文将 Song Yang 列为上海大学计算机工程与科学学院，使用该校联系信息。",
+      "publisher_source_sha256": "cbeeba935f19864c11dc3d1bba90d322da72d4d1fba5718fb8759701a343aee4",
+      "key": "aaai/2025/22420b2423c6bcddd4c9ea79"
+    },
+    {
+      "title": "Granularity-Adaptive Spatial Evidence Tokenization for Video Question Answering",
+      "url": "https://ojs.aaai.org/index.php/AAAI/article/download/32416/34571#page=1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://doi.org/10.1609/aaai.v39i4.32416",
+        "https://ojs.aaai.org/index.php/AAAI/article/download/32416/34571#page=1",
+        "https://ojs.aaai.org/index.php/AAAI/article/download/33447/35602#page=1",
+        "https://yang-song.net/"
+      ],
+      "identity_evidence": "AAAI 正式论文的 Yang Song 与 Kun Gai 等人署名快手，另一篇同年论文提供该同名者的快手联系信息。",
+      "publisher_source_sha256": "534f30de3a7c8b93e0ef78bc20cfbadbdb33a3e09ade2fafa0e9fca3e3479ecf",
+      "key": "aaai/2025/a6bffa83f0d453695ec43a54"
+    },
+    {
+      "title": "Trigger3:Refining Query Correction via Adaptive Model Selector",
+      "url": "https://ojs.aaai.org/index.php/AAAI/article/download/33447/35602#page=1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://doi.org/10.1609/aaai.v39i12.33447",
+        "https://ojs.aaai.org/index.php/AAAI/article/download/33447/35602#page=1",
+        "https://yang-song.net/"
+      ],
+      "identity_evidence": "AAAI 正式论文的 Yang Song 署名快手，使用该公司的联系信息。",
+      "publisher_source_sha256": "0aa4d6c95bbb40ed3e556191cb738aa558670be72f533e2ad08a36dbf616aa86",
+      "key": "aaai/2025/fcb4492f361c3e110849ea7c"
+    },
+    {
+      "title": "Preference-Oriented Supervised Fine-Tuning: Favoring Target Model over Aligned Large Language Models",
+      "url": "https://ojs.aaai.org/index.php/AAAI/article/download/34558/36713#page=1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://doi.org/10.1609/aaai.v39i22.34558",
+        "https://ojs.aaai.org/index.php/AAAI/article/download/34558/36713#page=1",
+        "https://yang-song.net/"
+      ],
+      "identity_evidence": "AAAI 正式论文的 Yang Song 及全体合作者署名作业帮，使用该公司的联系信息。",
+      "publisher_source_sha256": "f8ac1fa3c55c27e1e58caa64f24473ba2eb21d9906b8e1912716fd18ebc7439c",
+      "key": "aaai/2025/6a92fc32af3363d6cb9f6975"
+    },
+    {
+      "title": "SLICE: Semantic Latent Injection via Compartmentalized Embedding for Image Watermarking",
+      "url": "https://www.bmva-archive.org.uk/bmvc/2026/assets/papers/00186.pdf#page=1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://bmvc2026.bmva.org/proceedings/papers/paper_00186/",
+        "https://www.bmva-archive.org.uk/bmvc/2026/assets/papers/00186.pdf#page=1",
+        "https://www.unsw.edu.au/staff/yang-song",
+        "https://yang-song.net/"
+      ],
+      "identity_evidence": "BMVC 正式论文署名及联系信息对应新南威尔士大学杨松。",
+      "publisher_source_sha256": "0266af22994b2fb854c4ba69e0e069120ae27395b94ef3db2e7059bcef827111",
+      "key": "bmvc/2026/bmvc-2026-186"
+    },
+    {
+      "title": "Bridging Visual-Textual Modalities: Weakly Supervised Histopathology Segmentation",
+      "url": "https://bmva-archive.org.uk/bmvc/2025/assets/papers/Paper_218/paper.pdf#page=1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://bmvc2025.bmva.org/proceedings/218/",
+        "https://bmva-archive.org.uk/bmvc/2025/assets/papers/Paper_218/paper.pdf#page=1",
+        "https://www.unsw.edu.au/staff/yang-song",
+        "https://yang-song.net/"
+      ],
+      "identity_evidence": "BMVC 正式论文署名及联系信息对应新南威尔士大学杨松。",
+      "publisher_source_sha256": "56630aa89e5720c6b656dbde95c3ec4d304cfaf73ff8ac94e69df8786c1950a8",
+      "key": "bmvc/2025/bmvc-2025-218"
+    },
+    {
+      "title": "PEACE: Empowering Geologic Map Holistic Understanding with MLLMs",
+      "url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Huang_PEACE_Empowering_Geologic_Map_Holistic_Understanding_with_MLLMs_CVPR_2025_paper.pdf#page=1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://openaccess.thecvf.com/content/CVPR2025/html/Huang_PEACE_Empowering_Geologic_Map_Holistic_Understanding_with_MLLMs_CVPR_2025_paper.html",
+        "https://openaccess.thecvf.com/content/CVPR2025/papers/Huang_PEACE_Empowering_Geologic_Map_Holistic_Understanding_with_MLLMs_CVPR_2025_paper.pdf#page=1",
+        "https://yang-song.net/"
+      ],
+      "identity_evidence": "CVF 正式论文将 Yang Song 的署名单位及联系信息列为中国地质科学院。",
+      "publisher_source_sha256": "27542481f18ba59da43d3ee60e8f1bb58c4194c532b12f108d6f34b4d9d2ed3c",
+      "key": "cvpr/2025/34989"
     }
   ]
 }

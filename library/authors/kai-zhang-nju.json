@@ -1,5 +1,5 @@
 {
-  "retrieved_at": "2026-12-03T06:07:33.389422+00:00",
+  "retrieved_at": "2026-12-03T10:46:36.097851+00:00",
   "sources": [
     {
       "url": "https://njusz.nju.edu.cn/4e/74/c53016a675444/page.htm",
@@ -1063,6 +1063,76 @@
         "https://link.springer.com/article/10.1007/s11263-026-03120-7#author-information"
       ],
       "identity_evidence": "Springer 正式署名将同名作者列在西北工业大学无人系统技术研究院。该条目的南京大学单位对应另一位作者。"
+    },
+    {
+      "title": "RecCocktail: A Generalizable and Efficient Framework for LLM-Based Recommendation",
+      "url": "https://ojs.aaai.org/index.php/AAAI/article/download/38504/42466#page=1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://doi.org/10.1609/aaai.v40i17.38504",
+        "https://ojs.aaai.org/index.php/AAAI/article/download/38504/42466#page=1",
+        "https://cs.ustc.edu.cn/2023/0614/c23240a605918/pagem.htm",
+        "https://njusz.nju.edu.cn/4e/74/c53016a675444/page.htm"
+      ],
+      "identity_evidence": "AAAI 正式论文署名及联系信息对应中国科学技术大学认知智能方向张凯。",
+      "publisher_source_sha256": "3220916a3bd3cee54ea2f3ac7a4f5c9ea08efd365e093629528d5887555d2e19",
+      "key": "aaai/2026/84864d43db3c8fb70b235f28"
+    },
+    {
+      "title": "Adaptive Multimodal Fusion: Dynamic Attention Allocation for Intent Recognition",
+      "url": "https://ojs.aaai.org/index.php/AAAI/article/download/33898/36053#page=1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://doi.org/10.1609/aaai.v39i16.33898",
+        "https://ojs.aaai.org/index.php/AAAI/article/download/33898/36053#page=1",
+        "https://cs.ustc.edu.cn/2023/0614/c23240a605918/pagem.htm",
+        "https://njusz.nju.edu.cn/4e/74/c53016a675444/page.htm"
+      ],
+      "identity_evidence": "AAAI 正式论文的通讯作者单位和联系信息对应中国科学技术大学认知智能方向张凯。",
+      "publisher_source_sha256": "005dae839dca582bc74979ee67bae549aafde68d58dba01756e4fa6da49dbf60",
+      "key": "aaai/2025/1f4a35c68a71c70346c64094"
+    },
+    {
+      "title": "Harnessing Multimodal Large Language Models for Multimodal Sequential Recommendation",
+      "url": "https://ojs.aaai.org/index.php/AAAI/article/download/33426/35581#page=1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://doi.org/10.1609/aaai.v39i12.33426",
+        "https://ojs.aaai.org/index.php/AAAI/article/download/33426/35581#page=1",
+        "https://ojs.aaai.org/index.php/AAAI/article/download/33898/36053#page=1",
+        "https://njusz.nju.edu.cn/4e/74/c53016a675444/page.htm"
+      ],
+      "identity_evidence": "AAAI 正式论文将 Kai Zhang 列为中国科学技术大学数据科学学院，同篇合作者 Yuyang Ye 的同期论文亦署名同名者。",
+      "publisher_source_sha256": "59f08f6aefabdd75e7e44fa7e8f3453ce343fc2a0b76e4d7bb203d4c92269897",
+      "key": "aaai/2025/4f2a8cf22a51acdff92d2886"
+    },
+    {
+      "title": "Intent Oriented Contrastive Learning for Sequential Recommendation",
+      "url": "https://ojs.aaai.org/index.php/AAAI/article/download/33390/35545#page=1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://doi.org/10.1609/aaai.v39i12.33390",
+        "https://ojs.aaai.org/index.php/AAAI/article/download/33390/35545#page=1",
+        "https://faculty.ustc.edu.cn/zhangkai123/en/lwcg/986704/list/2.htm",
+        "https://njusz.nju.edu.cn/4e/74/c53016a675444/page.htm"
+      ],
+      "identity_evidence": "AAAI 正式论文全体署名中国科学技术大学认知智能全国重点实验室，Kai Zhang 和 Jianhui Ma 同见于中科大张凯的机构论文目录。",
+      "publisher_source_sha256": "cd2866dbb9981a5a7570e1f9c0884c26c40ef3bdfcd1b8b9a260b9984d0f111a",
+      "key": "aaai/2025/13221812785b788993707f62"
+    },
+    {
+      "title": "Spin: Diffusion-based Semantic Image Painting Through Independent Information Injection",
+      "url": "https://ojs.aaai.org/index.php/AAAI/article/download/32901/35056#page=1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://doi.org/10.1609/aaai.v39i8.32901",
+        "https://ojs.aaai.org/index.php/AAAI/article/download/32901/35056#page=1",
+        "https://www.imem.tsinghua.edu.cn/info/1336/2250.htm",
+        "https://njusz.nju.edu.cn/4e/74/c53016a675444/page.htm"
+      ],
+      "identity_evidence": "AAAI 正式论文通讯作者的学校和联系信息对应清华大学深圳国际研究生院张凯。",
+      "publisher_source_sha256": "c415077839f5cf253ed716f6e33e4c0bd07b32320aed8a0d318b02a21247aae8",
+      "key": "aaai/2025/43dd4b2657a5a6bc682c7e2f"
     }
   ]
 }

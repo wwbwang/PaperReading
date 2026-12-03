@@ -770,6 +770,8 @@ NeurIPS 2026 的 RipBench 已按正式日程、固定版作者稿与维尔茨堡
 
 12 月 3 日按正式署名、作者稿单位及项目记录再核实 20 条关联，涉及董超、顾津锦、王鑫涛、张宇伦、周尚辰、Chen Change Loy 及 Radu Timofte。NTIRE 四倍超分报告按正式补充材料核实董超的先进院单位。ObjectClear 的 ICLR 公开撤回记录采用五人署名，CVPR 正式版采用四人署名。作者跟踪共 1,003 条已核实、391 条待核实。 [NTIRE 正式补充材料](https://openaccess.thecvf.com/content/CVPR2026W/NTIRE/supplemental/Chen_The_Fourth_Challenge_CVPRW_2026_supplemental.pdf#page=18) · [ObjectClear 固定版作者稿](https://arxiv.org/html/2505.22636v1) · [ICML 正式论文集](https://proceedings.mlr.press/v267/burchi25a.html)
 
+同日按正式论文首页、出版 DOI 与作者机构档案新增 4 条已核实关联，排除 25 条同名候选。Tian Ye 新增两篇 AAAI 论文及 TPAMI 的 CoRe²，港理工张磊新增 AAAI 的 SyncNoise。作者跟踪合计 1,007 条已核实、362 条待核实。 [AAAI 去雾论文署名](https://ojs.aaai.org/index.php/AAAI/article/download/32862/35017#page=1) · [CoRe² 出版记录](https://scholars.hkbu.edu.hk/en/publications/improved-and-accelerated-text-to-image-generation-with-collect-re/) · [SyncNoise 正式署名](https://ojs.aaai.org/index.php/AAAI/article/download/32519/34674#page=1)
+
 ```bash
 # 论文库重建会同步更新作者索引；仅刷新首页及本地作者关联：
 python scripts/build_library.py --portal-only

@@ -1,5 +1,5 @@
 {
-  "retrieved_at": "2026-12-03T08:10:41.553466+00:00",
+  "retrieved_at": "2026-12-03T10:46:36.097851+00:00",
   "sources": [
     {
       "url": "https://sites.google.com/site/indexlzhu/publication-list",
@@ -1583,6 +1583,76 @@
       ],
       "identity_evidence": "IEEE DOI 登记中的正式署名 Lei Zhu 对应 Tongji University，附同名者的公开档案或会议官方署名。",
       "publisher_source_sha256": "dd374e8a4c3b8158bdb51165a0f61a275953b1602a5a8bef0396ba0a48880f89"
+    },
+    {
+      "title": "De-biased Natural Language Egocentric Task Verification via Prototypical Evidence Learning",
+      "url": "https://ojs.aaai.org/index.php/AAAI/article/download/37645/41607#page=1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://doi.org/10.1609/aaai.v40i9.37645",
+        "https://ojs.aaai.org/index.php/AAAI/article/download/37645/41607#page=1",
+        "https://faculty.tongji.edu.cn/zhulei123/zh_CN/index.htm",
+        "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page/ZHU-Lei/leizhu"
+      ],
+      "identity_evidence": "AAAI 正式署名将 Lei Zhu 与合作者 Xing Xu、Jingkuan Song 一并列为同济大学。",
+      "publisher_source_sha256": "0a6433a6f4e8070303da35435575f736c5df7abe986faf6ce6e46ae72b3deee8",
+      "key": "aaai/2026/68bd5e5d1bdb5f95b8ce7285"
+    },
+    {
+      "title": "Dynamic Target Distribution Estimation for Source-Free Open-Set Domain Adaptation",
+      "url": "https://ojs.aaai.org/index.php/AAAI/article/download/34380/36535#page=1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://doi.org/10.1609/aaai.v39i21.34380",
+        "https://ojs.aaai.org/index.php/AAAI/article/download/34380/36535#page=1",
+        "https://iip.tongji.edu.cn/pdf/2024MM-GZX.pdf#page=1",
+        "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page/ZHU-Lei/leizhu"
+      ],
+      "identity_evidence": "AAAI 正式论文的单位和联系标识与同济大学同名作者成果一致。",
+      "publisher_source_sha256": "2364582e93c231efa28c6b132a588e87877d2ca1de8834e87a974eb495c6300e",
+      "key": "aaai/2025/336cf8eafda72a1dd55c06eb"
+    },
+    {
+      "title": "Learning Together Securely: Prototype-Based Federated Multi-Modal Hashing for Safe and Efficient Multi-Modal Retrieval",
+      "url": "https://ojs.aaai.org/index.php/AAAI/article/download/34475/36630#page=1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://doi.org/10.1609/aaai.v39i21.34475",
+        "https://ojs.aaai.org/index.php/AAAI/article/download/34475/36630#page=1",
+        "https://faculty.tongji.edu.cn/zhulei123/zh_CN/index.htm",
+        "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page/ZHU-Lei/leizhu"
+      ],
+      "identity_evidence": "AAAI 正式署名将 Lei Zhu 列为同济大学电子与信息工程学院。",
+      "publisher_source_sha256": "e6859852b01349d1c74f4868f28fd58e019d42635af691a32e2e1d32ce5ae68e",
+      "key": "aaai/2025/1e293a3d07b8d2587ec9ef1b"
+    },
+    {
+      "title": "MindTuner: Cross-Subject Visual Decoding with Visual Fingerprint and Semantic Correction",
+      "url": "https://ojs.aaai.org/index.php/AAAI/article/download/33560/35715#page=1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://doi.org/10.1609/aaai.v39i13.33560",
+        "https://ojs.aaai.org/index.php/AAAI/article/download/33560/35715#page=1",
+        "https://iip.tongji.edu.cn/pdf/2024MM-GZX.pdf#page=1",
+        "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page/ZHU-Lei/leizhu"
+      ],
+      "identity_evidence": "AAAI 正式论文中的同济大学 Lei Zhu 和合作者 Zixuan Gong、Qi Zhang 对应该校同团队成果。",
+      "publisher_source_sha256": "f8e71419eb586c3d89d621dc3a807401e7e33f5350ae21c9b6c577a78f874c23",
+      "key": "aaai/2025/b443865a6107cb3da1ff0981"
+    },
+    {
+      "title": "V2C-CBM: Building Concept Bottlenecks with Vision-to-Concept Tokenizer",
+      "url": "https://ojs.aaai.org/index.php/AAAI/article/download/32352/34507#page=1",
+      "verified_at": "2026-12-03",
+      "verification_urls": [
+        "https://doi.org/10.1609/aaai.v39i3.32352",
+        "https://ojs.aaai.org/index.php/AAAI/article/download/32352/34507#page=1",
+        "https://arxiv.org/abs/2501.04975",
+        "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page/ZHU-Lei/leizhu"
+      ],
+      "identity_evidence": "AAAI 正式论文的 Lei Zhu 署名为北京大学医学技术研究院及生物医学工程系等单位，使用北大学生联系方式。",
+      "publisher_source_sha256": "aed7e1a81051e139b9296a611b30e9d88d477b9b3ae611c61ffdc61d9cf343cd",
+      "key": "aaai/2025/97eb73f5602202aab2ad11ce"
     }
   ]
 }
