@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T05:06:08.654685+00:00",
+  "generated_at": "2026-12-03T06:24:39.687096+00:00",
   "venues": 24,
   "datasets": [
     {
@@ -3570,7 +3570,7 @@
       "label": "ICLR",
       "kind": "conference",
       "homepage": "https://iclr.cc/",
-      "retrieved_at": "2026-12-02T09:12:05.161633+00:00",
+      "retrieved_at": "2026-12-03T06:21:34.578893+00:00",
       "errors": [],
       "official_coverage_verified": false,
       "review_policy": "仅展示来源提供的公开评分和正文；缺失不计为零分。",
@@ -3578,13 +3578,13 @@
       "local_path": "iclr2027",
       "message": "本届使用独立的 ICLR 主会论文快照和审稿正文缓存。",
       "source_manifest": "iclr2027/manifest.json",
-      "paper_count": 42789,
-      "abstract_count": 42789,
-      "scored_count": 40800,
+      "paper_count": 42762,
+      "abstract_count": 42762,
+      "scored_count": 40777,
       "author_count": 0,
-      "keyword_count": 42789,
+      "keyword_count": 42762,
       "manifest_path": "library/iclr/2027/manifest.json",
-      "manifest_sha256": "b1937f69ac58e15b85854238b9e7a6a0d90158a9a13d77ff21ad9fa80b55fa9f",
+      "manifest_sha256": "fdc09974ccc42dbb4a6aa291de380e7cb1c7b1bfae1f5aa3b0ede4c59f12c860",
       "raw_response_count": 0
     },
     {

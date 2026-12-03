@@ -742,5 +742,54 @@
         "9rVF3TC0lU"
       ]
     }
+  ],
+  "follow_up_checks": [
+    {
+      "mirror_commit": "6228c96ab5f0ad93eb7bbe64563b40c61c5dc271",
+      "checked_at": "2026-12-03T06:23:07.967028+00:00",
+      "pending_forums_before": 4,
+      "archive_responses_checked": 3,
+      "archive_forums_unavailable": [
+        "M7bhrIY7b9"
+      ],
+      "remaining_score_rows_without_text": {
+        "M7bhrIY7b9": 1
+      },
+      "score_rows_with_ambiguous_alias": {
+        "p0QruD1HwN": 2
+      },
+      "text_rows_without_snapshot_score": {
+        "1oywvAGjti": 1
+      },
+      "supplements": [
+        {
+          "forum": "9ZszP5r7Qd",
+          "source": "https://potentialpaper.com/api/v1/pages/openreview%3A9ZszP5r7Qd/submissions",
+          "sha256": "d8fa09c49129962253d1c23ab0e40f3dbb2d53cad3dd2733750c33780818b779",
+          "archive_retrieved_at": "2026-12-02T14:24:07+00:00",
+          "note_ids": [
+            "uq2C1jrAo6"
+          ]
+        },
+        {
+          "forum": "hP1yMU1rEj",
+          "source": "https://potentialpaper.com/api/v1/pages/openreview%3AhP1yMU1rEj/submissions",
+          "sha256": "2b62f6a65a49b5f16ec3a1f4763ba2ec14871574bd5215203c7008bc4a154dae",
+          "archive_retrieved_at": "2026-12-02T09:28:06+00:00",
+          "note_ids": [
+            "A2SvmEM5Ra"
+          ]
+        },
+        {
+          "forum": "nfxuJNT6TU",
+          "source": "https://potentialpaper.com/api/v1/pages/openreview%3AnfxuJNT6TU/submissions",
+          "sha256": "eceaef33c85a75d994c50ec7511e692119229dfe9f69c8879f2f7b729d23b926",
+          "archive_retrieved_at": "2026-12-02T15:28:06+00:00",
+          "note_ids": [
+            "vc5Ykz5wsW"
+          ]
+        }
+      ]
+    }
   ]
 }

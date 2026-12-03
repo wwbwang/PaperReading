@@ -2,12 +2,12 @@
   "source": "papercopilot",
   "conference": "ICLR 2027",
   "repository": "https://github.com/papercopilot/paperlists",
-  "commit": "1560f022447d6fbb07c6dcf55f8d26dd94706b61",
-  "source_commit_time": "2026-12-02T08:13:00Z",
-  "url": "https://media.githubusercontent.com/media/papercopilot/paperlists/1560f022447d6fbb07c6dcf55f8d26dd94706b61/iclr/iclr2027.json",
-  "sha256": "d3fdad1d9a9e3c8b019a182bd4d8a95e89f16e57020fb2bfdb8a7625b821e2c3",
-  "bytes": 210879292,
-  "retrieved_at": "2026-12-02T09:12:05.161633+00:00",
+  "commit": "6228c96ab5f0ad93eb7bbe64563b40c61c5dc271",
+  "source_commit_time": "2026-12-03T00:17:07Z",
+  "url": "https://media.githubusercontent.com/media/papercopilot/paperlists/6228c96ab5f0ad93eb7bbe64563b40c61c5dc271/iclr/iclr2027.json",
+  "sha256": "fad9e035da949e928244f1212ac36bd0ec01a2b15f4c21d9da25487e20a28533",
+  "bytes": 210746612,
+  "retrieved_at": "2026-12-03T06:21:34.578893+00:00",
   "upstream_collection_time": null,
   "official_coverage_verified": false
 }

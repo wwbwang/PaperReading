@@ -2,11 +2,11 @@
   "checked_at": "2026-12-03",
   "measure": "按届次及论文 ID 计数。会议审稿覆盖数使用可追溯的公开评审段落。受邀期刊展示、MLRC 复现展示与仅日程收录的演示另计。",
   "totals": {
-    "papers": 156094,
-    "with_text": 96232,
-    "checked_empty": 2481,
+    "papers": 156067,
+    "with_text": 96209,
+    "checked_empty": 2477,
     "without_verified_result": 56954,
-    "review_notes": 338371,
+    "review_notes": 338301,
     "journal_presentations": 409,
     "demo_presentations": 2,
     "reproduction_presentations": 16
@@ -43,11 +43,11 @@
       "review_notes": 0
     },
     "open_discussion": {
-      "papers": 74275,
-      "with_text": 71794,
-      "checked_empty": 2481,
+      "papers": 74248,
+      "with_text": 71771,
+      "checked_empty": 2477,
       "without_verified_result": 0,
-      "review_notes": 249077
+      "review_notes": 249007
     },
     "accepted_and_opt_in": {
       "papers": 25856,
@@ -607,11 +607,11 @@
         "url": "https://iclr.cc/Conferences/2027/ReviewerGuidelines"
       },
       "latest_text_cache_date": "2026-12-02",
-      "papers": 42789,
-      "with_text": 40800,
-      "checked_empty": 1989,
+      "papers": 42762,
+      "with_text": 40777,
+      "checked_empty": 1985,
       "without_verified_result": 0,
-      "review_notes": 126470
+      "review_notes": 126400
     },
     {
       "venue": "icml",
