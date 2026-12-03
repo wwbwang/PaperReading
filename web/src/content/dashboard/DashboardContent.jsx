@@ -220,7 +220,6 @@ export function DashboardContent() {
   useLayoutEffect(() => {
     if (!searching && !listSearch.loading) finishTyping();
   }, [finishTyping, searching, searchError, search.ids, listSearch.loading, listSearch.error, listSearch.ids]);
-  useEffect(() => { setExpanded(linkedPaperId); }, [filters, activeTopicMode, linkedPaperId, hideRead]);
   const scopeRows = useMemo(() => visibleRows.filter(row => (status === "all" || row.status === status)
     && (scoreScale === "all" || row.score_scale_key === scoreScale)
     && (!linkedPaperId || row.id === linkedPaperId)
@@ -235,7 +234,11 @@ export function DashboardContent() {
   const selectedRows = useMemo(() => papersInSelection(baseRows, selection, scales, selectionScale), [baseRows, selection, scales, selectionScale]);
   const matching = useMemo(() => listSearch.active ? selectedRows.filter(row => listSearch.ids?.has(row.id)) : selectedRows,
     [selectedRows, listSearch.active, listSearch.ids]);
-  const pagination = pageOf(matching, page);
+  const pagination = useMemo(() => pageOf(matching, page), [matching, page]);
+  useEffect(() => {
+    if (expanded && !searching && !listSearch.loading && !searchError && !listSearch.error
+        && !pagination.rows.some(row => row.id === expanded)) setExpanded(null);
+  }, [expanded, pagination.rows, searching, searchError, listSearch.loading, listSearch.error]);
   const scrollToPapers = () => document.getElementById("edition-papers")?.scrollIntoView();
   function changePage(page) {
     recordFilters({ page });
