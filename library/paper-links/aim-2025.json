@@ -86,5 +86,16 @@
       "evidence_url": "https://cvlai.net/aim/2025/#schedule:~:text=Paper%20ID%20AIM%2051",
       "verification_note": "CodaLab 页面明确注明 2025 年赛事和 ICCV 2025 AIM Workshop，会期、任务与会议日程对应。页面提供赛事说明和数据来源，报告的摘要及出版状态仍待核实。"
     }
+  },
+  "aim-2025-program-56": {
+    "related_source": {
+      "title": "Adapting Stable Diffusion for On-Device Inference: Mobile AI & AIM 2025 Challenge Report",
+      "original_url": "https://cvlai.net/aim/2025/#schedule:~:text=Paper%20ID%20AIM%2056",
+      "url": "https://ai-benchmark.com/workshops/mai/2025/#:~:text=Efficient%20Stable%20Diffusion",
+      "label": "Mobile AI 2025 官方挑战目录",
+      "evidence_url": "https://cvlai.net/aim/2025/#schedule:~:text=Paper%20ID%20AIM%2056",
+      "verified_at": "2026-12-03",
+      "verification_note": "AIM 2025 日程列出第 56 号报告及三位组织者。AIM 与 Mobile AI 2025 官网均将 Efficient Stable Diffusion 关联至同一赛题。赛事平台后来改为 2026 年标题，此处链接到仍标明 2025 年的主办方目录。"
+    }
   }
 }

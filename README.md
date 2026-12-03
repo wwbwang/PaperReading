@@ -751,6 +751,8 @@ AIM 2025 的 CVF 论文集收录 23 篇，均列入官方海报日程，其中 1
 
 AIM 51 补入 2025 年的官方去噪挑战入口，保留 ICCV 2025 AIM 工作坊日程。正式报告摘要仍待核实。[2025 年比赛平台](https://codalab.lisn.upsaclay.fr/competitions/21559)
 
+AIM 56 的详情已链接 Mobile AI 2025 官方挑战目录中的 Efficient Stable Diffusion。NTIRE 2026 海报 202-2 的详情已链接主办方公开的同主题挑战。两处链接提供赛事资料，报告与海报的独立摘要仍待核实。 [Mobile AI 2025 官方目录](https://ai-benchmark.com/workshops/mai/2025/#:~:text=Efficient%20Stable%20Diffusion) · [NTIRE 官方比赛页面](https://www.codabench.org/competitions/13105/)
+
 AIM 2025 的逆色调映射第 1 名和高帧率去模糊第 1 赛道第 3 名，已按组委会证书上的参赛者与 CVF 论文记载的方案和成绩核对。奖项标签直达证书页。另补入 BITM、LMLT 的作者代码，以及 ReBaIR、DIFFRACT 的作者机构项目页。[逆色调映射证书](https://cvlai.net/aim/2025/AIM2025awards_certificates.pdf#page=27) · [高帧率去模糊证书](https://cvlai.net/aim/2025/AIM2025awards_certificates.pdf#page=18)
 
 ACM Multimedia 的 PDF 入口使用出版方在 Crossref 登记的正式版本链接，按 DOI 逐篇关联。`--apply-local` 也会从此前缓存的 Crossref 响应补入已核实的 PDF 链接。[ACM Digital Library 开放获取说明](https://libraries.acm.org/binaries/content/assets/libraries/acmo/tbi-an-acm-digital-library-flyer-a4-mar25.pdf)

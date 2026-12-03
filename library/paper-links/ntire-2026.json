@@ -236,5 +236,16 @@
       "https://arxiv.org/abs/2604.11470"
     ],
     "verification_note": "官网海报题名与作者稿相同，CVF 官方赛报补充材料第 19 页的 AIT 队伍名单与作者稿全部四人一致。"
+  },
+  "ntire-2026-poster-202-2": {
+    "related_source": {
+      "title": "UAPL:Uncertainty-Aware Progressive Localization for UGC Face Enhancement Anomaly Detection",
+      "original_url": "https://cvlai.net/ntire/2026/#schedule:~:text=%23%20202-2%3A",
+      "url": "https://www.codabench.org/competitions/13105/",
+      "label": "NTIRE 同主题官方挑战页面",
+      "evidence_url": "https://www.cvlai.net/ntire/2026/#challenges",
+      "verified_at": "2026-12-03",
+      "verification_note": "NTIRE 官网列出 202-2 海报题名，并链接 UGC 人脸增强异常检测挑战。赛事页面可核对同届赛题及任务说明，未核实 UAPL 的队伍、署名或独立摘要。"
+    }
   }
 }
