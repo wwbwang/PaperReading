@@ -3,12 +3,13 @@ import argparse
 from collections import defaultdict
 import hashlib
 import html
+from http.client import IncompleteRead
 import json
 import re
 import sys
 import unicodedata
 from pathlib import Path
-from urllib.error import HTTPError
+from urllib.error import HTTPError, URLError
 from urllib.parse import urlsplit
 from urllib.request import build_opener
 
@@ -176,11 +177,12 @@ def creative_poster_pages(papers):
 
 def poster_page_has_slot(document, paper):
     title = re.search(r'<h1 class="event-title"[^>]*>(.*?)</h1>', document, re.S)
-    if not title or title_key(clean(title[1])) not in map(title_key, (paper["title"], *paper.get("title_aliases", ()))):
-        return False
     header = re.search(r'<div class="meta-row"[^>]*>(.*?)</div>', document, re.S)
-    return bool(header
-                and re.search(r'<span class="event-type-badge"[^>]*>\s*Poster\s*</span>', header[1])
+    if not title or not header:
+        return None
+    if title_key(clean(title[1])) not in map(title_key, (paper["title"], *paper.get("title_aliases", ()))):
+        return False
+    return bool(re.search(r'<span class="event-type-badge"[^>]*>\s*Poster\s*</span>', header[1])
                 and re.search(r'fa-calendar-alt[^>]*></i>\s*[^<]*\b\d{1,2}:\d{2}\b', header[1])
                 and re.search(r'fa-map-marker-alt[^>]*></i>\s*[^<]*#[A-Za-z]?\d+\b', header[1]))
 
@@ -189,8 +191,10 @@ def recover_poster_pages(edition, scheduled, papers, fetch):
     # Earlier editions of the structured feed already matched these pages to forum IDs.
     # Only consult individual pages for missing slots, and verify title, session time and board.
     known = {forum: url for field in POSTER_PAGE_FIELDS.values() for forum, url in edition.get(field, {}).items()}
-    candidates = {**edition.get("groupEvidence", {}).get("Poster", {}), **known}
+    candidates = {**edition.get("pendingPosterPages", {}), **edition.get("groupEvidence", {}).get("Poster", {}), **known}
     verified = {field: {} for field in POSTER_PAGE_FIELDS.values()}
+    pending = {}
+    rate_limited = False
     for paper in papers:
         forum = paper["id"]
         if forum in scheduled or not valid_forum(forum):
@@ -201,15 +205,22 @@ def recover_poster_pages(edition, scheduled, papers, fetch):
         field = POSTER_PAGE_FIELDS.get(paper.get("program_type") or "Main Conference Track")
         if not field:
             continue
-        try:
-            has_slot = poster_page_has_slot(fetch(url).decode(), paper)
-        except HTTPError as error:
-            if error.code in (404, 410):
-                continue
-            raise
-        if has_slot:
+        has_slot = None
+        if not rate_limited:
+            try:
+                has_slot = poster_page_has_slot(fetch(url).decode(), paper)
+            except (URLError, TimeoutError, ConnectionError, IncompleteRead) as error:
+                if isinstance(error, HTTPError):
+                    if error.code in (404, 410):
+                        continue
+                    rate_limited = error.code == 429
+                print(f"NeurIPS poster page unavailable: {url}: {error}", file=sys.stderr, flush=True)
+        # Only evidence previously confirmed on the individual page survives an unavailable response.
+        if has_slot or (has_slot is None and edition.get(field, {}).get(forum) == url):
             verified[field][forum] = url
-    return verified
+        elif has_slot is None:
+            pending[forum] = url
+    return verified, pending
 
 
 def sync_presentation_ids(events, tracks, path, *, creative_posters=(), creative_pages=None, papers=(), fetch_poster=None):
@@ -242,11 +253,15 @@ def sync_presentation_ids(events, tracks, path, *, creative_posters=(), creative
         raise ValueError("Incomplete or conflicting NeurIPS presentation labels")
     scheduled_posters = len(forums["Poster"])
     scheduled_forums = set().union(*track_forums.values())
-    poster_pages = (
-        recover_poster_pages(edition, forums["Poster"], papers, fetch_poster) if fetch_poster else
-        {field: {forum: url for forum, url in edition.get(field, {}).items() if forum not in scheduled_forums}
-         for field in POSTER_PAGE_FIELDS.values()}
-    )
+    if fetch_poster:
+        poster_pages, pending_posters = recover_poster_pages(edition, forums["Poster"], papers, fetch_poster)
+    else:
+        poster_pages = {
+            field: {forum: url for forum, url in edition.get(field, {}).items() if forum not in scheduled_forums}
+            for field in POSTER_PAGE_FIELDS.values()
+        }
+        pending_posters = {forum: url for forum, url in edition.get("pendingPosterPages", {}).items()
+                           if forum not in forums["Poster"]}
     saved_poster_pages = {
         field: {**{forum: url for forum, url in edition.get(field, {}).items() if forum in forums["Poster"]}, **pages}
         for field, pages in poster_pages.items() if field in edition or pages
@@ -264,6 +279,8 @@ def sync_presentation_ids(events, tracks, path, *, creative_posters=(), creative
     updated["officialCounts"] = {**edition.get("officialCounts", {}), "Poster": len(forums["Poster"])}
     if fetch_poster:
         updated.update(saved_poster_pages)
+    if pending_posters or "pendingPosterPages" in edition:
+        updated["pendingPosterPages"] = dict(sorted(pending_posters.items()))
     evidence = neurips_research_links(events, tracks, 2026)
     for label, pages in detail_only.items():
         evidence[label].update(pages)
@@ -290,6 +307,7 @@ def sync_presentation_ids(events, tracks, path, *, creative_posters=(), creative
                                        ("positionPosterPages", " Position "))
                   if poster_pages[field])
         + (f"另有 {len(oral_pages):,} 篇主赛道口头报告已通过官方单篇页面核对。" if oral_pages else "")
+        + (f"另有 {len(pending_posters):,} 篇曾列于海报日程，当前场次待复查。" if pending_posters else "")
     )
     if any(edition.get(field) != values for field, values in updated.items()):
         edition.update(updated)

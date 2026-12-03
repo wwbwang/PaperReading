@@ -3,10 +3,11 @@ import tempfile
 import unittest
 from pathlib import Path
 from unittest.mock import Mock, patch
+from urllib.error import HTTPError, URLError
 
 from scripts.build_library import apply_presentations
 from scripts.sync_neurips_program import (
-    creative_publications, journal_paper_links, neurips_research_links, presenting_journal, reconcile_titles,
+    creative_publications, journal_paper_links, neurips_research_links, presenting_journal, reconcile_titles, recover_poster_pages,
     record_program_resources, record_research_pdf_links, supplement, sync_presentation_ids,
 )
 from scripts.sync_library import apply_program_titles, merge_program_papers, repair_mirror_links
@@ -200,6 +201,34 @@ class NeurIPSProgramTests(unittest.TestCase):
             self.assertEqual(edition["datasetPosterPages"], {"dataset001": pages["dataset001"]})
             self.assertEqual(edition["groupIds"]["Poster"], ["01234abcde", "abcdefghij", "dataset001", "mainlost01"])
             self.assertEqual(edition["officialCounts"]["Poster"], 4)
+
+    def test_unavailable_poster_pages_keep_only_previously_confirmed_slots(self):
+        forums = ("network001", "unproven01", "htmlpage01", "removed001", "ratelimit1", "afterlimit")
+        pages = {forum: f"https://neurips.cc/virtual/2026/poster/{number}"
+                 for number, forum in enumerate(forums, 100)}
+        previous = {"mainPosterPages": {forum: pages[forum] for forum in forums if forum != "unproven01"},
+                    "groupEvidence": {"Poster": pages}}
+        papers = [{"id": forum, "title": forum} for forum in forums]
+        fetch = Mock(side_effect=[
+            URLError("TLS EOF"),
+            URLError("TLS EOF"),
+            b"<title>Service unavailable</title>",
+            HTTPError(pages["removed001"], 404, "Not found", None, None),
+            HTTPError(pages["ratelimit1"], 429, "Too many requests", None, None),
+        ])
+        with patch("sys.stderr"):
+            kept, pending = recover_poster_pages(previous, set(), papers, fetch)
+        expected = {forum: pages[forum] for forum in ("network001", "htmlpage01", "ratelimit1", "afterlimit")}
+        self.assertEqual(kept["mainPosterPages"], expected)
+        self.assertEqual(pending, {"unproven01": pages["unproven01"]})
+        self.assertEqual(fetch.call_count, 5)
+        recovered, pending = recover_poster_pages({"pendingPosterPages": pending}, set(), papers, lambda _: b'''
+            <h1 class="event-title">unproven01</h1><div class="meta-row">
+            <span class="event-type-badge">Poster</span>
+            <i class="far fa-calendar-alt"></i> 5:00 PM <i class="fas fa-map-marker-alt"></i> #S120
+            </div>''')
+        self.assertEqual(recovered["mainPosterPages"], {"unproven01": pages["unproven01"]})
+        self.assertEqual(pending, {})
 
     def test_renamed_paper_requires_matching_forum_and_program(self):
         track = "https://openreview.net/group?id=NeurIPS.cc/2026/Conference"
