@@ -1683,6 +1683,13 @@
       "label": "官方会场海报",
       "evidence_url": "https://cvpr.thecvf.com/virtual/2026/poster/36715",
       "verified_at": "2026-12-01"
+    },
+    "presentation_media": {
+      "title": "AsymLoc: Towards Asymmetric Feature Matching for Efficient Visual Localization",
+      "original_url": "https://cvpr.thecvf.com/virtual/2026/poster/36715",
+      "url": "https://cvpr.thecvf.com/media/PosterPDFs/CVPR%202026/36715.png",
+      "label": "CVPR 官方海报",
+      "evidence_url": "https://cvpr.thecvf.com/Conferences/2026/Schedule?type=Poster#maincard_36715"
     }
   },
   "0ddbc61af6c294ad6b9d8962": {
@@ -2041,6 +2048,13 @@
       "label": "作者仓库（代码和数据待发布）",
       "verified_at": "2026-12-03",
       "evidence_url": "https://minxiongkuo.github.io/publication.html"
+    },
+    "presentation_media": {
+      "title": "FVBench: Benchmarking Deepfake Video Detection Capability of Large Multimodal Models",
+      "original_url": "https://cvpr.thecvf.com/virtual/2026/poster/39030",
+      "url": "https://cvpr.thecvf.com/media/PosterPDFs/CVPR%202026/39030.png",
+      "label": "CVPR 官方海报",
+      "evidence_url": "https://cvpr.thecvf.com/Conferences/2026/Schedule?type=Poster#maincard_39030"
     }
   },
   "107a9b46e8439219d8fbbbc3": {
@@ -3140,6 +3154,13 @@
       "label": "官方会场海报",
       "evidence_url": "https://cvpr.thecvf.com/virtual/2026/poster/39614",
       "verified_at": "2026-12-01"
+    },
+    "presentation_media": {
+      "title": "Evaluating Generative Models via One-Dimensional Code Distributions",
+      "original_url": "https://cvpr.thecvf.com/virtual/2026/poster/39614",
+      "url": "https://cvpr.thecvf.com/media/PosterPDFs/CVPR%202026/39614.png",
+      "label": "CVPR 官方海报",
+      "evidence_url": "https://cvpr.thecvf.com/Conferences/2026/Schedule?type=Poster#maincard_39614"
     }
   },
   "19fd8ae5cafb9c77ce9cfb67": {
@@ -4967,6 +4988,13 @@
       "label": "作者项目页",
       "evidence_url": "https://sites.google.com/view/lliger9/publication",
       "verified_at": "2026-12-01"
+    },
+    "presentation_media": {
+      "title": "UCMNet: Uncertainty-Aware Context Memory Network for Under-Display Camera Image Restoration",
+      "original_url": "https://openaccess.thecvf.com/content/CVPR2026/html/Kim_UCMNet_Uncertainty-Aware_Context_Memory_Network_for_Under-Display_Camera_Image_Restoration_CVPR_2026_paper.html",
+      "url": "https://cvpr.thecvf.com/media/PosterPDFs/CVPR%202026/36653.png",
+      "label": "CVPR 官方海报",
+      "evidence_url": "https://cvpr.thecvf.com/Conferences/2026/Schedule?type=Poster#maincard_36653"
     }
   },
   "294a3c8f84925252ffad318b": {
@@ -5175,6 +5203,13 @@
       "label": "官方日程所列项目页",
       "evidence_url": "https://cvpr.thecvf.com/virtual/2026/poster/37024",
       "verified_at": "2026-12-01"
+    },
+    "presentation_media": {
+      "title": "SIGMA: A Physics-Based Benchmark for Gas Chimney Understanding in Seismic Images",
+      "original_url": "https://cvpr.thecvf.com/virtual/2026/poster/37024",
+      "url": "https://cvpr.thecvf.com/media/cvpr-2026/Slides/37024.pdf",
+      "label": "CVPR 官方幻灯片",
+      "evidence_url": "https://cvpr.thecvf.com/Conferences/2026/Schedule?type=Poster#maincard_37024"
     }
   },
   "2ab59ee055970b462885dca6": {
@@ -5346,6 +5381,13 @@
       "url": "https://github.com/youxiaoxing/CoE",
       "label": "官方日程列出的资源",
       "evidence_url": "https://cvpr.thecvf.com/virtual/2026/poster/39255"
+    },
+    "presentation_media": {
+      "title": "Cut to the Chase: Training-free Multimodal Summarization via Chain-of-Events",
+      "original_url": "https://openaccess.thecvf.com/content/CVPR2026/html/You_Cut_to_the_Chase_Training-free_Multimodal_Summarization_via_Chain-of-Events_CVPR_2026_paper.html",
+      "url": "https://cvpr.thecvf.com/media/PosterPDFs/CVPR%202026/39255.png",
+      "label": "CVPR 官方海报",
+      "evidence_url": "https://cvpr.thecvf.com/Conferences/2026/Schedule?type=Poster#maincard_39255"
     }
   },
   "2bd5e17f6ee4698279d0e04a": {
@@ -6096,6 +6138,13 @@
       "url": "https://nickormushev.github.io/OVRCOAT/",
       "label": "官方日程列出的资源",
       "evidence_url": "https://cvpr.thecvf.com/virtual/2026/poster/36820"
+    },
+    "presentation_media": {
+      "title": "Mitigating Objectness Bias and Region-to-Text Misalignment for Open-Vocabulary Panoptic Segmentation",
+      "original_url": "https://openaccess.thecvf.com/content/CVPR2026/html/Kormushev_Mitigating_Objectness_Bias_and_Region-to-Text_Misalignment_for_Open-Vocabulary_Panoptic_Segmentation_CVPR_2026_paper.html",
+      "url": "https://cvpr.thecvf.com/media/cvpr-2026/Slides/36820.pdf",
+      "label": "CVPR 官方幻灯片",
+      "evidence_url": "https://cvpr.thecvf.com/Conferences/2026/Schedule?type=Poster#maincard_36820"
     }
   },
   "334f61029adb75b2ea0a35e8": {
@@ -6883,6 +6932,13 @@
       "url": "https://github.com/VjiaLi/V2U4Real",
       "label": "官方日程列出的资源",
       "evidence_url": "https://cvpr.thecvf.com/virtual/2026/poster/36887"
+    },
+    "presentation_media": {
+      "title": "V2U4Real: A Real-world Large-scale Dataset for Vehicle-to-UAV Cooperative Perception",
+      "original_url": "https://openaccess.thecvf.com/content/CVPR2026/html/Li_V2U4Real_A_Real-world_Large-scale_Dataset_for_Vehicle-to-UAV_Cooperative_Perception_CVPR_2026_paper.html",
+      "url": "https://cvpr.thecvf.com/media/PosterPDFs/CVPR%202026/36887.png",
+      "label": "CVPR 官方海报",
+      "evidence_url": "https://cvpr.thecvf.com/Conferences/2026/Schedule?type=Poster#maincard_36887"
     }
   },
   "39401a1a092fc8ce026fd38e": {
@@ -6989,6 +7045,13 @@
       "url": "https://github.com/buptLwz/FlexHook",
       "label": "官方日程列出的资源",
       "evidence_url": "https://cvpr.thecvf.com/virtual/2026/poster/39675"
+    },
+    "presentation_media": {
+      "title": "Rethinking Two-Stage Referring-by-Tracking in Referring Multi-Object Tracking: Make it Strong Again",
+      "original_url": "https://openaccess.thecvf.com/content/CVPR2026/html/Li_Rethinking_Two-Stage_Referring-by-Tracking_in_Referring_Multi-Object_Tracking_Make_it_Strong_CVPR_2026_paper.html",
+      "url": "https://cvpr.thecvf.com/media/PosterPDFs/CVPR%202026/39675.png",
+      "label": "CVPR 官方海报",
+      "evidence_url": "https://cvpr.thecvf.com/Conferences/2026/Schedule?type=Poster#maincard_39675"
     }
   },
   "3add5e9fd2e680e8caaa7524": {
@@ -8365,6 +8428,13 @@
       "label": "官方会场海报",
       "evidence_url": "https://cvpr.thecvf.com/virtual/2026/poster/36195",
       "verified_at": "2026-12-01"
+    },
+    "presentation_media": {
+      "title": "Beyond Endpoints: Path-Centric Reasoning for Vectorized Off-Road Network Extraction",
+      "original_url": "https://cvpr.thecvf.com/virtual/2026/poster/36195",
+      "url": "https://cvpr.thecvf.com/media/PosterPDFs/CVPR%202026/36195.png",
+      "label": "CVPR 官方海报",
+      "evidence_url": "https://cvpr.thecvf.com/Conferences/2026/Schedule?type=Poster#maincard_36195"
     }
   },
   "47060b8ce6286103a624d4d9": {
@@ -9111,6 +9181,13 @@
       "url": "https://github.com/Westlake-AGI-Lab/FreeLOC",
       "label": "官方日程列出的资源",
       "evidence_url": "https://cvpr.thecvf.com/virtual/2026/poster/36880"
+    },
+    "presentation_media": {
+      "title": "Free-Lunch Long Video Generation via Layer-Adaptive O.O.D Correction",
+      "original_url": "https://openaccess.thecvf.com/content/CVPR2026/html/Tian_Free-Lunch_Long_Video_Generation_via_Layer-Adaptive_O.O.D_Correction_CVPR_2026_paper.html",
+      "url": "https://cvpr.thecvf.com/media/PosterPDFs/CVPR%202026/36880.png",
+      "label": "CVPR 官方海报",
+      "evidence_url": "https://cvpr.thecvf.com/Conferences/2026/Schedule?type=Poster#maincard_36880"
     }
   },
   "4f02d1e0183b4ad17459e61c": {
@@ -9569,6 +9646,13 @@
       "url": "https://github.com/SonyResearch/VibeToken",
       "label": "官方日程列出的资源",
       "evidence_url": "https://cvpr.thecvf.com/virtual/2026/poster/37635"
+    },
+    "presentation_media": {
+      "title": "VibeToken: Scaling 1D Image Tokenizers and Autoregressive Models for Dynamic Resolution Generations",
+      "original_url": "https://openaccess.thecvf.com/content/CVPR2026/html/Patel_VibeToken_Scaling_1D_Image_Tokenizers_and_Autoregressive_Models_for_Dynamic_CVPR_2026_paper.html",
+      "url": "https://cvpr.thecvf.com/media/cvpr-2026/Slides/37635.pdf",
+      "label": "CVPR 官方幻灯片",
+      "evidence_url": "https://cvpr.thecvf.com/Conferences/2026/Schedule?type=Poster#maincard_37635"
     }
   },
   "5450738244d23996ff0df102": {
@@ -9771,6 +9855,13 @@
       "url": "https://github.com/hotdogcheesewhite/MindDriver",
       "label": "官方日程列出的资源",
       "evidence_url": "https://cvpr.thecvf.com/virtual/2026/poster/38482"
+    },
+    "presentation_media": {
+      "title": "MindDriver: Introducing Progressive Multimodal Reasoning for Autonomous Driving",
+      "original_url": "https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_MindDriver_Introducing_Progressive_Multimodal_Reasoning_for_Autonomous_Driving_CVPR_2026_paper.html",
+      "url": "https://cvpr.thecvf.com/media/PosterPDFs/CVPR%202026/38482.png",
+      "label": "CVPR 官方海报",
+      "evidence_url": "https://cvpr.thecvf.com/Conferences/2026/Schedule?type=Poster#maincard_38482"
     }
   },
   "55985e4af48d04a950c30c37": {
@@ -10123,6 +10214,13 @@
       "url": "https://fatma936-sudo.github.io/BRDG/",
       "label": "作者项目页（含海报与报告）",
       "verified_at": "2026-11-29"
+    },
+    "presentation_media": {
+      "title": "Boundary-Responsive Differentiable Gating for Superpixel-Based Segmentation",
+      "original_url": "https://cvpr.thecvf.com/virtual/2026/poster/36246",
+      "url": "https://cvpr.thecvf.com/media/PosterPDFs/CVPR%202026/36246.png",
+      "label": "CVPR 官方海报",
+      "evidence_url": "https://cvpr.thecvf.com/Conferences/2026/Schedule?type=Poster#maincard_36246"
     }
   },
   "58db05fc6eb4b557f776937b": {
@@ -12134,6 +12232,13 @@
       "url": "https://github.com/Multimedia-Analytics-Laboratory/MDS-VQA",
       "label": "官方日程列出的资源",
       "evidence_url": "https://cvpr.thecvf.com/virtual/2026/poster/36786"
+    },
+    "presentation_media": {
+      "title": "MDS-VQA: Model-Informed Data Selection for Video Quality Assessment",
+      "original_url": "https://openaccess.thecvf.com/content/CVPR2026/html/Zou_MDS-VQA_Model-Informed_Data_Selection_for_Video_Quality_Assessment_CVPR_2026_paper.html",
+      "url": "https://cvpr.thecvf.com/media/PosterPDFs/CVPR%202026/36786.png",
+      "label": "CVPR 官方海报",
+      "evidence_url": "https://cvpr.thecvf.com/Conferences/2026/Schedule?type=Poster#maincard_36786"
     }
   },
   "6b896a50fd8b75ebe21607ca": {
@@ -12507,6 +12612,13 @@
       "label": "官方会场海报",
       "evidence_url": "https://cvpr.thecvf.com/virtual/2026/poster/39144",
       "verified_at": "2026-12-01"
+    },
+    "presentation_media": {
+      "title": "WRIVINDER: Towards Spatial Intelligence for Geo-locating Ground Images onto Satellite Imagery",
+      "original_url": "https://cvpr.thecvf.com/virtual/2026/poster/39144",
+      "url": "https://cvpr.thecvf.com/media/cvpr-2026/Slides/39144.pdf",
+      "label": "CVPR 官方幻灯片",
+      "evidence_url": "https://cvpr.thecvf.com/Conferences/2026/Schedule?type=Poster#maincard_39144"
     }
   },
   "6e6ed53143c6a2ea868cb47e": {
@@ -14951,6 +15063,13 @@
       "label": "官方会场海报",
       "evidence_url": "https://cvpr.thecvf.com/virtual/2026/poster/39611",
       "verified_at": "2026-12-01"
+    },
+    "presentation_media": {
+      "title": "ExMesh: EXplicit Mesh Reconstruction with Topology Adaptation",
+      "original_url": "https://cvpr.thecvf.com/virtual/2026/poster/39611",
+      "url": "https://cvpr.thecvf.com/media/PosterPDFs/CVPR%202026/39611.png",
+      "label": "CVPR 官方海报",
+      "evidence_url": "https://cvpr.thecvf.com/Conferences/2026/Schedule?type=Poster#maincard_39611"
     }
   },
   "8448b1620bcc39d88e2c9d34": {
@@ -15039,6 +15158,13 @@
       "label": "官方会场海报",
       "evidence_url": "https://cvpr.thecvf.com/virtual/2026/poster/39727",
       "verified_at": "2026-12-01"
+    },
+    "presentation_media": {
+      "title": "SToRe3D: Sparse Token Relevance in ViTs for Efficient Multi-View 3D Object Detection",
+      "original_url": "https://cvpr.thecvf.com/virtual/2026/poster/39727",
+      "url": "https://cvpr.thecvf.com/media/PosterPDFs/CVPR%202026/39727.png",
+      "label": "CVPR 官方海报",
+      "evidence_url": "https://cvpr.thecvf.com/Conferences/2026/Schedule?type=Poster#maincard_39727"
     }
   },
   "84bba9676f65bb2c44f6371b": {
@@ -15562,6 +15688,13 @@
       "label": "官方会场海报",
       "evidence_url": "https://cvpr.thecvf.com/virtual/2026/poster/39011",
       "verified_at": "2026-12-01"
+    },
+    "presentation_media": {
+      "title": "Align While Search: Belief-Guided Exploratory Inference for World-Grounded Embodied Agents",
+      "original_url": "https://cvpr.thecvf.com/virtual/2026/poster/39011",
+      "url": "https://cvpr.thecvf.com/media/PosterPDFs/CVPR%202026/39011.png",
+      "label": "CVPR 官方海报",
+      "evidence_url": "https://cvpr.thecvf.com/Conferences/2026/Schedule?type=Poster#maincard_39011"
     }
   },
   "89fe6af5402415b023280060": {
@@ -16117,6 +16250,13 @@
       "label": "官方会场海报",
       "evidence_url": "https://cvpr.thecvf.com/virtual/2026/poster/36843",
       "verified_at": "2026-12-01"
+    },
+    "presentation_media": {
+      "title": "Scene-VLM: Multimodal Video Scene Segmentation via Vision-Language Models",
+      "original_url": "https://cvpr.thecvf.com/virtual/2026/poster/36843",
+      "url": "https://cvpr.thecvf.com/media/PosterPDFs/CVPR%202026/36843.png",
+      "label": "CVPR 官方海报",
+      "evidence_url": "https://cvpr.thecvf.com/Conferences/2026/Schedule?type=Poster#maincard_36843"
     }
   },
   "8f625baa46e38e39e7f7b95d": {
@@ -17062,6 +17202,13 @@
       "label": "官方会场海报",
       "evidence_url": "https://cvpr.thecvf.com/virtual/2026/poster/36971",
       "verified_at": "2026-12-01"
+    },
+    "presentation_media": {
+      "title": "Exploring the Underwater World Segmentation without Extra Training",
+      "original_url": "https://cvpr.thecvf.com/virtual/2026/poster/36971",
+      "url": "https://cvpr.thecvf.com/media/PosterPDFs/CVPR%202026/36971.png",
+      "label": "CVPR 官方海报",
+      "evidence_url": "https://cvpr.thecvf.com/Conferences/2026/Schedule?type=Poster#maincard_36971"
     }
   },
   "9849caec94f54de28d458137": {
@@ -18414,6 +18561,13 @@
       "url": "https://sixiaozheng.github.io/VerseCrafter_page/",
       "label": "官方日程列出的资源",
       "evidence_url": "https://cvpr.thecvf.com/virtual/2026/poster/37385"
+    },
+    "presentation_media": {
+      "title": "VerseCrafter: Dynamic Realistic Video World Model with 4D Geometric Control",
+      "original_url": "https://openaccess.thecvf.com/content/CVPR2026/html/Zheng_VerseCrafter_Dynamic_Realistic_Video_World_Model_with_4D_Geometric_Control_CVPR_2026_paper.html",
+      "url": "https://cvpr.thecvf.com/media/PosterPDFs/CVPR%202026/37385.png",
+      "label": "CVPR 官方海报",
+      "evidence_url": "https://cvpr.thecvf.com/Conferences/2026/Schedule?type=Poster#maincard_37385"
     }
   },
   "a49563e6d339a13402b16e0c": {
@@ -18902,6 +19056,13 @@
       "label": "官方会场海报",
       "evidence_url": "https://cvpr.thecvf.com/virtual/2026/poster/39472",
       "verified_at": "2026-12-01"
+    },
+    "presentation_media": {
+      "title": "Similarity-as-Evidence: Calibrating Overconfident VLMs for Interpretable and Label-Efficient Medical Active Learning",
+      "original_url": "https://cvpr.thecvf.com/virtual/2026/poster/39472",
+      "url": "https://cvpr.thecvf.com/media/PosterPDFs/CVPR%202026/39472.png",
+      "label": "CVPR 官方海报",
+      "evidence_url": "https://cvpr.thecvf.com/Conferences/2026/Schedule?type=Poster#maincard_39472"
     }
   },
   "a90a4b55e042cf8c9eeb46a7": {
@@ -19480,6 +19641,13 @@
       "url": "https://ipiu.xidian.edu.cn/info/1097/3277.htm#:~:text=RECS4R",
       "label": "作者机构项目介绍",
       "verified_at": "2026-11-29"
+    },
+    "presentation_media": {
+      "title": "RECS4R: Bridging Semantics and Geometry for Referring Remote Sensing Interpretation",
+      "original_url": "https://cvpr.thecvf.com/virtual/2026/poster/36204",
+      "url": "https://cvpr.thecvf.com/media/PosterPDFs/CVPR%202026/36204.png",
+      "label": "CVPR 官方海报",
+      "evidence_url": "https://cvpr.thecvf.com/Conferences/2026/Schedule?type=Poster#maincard_36204"
     }
   },
   "adf12cca684f4518ba20ca30": {
@@ -19646,6 +19814,13 @@
       "url": "https://github.com/ZKI-PH-ImageAnalysis/Drainage",
       "label": "官方日程列出的资源",
       "evidence_url": "https://cvpr.thecvf.com/virtual/2026/poster/39457"
+    },
+    "presentation_media": {
+      "title": "Drainage: A Unifying Framework for Addressing Class Uncertainty",
+      "original_url": "https://openaccess.thecvf.com/content/CVPR2026/html/Taha_Drainage_A_Unifying_Framework_for_Addressing_Class_Uncertainty_CVPR_2026_paper.html",
+      "url": "https://cvpr.thecvf.com/media/PosterPDFs/CVPR%202026/39457.png",
+      "label": "CVPR 官方海报",
+      "evidence_url": "https://cvpr.thecvf.com/Conferences/2026/Schedule?type=Poster#maincard_39457"
     }
   },
   "af042c76c88ebc8896fb3bd7": {
@@ -21629,6 +21804,13 @@
       "url": "https://diffbmp.com/",
       "label": "官方日程列出的资源",
       "evidence_url": "https://cvpr.thecvf.com/virtual/2026/poster/37535"
+    },
+    "presentation_media": {
+      "title": "DiffBMP: Differentiable Rendering with Bitmap Primitives",
+      "original_url": "https://openaccess.thecvf.com/content/CVPR2026/html/Hong_DiffBMP_Differentiable_Rendering_with_Bitmap_Primitives_CVPR_2026_paper.html",
+      "url": "https://cvpr.thecvf.com/media/PosterPDFs/CVPR%202026/37535.png",
+      "label": "CVPR 官方海报",
+      "evidence_url": "https://cvpr.thecvf.com/Conferences/2026/Schedule?type=Poster#maincard_37535"
     }
   },
   "bebb15b43bcf9b3afc6a9a65": {
@@ -21738,6 +21920,13 @@
       "label": "作者代码",
       "evidence_url": "https://sites.google.com/view/lliger9/publication",
       "verified_at": "2026-12-01"
+    },
+    "presentation_media": {
+      "title": "Diffusion-Based sRGB Real Noise Generation via Prompt-Driven Noise Representation Learning",
+      "original_url": "https://openaccess.thecvf.com/content/CVPR2026/html/Ko_Diffusion-Based_sRGB_Real_Noise_Generation_via_Prompt-Driven_Noise_Representation_Learning_CVPR_2026_paper.html",
+      "url": "https://cvpr.thecvf.com/media/PosterPDFs/CVPR%202026/40218.png",
+      "label": "CVPR 官方海报",
+      "evidence_url": "https://cvpr.thecvf.com/Conferences/2026/Schedule?type=Poster#maincard_40218"
     }
   },
   "bf4a15f515098505258ba390": {
@@ -23859,6 +24048,13 @@
       "url": "https://spa-junghokim.github.io/SafeDrive-Page/",
       "label": "官方日程列出的资源",
       "evidence_url": "https://cvpr.thecvf.com/virtual/2026/poster/39705"
+    },
+    "presentation_media": {
+      "title": "SafeDrive: Fine-Grained Safety Reasoning for End-to-End Driving in a Sparse World",
+      "original_url": "https://openaccess.thecvf.com/content/CVPR2026/html/Kim_SafeDrive_Fine-Grained_Safety_Reasoning_for_End-to-End_Driving_in_a_Sparse_CVPR_2026_paper.html",
+      "url": "https://cvpr.thecvf.com/media/PosterPDFs/CVPR%202026/39705.png",
+      "label": "CVPR 官方海报",
+      "evidence_url": "https://cvpr.thecvf.com/Conferences/2026/Schedule?type=Poster#maincard_39705"
     }
   },
   "d2e041c5515bc90725c78903": {
@@ -24531,6 +24727,13 @@
       "label": "官方会场海报",
       "evidence_url": "https://cvpr.thecvf.com/virtual/2026/poster/37018",
       "verified_at": "2026-12-01"
+    },
+    "presentation_media": {
+      "title": "AMusE: Audio-Visual Benchmark and Alignment Framework for Agentic Multi-Speaker Understanding",
+      "original_url": "https://cvpr.thecvf.com/virtual/2026/poster/37018",
+      "url": "https://cvpr.thecvf.com/media/PosterPDFs/CVPR%202026/37018.png",
+      "label": "CVPR 官方海报",
+      "evidence_url": "https://cvpr.thecvf.com/Conferences/2026/Schedule?type=Poster#maincard_37018"
     }
   },
   "d89d72204497436e7834e028": {
@@ -25473,6 +25676,13 @@
       "label": "官方会场海报",
       "evidence_url": "https://cvpr.thecvf.com/virtual/2026/poster/39669",
       "verified_at": "2026-12-01"
+    },
+    "presentation_media": {
+      "title": "Factorize, Reconstruct, Enhance: A Unified Framework for Multimodal Sentiment Analysis",
+      "original_url": "https://cvpr.thecvf.com/virtual/2026/poster/39669",
+      "url": "https://cvpr.thecvf.com/media/PosterPDFs/CVPR%202026/39669.png",
+      "label": "CVPR 官方海报",
+      "evidence_url": "https://cvpr.thecvf.com/Conferences/2026/Schedule?type=Poster#maincard_39669"
     }
   },
   "e1c7c2b0ba804bf0304d90a8": {
@@ -26549,6 +26759,13 @@
       "label": "官方日程所列项目页",
       "evidence_url": "https://cvpr.thecvf.com/virtual/2026/poster/39009",
       "verified_at": "2026-12-01"
+    },
+    "presentation_media": {
+      "title": "Point Cloud as a Foreign Language for Multi-modal Large Language Model",
+      "original_url": "https://cvpr.thecvf.com/virtual/2026/poster/39009",
+      "url": "https://cvpr.thecvf.com/media/PosterPDFs/CVPR%202026/39009.png",
+      "label": "CVPR 官方海报",
+      "evidence_url": "https://cvpr.thecvf.com/Conferences/2026/Schedule?type=Poster#maincard_39009"
     }
   },
   "e9d038c688a3b68c7c6fbe7d": {
@@ -27769,6 +27986,13 @@
       "label": "官方会场海报",
       "evidence_url": "https://cvpr.thecvf.com/virtual/2026/poster/39981",
       "verified_at": "2026-12-01"
+    },
+    "presentation_media": {
+      "title": "Draft and Refine with Visual Experts",
+      "original_url": "https://cvpr.thecvf.com/virtual/2026/poster/39981",
+      "url": "https://cvpr.thecvf.com/media/cvpr-2026/Slides/39981.pdf",
+      "label": "CVPR 官方幻灯片",
+      "evidence_url": "https://cvpr.thecvf.com/Conferences/2026/Schedule?type=Poster#maincard_39981"
     }
   },
   "f46fc7fef0b321a56d0328b9": {
@@ -28760,6 +28984,13 @@
       "label": "官方日程所列项目页",
       "evidence_url": "https://cvpr.thecvf.com/virtual/2026/poster/37084",
       "verified_at": "2026-12-01"
+    },
+    "presentation_media": {
+      "title": "ORCA: Orchestrated Reasoning with Collaborative Agents for Document Visual Question Answering",
+      "original_url": "https://cvpr.thecvf.com/virtual/2026/poster/37084",
+      "url": "https://cvpr.thecvf.com/media/cvpr-2026/Slides/37084_nEuY6pk.pdf",
+      "label": "CVPR 官方幻灯片",
+      "evidence_url": "https://cvpr.thecvf.com/virtual/2026/poster/37084"
     }
   },
   "fd03309da0100f2e4fba1010": {
@@ -29042,6 +29273,13 @@
       "url": "https://princeton-computational-imaging.github.io/XBandNlos/",
       "label": "官方日程列出的资源",
       "evidence_url": "https://cvpr.thecvf.com/virtual/2026/poster/38523"
+    },
+    "presentation_media": {
+      "title": "X-band Radar Non-Line-of-Sight Imaging",
+      "original_url": "https://openaccess.thecvf.com/content/CVPR2026/html/Du_X-band_Radar_Non-Line-of-Sight_Imaging_CVPR_2026_paper.html",
+      "url": "https://cvpr.thecvf.com/media/PosterPDFs/CVPR%202026/38523.png",
+      "label": "CVPR 官方海报",
+      "evidence_url": "https://cvpr.thecvf.com/Conferences/2026/Schedule?type=Poster#maincard_38523"
     }
   },
   "277efc22691963750762b1cf": {
@@ -29051,6 +29289,13 @@
       "url": "https://merl.com/research/highlights/point4cast",
       "label": "官方日程列出的资源",
       "evidence_url": "https://cvpr.thecvf.com/virtual/2026/poster/37067"
+    },
+    "presentation_media": {
+      "title": "Point4Cast: Streaming Dynamic Scene Reconstruction and Forecasting",
+      "original_url": "https://openaccess.thecvf.com/content/CVPR2026/html/Liu_Point4Cast_Streaming_Dynamic_Scene_Reconstruction_and_Forecasting_CVPR_2026_paper.html",
+      "url": "https://cvpr.thecvf.com/media/PosterPDFs/CVPR%202026/37067.png",
+      "label": "CVPR 官方海报",
+      "evidence_url": "https://cvpr.thecvf.com/Conferences/2026/Schedule?type=Poster#maincard_37067"
     }
   },
   "9efa1d9043d8006634a80eae": {
@@ -29060,6 +29305,13 @@
       "url": "https://openvo.github.io/",
       "label": "官方日程列出的资源",
       "evidence_url": "https://cvpr.thecvf.com/virtual/2026/poster/36944"
+    },
+    "presentation_media": {
+      "title": "OpenVO: Open-World Visual Odometry with Temporal Dynamics Awareness",
+      "original_url": "https://openaccess.thecvf.com/content/CVPR2026/html/Nguyen_OpenVO_Open-World_Visual_Odometry_with_Temporal_Dynamics_Awareness_CVPR_2026_paper.html",
+      "url": "https://cvpr.thecvf.com/media/PosterPDFs/CVPR%202026/36944.png",
+      "label": "CVPR 官方海报",
+      "evidence_url": "https://cvpr.thecvf.com/Conferences/2026/Schedule?type=Poster#maincard_36944"
     }
   },
   "3f75ab493929dbdb1e24aa69": {
@@ -29069,6 +29321,13 @@
       "url": "https://viewlab-group.github.io/LNEM/",
       "label": "官方日程列出的资源",
       "evidence_url": "https://cvpr.thecvf.com/virtual/2026/poster/38574"
+    },
+    "presentation_media": {
+      "title": "LNEM: Lunar Neural Elevation Model",
+      "original_url": "https://openaccess.thecvf.com/content/CVPR2026/html/Lee_LNEM_Lunar_Neural_Elevation_Model_CVPR_2026_paper.html",
+      "url": "https://cvpr.thecvf.com/media/PosterPDFs/CVPR%202026/38574.png",
+      "label": "CVPR 官方海报",
+      "evidence_url": "https://cvpr.thecvf.com/Conferences/2026/Schedule?type=Poster#maincard_38574"
     }
   },
   "c4ed4ab303c38f4957147b62": {
@@ -29078,6 +29337,13 @@
       "url": "https://heisen-wang.github.io/timebridge.github.io/",
       "label": "官方日程列出的资源",
       "evidence_url": "https://cvpr.thecvf.com/virtual/2026/poster/38530"
+    },
+    "presentation_media": {
+      "title": "TimeBridge: Self-Supervised Video Representation Learning via Start-End Joint Embedding and In-Between Frame Prediction",
+      "original_url": "https://openaccess.thecvf.com/content/CVPR2026/html/Wang_TimeBridge_Self-Supervised_Video_Representation_Learning_via_Start-End_Joint_Embedding_and_CVPR_2026_paper.html",
+      "url": "https://cvpr.thecvf.com/media/PosterPDFs/CVPR%202026/38530.png",
+      "label": "CVPR 官方海报",
+      "evidence_url": "https://cvpr.thecvf.com/Conferences/2026/Schedule?type=Poster#maincard_38530"
     }
   },
   "c9415e059bbb908dc14bf668": {
@@ -29087,6 +29353,13 @@
       "url": "https://armanzarei.github.io/SliderEdit/",
       "label": "官方日程列出的资源",
       "evidence_url": "https://cvpr.thecvf.com/virtual/2026/poster/37433"
+    },
+    "presentation_media": {
+      "title": "SliderEdit: Continuous Image Editing with Fine-Grained Instruction Control",
+      "original_url": "https://openaccess.thecvf.com/content/CVPR2026/html/Zarei_SliderEdit_Continuous_Image_Editing_with_Fine-Grained_Instruction_Control_CVPR_2026_paper.html",
+      "url": "https://cvpr.thecvf.com/media/PosterPDFs/CVPR%202026/37433.png",
+      "label": "CVPR 官方海报",
+      "evidence_url": "https://cvpr.thecvf.com/Conferences/2026/Schedule?type=Poster#maincard_37433"
     }
   },
   "53e6ef4b4f242ebd54f856cc": {
@@ -29096,6 +29369,13 @@
       "url": "https://cvlab-kaist.github.io/CAMEO/",
       "label": "官方日程列出的资源",
       "evidence_url": "https://cvpr.thecvf.com/virtual/2026/poster/36667"
+    },
+    "presentation_media": {
+      "title": "Correspondence-Attention Alignment for Multi-View Diffusion Models",
+      "original_url": "https://openaccess.thecvf.com/content/CVPR2026/html/Kwon_Correspondence-Attention_Alignment_for_Multi-View_Diffusion_Models_CVPR_2026_paper.html",
+      "url": "https://cvpr.thecvf.com/media/PosterPDFs/CVPR%202026/36667.png",
+      "label": "CVPR 官方海报",
+      "evidence_url": "https://cvpr.thecvf.com/Conferences/2026/Schedule?type=Poster#maincard_36667"
     }
   },
   "cecb6de0cba42c749418917b": {

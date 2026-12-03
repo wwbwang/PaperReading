@@ -463,6 +463,13 @@
       "title": "LVMT: Video Mask Transformer for Long-term Video Segmentation",
       "url": "https://tue-mps.github.io/lvmt/",
       "verified_at": "2026-12-01"
+    },
+    "presentation_media": {
+      "title": "LVMT: Video Mask Transformer for Long-term Video Segmentation",
+      "original_url": "https://wacv.thecvf.com/virtual/2027/poster/1799",
+      "url": "https://wacv.thecvf.com/media/wacv-2027/Slides/1799.pdf",
+      "label": "WACV 官方幻灯片",
+      "evidence_url": "https://wacv.thecvf.com/virtual/2027/poster/1799"
     }
   },
   "2bcf54c27cca956ec1eb6e8f": {
@@ -649,6 +656,13 @@
       "original_url": "https://wacv.thecvf.com/virtual/2027/poster/2494",
       "url": "https://github.com/NiazTahi/ROLECUE",
       "label": "官方日程列出的资源",
+      "evidence_url": "https://wacv.thecvf.com/virtual/2027/poster/2494"
+    },
+    "presentation_media": {
+      "title": "ROLECUE: Diagnosing Cross-Lingual Role-Binding Failures in Vision-Language Models",
+      "original_url": "https://wacv.thecvf.com/virtual/2027/poster/2494",
+      "url": "https://wacv.thecvf.com/media/PosterPDFs/WACV%202027/2494.png",
+      "label": "WACV 官方海报",
       "evidence_url": "https://wacv.thecvf.com/virtual/2027/poster/2494"
     }
   },
@@ -924,6 +938,13 @@
       "title": "LSA-PAST: Layer-Specific Adaptation and Prototype Transport for Compositional Incremental Learning",
       "url": "https://github.com/kylesteinuwf/Layer-Specific-Adaptation-with-Primitive-Guided-Stabilization",
       "verified_at": "2026-12-01"
+    },
+    "presentation_media": {
+      "title": "LSA-PAST: Layer-Specific Adaptation and Prototype Transport for Compositional Incremental Learning",
+      "original_url": "https://wacv.thecvf.com/virtual/2027/poster/1984",
+      "url": "https://wacv.thecvf.com/media/PosterPDFs/WACV%202027/1984.png",
+      "label": "WACV 官方海报",
+      "evidence_url": "https://wacv.thecvf.com/virtual/2027/poster/1984"
     }
   },
   "5acd96d74007a0d0e761a65f": {
@@ -2381,6 +2402,13 @@
       "title": "GeoCond: A Conditioning-Aware Reliability Adapter for Feed-Forward 3D Reconstruction",
       "url": "https://geocond.github.io/",
       "verified_at": "2026-12-01"
+    },
+    "presentation_media": {
+      "title": "GeoCond: A Conditioning-Aware Reliability Adapter for Feed-Forward 3D Reconstruction",
+      "original_url": "https://wacv.thecvf.com/virtual/2027/poster/2046",
+      "url": "https://wacv.thecvf.com/media/wacv-2027/Slides/2046.pdf",
+      "label": "WACV 官方幻灯片",
+      "evidence_url": "https://wacv.thecvf.com/virtual/2027/poster/2046"
     }
   },
   "f4857d0d5f20f98856d56414": {
@@ -2834,6 +2862,13 @@
       "url": "https://github.com/genmilab/PRIMED",
       "label": "官方日程列出的资源",
       "evidence_url": "https://wacv.thecvf.com/virtual/2027/poster/2238"
+    },
+    "presentation_media": {
+      "title": "When Iteration Cannot Help: Single-Pass Missing-Modality MRI Synthesis and What Actually Limits It",
+      "original_url": "https://wacv.thecvf.com/virtual/2027/poster/2238",
+      "url": "https://wacv.thecvf.com/media/wacv-2027/Slides/2238.pdf",
+      "label": "WACV 官方幻灯片",
+      "evidence_url": "https://wacv.thecvf.com/virtual/2027/poster/2238"
     }
   },
   "4d02d0252433b2ce1fdcea3c": {
@@ -2842,6 +2877,13 @@
       "original_url": "https://wacv.thecvf.com/virtual/2027/poster/1712",
       "url": "https://futuramistic.github.io/vod/",
       "label": "官方日程列出的资源",
+      "evidence_url": "https://wacv.thecvf.com/virtual/2027/poster/1712"
+    },
+    "presentation_media": {
+      "title": "VoD-3DGS: View-Dependent Opacity for 3D Gaussian Splatting In the Wild",
+      "original_url": "https://wacv.thecvf.com/virtual/2027/poster/1712",
+      "url": "https://wacv.thecvf.com/media/PosterPDFs/WACV%202027/1712.png",
+      "label": "WACV 官方海报",
       "evidence_url": "https://wacv.thecvf.com/virtual/2027/poster/1712"
     }
   },

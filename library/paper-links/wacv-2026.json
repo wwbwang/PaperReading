@@ -6,6 +6,13 @@
       "url": "https://zebrapose.is.tue.mpg.de/",
       "label": "官方日程列出的资源",
       "evidence_url": "https://wacv.thecvf.com/virtual/2026/poster/609"
+    },
+    "presentation_media": {
+      "title": "ZebraPose: Zebra Detection and Pose Estimation using only Synthetic Data",
+      "original_url": "https://openaccess.thecvf.com/content/WACV2026/html/Bonetto_ZebraPose_Zebra_Detection_and_Pose_Estimation_using_only_Synthetic_Data_WACV_2026_paper.html",
+      "url": "https://wacv.thecvf.com/media/PosterPDFs/WACV%202026/609.png",
+      "label": "WACV 官方海报",
+      "evidence_url": "https://wacv.thecvf.com/virtual/2026/poster/609"
     }
   },
   "fd5edb8cb96e1e3b6fe5c5d3": {
@@ -14,6 +21,13 @@
       "original_url": "https://openaccess.thecvf.com/content/WACV2026/html/Henderson_Virtually_Unrolling_the_Herculaneum_Papyri_by_Diffeomorphic_Spiral_Fitting_WACV_2026_paper.html",
       "url": "https://github.com/pmh47/spiral-fitting",
       "label": "官方日程列出的资源",
+      "evidence_url": "https://wacv.thecvf.com/virtual/2026/poster/493"
+    },
+    "presentation_media": {
+      "title": "Virtually Unrolling the Herculaneum Papyri by Diffeomorphic Spiral Fitting",
+      "original_url": "https://openaccess.thecvf.com/content/WACV2026/html/Henderson_Virtually_Unrolling_the_Herculaneum_Papyri_by_Diffeomorphic_Spiral_Fitting_WACV_2026_paper.html",
+      "url": "https://wacv.thecvf.com/media/PosterPDFs/WACV%202026/493.png",
+      "label": "WACV 官方海报",
       "evidence_url": "https://wacv.thecvf.com/virtual/2026/poster/493"
     }
   },
@@ -24,6 +38,13 @@
       "url": "https://github.com/hirotomusiker/APR-EFCIL",
       "label": "官方日程列出的资源",
       "evidence_url": "https://wacv.thecvf.com/virtual/2026/poster/672"
+    },
+    "presentation_media": {
+      "title": "Adversarial Pseudo-replay for Exemplar-free Class-incremental Learning",
+      "original_url": "https://openaccess.thecvf.com/content/WACV2026/html/Honda_Adversarial_Pseudo-replay_for_Exemplar-free_Class-incremental_Learning_WACV_2026_paper.html",
+      "url": "https://wacv.thecvf.com/media/PosterPDFs/WACV%202026/672.png",
+      "label": "WACV 官方海报",
+      "evidence_url": "https://wacv.thecvf.com/virtual/2026/poster/672"
     }
   },
   "bf117c1953b6aa0606ebf257": {
@@ -32,6 +53,13 @@
       "original_url": "https://openaccess.thecvf.com/content/WACV2026/html/Kouros_Spec-Gloss_Surfels_and_Normal-Diffuse_Priors_for_Relightable_Glossy_Objects_WACV_2026_paper.html",
       "url": "https://gkouros.github.io/projects/SpecGloss-GS/",
       "label": "官方日程列出的资源",
+      "evidence_url": "https://wacv.thecvf.com/virtual/2026/poster/342"
+    },
+    "presentation_media": {
+      "title": "Spec-Gloss Surfels and Normal-Diffuse Priors for Relightable Glossy Objects",
+      "original_url": "https://openaccess.thecvf.com/content/WACV2026/html/Kouros_Spec-Gloss_Surfels_and_Normal-Diffuse_Priors_for_Relightable_Glossy_Objects_WACV_2026_paper.html",
+      "url": "https://wacv.thecvf.com/media/wacv-2026/Slides/342.pdf",
+      "label": "WACV 官方幻灯片",
       "evidence_url": "https://wacv.thecvf.com/virtual/2026/poster/342"
     }
   },
@@ -42,6 +70,13 @@
       "url": "https://github.com/neis-lab/OpenCowID",
       "label": "官方日程列出的资源",
       "evidence_url": "https://wacv.thecvf.com/virtual/2026/poster/294"
+    },
+    "presentation_media": {
+      "title": "OpenCowID: Zero-Shot Visual Identification of Dairy Cows",
+      "original_url": "https://openaccess.thecvf.com/content/WACV2026/html/Prabhune_OpenCowID_Zero-Shot_Visual_Identification_of_Dairy_Cows_WACV_2026_paper.html",
+      "url": "https://wacv.thecvf.com/media/PosterPDFs/WACV%202026/294.png",
+      "label": "WACV 官方海报",
+      "evidence_url": "https://wacv.thecvf.com/virtual/2026/poster/294"
     }
   },
   "b62a3d0f9a49b51da35a68f0": {
@@ -50,6 +85,13 @@
       "original_url": "https://openaccess.thecvf.com/content/WACV2026/html/Lupascu_Optimal_Transport_for_Rectified_Flow_Image_Editing_Unifying_Inversion-Based_and_WACV_2026_paper.html",
       "url": "https://github.com/marianlupascu/OT-RF",
       "label": "官方日程列出的资源",
+      "evidence_url": "https://wacv.thecvf.com/virtual/2026/poster/955"
+    },
+    "presentation_media": {
+      "title": "Optimal Transport for Rectified Flow Image Editing: Unifying Inversion-Based and Direct Methods",
+      "original_url": "https://openaccess.thecvf.com/content/WACV2026/html/Lupascu_Optimal_Transport_for_Rectified_Flow_Image_Editing_Unifying_Inversion-Based_and_WACV_2026_paper.html",
+      "url": "https://wacv.thecvf.com/media/wacv-2026/Slides/955_1nB2xpY.pdf",
+      "label": "WACV 官方幻灯片",
       "evidence_url": "https://wacv.thecvf.com/virtual/2026/poster/955"
     }
   },
@@ -60,6 +102,13 @@
       "url": "https://github.com/vineet2104/MapleGrasp",
       "label": "官方日程列出的资源",
       "evidence_url": "https://wacv.thecvf.com/virtual/2026/poster/952"
+    },
+    "presentation_media": {
+      "title": "MapleGrasp: Mask-guided Feature Pooling for Language-driven Efficient Robotic Grasping",
+      "original_url": "https://openaccess.thecvf.com/content/WACV2026/html/Bhat_MapleGrasp_Mask-guided_Feature_Pooling_for_Language-driven_Efficient_Robotic_Grasping_WACV_2026_paper.html",
+      "url": "https://wacv.thecvf.com/media/wacv-2026/Slides/952.pdf",
+      "label": "WACV 官方幻灯片",
+      "evidence_url": "https://wacv.thecvf.com/virtual/2026/poster/952"
     }
   },
   "f2737883ff93fd8693fc5917": {
@@ -68,6 +117,13 @@
       "original_url": "https://openaccess.thecvf.com/content/WACV2026/html/Nakagawa_Interaction-via-Actions_Cattle_Interaction_Detection_with_Joint_Learning_of_Action-Interaction_Latent_WACV_2026_paper.html",
       "url": "https://github.com/rakawanegan/CattleAct",
       "label": "官方日程列出的资源",
+      "evidence_url": "https://wacv.thecvf.com/virtual/2026/poster/950"
+    },
+    "presentation_media": {
+      "title": "Interaction-via-Actions: Cattle Interaction Detection with Joint Learning of Action-Interaction Latent Space",
+      "original_url": "https://openaccess.thecvf.com/content/WACV2026/html/Nakagawa_Interaction-via-Actions_Cattle_Interaction_Detection_with_Joint_Learning_of_Action-Interaction_Latent_WACV_2026_paper.html",
+      "url": "https://wacv.thecvf.com/media/PosterPDFs/WACV%202026/950.png",
+      "label": "WACV 官方海报",
       "evidence_url": "https://wacv.thecvf.com/virtual/2026/poster/950"
     }
   },
@@ -78,6 +134,13 @@
       "url": "https://www.arxiv.org/abs/2511.22064",
       "label": "官方日程列出的资源",
       "evidence_url": "https://wacv.thecvf.com/virtual/2026/poster/915"
+    },
+    "presentation_media": {
+      "title": "DNA: Dual-branch Network with Adaptation for Open-Set Online Handwriting Generation",
+      "original_url": "https://openaccess.thecvf.com/content/WACV2026/html/Huang_DNA_Dual-branch_Network_with_Adaptation_for_Open-Set_Online_Handwriting_Generation_WACV_2026_paper.html",
+      "url": "https://wacv.thecvf.com/media/PosterPDFs/WACV%202026/915.png",
+      "label": "WACV 官方海报",
+      "evidence_url": "https://wacv.thecvf.com/virtual/2026/poster/915"
     }
   },
   "1e1f2a0a97ab9a9be328ed6a": {
@@ -86,6 +149,13 @@
       "original_url": "https://openaccess.thecvf.com/content/WACV2026/html/Qin_UniGaze_Towards_Universal_Gaze_Estimation_via_Large-scale_Pre-Training_WACV_2026_paper.html",
       "url": "https://ut-vision.github.io/UniGaze/",
       "label": "官方日程列出的资源",
+      "evidence_url": "https://wacv.thecvf.com/virtual/2026/poster/705"
+    },
+    "presentation_media": {
+      "title": "UniGaze: Towards Universal Gaze Estimation via Large-scale Pre-Training",
+      "original_url": "https://openaccess.thecvf.com/content/WACV2026/html/Qin_UniGaze_Towards_Universal_Gaze_Estimation_via_Large-scale_Pre-Training_WACV_2026_paper.html",
+      "url": "https://wacv.thecvf.com/media/PosterPDFs/WACV%202026/705.png",
+      "label": "WACV 官方海报",
       "evidence_url": "https://wacv.thecvf.com/virtual/2026/poster/705"
     }
   },
@@ -96,6 +166,13 @@
       "url": "https://github.com/zhongshsh/4D-Animal",
       "label": "官方日程列出的资源",
       "evidence_url": "https://wacv.thecvf.com/virtual/2026/poster/889"
+    },
+    "presentation_media": {
+      "title": "4D-Animal: Freely Reconstructing Animatable 3D Animals from Videos",
+      "original_url": "https://openaccess.thecvf.com/content/WACV2026/html/Zhong_4D-Animal_Freely_Reconstructing_Animatable_3D_Animals_from_Videos_WACV_2026_paper.html",
+      "url": "https://wacv.thecvf.com/media/PosterPDFs/WACV%202026/889.png",
+      "label": "WACV 官方海报",
+      "evidence_url": "https://wacv.thecvf.com/virtual/2026/poster/889"
     }
   },
   "aaffe3d13e7b60ea797cfa51": {
@@ -104,6 +181,13 @@
       "original_url": "https://openaccess.thecvf.com/content/WACV2026/html/Scardace_A_Novel_Metric_for_Detecting_Memorization_in_Generative_Models_for_WACV_2026_paper.html",
       "url": "https://github.com/brAIn-science/DeepSSIM",
       "label": "官方日程列出的资源",
+      "evidence_url": "https://wacv.thecvf.com/virtual/2026/poster/887"
+    },
+    "presentation_media": {
+      "title": "A Novel Metric for Detecting Memorization in Generative Models for Brain MRI Synthesis",
+      "original_url": "https://openaccess.thecvf.com/content/WACV2026/html/Scardace_A_Novel_Metric_for_Detecting_Memorization_in_Generative_Models_for_WACV_2026_paper.html",
+      "url": "https://wacv.thecvf.com/media/PosterPDFs/WACV%202026/887.png",
+      "label": "WACV 官方海报",
       "evidence_url": "https://wacv.thecvf.com/virtual/2026/poster/887"
     }
   },
@@ -114,6 +198,13 @@
       "url": "https://github.com/neouyghur/PDV",
       "label": "官方日程列出的资源",
       "evidence_url": "https://wacv.thecvf.com/virtual/2026/poster/869"
+    },
+    "presentation_media": {
+      "title": "PDV: Prompt Directional Vectors for Zero-shot Composed Image Retrieval",
+      "original_url": "https://openaccess.thecvf.com/content/WACV2026/html/Tursun_PDV_Prompt_Directional_Vectors_for_Zero-shot_Composed_Image_Retrieval_WACV_2026_paper.html",
+      "url": "https://wacv.thecvf.com/media/wacv-2026/Slides/869.pdf",
+      "label": "WACV 官方幻灯片",
+      "evidence_url": "https://wacv.thecvf.com/virtual/2026/poster/869"
     }
   },
   "012b06e6ffc53a95f8a21708": {
@@ -122,6 +213,13 @@
       "original_url": "https://openaccess.thecvf.com/content/WACV2026/html/Miyamoto_OpenLVLM-MIA_A_Controlled_Benchmark_Revealing_the_Limits_of_Membership_Inference_WACV_2026_paper.html",
       "url": "https://github.com/yamanalab/openlvlm-mia",
       "label": "官方日程列出的资源",
+      "evidence_url": "https://wacv.thecvf.com/virtual/2026/poster/863"
+    },
+    "presentation_media": {
+      "title": "OpenLVLM-MIA: A Controlled Benchmark Revealing the Limits of Membership Inference Attacks on Large Vision-Language Models",
+      "original_url": "https://openaccess.thecvf.com/content/WACV2026/html/Miyamoto_OpenLVLM-MIA_A_Controlled_Benchmark_Revealing_the_Limits_of_Membership_Inference_WACV_2026_paper.html",
+      "url": "https://wacv.thecvf.com/media/PosterPDFs/WACV%202026/863.png",
+      "label": "WACV 官方海报",
       "evidence_url": "https://wacv.thecvf.com/virtual/2026/poster/863"
     }
   },
@@ -132,6 +230,13 @@
       "url": "https://peizhiyan.github.io/docs/architect/index.html",
       "label": "官方日程列出的资源",
       "evidence_url": "https://wacv.thecvf.com/virtual/2026/poster/840"
+    },
+    "presentation_media": {
+      "title": "ArchitectHead: Continuous Level of Detail Control for 3D Gaussian Head Avatars",
+      "original_url": "https://openaccess.thecvf.com/content/WACV2026/html/Yan_ArchitectHead_Continuous_Level_of_Detail_Control_for_3D_Gaussian_Head_WACV_2026_paper.html",
+      "url": "https://wacv.thecvf.com/media/wacv-2026/Slides/840.pdf",
+      "label": "WACV 官方幻灯片",
+      "evidence_url": "https://wacv.thecvf.com/virtual/2026/poster/840"
     }
   },
   "103f7e0d3c928e33a6fd8c38": {
@@ -140,6 +245,13 @@
       "original_url": "https://openaccess.thecvf.com/content/WACV2026/html/Benavent-Lledo_Action_Anticipation_at_a_Glimpse_To_What_Extent_Can_Multimodal_WACV_2026_paper.html",
       "url": "https://github.com/ManuBenavent/AAG",
       "label": "官方日程列出的资源",
+      "evidence_url": "https://wacv.thecvf.com/virtual/2026/poster/826"
+    },
+    "presentation_media": {
+      "title": "Action Anticipation at a Glimpse: To What Extent Can Multimodal Cues Replace Video?",
+      "original_url": "https://openaccess.thecvf.com/content/WACV2026/html/Benavent-Lledo_Action_Anticipation_at_a_Glimpse_To_What_Extent_Can_Multimodal_WACV_2026_paper.html",
+      "url": "https://wacv.thecvf.com/media/PosterPDFs/WACV%202026/826.png",
+      "label": "WACV 官方海报",
       "evidence_url": "https://wacv.thecvf.com/virtual/2026/poster/826"
     }
   },
@@ -150,6 +262,13 @@
       "url": "https://kunal-mahatha.github.io/nerve.page/",
       "label": "官方日程列出的资源",
       "evidence_url": "https://wacv.thecvf.com/virtual/2026/poster/825"
+    },
+    "presentation_media": {
+      "title": "NERVE: Neighbourhood & Entropy-Guided Random-Walk for Training Free Open-Vocabulary Segmentation",
+      "original_url": "https://openaccess.thecvf.com/content/WACV2026/html/Mahatha_NERVE_Neighbourhood__Entropy-Guided_Random-Walk_for_Training_Free_Open-Vocabulary_Segmentation_WACV_2026_paper.html",
+      "url": "https://wacv.thecvf.com/media/wacv-2026/Slides/825.pdf",
+      "label": "WACV 官方幻灯片",
+      "evidence_url": "https://wacv.thecvf.com/virtual/2026/poster/825"
     }
   },
   "f457a2c6ed94a5a30af50960": {
@@ -158,6 +277,13 @@
       "original_url": "https://openaccess.thecvf.com/content/WACV2026/html/Prutsch_Streaming_Real-Time_Trajectory_Prediction_Using_Endpoint-Aware_Modeling_WACV_2026_paper.html",
       "url": "https://a-pru.github.io/seam/",
       "label": "官方日程列出的资源",
+      "evidence_url": "https://wacv.thecvf.com/virtual/2026/poster/821"
+    },
+    "presentation_media": {
+      "title": "Streaming Real-Time Trajectory Prediction Using Endpoint-Aware Modeling",
+      "original_url": "https://openaccess.thecvf.com/content/WACV2026/html/Prutsch_Streaming_Real-Time_Trajectory_Prediction_Using_Endpoint-Aware_Modeling_WACV_2026_paper.html",
+      "url": "https://wacv.thecvf.com/media/PosterPDFs/WACV%202026/821.png",
+      "label": "WACV 官方海报",
       "evidence_url": "https://wacv.thecvf.com/virtual/2026/poster/821"
     }
   },
@@ -168,6 +294,13 @@
       "url": "https://chadlin9596.github.io/ScenePoint-ETK",
       "label": "官方日程列出的资源",
       "evidence_url": "https://wacv.thecvf.com/virtual/2026/poster/811"
+    },
+    "presentation_media": {
+      "title": "SceneEdited: A City-Scale Benchmark for 3D HD Map Updating via Image-Guided Change Detection",
+      "original_url": "https://openaccess.thecvf.com/content/WACV2026/html/Lin_SceneEdited_A_City-Scale_Benchmark_for_3D_HD_Map_Updating_via_WACV_2026_paper.html",
+      "url": "https://wacv.thecvf.com/media/PosterPDFs/WACV%202026/811.png",
+      "label": "WACV 官方海报",
+      "evidence_url": "https://wacv.thecvf.com/virtual/2026/poster/811"
     }
   },
   "7d6c65e3a059d2c7574ab91e": {
@@ -176,6 +309,13 @@
       "original_url": "https://openaccess.thecvf.com/content/WACV2026/html/Park_MomentMix_Augmentation_with_Length-Aware_DETR_for_Temporally_Robust_Moment_Retrieval_WACV_2026_paper.html",
       "url": "https://github.com/sjpark5800/LA-DETR",
       "label": "官方日程列出的资源",
+      "evidence_url": "https://wacv.thecvf.com/virtual/2026/poster/797"
+    },
+    "presentation_media": {
+      "title": "MomentMix Augmentation with Length-Aware DETR for Temporally Robust Moment Retrieval",
+      "original_url": "https://openaccess.thecvf.com/content/WACV2026/html/Park_MomentMix_Augmentation_with_Length-Aware_DETR_for_Temporally_Robust_Moment_Retrieval_WACV_2026_paper.html",
+      "url": "https://wacv.thecvf.com/media/wacv-2026/Slides/797.pdf",
+      "label": "WACV 官方幻灯片",
       "evidence_url": "https://wacv.thecvf.com/virtual/2026/poster/797"
     }
   },
@@ -186,6 +326,13 @@
       "url": "https://group-actions-in-disentangled-latent.netlify.app/",
       "label": "官方日程列出的资源",
       "evidence_url": "https://wacv.thecvf.com/virtual/2026/poster/796"
+    },
+    "presentation_media": {
+      "title": "Learning Group Actions In Disentangled Latent Image Representations",
+      "original_url": "https://openaccess.thecvf.com/content/WACV2026/html/Swarnali_Learning_Group_Actions_In_Disentangled_Latent_Image_Representations_WACV_2026_paper.html",
+      "url": "https://wacv.thecvf.com/media/PosterPDFs/WACV%202026/796.png",
+      "label": "WACV 官方海报",
+      "evidence_url": "https://wacv.thecvf.com/virtual/2026/poster/796"
     }
   },
   "c650e7bddd51cef60ed81e09": {
@@ -194,6 +341,13 @@
       "original_url": "https://openaccess.thecvf.com/content/WACV2026/html/Hill_DMAT_An_End-to-End_Framework_for_Joint_Atmospheric_Turbulence_Mitigation_and_WACV_2026_paper.html",
       "url": "https://pui-nantheera.github.io/research/Heathaze/DeepCLEAR.html",
       "label": "官方日程列出的资源",
+      "evidence_url": "https://wacv.thecvf.com/virtual/2026/poster/776"
+    },
+    "presentation_media": {
+      "title": "DMAT: An End-to-End Framework for Joint Atmospheric Turbulence Mitigation and Object Detection",
+      "original_url": "https://openaccess.thecvf.com/content/WACV2026/html/Hill_DMAT_An_End-to-End_Framework_for_Joint_Atmospheric_Turbulence_Mitigation_and_WACV_2026_paper.html",
+      "url": "https://wacv.thecvf.com/media/wacv-2026/Slides/776.pdf",
+      "label": "WACV 官方幻灯片",
       "evidence_url": "https://wacv.thecvf.com/virtual/2026/poster/776"
     }
   },
@@ -204,6 +358,13 @@
       "url": "https://kuis-ai.github.io/WarpRF/",
       "label": "官方日程列出的资源",
       "evidence_url": "https://wacv.thecvf.com/virtual/2026/poster/793"
+    },
+    "presentation_media": {
+      "title": "WarpRF: Multi-View Consistency for Training-Free Uncertainty Quantification and Applications in Radiance Fields",
+      "original_url": "https://openaccess.thecvf.com/content/WACV2026/html/Safadoust_WarpRF_Multi-View_Consistency_for_Training-Free_Uncertainty_Quantification_and_Applications_in_WACV_2026_paper.html",
+      "url": "https://wacv.thecvf.com/media/PosterPDFs/WACV%202026/793.png",
+      "label": "WACV 官方海报",
+      "evidence_url": "https://wacv.thecvf.com/virtual/2026/poster/793"
     }
   },
   "0c5b93e271e1ac72e739474b": {
@@ -212,6 +373,13 @@
       "original_url": "https://openaccess.thecvf.com/content/WACV2026/html/Xie_Sketch-guided_Cage-based_3D_Gaussian_Splatting_Deformation_WACV_2026_paper.html",
       "url": "https://tianhaoxie.github.io/project/gs_deform/",
       "label": "官方日程列出的资源",
+      "evidence_url": "https://wacv.thecvf.com/virtual/2026/poster/787"
+    },
+    "presentation_media": {
+      "title": "Sketch-guided Cage-based 3D Gaussian Splatting Deformation",
+      "original_url": "https://openaccess.thecvf.com/content/WACV2026/html/Xie_Sketch-guided_Cage-based_3D_Gaussian_Splatting_Deformation_WACV_2026_paper.html",
+      "url": "https://wacv.thecvf.com/media/PosterPDFs/WACV%202026/787.png",
+      "label": "WACV 官方海报",
       "evidence_url": "https://wacv.thecvf.com/virtual/2026/poster/787"
     }
   },
@@ -222,6 +390,13 @@
       "url": "https://github.com/tmonnin/augmapnet",
       "label": "官方日程列出的资源",
       "evidence_url": "https://wacv.thecvf.com/virtual/2026/poster/784"
+    },
+    "presentation_media": {
+      "title": "AugMapNet: Improving Spatial Latent Structure via BEV Grid Augmentation for Enhanced Vectorized Online HD Map Construction",
+      "original_url": "https://openaccess.thecvf.com/content/WACV2026/html/Monninger_AugMapNet_Improving_Spatial_Latent_Structure_via_BEV_Grid_Augmentation_for_WACV_2026_paper.html",
+      "url": "https://wacv.thecvf.com/media/PosterPDFs/WACV%202026/784.png",
+      "label": "WACV 官方海报",
+      "evidence_url": "https://wacv.thecvf.com/virtual/2026/poster/784"
     }
   },
   "2d2515b7188f62177a06cc77": {
@@ -230,6 +405,13 @@
       "original_url": "https://openaccess.thecvf.com/content/WACV2026/html/Khandelwal_Odo_Depth-Guided_Diffusion_for_Identity-Preserving_Body_Reshaping_WACV_2026_paper.html",
       "url": "https://research.fastcode.ai/odo",
       "label": "官方日程列出的资源",
+      "evidence_url": "https://wacv.thecvf.com/virtual/2026/poster/755"
+    },
+    "presentation_media": {
+      "title": "Odo: Depth-Guided Diffusion for Identity-Preserving Body Reshaping",
+      "original_url": "https://openaccess.thecvf.com/content/WACV2026/html/Khandelwal_Odo_Depth-Guided_Diffusion_for_Identity-Preserving_Body_Reshaping_WACV_2026_paper.html",
+      "url": "https://wacv.thecvf.com/media/wacv-2026/Slides/755_LYJgfm4.pdf",
+      "label": "WACV 官方幻灯片",
       "evidence_url": "https://wacv.thecvf.com/virtual/2026/poster/755"
     }
   },
@@ -240,6 +422,13 @@
       "url": "https://rbetser.github.io/CLIDE/",
       "label": "官方日程列出的资源",
       "evidence_url": "https://wacv.thecvf.com/virtual/2026/poster/745"
+    },
+    "presentation_media": {
+      "title": "General and Domain-Specific Zero-shot Detection of Generated Images via Conditional Likelihood",
+      "original_url": "https://openaccess.thecvf.com/content/WACV2026/html/Betser_General_and_Domain-Specific_Zero-shot_Detection_of_Generated_Images_via_Conditional_WACV_2026_paper.html",
+      "url": "https://wacv.thecvf.com/media/wacv-2026/Slides/745_v4PzKIC.pdf",
+      "label": "WACV 官方幻灯片",
+      "evidence_url": "https://wacv.thecvf.com/virtual/2026/poster/745"
     }
   },
   "c2385244fd369436c21a7b5d": {
@@ -248,6 +437,13 @@
       "original_url": "https://openaccess.thecvf.com/content/WACV2026/html/Zaccagnino_Autoregressive_Styled_Text_Image_Generation_but_Make_it_Reliable_WACV_2026_paper.html",
       "url": "https://aimagelab.github.io/eruku-website/",
       "label": "官方日程列出的资源",
+      "evidence_url": "https://wacv.thecvf.com/virtual/2026/poster/742"
+    },
+    "presentation_media": {
+      "title": "Autoregressive Styled Text Image Generation, but Make it Reliable",
+      "original_url": "https://openaccess.thecvf.com/content/WACV2026/html/Zaccagnino_Autoregressive_Styled_Text_Image_Generation_but_Make_it_Reliable_WACV_2026_paper.html",
+      "url": "https://wacv.thecvf.com/media/PosterPDFs/WACV%202026/742.png",
+      "label": "WACV 官方海报",
       "evidence_url": "https://wacv.thecvf.com/virtual/2026/poster/742"
     }
   },
@@ -258,6 +454,13 @@
       "url": "https://gaoruiyuan.com/magicdrive3d/",
       "label": "官方日程列出的资源",
       "evidence_url": "https://wacv.thecvf.com/virtual/2026/poster/736"
+    },
+    "presentation_media": {
+      "title": "MagicDrive3D: Controllable 3D Generation for Any-View Rendering in Street Scenes",
+      "original_url": "https://openaccess.thecvf.com/content/WACV2026/html/Gao_MagicDrive3D_Controllable_3D_Generation_for_Any-View_Rendering_in_Street_Scenes_WACV_2026_paper.html",
+      "url": "https://wacv.thecvf.com/media/PosterPDFs/WACV%202026/736.png",
+      "label": "WACV 官方海报",
+      "evidence_url": "https://wacv.thecvf.com/virtual/2026/poster/736"
     }
   },
   "d151e4921a4cd5b3125a8288": {
@@ -266,6 +469,13 @@
       "original_url": "https://openaccess.thecvf.com/content/WACV2026/html/Janjua_Grounding_Degradations_in_Natural_Language_for_All-In-One_Video_Restoration_WACV_2026_paper.html",
       "url": "https://github.com/kjanjua26/ronin-all-in-one-video-restoration",
       "label": "官方日程列出的资源",
+      "evidence_url": "https://wacv.thecvf.com/virtual/2026/poster/712"
+    },
+    "presentation_media": {
+      "title": "Grounding Degradations in Natural Language for All-In-One Video Restoration",
+      "original_url": "https://openaccess.thecvf.com/content/WACV2026/html/Janjua_Grounding_Degradations_in_Natural_Language_for_All-In-One_Video_Restoration_WACV_2026_paper.html",
+      "url": "https://wacv.thecvf.com/media/wacv-2026/Slides/712.pdf",
+      "label": "WACV 官方幻灯片",
       "evidence_url": "https://wacv.thecvf.com/virtual/2026/poster/712"
     }
   },
@@ -276,6 +486,13 @@
       "url": "https://github.com/tori-hotaru/CanKD",
       "label": "官方日程列出的资源",
       "evidence_url": "https://wacv.thecvf.com/virtual/2026/poster/710"
+    },
+    "presentation_media": {
+      "title": "CanKD: Cross-Attention-based Non-local Operation for Feature-based Knowledge Distillation",
+      "original_url": "https://openaccess.thecvf.com/content/WACV2026/html/Sun_CanKD_Cross-Attention-based_Non-local_Operation_for_Feature-based_Knowledge_Distillation_WACV_2026_paper.html",
+      "url": "https://wacv.thecvf.com/media/PosterPDFs/WACV%202026/710.png",
+      "label": "WACV 官方海报",
+      "evidence_url": "https://wacv.thecvf.com/virtual/2026/poster/710"
     }
   },
   "09c129f402e19cf803326397": {
@@ -284,6 +501,13 @@
       "original_url": "https://openaccess.thecvf.com/content/WACV2026/html/Hasan_Lorentz_Entailment_Cone_for_Semantic_Segmentation_WACV_2026_paper.html",
       "url": "https://github.com/mxahan/Lorentz_semantic_segmentation",
       "label": "官方日程列出的资源",
+      "evidence_url": "https://wacv.thecvf.com/virtual/2026/poster/701"
+    },
+    "presentation_media": {
+      "title": "Lorentz Entailment Cone for Semantic Segmentation",
+      "original_url": "https://openaccess.thecvf.com/content/WACV2026/html/Hasan_Lorentz_Entailment_Cone_for_Semantic_Segmentation_WACV_2026_paper.html",
+      "url": "https://wacv.thecvf.com/media/PosterPDFs/WACV%202026/701.png",
+      "label": "WACV 官方海报",
       "evidence_url": "https://wacv.thecvf.com/virtual/2026/poster/701"
     }
   },
@@ -294,6 +518,13 @@
       "url": "https://vision3d-lab.github.io/lighthousegs/",
       "label": "官方日程列出的资源",
       "evidence_url": "https://wacv.thecvf.com/virtual/2026/poster/693"
+    },
+    "presentation_media": {
+      "title": "LighthouseGS: Indoor Structure-aware 3D Gaussian Splatting for Panorama-Style Mobile Captures",
+      "original_url": "https://openaccess.thecvf.com/content/WACV2026/html/Han_LighthouseGS_Indoor_Structure-aware_3D_Gaussian_Splatting_for_Panorama-Style_Mobile_Captures_WACV_2026_paper.html",
+      "url": "https://wacv.thecvf.com/media/PosterPDFs/WACV%202026/693.png",
+      "label": "WACV 官方海报",
+      "evidence_url": "https://wacv.thecvf.com/virtual/2026/poster/693"
     }
   },
   "5048f5440324863e04195c11": {
@@ -302,6 +533,13 @@
       "original_url": "https://openaccess.thecvf.com/content/WACV2026/html/Li_Learning_to_Animate_Images_from_A_Few_Videos_to_Portray_WACV_2026_paper.html",
       "url": "https://lihaoxin05.github.io/human_action_animation/",
       "label": "官方日程列出的资源",
+      "evidence_url": "https://wacv.thecvf.com/virtual/2026/poster/690"
+    },
+    "presentation_media": {
+      "title": "Learning to Animate Images from A Few Videos to Portray Delicate Human Actions",
+      "original_url": "https://openaccess.thecvf.com/content/WACV2026/html/Li_Learning_to_Animate_Images_from_A_Few_Videos_to_Portray_WACV_2026_paper.html",
+      "url": "https://wacv.thecvf.com/media/PosterPDFs/WACV%202026/690.png",
+      "label": "WACV 官方海报",
       "evidence_url": "https://wacv.thecvf.com/virtual/2026/poster/690"
     }
   },
@@ -312,6 +550,13 @@
       "url": "https://hodgeformer.github.io/",
       "label": "官方日程列出的资源",
       "evidence_url": "https://wacv.thecvf.com/virtual/2026/poster/683"
+    },
+    "presentation_media": {
+      "title": "HodgeFormer: Transformers for Learnable Operators on Triangular Meshes through Data-Driven Hodge Matrices",
+      "original_url": "https://openaccess.thecvf.com/content/WACV2026/html/Nousias_HodgeFormer_Transformers_for_Learnable_Operators_on_Triangular_Meshes_through_Data-Driven_WACV_2026_paper.html",
+      "url": "https://wacv.thecvf.com/media/PosterPDFs/WACV%202026/683.png",
+      "label": "WACV 官方海报",
+      "evidence_url": "https://wacv.thecvf.com/virtual/2026/poster/683"
     }
   },
   "9c447deca426aeb616dc44a3": {
@@ -320,6 +565,13 @@
       "original_url": "https://openaccess.thecvf.com/content/WACV2026/html/Min_From_Street_to_Orbit_Training-Free_Cross-View_Retrieval_via_Location_Semantics_WACV_2026_paper.html",
       "url": "https://jeonghomin.github.io/street2orbit.github.io/",
       "label": "官方日程列出的资源",
+      "evidence_url": "https://wacv.thecvf.com/virtual/2026/poster/645"
+    },
+    "presentation_media": {
+      "title": "From Street to Orbit: Training-Free Cross-View Retrieval via Location Semantics and LLM Guidance",
+      "original_url": "https://openaccess.thecvf.com/content/WACV2026/html/Min_From_Street_to_Orbit_Training-Free_Cross-View_Retrieval_via_Location_Semantics_WACV_2026_paper.html",
+      "url": "https://wacv.thecvf.com/media/PosterPDFs/WACV%202026/645.png",
+      "label": "WACV 官方海报",
       "evidence_url": "https://wacv.thecvf.com/virtual/2026/poster/645"
     }
   },
@@ -330,6 +582,13 @@
       "url": "https://github.com/giddyyupp/VLMDiff",
       "label": "官方日程列出的资源",
       "evidence_url": "https://wacv.thecvf.com/virtual/2026/poster/624"
+    },
+    "presentation_media": {
+      "title": "VLMDiff: Leveraging Vision-Language Models for Multi-Class Anomaly Detection with Diffusion",
+      "original_url": "https://openaccess.thecvf.com/content/WACV2026/html/Hicsonmez_VLMDiff_Leveraging_Vision-Language_Models_for_Multi-Class_Anomaly_Detection_with_Diffusion_WACV_2026_paper.html",
+      "url": "https://wacv.thecvf.com/media/PosterPDFs/WACV%202026/624.png",
+      "label": "WACV 官方海报",
+      "evidence_url": "https://wacv.thecvf.com/virtual/2026/poster/624"
     }
   },
   "778895063fe51b09ff66c9ea": {
@@ -338,6 +597,13 @@
       "original_url": "https://openaccess.thecvf.com/content/WACV2026/html/Chiu_Text_Slider_Efficient_and_Plug-and-Play_Continuous_Concept_Control_for_ImageVideo_WACV_2026_paper.html",
       "url": "https://textslider.github.io",
       "label": "官方日程列出的资源",
+      "evidence_url": "https://wacv.thecvf.com/virtual/2026/poster/620"
+    },
+    "presentation_media": {
+      "title": "Text Slider: Efficient and Plug-and-Play Continuous Concept Control for Image/Video Synthesis via LoRA Adapters",
+      "original_url": "https://openaccess.thecvf.com/content/WACV2026/html/Chiu_Text_Slider_Efficient_and_Plug-and-Play_Continuous_Concept_Control_for_ImageVideo_WACV_2026_paper.html",
+      "url": "https://wacv.thecvf.com/media/PosterPDFs/WACV%202026/620.png",
+      "label": "WACV 官方海报",
       "evidence_url": "https://wacv.thecvf.com/virtual/2026/poster/620"
     }
   },
@@ -348,6 +614,13 @@
       "url": "https://github.com/ignf/maestro",
       "label": "官方日程列出的资源",
       "evidence_url": "https://wacv.thecvf.com/virtual/2026/poster/610"
+    },
+    "presentation_media": {
+      "title": "MAESTRO: Masked AutoEncoders for Multimodal, Multitemporal, and Multispectral Earth Observation Data",
+      "original_url": "https://openaccess.thecvf.com/content/WACV2026/html/Labatie_MAESTRO_Masked_AutoEncoders_for_Multimodal_Multitemporal_and_Multispectral_Earth_Observation_WACV_2026_paper.html",
+      "url": "https://wacv.thecvf.com/media/wacv-2026/Slides/610.pdf",
+      "label": "WACV 官方幻灯片",
+      "evidence_url": "https://wacv.thecvf.com/virtual/2026/poster/610"
     }
   },
   "ffda7c8a66c0ef4d27aa7900": {
@@ -356,6 +629,13 @@
       "original_url": "https://openaccess.thecvf.com/content/WACV2026/html/Moon_FCC_Fully_Connected_Correlation_for_One-Shot_Segmentation_WACV_2026_paper.html",
       "url": "https://github.com/moonsh/FCC-Fully-Connected-Correlation-for-Few-Shot-Segmentation",
       "label": "官方日程列出的资源",
+      "evidence_url": "https://wacv.thecvf.com/virtual/2026/poster/577"
+    },
+    "presentation_media": {
+      "title": "FCC: Fully Connected Correlation for One-Shot Segmentation",
+      "original_url": "https://openaccess.thecvf.com/content/WACV2026/html/Moon_FCC_Fully_Connected_Correlation_for_One-Shot_Segmentation_WACV_2026_paper.html",
+      "url": "https://wacv.thecvf.com/media/PosterPDFs/WACV%202026/577.png",
+      "label": "WACV 官方海报",
       "evidence_url": "https://wacv.thecvf.com/virtual/2026/poster/577"
     }
   },
@@ -366,6 +646,13 @@
       "url": "https://dotrannhattuong.github.io/UIStyler/",
       "label": "官方日程列出的资源",
       "evidence_url": "https://wacv.thecvf.com/virtual/2026/poster/576"
+    },
+    "presentation_media": {
+      "title": "UI-Styler: Ultrasound Image Style Transfer with Class-Aware Prompts for Cross-Device Diagnosis Using a Frozen Black-Box Inference Network",
+      "original_url": "https://openaccess.thecvf.com/content/WACV2026/html/Do-Tran_UI-Styler_Ultrasound_Image_Style_Transfer_with_Class-Aware_Prompts_for_Cross-Device_WACV_2026_paper.html",
+      "url": "https://wacv.thecvf.com/media/PosterPDFs/WACV%202026/576.png",
+      "label": "WACV 官方海报",
+      "evidence_url": "https://wacv.thecvf.com/virtual/2026/poster/576"
     }
   },
   "2bb979aaa9b179f3a64829c1": {
@@ -374,6 +661,13 @@
       "original_url": "https://openaccess.thecvf.com/content/WACV2026/html/Wu_KMOPS_Keypoint-Driven_Method_for_Multi-Object_Pose_and_Metric_Size_Estimation_WACV_2026_paper.html",
       "url": "https://kmopss.github.io/",
       "label": "官方日程列出的资源",
+      "evidence_url": "https://wacv.thecvf.com/virtual/2026/poster/574"
+    },
+    "presentation_media": {
+      "title": "KMOPS: Keypoint-Driven Method for Multi-Object Pose and Metric Size Estimation from Stereo Images",
+      "original_url": "https://openaccess.thecvf.com/content/WACV2026/html/Wu_KMOPS_Keypoint-Driven_Method_for_Multi-Object_Pose_and_Metric_Size_Estimation_WACV_2026_paper.html",
+      "url": "https://wacv.thecvf.com/media/PosterPDFs/WACV%202026/574.png",
+      "label": "WACV 官方海报",
       "evidence_url": "https://wacv.thecvf.com/virtual/2026/poster/574"
     }
   },
@@ -384,6 +678,13 @@
       "url": "https://higlassrm.github.io/",
       "label": "官方日程列出的资源",
       "evidence_url": "https://wacv.thecvf.com/virtual/2026/poster/572"
+    },
+    "presentation_media": {
+      "title": "HiGlassRM: Learning to Remove High-prescription Glasses via Synthetic Dataset Generation",
+      "original_url": "https://openaccess.thecvf.com/content/WACV2026/html/Lee_HiGlassRM_Learning_to_Remove_High-prescription_Glasses_via_Synthetic_Dataset_Generation_WACV_2026_paper.html",
+      "url": "https://wacv.thecvf.com/media/PosterPDFs/WACV%202026/572.png",
+      "label": "WACV 官方海报",
+      "evidence_url": "https://wacv.thecvf.com/virtual/2026/poster/572"
     }
   },
   "1a54eeeaba97dee2684e37b2": {
@@ -392,6 +693,13 @@
       "original_url": "https://openaccess.thecvf.com/content/WACV2026/html/Han_MR-Pruner_Training-free_Multi-resolution_Visual_Token_Pruning_for_Multi-modal_Large_Language_WACV_2026_paper.html",
       "url": "https://github.com/gooriiie/MR-Pruner",
       "label": "官方日程列出的资源",
+      "evidence_url": "https://wacv.thecvf.com/virtual/2026/poster/563"
+    },
+    "presentation_media": {
+      "title": "MR-Pruner: Training-free Multi-resolution Visual Token Pruning for Multi-modal Large Language Models",
+      "original_url": "https://openaccess.thecvf.com/content/WACV2026/html/Han_MR-Pruner_Training-free_Multi-resolution_Visual_Token_Pruning_for_Multi-modal_Large_Language_WACV_2026_paper.html",
+      "url": "https://wacv.thecvf.com/media/wacv-2026/Slides/563.pdf",
+      "label": "WACV 官方幻灯片",
       "evidence_url": "https://wacv.thecvf.com/virtual/2026/poster/563"
     }
   },
@@ -402,6 +710,13 @@
       "url": "https://focus.ece.ufl.edu/research/augmenting-with-nerfs-fast-relocalization-on-densified-datasets/",
       "label": "官方日程列出的资源",
       "evidence_url": "https://wacv.thecvf.com/virtual/2026/poster/551"
+    },
+    "presentation_media": {
+      "title": "Augmenting with NeRFs: Fast Relocalization on Densified Datasets",
+      "original_url": "https://openaccess.thecvf.com/content/WACV2026/html/Tomadakis_Augmenting_with_NeRFs_Fast_Relocalization_on_Densified_Datasets_WACV_2026_paper.html",
+      "url": "https://wacv.thecvf.com/media/PosterPDFs/WACV%202026/551.png",
+      "label": "WACV 官方海报",
+      "evidence_url": "https://wacv.thecvf.com/virtual/2026/poster/551"
     }
   },
   "4d7aebd91b5e576dc5c19da1": {
@@ -410,6 +725,13 @@
       "original_url": "https://openaccess.thecvf.com/content/WACV2026/html/Bragagnolo_SkelSplat_Robust_Multi-view_3D_Human_Pose_Estimation_with_Differentiable_Gaussian_WACV_2026_paper.html",
       "url": "https://skelsplat.github.io/",
       "label": "官方日程列出的资源",
+      "evidence_url": "https://wacv.thecvf.com/virtual/2026/poster/543"
+    },
+    "presentation_media": {
+      "title": "SkelSplat: Robust Multi-view 3D Human Pose Estimation with Differentiable Gaussian Rendering",
+      "original_url": "https://openaccess.thecvf.com/content/WACV2026/html/Bragagnolo_SkelSplat_Robust_Multi-view_3D_Human_Pose_Estimation_with_Differentiable_Gaussian_WACV_2026_paper.html",
+      "url": "https://wacv.thecvf.com/media/PosterPDFs/WACV%202026/543.png",
+      "label": "WACV 官方海报",
       "evidence_url": "https://wacv.thecvf.com/virtual/2026/poster/543"
     }
   },
@@ -420,6 +742,13 @@
       "url": "https://u0172623.pages.gitlab.kuleuven.be/ST-Gaze/",
       "label": "官方日程列出的资源",
       "evidence_url": "https://wacv.thecvf.com/virtual/2026/poster/542"
+    },
+    "presentation_media": {
+      "title": "Learning Spatio-temporal Feature Representations for Video-based Gaze Estimation",
+      "original_url": "https://openaccess.thecvf.com/content/WACV2026/html/Personnic_Learning_Spatio-temporal_Feature_Representations_for_Video-based_Gaze_Estimation_WACV_2026_paper.html",
+      "url": "https://wacv.thecvf.com/media/PosterPDFs/WACV%202026/542.png",
+      "label": "WACV 官方海报",
+      "evidence_url": "https://wacv.thecvf.com/virtual/2026/poster/542"
     }
   },
   "4d8720b8fc0a57add7938b1a": {
@@ -428,6 +757,13 @@
       "original_url": "https://openaccess.thecvf.com/content/WACV2026/html/Aguirre_Enhanced_Back-Projection_of_Vision_Features_for_3D_Symmetry_Detection_WACV_2026_paper.html",
       "url": "https://spulp.github.io/EnhancedBackProjection/",
       "label": "官方日程列出的资源",
+      "evidence_url": "https://wacv.thecvf.com/virtual/2026/poster/538"
+    },
+    "presentation_media": {
+      "title": "Enhanced Back-Projection of Vision Features for 3D Symmetry Detection",
+      "original_url": "https://openaccess.thecvf.com/content/WACV2026/html/Aguirre_Enhanced_Back-Projection_of_Vision_Features_for_3D_Symmetry_Detection_WACV_2026_paper.html",
+      "url": "https://wacv.thecvf.com/media/PosterPDFs/WACV%202026/538.png",
+      "label": "WACV 官方海报",
       "evidence_url": "https://wacv.thecvf.com/virtual/2026/poster/538"
     }
   },
@@ -438,6 +774,13 @@
       "url": "https://paolopertino.github.io/MARS-Multimodal-Alignment-and-Ranking-System-for-Few-Shot-Segmentation/",
       "label": "官方日程列出的资源",
       "evidence_url": "https://wacv.thecvf.com/virtual/2026/poster/535"
+    },
+    "presentation_media": {
+      "title": "MARS: a Multimodal Alignment and Ranking System for Few-Shot Segmentation",
+      "original_url": "https://openaccess.thecvf.com/content/WACV2026/html/Catalano_MARS_a_Multimodal_Alignment_and_Ranking_System_for_Few-Shot_Segmentation_WACV_2026_paper.html",
+      "url": "https://wacv.thecvf.com/media/PosterPDFs/WACV%202026/535.png",
+      "label": "WACV 官方海报",
+      "evidence_url": "https://wacv.thecvf.com/virtual/2026/poster/535"
     }
   },
   "ebfa758b044aac6ecc77b28c": {
@@ -446,6 +789,13 @@
       "original_url": "https://openaccess.thecvf.com/content/WACV2026/html/Xu_Occlusion_Boundary_and_Depth_Mutual_Enhancement_via_Multi-Task_Learning_WACV_2026_paper.html",
       "url": "https://github.com/xul-ops/MoDOT",
       "label": "官方日程列出的资源",
+      "evidence_url": "https://wacv.thecvf.com/virtual/2026/poster/534"
+    },
+    "presentation_media": {
+      "title": "Occlusion Boundary and Depth: Mutual Enhancement via Multi-Task Learning",
+      "original_url": "https://openaccess.thecvf.com/content/WACV2026/html/Xu_Occlusion_Boundary_and_Depth_Mutual_Enhancement_via_Multi-Task_Learning_WACV_2026_paper.html",
+      "url": "https://wacv.thecvf.com/media/wacv-2026/Slides/534_ZhqdldF.pdf",
+      "label": "WACV 官方幻灯片",
       "evidence_url": "https://wacv.thecvf.com/virtual/2026/poster/534"
     }
   },
@@ -456,6 +806,13 @@
       "url": "https://github.com/SkiddieAhn/Paper-AnyAnomaly",
       "label": "官方日程列出的资源",
       "evidence_url": "https://wacv.thecvf.com/virtual/2026/poster/527"
+    },
+    "presentation_media": {
+      "title": "AnyAnomaly: Zero-Shot Customizable Video Anomaly Detection with LVLM",
+      "original_url": "https://openaccess.thecvf.com/content/WACV2026/html/Ahn_AnyAnomaly_Zero-Shot_Customizable_Video_Anomaly_Detection_with_LVLM_WACV_2026_paper.html",
+      "url": "https://wacv.thecvf.com/media/wacv-2026/Slides/527.pdf",
+      "label": "WACV 官方幻灯片",
+      "evidence_url": "https://wacv.thecvf.com/virtual/2026/poster/527"
     }
   },
   "2ed49299554e3694e365f98c": {
@@ -464,6 +821,13 @@
       "original_url": "https://openaccess.thecvf.com/content/WACV2026/html/Koo_BoxSplitGen_A_Generative_Model_for_3D_Part_Bounding_Boxes_in_WACV_2026_paper.html",
       "url": "https://boxsplitgen.github.io",
       "label": "官方日程列出的资源",
+      "evidence_url": "https://wacv.thecvf.com/virtual/2026/poster/503"
+    },
+    "presentation_media": {
+      "title": "BoxSplitGen: A Generative Model for 3D Part Bounding Boxes in Varying Granularity",
+      "original_url": "https://openaccess.thecvf.com/content/WACV2026/html/Koo_BoxSplitGen_A_Generative_Model_for_3D_Part_Bounding_Boxes_in_WACV_2026_paper.html",
+      "url": "https://wacv.thecvf.com/media/PosterPDFs/WACV%202026/503.png",
+      "label": "WACV 官方海报",
       "evidence_url": "https://wacv.thecvf.com/virtual/2026/poster/503"
     }
   },
@@ -474,6 +838,13 @@
       "url": "https://ishansahu.com/research/ad2",
       "label": "官方日程列出的资源",
       "evidence_url": "https://wacv.thecvf.com/virtual/2026/poster/502"
+    },
+    "presentation_media": {
+      "title": "AD2: Analysis and Detection of Adversarial Threats in Visual Perception for End-to-End Autonomous Driving Systems",
+      "original_url": "https://openaccess.thecvf.com/content/WACV2026/html/Sahu_AD2_Analysis_and_Detection_of_Adversarial_Threats_in_Visual_Perception_WACV_2026_paper.html",
+      "url": "https://wacv.thecvf.com/media/PosterPDFs/WACV%202026/502.png",
+      "label": "WACV 官方海报",
+      "evidence_url": "https://wacv.thecvf.com/virtual/2026/poster/502"
     }
   },
   "cf78262f206dc0ca86004590": {
@@ -482,6 +853,13 @@
       "original_url": "https://openaccess.thecvf.com/content/WACV2026/html/Cao_SOPHY_Generating_Simulation-Ready_Objects_with_Physical_Materials_WACV_2026_paper.html",
       "url": "https://xjay18.github.io/SOPHY/",
       "label": "官方日程列出的资源",
+      "evidence_url": "https://wacv.thecvf.com/virtual/2026/poster/497"
+    },
+    "presentation_media": {
+      "title": "SOPHY: Generating Simulation-Ready Objects with Physical Materials",
+      "original_url": "https://openaccess.thecvf.com/content/WACV2026/html/Cao_SOPHY_Generating_Simulation-Ready_Objects_with_Physical_Materials_WACV_2026_paper.html",
+      "url": "https://wacv.thecvf.com/media/wacv-2026/Slides/497_k3R8IH2.pdf",
+      "label": "WACV 官方幻灯片",
       "evidence_url": "https://wacv.thecvf.com/virtual/2026/poster/497"
     }
   },
@@ -492,6 +870,13 @@
       "url": "https://eye-tracking-for-physiological-sensing.github.io/SaccadeX/",
       "label": "官方日程列出的资源",
       "evidence_url": "https://wacv.thecvf.com/virtual/2026/poster/481"
+    },
+    "presentation_media": {
+      "title": "SaccadeX: Directed Acyclic Graph-based Semi-Supervised Learning of Continuous Ocular Dynamics from Sparse Neuromorphic Streams",
+      "original_url": "https://openaccess.thecvf.com/content/WACV2026/html/Bandara_SaccadeX_Directed_Acyclic_Graph-based_Semi-Supervised_Learning_of_Continuous_Ocular_Dynamics_WACV_2026_paper.html",
+      "url": "https://wacv.thecvf.com/media/wacv-2026/Slides/481.pdf",
+      "label": "WACV 官方幻灯片",
+      "evidence_url": "https://wacv.thecvf.com/virtual/2026/poster/481"
     }
   },
   "dde03220522b9815c061b7b4": {
@@ -500,6 +885,13 @@
       "original_url": "https://openaccess.thecvf.com/content/WACV2026/html/Susladkar_Confidence_Through_Parallel_Attention_for_Depth_and_Uncertainty_Estimation_in_WACV_2026_paper.html",
       "url": "https://confidenet.github.io",
       "label": "官方日程列出的资源",
+      "evidence_url": "https://wacv.thecvf.com/virtual/2026/poster/467"
+    },
+    "presentation_media": {
+      "title": "Confidence Through Parallel Attention for Depth and Uncertainty Estimation in Dynamic Environments",
+      "original_url": "https://openaccess.thecvf.com/content/WACV2026/html/Susladkar_Confidence_Through_Parallel_Attention_for_Depth_and_Uncertainty_Estimation_in_WACV_2026_paper.html",
+      "url": "https://wacv.thecvf.com/media/wacv-2026/Slides/467.pdf",
+      "label": "WACV 官方幻灯片",
       "evidence_url": "https://wacv.thecvf.com/virtual/2026/poster/467"
     }
   },
@@ -510,6 +902,13 @@
       "url": "https://nycu-mapl.github.io/TED-4DGS_page/",
       "label": "官方日程列出的资源",
       "evidence_url": "https://wacv.thecvf.com/virtual/2026/poster/466"
+    },
+    "presentation_media": {
+      "title": "TED-4DGS: Temporally Activated and Embedding-based Deformation for 4DGS Compression",
+      "original_url": "https://openaccess.thecvf.com/content/WACV2026/html/Ho_TED-4DGS_Temporally_Activated_and_Embedding-based_Deformation_for_4DGS_Compression_WACV_2026_paper.html",
+      "url": "https://wacv.thecvf.com/media/PosterPDFs/WACV%202026/466.png",
+      "label": "WACV 官方海报",
+      "evidence_url": "https://wacv.thecvf.com/virtual/2026/poster/466"
     }
   },
   "4b0e2c1f6f70e85e77f488b9": {
@@ -518,6 +917,13 @@
       "original_url": "https://openaccess.thecvf.com/content/WACV2026/html/Ahmed_FLoMo-Net_A_Novel_Task-Adaptive_Mixture_of_Experts_Routing_Framework_with_WACV_2026_paper.html",
       "url": "https://github.com/rayhan-ahmed91/FLoMo-Net",
       "label": "官方日程列出的资源",
+      "evidence_url": "https://wacv.thecvf.com/virtual/2026/poster/450"
+    },
+    "presentation_media": {
+      "title": "FLoMo-Net: A Novel Task-Adaptive Mixture of Experts Routing Framework with Frequency and Uncertainty Correction for Medical Image Segmentation",
+      "original_url": "https://openaccess.thecvf.com/content/WACV2026/html/Ahmed_FLoMo-Net_A_Novel_Task-Adaptive_Mixture_of_Experts_Routing_Framework_with_WACV_2026_paper.html",
+      "url": "https://wacv.thecvf.com/media/PosterPDFs/WACV%202026/450.png",
+      "label": "WACV 官方海报",
       "evidence_url": "https://wacv.thecvf.com/virtual/2026/poster/450"
     }
   },
@@ -528,6 +934,13 @@
       "url": "https://madhav1ag.github.io/gaussianheadtalk",
       "label": "官方日程列出的资源",
       "evidence_url": "https://wacv.thecvf.com/virtual/2026/poster/445"
+    },
+    "presentation_media": {
+      "title": "GaussianHeadTalk: Wobble-Free 3D Talking Heads with Audio Driven Gaussian Splatting",
+      "original_url": "https://openaccess.thecvf.com/content/WACV2026/html/Agarwal_GaussianHeadTalk_Wobble-Free_3D_Talking_Heads_with_Audio_Driven_Gaussian_Splatting_WACV_2026_paper.html",
+      "url": "https://wacv.thecvf.com/media/PosterPDFs/WACV%202026/445.png",
+      "label": "WACV 官方海报",
+      "evidence_url": "https://wacv.thecvf.com/virtual/2026/poster/445"
     }
   },
   "0e974729fdaf36f6ae907ff0": {
@@ -536,6 +949,13 @@
       "original_url": "https://openaccess.thecvf.com/content/WACV2026/html/Amadei_Beyond_Paired_Data_Self-Supervised_UAV_Geo-Localization_from_Reference_Imagery_Alone_WACV_2026_paper.html",
       "url": "https://tristan-amadei.github.io/caevl/",
       "label": "官方日程列出的资源",
+      "evidence_url": "https://wacv.thecvf.com/virtual/2026/poster/429"
+    },
+    "presentation_media": {
+      "title": "Beyond Paired Data: Self-Supervised UAV Geo-Localization from Reference Imagery Alone",
+      "original_url": "https://openaccess.thecvf.com/content/WACV2026/html/Amadei_Beyond_Paired_Data_Self-Supervised_UAV_Geo-Localization_from_Reference_Imagery_Alone_WACV_2026_paper.html",
+      "url": "https://wacv.thecvf.com/media/PosterPDFs/WACV%202026/429.png",
+      "label": "WACV 官方海报",
       "evidence_url": "https://wacv.thecvf.com/virtual/2026/poster/429"
     }
   },
@@ -546,6 +966,13 @@
       "url": "https://github.com/astra-vision/ProLIP",
       "label": "官方日程列出的资源",
       "evidence_url": "https://wacv.thecvf.com/virtual/2026/poster/412"
+    },
+    "presentation_media": {
+      "title": "CLIP's Visual Embedding Projector is a Few-shot Cornucopia",
+      "original_url": "https://openaccess.thecvf.com/content/WACV2026/html/Fahes_CLIPs_Visual_Embedding_Projector_is_a_Few-shot_Cornucopia_WACV_2026_paper.html",
+      "url": "https://wacv.thecvf.com/media/PosterPDFs/WACV%202026/412.png",
+      "label": "WACV 官方海报",
+      "evidence_url": "https://wacv.thecvf.com/virtual/2026/poster/412"
     }
   },
   "a18f87378d211e7a4f14587b": {
@@ -554,6 +981,13 @@
       "original_url": "https://openaccess.thecvf.com/content/WACV2026/html/Hadzic_Restora-Flow_Mask-Guided_Image_Restoration_with_Flow_Matching_WACV_2026_paper.html",
       "url": "https://github.com/imigraz/Restora-Flow",
       "label": "官方日程列出的资源",
+      "evidence_url": "https://wacv.thecvf.com/virtual/2026/poster/408"
+    },
+    "presentation_media": {
+      "title": "Restora-Flow: Mask-Guided Image Restoration with Flow Matching",
+      "original_url": "https://openaccess.thecvf.com/content/WACV2026/html/Hadzic_Restora-Flow_Mask-Guided_Image_Restoration_with_Flow_Matching_WACV_2026_paper.html",
+      "url": "https://wacv.thecvf.com/media/PosterPDFs/WACV%202026/408.png",
+      "label": "WACV 官方海报",
       "evidence_url": "https://wacv.thecvf.com/virtual/2026/poster/408"
     }
   },
@@ -564,6 +998,13 @@
       "url": "https://f-inr.github.io",
       "label": "官方日程列出的资源",
       "evidence_url": "https://wacv.thecvf.com/virtual/2026/poster/388"
+    },
+    "presentation_media": {
+      "title": "F-INR: Functional Tensor Decomposition for Implicit Neural Representations",
+      "original_url": "https://openaccess.thecvf.com/content/WACV2026/html/Vemuri_F-INR_Functional_Tensor_Decomposition_for_Implicit_Neural_Representations_WACV_2026_paper.html",
+      "url": "https://wacv.thecvf.com/media/PosterPDFs/WACV%202026/388.png",
+      "label": "WACV 官方海报",
+      "evidence_url": "https://wacv.thecvf.com/virtual/2026/poster/388"
     }
   },
   "5ce692d6fb1caecb48c4c496": {
@@ -572,6 +1013,13 @@
       "original_url": "https://openaccess.thecvf.com/content/WACV2026/html/Nguyen_Pointmap-Conditioned_Diffusion_for_Consistent_Novel_View_Synthesis_WACV_2026_paper.html",
       "url": "https://ntaquan0125.github.io/pointmap-conditioned-diffusion",
       "label": "官方日程列出的资源",
+      "evidence_url": "https://wacv.thecvf.com/virtual/2026/poster/359"
+    },
+    "presentation_media": {
+      "title": "Pointmap-Conditioned Diffusion for Consistent Novel View Synthesis",
+      "original_url": "https://openaccess.thecvf.com/content/WACV2026/html/Nguyen_Pointmap-Conditioned_Diffusion_for_Consistent_Novel_View_Synthesis_WACV_2026_paper.html",
+      "url": "https://wacv.thecvf.com/media/PosterPDFs/WACV%202026/359.png",
+      "label": "WACV 官方海报",
       "evidence_url": "https://wacv.thecvf.com/virtual/2026/poster/359"
     }
   },
@@ -582,6 +1030,13 @@
       "url": "https://github.com/KeViNYuAn0314/SCORE",
       "label": "官方日程列出的资源",
       "evidence_url": "https://wacv.thecvf.com/virtual/2026/poster/356"
+    },
+    "presentation_media": {
+      "title": "SCORE: Soft Label Compression-Centric Dataset Condensation via Coding Rate Optimization",
+      "original_url": "https://openaccess.thecvf.com/content/WACV2026/html/Yuan_SCORE_Soft_Label_Compression-Centric_Dataset_Condensation_via_Coding_Rate_Optimization_WACV_2026_paper.html",
+      "url": "https://wacv.thecvf.com/media/PosterPDFs/WACV%202026/356.png",
+      "label": "WACV 官方海报",
+      "evidence_url": "https://wacv.thecvf.com/virtual/2026/poster/356"
     }
   },
   "948292ce22608fe2bd7b5eba": {
@@ -590,6 +1045,13 @@
       "original_url": "https://openaccess.thecvf.com/content/WACV2026/html/Huang_Structure-Aware_Feature_Rectification_with_Region_Adjacency_Graphs_for_Training-free_Open-Vocabulary_WACV_2026_paper.html",
       "url": "https://qiming-huang.github.io/RAG-OVS/",
       "label": "官方日程列出的资源",
+      "evidence_url": "https://wacv.thecvf.com/virtual/2026/poster/331"
+    },
+    "presentation_media": {
+      "title": "Structure-Aware Feature Rectification with Region Adjacency Graphs for Training-free Open-Vocabulary Semantic Segmentation",
+      "original_url": "https://openaccess.thecvf.com/content/WACV2026/html/Huang_Structure-Aware_Feature_Rectification_with_Region_Adjacency_Graphs_for_Training-free_Open-Vocabulary_WACV_2026_paper.html",
+      "url": "https://wacv.thecvf.com/media/PosterPDFs/WACV%202026/331.png",
+      "label": "WACV 官方海报",
       "evidence_url": "https://wacv.thecvf.com/virtual/2026/poster/331"
     }
   },
@@ -600,6 +1062,13 @@
       "url": "https://github.com/yermandy/GenD",
       "label": "官方日程列出的资源",
       "evidence_url": "https://wacv.thecvf.com/virtual/2026/poster/457"
+    },
+    "presentation_media": {
+      "title": "Deepfake Detection that Generalizes Across Benchmarks",
+      "original_url": "https://openaccess.thecvf.com/content/WACV2026/html/Yermakov_Deepfake_Detection_that_Generalizes_Across_Benchmarks_WACV_2026_paper.html",
+      "url": "https://wacv.thecvf.com/media/PosterPDFs/WACV%202026/457.png",
+      "label": "WACV 官方海报",
+      "evidence_url": "https://wacv.thecvf.com/virtual/2026/poster/457"
     }
   },
   "45b2731ab2e61e389f0abd04": {
@@ -608,6 +1077,13 @@
       "original_url": "https://openaccess.thecvf.com/content/WACV2026/html/Saporita_FG-TRACER_Tracing_Information_Flow_in_Multimodal_Large_Language_Models_in_WACV_2026_paper.html",
       "url": "https://github.com/AImageLab-zip/FG-TRACER",
       "label": "官方日程列出的资源",
+      "evidence_url": "https://wacv.thecvf.com/virtual/2026/poster/284"
+    },
+    "presentation_media": {
+      "title": "FG-TRACER: Tracing Information Flow in Multimodal Large Language Models in Free-Form Generation",
+      "original_url": "https://openaccess.thecvf.com/content/WACV2026/html/Saporita_FG-TRACER_Tracing_Information_Flow_in_Multimodal_Large_Language_Models_in_WACV_2026_paper.html",
+      "url": "https://wacv.thecvf.com/media/PosterPDFs/WACV%202026/284.png",
+      "label": "WACV 官方海报",
       "evidence_url": "https://wacv.thecvf.com/virtual/2026/poster/284"
     }
   },
@@ -618,6 +1094,13 @@
       "url": "https://iv.ee.hm.edu/publications/habit/",
       "label": "官方日程列出的资源",
       "evidence_url": "https://wacv.thecvf.com/virtual/2026/poster/278"
+    },
+    "presentation_media": {
+      "title": "HABIT: Human Action Benchmark for Interactive Traffic in CARLA",
+      "original_url": "https://openaccess.thecvf.com/content/WACV2026/html/Ramesh_HABIT_Human_Action_Benchmark_for_Interactive_Traffic_in_CARLA_WACV_2026_paper.html",
+      "url": "https://wacv.thecvf.com/media/PosterPDFs/WACV%202026/278.png",
+      "label": "WACV 官方海报",
+      "evidence_url": "https://wacv.thecvf.com/virtual/2026/poster/278"
     }
   },
   "e553ab1a8ad7ac8a12ac4bc6": {
@@ -626,6 +1109,13 @@
       "original_url": "https://openaccess.thecvf.com/content/WACV2026/html/Wang_CAMP-VQA_Caption-Embedded_Multimodal_Perception_for_No-Reference_Quality_Assessment_of_Compressed_WACV_2026_paper.html",
       "url": "https://github.com/xinyiW915/CAMP-VQA",
       "label": "官方日程列出的资源",
+      "evidence_url": "https://wacv.thecvf.com/virtual/2026/poster/267"
+    },
+    "presentation_media": {
+      "title": "CAMP-VQA: Caption-Embedded Multimodal Perception for No-Reference Quality Assessment of Compressed Video",
+      "original_url": "https://openaccess.thecvf.com/content/WACV2026/html/Wang_CAMP-VQA_Caption-Embedded_Multimodal_Perception_for_No-Reference_Quality_Assessment_of_Compressed_WACV_2026_paper.html",
+      "url": "https://wacv.thecvf.com/media/wacv-2026/Slides/267_5w7PFV5.pdf",
+      "label": "WACV 官方幻灯片",
       "evidence_url": "https://wacv.thecvf.com/virtual/2026/poster/267"
     }
   },
@@ -636,6 +1126,13 @@
       "url": "https://github.com/Harrison21/CaFlow",
       "label": "官方日程列出的资源",
       "evidence_url": "https://wacv.thecvf.com/virtual/2026/poster/261"
+    },
+    "presentation_media": {
+      "title": "CaFlow: Enhancing Long-Term Action Quality Assessment with Causal Counterfactual Flow",
+      "original_url": "https://openaccess.thecvf.com/content/WACV2026/html/Han_CaFlow_Enhancing_Long-Term_Action_Quality_Assessment_with_Causal_Counterfactual_Flow_WACV_2026_paper.html",
+      "url": "https://wacv.thecvf.com/media/PosterPDFs/WACV%202026/261.png",
+      "label": "WACV 官方海报",
+      "evidence_url": "https://wacv.thecvf.com/virtual/2026/poster/261"
     }
   },
   "fe3c853640232e709ff27571": {
@@ -644,6 +1141,13 @@
       "original_url": "https://openaccess.thecvf.com/content/WACV2026/html/Park_Not_Like_Transformers_Drop_the_Beat_Representation_for_Dance_Generation_WACV_2026_paper.html",
       "url": "https://vision3d-lab.github.io/mambadance",
       "label": "官方日程列出的资源",
+      "evidence_url": "https://wacv.thecvf.com/virtual/2026/poster/260"
+    },
+    "presentation_media": {
+      "title": "Not Like Transformers: Drop the Beat Representation for Dance Generation with Mamba-Based Diffusion Model",
+      "original_url": "https://openaccess.thecvf.com/content/WACV2026/html/Park_Not_Like_Transformers_Drop_the_Beat_Representation_for_Dance_Generation_WACV_2026_paper.html",
+      "url": "https://wacv.thecvf.com/media/wacv-2026/Slides/260.pdf",
+      "label": "WACV 官方幻灯片",
       "evidence_url": "https://wacv.thecvf.com/virtual/2026/poster/260"
     }
   },
@@ -654,6 +1158,13 @@
       "url": "https://github.com/SoumyaroopNandi/Forensim",
       "label": "官方日程列出的资源",
       "evidence_url": "https://wacv.thecvf.com/virtual/2026/poster/258"
+    },
+    "presentation_media": {
+      "title": "Can Image Splicing and Copy-Move Forgery Be Detected by the Same Model? Forensim: An Attention-Based State-Space Approach",
+      "original_url": "https://openaccess.thecvf.com/content/WACV2026/html/Nandi_Can_Image_Splicing_and_Copy-Move_Forgery_Be_Detected_by_the_WACV_2026_paper.html",
+      "url": "https://wacv.thecvf.com/media/wacv-2026/Slides/258.pdf",
+      "label": "WACV 官方幻灯片",
+      "evidence_url": "https://wacv.thecvf.com/virtual/2026/poster/258"
     }
   },
   "cf2287a0ab7e6ed7cbf7c9b4": {
@@ -662,6 +1173,13 @@
       "original_url": "https://openaccess.thecvf.com/content/WACV2026/html/Hsieh_MEGA-PCC_A_Mamba-based_Efficient_Approach_for_Joint_Geometry_and_Attribute_WACV_2026_paper.html",
       "url": "https://kai0416s.github.io/MEGA-PCC/",
       "label": "官方日程列出的资源",
+      "evidence_url": "https://wacv.thecvf.com/virtual/2026/poster/241"
+    },
+    "presentation_media": {
+      "title": "MEGA-PCC: A Mamba-based Efficient Approach for Joint Geometry and Attribute Point Cloud Compression",
+      "original_url": "https://openaccess.thecvf.com/content/WACV2026/html/Hsieh_MEGA-PCC_A_Mamba-based_Efficient_Approach_for_Joint_Geometry_and_Attribute_WACV_2026_paper.html",
+      "url": "https://wacv.thecvf.com/media/PosterPDFs/WACV%202026/241.png",
+      "label": "WACV 官方海报",
       "evidence_url": "https://wacv.thecvf.com/virtual/2026/poster/241"
     }
   },
@@ -672,6 +1190,13 @@
       "url": "https://github.com/How-I-met-your-bias/how_i_met_your_bias",
       "label": "官方日程列出的资源",
       "evidence_url": "https://wacv.thecvf.com/virtual/2026/poster/230"
+    },
+    "presentation_media": {
+      "title": "How I Met Your Bias: Investigating Bias Amplification in Diffusion Models",
+      "original_url": "https://openaccess.thecvf.com/content/WACV2026/html/Roos_How_I_Met_Your_Bias_Investigating_Bias_Amplification_in_Diffusion_WACV_2026_paper.html",
+      "url": "https://wacv.thecvf.com/media/wacv-2026/Slides/230_GdmA5O8.pdf",
+      "label": "WACV 官方幻灯片",
+      "evidence_url": "https://wacv.thecvf.com/virtual/2026/poster/230"
     }
   },
   "f77117da6c45426130a49d47": {
@@ -680,6 +1205,13 @@
       "original_url": "https://openaccess.thecvf.com/content/WACV2026/html/Jang_GRAPE_Gaussian_Rendering_for_Accelerated_Pixel_Enhancement_Brings_Fast_and_WACV_2026_paper.html",
       "url": "https://github.com/mulkkog/GRAPE",
       "label": "官方日程列出的资源",
+      "evidence_url": "https://wacv.thecvf.com/virtual/2026/poster/203"
+    },
+    "presentation_media": {
+      "title": "GRAPE (Gaussian Rendering for Accelerated Pixel Enhancement) Brings Fast and Lightweight Arbitrary Super-Resolution",
+      "original_url": "https://openaccess.thecvf.com/content/WACV2026/html/Jang_GRAPE_Gaussian_Rendering_for_Accelerated_Pixel_Enhancement_Brings_Fast_and_WACV_2026_paper.html",
+      "url": "https://wacv.thecvf.com/media/PosterPDFs/WACV%202026/203.png",
+      "label": "WACV 官方海报",
       "evidence_url": "https://wacv.thecvf.com/virtual/2026/poster/203"
     }
   },
@@ -690,6 +1222,13 @@
       "url": "https://face-llava.github.io/",
       "label": "官方日程列出的资源",
       "evidence_url": "https://wacv.thecvf.com/virtual/2026/poster/202"
+    },
+    "presentation_media": {
+      "title": "Face-LLaVA: Facial Expression and Attribute Understanding through Instruction Tuning",
+      "original_url": "https://openaccess.thecvf.com/content/WACV2026/html/Chaubey_Face-LLaVA_Facial_Expression_and_Attribute_Understanding_through_Instruction_Tuning_WACV_2026_paper.html",
+      "url": "https://wacv.thecvf.com/media/PosterPDFs/WACV%202026/202.png",
+      "label": "WACV 官方海报",
+      "evidence_url": "https://wacv.thecvf.com/virtual/2026/poster/202"
     }
   },
   "4d1adbd17badaa42b5c483eb": {
@@ -698,6 +1237,13 @@
       "original_url": "https://openaccess.thecvf.com/content/WACV2026/html/Mosco_Revisiting_Retentive_Networks_for_Fast_Range-View_3D_LiDAR_Semantic_Segmentation_WACV_2026_paper.html",
       "url": "https://github.com/SiMoM0/RangeRet",
       "label": "官方日程列出的资源",
+      "evidence_url": "https://wacv.thecvf.com/virtual/2026/poster/201"
+    },
+    "presentation_media": {
+      "title": "Revisiting Retentive Networks for Fast Range-View 3D LiDAR Semantic Segmentation",
+      "original_url": "https://openaccess.thecvf.com/content/WACV2026/html/Mosco_Revisiting_Retentive_Networks_for_Fast_Range-View_3D_LiDAR_Semantic_Segmentation_WACV_2026_paper.html",
+      "url": "https://wacv.thecvf.com/media/PosterPDFs/WACV%202026/201.png",
+      "label": "WACV 官方海报",
       "evidence_url": "https://wacv.thecvf.com/virtual/2026/poster/201"
     }
   },
@@ -708,6 +1254,13 @@
       "url": "https://svgcraf.github.io/",
       "label": "官方日程列出的资源",
       "evidence_url": "https://wacv.thecvf.com/virtual/2026/poster/183"
+    },
+    "presentation_media": {
+      "title": "CraftSVG: Multi-Object Text-to-SVG Synthesis via Layout Guided Diffusion",
+      "original_url": "https://openaccess.thecvf.com/content/WACV2026/html/Banerjee_CraftSVG_Multi-Object_Text-to-SVG_Synthesis_via_Layout_Guided_Diffusion_WACV_2026_paper.html",
+      "url": "https://wacv.thecvf.com/media/wacv-2026/Slides/183.pdf",
+      "label": "WACV 官方幻灯片",
+      "evidence_url": "https://wacv.thecvf.com/virtual/2026/poster/183"
     }
   },
   "6d8a1b9c4556678388cc0271": {
@@ -716,6 +1269,13 @@
       "original_url": "https://openaccess.thecvf.com/content/WACV2026/html/Hsieh_ZonUI-3B_Competitive_GUI_Grounding_with_a_3B_VLM_Trained_on_WACV_2026_paper.html",
       "url": "https://github.com/Han1018/ZonUI-3B",
       "label": "官方日程列出的资源",
+      "evidence_url": "https://wacv.thecvf.com/virtual/2026/poster/270"
+    },
+    "presentation_media": {
+      "title": "ZonUI-3B: Competitive GUI Grounding with a 3B VLM Trained on a Single Consumer GPU",
+      "original_url": "https://openaccess.thecvf.com/content/WACV2026/html/Hsieh_ZonUI-3B_Competitive_GUI_Grounding_with_a_3B_VLM_Trained_on_WACV_2026_paper.html",
+      "url": "https://wacv.thecvf.com/media/PosterPDFs/WACV%202026/270.png",
+      "label": "WACV 官方海报",
       "evidence_url": "https://wacv.thecvf.com/virtual/2026/poster/270"
     }
   },
@@ -726,6 +1286,13 @@
       "url": "https://github.com/francescomilano172/normal_integration_continuous_components",
       "label": "官方日程列出的资源",
       "evidence_url": "https://wacv.thecvf.com/virtual/2026/poster/179"
+    },
+    "presentation_media": {
+      "title": "Towards Fast and Scalable Normal Integration using Continuous Components",
+      "original_url": "https://openaccess.thecvf.com/content/WACV2026/html/Milano_Towards_Fast_and_Scalable_Normal_Integration_using_Continuous_Components_WACV_2026_paper.html",
+      "url": "https://wacv.thecvf.com/media/PosterPDFs/WACV%202026/179.png",
+      "label": "WACV 官方海报",
+      "evidence_url": "https://wacv.thecvf.com/virtual/2026/poster/179"
     }
   },
   "a0e82fad35c26270968989e4": {
@@ -734,6 +1301,13 @@
       "original_url": "https://openaccess.thecvf.com/content/WACV2026/html/Spetlik_Identity_Verification_from_Human_Scent_using_Channel_Representation_of_2D_WACV_2026_paper.html",
       "url": "https://cmp.felk.cvut.cz/~spetlrad/identity_verification_from_human_scent.html",
       "label": "官方日程列出的资源",
+      "evidence_url": "https://wacv.thecvf.com/virtual/2026/poster/880"
+    },
+    "presentation_media": {
+      "title": "Identity Verification from Human Scent using Channel Representation of 2D Gas Chromatography-Mass Spectrometry Data",
+      "original_url": "https://openaccess.thecvf.com/content/WACV2026/html/Spetlik_Identity_Verification_from_Human_Scent_using_Channel_Representation_of_2D_WACV_2026_paper.html",
+      "url": "https://wacv.thecvf.com/media/wacv-2026/Slides/880.pdf",
+      "label": "WACV 官方幻灯片",
       "evidence_url": "https://wacv.thecvf.com/virtual/2026/poster/880"
     }
   },
@@ -744,6 +1318,13 @@
       "url": "https://wacv.thecvf.com/media/PosterPDFs/WACV%202026/190.png?t=1771966724.0733492",
       "label": "官方日程列出的资源",
       "evidence_url": "https://wacv.thecvf.com/virtual/2026/poster/190"
+    },
+    "presentation_media": {
+      "title": "Timestamp Query Transformer for Temporal Action Segmentation",
+      "original_url": "https://openaccess.thecvf.com/content/WACV2026/html/Wang_Timestamp_Query_Transformer_for_Temporal_Action_Segmentation_WACV_2026_paper.html",
+      "url": "https://wacv.thecvf.com/media/PosterPDFs/WACV%202026/190.png",
+      "label": "WACV 官方海报",
+      "evidence_url": "https://wacv.thecvf.com/virtual/2026/poster/190"
     }
   },
   "08d26603d2e0760c615332e0": {
@@ -752,6 +1333,13 @@
       "original_url": "https://openaccess.thecvf.com/content/WACV2026/html/Xing_Zero-shot_Hierarchical_Plant_Segmentation_via_Foundation_Segmentation_Models_and_Text-to-image_WACV_2026_paper.html",
       "url": "https://github.com/JunhaoXing/ZeroPlantSeg",
       "label": "官方日程列出的资源",
+      "evidence_url": "https://wacv.thecvf.com/virtual/2026/poster/217"
+    },
+    "presentation_media": {
+      "title": "Zero-shot Hierarchical Plant Segmentation via Foundation Segmentation Models and Text-to-image Attention",
+      "original_url": "https://openaccess.thecvf.com/content/WACV2026/html/Xing_Zero-shot_Hierarchical_Plant_Segmentation_via_Foundation_Segmentation_Models_and_Text-to-image_WACV_2026_paper.html",
+      "url": "https://wacv.thecvf.com/media/PosterPDFs/WACV%202026/217.png",
+      "label": "WACV 官方海报",
       "evidence_url": "https://wacv.thecvf.com/virtual/2026/poster/217"
     }
   },
@@ -762,6 +1350,13 @@
       "url": "https://github.com/slahrichi/WildfireSpreadTS/",
       "label": "官方日程列出的资源",
       "evidence_url": "https://wacv.thecvf.com/virtual/2026/poster/685"
+    },
+    "presentation_media": {
+      "title": "Improved Wildfire Spread Prediction with Time-Series Data and the WSTS+ Benchmark",
+      "original_url": "https://openaccess.thecvf.com/content/WACV2026/html/Lahrichi_Improved_Wildfire_Spread_Prediction_with_Time-Series_Data_and_the_WSTS_WACV_2026_paper.html",
+      "url": "https://wacv.thecvf.com/media/PosterPDFs/WACV%202026/685.png",
+      "label": "WACV 官方海报",
+      "evidence_url": "https://wacv.thecvf.com/virtual/2026/poster/685"
     }
   },
   "2c5c65713e709eaa0bb11e0d": {
@@ -770,6 +1365,13 @@
       "original_url": "https://openaccess.thecvf.com/content/WACV2026/html/Zhang_Evaluating_the_Capability_of_Video_Question_Generation_for_Expert_Knowledge_WACV_2026_paper.html",
       "url": "https://github.com/omron-sinicx/VQG4ExpertKnowledge",
       "label": "官方日程列出的资源",
+      "evidence_url": "https://wacv.thecvf.com/virtual/2026/poster/931"
+    },
+    "presentation_media": {
+      "title": "Evaluating the Capability of Video Question Generation for Expert Knowledge Elicitation",
+      "original_url": "https://openaccess.thecvf.com/content/WACV2026/html/Zhang_Evaluating_the_Capability_of_Video_Question_Generation_for_Expert_Knowledge_WACV_2026_paper.html",
+      "url": "https://wacv.thecvf.com/media/PosterPDFs/WACV%202026/931.png",
+      "label": "WACV 官方海报",
       "evidence_url": "https://wacv.thecvf.com/virtual/2026/poster/931"
     }
   },
@@ -780,6 +1382,13 @@
       "url": "https://learn-to-steer-paper.github.io/",
       "label": "官方日程列出的资源",
       "evidence_url": "https://wacv.thecvf.com/virtual/2026/poster/876"
+    },
+    "presentation_media": {
+      "title": "Data-Driven Loss Functions for Inference-Time Optimization in Text-to-Image",
+      "original_url": "https://openaccess.thecvf.com/content/WACV2026/html/Yiflach_Data-Driven_Loss_Functions_for_Inference-Time_Optimization_in_Text-to-Image_WACV_2026_paper.html",
+      "url": "https://wacv.thecvf.com/media/wacv-2026/Slides/876_DRik0Q7.pdf",
+      "label": "WACV 官方幻灯片",
+      "evidence_url": "https://wacv.thecvf.com/virtual/2026/poster/876"
     }
   },
   "9cee2ccb0f288d973d100f92": {
@@ -788,6 +1397,13 @@
       "original_url": "https://openaccess.thecvf.com/content/WACV2026/html/Xiong_TalkingHeadBench_A_Multi-Modal_Benchmark__Analysis_of_Talking-Head_DeepFake_Detection_WACV_2026_paper.html",
       "url": "https://anaxqx.github.io/talkingheadbench.github.io/",
       "label": "官方日程列出的资源",
+      "evidence_url": "https://wacv.thecvf.com/virtual/2026/poster/866"
+    },
+    "presentation_media": {
+      "title": "TalkingHeadBench: A Multi-Modal Benchmark & Analysis of Talking-Head DeepFake Detection",
+      "original_url": "https://openaccess.thecvf.com/content/WACV2026/html/Xiong_TalkingHeadBench_A_Multi-Modal_Benchmark__Analysis_of_Talking-Head_DeepFake_Detection_WACV_2026_paper.html",
+      "url": "https://wacv.thecvf.com/media/PosterPDFs/WACV%202026/866.png",
+      "label": "WACV 官方海报",
       "evidence_url": "https://wacv.thecvf.com/virtual/2026/poster/866"
     }
   },
@@ -798,6 +1414,13 @@
       "url": "https://sites.google.com/view/niazahmad/projects/siam-wacv-26?authuser=0",
       "label": "官方日程列出的资源",
       "evidence_url": "https://wacv.thecvf.com/virtual/2026/poster/939"
+    },
+    "presentation_media": {
+      "title": "SIAM: Synchronous Interaction Attention for Human Mesh Recovery",
+      "original_url": "https://openaccess.thecvf.com/content/WACV2026/html/Ahmad_SIAM_Synchronous_Interaction_Attention_for_Human_Mesh_Recovery_WACV_2026_paper.html",
+      "url": "https://wacv.thecvf.com/media/wacv-2026/Slides/939.pdf",
+      "label": "WACV 官方幻灯片",
+      "evidence_url": "https://wacv.thecvf.com/virtual/2026/poster/939"
     }
   },
   "026aff202538ec0b0fc66b6f": {
@@ -806,6 +1429,13 @@
       "original_url": "https://openaccess.thecvf.com/content/WACV2026/html/Choi_Patch-wise_Retrieval_A_Bag_of_Practical_Techniques_for_Instance-level_Matching_WACV_2026_paper.html",
       "url": "https://wons20k.github.io/PatchwiseRetrieval/",
       "label": "官方日程列出的资源",
+      "evidence_url": "https://wacv.thecvf.com/virtual/2026/poster/737"
+    },
+    "presentation_media": {
+      "title": "Patch-wise Retrieval: A Bag of Practical Techniques for Instance-level Matching",
+      "original_url": "https://openaccess.thecvf.com/content/WACV2026/html/Choi_Patch-wise_Retrieval_A_Bag_of_Practical_Techniques_for_Instance-level_Matching_WACV_2026_paper.html",
+      "url": "https://wacv.thecvf.com/media/PosterPDFs/WACV%202026/737.png",
+      "label": "WACV 官方海报",
       "evidence_url": "https://wacv.thecvf.com/virtual/2026/poster/737"
     }
   },
@@ -816,6 +1446,13 @@
       "url": "https://cscd-skel.pages.dev",
       "label": "官方日程列出的资源",
       "evidence_url": "https://wacv.thecvf.com/virtual/2026/poster/637"
+    },
+    "presentation_media": {
+      "title": "Curve Skeletonization in Continuous domain for Meshes and Point Clouds",
+      "original_url": "https://openaccess.thecvf.com/content/WACV2026/html/Bardhan_Curve_Skeletonization_in_Continuous_domain_for_Meshes_and_Point_Clouds_WACV_2026_paper.html",
+      "url": "https://wacv.thecvf.com/media/PosterPDFs/WACV%202026/637.png",
+      "label": "WACV 官方海报",
+      "evidence_url": "https://wacv.thecvf.com/virtual/2026/poster/637"
     }
   },
   "31652c09e208be5889c03c37": {
@@ -824,6 +1461,13 @@
       "original_url": "https://openaccess.thecvf.com/content/WACV2026/html/Khan_PoseAdapt_Sustainable_Human_Pose_Estimation_via_Continual_Learning_Benchmarks_and_WACV_2026_paper.html",
       "url": "https://www.saifkhichi.com/research/poseadapt/",
       "label": "官方日程列出的资源",
+      "evidence_url": "https://wacv.thecvf.com/virtual/2026/poster/475"
+    },
+    "presentation_media": {
+      "title": "PoseAdapt: Sustainable Human Pose Estimation via Continual Learning Benchmarks and Toolkit",
+      "original_url": "https://openaccess.thecvf.com/content/WACV2026/html/Khan_PoseAdapt_Sustainable_Human_Pose_Estimation_via_Continual_Learning_Benchmarks_and_WACV_2026_paper.html",
+      "url": "https://wacv.thecvf.com/media/PosterPDFs/WACV%202026/475.png",
+      "label": "WACV 官方海报",
       "evidence_url": "https://wacv.thecvf.com/virtual/2026/poster/475"
     }
   },
@@ -834,6 +1478,13 @@
       "url": "https://github.com/mever-team/auvire",
       "label": "官方日程列出的资源",
       "evidence_url": "https://wacv.thecvf.com/virtual/2026/poster/512"
+    },
+    "presentation_media": {
+      "title": "AuViRe: Audio-visual Speech Representation Reconstruction for Deepfake Temporal Localization",
+      "original_url": "https://openaccess.thecvf.com/content/WACV2026/html/Koutlis_AuViRe_Audio-visual_Speech_Representation_Reconstruction_for_Deepfake_Temporal_Localization_WACV_2026_paper.html",
+      "url": "https://wacv.thecvf.com/media/wacv-2026/Slides/512.pdf",
+      "label": "WACV 官方幻灯片",
+      "evidence_url": "https://wacv.thecvf.com/virtual/2026/poster/512"
     }
   },
   "77369ed6cdc79d1f3196f26c": {
@@ -842,6 +1493,13 @@
       "original_url": "https://openaccess.thecvf.com/content/WACV2026/html/Penzel_Locally_Explaining_Prediction_Behavior_via_Gradual_Interventions_and_Measuring_Property_WACV_2026_paper.html",
       "url": "https://propgrad.github.io/",
       "label": "官方日程列出的资源",
+      "evidence_url": "https://wacv.thecvf.com/virtual/2026/poster/197"
+    },
+    "presentation_media": {
+      "title": "Locally Explaining Prediction Behavior via Gradual Interventions and Measuring Property Gradients",
+      "original_url": "https://openaccess.thecvf.com/content/WACV2026/html/Penzel_Locally_Explaining_Prediction_Behavior_via_Gradual_Interventions_and_Measuring_Property_WACV_2026_paper.html",
+      "url": "https://wacv.thecvf.com/media/PosterPDFs/WACV%202026/197.png",
+      "label": "WACV 官方海报",
       "evidence_url": "https://wacv.thecvf.com/virtual/2026/poster/197"
     }
   },
@@ -852,6 +1510,13 @@
       "url": "https://github.com/Rahman-Motiur/FairVLM",
       "label": "官方日程列出的资源",
       "evidence_url": "https://wacv.thecvf.com/virtual/2026/poster/137"
+    },
+    "presentation_media": {
+      "title": "FairVLM: Enhancing Fairness and Prompt Sensitivity in Vision Language Models for Medical Image Segmentation",
+      "original_url": "https://openaccess.thecvf.com/content/WACV2026/html/Rahman_FairVLM_Enhancing_Fairness_and_Prompt_Sensitivity_in_Vision_Language_Models_WACV_2026_paper.html",
+      "url": "https://wacv.thecvf.com/media/PosterPDFs/WACV%202026/137.png",
+      "label": "WACV 官方海报",
+      "evidence_url": "https://wacv.thecvf.com/virtual/2026/poster/137"
     }
   },
   "ffd28d244990eaac4d6c893f": {
@@ -861,6 +1526,13 @@
       "url": "https://github.com/cvl-umass/superrivolution",
       "label": "官方日程列出的资源",
       "evidence_url": "https://wacv.thecvf.com/virtual/2026/poster/808"
+    },
+    "presentation_media": {
+      "title": "SuperRivolution: Fine-Scale Rivers from Coarse Temporal Satellite Imagery",
+      "original_url": "https://openaccess.thecvf.com/content/WACV2026/html/Daroya_SuperRivolution_Fine-Scale_Rivers_from_Coarse_Temporal_Satellite_Imagery_WACV_2026_paper.html",
+      "url": "https://wacv.thecvf.com/media/PosterPDFs/WACV%202026/808.png",
+      "label": "WACV 官方海报",
+      "evidence_url": "https://wacv.thecvf.com/virtual/2026/poster/808"
     }
   },
   "d75c867a4dafbe7469145ebb": {
@@ -869,6 +1541,13 @@
       "original_url": "https://openaccess.thecvf.com/content/WACV2026/html/Dang_SegMo_Segment-aligned_Text_to_3D_Human_Motion_Generation_WACV_2026_paper.html",
       "url": "https://wulin97.github.io/segmo/",
       "label": "官方日程列出的资源",
+      "evidence_url": "https://wacv.thecvf.com/virtual/2026/poster/531"
+    },
+    "presentation_media": {
+      "title": "SegMo: Segment-aligned Text to 3D Human Motion Generation",
+      "original_url": "https://openaccess.thecvf.com/content/WACV2026/html/Dang_SegMo_Segment-aligned_Text_to_3D_Human_Motion_Generation_WACV_2026_paper.html",
+      "url": "https://wacv.thecvf.com/media/PosterPDFs/WACV%202026/531.png",
+      "label": "WACV 官方海报",
       "evidence_url": "https://wacv.thecvf.com/virtual/2026/poster/531"
     }
   },
