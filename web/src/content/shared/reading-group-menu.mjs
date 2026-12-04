@@ -74,6 +74,15 @@ export function openReadingGroupMenu(event, reading, paper, onChange) {
     if (group) reading.addToGroup(paper, group.id);
     else window.alert("请输入非空且未使用的分组名称。");
   });
+  document.body.append(menu);
+  try {
+    menu.showPopover();
+  } catch {
+    menu.removeAttribute("popover");
+    menu.style.zIndex = "1000";
+  }
+  attachment.observe(document.body, { childList: true, subtree: true });
+  dismissMenu = dismiss;
   document.addEventListener("pointerdown", event => {
     if (!menu.contains(event.target)) dismiss();
   }, { capture: true, signal: listeners.signal });
@@ -88,10 +97,6 @@ export function openReadingGroupMenu(event, reading, paper, onChange) {
       previousFocus?.focus({ preventScroll: true });
     }
   }, { signal: listeners.signal });
-  document.body.append(menu);
-  attachment.observe(document.body, { childList: true, subtree: true });
-  dismissMenu = dismiss;
-  menu.showPopover();
   const bounds = trigger.getBoundingClientRect();
   const x = event.clientX || bounds.left;
   const y = event.clientY || bounds.bottom;

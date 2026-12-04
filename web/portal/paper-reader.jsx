@@ -19,7 +19,7 @@ function PaperReader({ metadata, paper, detail, keywords, labels, labelSources, 
   const key = [metadata.venue, metadata.year, paper.id].join("/");
   const pending = reading.isPending(key), read = reading.isRead(key);
   const scale = metadata.scoreScales?.[paper.score_scale_key];
-  const statusLabel = labels.find(label => label.toLowerCase() === paper.status.toLowerCase());
+  const statusLabel = labels.find(label => label.toLowerCase() === paper.status?.toLowerCase());
   const threshold = metadata.venue === "iclr" ? ({2026: 6, 2027: 3})[metadata.year] : null;
   const groupMenu = event => openReadingGroupMenu(event, reading, { key, title: paper.title, label: metadata.label }, update);
   return <article className="reader" onContextMenu={groupMenu}>
@@ -30,7 +30,7 @@ function PaperReader({ metadata, paper, detail, keywords, labels, labelSources, 
       {labels.filter(label => label !== statusLabel).map(label => labelSources?.[label]
         ? <a className="iclr-status" data-presentation key={label} href={labelSources[label]} target="_blank" rel="noopener noreferrer">{label} ↗</a>
         : <span className="iclr-status" data-presentation key={label}>{label}</span>)}
-      {paper.rating_count > 0 && <><strong>均分 {paper.rating_mean.toFixed(2)}{scale && ` / ${scale.max}`}</strong><Scores paper={paper} positiveThreshold={threshold} /><span>{paper.rating_count} 位评分</span></>}
+      {paper.rating_count > 0 && Number.isFinite(paper.rating_mean) && <><strong>均分 {paper.rating_mean.toFixed(2)}{scale && ` / ${scale.max}`}</strong><Scores paper={paper} positiveThreshold={threshold} /><span>{paper.rating_count} 位评分</span></>}
       {scale && <span>{scale.label} · {scale.min}–{scale.max} 分</span>}
       <button className="iclr-button" type="button" aria-pressed={pending} onClick={() => {
         if (pending) reading.removePending(key); else reading.addPending(key, paper.title, metadata.label);
@@ -45,7 +45,35 @@ function PaperReader({ metadata, paper, detail, keywords, labels, labelSources, 
   </article>;
 }
 
-const data = JSON.parse(document.getElementById("paper-data").textContent);
-const root = document.getElementById("paper-reader");
-const reading = paperReadingState(browserStorage(), portalPaperAliases());
-createRoot(root).render(<PaperReader {...data} reading={reading} />);
+function ReaderUnavailable() {
+  return <p className="reader" role="alert">论文详情暂时无法显示。 <a href="/">返回论文库</a></p>;
+}
+
+class ReaderBoundary extends React.Component {
+  state = { failed: false };
+
+  static getDerivedStateFromError() {
+    return { failed: true };
+  }
+
+  render() {
+    return this.state.failed ? <ReaderUnavailable /> : this.props.children;
+  }
+}
+
+const root = createRoot(document.getElementById("paper-reader"));
+try {
+  const { metadata, paper, detail, keywords, labels, labelSources } =
+    JSON.parse(document.getElementById("paper-data").textContent);
+  if (!metadata?.venue || !paper?.id || typeof paper.title !== "string" || !detail) {
+    throw new Error("Invalid paper data");
+  }
+  const reading = paperReadingState(browserStorage(), portalPaperAliases());
+  const presentationLabels = Array.isArray(labels) ? labels.filter(label => typeof label === "string") : [];
+  root.render(<ReaderBoundary>
+    <PaperReader metadata={metadata} paper={paper} detail={detail} keywords={keywords}
+      labels={presentationLabels} labelSources={labelSources} reading={reading} />
+  </ReaderBoundary>);
+} catch {
+  root.render(<ReaderUnavailable />);
+}

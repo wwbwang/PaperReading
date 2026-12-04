@@ -3,7 +3,6 @@
 
 import argparse
 import csv
-import fcntl
 import hashlib
 import json
 import re
@@ -22,6 +21,7 @@ REPO = "papercopilot/paperlists"
 DOCS = "https://docs.openreview.net/how-to-guides/data-retrieval-and-modification/how-to-get-all-notes-for-submissions-reviews-rebuttals-etc"
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
+from scripts.storage import atomic_text, file_lock
 from scripts.paper_keywords import public_author_names
 from scripts.review_text import is_public_note, public_note_content, public_notes, reviewer_alias
 from scripts.validate_iclr import validate
@@ -34,9 +34,9 @@ def now():
 
 
 def save_json(path, value):
-    temp = path.with_suffix(path.suffix + ".tmp")
-    temp.write_text(json.dumps(value, ensure_ascii=False, indent=2) + "\n")
-    temp.replace(path)
+    with atomic_text(path) as stream:
+        json.dump(value, stream, ensure_ascii=False, indent=2)
+        stream.write("\n")
 
 
 class Fetcher:
@@ -110,8 +110,7 @@ def official_records(fetcher, raw, refresh, page_size, year=2027):
     venue = f"ICLR.cc/{year}/Conference"
     directory = raw / "openreview" / f"{year}-{page_size}"
     directory.mkdir(parents=True, exist_ok=True)
-    with (directory / ".lock").open("ab") as lock:
-        fcntl.flock(lock, fcntl.LOCK_EX)
+    with file_lock(directory / ".lock"):
         run = directory / "run.json"
         if refresh or not run.is_file():
             save_json(run, {"id": uuid4().hex})
@@ -406,8 +405,8 @@ def main():
     raw = args.output / "raw"
     raw.mkdir(exist_ok=True)
     fetcher = Fetcher(args.no_env_proxy)
-    with (raw / ".snapshot-write.lock").open("ab") as lock:
-        fcntl.flock(lock, fcntl.LOCK_EX)
+    catalog_root = ROOT if args.output.resolve() == ROOT / f"iclr{args.year}" else args.output
+    with file_lock(catalog_root / ".runtime/catalog.lock"), file_lock(raw / ".snapshot-write.lock"):
         try:
             manifest = sync_snapshot(fetcher, args.output, args.source, args.refresh, args.page_size, args.track, args.year)
         except Exception as exc:

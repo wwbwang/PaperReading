@@ -12,6 +12,7 @@ from scripts.paper_keywords import keyword_search_text
 from scripts.paper_links import matched_related_source, verified_links
 from scripts.paper_venues import ISSNS, VENUES, YEARS
 from scripts.raw_sources import crossref_deposits
+from scripts.storage import file_lock
 
 JOURNALS = tuple(venue for venue in ISSNS if VENUES[venue][1] == "journal")
 ALIAS_FILE = Path("presentations/excluded-publication-records.jsonl")
@@ -102,8 +103,9 @@ def main():
     args = parser.parse_args()
     if args.from_year == args.to_year:
         parser.error("Choose two different years")
-    for doi in reconcile(args.venue, args.from_year, args.to_year):
-        print(f"{doi}: {args.from_year} → {args.to_year}")
+    with file_lock(sync.ROOT / ".runtime/catalog.lock"):
+        for doi in reconcile(args.venue, args.from_year, args.to_year):
+            print(f"{doi}: {args.from_year} → {args.to_year}")
 
 
 if __name__ == "__main__":

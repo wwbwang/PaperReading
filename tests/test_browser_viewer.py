@@ -156,6 +156,32 @@ class BrowserViewerTests(unittest.IsolatedAsyncioTestCase):
             await websocket.send(b"RFB 003.008\n")
             self.assertEqual(await asyncio.wait_for(self.vnc_received, 5), b"RFB 003.008\n")
 
+    async def test_lowercase_upgrade_preserves_buffered_websocket_data(self):
+        reader, writer = await asyncio.open_connection("127.0.0.1", self.port)
+        headers = (
+            f"GET /browser/websockify HTTP/1.1\r\n"
+            f"host: 127.0.0.1:{self.port}\r\n"
+            f"origin: {self.origin}\r\n"
+            f"cookie: {self.cookie['Cookie']}\r\n"
+            "connection: upgrade\r\n"
+            "upgrade: websocket\r\n"
+            "sec-websocket-version: 13\r\n"
+            "sec-websocket-key: dGhlIHNhbXBsZSBub25jZQ==\r\n\r\n"
+        )
+        payload = b"RFB 003.008\n"
+        mask = b"test"
+        frame = bytes((0x82, 0x80 | len(payload))) + mask
+        frame += bytes(value ^ mask[index % len(mask)] for index, value in enumerate(payload))
+        try:
+            writer.write(headers.encode("ascii") + frame)
+            await writer.drain()
+            response = await asyncio.wait_for(reader.readuntil(b"\r\n\r\n"), 5)
+            self.assertTrue(response.startswith(b"HTTP/1.1 101 "), response)
+            self.assertEqual(await asyncio.wait_for(self.vnc_received, 5), payload)
+        finally:
+            writer.close()
+            await writer.wait_closed()
+
     async def test_redirect_does_not_log_access_key(self):
         status, _, _ = await self.get("/browser?key=" + self.token)
         self.assertEqual(status, 302)

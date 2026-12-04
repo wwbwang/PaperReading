@@ -62,13 +62,14 @@ async function loadStatistics() {
       const label = document.createElement("strong");
       label.textContent = `${conference} ${year}`;
       note.append(label, ` · ${statistics.scope.replace(/。$/, "")}。核实日期 ${statistics.verified_at}。`);
-      statistics.sources.forEach(({ label, url }, index) => {
+      statistics.sources.forEach(({ label, url }) => {
+        if (typeof url !== "string" || !/^https?:\/\//i.test(url)) return;
         const link = document.createElement("a");
         link.href = url;
         link.target = "_blank";
         link.rel = "noopener noreferrer";
         link.textContent = `${label} ↗`;
-        note.append(index ? " · " : " ", link);
+        note.append(" · ", link);
       });
       return note;
     });

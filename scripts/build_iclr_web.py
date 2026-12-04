@@ -18,6 +18,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
+from scripts.storage import file_lock
 from scripts.paper_keywords import keyword_search_text, public_author_names
 from scripts.paper_links import matched_related_source, verified_links
 from scripts.sync_library import apply_program_titles
@@ -259,7 +260,11 @@ def main():
         parser.error("Node.js is required to build the dashboard")
     if not WEB.exists():
         parser.error("The existing Data app workspace is required")
-    (ROOT / ".runtime").mkdir(exist_ok=True)
+    with file_lock(ROOT / ".runtime/catalog.lock"):
+        build(args)
+
+
+def build(args):
     from scripts.build_library import build_one
     for year in [args.year] if args.year else [2026, 2027]:
         if args.prepare_only:

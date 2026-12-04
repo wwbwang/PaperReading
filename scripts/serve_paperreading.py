@@ -32,6 +32,7 @@ from scripts.snapshot_indexes import index_available, open_search_index
 from scripts.search_index import exclude_rows, search_paper_ids, search_rows
 from scripts.search_subtopics import expand_parent, expansion_candidates, matched_direction, matches_parent
 from scripts.browser_viewer import proxy_browser
+from scripts.storage import file_lock
 from scripts.paper_venues import VENUES, valid_dataset
 
 DETAIL_PATH = re.compile(r"data/[a-z0-9-]+/20\d{2}/[a-f0-9]{64}/[0-9a-f]{1,2}\.json")
@@ -49,6 +50,7 @@ def dashboard_snapshot_name(path, file_version):
 
 
 class DashboardHandler(SimpleHTTPRequestHandler):
+    timeout = 30
     protocol_version = "HTTP/1.1"
 
     def log_request(self, code="-", size="-"):
@@ -204,7 +206,8 @@ class DashboardHandler(SimpleHTTPRequestHandler):
             return
         path = Path(self.directory) / venue / year / "_reader.sqlite3"
         try:
-            with closing(sqlite3.connect(path.as_uri() + "?mode=ro", uri=True)) as database:
+            with file_lock(Path(self.directory) / "_edition-swap.lock", shared=True), \
+                    closing(sqlite3.connect(path.as_uri() + "?mode=ro", uri=True)) as database:
                 row = database.execute("""
                     SELECT json_extract(edition.metadata, '$.revision'), papers.payload
                     FROM edition LEFT JOIN papers ON papers.id = ?
@@ -241,7 +244,8 @@ class DashboardHandler(SimpleHTTPRequestHandler):
             if exists and venue in REVIEW_VENUES:
                 # A retained search revision can include papers removed from the current edition.
                 index = Path(self.directory) / venue / year / "_reader.sqlite3"
-                with closing(sqlite3.connect(index.as_uri() + "?mode=ro", uri=True)) as database:
+                with file_lock(Path(self.directory) / "_edition-swap.lock", shared=True), \
+                        closing(sqlite3.connect(index.as_uri() + "?mode=ro", uri=True)) as database:
                     current_paper = database.execute("""
                         SELECT json_extract(payload, '$.paper.program_type'), json_extract(payload, '$.paper.status'),
                                json_extract(payload, '$.detail.review_forum_id'), json_extract(payload, '$.detail.paper_url')
@@ -409,6 +413,10 @@ class DashboardHandler(SimpleHTTPRequestHandler):
         self.json_response(response)
 
     def send_head(self):
+        with file_lock(Path(self.directory) / "_edition-swap.lock", shared=True):
+            return self._send_head()
+
+    def _send_head(self):
         parts = urlsplit(self.path)
         edition = re.fullmatch(r"/([a-z0-9-]+)/(\d{4})/?", parts.path)
         query = parse_qs(parts.query, keep_blank_values=True)
@@ -428,7 +436,12 @@ class DashboardHandler(SimpleHTTPRequestHandler):
             parts = urlsplit(self.path)
             if not parts.path.endswith("/"):
                 self.send_response(301)
-                self.send_header("Location", parts._replace(path=parts.path + "/").geturl())
+                redirect = "/" + parts.path.lstrip("/\\")
+                if not redirect.endswith("/"):
+                    redirect += "/"
+                if parts.query:
+                    redirect += "?" + parts.query
+                self.send_header("Location", redirect)
                 self.send_header("Content-Length", "0")
                 self.end_headers()
                 return None

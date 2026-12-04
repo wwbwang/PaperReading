@@ -3,7 +3,6 @@
 
 import argparse
 import concurrent.futures
-import fcntl
 import hashlib
 import html
 import json
@@ -36,6 +35,7 @@ from scripts.paper_keywords import apply_manuscript_keywords, keyword_search_tex
 from scripts.raw_sources import crossref_deposits, preserve_previous_source, source_bytes
 from scripts.review_coverage import build_report
 from scripts.sync_iclr import numeric
+from scripts.storage import atomic_text, file_lock
 
 DATA = ROOT / "library"
 CVF_MIRROR_EDITIONS = {("cvpr", 2025), ("iccv", 2025), ("wacv", 2025)}
@@ -54,14 +54,8 @@ def now():
 
 def write_json(path, data):
     path.parent.mkdir(parents=True, exist_ok=True)
-    with tempfile.NamedTemporaryFile(mode="w", dir=path.parent, prefix=path.name + ".", suffix=".tmp", delete=False) as stream:
-        temporary = Path(stream.name)
-        try:
-            stream.write(json.dumps(data, ensure_ascii=False, indent=2) + "\n")
-            stream.close()
-            temporary.replace(path)
-        finally:
-            temporary.unlink(missing_ok=True)
+    with atomic_text(path) as stream:
+        stream.write(json.dumps(data, ensure_ascii=False, indent=2) + "\n")
 
 
 def clean(text):
@@ -134,12 +128,16 @@ class Cache:
         key = hashlib.sha256(url.encode()).hexdigest()
         path = self.directory / key
         meta = path.with_suffix(".json")
-        if not self.refresh and path.exists() and meta.exists():
-            content = path.read_bytes()
-            record = json.loads(meta.read_text())
-            if hashlib.sha256(content).hexdigest() != record["sha256"]:
-                raise ValueError("Raw cache checksum mismatch")
-        else:
+        record = None
+        lock_path = path.parent / ".cache-write.lock"
+        if not self.refresh:
+            with file_lock(lock_path, shared=True):
+                if path.exists() and meta.exists():
+                    content = path.read_bytes()
+                    record = json.loads(meta.read_text())
+                    if hashlib.sha256(content).hexdigest() != record["sha256"]:
+                        raise ValueError("Raw cache checksum mismatch")
+        if record is None:
             opener = self.opener or build_opener(ProxyHandler({}))
             using_proxy = self.opener is not None
             for attempt in range(3):
@@ -164,8 +162,7 @@ class Cache:
                     delay = error.headers.get("Retry-After", "") if isinstance(error, HTTPError) else ""
                     time.sleep(min(45, int(delay) if delay.isdigit() else 10 * (attempt + 1) if isinstance(error, HTTPError) and error.code == 429 else 2 ** attempt))
             record = {"url": url, "retrieved_at": now(), "sha256": hashlib.sha256(content).hexdigest(), "bytes": len(content)}
-            with (path.parent / ".cache-write.lock").open("ab") as lock:
-                fcntl.flock(lock, fcntl.LOCK_EX)
+            with file_lock(lock_path):
                 if self.keep_versions or url.startswith("https://api.crossref.org/"):
                     preserve_previous_source(path, record["sha256"])
                 with tempfile.NamedTemporaryFile(dir=path.parent, prefix=path.name + ".", suffix=".tmp", delete=False) as stream:
@@ -898,12 +895,13 @@ def journal(cache, venue, year):
 
 
 def write_papers(path, papers):
-    temporary = path.with_suffix(".jsonl.tmp")
-    with temporary.open("w") as out:
+    digest = hashlib.sha256()
+    with atomic_text(path) as out:
         for paper in sorted(papers, key=lambda p: p["id"]):
-            out.write(json.dumps(paper, ensure_ascii=False) + "\n")
-    temporary.replace(path)
-    return hashlib.sha256(path.read_bytes()).hexdigest()
+            line = json.dumps(paper, ensure_ascii=False) + "\n"
+            out.write(line)
+            digest.update(line.encode())
+    return digest.hexdigest()
 
 
 def retain_journal_records(path, checksum, papers, *, keep_missing):
@@ -1807,6 +1805,11 @@ def main():
     parser.add_argument("--refresh", action="store_true", help="Rebuild normalized records from cached and newly available public responses")
     parser.add_argument("--refresh-sources", action="store_true", help="Request fresh public source responses, including the mirror index")
     args = parser.parse_args()
+    with file_lock(ROOT / ".runtime/catalog.lock"):
+        sync(args, parser)
+
+
+def sync(args, parser):
     if args.catalog_only:
         publish_catalog()
         return

@@ -34,6 +34,7 @@ from scripts.paper_topics import prepare_snapshot_ranking
 from scripts.search_index import MIN_INDEXED_PAPERS, prepare_search_index
 from scripts.snapshot_chunks import reuse_latest_chunks
 from scripts.snapshot_indexes import compact_edition, edition_publication
+from scripts.storage import atomic_text, file_lock
 from scripts.build_iclr_web import compress, installed_builder, snapshot as iclr_snapshot, ARTIFACT_IDS, LARGE_SNAPSHOT_BYTES
 from scripts.author_tracking import build_tracking
 from scripts.review_coverage import review_policy
@@ -147,9 +148,8 @@ def conference_count_display(entry, source, *, public_submissions=None):
 def write_json(path, value):
     # Staging files may share an inode with the editable project. Replace the
     # staging directory entry rather than overwriting a hard-linked source.
-    temporary = path.with_suffix(path.suffix + ".tmp")
-    temporary.write_text(json.dumps(value, ensure_ascii=False, separators=(",", ":")) + "\n")
-    temporary.replace(path)
+    with atomic_text(path) as stream:
+        stream.write(json.dumps(value, ensure_ascii=False, separators=(",", ":")) + "\n")
 
 
 @contextmanager
@@ -766,16 +766,15 @@ def publish_edition(venue, year, project, builder):
         old = temporary / "old"
         retired = temporary.parent / "retired-editions"
         retired.mkdir(exist_ok=True)
-        try:
-            if target.exists():
-                target.rename(old)
-            ready.rename(target)
-        except BaseException:
-            if old.exists():
+        with file_lock(dist / "_edition-swap.lock"):
+            try:
                 if target.exists():
-                    shutil.rmtree(target)
-                old.rename(target)
-            raise
+                    target.rename(old)
+                ready.rename(target)
+            except BaseException:
+                if not target.exists() and old.exists():
+                    old.rename(target)
+                raise
         if old.exists():
             # Keep deferred cleanup outside the compiler's temporary-directory teardown.
             retired_edition = old.rename(retired / temporary.name)
@@ -887,7 +886,8 @@ def portal():
     for asset in ["katex.mjs", "LICENSE"]:
         publish_asset(katex_source / asset, author_assets / asset)
     publish_katex_styles(katex_source / "katex.css", author_assets)
-    publish_asset(WEB / "portal/katex-loader.mjs", author_assets / "katex-loader.mjs")
+    for name in ("katex-loader.mjs", "katex-runtime.js"):
+        publish_asset(WEB / "portal" / name, author_assets / name)
     publish_asset(WEB / "src/content/dashboard/abstract-math.mjs", author_assets / "abstract-math.mjs")
     publish_asset(WEB / "src/content/shared/copy-text.mjs", author_assets / "copy-text.mjs")
     publish_asset(WEB / "src/content/shared/paper-reading-state.mjs", author_assets / "paper-reading-state.mjs")
@@ -907,7 +907,11 @@ def main():
     parser.add_argument("--years", nargs="+", type=int, choices=YEARS, default=YEARS)
     parser.add_argument("--portal-only", action="store_true")
     args = parser.parse_args()
-    (ROOT / ".runtime").mkdir(exist_ok=True)
+    with file_lock(ROOT / ".runtime/catalog.lock"):
+        build(args)
+
+
+def build(args):
     for edition in (ROOT / ".runtime/retired-editions").glob("library-build-*"):
         clear_retired_edition(edition)
     if not args.portal_only:

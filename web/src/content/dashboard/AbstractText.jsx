@@ -1,10 +1,11 @@
 import React, { useEffect, useMemo, useState } from "react";
 import { abstractParts, reflowAbstractText, renderTex, unwrapLatexAbstract } from "./abstract-math.mjs";
 
-const katexModule = "/author-assets/katex-loader.mjs";
+const katexRuntime = "/author-assets/katex-runtime.js";
 const katexStyles = "/author-assets/katex.css";
 let enginePromise;
 let katexPromise;
+let engineAttempt = 0;
 
 function loadKatex() {
   if (katexPromise) return katexPromise;
@@ -16,16 +17,23 @@ function loadKatex() {
   });
   if (!css.isConnected) document.head.append(css);
   enginePromise ??= new Promise((resolve, reject) => {
-    const script = Object.assign(document.createElement("script"), { type: "module", src: katexModule });
-    const onReady = event => resolve(event.detail);
-    document.addEventListener("paperreading:katex-ready", onReady, { once: true });
-    script.addEventListener("error", () => {
-      document.removeEventListener("paperreading:katex-ready", onReady);
+    const src = engineAttempt ? `${katexRuntime}?retry=${engineAttempt}` : katexRuntime;
+    const script = Object.assign(document.createElement("script"), { src });
+    script.addEventListener("load", () => {
       script.remove();
-      reject(new Error("KaTeX module unavailable"));
+      if (script.katex) resolve(script.katex);
+      else reject(new Error("KaTeX runtime did not initialize"));
+    }, { once: true });
+    script.addEventListener("error", () => {
+      script.remove();
+      reject(new Error("KaTeX runtime unavailable"));
     }, { once: true });
     document.head.append(script);
-  }).catch(error => { enginePromise = undefined; throw error; });
+  }).catch(error => {
+    enginePromise = undefined;
+    engineAttempt += 1;
+    throw error;
+  });
   katexPromise = Promise.all([enginePromise, stylesReady])
     .then(([katex]) => katex)
     .catch(error => { katexPromise = undefined; throw error; });

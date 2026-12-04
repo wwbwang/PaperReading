@@ -4,16 +4,18 @@ import asyncio
 import hmac
 import json
 import mimetypes
-import select
 import socket
+from contextlib import suppress
 from http import HTTPStatus
 from http.cookies import CookieError, SimpleCookie
 from pathlib import Path
+from threading import Thread
 from urllib.parse import parse_qs, unquote, urlsplit
 
 ROOT = Path(__file__).resolve().parents[1]
 STATE = ROOT / ".runtime/browser-session/state.json"
 COOKIE = "paperreading_browser"
+VIEWER_IDLE_TIMEOUT = 120
 
 
 def authorized(headers, token):
@@ -126,26 +128,43 @@ def proxy_browser(handler):
         handler.send_error(503, "Start the browser with python scripts/browser_session.py start")
         return
     handler.close_connection = True
-    target = handler.path[len("/browser"):] or "/"
-    if target.startswith("?"):
-        target = "/" + target
-    headers = dict(handler.headers.items())
-    if headers.get("Upgrade", "").lower() != "websocket":
-        headers["Connection"] = "close"
-    request = f"GET {target} HTTP/1.1\r\n" + "".join(f"{k}: {v}\r\n" for k, v in headers.items()) + "\r\n"
+    parts = urlsplit(handler.path)
+    target = parts.path[len("/browser"):] or "/"
+    if parts.query:
+        target += "?" + parts.query
+    websocket = handler.headers.get("Upgrade", "").casefold() == "websocket"
+    headers = [(name, value) for name, value in handler.headers.items() if name.casefold() != "connection"]
+    headers.append(("Connection", "Upgrade" if websocket else "close"))
+    request = f"GET {target} HTTP/1.1\r\n" + "".join(f"{k}: {v}\r\n" for k, v in headers) + "\r\n"
+
+    def forward_to_viewer():
+        try:
+            # The HTTP parser may have buffered bytes beyond the upgrade headers.
+            while data := handler.rfile.read1(65536):
+                upstream.sendall(data)
+        except OSError:
+            pass
+        finally:
+            with suppress(OSError):
+                upstream.shutdown(socket.SHUT_WR)
+
+    client_reader = None
     try:
         upstream.sendall(request.encode("latin-1"))
-        upstream.settimeout(None)
-        # Copy raw bytes so HTTP buffering cannot consume the first RFB frame.
-        while True:
-            readable, _, _ = select.select([handler.connection, upstream], [], [], 60)
-            for source in readable:
-                data = source.recv(65536)
-                if not data:
-                    return
-                destination = upstream if source is handler.connection else handler.connection
-                destination.sendall(data)
-    except (ConnectionError, OSError):
+        upstream.settimeout(VIEWER_IDLE_TIMEOUT if websocket else 15)
+        if websocket:
+            handler.connection.settimeout(VIEWER_IDLE_TIMEOUT)
+            client_reader = Thread(target=forward_to_viewer, daemon=True)
+            client_reader.start()
+        while data := upstream.recv(65536):
+            handler.connection.sendall(data)
+    except OSError:
         pass
     finally:
+        with suppress(OSError):
+            upstream.shutdown(socket.SHUT_RDWR)
         upstream.close()
+        if client_reader is not None:
+            with suppress(OSError):
+                handler.connection.shutdown(socket.SHUT_RD)
+            client_reader.join()

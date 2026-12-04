@@ -5,6 +5,15 @@ import { STATUS_LABELS } from "./paper-data.mjs";
 import { reviewForumUrl } from "./paper-loader.mjs";
 import { ReviewTable } from "./ReviewPreview.jsx";
 
+function readList(json) {
+  try {
+    const values = JSON.parse(json);
+    return Array.isArray(values) ? values : [];
+  } catch {
+    return [];
+  }
+}
+
 function isICIPAcceptanceRecord(metadata, paper) {
   return metadata.venue === "icip" && metadata.year === 2026
     && (paper.id.startsWith("icip-2026-accept-")
@@ -17,7 +26,7 @@ export function missingAbstractNotice(metadata, paper) {
   if (paper.status === "Retracted") return "出版方已撤回此文。";
   if (paper.status === "Correction Notice" || paper.status === "Removal Notice") return "通知内容见出版方原始页面。";
   if (isICIPAcceptanceRecord(metadata, paper)) return "官方录取名单提供题名和作者，尚未取得公开摘要。";
-  if (paper.status.endsWith(" (program only)")) {
+  if (paper.status?.endsWith(" (program only)")) {
     return "这项工作收录自官方日程，尚未取得公开摘要。";
   }
 }
@@ -27,6 +36,7 @@ export function ExternalAbstractLink({ link }) {
 }
 
 export function PaperStatus({ status, href }) {
+  if (!status) return null;
   const label = STATUS_LABELS[status] || status;
   return href
     ? <a className="iclr-status" data-status={status} data-presentation href={href} target="_blank" rel="noopener noreferrer">{label} ↗</a>
@@ -40,7 +50,7 @@ export function CopyTitle({ title }) {
 }
 
 export function Keywords({ text = "", onSelect }) {
-  const values = text.split(";").map(value => value.trim()).filter(Boolean);
+  const values = (typeof text === "string" ? text : "").split(";").map(value => value.trim()).filter(Boolean);
   if (!values.length) return null;
   return <div className="iclr-keywords" aria-label="论文关键词">{values.map((value, index) => onSelect
     ? <button key={index} type="button" className="iclr-keyword" onClick={() => onSelect(value)} title={`按关键词筛选：${value}`}>{value}</button>
@@ -48,7 +58,7 @@ export function Keywords({ text = "", onSelect }) {
 }
 
 export function Scores({ paper, positiveThreshold }) {
-  const values = JSON.parse(paper.ratings_json);
+  const values = readList(paper.ratings_json).map(value => Number.isFinite(value) ? value : null);
   return <div className="iclr-scores" aria-label={`审稿人评分：${values.map(v => v ?? "缺失").join("、") || "未收录"}`}>
     {values.map((value, index) => <span key={index}
       className={`iclr-score-chip ${value === null ? "is-missing" : positiveThreshold != null && value >= positiveThreshold ? "is-positive" : ""}`}>{value ?? "—"}</span>)}
@@ -56,7 +66,7 @@ export function Scores({ paper, positiveThreshold }) {
 }
 
 export function DetailBody({ paper, metadata, detail }) {
-  const reviews = JSON.parse(detail.reviews_json);
+  const reviews = readList(detail.reviews_json).filter(value => value && typeof value === "object" && !Array.isArray(value));
   const { reviewFields, reviewPolicy: editionPolicy } = metadata;
   const reviewPolicy = editionPolicy?.tracks?.[detail.program_type] ?? editionPolicy;
   const abstractNoticeUrl = !detail.abstract && !detail.preprint_abstract && !detail.external_abstract
@@ -65,9 +75,9 @@ export function DetailBody({ paper, metadata, detail }) {
   const journalPresentation = paper.status === "Journal Presentation";
   const forumUrl = journalPresentation ? "" : reviewForumUrl(metadata, detail, paper.id);
   const canShowReviews = reviews.length > 0 || (reviewPolicy?.code !== "not_released" && forumUrl);
-  const sourceLabel = detail.paper_url.includes("openreview.net") ? "OpenReview" : paper.status === "Mirror only" ? "镜像记录"
+  const sourceLabel = detail.paper_url?.includes("openreview.net") ? "OpenReview" : paper.status === "Mirror only" ? "镜像记录"
     : isICIPAcceptanceRecord(metadata, paper) ? "官方录取名单"
-    : paper.status.endsWith(" (program only)") ? "官方日程" : "论文原始页面";
+    : paper.status?.endsWith(" (program only)") ? "官方日程" : "论文原始页面";
   return <div className="iclr-details" data-reviewed-rows="papers">
     <div className="iclr-detail-links">
       {detail.paper_url && <a href={detail.paper_url} target="_blank" rel="noopener noreferrer">{sourceLabel} ↗</a>}
