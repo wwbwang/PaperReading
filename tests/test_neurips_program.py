@@ -268,6 +268,11 @@ class NeurIPSProgramTests(unittest.TestCase):
             reconcile_titles(directory, [paper], [dict(event, name="Camera-ready title")], {track})
             apply_program_titles(directory, [paper])
             self.assertEqual(paper["title_aliases"], ["Submission title", "Official title"])
+            raw_title = r"Final title:\\ Attention with $k$ heads"
+            reconcile_titles(directory, [paper], [dict(event, name=raw_title)], {track})
+            apply_program_titles(directory, [paper])
+            self.assertEqual(paper["title"], "Final title: Attention with $k$ heads")
+            self.assertIn(raw_title, paper["title_aliases"])
 
     def test_schedule_only_paper_pdf_requires_matching_public_forum_title_and_event(self):
         forum = "abcDef1234"

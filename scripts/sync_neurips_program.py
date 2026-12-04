@@ -85,11 +85,14 @@ def reconcile_titles(directory, papers, events, tracks):
         program_url = "https://neurips.cc" + event["virtualsite_url"]
         if program_url not in (paper.get("paper_url"), paper.get("program_url")):
             continue
-        title = event["name"].strip()
-        if not title or seen.setdefault(forum[1], title) != title:
+        raw_title = event["name"].strip()
+        if not raw_title or seen.setdefault(forum[1], raw_title) != raw_title:
             raise ValueError(f"Missing or conflicting official title for {forum[1]}")
+        # The program can expose an escaped LaTeX title break after a colon.
+        title = re.sub(r"(?<=:)\\{2}[ \t]+", " ", raw_title)
         prior = corrections.get(forum[1], {})
-        aliases = list(dict.fromkeys(t for t in [*prior.get("aliases", ()), prior.get("title"), paper["title"]] if t and t != title))
+        aliases = list(dict.fromkeys(t for t in [*prior.get("aliases", ()), prior.get("title"), paper["title"], raw_title]
+                                     if t and t != title))
         if aliases:
             entry = {"id": forum[1], "title": title, "aliases": aliases, "program_url": program_url}
             if entry != prior:
