@@ -125,6 +125,8 @@ test("recovery leaves ambiguous macros and valid row breaks alone", () => {
 
 test("literal percent signs, colors and published character escapes render correctly", () => {
   for (const [source, expected] of [
+    ["99.7%", String.raw`99.7\%`],
+    [String.raw`\mathbf{45.8%}`, String.raw`\mathbf{45.8\%}`],
     [String.raw`12\\%+5`, String.raw`12\%+5`],
     [String.raw`\mathbf{7.27\\%}`, String.raw`\mathbf{7.27\%}`],
     [String.raw`\textbf{80\\% less}`, String.raw`\textbf{80\% less}`],
@@ -139,7 +141,16 @@ test("literal percent signs, colors and published character escapes render corre
   const rows = String.raw`\begin{gather}a\\% explain the first row
   b\end{gather}`;
   assert.equal(renderTex(katex, { tex: rows, display: true }), katex.renderToString(rows, mathOptions(true)));
+  assert.equal(normalizeTex("x=2% explanatory comment"), "x=2% explanatory comment");
   assert.throws(() => renderTex(katex, { tex: String.raw`\unicode{x0041}` }), /Undefined control sequence/);
+});
+
+test("Springer vector formatting renders inside existing mathematical markup", () => {
+  const [part] = abstractParts(String.raw`\({{{\underline{\varvec{I}}}}}\)`);
+  const expected = katex.renderToString(String.raw`{{{\underline{\boldsymbol{I}}}}}`, mathOptions(false));
+  assert.equal(renderTex(katex, part), expected);
+  const ownDefinition = String.raw`\newcommand{\varvec}[1]{\mathrm{#1}}\varvec{I}`;
+  assert.equal(renderTex(katex, { tex: ownDefinition, display: false }), katex.renderToString(ownDefinition, mathOptions(false)));
 });
 
 test("inline and display math, escaped delimiters, braces, and paragraphs", () => {

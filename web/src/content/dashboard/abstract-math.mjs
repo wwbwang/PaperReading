@@ -54,7 +54,11 @@ export function normalizeTex(tex) {
     tex = tex.replace(/(?<!\\)\\\\(?=(?:textbf|textit|textnormal|textrm|textsf|texttt|mathbf|mathrm|mathit|mathcal|mathbb|boldsymbol|operatorname|frac|dfrac|tfrac|sqrt)\b)/g, "\\");
     // On a single line KaTeX can accept this as a row break followed by a
     // comment. Preserve the numeric percentage before the first parse.
-    if (!/[\r\n]/.test(tex)) tex = tex.replace(/(?<=\d)\\\\%/g, "\\%");
+    if (!/[\r\n]/.test(tex)) {
+      tex = tex.replace(/(?<=\d)\\\\%/g, "\\%");
+      // Published formulas also spell trailing percentages without an escape.
+      tex = tex.replace(/(?<=\d)%(?=[ \t}\])]*$)/g, "\\%");
+    }
   }
   return tex.replace(/(?<!\\)\\(textemdash|textendash)\b(?:\{\})?/g, (_, name) => `\\text{${dashes[name]}}`);
 }
@@ -81,6 +85,7 @@ function repairTex(tex) {
     .replace(/(?<!\\)(\\(?:left|middle|right))\\{2,3}(?=[{}|])/g, "$1\\")
     .replace(/(?<!\\)\\textdegree\b(?:\{\})?/g, "\\text{°}")
     .replace(/(?<!\\)\\unicode\{x(201[34])\}/g, (_, code) => `\\text{${unicodeDashes[code]}}`)
+    .replace(/(?<!\\)\\varvec(?=[ \t]*\{)/g, "\\boldsymbol")
     .replace(/&(gt|lt|sim);/g, (_, name) => mathEntities[name]);
 
   // A double backslash can be a deliberate row break inside an environment.
