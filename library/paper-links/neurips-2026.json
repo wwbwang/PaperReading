@@ -87375,5 +87375,20 @@
       "evidence_url": "https://arxiv.org/abs/2612.00917v1",
       "verified_at": "2026-12-04"
     }
+  },
+  "neurips-2026-creative-ai-silent-omissions": {
+    "verification_urls": [
+      "https://prtimes.jp/main/html/rd/p/000000098.000038825.html",
+      "https://neurips.cc/virtual/2026/loc/sydney/session/160454",
+      "https://ars.electronica.art/negotiatinghumanity/en/view/ais-silent-omissions-39938ddb450c805fa16bc26f87c6891d/"
+    ],
+    "related_source": {
+      "title": "AI's Silent Omissions: Redistributing Bodily Agency",
+      "original_url": "https://prtimes.jp/main/html/rd/p/000000098.000038825.html",
+      "url": "https://ars.electronica.art/negotiatinghumanity/en/view/ais-silent-omissions-39938ddb450c805fa16bc26f87c6891d/",
+      "label": "影像作品与电子艺术节资料",
+      "evidence_url": "https://prtimes.jp/main/html/rd/p/000000098.000038825.html",
+      "verified_at": "2026-12-04"
+    }
   }
 }

@@ -80496,7 +80496,7 @@
       "5xaZwIPnK0": "https://neurips.cc/virtual/2026/poster/155397",
       "BuafzhL3jU": "https://neurips.cc/virtual/2026/poster/154668"
     },
-    "note": "Journal Presentation 筛选覆盖官方邀请名单的 88 篇论文，含 1 篇场次待核实，MLRC 复现赛道单列。邀请公告将 DINOv3 列在 JMLR 分组，详情的发表期刊按论文出版版本标为 TMLR。Creative AI 的 25 条记录提供逐篇来源，其中 2 条来自官方海报日程，21 条来自 Lacuna 公开索引，1 条来自作者项目，1 条来自 Google Research 参会目录。",
+    "note": "Journal Presentation 筛选覆盖官方邀请名单的 88 篇论文，含 1 篇场次待核实，MLRC 复现赛道单列。邀请公告将 DINOv3 列在 JMLR 分组，详情的发表期刊按论文出版版本标为 TMLR。Creative AI 的 26 条论文或影像作品记录提供逐篇来源，其中 2 条来自官方海报日程，21 条来自 Lacuna 公开索引，1 条来自作者项目，2 条来自参会方公告。",
     "groupSources": {
       "Creative AI Track": "https://lacuna.tiptreesystems.com/venue/neurips-creative-ai-track-2026/2026",
       "Journal Presentation": "https://blog.neurips.cc/2026/10/15/announcing-the-neurips-2026-journal-track/",
@@ -80946,6 +80946,7 @@
         "iAb96aSsAn",
         "jbSGA8gYAf",
         "muNXLfniih",
+        "neurips-2026-creative-ai-silent-omissions",
         "ntBpndB87X",
         "rQ2KZrjFXs",
         "ry7zWPXlGB",
@@ -100112,7 +100113,8 @@
         "ry7zWPXlGB": "https://lacuna.tiptreesystems.com/work/rope-flow-music-an-embodied-instrument-that-sonifies",
         "tiRemj4H0R": "https://lacuna.tiptreesystems.com/work/in-the-mix-ai-support-for-live-dj",
         "xYIJySuMt6": "https://lacuna.tiptreesystems.com/work/activation-steering-the-nan-shan-in-typhoon",
-        "G233buHtFF": "https://research.google/conferences-and-events/google-at-neurips-2026-sydney/#:~:text=nom%20nom%3A%20Metabolic%20Worldbuilding"
+        "G233buHtFF": "https://research.google/conferences-and-events/google-at-neurips-2026-sydney/#:~:text=nom%20nom%3A%20Metabolic%20Worldbuilding",
+        "neurips-2026-creative-ai-silent-omissions": "https://prtimes.jp/main/html/rd/p/000000098.000038825.html"
       }
     },
     "datasetPosterPages": {

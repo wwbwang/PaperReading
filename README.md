@@ -104,7 +104,7 @@ NeurIPS 2026 官方日程使用个人资料中的姓名。94 篇论文的姓名�
 | ICML 2025 | 3,526 | 3,518 | 3,518 | 13,471 |
 | ICML 2026 | 6,870 | 6,796 | 6,796 | 26,125 |
 | NeurIPS 2025 | 6,326 | 6,228 | 6,228 | 24,992 |
-| NeurIPS 2026 | 9,135 | 7,896 | 7,896 | 24,706 |
+| NeurIPS 2026 | 9,136 | 7,896 | 7,896 | 24,706 |
 
 ICLR 2026 的 340 条无正文记录为 223 篇初筛拒稿、117 篇撤稿。ICLR 2027 的 1,985 条无正文记录为 1,678 篇初筛拒稿、307 篇撤稿。这些记录在本地快照也无公开评分。
 
@@ -138,7 +138,7 @@ NeurIPS 2025 新核实了 Datasets and Benchmarks 的 2,328 条审稿、Position
 
 2026-11-28 在 ResearchArcade 公开归档找到了主赛道剩余的 9 条正式审稿。海报 `uih8cWS3JF` 有 4 条，公开拒稿 `FSf9h6t152` 有 5 条。逐条核对会议组、论坛 ID、审稿 note ID、匿名别名、推荐分和置信度。归档中的决定记录不计入审稿。Twice-Told Critiques 的 NeurIPS 文件也命中相同的 9 个审稿 ID，另外抽查了当时已知论坛编号的 19 篇 Creative AI 论文，均未命中。海报论文的同题 workshop 记录仍以独立论坛收录。[ResearchArcade 固定版本](https://huggingface.co/datasets/ulab-ai/ResearchArcade-openreview-reviews/tree/179a53618432789fc26d235fa85cd69a889f5934) · [导入来源和校验值](library/review-coverage/neurips-2025-researcharcade.json) · [Twice-Told 固定版本](https://huggingface.co/datasets/IlyaGusev/twicetold/blob/ea182f9e6518266b665ee16f9a9da2ba1d8ab41d/final/reviews/NeurIPS.parquet)
 
-NeurIPS 2026 本地共收录 9,135 条，其中 25 条属于 Creative AI 独立赛道，另有 2 条评估与数据集赛道的历史记录。12 月 2 日 08:15 UTC 版结构化日程按 OpenReview 论坛编号去重后，主赛道有 7,893 篇、Evaluations and Datasets 有 970 篇、Position 有 137 篇。曾列入官方日程或单篇页、现未出现在结构化日程中的 3 篇主赛道论文仍保留在库中，并另保留 1 条仅见于镜像的主赛道记录。受邀期刊展示 88 篇和 MLRC 复现展示 16 篇分别统计。其中 1 条期刊邀请的场次待核实。[官方结构化日程](https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json)
+NeurIPS 2026 本地共收录 9,136 条，其中 26 条属于 Creative AI 独立赛道，另有 2 条评估与数据集赛道的历史记录。12 月 2 日 08:15 UTC 版结构化日程按 OpenReview 论坛编号去重后，主赛道有 7,893 篇、Evaluations and Datasets 有 970 篇、Position 有 137 篇。曾列入官方日程或单篇页、现未出现在结构化日程中的 3 篇主赛道论文仍保留在库中，并另保留 1 条仅见于镜像的主赛道记录。受邀期刊展示 88 篇和 MLRC 复现展示 16 篇分别统计。其中 1 条期刊邀请的场次待核实。[官方结构化日程](https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json)
 
 评估与数据集赛道在 11 月 27 日的官方日程中有 970 篇。另保留两条历史记录：OTel 的 arXiv v2 由作者标注获 Spotlight，曾见于早期日程镜像，新版预印本删去了录取说明且署名有变化；*When the Most Disruptive Messages Are Safe to Prune in Aggregate* 见于 11 月 16 日的 Paper Copilot 镜像，标注为 Poster。两条均未出现在 11 月 27 日的日程，当前录取状态与展示场次待核实。参会机构报告的 971 篇录取与日程快照的差异原因也仍待核实。[OTel 作者版本](https://arxiv.org/abs/2610.07766v2) · [早期日程索引](https://github.com/mohammadi-hadi/neurips/blob/main/data/labels/gone_from_program.json) · [Paper Copilot 固定版本](https://raw.githubusercontent.com/papercopilot/paperlists/54e24b262a44214af4698e569eccab99f4f7ec87/nips/nips2026.json)
 
@@ -229,6 +229,8 @@ NeurIPS 2026 的 2,044 篇论文现在可以同时打开原有关联资源和大
 12 月 4 日 03:12 UTC 版结构化日程列出主赛道 7,894 篇、评估与数据集赛道 970 篇、立场论文赛道 137 篇。GAMMA 与 A Graph Foundation Model for Unified Clustering 的海报时段和展位仍可从大会单篇页面核对，Poster 筛选维持 9,001 篇。SkillGen 改至悉尼第 6 场 S2404。另为四篇论文同步两张官方海报、一份官方幻灯片及三个日程列出的外部资源。[官方结构化日程](https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json) · [GAMMA 官方展位](https://neurips.cc/virtual/2026/poster/155397) · [图聚类论文官方展位](https://neurips.cc/virtual/2026/poster/154668) · [SkillGen 官方场次](https://neurips.cc/virtual/2026/poster/148850)
 
 12 月 4 日根据 Google Research 的悉尼参会目录及其链接的 OpenReview 编号补入 *nom nom: Metabolic Worldbuilding through Neural Cellular Automata*。参会目录列在 Creative AI 第 4 场。详情附互动作品，会议公开署名、论文摘要及审稿正文仍待核验。 [Google Research 参会目录](https://research.google/conferences-and-events/google-at-neurips-2026-sydney/#:~:text=nom%20nom%3A%20Metabolic%20Worldbuilding) · [互动作品](https://artsandculture.google.com/experiment/xin-liu-nom-nom/-wGAP_EYEvH37w)
+
+按制作方公告补入影像作品 *AI's Silent Omissions: Redistributing Bodily Agency*，并链接 NeurIPS 悉尼 Creative AI Session 3A 及电子艺术节作品介绍。公告明确该作品的参会题名及场次，会议署名、逐篇论坛和稿件摘要仍待核实。电子艺术节的荣誉见作品介绍，单篇不标为 NeurIPS 奖项。 [制作方参会公告](https://prtimes.jp/main/html/rd/p/000000098.000038825.html) · [官方场次](https://neurips.cc/virtual/2026/loc/sydney/session/160454) · [电子艺术节作品介绍](https://ars.electronica.art/negotiatinghumanity/en/view/ais-silent-omissions-39938ddb450c805fa16bc26f87c6891d/)
 
 NeurIPS 与 ICML 的 2025／2026 届共 **26,376 个 Oral、Spotlight 或 Poster 标签**可打开对应官方记录。同篇有口头和海报时，两个标签分别链接各自场次。NeurIPS 2025 在圣迭戈和墨西哥城均有口头场次的论文，标签优先打开主会场。6 篇立场论文的 Oral 标签连接大会列明其论文的两场专题讨论。ICML 的 Spotlight 指向官网标注该级别的海报页。可运行 `python scripts/sync_ml_presentation_links.py` 复核本地日程。 [NeurIPS 2025 日程](https://neurips.cc/virtual/2025/calendar) · [立场讨论一](https://neurips.cc/virtual/2025/panel/128225) · [立场讨论二](https://neurips.cc/virtual/2025/panel/128226) · [ICML 2025 日程](https://icml.cc/static/virtual/data/icml-2025-orals-posters.json) · [ICML 2026 日程](https://icml.cc/static/virtual/data/icml-2026-orals-posters.json)
 
