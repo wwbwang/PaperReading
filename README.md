@@ -296,6 +296,8 @@ ICASSP 2026 的参会论文作者另转述大会公布 10,997 篇投稿和 4,384
 
 ICASSP 2026 按 148 个口头场次和 385 个海报场次核对了 880 条 Oral 与 3,788 个海报展位。两个展位对应同一篇论文的重复出版记录，按论文去重后有 3,787 篇 Poster。其中 4,517 篇关联 IEEE 会议论文集，147 篇确认为期刊论文展示，3 条暂按官方日程收录。逐条核对记录保存在本地 `library/icassp/2026/raw/official-program.jsonl`，展示筛选的论文 ID 保存在 `library/presentations/other.json`。[官方日程](https://cmsworkshops.com/ICASSP2026/technical_program.php) · [期刊论文展示规则](https://2026.ieeeicassp.org/publishing-and-paper-presentation-options/)
 
+12 月 4 日复核，4,668 项主会日程加上 66 项卫星工作坊展示，合计 4,734 项，与当地主办服务商公布的论文及期刊展示总数相同。编号 16174 与 16340 对应同一篇论文的两个海报展位，在站内合为一条，因此目录收录 4,733 条。承办方未公布逐项计数明细，官方总投稿数仍待核实。[官方技术日程](https://cmsworkshops.com/ICASSP2026/technical_program.php) · [海报 16174](https://cmsworkshops.com/ICASSP2026/view_paper.php?PaperNum=16174) · [海报 16340](https://cmsworkshops.com/ICASSP2026/view_paper.php?PaperNum=16340) · [会后统计](https://www.youtube.com/watch?v=K2qfb_JVn7w)
+
 全部 880 项 Oral、3,787 项 Poster 和 147 项 Journal Presentation 的标签可直达官方单篇日程。同一篇重复出版记录以正式保留版本对应的展位为准。可运行 `python scripts/sync_icassp_2026_presentations.py` 从已核对的本地官方日程重建链接。 [官方单篇日程示例](https://cmsworkshops.com/ICASSP2026/view_paper.php?PaperNum=10353)
 
 ICASSP 2026 的「卫星工作坊」筛选收录官方日程中的 66 条展示。64 篇已对应 IEEE 正式论文集，另外 2 条按日程收录，未取得正式出版记录。每条展示标签都链接到官方单篇日程。同一场工作坊的列表也能从其官方论文页查看。[官方工作坊总览](https://2026.ieeeicassp.org/satellite-workshops/) · [MuSiC-6GB 官方单篇日程](https://cmsworkshops.com/ICASSP2026/view_paper.php?PaperNum=18810)

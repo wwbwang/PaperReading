@@ -676,8 +676,8 @@
     },
     "approximate_accepted_label": "各类录取",
     "submitted_label": "常规投稿",
-    "scope": "IEEE SPS 的组委会访谈报告常规投稿近 11,200 篇、各类论文合计录取近 4,800 篇，两数口径不同。公开录取名单列 4,589 个编号，含已发表期刊论文的会议展示。论文作者 Margarita Geleta 转述大会公布 10,997 篇投稿和 4,384 篇录取，USC 参会报告给出约 40%。开幕式公开目录未列精确数字及统计范围。当地承办方另报告委员会录取 4,750 篇，哈尔滨工业大学（深圳）等参会单位报告 11,120 篇投稿。精确官方数据仍待核实",
-    "verified_at": "2026-12-03",
+    "scope": "IEEE SPS 的组委会访谈报告常规投稿近 11,200 篇、各类论文合计录取近 4,800 篇，两数口径不同。公开录取名单列 4,589 个编号，含已发表期刊论文的会议展示。论文作者 Margarita Geleta 转述大会公布 10,997 篇投稿和 4,384 篇录取，USC 参会报告给出约 40%。当地承办方报告委员会录取 4,750 篇，另报告 4,734 项论文及期刊展示。本站根据官方日程核对了 880 项口头报告、3,788 个海报展位和 66 项卫星工作坊展示，合计也是 4,734 项。两个海报展位对应同一篇论文，本站合并后收录 4,733 条。承办方的逐项统计范围及精确官方投稿总数仍待核实。哈尔滨工业大学（深圳）等参会单位报告 11,120 篇投稿",
+    "verified_at": "2026-12-04",
     "sources": [
       {
         "label": "当地会务承办方 Grupo RiC 的会后报告",
@@ -686,6 +686,18 @@
       {
         "label": "大会投稿系统公开录取名单",
         "url": "https://cmsworkshops.com/ICASSP2026/papers/accepted_papers.php"
+      },
+      {
+        "label": "官方技术日程与卫星工作坊",
+        "url": "https://cmsworkshops.com/ICASSP2026/technical_program.php"
+      },
+      {
+        "label": "两个海报展位之一 BISP-P19.12",
+        "url": "https://cmsworkshops.com/ICASSP2026/view_paper.php?PaperNum=16174"
+      },
+      {
+        "label": "本站保留论文对应的海报展位 BISP-P34.5",
+        "url": "https://cmsworkshops.com/ICASSP2026/view_paper.php?PaperNum=16340"
       },
       {
         "label": "官方日程中的期刊论文展示示例",
