@@ -1,9 +1,9 @@
 """Import Author Keywords from public IEEE Xplore records matched to the local catalog."""
 
 import argparse
-from collections import Counter
+from collections import Counter, deque
+from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timezone
-import fcntl
 from hashlib import sha256
 from pathlib import Path
 import re
@@ -16,10 +16,12 @@ from scripts.abstract_programs import ieee_publication_metadata, plain
 from scripts.paper_keywords import author_search_text
 from scripts.paper_links import publication_doi_links
 from scripts.paper_venues import VENUES, YEARS
+from scripts.storage import file_lock
 from scripts.sync_cvf_publication_dois import PROCEEDINGS, ieee_records
 from scripts.sync_library import Cache, write_papers
 
 IEEE_ARTICLE_URL = re.compile(r"https://ieeexplore\.ieee\.org/(?:abstract/)?document/(\d+)/?")
+CHECKPOINT_SIZE = 50
 
 
 def author_keywords(data):
@@ -122,7 +124,7 @@ def publisher_title_matches(paper, data, record, url, digest):
                   "title_alias_sources": {**correction.get("title_alias_sources", {}), title: source}}
 
 
-def collect_edition(edition, cache, limit, *, journal_presentations=False):
+def collect_edition(edition, cache, limit, *, journal_presentations=False, workers=1):
     venue, year = edition
     path = LIBRARY / "keywords" / f"{venue}-{year}.jsonl"
     prior = {row["id"]: row for row in read_entries(path)}
@@ -153,7 +155,19 @@ def collect_edition(edition, cache, limit, *, journal_presentations=False):
     counts = Counter()
     opener = build_opener()
     fetched = 0
-    try:
+    saved = Counter()
+
+    def checkpoint():
+        if counts["title aliases"] > saved["title aliases"]:
+            write_papers(title_path, title_records.values())
+        if counts["added"] > saved["added"]:
+            path.parent.mkdir(parents=True, exist_ok=True)
+            write_papers(path, prior.values())
+        saved.update(counts - saved)
+
+    def pages(pool):
+        nonlocal fetched
+        pending = deque()
         for paper in eligible:
             number = numbers[paper["doi"]]
             url = f"https://ieeexplore.ieee.org/abstract/document/{number}"
@@ -162,8 +176,19 @@ def collect_edition(edition, cache, limit, *, journal_presentations=False):
                     continue
                 fetched += 1
                 sleep(0.7)
+            pending.append((paper, number, url, pool.submit(acquire, url, cache, max_bytes=4_000_000, opener=opener)))
+            if len(pending) == workers:
+                yield pending.popleft()
+        yield from pending
+
+    pool = ThreadPoolExecutor(max_workers=workers)
+    try:
+        for index, (paper, number, url, reply) in enumerate(pages(pool)):
+            if index and index % CHECKPOINT_SIZE == 0:
+                checkpoint()
+                print(f"{venue}/{year}: {index}/{len(eligible)} checked, {counts['added']} added", flush=True)
             try:
-                raw = acquire(url, cache, max_bytes=4_000_000, opener=opener)
+                raw = reply.result()
             except (RuntimeError, OSError, ValueError) as exc:
                 status = re.match(r"HTTP (\d+)", str(exc))
                 counts[status[0] if status else "unavailable"] += 1
@@ -192,11 +217,10 @@ def collect_edition(edition, cache, limit, *, journal_presentations=False):
                                         verified_at=datetime.now(timezone.utc).date().isoformat())
             counts["added"] += 1
     finally:
-        if counts["title aliases"]:
-            write_papers(title_path, title_records.values())
-        if counts["added"]:
-            path.parent.mkdir(parents=True, exist_ok=True)
-            write_papers(path, prior.values())
+        try:
+            checkpoint()
+        finally:
+            pool.shutdown(cancel_futures=True)
         print(f"{venue}/{year}: {fetched} requests, {dict(counts)}", flush=True)
     return True
 
@@ -206,6 +230,8 @@ def main():
     parser.add_argument("--editions", nargs="+", required=True, metavar="VENUE/YEAR",
                         choices=[f"{venue}/{year}" for venue in VENUES for year in YEARS])
     parser.add_argument("--limit", type=int, help="Maximum new IEEE requests per edition; saved responses are always checked")
+    parser.add_argument("--workers", type=int, choices=range(1, 5), default=1,
+                        help="Maximum requests in flight, with at least 0.7 seconds between new requests")
     parser.add_argument("--journal-presentations", action="store_true",
                         help="Only check journal presentations, resolving their publication DOIs through Crossref")
     parser.add_argument("--cache", type=Path, default=ROOT / ".runtime/abstract-sources")
@@ -214,12 +240,11 @@ def main():
         parser.error("--limit cannot be negative")
     args.cache.mkdir(parents=True, exist_ok=True)
     lock_path = ROOT / ".runtime/arxiv-keywords.lock"
-    lock_path.parent.mkdir(parents=True, exist_ok=True)
-    with lock_path.open("a") as lock:
-        fcntl.flock(lock, fcntl.LOCK_EX)
+    with file_lock(lock_path):
         for edition in args.editions:
             venue, year = edition.split("/")
-            if not collect_edition((venue, int(year)), args.cache, args.limit, journal_presentations=args.journal_presentations):
+            if not collect_edition((venue, int(year)), args.cache, args.limit,
+                                   journal_presentations=args.journal_presentations, workers=args.workers):
                 break
 
 
