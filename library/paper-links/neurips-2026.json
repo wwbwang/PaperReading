@@ -51187,6 +51187,17 @@
       "evidence_url": "https://neurips.cc/virtual/2026/poster/154516",
       "url": "https://neurips.cc/media/PosterPDFs/NeurIPS%202026/154516.png",
       "label": "NeurIPS 官方海报"
+    },
+    "arxiv_url": "https://arxiv.org/abs/2610.25202v1",
+    "arxiv_title": "ViCoR: Estimating Visual Necessity via Counterfactual Residuals for Multimodal Medical Data Selection",
+    "arxiv_author_roster_hash": "264c86d552a8af8073af9e5e5e500c930c15a594dbd7db44778635f0dfb11167",
+    "arxiv_source_url": "https://api.datacite.org/dois/10.48550/arxiv.2610.25202",
+    "arxiv_evidence": {
+      "source_url": "https://api.datacite.org/dois?query=doi%3A%28%2210.48550%2Farxiv.2609.33470%22+OR+%2210.48550%2Farxiv.2609.33993%22+OR+%2210.48550%2Farxiv.2609.38287%22+OR+%2210.48550%2Farxiv.2609.38347%22+OR+%2210.48550%2Farxiv.2609.40333%22+OR+%2210.48550%2Farxiv.2610.00970%22+OR+%2210.48550%2Farxiv.2610.02206%22+OR+%2210.48550%2Farxiv.2610.02902%22+OR+%2210.48550%2Farxiv.2610.03717%22+OR+%2210.48550%2Farxiv.2610.04157%22+OR+%2210.48550%2Farxiv.2610.04600%22+OR+%2210.48550%2Farxiv.2610.04825%22+OR+%2210.48550%2Farxiv.2610.07419%22+OR+%2210.48550%2Farxiv.2610.10044%22+OR+%2210.48550%2Farxiv.2610.10759%22+OR+%2210.48550%2Farxiv.2610.11229%22+OR+%2210.48550%2Farxiv.2610.14315%22+OR+%2210.48550%2Farxiv.2610.15711%22+OR+%2210.48550%2Farxiv.2610.16161%22+OR+%2210.48550%2Farxiv.2610.17014%22+OR+%2210.48550%2Farxiv.2610.17117%22+OR+%2210.48550%2Farxiv.2610.19559%22+OR+%2210.48550%2Farxiv.2610.21391%22+OR+%2210.48550%2Farxiv.2610.22130%22+OR+%2210.48550%2Farxiv.2610.24264%22+OR+%2210.48550%2Farxiv.2610.24304%22+OR+%2210.48550%2Farxiv.2610.24951%22+OR+%2210.48550%2Farxiv.2610.25202%22+OR+%2210.48550%2Farxiv.2610.32459%22+OR+%2210.48550%2Farxiv.2610.35733%22+OR+%2210.48550%2Farxiv.2610.36864%22+OR+%2210.48550%2Farxiv.2610.42146%22+OR+%2210.48550%2Farxiv.2611.01525%22+OR+%2210.48550%2Farxiv.2611.01846%22+OR+%2210.48550%2Farxiv.2611.02413%22%29&page%5Bsize%5D=35&disable-facets=true",
+      "source_sha256": "2e686b8f3af18279f6d6fed5af2c81da0b74594eda84610a358e3cc6ee2a3e69",
+      "version_submitted": "2026-10-18T11:46:49Z",
+      "candidate_source_url": "https://huggingface.co/datasets/Neurips-2026-MLIntern-Repro/papers/resolve/8187c351d8201824c2e606d9fb8e299b4709a98c/data/train-00003-of-00004.parquet",
+      "candidate_source_sha256": "20a6b4d1ccabccad6c689795c550e237a07cd607caf112e987a148de6f96a10c"
     }
   },
   "CzBDTAXvts": {
@@ -55041,6 +55052,17 @@
       "evidence_url": "https://neurips.cc/virtual/2026/poster/150783",
       "url": "https://neurips.cc/media/neurips-2026/Slides/150783.pdf",
       "label": "NeurIPS 官方幻灯片"
+    },
+    "arxiv_url": "https://arxiv.org/abs/2606.16454v4",
+    "arxiv_title": "SDS-LoRA: Overcoming Anisotropic Gradient Scaling in Low-Rank Adaptation",
+    "arxiv_author_roster_hash": "26eac25588d4187404d41cd3a71d81383bf4e7fef5f0f5c1d527c4dc4493eb53",
+    "arxiv_source_url": "https://api.datacite.org/dois/10.48550/arxiv.2606.16454",
+    "arxiv_evidence": {
+      "source_url": "https://api.datacite.org/dois?query=doi%3A%28%2210.48550%2Farxiv.2605.28911%22+OR+%2210.48550%2Farxiv.2605.29178%22+OR+%2210.48550%2Farxiv.2605.29253%22+OR+%2210.48550%2Farxiv.2605.30040%22+OR+%2210.48550%2Farxiv.2605.30073%22+OR+%2210.48550%2Farxiv.2605.30326%22+OR+%2210.48550%2Farxiv.2605.30865%22+OR+%2210.48550%2Farxiv.2605.31433%22+OR+%2210.48550%2Farxiv.2605.31572%22+OR+%2210.48550%2Farxiv.2606.00384%22+OR+%2210.48550%2Farxiv.2606.02515%22+OR+%2210.48550%2Farxiv.2606.05138%22+OR+%2210.48550%2Farxiv.2606.06523%22+OR+%2210.48550%2Farxiv.2606.07514%22+OR+%2210.48550%2Farxiv.2606.08493%22+OR+%2210.48550%2Farxiv.2606.09150%22+OR+%2210.48550%2Farxiv.2606.09323%22+OR+%2210.48550%2Farxiv.2606.09853%22+OR+%2210.48550%2Farxiv.2606.10406%22+OR+%2210.48550%2Farxiv.2606.10829%22+OR+%2210.48550%2Farxiv.2606.10944%22+OR+%2210.48550%2Farxiv.2606.11576%22+OR+%2210.48550%2Farxiv.2606.12232%22+OR+%2210.48550%2Farxiv.2606.12587%22+OR+%2210.48550%2Farxiv.2606.13673%22+OR+%2210.48550%2Farxiv.2606.14700%22+OR+%2210.48550%2Farxiv.2606.15749%22+OR+%2210.48550%2Farxiv.2606.16138%22+OR+%2210.48550%2Farxiv.2606.16454%22+OR+%2210.48550%2Farxiv.2606.21116%22+OR+%2210.48550%2Farxiv.2606.22352%22+OR+%2210.48550%2Farxiv.2606.24819%22+OR+%2210.48550%2Farxiv.2606.26080%22+OR+%2210.48550%2Farxiv.2606.26466%22+OR+%2210.48550%2Farxiv.2606.27748%22%29&page%5Bsize%5D=35&disable-facets=true",
+      "source_sha256": "7684c3d99fbc26f9296982d5c87744e9078c74a99ee4566f74b99e9715d16978",
+      "version_submitted": "2026-11-06T06:10:41Z",
+      "candidate_source_url": "https://huggingface.co/datasets/Neurips-2026-MLIntern-Repro/papers/resolve/8187c351d8201824c2e606d9fb8e299b4709a98c/data/train-00002-of-00004.parquet",
+      "candidate_source_sha256": "4d289ca06cfb620e758fe31c8a3d9a93fda61074860225384646389556f552b9"
     }
   },
   "FSawnw2xXM": {
@@ -87088,6 +87110,19 @@
       "institution_paper_url": "https://machinelearning.apple.com/research/communication-bottleneck-serialization",
       "institution_paper_sha256": "c80b34dc4c92772ac748c2efa260b1c670793bf7dbf04a9d32a6854d4acfc8c4",
       "abstract_similarity": 0.9548
+    }
+  },
+  "a64w6jVtnu": {
+    "arxiv_url": "https://arxiv.org/abs/2612.03961v1",
+    "arxiv_title": "Denoising-Time Heterogeneity in VLA Action Generation: A Controlled Study via Step-Wise Expert Aggregation",
+    "arxiv_author_roster_hash": "f1ff783157a86335af47155617e0cfa71a413a90b09f624ecb1b7551840d4a63",
+    "arxiv_source_url": "https://api.datacite.org/dois/10.48550/arxiv.2612.03961",
+    "arxiv_evidence": {
+      "source_url": "https://api.datacite.org/dois/10.48550/arxiv.2612.03961",
+      "source_sha256": "c107fbc100aeb2e1badb7854aa5b2f68afef068f1b269dfaf3300aa6c75203e5",
+      "version_submitted": "2026-12-02T14:58:51Z",
+      "public_listing": "https://arxiv.org/list/cs.RO/new",
+      "public_listing_sha256": "e4a3892271e2538a60c6c72eb540821c21060c708f5244d2d1dbc37dd2e35269"
     }
   }
 }

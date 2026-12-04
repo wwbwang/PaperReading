@@ -42052,7 +42052,18 @@
     "forum_id": "XzsZK1hvpv",
     "pdf_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/guo26l/guo26l.pdf",
     "publisher_url": "https://proceedings.mlr.press/v306/guo26l.html",
-    "schedule_url": "https://icml.cc/virtual/2026/poster/63338"
+    "schedule_url": "https://icml.cc/virtual/2026/poster/63338",
+    "arxiv_url": "https://arxiv.org/abs/2607.14695v2",
+    "arxiv_title": "Reflex: Real-Time Vision-Language-Action Control through Streaming Inference",
+    "arxiv_author_roster_hash": "d09c636c5d88bf4b9ae3d7c62a3e92f21986fb37b515fb1fbe279f5cc98dabe4",
+    "arxiv_source_url": "https://api.datacite.org/dois/10.48550/arxiv.2607.14695",
+    "arxiv_evidence": {
+      "source_url": "https://api.datacite.org/dois/10.48550/arxiv.2607.14695",
+      "source_sha256": "002b5698c9237c3a3a1a33113665a9f3f9cf1b8022acfc17c62503dc26d88a39",
+      "version_submitted": "2026-12-02T07:21:11Z",
+      "public_listing": "https://arxiv.org/list/cs.RO/new",
+      "public_listing_sha256": "e4a3892271e2538a60c6c72eb540821c21060c708f5244d2d1dbc37dd2e35269"
+    }
   },
   "XztRm216YS": {
     "forum_id": "XztRm216YS",
