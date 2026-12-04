@@ -279,9 +279,10 @@ def repair_mirror_links(venue, year, papers):
             roster = source.get("arxiv_author_roster_hash")
             verified_arxiv = verified_doi
             if roster:
+                manuscript_title = keyword_search_text(source.get("arxiv_title"))
+                titles = (updated.get("title", paper["title"]), *updated.get("title_aliases", paper.get("title_aliases", ())))
                 verified_arxiv = ((not doi or verified_doi)
-                                  and source.get("arxiv_title") in (updated.get("title", paper["title"]),
-                                                                     *updated.get("title_aliases", paper.get("title_aliases", ())))
+                                  and bool(manuscript_title) and manuscript_title in map(keyword_search_text, titles)
                                   and roster == roster_signature(updated.get("authors", paper.get("authors"))))
             if verified_arxiv:
                 updated["arxiv_url"] = arxiv

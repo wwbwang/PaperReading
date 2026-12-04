@@ -1030,7 +1030,7 @@ class LibraryTests(unittest.TestCase):
                      doi=doi, authors=["First Author", "Second Author"])
         alias = "Towards Dynamic Reconstruction"
         arxiv_url = "https://arxiv.org/abs/2501.00123v1"
-        link = {"doi": doi, "published_title": alias, "arxiv_title": alias, "arxiv_url": arxiv_url,
+        link = {"doi": doi, "published_title": alias, "arxiv_title": "Towards Dynamic-Reconstruction", "arxiv_url": arxiv_url,
                 "arxiv_author_roster_hash": sync.roster_signature(paper["authors"])}
         with patch.object(sync, "verified_links", return_value={"paper": link}):
             self.assertEqual(sync.repair_mirror_links("tpami", 2026, [paper]), 1)
