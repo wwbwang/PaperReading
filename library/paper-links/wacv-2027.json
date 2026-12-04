@@ -2959,6 +2959,7 @@
     "arxiv_author_roster_hash": "e3090974a26239c57bc880c1849426939d6e046eb7da096c73cec5705e0f6ce5",
     "verification_urls": [
       "https://wacv.thecvf.com/Conferences/2027/AcceptedPapers",
+      "https://wacv.thecvf.com/virtual/2027/poster/2015",
       "https://pervasiveautonomylab.github.io/followmyeyes-landpage/",
       "https://arxiv.org/abs/2604.08766v2"
     ],
@@ -2967,8 +2968,8 @@
       "title": "Follow My Eyes: Backdoor Attacks on Goal-Directed Scanpath Prediction",
       "original_url": "https://wacv.thecvf.com/virtual/2027/poster/2015",
       "url": "https://pervasiveautonomylab.github.io/followmyeyes-landpage/",
-      "label": "官方录取名单所列项目页",
-      "evidence_url": "https://wacv.thecvf.com/Conferences/2027/AcceptedPapers#:~:text=Follow%20My%20Eyes%3A%20Backdoor%20Attacks%20on%20Goal-Directed%20Scanpath%20Prediction",
+      "label": "官方日程所列项目页",
+      "evidence_url": "https://wacv.thecvf.com/virtual/2027/poster/2015",
       "verified_at": "2026-12-04"
     }
   },
