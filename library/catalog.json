@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T02:43:46.783654+00:00",
+  "generated_at": "2026-12-04T03:04:30.068627+00:00",
   "venues": 24,
   "datasets": [
     {
@@ -5764,13 +5764,13 @@
       "message": "已缓存公开记录；字段覆盖见下方统计。",
       "abstract_supplement": "library/abstracts/tpami-2026.jsonl",
       "keyword_supplement": "library/keywords/tpami-2026.jsonl",
-      "sha256": "8f3c692360f4430abbe36f8a9e7bcb762dc1e77bcd1fde39ac3d8aa4faf7d888",
+      "sha256": "968788f02c52bfd1789e642310d5ed1911531782feb14cbe025e20682bee8bdf",
       "paper_count": 1367,
       "preprint_abstract_count": 0,
       "abstract_count": 1365,
       "external_abstract_count": 0,
       "author_count": 1367,
-      "keyword_count": 63,
+      "keyword_count": 560,
       "scored_count": 0,
       "attempted_sources": [
         "https://api.crossref.org/journals/0162-8828/works?filter=from-pub-date%3A2026-01-01%2Cuntil-pub-date%3A2026-12-31%2Ctype%3Ajournal-article&rows=1000&cursor=%2A",
@@ -5782,7 +5782,7 @@
         "https://api.openalex.org/works?filter=primary_location.source.issn%3A0162-8828%2Cpublication_year%3A2026&per-page=200&page=5&select=doi%2Cabstract_inverted_index%2Cprimary_location"
       ],
       "manifest_path": "library/tpami/2026/manifest.json",
-      "manifest_sha256": "8705041579892b5192e30e325cdc7771246360b5ee15e41ebfa5e6c7751fbb96",
+      "manifest_sha256": "6c3ef5021a95e7f8e8299d1a674fa685f85367d29f76885b721c47226a170e16",
       "raw_response_count": 7
     },
     {
