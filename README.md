@@ -705,6 +705,8 @@ NeurIPS 2026 的 137 篇立场论文中，49 篇已关联 arXiv 版本。新增�
 
 12 月 4 日从 arXiv 的近期公开目录和 DataCite 版本登记，为 14 个会议或期刊年份新增 44 个固定版作者稿入口。逐篇核对题名和全体署名，检查出版 DOI、会议年份及跨届归属。ICASSP 2026 视频上色基准保留 IEEE 正式版，并补入同一 DOI 对应的作者稿和四个原始关键词。CVPR Findings 的 Rethinking Compact 也核对了 IEEE DOI。期刊稿件核对支持 TPAMI 和 T-PAMI 两种简称。 [ICASSP 作者稿](https://arxiv.org/abs/2612.02608v1) · [IEEE 原始关键词](https://ieeexplore.ieee.org/abstract/document/11461527/keywords) · [CVPR Findings 作者稿](https://arxiv.org/abs/2612.00333v1) · [TPAMI 作者稿](https://arxiv.org/abs/2611.36853v1)
 
+同日按 NeurIPS 2026 本地正式日程、Apple 参会论文目录及逐篇作者页面，为 7 篇论文补入固定版 arXiv 入口。用 DataCite 核对题名、作者机构列出的全体署名、版本和摘要，并保留原会议署名。*Do Multimodal Models Imagine Electric Sheep?* 另附作者代码。逐篇关联依据和原始响应的 SHA-256 保存在论文链接补充记录中。 [Apple 参会论文](https://machinelearning.apple.com/updates/apple-at-neurips-2026) · [作者代码来源](https://machinelearning.apple.com/research/multimodal-models-imagine-sheep) · [DataCite 版本示例](https://api.datacite.org/dois/10.48550/arxiv.2611.16126)
+
 NeurIPS 2026 的 5 篇受邀 Annals of Statistics 论文增设 arXiv 入口。按正式记录的题名和完整署名核对 arXiv 版本，详情页同时保留期刊 DOI 入口。主赛道有 1 篇论文的镜像展示标签由 Spotlight 更正为 Oral。[官方期刊展示名单](https://blog.neurips.cc/2026/10/15/announcing-the-neurips-2026-journal-track/) · [官方口头报告页](https://neurips.cc/virtual/2026/poster/155443) · [逐篇核对记录](library/paper-links/neurips-2026.json)
 
 另补入两条期刊展示的阅读入口。Privacy Guarantees 按出版 DOI 的正式名单更正署名顺序，并关联 arXiv v3。Spectral Asymptotics 保留正式 DOI，另提供官方日程链接的作者稿 PDF，已核对 PDF 首页的题名与全体作者。[Privacy Guarantees 作者版](https://arxiv.org/abs/2403.07772v3) · [Spectral Asymptotics 官方展示页](https://neurips.cc/virtual/2026/poster/156640)

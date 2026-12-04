@@ -86970,5 +86970,124 @@
       "source_sha256": "b8dd7e31cb18a830edf165c695999c0f3116376373ded9a79b150e96a307a4ba",
       "version_submitted": "2026-12-02T02:01:49Z"
     }
+  },
+  "NjjTjmwMry": {
+    "arxiv_url": "https://arxiv.org/abs/2610.38789v1",
+    "arxiv_title": "Complexity of Differentially Private Selection via Federated APIs",
+    "arxiv_author_roster_hash": "1494760964ffece50f5f80c270956eab1d89595edecc749cfb68f4cd5c6979e6",
+    "arxiv_source_url": "https://api.datacite.org/dois/10.48550/arxiv.2610.38789",
+    "arxiv_evidence": {
+      "source_url": "https://api.datacite.org/dois/10.48550/arxiv.2610.38789",
+      "source_sha256": "2b13f9a4dac0474a92891534e9130ad2fb9e3fad5a7cf547f9b87fc4a16f4493",
+      "version_submitted": "2026-10-28T19:56:53Z",
+      "institution_program_url": "https://machinelearning.apple.com/updates/apple-at-neurips-2026",
+      "institution_program_sha256": "64456b3c875a3d12f71d5734d85a7acc6cc6dff4c52ef75897d7f1b6f4e66516",
+      "institution_paper_url": "https://machinelearning.apple.com/research/differentially-private-selection",
+      "institution_paper_sha256": "696cfb9f625c15234bed4a070b960dcc39de6b1d3ec52c3c5a84b70742bc4d3a",
+      "abstract_similarity": 0.9537
+    }
+  },
+  "AXj15qdFx1": {
+    "arxiv_url": "https://arxiv.org/abs/2605.09693v1",
+    "arxiv_title": "Do multimodal models imagine electric sheep?",
+    "arxiv_author_roster_hash": "d1e1f7a88c985934467495f4aa96d4e6626c3f35795952c61d9eeb78e398abca",
+    "arxiv_source_url": "https://api.datacite.org/dois/10.48550/arxiv.2605.09693",
+    "arxiv_evidence": {
+      "source_url": "https://api.datacite.org/dois/10.48550/arxiv.2605.09693",
+      "source_sha256": "5a9848790506c5d439e8bbb0f159c5a9d636e5f963b637ddb7d02469cf3e8dd8",
+      "version_submitted": "2026-05-10T18:25:52Z",
+      "institution_program_url": "https://machinelearning.apple.com/updates/apple-at-neurips-2026",
+      "institution_program_sha256": "64456b3c875a3d12f71d5734d85a7acc6cc6dff4c52ef75897d7f1b6f4e66516",
+      "institution_paper_url": "https://machinelearning.apple.com/research/multimodal-models-imagine-sheep",
+      "institution_paper_sha256": "45599a30ec78159b2e2edfa1f664bbde5cc01ebaad7cc212bbbb2f4b1614eeae",
+      "abstract_similarity": 0.8277
+    },
+    "related_source": {
+      "title": "Do multimodal models imagine electric sheep?",
+      "original_url": "https://neurips.cc/virtual/2026/poster/154838",
+      "url": "https://github.com/apple-aiml-research/ml-mental-imagery",
+      "label": "作者代码",
+      "evidence_url": "https://machinelearning.apple.com/research/multimodal-models-imagine-sheep"
+    }
+  },
+  "ueBUOgdmxI": {
+    "arxiv_url": "https://arxiv.org/abs/2605.08078v2",
+    "arxiv_title": "Normalizing Trajectory Models",
+    "arxiv_author_roster_hash": "0aa33fd9940dc7d422b72a87323a9dab9b244aca082ba711c495ce2de8c4a1b4",
+    "arxiv_source_url": "https://api.datacite.org/dois/10.48550/arxiv.2605.08078",
+    "arxiv_evidence": {
+      "source_url": "https://api.datacite.org/dois/10.48550/arxiv.2605.08078",
+      "source_sha256": "b7e9a38b6be9096adce047369861db8ff84612d06667460ca464954ffedb794f",
+      "version_submitted": "2026-05-12T22:42:27Z",
+      "institution_program_url": "https://machinelearning.apple.com/updates/apple-at-neurips-2026",
+      "institution_program_sha256": "64456b3c875a3d12f71d5734d85a7acc6cc6dff4c52ef75897d7f1b6f4e66516",
+      "institution_paper_url": "https://machinelearning.apple.com/research/normalizing-trajectory-models",
+      "institution_paper_sha256": "b14059fa0ddfff6995c772fc7096d128fb3d946f2ca8f910483a452012a7d1f2",
+      "abstract_similarity": 0.9902
+    }
+  },
+  "XsNfjnUeWl": {
+    "arxiv_url": "https://arxiv.org/abs/2609.16540v1",
+    "arxiv_title": "On the Importance of Gating: Memorization vs. In-Context Learning in State Space Models",
+    "arxiv_author_roster_hash": "fc4cd8397911f9c6b22fcf5470d3e61ac0a05e1cfe3d111b588669383f85e701",
+    "arxiv_source_url": "https://api.datacite.org/dois/10.48550/arxiv.2609.16540",
+    "arxiv_evidence": {
+      "source_url": "https://api.datacite.org/dois/10.48550/arxiv.2609.16540",
+      "source_sha256": "2dfc6fb3e131511052978103d618b936d05f2a6716925b57d12de94fd81c251b",
+      "version_submitted": "2026-09-15T02:36:13Z",
+      "institution_program_url": "https://machinelearning.apple.com/updates/apple-at-neurips-2026",
+      "institution_program_sha256": "64456b3c875a3d12f71d5734d85a7acc6cc6dff4c52ef75897d7f1b6f4e66516",
+      "institution_paper_url": "https://machinelearning.apple.com/research/gating-memorization-in-context",
+      "institution_paper_sha256": "58a7abf0c97c8bfe83c89c5859d2fb7410de5ebdecc8eefac557821157e54e24",
+      "abstract_similarity": 0.9573
+    }
+  },
+  "xBIIoVBT4V": {
+    "arxiv_url": "https://arxiv.org/abs/2610.20881v1",
+    "arxiv_title": "Pixels to Tokens: Token Space Efficient Active Learning for Low-Budget Semantic Segmentation",
+    "arxiv_author_roster_hash": "f21aec9ef9bee5c972a59201a2685761aeb0ffdaee7b1f6038aa755b9eba640b",
+    "arxiv_source_url": "https://api.datacite.org/dois/10.48550/arxiv.2610.20881",
+    "arxiv_evidence": {
+      "source_url": "https://api.datacite.org/dois/10.48550/arxiv.2610.20881",
+      "source_sha256": "be11d8309f955798756c882f727ffd16af4133f6cd7fcb720d4358be64f05a5b",
+      "version_submitted": "2026-10-14T20:13:31Z",
+      "institution_program_url": "https://machinelearning.apple.com/updates/apple-at-neurips-2026",
+      "institution_program_sha256": "64456b3c875a3d12f71d5734d85a7acc6cc6dff4c52ef75897d7f1b6f4e66516",
+      "institution_paper_url": "https://machinelearning.apple.com/research/pixels-tokens-active-learning",
+      "institution_paper_sha256": "dee7ccd4e1f22655ea659e03448242988bacceb5aee5bb1bbd3f4743161b7084",
+      "abstract_similarity": 0.8078
+    }
+  },
+  "IGfZCD7djS": {
+    "arxiv_url": "https://arxiv.org/abs/2611.16126v1",
+    "arxiv_title": "Split-and-scale Latent 3D Representations",
+    "arxiv_author_roster_hash": "dfb636b187eb471c005f9f1960c436fafe394931bb92a71bbb12947eda0bee83",
+    "arxiv_source_url": "https://api.datacite.org/dois/10.48550/arxiv.2611.16126",
+    "arxiv_evidence": {
+      "source_url": "https://api.datacite.org/dois/10.48550/arxiv.2611.16126",
+      "source_sha256": "305c7a9300532cb2f810931bd126742df72559e0675e3684a2bb22d1d7aaad65",
+      "version_submitted": "2026-11-12T00:23:33Z",
+      "institution_program_url": "https://machinelearning.apple.com/updates/apple-at-neurips-2026",
+      "institution_program_sha256": "64456b3c875a3d12f71d5734d85a7acc6cc6dff4c52ef75897d7f1b6f4e66516",
+      "institution_paper_url": "https://machinelearning.apple.com/research/split-scale-latent-3d",
+      "institution_paper_sha256": "f02ba3c52cc2d4d7da01ca564eaf9bab507e65567a3edfa8ec8e9a064ad5fd7e",
+      "abstract_similarity": 0.9977
+    }
+  },
+  "ccZsQE4QdK": {
+    "arxiv_url": "https://arxiv.org/abs/2609.21509v2",
+    "arxiv_title": "The Communication Bottleneck: A Round-Trip Study of Tree-Structured Expression Serialization in Language Models",
+    "arxiv_author_roster_hash": "21bf0662b8485f283d99198fefe21eab6d75d8a276eb144f7b036353d0f73747",
+    "arxiv_source_url": "https://api.datacite.org/dois/10.48550/arxiv.2609.21509",
+    "arxiv_evidence": {
+      "source_url": "https://api.datacite.org/dois/10.48550/arxiv.2609.21509",
+      "source_sha256": "1cf36451fb2db888f41adcbd961389647a0c4c2f0474488f30a5143a6a79161c",
+      "version_submitted": "2026-09-21T07:59:14Z",
+      "institution_program_url": "https://machinelearning.apple.com/updates/apple-at-neurips-2026",
+      "institution_program_sha256": "64456b3c875a3d12f71d5734d85a7acc6cc6dff4c52ef75897d7f1b6f4e66516",
+      "institution_paper_url": "https://machinelearning.apple.com/research/communication-bottleneck-serialization",
+      "institution_paper_sha256": "c80b34dc4c92772ac748c2efa260b1c670793bf7dbf04a9d32a6854d4acfc8c4",
+      "abstract_similarity": 0.9548
+    }
   }
 }
