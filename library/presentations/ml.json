@@ -80440,7 +80440,7 @@
   },
   "neurips/2026": {
     "source": "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
-    "scheduleNote": "按官方结构化日程的论坛 ID 合并场次。主赛道日程共 7,896 篇，含 113 篇 Oral、291 篇 Spotlight。Evaluations and Datasets 日程共 969 篇，含 15 篇 Oral、32 篇 Spotlight。Position 日程共 137 篇，含 5 篇 Oral、11 篇 Spotlight。结构化日程列出 8,998 篇有海报场次和展位的研究论文。另有 1 篇 Evaluations and Datasets 海报已通过官方单篇页面核对。",
+    "scheduleNote": "按官方结构化日程的论坛 ID 合并场次。主赛道日程共 7,894 篇，含 113 篇 Oral、290 篇 Spotlight。Evaluations and Datasets 日程共 970 篇，含 15 篇 Oral、32 篇 Spotlight。Position 日程共 137 篇，含 5 篇 Oral、11 篇 Spotlight。结构化日程列出 8,997 篇有海报场次和展位的研究论文。另有 2 篇主赛道海报已通过官方单篇页面核对。",
     "mainPosterPages": {
       "1NNDe1C284": "https://neurips.cc/virtual/2026/poster/155984",
       "82yEbCFK30": "https://neurips.cc/virtual/2026/poster/155141",
@@ -80492,7 +80492,9 @@
       "Ys3sg1XgsA": "https://neurips.cc/virtual/2026/poster/151677",
       "viyAwqIA4H": "https://neurips.cc/virtual/2026/poster/148696",
       "XKQaXj5Qol": "https://neurips.cc/virtual/2026/poster/151863",
-      "W5zQOIkTwd": "https://neurips.cc/virtual/2026/poster/152025"
+      "W5zQOIkTwd": "https://neurips.cc/virtual/2026/poster/152025",
+      "5xaZwIPnK0": "https://neurips.cc/virtual/2026/poster/155397",
+      "BuafzhL3jU": "https://neurips.cc/virtual/2026/poster/154668"
     },
     "note": "Journal Presentation 筛选覆盖官方邀请名单的 88 篇论文，含 1 篇场次待核实，MLRC 复现赛道单列。邀请公告将 DINOv3 列在 JMLR 分组，详情的发表期刊按论文出版版本标为 TMLR。Creative AI 的 24 条记录提供逐篇来源，其中 2 条来自官方海报日程，21 条来自 Lacuna 公开索引，1 条来自作者项目。",
     "groupSources": {
@@ -80621,7 +80623,6 @@
       "Spotlight": [
         "3R-Adapter: Retrieval, Rewiring, and Refinement for Efficient Adaptation of 3D Reconstruction Model",
         "A Bitter Lesson for Data Filtering",
-        "A Graph Foundation Model for Unified Clustering",
         "A Near-optimal SQ Lower Bound for Smoothed Agnostic Learning of Boolean Halfspaces",
         "A Theoretical Analysis of Test-Driven Code Generation",
         "A meshfree exterior calculus for generalizable and data-efficient learning of physics from point clouds",
@@ -81229,7 +81230,6 @@
         "B3wsHZckwI",
         "BXGQBSGCtv",
         "BqLBsgGqSC",
-        "BuafzhL3jU",
         "BxdDYMEfcZ",
         "C7T2iGG1Zy",
         "CA9dsXjWGT",
@@ -99715,7 +99715,6 @@
         "B3wsHZckwI": "https://neurips.cc/virtual/2026/poster/154773",
         "BXGQBSGCtv": "https://neurips.cc/virtual/2026/poster/154716",
         "BqLBsgGqSC": "https://neurips.cc/virtual/2026/poster/139670",
-        "BuafzhL3jU": "https://neurips.cc/virtual/2026/poster/154668",
         "BxdDYMEfcZ": "https://neurips.cc/virtual/2026/poster/154663",
         "C7T2iGG1Zy": "https://neurips.cc/virtual/2026/poster/154638",
         "CA9dsXjWGT": "https://neurips.cc/virtual/2026/poster/154630",

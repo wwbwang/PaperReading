@@ -15066,7 +15066,14 @@
     "arxiv_url": "https://arxiv.org/abs/2610.25982v1",
     "arxiv_title": "Auditor-Assisted Summary-Channel Verification for Hosted LLM Identity Substitution",
     "arxiv_author_roster_hash": "b74bf3a9d5c39e62f186515a9eca91fa0f0cda546ba0e2ee96a559ada32fa210",
-    "source_url": "https://api.datacite.org/dois/10.48550/arxiv.2610.25982"
+    "source_url": "https://api.datacite.org/dois/10.48550/arxiv.2610.25982",
+    "related_source": {
+      "title": "Auditor-Assisted Summary-Channel Verification for Hosted LLM Identity Substitution",
+      "original_url": "https://neurips.cc/virtual/2026/poster/154384",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/154384",
+      "url": "https://neurips.cc/media/PosterPDFs/NeurIPS%202026/154384.png",
+      "label": "NeurIPS 官方海报"
+    }
   },
   "DzVZ8bvupU": {
     "arxiv_url": "https://arxiv.org/abs/2602.04774v2",
@@ -87251,6 +87258,47 @@
       "label": "作者数据集仓库（1M 子集说明）",
       "evidence_url": "https://bairblog.github.io/2026/12/04/bair-at-neurips-2026/",
       "verified_at": "2026-12-04"
+    }
+  },
+  "kX9Kbog4s6": {
+    "related_source": {
+      "title": "Revisiting Continual Learning in Language Models: A Three-Interface Diagnosis of Stability and Plasticity",
+      "original_url": "https://neurips.cc/virtual/2026/poster/150119",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/150119",
+      "url": "https://github.com/kkt94/RevisitingCL",
+      "label": "官方日程列出的资源"
+    },
+    "presentation_media": {
+      "title": "Revisiting Continual Learning in Language Models: A Three-Interface Diagnosis of Stability and Plasticity",
+      "original_url": "https://neurips.cc/virtual/2026/poster/150119",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/150119",
+      "url": "https://neurips.cc/media/neurips-2026/Slides/150119.pdf",
+      "label": "NeurIPS 官方幻灯片"
+    }
+  },
+  "VRTV8c5uuB": {
+    "related_source": {
+      "title": "UMPIRE: Uncertainty Quantification for Multimodal Large Language Models with Incoherence-adjusted Semantic Volume",
+      "original_url": "https://neurips.cc/virtual/2026/poster/152113",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/152113",
+      "url": "https://daohieu17ctt.github.io/umpire-blog/",
+      "label": "官方日程列出的资源"
+    }
+  },
+  "yAqoDCAG9T": {
+    "related_source": {
+      "title": "Training Long-Context Vision-Language Models Effectively with Generalization Beyond 128K Context",
+      "original_url": "https://neurips.cc/virtual/2026/poster/148393",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/148393",
+      "url": "https://github.com/zhaowei-wang-nlp/MMProLong",
+      "label": "官方日程列出的资源"
+    },
+    "presentation_media": {
+      "title": "Training Long-Context Vision-Language Models Effectively with Generalization Beyond 128K Context",
+      "original_url": "https://neurips.cc/virtual/2026/poster/148393",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/148393",
+      "url": "https://neurips.cc/media/PosterPDFs/NeurIPS%202026/148393.png",
+      "label": "NeurIPS 官方海报"
     }
   }
 }
