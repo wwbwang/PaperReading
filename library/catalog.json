@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T05:28:49.172422+00:00",
+  "generated_at": "2026-12-04T05:30:26.653854+00:00",
   "venues": 24,
   "datasets": [
     {
@@ -5331,18 +5331,18 @@
       "abstract_enriched_count": 119,
       "status": "available",
       "message": "已缓存公开记录；字段覆盖见下方统计。",
-      "sha256": "cff94d86bfae1a5979f3f7f66e1fb4a721f255346d93f78381f4267bb99f0866",
+      "sha256": "7e8f6aa5fe31465082e86d05215ad389905780bc7adb4b0d8a4adb5e29192571",
       "paper_count": 128,
       "abstract_count": 128,
       "author_count": 128,
-      "keyword_count": 18,
+      "keyword_count": 128,
       "scored_count": 0,
       "abstract_supplement": "library/abstracts/tci-2025.jsonl",
       "preprint_abstract_count": 0,
       "external_abstract_count": 0,
       "keyword_supplement": "library/keywords/tci-2025.jsonl",
       "manifest_path": "library/tci/2025/manifest.json",
-      "manifest_sha256": "b0285e1ee3e6850e9a58e396682131ca3925e89b8714894c0e1ceb038e33a645",
+      "manifest_sha256": "ce12c3009a9023a57c373ea5bc25e525f26d02c558d696d9672b986b44d0635d",
       "raw_response_count": 2
     },
     {
