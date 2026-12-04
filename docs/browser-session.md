@@ -13,6 +13,8 @@ python scripts/browser_session.py start
 
 用户在画面里的 Chrome 登录 OpenReview。完成后再恢复 agent 操作，避免在输入密码期间截图或读取页面。登录状态保留在 `.runtime/browser-session/profile`；关闭查看网页不退出浏览器。
 
+画面断线时点“重新连接”，或者用同一个私有链接换浏览器打开，都会回到 node02 上原来的 Chrome。在 Chrome 仍保持登录时可直接继续。OpenReview 自己要求重新登录或验证时，才需要在画面里操作。
+
 ```bash
 # 只列出任务相关的 OpenReview 标签页。
 python scripts/browser_session.py tabs
@@ -54,6 +56,7 @@ noVNC 使用[官方 RFB 接口](https://github.com/novnc/noVNC/blob/v1.6.0/docs/
 | 没有浏览器控制工具 | 先用本项目 CLI 检查本机 CDP，不以工具列表代替连接检查。 |
 | `/browser/` 返回 403 | 用 `start` 输出的私有入口重新建立访问 Cookie。不要删除浏览器配置。 |
 | `/browser/` 返回 503 | `status` 检查是否 ready，再查 `.runtime/browser-session/session.log`。 |
+| 画面组件未能启动或连接超时 | 用同一个私有链接重连。若仍失败，可换用桌面 Chrome，并检查 noVNC 资源与 WebSocket 是否可达。 |
 | 页面显示画面连接断开 | 点“重新连接”；检查 `vnc.log`、`chrome.log` 和 `display.log`。 |
 | 启动失败或端口占用 | 查看日志；9226、5906、8765 是专用的本机端口。不要结束不属于本任务的进程。 |
 | Chrome 页面要求登录/验证 | 在同一个查看窗口交给用户操作，不用新的临时浏览器替换会话。 |

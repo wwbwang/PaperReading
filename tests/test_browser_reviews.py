@@ -20,6 +20,16 @@ class BrowserReviewTests(unittest.IsolatedAsyncioTestCase):
             {"type": "page", "targetId": "other", "url": "https://example.com/forum"},
         ]}
 
+    async def test_backfill_reuses_conference_tab_with_fragment(self):
+        targets = {"targetInfos": [
+            self.targets["targetInfos"][0],
+            {"type": "page", "targetId": "conference",
+             "url": "https://openreview.net/group?id=NeurIPS.cc/2026/Conference#tab-accept-oral"},
+        ]}
+        with patch.object(browser.browser_session, "command", AsyncMock(return_value=targets)) as command:
+            self.assertEqual(await browser.task_target(2026, venue="neurips"), "conference")
+            command.assert_awaited_once_with("Target.getTargets")
+
     async def test_pagination_counts_all_notes_not_only_public_reviews(self):
         with patch.object(browser.browser_session, "command", AsyncMock(return_value=self.targets)) as command, \
                 patch.object(browser, "fetch_page", AsyncMock(side_effect=[

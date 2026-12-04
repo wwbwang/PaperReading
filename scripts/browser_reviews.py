@@ -2,7 +2,7 @@
 
 import asyncio
 import json
-from urllib.parse import urlsplit
+from urllib.parse import urldefrag, urlsplit
 
 from websockets.exceptions import WebSocketException
 
@@ -97,15 +97,16 @@ async def task_target(year, paper_id=None, venue="iclr"):
     if not browser_session.alive(state) or state.get("phase") != "ready":
         raise BrowserReviewError("browser_unavailable", "当前机器的持久浏览器未运行，请先启动浏览器。")
     targets = (await browser_session.command("Target.getTargets"))["targetInfos"]
-    # Never inspect or navigate the user's login tab. Reuse a task forum/challenge tab.
+    group_url = f"https://openreview.net/group?id={REVIEW_VENUES[venue]}/{year}/Conference"
+    # OpenReview appends a fragment for the selected conference tab.
+    # Never inspect or navigate the user's login tab.
     target = next((t["targetId"] for t in targets if t["type"] == "page"
                    and urlsplit(t["url"]).hostname == "openreview.net"
                    and (urlsplit(t["url"]).path in ("/forum", "/challenge")
-                        or t["url"] == f"https://openreview.net/group?id={REVIEW_VENUES[venue]}/{year}/Conference")), None)
+                        or urldefrag(t["url"]).url == group_url)), None)
     if target is None:
         target = (await browser_session.command("Target.createTarget", {
-            "url": (f"https://openreview.net/forum?id={paper_id}" if paper_id
-                    else f"https://openreview.net/group?id={REVIEW_VENUES[venue]}/{year}/Conference"),
+            "url": f"https://openreview.net/forum?id={paper_id}" if paper_id else group_url,
         }))["targetId"]
         # Let normal navigation settle; never click or automate a verification challenge.
         await asyncio.sleep(2)

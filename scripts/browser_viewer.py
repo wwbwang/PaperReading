@@ -7,6 +7,7 @@ import mimetypes
 import socket
 from contextlib import suppress
 from http import HTTPStatus
+from http.client import HTTPConnection, HTTPException
 from http.cookies import CookieError, SimpleCookie
 from pathlib import Path
 from threading import Thread
@@ -49,8 +50,6 @@ def read_asset(root, request_path):
 async def serve_viewer(token, port, vnc_port, asset_root):
     from websockets.asyncio.server import serve
 
-    viewer_page = await asyncio.to_thread((ROOT / "scripts/browser_viewer.html").read_bytes)
-
     async def request(connection, request):
         parts = urlsplit(request.path)
         keys = parse_qs(parts.query).get("key", [])
@@ -67,9 +66,6 @@ async def serve_viewer(token, port, vnc_port, asset_root):
             response = connection.respond(HTTPStatus.FORBIDDEN, "Invalid browser origin")
         elif parts.path == "/":
             response = connection.respond(HTTPStatus.OK, "")
-            response.body = viewer_page
-            del response.headers["Content-Type"]
-            response.headers["Content-Type"] = "text/html; charset=utf-8"
         else:
             asset = await asyncio.to_thread(read_asset, asset_root, request.path)
             response = connection.respond(HTTPStatus.OK if asset else HTTPStatus.NOT_FOUND, "")
@@ -114,6 +110,32 @@ async def serve_viewer(token, port, vnc_port, asset_root):
                        select_subprotocol=lambda connection, protocols: "binary" if "binary" in protocols else None)
 
 
+def serve_browser_page(handler, port, query):
+    # Keep the frontend reloadable independently of the long-lived Chrome session.
+    upstream = HTTPConnection("127.0.0.1", port, timeout=5)
+    try:
+        upstream.request("GET", "/?" + query if query else "/",
+                         headers={"Cookie": handler.headers.get("Cookie", ""), "Connection": "close"})
+        response = upstream.getresponse()
+        if response.status == HTTPStatus.OK:
+            body = (ROOT / "scripts/browser_viewer.html").read_bytes()
+            content_type = "text/html; charset=utf-8"
+        else:
+            body = response.read()
+            content_type = response.headers.get("Content-Type", "text/plain; charset=utf-8")
+        handler.send_response(response.status)
+        for header in ("Location", "Set-Cookie", "Cache-Control", "Referrer-Policy", "X-Content-Type-Options"):
+            if header in response.headers:
+                handler.send_header(header, response.headers[header])
+        handler.send_header("Content-Type", content_type)
+        handler.send_header("Content-Length", str(len(body)))
+        handler.end_headers()
+        with suppress(OSError):
+            handler.wfile.write(body)
+    finally:
+        upstream.close()
+
+
 def proxy_browser(handler):
     """Proxy only the local viewer; never expose CDP or the browser profile."""
     try:
@@ -123,12 +145,15 @@ def proxy_browser(handler):
         port = state["viewer_port"]
         if not isinstance(port, int) or not 1 <= port <= 65535:
             raise ValueError("Invalid viewer port")
+        parts = urlsplit(handler.path)
+        if parts.path == "/browser/":
+            serve_browser_page(handler, port, parts.query)
+            return
         upstream = socket.create_connection(("127.0.0.1", port), timeout=5)
-    except (OSError, ValueError, KeyError):
+    except (OSError, HTTPException, ValueError, KeyError):
         handler.send_error(503, "Start the browser with python scripts/browser_session.py start")
         return
     handler.close_connection = True
-    parts = urlsplit(handler.path)
     target = parts.path[len("/browser"):] or "/"
     if parts.query:
         target += "?" + parts.query
