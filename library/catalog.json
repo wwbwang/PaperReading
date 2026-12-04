@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T04:28:32.498699+00:00",
+  "generated_at": "2026-12-04T04:35:49.141760+00:00",
   "venues": 24,
   "datasets": [
     {
@@ -122,9 +122,9 @@
       "message": "已缓存公开记录；字段覆盖见下方统计。",
       "abstract_supplement": "library/abstracts/accv-2026.jsonl",
       "keyword_supplement": "library/keywords/accv-2026.jsonl",
-      "sha256": "b1347d9007a13882f391ecd0bed10f79df3af869c8754bad920285695ba1b1b1",
+      "sha256": "e48ea2cec275c4f80ecfb62f344eb0f6f16d2d96e314c5c0cddee3a8ecd4711e",
       "paper_count": 378,
-      "preprint_abstract_count": 36,
+      "preprint_abstract_count": 37,
       "abstract_count": 129,
       "external_abstract_count": 2,
       "author_count": 378,
@@ -136,7 +136,7 @@
       ],
       "program_supplement": "library/presentations/accv-2026-papers.jsonl",
       "manifest_path": "library/accv/2026/manifest.json",
-      "manifest_sha256": "0640a239c5aa2ec8f524f8c31750cc7358893f183c15f9153bfeb3d619cce8ec",
+      "manifest_sha256": "b45603f02d1b399c3220965fa675321ee4a80a304244aa173e6e5e4f50b8a931",
       "raw_response_count": 2
     },
     {
@@ -384,7 +384,7 @@
       "source_label": "会议官方录用名单／论文集",
       "status": "available",
       "message": "已缓存公开记录；字段覆盖见下方统计。",
-      "sha256": "63a5a1ff739b381061ddba12e5852760705cc962da65ee8a39f967f70d596610",
+      "sha256": "40faf56ff353efe9b4c2b3d73a42cd956cde23148ed5799037a97deef63d0e79",
       "paper_count": 405,
       "abstract_count": 405,
       "author_count": 405,
@@ -395,7 +395,7 @@
       "preprint_abstract_count": 0,
       "external_abstract_count": 0,
       "manifest_path": "library/bmvc/2026/manifest.json",
-      "manifest_sha256": "eb5e90619537fcbe23e572c0b32cd9abffc3d8b766234ea2b6ec55c600a40641",
+      "manifest_sha256": "7f226ed7401ae0b03716e2bb01e6ab65fa8713b78ee7dd6ff049a4864f606c53",
       "raw_response_count": 1
     },
     {
@@ -4676,7 +4676,7 @@
       "source_label": "Paper Copilot 公开镜像",
       "status": "available",
       "message": "已缓存公开记录；字段覆盖见下方统计。",
-      "sha256": "abb1d43cf5d8cdbc155b0bce8cc6b5bf62c7195fac84b49a213be8ed54fa132c",
+      "sha256": "2294997d4a5bb0196009fc84a99b0d86185635482eb0a744cbed8e309e113e7b",
       "paper_count": 9136,
       "abstract_count": 9134,
       "author_count": 9110,
@@ -4688,7 +4688,7 @@
       "external_abstract_count": 0,
       "keyword_supplement": "library/keywords/neurips-2026.jsonl",
       "manifest_path": "library/neurips/2026/manifest.json",
-      "manifest_sha256": "b83243cfa7fd2680dc556ae5bca20831b8b5d02fb1836d33b9f7ced0ce4b0d74",
+      "manifest_sha256": "b15084b5643a5cde50a1e1d45eb1352464e70596da2d0522089c221342f69f0b",
       "raw_response_count": 1
     },
     {
@@ -5889,13 +5889,13 @@
       "keyword_count": 0,
       "scored_count": 0,
       "source_label": "会议官方录用名单",
-      "sha256": "4134c4704516912b0aaf3fe35498966064d028f275c23cd7e7cfcdc8d1c73231",
+      "sha256": "a3fa976fe51c2c4735024b122357246a46bfd5dc81b90e1ceabe0926e0a23516",
       "program_supplement": "library/presentations/wacv-2027-papers.jsonl",
       "abstract_supplement": "library/abstracts/wacv-2027.jsonl",
       "preprint_abstract_count": 0,
       "external_abstract_count": 0,
       "manifest_path": "library/wacv/2027/manifest.json",
-      "manifest_sha256": "ee813b92648fc285253a955037bb41a66f74aae8eee062b11d5dc659463d8b72",
+      "manifest_sha256": "2ae1542cddbd20d83e1cbc0b711b593285d1510e23985cc2f6242ea630cf334a",
       "raw_response_count": 1
     }
   ]

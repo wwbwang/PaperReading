@@ -22,5 +22,14 @@
       "source_sha256": "b8dd7e31cb18a830edf165c695999c0f3116376373ded9a79b150e96a307a4ba",
       "version_submitted": "2026-12-02T13:04:38Z"
     }
+  },
+  "bmvc-2026-773": {
+    "arxiv_url": "https://arxiv.org/abs/2612.05275v1",
+    "arxiv_title": "Continual Concept Erasure and Restoration of Diffusion Models",
+    "arxiv_author_roster_hash": "ce409c9a7da35d8c81e440a2113d6ef42edb2716ecbdbc653ba6e8336d70c331",
+    "verification_urls": [
+      "https://www.bmva.org/bmvc/2026/proceedings/papers/paper_00773.html",
+      "https://arxiv.org/abs/2612.05275v1"
+    ]
   }
 }

@@ -113,7 +113,14 @@
       "title": "Multi-Object Vector Sketch Animation via Occlusion Resolution and Motion Planning Choreography",
       "url": "https://actrinh.github.io/OmniScribble/",
       "verified_at": "2026-12-01"
-    }
+    },
+    "arxiv_url": "https://arxiv.org/abs/2612.05301v1",
+    "arxiv_title": "Multi-Object Vector Sketch Animation via Occlusion Resolution and Motion Planning Choreography",
+    "arxiv_author_roster_hash": "637f7fa648521b0ccae5dc6b60b8d5e147c74f6368238c82c423afc173d09fc3",
+    "verification_urls": [
+      "https://wacv.thecvf.com/virtual/2027/poster/2315",
+      "https://arxiv.org/abs/2612.05301v1"
+    ]
   },
   "0a54171df7cc1d3081a6c6e0": {
     "arxiv_url": "https://arxiv.org/abs/2606.01612v1",
@@ -2964,5 +2971,14 @@
       "evidence_url": "https://wacv.thecvf.com/Conferences/2027/AcceptedPapers#:~:text=Follow%20My%20Eyes%3A%20Backdoor%20Attacks%20on%20Goal-Directed%20Scanpath%20Prediction",
       "verified_at": "2026-12-04"
     }
+  },
+  "7b1f5cf5df34a0b5d16336e5": {
+    "arxiv_url": "https://arxiv.org/abs/2612.05238v1",
+    "arxiv_title": "Localizing Temporal Errors in AI-Generated Videos via JEPA Predictive Inconsistency",
+    "arxiv_author_roster_hash": "3e1c81b35a616eaa63aa2d8eba9c54ffa1e4e648335fe2e2ca66da819e195b61",
+    "verification_urls": [
+      "https://wacv.thecvf.com/virtual/2027/poster/2181",
+      "https://arxiv.org/abs/2612.05238v1"
+    ]
   }
 }

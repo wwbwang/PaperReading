@@ -1213,5 +1213,14 @@
       "source_sha256": "778e19f3e7eee6c398614369ad5f92af6d8f7ba681b837c9ac3bb11adccc904f",
       "version_submitted": "2026-12-02T05:55:48Z"
     }
+  },
+  "fIeZ5Iz3sZ": {
+    "arxiv_url": "https://arxiv.org/abs/2612.04966v1",
+    "arxiv_title": "Feature-Mesh: Semantic Mesh Reconstruction for Open-Vocabulary 3D Segmentation within One Minute",
+    "arxiv_author_roster_hash": "cc0be6a46c937cac2f71df12cd20b2e8acf99a938bb95fabe3bb3e4b0dfcc2f1",
+    "verification_urls": [
+      "https://accv2026.org/conference-program/#poster-1:~:text=P1-5",
+      "https://arxiv.org/abs/2612.04966v1"
+    ]
   }
 }

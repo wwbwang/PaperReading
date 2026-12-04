@@ -50872,7 +50872,14 @@
       "url": "https://mjtrace.github.io/DORE/",
       "label": "官方日程列出的资源",
       "evidence_url": "https://neurips.cc/virtual/2026/poster/153324"
-    }
+    },
+    "arxiv_url": "https://arxiv.org/abs/2612.05063v1",
+    "arxiv_title": "Distributional Estimation of 3D Object Orientation",
+    "arxiv_author_roster_hash": "cdb45d8e28764c099e070d25c70cdeea905f82389be83af4554aea75c632f3fe",
+    "verification_urls": [
+      "https://neurips.cc/virtual/2026/poster/153324",
+      "https://arxiv.org/abs/2612.05063v1"
+    ]
   },
   "XvDLyFw8OO": {
     "related_source": {
@@ -59350,7 +59357,14 @@
       "url": "https://weiqi-zhang.github.io/GAMMA",
       "label": "官方日程列出的资源",
       "evidence_url": "https://neurips.cc/virtual/2026/poster/155397"
-    }
+    },
+    "arxiv_url": "https://arxiv.org/abs/2612.04905v1",
+    "arxiv_title": "GAMMA: A Feed-Forward 4D Gaussian Reconstruction Model for Novel View Synthesis of Monocular Videos",
+    "arxiv_author_roster_hash": "d92f7300db1e25e88da7516f785f73fd4e649a4e66a5ca9ad88b6570b14a4f3e",
+    "verification_urls": [
+      "https://neurips.cc/virtual/2026/poster/155397",
+      "https://arxiv.org/abs/2612.04905v1"
+    ]
   },
   "RcH4CFYczG": {
     "related_source": {
@@ -82903,7 +82917,14 @@
       "url": "https://neurips.cc/media/PosterPDFs/NeurIPS%202026/151724.png",
       "label": "NeurIPS 官方海报",
       "evidence_url": "https://neurips.cc/virtual/2026/poster/151724"
-    }
+    },
+    "arxiv_url": "https://arxiv.org/abs/2612.05240v1",
+    "arxiv_title": "Trustworthy and Efficient Map-Free LiDAR Localization via Scan-Pose Alignment and Flow-Matching",
+    "arxiv_author_roster_hash": "cd834ecb362600d428afb554f75dfbc7e11c5b33e859d6b0a52c074a80a6f073",
+    "verification_urls": [
+      "https://neurips.cc/virtual/2026/poster/151724",
+      "https://arxiv.org/abs/2612.05240v1"
+    ]
   },
   "YNBa2nmHd0": {
     "related_source": {
@@ -87499,5 +87520,32 @@
       "url": "https://neurips.cc/media/PosterPDFs/NeurIPS%202026/148812.png",
       "label": "NeurIPS 官方海报"
     }
+  },
+  "ChIexaZeP5": {
+    "arxiv_url": "https://arxiv.org/abs/2612.04922v1",
+    "arxiv_title": "Coarse-to-Refine: Trajectory Self-Refinement in Single Autoregressive Pass for Driving VLA",
+    "arxiv_author_roster_hash": "880589f3b2e4c63e7559f98ce0796aea982ddf05c0da5130f4d20c705ab3d39c",
+    "verification_urls": [
+      "https://neurips.cc/virtual/2026/poster/154559",
+      "https://arxiv.org/abs/2612.04922v1"
+    ]
+  },
+  "GJtLZ5sLOQ": {
+    "arxiv_url": "https://arxiv.org/abs/2612.04859v1",
+    "arxiv_title": "Does Inference-Time Reasoning Really Improve Video Understanding?",
+    "arxiv_author_roster_hash": "b763424f4a3ba147a8e19166e657822b08092a523f836dc1ff131ba2412c6c7c",
+    "verification_urls": [
+      "https://neurips.cc/virtual/2026/poster/154086",
+      "https://arxiv.org/abs/2612.04859v1"
+    ]
+  },
+  "M04rf81e1H": {
+    "arxiv_url": "https://arxiv.org/abs/2612.04777v1",
+    "arxiv_title": "WorldPrism: 3D Consistency for Video World Models via Bidirectional Cross-Space Verification",
+    "arxiv_author_roster_hash": "1fc176803b9ea1980f6feb817f791d285857442b3c0d114f5fccb5ce2b3977d2",
+    "verification_urls": [
+      "https://neurips.cc/virtual/2026/poster/153356",
+      "https://arxiv.org/abs/2612.04777v1"
+    ]
   }
 }
