@@ -27,6 +27,24 @@ def record(**overrides):
 
 
 class SnapshotPublicationTest(unittest.TestCase):
+    def test_restored_mirror_reuses_verified_provenance_without_network(self):
+        with tempfile.TemporaryDirectory() as directory:
+            output = Path(directory)
+            raw = output / "raw"
+            raw.mkdir()
+            payload = json.dumps([record(rating="1;2;3")]).encode()
+            (raw / "papercopilot.json").write_bytes(payload)
+            provenance = {**PROVENANCE, "conference": "ICLR 2027", "official_coverage_verified": False,
+                          "url": "https://media.githubusercontent.com/iclr/iclr2027.json",
+                          "sha256": hashlib.sha256(payload).hexdigest()}
+            (output / "manifest.json").write_text(json.dumps({"provenance": provenance}))
+            fetcher = Mock()
+            manifest = sync.sync_snapshot(fetcher, output, "papercopilot", False, 100, "main", 2027)
+            self.assertEqual(fetcher.mock_calls, [])
+            self.assertEqual(manifest["provenance"], provenance)
+            self.assertEqual(manifest["rating_count"], 3)
+            self.assertEqual(json.loads((raw / "papercopilot_source.json").read_text()), provenance)
+
     def test_official_sync_keeps_private_fields_out_of_cache_and_export(self):
         def official_note():
             restricted = {"readers": ["chairs"]}

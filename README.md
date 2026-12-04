@@ -353,6 +353,8 @@ python scripts/backup_papers.py restore .runtime/review-backups/paper-snapshots.
 
 恢复后的文件按原路径放进对应版本的仓库，即可用现有构建命令重建。公开审稿正文使用上面的独立备份。
 
+对于恢复出的 ICLR 镜像，运行 `python scripts/sync_iclr.py --year 2027 --source papercopilot --output /path/to/new-restore-directory/iclr2027` 可直接从本地重新导出论文和评分。命令从快照清单恢复镜像来源并核对原始文件的 SHA-256。12 月 4 日从本地备份独立恢复了 218 个文件，并在没有网络请求的情况下复现了 ICLR 2027 的 JSONL、论文 CSV 和评分 CSV 校验值。
+
 2026-12-01 在独立临时目录完成恢复演练，校验了 217 个论文快照与来源文件，以及 213 个审稿备份文件。论文备份对应 09:50 UTC 的目录，已从恢复结果确认 Pattern Recognition 的跨年迁移与 Hidden-Shot 的摘要及链接。审稿备份包含 7 个 SQLite 数据库和 98,714 条缓存记录，其中含已核对但无公开正文的记录。
 
 2026-12-02 重新打包并在独立目录完整恢复后才替换上述两份备份。论文包的 217 个快照及来源文件与 13:12 UTC 的目录对应，覆盖 156,010 条记录。审稿包通过 213 个文件的校验，7 个 SQLite 数据库合计 98,714 条缓存记录。

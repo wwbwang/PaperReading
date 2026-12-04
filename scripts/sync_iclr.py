@@ -370,6 +370,14 @@ def sync_snapshot(fetcher, output, source, refresh, page_size, track, year):
             for name in MIRROR_FILES:
                 if (output / name).is_file():
                     (staging / name).hardlink_to(output / name)
+            # Paper backups store the mirror provenance in the exported manifest.
+            provenance_path = staging / "raw/papercopilot_source.json"
+            manifest_path = output / "manifest.json"
+            if (not refresh and not provenance_path.exists() and manifest_path.is_file()
+                    and (staging / "raw/papercopilot.json").is_file()):
+                recorded = json.loads(manifest_path.read_text()).get("provenance", {})
+                if recorded.get("source") == "papercopilot":
+                    save_json(provenance_path, recorded)
             records, provenance = mirror_records(fetcher, staging / "raw", refresh, year)
             mirror_files = MIRROR_FILES
         manifest = export(records, provenance, staging, track, year)
