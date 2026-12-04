@@ -940,6 +940,8 @@ ICCV 2025 主会再核实 184 篇作者关键词，该届累计 630 篇。CoTrac
 
 12 月 4 日完成 TPAMI 2025 本地 778 条出版记录的逐篇核对。最后 278 次请求补入 277 篇作者关键词。该届共 774 篇有作者关键词，4 篇的出版页面未列作者关键词。按论文 DOI、署名和作者仓库核对后，恢复 Gauging-δ 题名中缺失的 δ，保留已索引的旧写法。[Burst Image Restoration and Enhancement 作者关键词](https://ieeexplore.ieee.org/abstract/document/10409532/keywords) · [MB-TaylorFormer V2 作者关键词](https://ieeexplore.ieee.org/abstract/document/10962317/keywords) · [Gauging-δ 作者仓库](https://github.com/design-zeng/Gauging-delta)
 
+12 月 4 日从 IEEE Xplore 再核实 TPAMI 2026 的 664 篇和 TCI 2025 的 14 篇作者关键词。两届分别累计 1,224 篇和 18 篇带作者关键词。TPAMI 本批已复核 667 个出版页面，有 3 篇的页面未提供作者关键词，另外 140 个页面待查；TCI 2025 另有 110 个待查。两批均因响应传输中断提前结束，后续采集可从现有缓存续跑。公开元数据下载遇到响应截断时会在原连接方式上重试一次，只写入完整响应。 [IEEE 作者关键词示例](https://ieeexplore.ieee.org/abstract/document/11774959/keywords)
+
 从 IEEE Xplore 为 WACV 2026 再核实 255 篇作者关键词，该届累计 366 篇。PointSt3R、Conditional Fréchet Distance、VLMs Guided Interpretable Decision Making 和 DuPLUS 的 IEEE 题名经 DOI、文章编号和完整署名核对后加入搜索。 [PointSt3R 出版登记](https://doi.org/10.1109/wacv61042.2026.00717) · [DuPLUS 作者关键词](https://ieeexplore.ieee.org/abstract/document/11492698/keywords)
 
 12 月 4 日补查 WACV 2026 其余 465 篇的 IEEE 页面，新增 253 篇作者关键词，该届 831 篇中有 619 篇提供作者关键词。212 篇的出版页面未提供该字段，词云从题名和摘要提取这些论文的主题。另核实 3 个可搜索的 IEEE 题名变体。独立恢复备份的 218 个文件后，核对到 156,249 篇论文，其中 101,517 篇有关键词。 [FlowMorph 作者关键词](https://ieeexplore.ieee.org/abstract/document/11492152/keywords)
