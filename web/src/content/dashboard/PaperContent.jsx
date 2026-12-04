@@ -97,7 +97,7 @@ export function DetailBody({ paper, metadata, detail }) {
       : <PaperAbstract text={detail.abstract || detail.preprint_abstract} fallback={missingAbstractNotice(metadata, paper)} />}
     {!detail.abstract && detail.preprint_url && <a className="iclr-abstract-source" href={detail.preprint_url} target="_blank" rel="noopener noreferrer">{detail.preprint_source} ↗</a>}
     {abstractNoticeUrl && <a className="iclr-abstract-source" href={abstractNoticeUrl} target="_blank" rel="noopener noreferrer">出版页面 ↗</a>}
-    {detail.abstract_url
+    {detail.abstract_url && detail.abstract_url !== detail.paper_url
       ? <a className="iclr-abstract-source" href={detail.abstract_url} target="_blank" rel="noopener noreferrer">{detail.abstract_source || "摘要来源"} ↗</a>
       : detail.abstract_source && <span className="iclr-muted">摘要来源 · {detail.abstract_source}</span>}
     <h3>审稿评分与意见</h3>
