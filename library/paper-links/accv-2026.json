@@ -1080,6 +1080,15 @@
       "url": "https://github.com/MRifqiFz/MSO-Diff",
       "label": "作者仓库（暂未发布代码）",
       "evidence_url": "https://arxiv.org/abs/2612.01052v1"
+    },
+    "arxiv_url": "https://arxiv.org/abs/2612.01052v1",
+    "arxiv_title": "MSO-Diff: Tuning-Free Controlled Multi-Subject and Multi-Object Personalization in Text-to-Image Diffusion Models",
+    "arxiv_author_roster_hash": "2fe87a979db05f9d9210cca51de1f36c69f1b25fcd53e8173589d933422ad715",
+    "arxiv_source_url": "https://api.datacite.org/dois/10.48550/arxiv.2612.01052",
+    "arxiv_evidence": {
+      "source_url": "https://api.datacite.org/dois?query=doi%3A%28%2210.48550%2Farxiv.2411.07107%22+OR+%2210.48550%2Farxiv.2509.10439%22+OR+%2210.48550%2Farxiv.2511.19963%22+OR+%2210.48550%2Farxiv.2601.21592%22+OR+%2210.48550%2Farxiv.2602.04300%22+OR+%2210.48550%2Farxiv.2603.00296%22+OR+%2210.48550%2Farxiv.2604.02073%22+OR+%2210.48550%2Farxiv.2609.01886%22+OR+%2210.48550%2Farxiv.2611.34207%22+OR+%2210.48550%2Farxiv.2611.34220%22+OR+%2210.48550%2Farxiv.2611.34467%22+OR+%2210.48550%2Farxiv.2611.34795%22+OR+%2210.48550%2Farxiv.2611.35954%22+OR+%2210.48550%2Farxiv.2611.36853%22+OR+%2210.48550%2Farxiv.2611.37251%22+OR+%2210.48550%2Farxiv.2611.38384%22+OR+%2210.48550%2Farxiv.2611.38564%22+OR+%2210.48550%2Farxiv.2611.39441%22+OR+%2210.48550%2Farxiv.2611.39443%22+OR+%2210.48550%2Farxiv.2611.40302%22+OR+%2210.48550%2Farxiv.2612.00333%22+OR+%2210.48550%2Farxiv.2612.00898%22+OR+%2210.48550%2Farxiv.2612.01052%22+OR+%2210.48550%2Farxiv.2612.01865%22+OR+%2210.48550%2Farxiv.2612.02608%22+OR+%2210.48550%2Farxiv.2612.02640%22+OR+%2210.48550%2Farxiv.2612.02676%22+OR+%2210.48550%2Farxiv.2612.02684%22+OR+%2210.48550%2Farxiv.2612.02840%22+OR+%2210.48550%2Farxiv.2612.03041%22%29&page%5Bsize%5D=30&disable-facets=true",
+      "source_sha256": "b8dd7e31cb18a830edf165c695999c0f3116376373ded9a79b150e96a307a4ba",
+      "version_submitted": "2026-12-01T06:01:43Z"
     }
   },
   "I1uTyC8Uoe": {
@@ -1181,6 +1190,17 @@
       "evidence_url": "https://accv2026.org/conference-program/#poster-1:~:text=P1-79",
       "verified_at": "2026-12-03",
       "verification_note": "第一作者的 ACCV 2026 录取说明与官方日程中的完整题名和七位作者一致。"
+    }
+  },
+  "pt9kowGSCz": {
+    "arxiv_url": "https://arxiv.org/abs/2612.03217v1",
+    "arxiv_title": "Beyond Single Sentences: Composed Image Retrieval with Long-Form Modification Texts",
+    "arxiv_author_roster_hash": "9009af3d20182295034989720f81d4c72fda647992ce0148ae789438374abffa",
+    "arxiv_source_url": "https://api.datacite.org/dois/10.48550/arxiv.2612.03217",
+    "arxiv_evidence": {
+      "source_url": "https://api.datacite.org/dois?query=doi%3A%28%2210.48550%2Farxiv.2612.03084%22+OR+%2210.48550%2Farxiv.2612.03163%22+OR+%2210.48550%2Farxiv.2612.03206%22+OR+%2210.48550%2Farxiv.2612.03217%22+OR+%2210.48550%2Farxiv.2612.03226%22+OR+%2210.48550%2Farxiv.2612.03295%22+OR+%2210.48550%2Farxiv.2612.03299%22+OR+%2210.48550%2Farxiv.2612.03339%22+OR+%2210.48550%2Farxiv.2612.03713%22+OR+%2210.48550%2Farxiv.2612.03899%22+OR+%2210.48550%2Farxiv.2612.04051%22+OR+%2210.48550%2Farxiv.2612.04098%22+OR+%2210.48550%2Farxiv.2612.04159%22+OR+%2210.48550%2Farxiv.2612.04353%22%29&page%5Bsize%5D=14&disable-facets=true",
+      "source_sha256": "778e19f3e7eee6c398614369ad5f92af6d8f7ba681b837c9ac3bb11adccc904f",
+      "version_submitted": "2026-12-02T05:55:48Z"
     }
   }
 }

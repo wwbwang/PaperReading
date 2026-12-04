@@ -1655,5 +1655,16 @@
       "evidence_url": "https://www.sciencedirect.com/science/article/abs/pii/S0031320326011349",
       "verified_at": "2026-12-03"
     }
+  },
+  "46249b06a49f6000e782727c": {
+    "arxiv_url": "https://arxiv.org/abs/2611.34467v1",
+    "arxiv_title": "Attacking hard-label large vision–language models with model-sensitive adversarial patch designs",
+    "arxiv_author_roster_hash": "1032aae963c071903d0b4f83d9415d5bdfc22d723b382833636558c1831162b6",
+    "arxiv_source_url": "https://api.datacite.org/dois/10.48550/arxiv.2611.34467",
+    "arxiv_evidence": {
+      "source_url": "https://api.datacite.org/dois?query=doi%3A%28%2210.48550%2Farxiv.2411.07107%22+OR+%2210.48550%2Farxiv.2509.10439%22+OR+%2210.48550%2Farxiv.2511.19963%22+OR+%2210.48550%2Farxiv.2601.21592%22+OR+%2210.48550%2Farxiv.2602.04300%22+OR+%2210.48550%2Farxiv.2603.00296%22+OR+%2210.48550%2Farxiv.2604.02073%22+OR+%2210.48550%2Farxiv.2609.01886%22+OR+%2210.48550%2Farxiv.2611.34207%22+OR+%2210.48550%2Farxiv.2611.34220%22+OR+%2210.48550%2Farxiv.2611.34467%22+OR+%2210.48550%2Farxiv.2611.34795%22+OR+%2210.48550%2Farxiv.2611.35954%22+OR+%2210.48550%2Farxiv.2611.36853%22+OR+%2210.48550%2Farxiv.2611.37251%22+OR+%2210.48550%2Farxiv.2611.38384%22+OR+%2210.48550%2Farxiv.2611.38564%22+OR+%2210.48550%2Farxiv.2611.39441%22+OR+%2210.48550%2Farxiv.2611.39443%22+OR+%2210.48550%2Farxiv.2611.40302%22+OR+%2210.48550%2Farxiv.2612.00333%22+OR+%2210.48550%2Farxiv.2612.00898%22+OR+%2210.48550%2Farxiv.2612.01052%22+OR+%2210.48550%2Farxiv.2612.01865%22+OR+%2210.48550%2Farxiv.2612.02608%22+OR+%2210.48550%2Farxiv.2612.02640%22+OR+%2210.48550%2Farxiv.2612.02676%22+OR+%2210.48550%2Farxiv.2612.02684%22+OR+%2210.48550%2Farxiv.2612.02840%22+OR+%2210.48550%2Farxiv.2612.03041%22%29&page%5Bsize%5D=30&disable-facets=true",
+      "source_sha256": "b8dd7e31cb18a830edf165c695999c0f3116376373ded9a79b150e96a307a4ba",
+      "version_submitted": "2026-11-25T14:36:46Z"
+    }
   }
 }

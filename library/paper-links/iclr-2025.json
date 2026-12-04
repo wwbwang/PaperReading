@@ -19773,6 +19773,15 @@
       "evidence_url": "https://iclr.cc/virtual/2025/poster/29163",
       "url": "https://iclr.cc/media/PosterPDFs/ICLR%202025/29163.png",
       "label": "ICLR 官方海报"
+    },
+    "arxiv_url": "https://arxiv.org/abs/2411.07107v4",
+    "arxiv_title": "Training Neural Networks as Recognizers of Formal Languages",
+    "arxiv_author_roster_hash": "b2c21c2380a9fa8f68113c6653b7cd6189bad36d73e8bbf615e81d997cb8e6ff",
+    "arxiv_source_url": "https://api.datacite.org/dois/10.48550/arxiv.2411.07107",
+    "arxiv_evidence": {
+      "source_url": "https://api.datacite.org/dois?query=doi%3A%28%2210.48550%2Farxiv.2411.07107%22+OR+%2210.48550%2Farxiv.2509.10439%22+OR+%2210.48550%2Farxiv.2511.19963%22+OR+%2210.48550%2Farxiv.2601.21592%22+OR+%2210.48550%2Farxiv.2602.04300%22+OR+%2210.48550%2Farxiv.2603.00296%22+OR+%2210.48550%2Farxiv.2604.02073%22+OR+%2210.48550%2Farxiv.2609.01886%22+OR+%2210.48550%2Farxiv.2611.34207%22+OR+%2210.48550%2Farxiv.2611.34220%22+OR+%2210.48550%2Farxiv.2611.34467%22+OR+%2210.48550%2Farxiv.2611.34795%22+OR+%2210.48550%2Farxiv.2611.35954%22+OR+%2210.48550%2Farxiv.2611.36853%22+OR+%2210.48550%2Farxiv.2611.37251%22+OR+%2210.48550%2Farxiv.2611.38384%22+OR+%2210.48550%2Farxiv.2611.38564%22+OR+%2210.48550%2Farxiv.2611.39441%22+OR+%2210.48550%2Farxiv.2611.39443%22+OR+%2210.48550%2Farxiv.2611.40302%22+OR+%2210.48550%2Farxiv.2612.00333%22+OR+%2210.48550%2Farxiv.2612.00898%22+OR+%2210.48550%2Farxiv.2612.01052%22+OR+%2210.48550%2Farxiv.2612.01865%22+OR+%2210.48550%2Farxiv.2612.02608%22+OR+%2210.48550%2Farxiv.2612.02640%22+OR+%2210.48550%2Farxiv.2612.02676%22+OR+%2210.48550%2Farxiv.2612.02684%22+OR+%2210.48550%2Farxiv.2612.02840%22+OR+%2210.48550%2Farxiv.2612.03041%22%29&page%5Bsize%5D=30&disable-facets=true",
+      "source_sha256": "b8dd7e31cb18a830edf165c695999c0f3116376373ded9a79b150e96a307a4ba",
+      "version_submitted": "2026-12-01T23:03:58Z"
     }
   },
   "aWXnKanInf": {

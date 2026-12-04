@@ -52149,6 +52149,15 @@
       "url": "https://yang-gwon2.github.io/UMVP/",
       "label": "官方日程列出的资源",
       "evidence_url": "https://neurips.cc/virtual/2026/poster/155292"
+    },
+    "arxiv_url": "https://arxiv.org/abs/2612.04098v1",
+    "arxiv_title": "U-MVP: Encode Locally, Decode Globally for Feed-Forward 3D Gaussian Splatting",
+    "arxiv_author_roster_hash": "ab53d7e2eebc687290cc310340b763b6a70c4d39718eff99a2f85acc0052d0f7",
+    "arxiv_source_url": "https://api.datacite.org/dois/10.48550/arxiv.2612.04098",
+    "arxiv_evidence": {
+      "source_url": "https://api.datacite.org/dois?query=doi%3A%28%2210.48550%2Farxiv.2612.03084%22+OR+%2210.48550%2Farxiv.2612.03163%22+OR+%2210.48550%2Farxiv.2612.03206%22+OR+%2210.48550%2Farxiv.2612.03217%22+OR+%2210.48550%2Farxiv.2612.03226%22+OR+%2210.48550%2Farxiv.2612.03295%22+OR+%2210.48550%2Farxiv.2612.03299%22+OR+%2210.48550%2Farxiv.2612.03339%22+OR+%2210.48550%2Farxiv.2612.03713%22+OR+%2210.48550%2Farxiv.2612.03899%22+OR+%2210.48550%2Farxiv.2612.04051%22+OR+%2210.48550%2Farxiv.2612.04098%22+OR+%2210.48550%2Farxiv.2612.04159%22+OR+%2210.48550%2Farxiv.2612.04353%22%29&page%5Bsize%5D=14&disable-facets=true",
+      "source_sha256": "778e19f3e7eee6c398614369ad5f92af6d8f7ba681b837c9ac3bb11adccc904f",
+      "version_submitted": "2026-12-02T16:19:54Z"
     }
   },
   "6afj7vl5xr": {
@@ -52270,6 +52279,15 @@
       "evidence_url": "https://neurips.cc/virtual/2026/poster/155340",
       "url": "https://neurips.cc/media/neurips-2026/Slides/155340_NYlqfWw.pdf",
       "label": "NeurIPS 官方幻灯片"
+    },
+    "arxiv_url": "https://arxiv.org/abs/2611.38384v1",
+    "arxiv_title": "REINS: Learning Inertia-Induced Geometry for Physics-Consistent Motion Representation in Clinical Gait Phenotyping",
+    "arxiv_author_roster_hash": "f69bdfa491460ed5975b1c17cefaabf6c9d0bba4605e734b07903c0bd27e3993",
+    "arxiv_source_url": "https://api.datacite.org/dois/10.48550/arxiv.2611.38384",
+    "arxiv_evidence": {
+      "source_url": "https://api.datacite.org/dois?query=doi%3A%28%2210.48550%2Farxiv.2411.07107%22+OR+%2210.48550%2Farxiv.2509.10439%22+OR+%2210.48550%2Farxiv.2511.19963%22+OR+%2210.48550%2Farxiv.2601.21592%22+OR+%2210.48550%2Farxiv.2602.04300%22+OR+%2210.48550%2Farxiv.2603.00296%22+OR+%2210.48550%2Farxiv.2604.02073%22+OR+%2210.48550%2Farxiv.2609.01886%22+OR+%2210.48550%2Farxiv.2611.34207%22+OR+%2210.48550%2Farxiv.2611.34220%22+OR+%2210.48550%2Farxiv.2611.34467%22+OR+%2210.48550%2Farxiv.2611.34795%22+OR+%2210.48550%2Farxiv.2611.35954%22+OR+%2210.48550%2Farxiv.2611.36853%22+OR+%2210.48550%2Farxiv.2611.37251%22+OR+%2210.48550%2Farxiv.2611.38384%22+OR+%2210.48550%2Farxiv.2611.38564%22+OR+%2210.48550%2Farxiv.2611.39441%22+OR+%2210.48550%2Farxiv.2611.39443%22+OR+%2210.48550%2Farxiv.2611.40302%22+OR+%2210.48550%2Farxiv.2612.00333%22+OR+%2210.48550%2Farxiv.2612.00898%22+OR+%2210.48550%2Farxiv.2612.01052%22+OR+%2210.48550%2Farxiv.2612.01865%22+OR+%2210.48550%2Farxiv.2612.02608%22+OR+%2210.48550%2Farxiv.2612.02640%22+OR+%2210.48550%2Farxiv.2612.02676%22+OR+%2210.48550%2Farxiv.2612.02684%22+OR+%2210.48550%2Farxiv.2612.02840%22+OR+%2210.48550%2Farxiv.2612.03041%22%29&page%5Bsize%5D=30&disable-facets=true",
+      "source_sha256": "b8dd7e31cb18a830edf165c695999c0f3116376373ded9a79b150e96a307a4ba",
+      "version_submitted": "2026-11-28T00:11:22Z"
     }
   },
   "6JUgH59aJ1": {
@@ -63875,6 +63893,15 @@
       "evidence_url": "https://neurips.cc/virtual/2026/poster/152263",
       "url": "https://neurips.cc/media/neurips-2026/Slides/152263.pdf",
       "label": "NeurIPS 官方幻灯片"
+    },
+    "arxiv_url": "https://arxiv.org/abs/2612.03206v1",
+    "arxiv_title": "DoG: Sniffing Out Overconfidence in LLM Agents via Post-hoc Trajectory Restructuring",
+    "arxiv_author_roster_hash": "f413013c03d6c5500ccb60f35d3572102f7904183328c60016e4c2db49799e64",
+    "arxiv_source_url": "https://api.datacite.org/dois/10.48550/arxiv.2612.03206",
+    "arxiv_evidence": {
+      "source_url": "https://api.datacite.org/dois?query=doi%3A%28%2210.48550%2Farxiv.2612.03084%22+OR+%2210.48550%2Farxiv.2612.03163%22+OR+%2210.48550%2Farxiv.2612.03206%22+OR+%2210.48550%2Farxiv.2612.03217%22+OR+%2210.48550%2Farxiv.2612.03226%22+OR+%2210.48550%2Farxiv.2612.03295%22+OR+%2210.48550%2Farxiv.2612.03299%22+OR+%2210.48550%2Farxiv.2612.03339%22+OR+%2210.48550%2Farxiv.2612.03713%22+OR+%2210.48550%2Farxiv.2612.03899%22+OR+%2210.48550%2Farxiv.2612.04051%22+OR+%2210.48550%2Farxiv.2612.04098%22+OR+%2210.48550%2Farxiv.2612.04159%22+OR+%2210.48550%2Farxiv.2612.04353%22%29&page%5Bsize%5D=14&disable-facets=true",
+      "source_sha256": "778e19f3e7eee6c398614369ad5f92af6d8f7ba681b837c9ac3bb11adccc904f",
+      "version_submitted": "2026-12-02T05:39:32Z"
     }
   },
   "yZ8biwPKlA": {
@@ -66377,6 +66404,15 @@
       "evidence_url": "https://neurips.cc/virtual/2026/poster/156087",
       "url": "https://neurips.cc/media/PosterPDFs/NeurIPS%202026/156087.png",
       "label": "NeurIPS 官方海报"
+    },
+    "arxiv_url": "https://arxiv.org/abs/2611.35954v1",
+    "arxiv_title": "DexHLM: An Egocentric Dexterous Human Loco-Manipulation Dataset for Humanoids with Tactile Prediction",
+    "arxiv_author_roster_hash": "d448b2ad929a50e5e33b80fc06d589e1691cbaa21b47958c37198e00edd8ae22",
+    "arxiv_source_url": "https://api.datacite.org/dois/10.48550/arxiv.2611.35954",
+    "arxiv_evidence": {
+      "source_url": "https://api.datacite.org/dois?query=doi%3A%28%2210.48550%2Farxiv.2411.07107%22+OR+%2210.48550%2Farxiv.2509.10439%22+OR+%2210.48550%2Farxiv.2511.19963%22+OR+%2210.48550%2Farxiv.2601.21592%22+OR+%2210.48550%2Farxiv.2602.04300%22+OR+%2210.48550%2Farxiv.2603.00296%22+OR+%2210.48550%2Farxiv.2604.02073%22+OR+%2210.48550%2Farxiv.2609.01886%22+OR+%2210.48550%2Farxiv.2611.34207%22+OR+%2210.48550%2Farxiv.2611.34220%22+OR+%2210.48550%2Farxiv.2611.34467%22+OR+%2210.48550%2Farxiv.2611.34795%22+OR+%2210.48550%2Farxiv.2611.35954%22+OR+%2210.48550%2Farxiv.2611.36853%22+OR+%2210.48550%2Farxiv.2611.37251%22+OR+%2210.48550%2Farxiv.2611.38384%22+OR+%2210.48550%2Farxiv.2611.38564%22+OR+%2210.48550%2Farxiv.2611.39441%22+OR+%2210.48550%2Farxiv.2611.39443%22+OR+%2210.48550%2Farxiv.2611.40302%22+OR+%2210.48550%2Farxiv.2612.00333%22+OR+%2210.48550%2Farxiv.2612.00898%22+OR+%2210.48550%2Farxiv.2612.01052%22+OR+%2210.48550%2Farxiv.2612.01865%22+OR+%2210.48550%2Farxiv.2612.02608%22+OR+%2210.48550%2Farxiv.2612.02640%22+OR+%2210.48550%2Farxiv.2612.02676%22+OR+%2210.48550%2Farxiv.2612.02684%22+OR+%2210.48550%2Farxiv.2612.02840%22+OR+%2210.48550%2Farxiv.2612.03041%22%29&page%5Bsize%5D=30&disable-facets=true",
+      "source_sha256": "b8dd7e31cb18a830edf165c695999c0f3116376373ded9a79b150e96a307a4ba",
+      "version_submitted": "2026-11-26T11:44:18Z"
     }
   },
   "ejeR3w4yxG": {
@@ -67740,6 +67776,15 @@
       "url": "https://pace-embodied-robotics.github.io/",
       "label": "官方日程列出的资源",
       "evidence_url": "https://neurips.cc/virtual/2026/poster/149692"
+    },
+    "arxiv_url": "https://arxiv.org/abs/2612.04051v1",
+    "arxiv_title": "PACE: Progress Actively-internalized Conditioning Execution for Long-horizon Manipulation",
+    "arxiv_author_roster_hash": "db8f6bedb56d38fbaa142d2c00b72c617a0e7790e46b29f4b3b76cce3a19f19d",
+    "arxiv_source_url": "https://api.datacite.org/dois/10.48550/arxiv.2612.04051",
+    "arxiv_evidence": {
+      "source_url": "https://api.datacite.org/dois?query=doi%3A%28%2210.48550%2Farxiv.2612.03084%22+OR+%2210.48550%2Farxiv.2612.03163%22+OR+%2210.48550%2Farxiv.2612.03206%22+OR+%2210.48550%2Farxiv.2612.03217%22+OR+%2210.48550%2Farxiv.2612.03226%22+OR+%2210.48550%2Farxiv.2612.03295%22+OR+%2210.48550%2Farxiv.2612.03299%22+OR+%2210.48550%2Farxiv.2612.03339%22+OR+%2210.48550%2Farxiv.2612.03713%22+OR+%2210.48550%2Farxiv.2612.03899%22+OR+%2210.48550%2Farxiv.2612.04051%22+OR+%2210.48550%2Farxiv.2612.04098%22+OR+%2210.48550%2Farxiv.2612.04159%22+OR+%2210.48550%2Farxiv.2612.04353%22%29&page%5Bsize%5D=14&disable-facets=true",
+      "source_sha256": "778e19f3e7eee6c398614369ad5f92af6d8f7ba681b837c9ac3bb11adccc904f",
+      "version_submitted": "2026-12-02T15:53:23Z"
     }
   },
   "YRrJHyYg9F": {
@@ -72008,6 +72053,15 @@
       "evidence_url": "https://neurips.cc/virtual/2026/poster/153496",
       "url": "https://neurips.cc/media/PosterPDFs/NeurIPS%202026/153496.png",
       "label": "NeurIPS 官方海报"
+    },
+    "arxiv_url": "https://arxiv.org/abs/2612.02684v1",
+    "arxiv_title": "LogicDirector: Enforcing Temporal Composition in Text-to-Video Generation",
+    "arxiv_author_roster_hash": "20abfd2444dc0b8c206d532e00c9657cc55826d5b64b1b62cbd76d3abb2b5867",
+    "arxiv_source_url": "https://api.datacite.org/dois/10.48550/arxiv.2612.02684",
+    "arxiv_evidence": {
+      "source_url": "https://api.datacite.org/dois?query=doi%3A%28%2210.48550%2Farxiv.2411.07107%22+OR+%2210.48550%2Farxiv.2509.10439%22+OR+%2210.48550%2Farxiv.2511.19963%22+OR+%2210.48550%2Farxiv.2601.21592%22+OR+%2210.48550%2Farxiv.2602.04300%22+OR+%2210.48550%2Farxiv.2603.00296%22+OR+%2210.48550%2Farxiv.2604.02073%22+OR+%2210.48550%2Farxiv.2609.01886%22+OR+%2210.48550%2Farxiv.2611.34207%22+OR+%2210.48550%2Farxiv.2611.34220%22+OR+%2210.48550%2Farxiv.2611.34467%22+OR+%2210.48550%2Farxiv.2611.34795%22+OR+%2210.48550%2Farxiv.2611.35954%22+OR+%2210.48550%2Farxiv.2611.36853%22+OR+%2210.48550%2Farxiv.2611.37251%22+OR+%2210.48550%2Farxiv.2611.38384%22+OR+%2210.48550%2Farxiv.2611.38564%22+OR+%2210.48550%2Farxiv.2611.39441%22+OR+%2210.48550%2Farxiv.2611.39443%22+OR+%2210.48550%2Farxiv.2611.40302%22+OR+%2210.48550%2Farxiv.2612.00333%22+OR+%2210.48550%2Farxiv.2612.00898%22+OR+%2210.48550%2Farxiv.2612.01052%22+OR+%2210.48550%2Farxiv.2612.01865%22+OR+%2210.48550%2Farxiv.2612.02608%22+OR+%2210.48550%2Farxiv.2612.02640%22+OR+%2210.48550%2Farxiv.2612.02676%22+OR+%2210.48550%2Farxiv.2612.02684%22+OR+%2210.48550%2Farxiv.2612.02840%22+OR+%2210.48550%2Farxiv.2612.03041%22%29&page%5Bsize%5D=30&disable-facets=true",
+      "source_sha256": "b8dd7e31cb18a830edf165c695999c0f3116376373ded9a79b150e96a307a4ba",
+      "version_submitted": "2026-12-01T19:57:13Z"
     }
   },
   "KvZcSEq1b8": {
@@ -72526,6 +72580,15 @@
       "evidence_url": "https://neurips.cc/virtual/2026/poster/152939",
       "url": "https://neurips.cc/media/neurips-2026/Slides/152939_5eYB0Xa.pdf",
       "label": "NeurIPS 官方幻灯片"
+    },
+    "arxiv_url": "https://arxiv.org/abs/2611.40302v1",
+    "arxiv_title": "Safe in Its Own Words: Self-Guided Safety Alignment for  Multimodal Reasoning Models",
+    "arxiv_author_roster_hash": "736f7034ba56dcf2cdd8e761ec74cc0e0a9978e9ed021c2817163aa32dfb4a1d",
+    "arxiv_source_url": "https://api.datacite.org/dois/10.48550/arxiv.2611.40302",
+    "arxiv_evidence": {
+      "source_url": "https://api.datacite.org/dois?query=doi%3A%28%2210.48550%2Farxiv.2411.07107%22+OR+%2210.48550%2Farxiv.2509.10439%22+OR+%2210.48550%2Farxiv.2511.19963%22+OR+%2210.48550%2Farxiv.2601.21592%22+OR+%2210.48550%2Farxiv.2602.04300%22+OR+%2210.48550%2Farxiv.2603.00296%22+OR+%2210.48550%2Farxiv.2604.02073%22+OR+%2210.48550%2Farxiv.2609.01886%22+OR+%2210.48550%2Farxiv.2611.34207%22+OR+%2210.48550%2Farxiv.2611.34220%22+OR+%2210.48550%2Farxiv.2611.34467%22+OR+%2210.48550%2Farxiv.2611.34795%22+OR+%2210.48550%2Farxiv.2611.35954%22+OR+%2210.48550%2Farxiv.2611.36853%22+OR+%2210.48550%2Farxiv.2611.37251%22+OR+%2210.48550%2Farxiv.2611.38384%22+OR+%2210.48550%2Farxiv.2611.38564%22+OR+%2210.48550%2Farxiv.2611.39441%22+OR+%2210.48550%2Farxiv.2611.39443%22+OR+%2210.48550%2Farxiv.2611.40302%22+OR+%2210.48550%2Farxiv.2612.00333%22+OR+%2210.48550%2Farxiv.2612.00898%22+OR+%2210.48550%2Farxiv.2612.01052%22+OR+%2210.48550%2Farxiv.2612.01865%22+OR+%2210.48550%2Farxiv.2612.02608%22+OR+%2210.48550%2Farxiv.2612.02640%22+OR+%2210.48550%2Farxiv.2612.02676%22+OR+%2210.48550%2Farxiv.2612.02684%22+OR+%2210.48550%2Farxiv.2612.02840%22+OR+%2210.48550%2Farxiv.2612.03041%22%29&page%5Bsize%5D=30&disable-facets=true",
+      "source_sha256": "b8dd7e31cb18a830edf165c695999c0f3116376373ded9a79b150e96a307a4ba",
+      "version_submitted": "2026-11-30T02:42:32Z"
     }
   },
   "Kme4ONeaCZ": {
@@ -74307,6 +74370,15 @@
       "url": "https://neurips.cc/media/neurips-2026/Slides/154571.pdf",
       "label": "NeurIPS 官方幻灯片",
       "evidence_url": "https://neurips.cc/virtual/2026/poster/154571"
+    },
+    "arxiv_url": "https://arxiv.org/abs/2612.03339v1",
+    "arxiv_title": "QGround: Condition-Wise Evidence Aggregation for 3D Grounding with 2D VLMs",
+    "arxiv_author_roster_hash": "a0b36bf009588d4657a2fe623dad9635a44a35bd2e178554165ab980d3f894fd",
+    "arxiv_source_url": "https://api.datacite.org/dois/10.48550/arxiv.2612.03339",
+    "arxiv_evidence": {
+      "source_url": "https://api.datacite.org/dois?query=doi%3A%28%2210.48550%2Farxiv.2612.03084%22+OR+%2210.48550%2Farxiv.2612.03163%22+OR+%2210.48550%2Farxiv.2612.03206%22+OR+%2210.48550%2Farxiv.2612.03217%22+OR+%2210.48550%2Farxiv.2612.03226%22+OR+%2210.48550%2Farxiv.2612.03295%22+OR+%2210.48550%2Farxiv.2612.03299%22+OR+%2210.48550%2Farxiv.2612.03339%22+OR+%2210.48550%2Farxiv.2612.03713%22+OR+%2210.48550%2Farxiv.2612.03899%22+OR+%2210.48550%2Farxiv.2612.04051%22+OR+%2210.48550%2Farxiv.2612.04098%22+OR+%2210.48550%2Farxiv.2612.04159%22+OR+%2210.48550%2Farxiv.2612.04353%22%29&page%5Bsize%5D=14&disable-facets=true",
+      "source_sha256": "778e19f3e7eee6c398614369ad5f92af6d8f7ba681b837c9ac3bb11adccc904f",
+      "version_submitted": "2026-12-02T07:47:31Z"
     }
   },
   "HrajZWdRvk": {
@@ -78843,6 +78915,15 @@
       "url": "https://neurips.cc/media/neurips-2026/Slides/151035.pdf",
       "label": "NeurIPS 官方幻灯片",
       "evidence_url": "https://neurips.cc/virtual/2026/poster/151035"
+    },
+    "arxiv_url": "https://arxiv.org/abs/2612.03226v1",
+    "arxiv_title": "Spark: Path-Aware Experiential Self-Evolution for VLMs Spatiotemporal Reasoning",
+    "arxiv_author_roster_hash": "98e1510ac829d16b48cf699f39c526ed8cfca3eb08da801453360d72821ed068",
+    "arxiv_source_url": "https://api.datacite.org/dois/10.48550/arxiv.2612.03226",
+    "arxiv_evidence": {
+      "source_url": "https://api.datacite.org/dois?query=doi%3A%28%2210.48550%2Farxiv.2612.03084%22+OR+%2210.48550%2Farxiv.2612.03163%22+OR+%2210.48550%2Farxiv.2612.03206%22+OR+%2210.48550%2Farxiv.2612.03217%22+OR+%2210.48550%2Farxiv.2612.03226%22+OR+%2210.48550%2Farxiv.2612.03295%22+OR+%2210.48550%2Farxiv.2612.03299%22+OR+%2210.48550%2Farxiv.2612.03339%22+OR+%2210.48550%2Farxiv.2612.03713%22+OR+%2210.48550%2Farxiv.2612.03899%22+OR+%2210.48550%2Farxiv.2612.04051%22+OR+%2210.48550%2Farxiv.2612.04098%22+OR+%2210.48550%2Farxiv.2612.04159%22+OR+%2210.48550%2Farxiv.2612.04353%22%29&page%5Bsize%5D=14&disable-facets=true",
+      "source_sha256": "778e19f3e7eee6c398614369ad5f92af6d8f7ba681b837c9ac3bb11adccc904f",
+      "version_submitted": "2026-12-02T06:04:33Z"
     }
   },
   "jJXfMK7Ifb": {
@@ -86833,6 +86914,61 @@
       "evidence_url": "https://neurips.cc/virtual/2026/poster/155480",
       "url": "https://neurips.cc/media/PosterPDFs/NeurIPS%202026/155480.png",
       "label": "NeurIPS 官方海报"
+    }
+  },
+  "SebY0YimhJ": {
+    "arxiv_url": "https://arxiv.org/abs/2612.02640v1",
+    "arxiv_title": "Enabling Denoising Score Matching Type Training for Manifold Diffusion Model via Momentum and Splitting",
+    "arxiv_author_roster_hash": "378ae67d672899958239b0692db11d2aa102ff5ebc00ac61a939bd98e39500e5",
+    "arxiv_source_url": "https://api.datacite.org/dois/10.48550/arxiv.2612.02640",
+    "arxiv_evidence": {
+      "source_url": "https://api.datacite.org/dois?query=doi%3A%28%2210.48550%2Farxiv.2411.07107%22+OR+%2210.48550%2Farxiv.2509.10439%22+OR+%2210.48550%2Farxiv.2511.19963%22+OR+%2210.48550%2Farxiv.2601.21592%22+OR+%2210.48550%2Farxiv.2602.04300%22+OR+%2210.48550%2Farxiv.2603.00296%22+OR+%2210.48550%2Farxiv.2604.02073%22+OR+%2210.48550%2Farxiv.2609.01886%22+OR+%2210.48550%2Farxiv.2611.34207%22+OR+%2210.48550%2Farxiv.2611.34220%22+OR+%2210.48550%2Farxiv.2611.34467%22+OR+%2210.48550%2Farxiv.2611.34795%22+OR+%2210.48550%2Farxiv.2611.35954%22+OR+%2210.48550%2Farxiv.2611.36853%22+OR+%2210.48550%2Farxiv.2611.37251%22+OR+%2210.48550%2Farxiv.2611.38384%22+OR+%2210.48550%2Farxiv.2611.38564%22+OR+%2210.48550%2Farxiv.2611.39441%22+OR+%2210.48550%2Farxiv.2611.39443%22+OR+%2210.48550%2Farxiv.2611.40302%22+OR+%2210.48550%2Farxiv.2612.00333%22+OR+%2210.48550%2Farxiv.2612.00898%22+OR+%2210.48550%2Farxiv.2612.01052%22+OR+%2210.48550%2Farxiv.2612.01865%22+OR+%2210.48550%2Farxiv.2612.02608%22+OR+%2210.48550%2Farxiv.2612.02640%22+OR+%2210.48550%2Farxiv.2612.02676%22+OR+%2210.48550%2Farxiv.2612.02684%22+OR+%2210.48550%2Farxiv.2612.02840%22+OR+%2210.48550%2Farxiv.2612.03041%22%29&page%5Bsize%5D=30&disable-facets=true",
+      "source_sha256": "b8dd7e31cb18a830edf165c695999c0f3116376373ded9a79b150e96a307a4ba",
+      "version_submitted": "2026-12-01T19:19:06Z"
+    }
+  },
+  "8gcHRPsjr5": {
+    "arxiv_url": "https://arxiv.org/abs/2612.02840v1",
+    "arxiv_title": "Learning interpretable Schur forms of recurrent weight matrices",
+    "arxiv_author_roster_hash": "6829cb08e0243287c46080b563c10a3907d51a3f9586176dc834fe802831811e",
+    "arxiv_source_url": "https://api.datacite.org/dois/10.48550/arxiv.2612.02840",
+    "arxiv_evidence": {
+      "source_url": "https://api.datacite.org/dois?query=doi%3A%28%2210.48550%2Farxiv.2411.07107%22+OR+%2210.48550%2Farxiv.2509.10439%22+OR+%2210.48550%2Farxiv.2511.19963%22+OR+%2210.48550%2Farxiv.2601.21592%22+OR+%2210.48550%2Farxiv.2602.04300%22+OR+%2210.48550%2Farxiv.2603.00296%22+OR+%2210.48550%2Farxiv.2604.02073%22+OR+%2210.48550%2Farxiv.2609.01886%22+OR+%2210.48550%2Farxiv.2611.34207%22+OR+%2210.48550%2Farxiv.2611.34220%22+OR+%2210.48550%2Farxiv.2611.34467%22+OR+%2210.48550%2Farxiv.2611.34795%22+OR+%2210.48550%2Farxiv.2611.35954%22+OR+%2210.48550%2Farxiv.2611.36853%22+OR+%2210.48550%2Farxiv.2611.37251%22+OR+%2210.48550%2Farxiv.2611.38384%22+OR+%2210.48550%2Farxiv.2611.38564%22+OR+%2210.48550%2Farxiv.2611.39441%22+OR+%2210.48550%2Farxiv.2611.39443%22+OR+%2210.48550%2Farxiv.2611.40302%22+OR+%2210.48550%2Farxiv.2612.00333%22+OR+%2210.48550%2Farxiv.2612.00898%22+OR+%2210.48550%2Farxiv.2612.01052%22+OR+%2210.48550%2Farxiv.2612.01865%22+OR+%2210.48550%2Farxiv.2612.02608%22+OR+%2210.48550%2Farxiv.2612.02640%22+OR+%2210.48550%2Farxiv.2612.02676%22+OR+%2210.48550%2Farxiv.2612.02684%22+OR+%2210.48550%2Farxiv.2612.02840%22+OR+%2210.48550%2Farxiv.2612.03041%22%29&page%5Bsize%5D=30&disable-facets=true",
+      "source_sha256": "b8dd7e31cb18a830edf165c695999c0f3116376373ded9a79b150e96a307a4ba",
+      "version_submitted": "2026-12-01T22:14:20Z"
+    }
+  },
+  "syr1SgeqUD": {
+    "arxiv_url": "https://arxiv.org/abs/2612.03299v1",
+    "arxiv_title": "Merging RLVR-Trained Experts via Policy-Shift-Guided Spectral Alignment",
+    "arxiv_author_roster_hash": "167df76f6ba6383ef4a661e89596159c99b3e17733fb40d25e202e5541514124",
+    "arxiv_source_url": "https://api.datacite.org/dois/10.48550/arxiv.2612.03299",
+    "arxiv_evidence": {
+      "source_url": "https://api.datacite.org/dois?query=doi%3A%28%2210.48550%2Farxiv.2612.03084%22+OR+%2210.48550%2Farxiv.2612.03163%22+OR+%2210.48550%2Farxiv.2612.03206%22+OR+%2210.48550%2Farxiv.2612.03217%22+OR+%2210.48550%2Farxiv.2612.03226%22+OR+%2210.48550%2Farxiv.2612.03295%22+OR+%2210.48550%2Farxiv.2612.03299%22+OR+%2210.48550%2Farxiv.2612.03339%22+OR+%2210.48550%2Farxiv.2612.03713%22+OR+%2210.48550%2Farxiv.2612.03899%22+OR+%2210.48550%2Farxiv.2612.04051%22+OR+%2210.48550%2Farxiv.2612.04098%22+OR+%2210.48550%2Farxiv.2612.04159%22+OR+%2210.48550%2Farxiv.2612.04353%22%29&page%5Bsize%5D=14&disable-facets=true",
+      "source_sha256": "778e19f3e7eee6c398614369ad5f92af6d8f7ba681b837c9ac3bb11adccc904f",
+      "version_submitted": "2026-12-02T07:15:16Z"
+    }
+  },
+  "TJXYYcODy8": {
+    "arxiv_url": "https://arxiv.org/abs/2612.04353v1",
+    "arxiv_title": "FLIP: Fast and Accurate Global Lipschitz Estimation for Large Feedforward Networks",
+    "arxiv_author_roster_hash": "3fdcb210d5526bd75a44adb794b3aa7ba40c69b8a64bb324b9b7fad3b7bef7c7",
+    "arxiv_source_url": "https://api.datacite.org/dois/10.48550/arxiv.2612.04353",
+    "arxiv_evidence": {
+      "source_url": "https://api.datacite.org/dois?query=doi%3A%28%2210.48550%2Farxiv.2612.03084%22+OR+%2210.48550%2Farxiv.2612.03163%22+OR+%2210.48550%2Farxiv.2612.03206%22+OR+%2210.48550%2Farxiv.2612.03217%22+OR+%2210.48550%2Farxiv.2612.03226%22+OR+%2210.48550%2Farxiv.2612.03295%22+OR+%2210.48550%2Farxiv.2612.03299%22+OR+%2210.48550%2Farxiv.2612.03339%22+OR+%2210.48550%2Farxiv.2612.03713%22+OR+%2210.48550%2Farxiv.2612.03899%22+OR+%2210.48550%2Farxiv.2612.04051%22+OR+%2210.48550%2Farxiv.2612.04098%22+OR+%2210.48550%2Farxiv.2612.04159%22+OR+%2210.48550%2Farxiv.2612.04353%22%29&page%5Bsize%5D=14&disable-facets=true",
+      "source_sha256": "778e19f3e7eee6c398614369ad5f92af6d8f7ba681b837c9ac3bb11adccc904f",
+      "version_submitted": "2026-12-02T18:59:21Z"
+    }
+  },
+  "tmQ2NMwIWk": {
+    "arxiv_url": "https://arxiv.org/abs/2603.00296v2",
+    "arxiv_title": "Stepwise Penalization for Length-Efficient Chain-of-Thought Reasoning",
+    "arxiv_author_roster_hash": "8fe8c4c20114c48ea8b3b6253ff28a332c725b08e8e20da0fb18b24d3783a81e",
+    "arxiv_source_url": "https://api.datacite.org/dois/10.48550/arxiv.2603.00296",
+    "arxiv_evidence": {
+      "source_url": "https://api.datacite.org/dois?query=doi%3A%28%2210.48550%2Farxiv.2411.07107%22+OR+%2210.48550%2Farxiv.2509.10439%22+OR+%2210.48550%2Farxiv.2511.19963%22+OR+%2210.48550%2Farxiv.2601.21592%22+OR+%2210.48550%2Farxiv.2602.04300%22+OR+%2210.48550%2Farxiv.2603.00296%22+OR+%2210.48550%2Farxiv.2604.02073%22+OR+%2210.48550%2Farxiv.2609.01886%22+OR+%2210.48550%2Farxiv.2611.34207%22+OR+%2210.48550%2Farxiv.2611.34220%22+OR+%2210.48550%2Farxiv.2611.34467%22+OR+%2210.48550%2Farxiv.2611.34795%22+OR+%2210.48550%2Farxiv.2611.35954%22+OR+%2210.48550%2Farxiv.2611.36853%22+OR+%2210.48550%2Farxiv.2611.37251%22+OR+%2210.48550%2Farxiv.2611.38384%22+OR+%2210.48550%2Farxiv.2611.38564%22+OR+%2210.48550%2Farxiv.2611.39441%22+OR+%2210.48550%2Farxiv.2611.39443%22+OR+%2210.48550%2Farxiv.2611.40302%22+OR+%2210.48550%2Farxiv.2612.00333%22+OR+%2210.48550%2Farxiv.2612.00898%22+OR+%2210.48550%2Farxiv.2612.01052%22+OR+%2210.48550%2Farxiv.2612.01865%22+OR+%2210.48550%2Farxiv.2612.02608%22+OR+%2210.48550%2Farxiv.2612.02640%22+OR+%2210.48550%2Farxiv.2612.02676%22+OR+%2210.48550%2Farxiv.2612.02684%22+OR+%2210.48550%2Farxiv.2612.02840%22+OR+%2210.48550%2Farxiv.2612.03041%22%29&page%5Bsize%5D=30&disable-facets=true",
+      "source_sha256": "b8dd7e31cb18a830edf165c695999c0f3116376373ded9a79b150e96a307a4ba",
+      "version_submitted": "2026-12-02T02:01:49Z"
     }
   }
 }

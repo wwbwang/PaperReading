@@ -871,5 +871,49 @@
     "arxiv_author_roster_hash": "e48b51ca6839ec85ff9e37ee8ae8f6d74e5466678850d49f151fe0ee8ff06b00",
     "source_url": "https://arxiv.org/abs/2610.11608v1",
     "source_sha256": "5f6002d908baab45e8ab07efe209249fb44c836952ecbccce7767f74c6b2a2f2"
+  },
+  "a6ed144dff41da7c456b62cd": {
+    "arxiv_url": "https://arxiv.org/abs/2612.02676v1",
+    "arxiv_title": "Investigating the Robustness of Multi-Model Driving Perception to a Joint Physical Patch",
+    "arxiv_author_roster_hash": "4a054e95e477138bd7dbca9893c8c89d0f70afd6356aa595a797913d5c11003e",
+    "arxiv_source_url": "https://api.datacite.org/dois/10.48550/arxiv.2612.02676",
+    "arxiv_evidence": {
+      "source_url": "https://api.datacite.org/dois?query=doi%3A%28%2210.48550%2Farxiv.2411.07107%22+OR+%2210.48550%2Farxiv.2509.10439%22+OR+%2210.48550%2Farxiv.2511.19963%22+OR+%2210.48550%2Farxiv.2601.21592%22+OR+%2210.48550%2Farxiv.2602.04300%22+OR+%2210.48550%2Farxiv.2603.00296%22+OR+%2210.48550%2Farxiv.2604.02073%22+OR+%2210.48550%2Farxiv.2609.01886%22+OR+%2210.48550%2Farxiv.2611.34207%22+OR+%2210.48550%2Farxiv.2611.34220%22+OR+%2210.48550%2Farxiv.2611.34467%22+OR+%2210.48550%2Farxiv.2611.34795%22+OR+%2210.48550%2Farxiv.2611.35954%22+OR+%2210.48550%2Farxiv.2611.36853%22+OR+%2210.48550%2Farxiv.2611.37251%22+OR+%2210.48550%2Farxiv.2611.38384%22+OR+%2210.48550%2Farxiv.2611.38564%22+OR+%2210.48550%2Farxiv.2611.39441%22+OR+%2210.48550%2Farxiv.2611.39443%22+OR+%2210.48550%2Farxiv.2611.40302%22+OR+%2210.48550%2Farxiv.2612.00333%22+OR+%2210.48550%2Farxiv.2612.00898%22+OR+%2210.48550%2Farxiv.2612.01052%22+OR+%2210.48550%2Farxiv.2612.01865%22+OR+%2210.48550%2Farxiv.2612.02608%22+OR+%2210.48550%2Farxiv.2612.02640%22+OR+%2210.48550%2Farxiv.2612.02676%22+OR+%2210.48550%2Farxiv.2612.02684%22+OR+%2210.48550%2Farxiv.2612.02840%22+OR+%2210.48550%2Farxiv.2612.03041%22%29&page%5Bsize%5D=30&disable-facets=true",
+      "source_sha256": "b8dd7e31cb18a830edf165c695999c0f3116376373ded9a79b150e96a307a4ba",
+      "version_submitted": "2026-12-01T19:52:51Z"
+    }
+  },
+  "a2e629f491513158e46e2360": {
+    "arxiv_url": "https://arxiv.org/abs/2612.03295v1",
+    "arxiv_title": "SARNet: Rethinking Correspondence Granularity for Cross-Domain Few-Shot Segmentation",
+    "arxiv_author_roster_hash": "146c27ae90d5817a8ac164c69a51c0027cb644e01a155e99bd18ce0c6cb9a522",
+    "arxiv_source_url": "https://api.datacite.org/dois/10.48550/arxiv.2612.03295",
+    "arxiv_evidence": {
+      "source_url": "https://api.datacite.org/dois?query=doi%3A%28%2210.48550%2Farxiv.2612.03084%22+OR+%2210.48550%2Farxiv.2612.03163%22+OR+%2210.48550%2Farxiv.2612.03206%22+OR+%2210.48550%2Farxiv.2612.03217%22+OR+%2210.48550%2Farxiv.2612.03226%22+OR+%2210.48550%2Farxiv.2612.03295%22+OR+%2210.48550%2Farxiv.2612.03299%22+OR+%2210.48550%2Farxiv.2612.03339%22+OR+%2210.48550%2Farxiv.2612.03713%22+OR+%2210.48550%2Farxiv.2612.03899%22+OR+%2210.48550%2Farxiv.2612.04051%22+OR+%2210.48550%2Farxiv.2612.04098%22+OR+%2210.48550%2Farxiv.2612.04159%22+OR+%2210.48550%2Farxiv.2612.04353%22%29&page%5Bsize%5D=14&disable-facets=true",
+      "source_sha256": "778e19f3e7eee6c398614369ad5f92af6d8f7ba681b837c9ac3bb11adccc904f",
+      "version_submitted": "2026-12-02T07:10:12Z"
+    }
+  },
+  "39e92fe87b235eac04a68025": {
+    "arxiv_url": "https://arxiv.org/abs/2604.02073v4",
+    "arxiv_title": "PLUME: Latent Reasoning Based Universal Multimodal Embedding",
+    "arxiv_author_roster_hash": "7d33d6e7b6fd8b6d98902d9782e536ab39df488a1fe170727d291b86e6fc97c3",
+    "arxiv_source_url": "https://api.datacite.org/dois/10.48550/arxiv.2604.02073",
+    "arxiv_evidence": {
+      "source_url": "https://api.datacite.org/dois?query=doi%3A%28%2210.48550%2Farxiv.2411.07107%22+OR+%2210.48550%2Farxiv.2509.10439%22+OR+%2210.48550%2Farxiv.2511.19963%22+OR+%2210.48550%2Farxiv.2601.21592%22+OR+%2210.48550%2Farxiv.2602.04300%22+OR+%2210.48550%2Farxiv.2603.00296%22+OR+%2210.48550%2Farxiv.2604.02073%22+OR+%2210.48550%2Farxiv.2609.01886%22+OR+%2210.48550%2Farxiv.2611.34207%22+OR+%2210.48550%2Farxiv.2611.34220%22+OR+%2210.48550%2Farxiv.2611.34467%22+OR+%2210.48550%2Farxiv.2611.34795%22+OR+%2210.48550%2Farxiv.2611.35954%22+OR+%2210.48550%2Farxiv.2611.36853%22+OR+%2210.48550%2Farxiv.2611.37251%22+OR+%2210.48550%2Farxiv.2611.38384%22+OR+%2210.48550%2Farxiv.2611.38564%22+OR+%2210.48550%2Farxiv.2611.39441%22+OR+%2210.48550%2Farxiv.2611.39443%22+OR+%2210.48550%2Farxiv.2611.40302%22+OR+%2210.48550%2Farxiv.2612.00333%22+OR+%2210.48550%2Farxiv.2612.00898%22+OR+%2210.48550%2Farxiv.2612.01052%22+OR+%2210.48550%2Farxiv.2612.01865%22+OR+%2210.48550%2Farxiv.2612.02608%22+OR+%2210.48550%2Farxiv.2612.02640%22+OR+%2210.48550%2Farxiv.2612.02676%22+OR+%2210.48550%2Farxiv.2612.02684%22+OR+%2210.48550%2Farxiv.2612.02840%22+OR+%2210.48550%2Farxiv.2612.03041%22%29&page%5Bsize%5D=30&disable-facets=true",
+      "source_sha256": "b8dd7e31cb18a830edf165c695999c0f3116376373ded9a79b150e96a307a4ba",
+      "version_submitted": "2026-12-02T06:01:56Z"
+    }
+  },
+  "aba5ecada54a7d23a8af9acc": {
+    "arxiv_url": "https://arxiv.org/abs/2612.01865v1",
+    "arxiv_title": "Exploiting Cross-Modal Coherence Shortcuts: Adversarial Attacks on Audio-Visual Deepfake Detection",
+    "arxiv_author_roster_hash": "5415a95c4edabf8e75dfc879a6d73654bc8e746ef751f691d22b2ab5ed6dd7c9",
+    "arxiv_source_url": "https://api.datacite.org/dois/10.48550/arxiv.2612.01865",
+    "arxiv_evidence": {
+      "source_url": "https://api.datacite.org/dois?query=doi%3A%28%2210.48550%2Farxiv.2411.07107%22+OR+%2210.48550%2Farxiv.2509.10439%22+OR+%2210.48550%2Farxiv.2511.19963%22+OR+%2210.48550%2Farxiv.2601.21592%22+OR+%2210.48550%2Farxiv.2602.04300%22+OR+%2210.48550%2Farxiv.2603.00296%22+OR+%2210.48550%2Farxiv.2604.02073%22+OR+%2210.48550%2Farxiv.2609.01886%22+OR+%2210.48550%2Farxiv.2611.34207%22+OR+%2210.48550%2Farxiv.2611.34220%22+OR+%2210.48550%2Farxiv.2611.34467%22+OR+%2210.48550%2Farxiv.2611.34795%22+OR+%2210.48550%2Farxiv.2611.35954%22+OR+%2210.48550%2Farxiv.2611.36853%22+OR+%2210.48550%2Farxiv.2611.37251%22+OR+%2210.48550%2Farxiv.2611.38384%22+OR+%2210.48550%2Farxiv.2611.38564%22+OR+%2210.48550%2Farxiv.2611.39441%22+OR+%2210.48550%2Farxiv.2611.39443%22+OR+%2210.48550%2Farxiv.2611.40302%22+OR+%2210.48550%2Farxiv.2612.00333%22+OR+%2210.48550%2Farxiv.2612.00898%22+OR+%2210.48550%2Farxiv.2612.01052%22+OR+%2210.48550%2Farxiv.2612.01865%22+OR+%2210.48550%2Farxiv.2612.02608%22+OR+%2210.48550%2Farxiv.2612.02640%22+OR+%2210.48550%2Farxiv.2612.02676%22+OR+%2210.48550%2Farxiv.2612.02684%22+OR+%2210.48550%2Farxiv.2612.02840%22+OR+%2210.48550%2Farxiv.2612.03041%22%29&page%5Bsize%5D=30&disable-facets=true",
+      "source_sha256": "b8dd7e31cb18a830edf165c695999c0f3116376373ded9a79b150e96a307a4ba",
+      "version_submitted": "2026-12-01T14:12:56Z"
+    }
   }
 }

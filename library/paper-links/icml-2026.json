@@ -30606,6 +30606,15 @@
       "evidence_url": "https://icml.cc/virtual/2026/poster/64264",
       "url": "https://icml.cc/media/PosterPDFs/ICML%202026/64264.png",
       "label": "ICML 官方海报"
+    },
+    "arxiv_url": "https://arxiv.org/abs/2602.04300v2",
+    "arxiv_title": "Light Up Your Face: A Physically Consistent Dataset and Diffusion Model for Face Fill-Light Enhancement",
+    "arxiv_author_roster_hash": "b2ef1d90219a23410fdcd305b3c095e0875a9c470b4e8bd00b08ab1ef3e6773b",
+    "arxiv_source_url": "https://api.datacite.org/dois/10.48550/arxiv.2602.04300",
+    "arxiv_evidence": {
+      "source_url": "https://api.datacite.org/dois?query=doi%3A%28%2210.48550%2Farxiv.2411.07107%22+OR+%2210.48550%2Farxiv.2509.10439%22+OR+%2210.48550%2Farxiv.2511.19963%22+OR+%2210.48550%2Farxiv.2601.21592%22+OR+%2210.48550%2Farxiv.2602.04300%22+OR+%2210.48550%2Farxiv.2603.00296%22+OR+%2210.48550%2Farxiv.2604.02073%22+OR+%2210.48550%2Farxiv.2609.01886%22+OR+%2210.48550%2Farxiv.2611.34207%22+OR+%2210.48550%2Farxiv.2611.34220%22+OR+%2210.48550%2Farxiv.2611.34467%22+OR+%2210.48550%2Farxiv.2611.34795%22+OR+%2210.48550%2Farxiv.2611.35954%22+OR+%2210.48550%2Farxiv.2611.36853%22+OR+%2210.48550%2Farxiv.2611.37251%22+OR+%2210.48550%2Farxiv.2611.38384%22+OR+%2210.48550%2Farxiv.2611.38564%22+OR+%2210.48550%2Farxiv.2611.39441%22+OR+%2210.48550%2Farxiv.2611.39443%22+OR+%2210.48550%2Farxiv.2611.40302%22+OR+%2210.48550%2Farxiv.2612.00333%22+OR+%2210.48550%2Farxiv.2612.00898%22+OR+%2210.48550%2Farxiv.2612.01052%22+OR+%2210.48550%2Farxiv.2612.01865%22+OR+%2210.48550%2Farxiv.2612.02608%22+OR+%2210.48550%2Farxiv.2612.02640%22+OR+%2210.48550%2Farxiv.2612.02676%22+OR+%2210.48550%2Farxiv.2612.02684%22+OR+%2210.48550%2Farxiv.2612.02840%22+OR+%2210.48550%2Farxiv.2612.03041%22%29&page%5Bsize%5D=30&disable-facets=true",
+      "source_sha256": "b8dd7e31cb18a830edf165c695999c0f3116376373ded9a79b150e96a307a4ba",
+      "version_submitted": "2026-12-02T16:33:35Z"
     }
   },
   "PMYAEsMEm5": {
@@ -42244,7 +42253,16 @@
     "forum_id": "Y6JT0oh6Ty",
     "pdf_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/chen26dx/chen26dx.pdf",
     "publisher_url": "https://proceedings.mlr.press/v306/chen26dx.html",
-    "schedule_url": "https://icml.cc/virtual/2026/poster/63322"
+    "schedule_url": "https://icml.cc/virtual/2026/poster/63322",
+    "arxiv_url": "https://arxiv.org/abs/2611.34207v1",
+    "arxiv_title": "Beyond Logits: Coherent Hallucination Mitigation via Attention Contrastive Decoding",
+    "arxiv_author_roster_hash": "03547636d1a85426c062ecf4f5839eec647c3452b5fe8476e045c3d84b85f773",
+    "arxiv_source_url": "https://api.datacite.org/dois/10.48550/arxiv.2611.34207",
+    "arxiv_evidence": {
+      "source_url": "https://api.datacite.org/dois?query=doi%3A%28%2210.48550%2Farxiv.2411.07107%22+OR+%2210.48550%2Farxiv.2509.10439%22+OR+%2210.48550%2Farxiv.2511.19963%22+OR+%2210.48550%2Farxiv.2601.21592%22+OR+%2210.48550%2Farxiv.2602.04300%22+OR+%2210.48550%2Farxiv.2603.00296%22+OR+%2210.48550%2Farxiv.2604.02073%22+OR+%2210.48550%2Farxiv.2609.01886%22+OR+%2210.48550%2Farxiv.2611.34207%22+OR+%2210.48550%2Farxiv.2611.34220%22+OR+%2210.48550%2Farxiv.2611.34467%22+OR+%2210.48550%2Farxiv.2611.34795%22+OR+%2210.48550%2Farxiv.2611.35954%22+OR+%2210.48550%2Farxiv.2611.36853%22+OR+%2210.48550%2Farxiv.2611.37251%22+OR+%2210.48550%2Farxiv.2611.38384%22+OR+%2210.48550%2Farxiv.2611.38564%22+OR+%2210.48550%2Farxiv.2611.39441%22+OR+%2210.48550%2Farxiv.2611.39443%22+OR+%2210.48550%2Farxiv.2611.40302%22+OR+%2210.48550%2Farxiv.2612.00333%22+OR+%2210.48550%2Farxiv.2612.00898%22+OR+%2210.48550%2Farxiv.2612.01052%22+OR+%2210.48550%2Farxiv.2612.01865%22+OR+%2210.48550%2Farxiv.2612.02608%22+OR+%2210.48550%2Farxiv.2612.02640%22+OR+%2210.48550%2Farxiv.2612.02676%22+OR+%2210.48550%2Farxiv.2612.02684%22+OR+%2210.48550%2Farxiv.2612.02840%22+OR+%2210.48550%2Farxiv.2612.03041%22%29&page%5Bsize%5D=30&disable-facets=true",
+      "source_sha256": "b8dd7e31cb18a830edf165c695999c0f3116376373ded9a79b150e96a307a4ba",
+      "version_submitted": "2026-11-25T11:32:00Z"
+    }
   },
   "Y6zDYJcxM0": {
     "forum_id": "Y6zDYJcxM0",
@@ -44139,6 +44157,15 @@
       "url": "https://icml.cc/media/PosterPDFs/ICML%202026/63173.png",
       "label": "ICML 官方海报",
       "evidence_url": "https://icml.cc/virtual/2026/poster/63173"
+    },
+    "arxiv_url": "https://arxiv.org/abs/2612.03084v1",
+    "arxiv_title": "Mixing Expertise with Confidence: A Mixture of Experts Framework for Robust Multi-Modal Continual Learning",
+    "arxiv_author_roster_hash": "828b6bb41e9146eddb38cb8ac69acd4d32545b796612137b9acf82c5f930c66a",
+    "arxiv_source_url": "https://api.datacite.org/dois/10.48550/arxiv.2612.03084",
+    "arxiv_evidence": {
+      "source_url": "https://api.datacite.org/dois?query=doi%3A%28%2210.48550%2Farxiv.2612.03084%22+OR+%2210.48550%2Farxiv.2612.03163%22+OR+%2210.48550%2Farxiv.2612.03206%22+OR+%2210.48550%2Farxiv.2612.03217%22+OR+%2210.48550%2Farxiv.2612.03226%22+OR+%2210.48550%2Farxiv.2612.03295%22+OR+%2210.48550%2Farxiv.2612.03299%22+OR+%2210.48550%2Farxiv.2612.03339%22+OR+%2210.48550%2Farxiv.2612.03713%22+OR+%2210.48550%2Farxiv.2612.03899%22+OR+%2210.48550%2Farxiv.2612.04051%22+OR+%2210.48550%2Farxiv.2612.04098%22+OR+%2210.48550%2Farxiv.2612.04159%22+OR+%2210.48550%2Farxiv.2612.04353%22%29&page%5Bsize%5D=14&disable-facets=true",
+      "source_sha256": "778e19f3e7eee6c398614369ad5f92af6d8f7ba681b837c9ac3bb11adccc904f",
+      "version_submitted": "2026-12-02T03:45:22Z"
     }
   },
   "ZPtK8LKcvi": {
@@ -45813,6 +45840,15 @@
       "evidence_url": "https://icml.cc/virtual/2026/poster/63034",
       "url": "https://icml.cc/media/PosterPDFs/ICML%202026/63034.png",
       "label": "ICML 官方海报"
+    },
+    "arxiv_url": "https://arxiv.org/abs/2601.21592v3",
+    "arxiv_title": "Unifying Heterogeneous Degradations: Uncertainty-Aware Diffusion Bridge Model for All-in-One Image Restoration",
+    "arxiv_author_roster_hash": "38ebac703bf975ce8efa355f7e8e78886685893dd3e15ea81b40004847d0b622",
+    "arxiv_source_url": "https://api.datacite.org/dois/10.48550/arxiv.2601.21592",
+    "arxiv_evidence": {
+      "source_url": "https://api.datacite.org/dois?query=doi%3A%28%2210.48550%2Farxiv.2411.07107%22+OR+%2210.48550%2Farxiv.2509.10439%22+OR+%2210.48550%2Farxiv.2511.19963%22+OR+%2210.48550%2Farxiv.2601.21592%22+OR+%2210.48550%2Farxiv.2602.04300%22+OR+%2210.48550%2Farxiv.2603.00296%22+OR+%2210.48550%2Farxiv.2604.02073%22+OR+%2210.48550%2Farxiv.2609.01886%22+OR+%2210.48550%2Farxiv.2611.34207%22+OR+%2210.48550%2Farxiv.2611.34220%22+OR+%2210.48550%2Farxiv.2611.34467%22+OR+%2210.48550%2Farxiv.2611.34795%22+OR+%2210.48550%2Farxiv.2611.35954%22+OR+%2210.48550%2Farxiv.2611.36853%22+OR+%2210.48550%2Farxiv.2611.37251%22+OR+%2210.48550%2Farxiv.2611.38384%22+OR+%2210.48550%2Farxiv.2611.38564%22+OR+%2210.48550%2Farxiv.2611.39441%22+OR+%2210.48550%2Farxiv.2611.39443%22+OR+%2210.48550%2Farxiv.2611.40302%22+OR+%2210.48550%2Farxiv.2612.00333%22+OR+%2210.48550%2Farxiv.2612.00898%22+OR+%2210.48550%2Farxiv.2612.01052%22+OR+%2210.48550%2Farxiv.2612.01865%22+OR+%2210.48550%2Farxiv.2612.02608%22+OR+%2210.48550%2Farxiv.2612.02640%22+OR+%2210.48550%2Farxiv.2612.02676%22+OR+%2210.48550%2Farxiv.2612.02684%22+OR+%2210.48550%2Farxiv.2612.02840%22+OR+%2210.48550%2Farxiv.2612.03041%22%29&page%5Bsize%5D=30&disable-facets=true",
+      "source_sha256": "b8dd7e31cb18a830edf165c695999c0f3116376373ded9a79b150e96a307a4ba",
+      "version_submitted": "2026-12-02T17:23:24Z"
     }
   },
   "akfJfpUEBj": {
@@ -55885,6 +55921,15 @@
       "url": "https://icml.cc/media/icml-2026/Slides/62191_fib7RhQ.pdf",
       "label": "ICML 官方幻灯片",
       "evidence_url": "https://icml.cc/virtual/2026/poster/62191"
+    },
+    "arxiv_url": "https://arxiv.org/abs/2612.04159v1",
+    "arxiv_title": "Probabilistic Robustness Certificates against Adversarial Attacks",
+    "arxiv_author_roster_hash": "5363dab2e1b5be8537dc0abc61c7e8b43c1f2133b0569a6b2304f0487969f572",
+    "arxiv_source_url": "https://api.datacite.org/dois/10.48550/arxiv.2612.04159",
+    "arxiv_evidence": {
+      "source_url": "https://api.datacite.org/dois?query=doi%3A%28%2210.48550%2Farxiv.2612.03084%22+OR+%2210.48550%2Farxiv.2612.03163%22+OR+%2210.48550%2Farxiv.2612.03206%22+OR+%2210.48550%2Farxiv.2612.03217%22+OR+%2210.48550%2Farxiv.2612.03226%22+OR+%2210.48550%2Farxiv.2612.03295%22+OR+%2210.48550%2Farxiv.2612.03299%22+OR+%2210.48550%2Farxiv.2612.03339%22+OR+%2210.48550%2Farxiv.2612.03713%22+OR+%2210.48550%2Farxiv.2612.03899%22+OR+%2210.48550%2Farxiv.2612.04051%22+OR+%2210.48550%2Farxiv.2612.04098%22+OR+%2210.48550%2Farxiv.2612.04159%22+OR+%2210.48550%2Farxiv.2612.04353%22%29&page%5Bsize%5D=14&disable-facets=true",
+      "source_sha256": "778e19f3e7eee6c398614369ad5f92af6d8f7ba681b837c9ac3bb11adccc904f",
+      "version_submitted": "2026-12-02T16:54:32Z"
     }
   },
   "iuIPAhZpxz": {

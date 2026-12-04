@@ -60,6 +60,16 @@ class ArxivSnapshotTests(unittest.TestCase):
         self.assertEqual(list(include_recent_records([old], [added, newer, old])), [newer, added])
         self.assertEqual(list(include_recent_records([newer], [old])), [newer])
 
+    def test_tpami_abbreviations_are_not_different_publications(self):
+        edition = ('tpami', 2026)
+        targets = {edition: [paper(venue='tpami')]}
+        for name in ('IEEE TPAMI', 'TPAMI', 'T-PAMI'):
+            with self.subTest(name=name):
+                _, versions, _ = scan(targets, [submission(comments=f'Accepted by {name}')])
+                self.assertIn('p', versions[edition])
+        _, versions, _ = scan(targets, [submission(comments='Accepted by IEEE Transactions on Image Processing')])
+        self.assertFalse(versions)
+
     def test_accent_variant_with_exact_title_and_corresponding_coauthor(self):
         local = paper(authors=['Jane Duran', 'Jim Chao'])
         record = submission(authors_parsed=[['Durán', 'Jane', ''], ['Chao', 'Jim', '']])

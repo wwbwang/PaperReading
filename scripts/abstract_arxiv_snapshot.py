@@ -49,7 +49,7 @@ VENUES = {
     "tip": r"transactions on image processing",
     "tmm": r"tmm|transactions on multimedia",
     "tcsvt": r"transactions on circuits and systems for video technology",
-    "tpami": r"transactions on pattern analysis and machine intelligence",
+    "tpami": r"t[ -]?pami|transactions on pattern analysis and machine intelligence",
     "tci": r"transactions on computational imaging",
 }
 CONFERENCE = tuple(v for v in VENUES if v not in {"pr", "ijcv", "tip", "tmm", "tcsvt", "tpami", "tci"})

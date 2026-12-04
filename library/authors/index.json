@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T00:21:33.830600+00:00",
+  "updated_at": "2026-12-04T00:40:53.726287+00:00",
   "years": [
     2025,
     2026,
@@ -19977,6 +19977,7 @@
           "identity": "verified",
           "evidence_url": "https://yulunzhang.com/publications/#gong2026light",
           "paper_url": "https://openreview.net/forum?id=PLT2FKIs2c",
+          "arxiv_url": "https://arxiv.org/abs/2602.04300v2",
           "pdf_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/gong26j/gong26j.pdf",
           "rating_mean": 4.25,
           "rating_count": 4,
@@ -24754,6 +24755,7 @@
           "identity": "verified",
           "evidence_url": "https://jhc.sjtu.edu.cn/~xiaohongliu/papers/2026LightYourFace.pdf",
           "paper_url": "https://openreview.net/forum?id=PLT2FKIs2c",
+          "arxiv_url": "https://arxiv.org/abs/2602.04300v2",
           "pdf_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/gong26j/gong26j.pdf",
           "rating_mean": 4.25,
           "rating_count": 4,
