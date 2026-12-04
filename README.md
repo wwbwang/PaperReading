@@ -236,6 +236,8 @@ NeurIPS 2026 的 2,044 篇论文现在可以同时打开原有关联资源和大
 
 NeurIPS 与 ICML 的 2025／2026 届共 **26,376 个 Oral、Spotlight 或 Poster 标签**可打开对应官方记录。同篇有口头和海报时，两个标签分别链接各自场次。NeurIPS 2025 在圣迭戈和墨西哥城均有口头场次的论文，标签优先打开主会场。6 篇立场论文的 Oral 标签连接大会列明其论文的两场专题讨论。ICML 的 Spotlight 指向官网标注该级别的海报页。可运行 `python scripts/sync_ml_presentation_links.py` 复核本地日程。 [NeurIPS 2025 日程](https://neurips.cc/virtual/2025/calendar) · [立场讨论一](https://neurips.cc/virtual/2025/panel/128225) · [立场讨论二](https://neurips.cc/virtual/2025/panel/128226) · [ICML 2025 日程](https://icml.cc/static/virtual/data/icml-2025-orals-posters.json) · [ICML 2026 日程](https://icml.cc/static/virtual/data/icml-2026-orals-posters.json)
 
+12 月 4 日 05:13 UTC 版 NeurIPS 2026 结构化日程恢复 Point4D 的 Spotlight 记录。主赛道、评估与数据集、立场论文赛道分别列出 7,893、970、137 篇。海报筛选仍覆盖 9,001 篇，其中 3 篇主赛道论文通过官方单篇页核实展位。新增 6 张官方海报和 1 个日程所列资源。 [结构化日程](https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json) · [Point4D 单篇日程](https://neurips.cc/virtual/2026/poster/155736)
+
 NeurIPS 2025 Creative AI 正式论文集的 64 篇论文已按题名、完整署名及摘要关联四场官方海报日程。逐篇海报页列出的 OpenReview 论坛中，补入 39 个入口，另按官方海报修正 1 个此前从镜像关联的入口。同一篇有两个官方记录时采用此前已核实的论坛。公开 notes 接口抽查返回 HTTP 403，按论坛 ID 核对 Twice-Told Critiques 的 NeurIPS 固定归档亦无匹配。 [Creative AI 第一场官方日程](https://neurips.cc/virtual/2025/loc/san-diego/session/129139) · [逐篇核对依据](library/paper-links/neurips-2025.json) · [Twice-Told 固定归档](https://huggingface.co/datasets/IlyaGusev/twicetold/blob/ea182f9e6518266b665ee16f9a9da2ba1d8ab41d/final/reviews/NeurIPS.parquet)
 
 12 月 4 日再按 OpenReview 论坛 ID 和规范化题名核对另一份固定版 NeurIPS 2025 审稿归档的 5,183 条元数据，64 篇 Creative AI 论文均未匹配。 [固定版归档](https://huggingface.co/datasets/Alina0796/neurips-2025-reviews/tree/416edf8ea2865d4228a5a3cbbaf1a5f31d61cd9e)
@@ -666,6 +668,8 @@ ACCV 2026 再补入 5 个作者资料入口。Robust Local Optimization 和 Chai
 Feature-Mesh 的四个作者关键词按固定版 PDF 首页逐项核对。该 PDF 用间隔点分开完整词组，词云和搜索按原词组收录。ACCV 2026 现有 88 篇带作者关键词。 [作者稿 PDF](https://arxiv.org/pdf/2612.04966v1#page=1)
 
 ACCV 全量同步时同时读取录取名单和日程。日程变动会更新展示类型，已有论文 ID 继续有效。论文暂时从日程移除时，按录取记录、题名和全体作者核对后保留已有 OpenReview 链接。已核实的旧日程题名可用于重新关联 CVF 摘要及 PDF。遇到名单缺失或与日程无法逐篇对应时，保留上次可用的快照。
+
+12 月 4 日 05:14 UTC 版 WACV 2027 官方日程仍列出 1,069 篇。逐篇核对正式题名和署名后，为 PREEMPT 补入官方日程列出的项目页，保留原有固定版作者稿。 [官方单篇日程](https://wacv.thecvf.com/virtual/2027/poster/1905)
 
 12 月 1 日再核对 ACCV 2026 和 WACV 2027 的公开来源，两届 CVF 论文集入口仍未上线，WACV 官方日程仍有 1,069 篇。补入 CrossDD 和 PRISM 的固定 arXiv 入口。PRISM 的预印本把正式日程中的 Nitin Patel 写作 Nitin Singh Patel，题名、内容和其他作者一致。Will It Render? 的 arXiv 版多列一位作者，SoccerNet 2026 报告的预印本有几位作者的姓名写法不同，两篇均单独标注作者稿。DuoMamba 补入作者团队成果目录，摘要仍待公开来源。[CrossDD](https://arxiv.org/abs/2611.39264v1) · [PRISM 官方日程](https://wacv.thecvf.com/virtual/2027/poster/1709) · [PRISM 作者稿](https://arxiv.org/abs/2611.39900v1) · [Will It Render? 作者稿](https://arxiv.org/abs/2611.40949v1) · [SoccerNet 作者目录](https://jyrao.github.io/publication/2026-07-08-soccernet-2026-challenges-results) · [DuoMamba 作者团队目录](https://suanlab.com/publication/#:~:text=DuoMamba)
 

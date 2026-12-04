@@ -13449,7 +13449,14 @@
     "arxiv_url": "https://arxiv.org/abs/2610.29107v2",
     "arxiv_title": "PhyMo: Learning Physical Dynamics with Accurate and Continuous Motion from Multi-View Videos",
     "arxiv_author_roster_hash": "af9513208681b645cf88aa8953e33d66a97162e16556148bf039fd6d56882bb9",
-    "source_url": "https://api.datacite.org/dois/10.48550/arxiv.2610.29107"
+    "source_url": "https://api.datacite.org/dois/10.48550/arxiv.2610.29107",
+    "related_source": {
+      "title": "PhyMo: Learning Physical Dynamics with Accurate and Continuous Motion from Multi-View Videos",
+      "original_url": "https://neurips.cc/virtual/2026/poster/154704",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/154704",
+      "url": "https://neurips.cc/media/PosterPDFs/NeurIPS%202026/154704.png",
+      "label": "NeurIPS 官方海报"
+    }
   },
   "BfLKfkqbAC": {
     "arxiv_url": "https://arxiv.org/abs/2604.07394v2",
@@ -36334,6 +36341,13 @@
       "url": "https://meaningful96.github.io/ShiftRAG/",
       "label": "官方日程列出的资源",
       "evidence_url": "https://neurips.cc/virtual/2026/poster/150524"
+    },
+    "presentation_media": {
+      "title": "ShiftRAG: Bypassing the Textual Bottleneck via Decoupled Learning and Continuous Soft Tokens",
+      "original_url": "https://neurips.cc/virtual/2026/poster/150524",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/150524",
+      "url": "https://neurips.cc/media/PosterPDFs/NeurIPS%202026/150524.png",
+      "label": "NeurIPS 官方海报"
     }
   },
   "hU5qsz0CsX": {
@@ -39425,7 +39439,14 @@
     "arxiv_url": "https://arxiv.org/abs/2605.10777v2",
     "arxiv_title": "Locking Pretrained Weights via Deep Low-Rank Residual Distillation",
     "arxiv_author_roster_hash": "ce2cdbc721b3255b39fb0e22e69c9e38a7b9494f7d49c79e55e8a8e1dbb4ef95",
-    "source_url": "https://api.datacite.org/dois/10.48550/arxiv.2605.10777"
+    "source_url": "https://api.datacite.org/dois/10.48550/arxiv.2605.10777",
+    "related_source": {
+      "title": "Locking Pretrained Weights via Deep Low-Rank Residual Distillation",
+      "original_url": "https://neurips.cc/virtual/2026/poster/149948",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/149948",
+      "url": "https://neurips.cc/media/PosterPDFs/NeurIPS%202026/149948.png",
+      "label": "NeurIPS 官方海报"
+    }
   },
   "m0BAYdzjal": {
     "arxiv_url": "https://arxiv.org/abs/2509.23122v2",
@@ -39437,7 +39458,14 @@
     "arxiv_url": "https://arxiv.org/abs/2605.13269v3",
     "arxiv_title": "Submodular Multi-Agent Reinforcement Learning for Effective Online Distributed Task Allocation",
     "arxiv_author_roster_hash": "62819ada34f70d40aa735be27541708d2c2108c2b298c190bf7eb9c672d73078",
-    "source_url": "https://api.datacite.org/dois/10.48550/arxiv.2605.13269"
+    "source_url": "https://api.datacite.org/dois/10.48550/arxiv.2605.13269",
+    "related_source": {
+      "title": "Submodular Multi-Agent Reinforcement Learning for Effective Online Distributed Task Allocation",
+      "original_url": "https://openreview.net/forum?id=m1AFEitkDl",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/149944",
+      "url": "https://neurips.cc/media/PosterPDFs/NeurIPS%202026/149944.png",
+      "label": "NeurIPS 官方海报"
+    }
   },
   "m2C92vyCO3": {
     "arxiv_url": "https://arxiv.org/abs/2512.06324v4",
@@ -49485,7 +49513,14 @@
     "arxiv_url": "https://arxiv.org/abs/2610.19743v1",
     "arxiv_title": "Discriminative Score Function: Turning Pretrained Models into Functional Generative Priors",
     "arxiv_author_roster_hash": "27db6153b1e4b1134cb733b1bd88d8a28a84338c13ddafc087168784a289c258",
-    "source_url": "https://api.datacite.org/dois/10.48550/arxiv.2610.19743"
+    "source_url": "https://api.datacite.org/dois/10.48550/arxiv.2610.19743",
+    "related_source": {
+      "title": "Discriminative Score Function: Turning Pretrained Models into Functional Generative Priors",
+      "original_url": "https://neurips.cc/virtual/2026/poster/148214",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/148214",
+      "url": "https://junhoo.me/play/dsf",
+      "label": "官方日程列出的资源"
+    }
   },
   "zXa9cVWJdT": {
     "arxiv_url": "https://arxiv.org/abs/2609.38455v2",
@@ -61271,6 +61306,13 @@
       "url": "https://github.com/shaojus/DiscreteDiffusionPlayground",
       "label": "官方日程列出的资源",
       "evidence_url": "https://neurips.cc/virtual/2026/poster/139528"
+    },
+    "presentation_media": {
+      "title": "Discrete Diffusion Playground: A 2D Benchmark for Discrete Generative Models",
+      "original_url": "https://openreview.net/forum?id=KUMYilHjV5",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/139528",
+      "url": "https://neurips.cc/media/PosterPDFs/NeurIPS%202026/139528.png",
+      "label": "NeurIPS 官方海报"
     }
   },
   "d5smsmfpBy": {
@@ -85657,6 +85699,13 @@
       "url": "https://github.com/minhphucng30-UND/Primacy-bias-RLVR",
       "label": "官方日程列出的资源",
       "evidence_url": "https://neurips.cc/virtual/2026/poster/150372"
+    },
+    "presentation_media": {
+      "title": "On the Primacy Bias in RLVR Training",
+      "original_url": "https://neurips.cc/virtual/2026/poster/150372",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/150372",
+      "url": "https://neurips.cc/media/PosterPDFs/NeurIPS%202026/150372.png",
+      "label": "NeurIPS 官方海报"
     }
   },
   "j5DnkgPGKb": {

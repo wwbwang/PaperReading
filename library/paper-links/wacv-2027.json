@@ -597,7 +597,14 @@
   "39c508f2082c8705b5a578b9": {
     "arxiv_url": "https://arxiv.org/abs/2610.24205v1",
     "arxiv_title": "PREEMPT: Proactive Robustness Evaluation under Editing for Media Protection Techniques",
-    "arxiv_author_roster_hash": "b0ed3266fd50cc0f66f4ca32a6f1c41eafa424c3b0b7f6034464688e44e0af5f"
+    "arxiv_author_roster_hash": "b0ed3266fd50cc0f66f4ca32a6f1c41eafa424c3b0b7f6034464688e44e0af5f",
+    "related_source": {
+      "title": "PREEMPT: Proactive Robustness Evaluation under Editing for Media Protection Techniques",
+      "original_url": "https://wacv.thecvf.com/virtual/2027/poster/1905",
+      "url": "https://seevi-lab.github.io/PREEMPT_Proactive-Robustness_Evaluation/",
+      "label": "官方日程列出的资源",
+      "evidence_url": "https://wacv.thecvf.com/virtual/2027/poster/1905"
+    }
   },
   "3a190a840ec849d21b651313": {
     "arxiv_url": "https://arxiv.org/abs/2611.12443v1",

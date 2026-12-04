@@ -80440,7 +80440,7 @@
   },
   "neurips/2026": {
     "source": "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
-    "scheduleNote": "按官方结构化日程的论坛 ID 合并场次。主赛道日程共 7,890 篇，含 113 篇 Oral、290 篇 Spotlight。Evaluations and Datasets 日程共 969 篇，含 15 篇 Oral、32 篇 Spotlight。Position 日程共 137 篇，含 5 篇 Oral、11 篇 Spotlight。结构化日程列出 8,992 篇有海报场次和展位的研究论文。另有 6 篇主赛道海报已通过官方单篇页面核对。另有 1 篇 Evaluations and Datasets 海报已通过官方单篇页面核对。另有 1 篇 Spotlight 已从各会场官方 Spotlight 名单核对。",
+    "scheduleNote": "按官方结构化日程的论坛 ID 合并场次。主赛道日程共 7,893 篇，含 113 篇 Oral、291 篇 Spotlight。Evaluations and Datasets 日程共 970 篇，含 15 篇 Oral、32 篇 Spotlight。Position 日程共 137 篇，含 5 篇 Oral、11 篇 Spotlight。结构化日程列出 8,996 篇有海报场次和展位的研究论文。另有 3 篇主赛道海报已通过官方单篇页面核对。",
     "mainPosterPages": {
       "1NNDe1C284": "https://neurips.cc/virtual/2026/poster/155984",
       "82yEbCFK30": "https://neurips.cc/virtual/2026/poster/155141",
@@ -80500,7 +80500,10 @@
       "9zSXz3TUrv": "https://neurips.cc/virtual/2026/poster/154916",
       "A03IL03XrS": "https://neurips.cc/virtual/2026/poster/154912",
       "F8EdTnY4HY": "https://neurips.cc/virtual/2026/poster/154256",
-      "bYAJ4GjECY": "https://neurips.cc/virtual/2026/poster/151282"
+      "bYAJ4GjECY": "https://neurips.cc/virtual/2026/poster/151282",
+      "szHv2SyPlO": "https://neurips.cc/virtual/2026/poster/149088",
+      "q0x4JeQVBE": "https://neurips.cc/virtual/2026/poster/149448",
+      "wFuL2EAAu5": "https://neurips.cc/virtual/2026/poster/148636"
     },
     "note": "Journal Presentation 筛选覆盖官方邀请名单的 88 篇论文，含 1 篇场次待核实，MLRC 复现赛道单列。邀请公告将 DINOv3 列在 JMLR 分组，详情的发表期刊按论文出版版本标为 TMLR。Creative AI 的 26 条论文或影像作品记录提供逐篇来源，其中 2 条来自官方海报日程，21 条来自 Lacuna 公开索引，1 条来自作者项目，2 条来自参会方公告。",
     "groupSources": {
@@ -80801,6 +80804,7 @@
         "PixelPonder: Dynamic Patch Adaptation for Enhanced Multi-Conditional Text-to-Image Generation",
         "Planning as Dynamics Relaxation: Hippocampal Recurrent Network Realizes Optimal Goal-Directed Navigation",
         "Point-to-Manifold Geometry: Flexibly Overcoming the Curse of Dimensionality in Neural Computational Units",
+        "Point4D: Long-range 4D Motion Reconstruction",
         "Poisoning Attacks on LLMs Require a Near-constant Number of Poison Samples",
         "Polynomial-Time Algorithm for Thiele Voting Rules with Voter Interval Preferences",
         "Polynomial-Time Robust Multiclass Linear Classification under Gaussian Marginals",
@@ -99689,7 +99693,7 @@
         "2wrNMRgCc2": "https://neurips.cc/virtual/2026/poster/155778",
         "2zZdeKdoc6": "https://neurips.cc/virtual/2026/poster/155775",
         "3CZgBtaFyo": "https://neurips.cc/virtual/2026/poster/155753",
-        "3L4DUaI1nh": "https://neurips.cc/virtual/2026/loc/sydney/events/spotlights-2026#:~:text=Point4D%3A%20Long%2Drange%204D%20Motion%20Reconstruction",
+        "3L4DUaI1nh": "https://neurips.cc/virtual/2026/poster/155736",
         "3YW4ug0yQX": "https://neurips.cc/virtual/2026/poster/139806",
         "3fy5G5iNJf": "https://neurips.cc/virtual/2026/poster/155689",
         "3yMkqerEOt": "https://neurips.cc/virtual/2026/poster/139796",
@@ -100137,9 +100141,7 @@
       "FRBT5zuX3I": "https://neurips.cc/virtual/2026/poster/139613"
     },
     "pendingPosterPages": {},
-    "spotlightProgramPages": {
-      "3L4DUaI1nh": "https://neurips.cc/virtual/2026/loc/sydney/events/spotlights-2026#:~:text=Point4D%3A%20Long%2Drange%204D%20Motion%20Reconstruction"
-    }
+    "spotlightProgramPages": {}
   },
   "neurips/2027": {
     "source": "https://neurips.cc/",
