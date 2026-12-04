@@ -222,6 +222,8 @@ NeurIPS 与 ICML 的 2025／2026 届共 **26,376 个 Oral、Spotlight 或 Poster
 
 NeurIPS 2025 Creative AI 正式论文集的 64 篇论文已按题名、完整署名及摘要关联四场官方海报日程。逐篇海报页列出的 OpenReview 论坛中，补入 39 个入口，另按官方海报修正 1 个此前从镜像关联的入口。同一篇有两个官方记录时采用此前已核实的论坛。公开 notes 接口抽查返回 HTTP 403，按论坛 ID 核对 Twice-Told Critiques 的 NeurIPS 固定归档亦无匹配。 [Creative AI 第一场官方日程](https://neurips.cc/virtual/2025/loc/san-diego/session/129139) · [逐篇核对依据](library/paper-links/neurips-2025.json) · [Twice-Told 固定归档](https://huggingface.co/datasets/IlyaGusev/twicetold/blob/ea182f9e6518266b665ee16f9a9da2ba1d8ab41d/final/reviews/NeurIPS.parquet)
 
+12 月 4 日再按 OpenReview 论坛 ID 和规范化题名核对另一份固定版 NeurIPS 2025 审稿归档的 5,183 条元数据，64 篇 Creative AI 论文均未匹配。 [固定版归档](https://huggingface.co/datasets/Alina0796/neurips-2025-reviews/tree/416edf8ea2865d4228a5a3cbbaf1a5f31d61cd9e)
+
 下载上述版本中的对应文件后，可重新导入本地。命令会校验发布文件摘要，保留时间较新的缓存结果。
 
 ```sh
@@ -895,6 +897,8 @@ ICCV 2025 主会再核实 184 篇作者关键词，该届累计 630 篇。CoTrac
 再从 IEEE Xplore 核实 ICCV 2025 的 243 篇作者关键词，该届累计 873 篇。按论文 DOI、文章编号和完整署名核实 7 个 IEEE 题名变体，均可与原 CVF 题名分别检索到同一论文。 [Beyond the Frame 出版登记](https://doi.org/10.1109/iccv51701.2025.01330) · [Urban Scene Rendering 出版登记](https://doi.org/10.1109/iccv51701.2025.02698)
 
 12 月 4 日再补入 ICCV 2025 的 322 篇原始关键词和 4 个出版题名变体，累计 1,195 篇有原始关键词。四个新题名在原会议题名旁保留为可搜索变体。另核对了两个 IEEE 元数据题名有误的记录，出版页未提供作者关键词。论文备份的 218 个文件已独立恢复检查，其中 101,264 篇有关键词。 [去雾论文的 IEEE 关键词](https://ieeexplore.ieee.org/abstract/document/11444816/keywords) · [BézierGS 的 IEEE 关键词](https://ieeexplore.ieee.org/abstract/document/11445334/keywords)
+
+同日再核实 ICCV 2025 的 330 篇作者关键词及 5 个 IEEE 出版题名变体，累计 1,525 篇有作者关键词。新增关键词可用于检索和词云，两种题名均可搜索。独立恢复论文备份的 218 个文件后，核对到 156,249 条论文，其中 102,188 条带关键词。 [AutoOcc 作者关键词](https://ieeexplore.ieee.org/abstract/document/11445202/keywords) · [SceneMI 出版题名](https://ieeexplore.ieee.org/document/11444917)
 
 从 IEEE Xplore 为 WACV 2026 再核实 255 篇作者关键词，该届累计 366 篇。PointSt3R、Conditional Fréchet Distance、VLMs Guided Interpretable Decision Making 和 DuPLUS 的 IEEE 题名经 DOI、文章编号和完整署名核对后加入搜索。 [PointSt3R 出版登记](https://doi.org/10.1109/wacv61042.2026.00717) · [DuPLUS 作者关键词](https://ieeexplore.ieee.org/abstract/document/11492698/keywords)
 
