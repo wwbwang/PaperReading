@@ -46,7 +46,7 @@ HTML 和 CSS 使用 ETag 重新验证。带内容哈希的评分快照和详情�
 
 列表标题下和展开详情中展示作者原始关键词，点击任意标签即可筛选。**论文模糊查询** 默认“全部（标题 + Keywords + 摘要）”，也可选择“标题 + Keywords”或任一单字段。支持部分词匹配，例如 `diff` 匹配 `diffusion`；忽略大小写、全角/半角差异，连字符和下划线视作分隔符。多个词按 AND 匹配，词序不限，可出现在所选范围的不同字段中，支持针对图像、视频复原的可选子方向扩展。例如输入 `video restoration` 后勾选「包含子方向」，可同时检索视频超分辨率（包括 Video Upscalers）、去噪、去模糊和低光增强等论文。开启扩展后，Video Restoration、视频修复和视频复原使用相同的匹配规则。通过子方向命中的论文会标明具体方向；查询仍遵循当前字段范围与其他筛选。左侧“搜索论文”仍按标题/摘要中的连续文字匹配，页面会说明两者差别。
 
-该模糊查询可与标题/摘要搜索、投稿状态、均分选择及结果内搜索组合；切换查询范围自动重新查询并回到第一页，重置筛选恢复“全部”。点击关键词标签会把词填入模糊查询框，沿用当前查询范围。关键词取自两个年份已固定版本的 Paper Copilot 原始镜像，按 forum ID 关联，构建前核验 SHA-256；保留作者拼写，不从摘要推断关键词。62,603 篇主会记录的镜像 Keywords 字段均非空，其中 ICLR 2027 有 3 篇经词云规则清理后改用标题和摘要提取主题。原始关键词在网站构建时加入本地索引。
+该模糊查询可与标题/摘要搜索、投稿状态、均分选择及结果内搜索组合；切换查询范围自动重新查询并回到第一页，重置筛选恢复“全部”。点击关键词标签会把词填入模糊查询框，沿用当前查询范围。关键词取自两个年份已固定版本的 Paper Copilot 原始镜像，按 forum ID 关联，构建前核验 SHA-256；保留作者拼写，不从摘要推断关键词。62,576 篇主会记录的镜像 Keywords 字段均非空，其中 ICLR 2027 有 3 篇经词云规则清理后改用标题和摘要提取主题。原始关键词在网站构建时加入本地索引。
 
 `/api/keywords` 每次最多读取 25 篇；`/api/search` 的 `keyword_scope` 支持 `all`、`both`、`keywords`、`title`、`abstract`。网页显式发送 `all` 作为默认值；接口省略范围时保留旧版 `both` 行为。三个文本字段均预先归一化，不请求外部服务、不增加首屏载荷。当前 2027 快照中 `Video Restoration` 在 `both` 下为 17 篇，在 `all` 下为 42 篇；这些是文字匹配数量，不代表主题相关性判断。
 
@@ -92,7 +92,7 @@ NeurIPS 2026 官方日程使用个人资料中的姓名。94 篇论文的姓名�
 
 在论文详情中点击评分即可展开对应审稿。ICLR 官方数据的评分按公开审稿 ID 关联正文，镜像数据按同一论坛内可唯一对应的匿名别名关联。对于有 OpenReview 记录、原快照缺少评分的论文，点击「查看公开审稿」可以按篇阅读。ICML 2025 和 2026 的原快照缺少评分。站点按公开审稿记录 ID 补入总体推荐分，用于列表、均分和分布图，两届的原始量表分别为 1–5 和 1–6。详情标出归档来源，可按原始审稿链接核对。NeurIPS 2025 主赛道与 Datasets and Benchmarks 采用 1–6 分，Position Paper Track 采用 1–10 分。年份页分别画图和筛选，单篇阅读页标明满分。已有评分沿用原快照，无法对应到具体评分的意见单独列出。
 
-2026-12-03（UTC）的本地公开审稿正文统计如下。「已核对」含已有正文和查询时未见公开正文的论文。待核验数量另见[覆盖报告](library/review-coverage/editions.json)。
+2026-12-04（UTC）的本地公开审稿正文统计如下。「已核对」含已有正文和查询时未见公开正文的论文。待核验数量另见[覆盖报告](library/review-coverage/editions.json)。
 
 | 年份 | 本地论文 | 与来源核对的论文 | 有公开正文的论文 | 公开审稿条数 |
 | --- | ---: | ---: | ---: | ---: |
@@ -115,6 +115,8 @@ ICLR 2026 的 340 条无正文记录为 223 篇初筛拒稿、117 篇撤稿。IC
 12 月 3 日 08:12 UTC 的上游更新保持论文 ID 与评分条数一致，18 篇的审稿总评分发生变化，20 篇由审稿中转为撤稿。复查后仍有 1 条评分缺对应正文。 [新版镜像](https://github.com/papercopilot/paperlists/commit/e18831d739d0fd5ea56fe0e5eec6d6e0698c8e04) · [逐条补录依据](library/review-coverage/iclr-2027-potentialpaper.json)
 
 12 月 3 日 16:12 UTC 的上游更新保持论文 ID 与评分条数一致。重新核对公开正文归档后，仍有 1 条历史评分缺对应正文。[新版镜像](https://github.com/papercopilot/paperlists/commit/398ee1088401eb52f24069e2293cb64e13889c91) · [核对记录](library/review-coverage/iclr-2027-potentialpaper.json)
+
+12 月 4 日 00:18 UTC 的镜像维持原有论文 ID 和评分条数，复查后仍有 1 条历史评分缺对应正文。 [新版镜像](https://github.com/papercopilot/paperlists/commit/638671e1d3573eb67a6bcef88816d61a8e7c2eea)
 
 更新 Paper Copilot 评分快照后，可运行 `python -m scripts.import_iclr_2027_review_gaps` 补查已有公开正文的论文。该命令只查找当前快照中缺对应正文且匿名别名唯一的评分，保留已缓存的正文和评分。使用 `--captures` 可从保存的归档响应重放。补入的正文逐条显示归档链接和归档日期。
 
@@ -297,7 +299,7 @@ python scripts/backup_reviews.py restore .runtime/review-backups/public-reviews.
 
 ## 当前数据
 
-已更新至 Paper Copilot **2026-12-03 16:12 UTC** 公开镜像的 **42,762** 篇主会记录，保存标题、完整英文摘要、OpenReview 页面、PDF 链接以及 **126,400** 条逐审稿人评分。相较同日 08:12 UTC 版，14 篇的逐审稿人评分有更新，16 篇从审稿中转为撤稿。
+已更新至 Paper Copilot **2026-12-04 00:18 UTC** 公开镜像的 **42,762** 篇主会记录，保存标题、完整英文摘要、OpenReview 页面、PDF 链接以及 **126,400** 条逐审稿人评分。相较 12 月 3 日 16:12 UTC 版，14 篇的逐审稿评分记录有更新，4 篇从审稿中转为撤稿。
 
 | 项目 | 数量 |
 | --- | ---: |
@@ -306,8 +308,8 @@ python scripts/backup_reviews.py restore .runtime/review-backups/public-reviews.
 | 无评分论文 | 1,985 |
 | 审稿评分记录 | 126,400 |
 | 标题或摘要缺失 | 0 |
-| Active · 审稿中 | 33,289 |
-| Withdraw · 撤稿 | 7,269 |
+| Active · 审稿中 | 33,285 |
+| Withdraw · 撤稿 | 7,273 |
 | Desk Reject · 直接拒稿 | 2,204 |
 
 **ICLR 2027 使用原始 1–4 分尺度。** 2027 网站按实际出现的 **34 个精确均分**分别画柱。以评分总和/有效评分人数约分作为类别键，所有均分用两位小数标注（如 `2.33`、`2.00`），按数值从小到大等距展示。相同均分跨评分人数合并，显示舍入不影响计数或筛选。搜索、状态筛选和隐藏已读均保留完整均分轴，当前没有论文的均分显示零计数。缺失评分保持 `null`，不作为零分参与平均，无评分论文有独立入口。2026 也按该届原始评分尺度展示精确均分。
@@ -318,7 +320,7 @@ python scripts/backup_reviews.py restore .runtime/review-backups/public-reviews.
 
 12 月 3 日按 OpenReview 论坛 ID 逐篇核对了这 28 条记录的第三方公开归档。28 页均可访问，其中 24 页列出合计 76 条历史审稿记录。旧论文链接会显示归档日期和直达入口。归档取自 11 月 24–25 日，当前评分图和审稿覆盖率继续按最新镜像计算。 [历史归档核对记录](library/review-coverage/iclr-2027-historical-forums.json)
 
-源快照提交时间为 `2026-12-03T08:12:50Z`。已核对 Git LFS SHA-256、文件大小及逐篇导出的评分，镜像实际采集时间未知。 [Paper Copilot 提交 e18831d](https://github.com/papercopilot/paperlists/commit/e18831d739d0fd5ea56fe0e5eec6d6e0698c8e04) · [ICLR 2027 官方审稿指南](https://iclr.cc/Conferences/2027/ReviewerGuidelines)
+源快照提交时间为 `2026-12-04T00:18:51Z`。已核对 Git LFS SHA-256、文件大小及逐篇导出的评分，镜像实际采集时间未知。 [Paper Copilot 提交 638671e](https://github.com/papercopilot/paperlists/commit/638671e1d3573eb67a6bcef88816d61a8e7c2eea) · [ICLR 2027 官方审稿指南](https://iclr.cc/Conferences/2027/ReviewerGuidelines)
 
 ## Daily Papers
 

@@ -12,17 +12,17 @@
     ]
   },
   "scope": "main",
-  "generated_at": "2026-12-03T17:09:55.444130+00:00",
+  "generated_at": "2026-12-04T00:26:53.272926+00:00",
   "provenance": {
     "conference": "ICLR 2027",
     "source": "papercopilot",
     "repository": "https://github.com/papercopilot/paperlists",
-    "commit": "398ee1088401eb52f24069e2293cb64e13889c91",
-    "source_commit_time": "2026-12-03T16:12:42Z",
-    "url": "https://media.githubusercontent.com/media/papercopilot/paperlists/398ee1088401eb52f24069e2293cb64e13889c91/iclr/iclr2027.json",
-    "sha256": "52f4e1823ff3ba0df0ce9daea95c859a5f4cff9fa77ea55c1e732d999f621e99",
-    "bytes": 210744598,
-    "retrieved_at": "2026-12-03T17:09:48.000295+00:00",
+    "commit": "638671e1d3573eb67a6bcef88816d61a8e7c2eea",
+    "source_commit_time": "2026-12-04T00:18:51Z",
+    "url": "https://media.githubusercontent.com/media/papercopilot/paperlists/638671e1d3573eb67a6bcef88816d61a8e7c2eea/iclr/iclr2027.json",
+    "sha256": "da3b7714fc3b4aaf53466d7382c4d5e6114c29e275674582513e0641aee3bb0d",
+    "bytes": 210744342,
+    "retrieved_at": "2026-12-04T00:26:45.966300+00:00",
     "upstream_collection_time": null,
     "official_coverage_verified": false
   },
@@ -34,8 +34,8 @@
   "papers_without_abstract": 0,
   "zero_ratings_preserved": 0,
   "statuses": {
-    "Active": 33289,
-    "Withdraw": 7269,
+    "Active": 33285,
+    "Withdraw": 7273,
     "Desk Reject": 2204
   },
   "tracks": {
@@ -49,8 +49,8 @@
     "Active indicates a record without a final decision in this snapshot."
   ],
   "output_sha256": {
-    "papers.jsonl": "3fe31a3fe004191e8821fd53c86b10108fa13f76aa500db8f8a124c4bd513fff",
-    "papers.csv": "d0f429371bdad21090a1322bbaa79d77e34e1ef665c76244411bff862ca5be5a",
-    "reviews.csv": "62f31b833c1b99fc7acf7ee8e64cba07f0366c7efbcffea604163a9af73e6642"
+    "papers.jsonl": "e186061a759a913b33a21025463ad69f1da0990719bafd20f89afe94e7667a04",
+    "papers.csv": "cf211ad06801a30ed185a91f7a5e159cfd1385d42550284cdf7f058e9402fe21",
+    "reviews.csv": "b367d6cef8676830aeb88b2edc9ace125af4100bee2539dbed0f8e763d572169"
   }
 }
