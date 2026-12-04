@@ -185,6 +185,9 @@ def match_records(papers, pages, records, links, page_offsets=(0,)):
             raise ValueError(f"DOI matches multiple CVF articles: {doi}")
         first, last = pages[indexed_url]
         matches[doi] = dict(id=paper["id"], paper_url=url, doi=doi, pages=f"{first}-{last}", match=method)
+        # A proceedings entry can describe only the supplement even when CVF serves the full paper.
+        if info[doi].title.startswith("supplementarymaterial") and not title_key(paper["title"]).startswith("supplementarymaterial"):
+            matches[doi]["supplemental"] = True
         if indexed_url != url:
             matches[doi]["indexed_url"] = indexed_url
     return matches

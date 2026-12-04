@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T23:50:01.949321+00:00",
+  "generated_at": "2026-12-04T00:12:07.109884+00:00",
   "venues": 24,
   "datasets": [
     {
@@ -5818,24 +5818,28 @@
       "label": "WACV",
       "kind": "conference",
       "homepage": "https://wacv.thecvf.com/",
-      "retrieved_at": "2026-11-16T09:06:24.215301+00:00",
+      "retrieved_at": "2026-12-04T00:11:58.452460+00:00",
       "errors": [],
       "official_coverage_verified": true,
       "review_policy": "仅展示来源提供的公开评分和正文；缺失不计为零分。",
       "source_label": "Paper Copilot 公开镜像 · 已核对 CVF 论文集",
       "status": "available",
       "message": "已缓存公开记录；字段覆盖见下方统计。",
-      "sha256": "d027d99b7ead34ca88b0d7513d40b34c8f622f555137164c044565e6e2b4aa1f",
-      "paper_count": 929,
-      "abstract_count": 929,
-      "author_count": 929,
-      "keyword_count": 315,
-      "scored_count": 0,
       "keyword_supplement": "library/keywords/wacv-2025.jsonl",
+      "sha256": "6c334d58d83b95bc7c698c5cf5286d29d0da3b6ae718e603641ab01eafe8f2a8",
+      "paper_count": 929,
       "preprint_abstract_count": 0,
+      "abstract_count": 929,
       "external_abstract_count": 0,
+      "author_count": 929,
+      "keyword_count": 644,
+      "scored_count": 0,
+      "attempted_sources": [
+        "https://openaccess.thecvf.com/WACV2025?day=all",
+        "https://raw.githubusercontent.com/papercopilot/paperlists/23ee8be733ab0fdbd6f8e2456cddf5cab592b30d/wacv/wacv2025.json"
+      ],
       "manifest_path": "library/wacv/2025/manifest.json",
-      "manifest_sha256": "2053517019c6e6254b46a7a63bfd5f7ed1a8c99c312007f986c376d497e4c1c4",
+      "manifest_sha256": "ba25ff73afd7328c03d92fdb4f4c1e3fcfba71d69da5d80f76f3b3b8c95e6dcb",
       "raw_response_count": 2
     },
     {

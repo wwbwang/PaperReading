@@ -68,7 +68,7 @@ def publication_doi_links(venue, year, papers, directory=LINKS.parent / "publica
                 urls = {url, record.get("indexed_url") or url}
                 if not re.fullmatch(r"10\.1109/[a-z0-9.]+", doi) or doi in dois or urls.intersection(associations):
                     raise ValueError(f"Invalid or duplicate publication DOI in {path.name}")
-                associations.update(dict.fromkeys(urls, doi))
+                associations.update(dict.fromkeys(urls, None if record.get("supplemental") else doi))
                 dois.add(doi)
     result = {}
     for paper in papers:

@@ -1,0 +1,12 @@
+{
+  "f6dcca1a44": {
+    "related_source": {
+      "title": "AnonyNoise: Anonymizing Event Data with Smart Noise to Outsmart Re-Identification and Preserve Privacy",
+      "original_url": "https://openaccess.thecvf.com/content/WACV2025/html/Bendig_AnonyNoise_Anonymizing_Event_Data_with_Smart_Noise_to_Outsmart_Re-Identification_WACV_2025_paper.html",
+      "url": "https://doi.org/10.1109/wacv61041.2025.00312",
+      "label": "IEEE 补充材料",
+      "evidence_url": "https://ieeexplore.ieee.org/document/10943497/",
+      "verification_note": "IEEE 与 Crossref 记录均写明为补充材料，CVF 同一题名条目提供十页正文。"
+    }
+  }
+}

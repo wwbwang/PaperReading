@@ -395,6 +395,8 @@ CVPR 2026 Findings 本轮核对完成后，再次独立恢复全部 218 个文�
 
 本轮补入 WACV 2026 作者关键词和 BMVC 2026 的 ForestMamba 扩展资料后，重新恢复 218 个文件并核对。论文总数为 156,249，其中 100,281 条提供关键词。WACV 的 366 条关键词和题名变体均通过复核，ForestMamba 的正式论文及作者稿链接也可从快照恢复。
 
+12 月 4 日加入 WACV 2025 的原始关键词后，再次核对恢复出的 218 个文件。恢复结果包含 156,249 篇论文，100,610 篇有关键词。WACV 2025 的 644 条关键词和已核实的题名变体均可恢复。
+
 ## 抓取、更新与运行
 
 抓取和服务脚本使用 Python 3.10+ 标准库；网站构建使用已安装的 Data 仪表盘组件及 Node.js 24。首次构建单篇阅读器时会按 `tools/reader/package-lock.json` 安装依赖，也可先运行 `npm ci --prefix tools/reader`。以下命令在项目根目录执行。抓取器默认年份为 **2027**；网站构建默认同时生成 **2026 和 2027**。
@@ -877,6 +879,8 @@ ICCV 2025 主会再核实 184 篇作者关键词，该届累计 630 篇。CoTrac
 CVPR 2026 Findings 已核查 941 篇对应的 IEEE 页面，最终有 694 篇收录作者关键词。另有一篇的 CVF 和 IEEE 版本页码一致，IEEE 与 Crossref 均列出 CVF 署名中的前四位作者。站内补入其 IEEE 关键词和可搜索题名，作者列表沿用 CVF 正式论文集。 [CVF Findings 论文集](https://openaccess.thecvf.com/CVPR2026F?day=all) · [IEEE 出版记录](https://doi.org/10.1109/cvprf71909.2026.00200)
 
 WACV 2025 主会再核实 236 篇作者关键词，累计 315 篇。另按 IEEE 的 DOI、完整署名和文章编号核对 J-Invariant Volume Shuffle 的出版题名，两个题名均可搜索。 [IEEE Xplore 关键词示例](https://ieeexplore.ieee.org/abstract/document/10944024/keywords)
+
+12 月 4 日再补入 329 篇作者关键词和 6 个已核实的出版题名变体，WACV 2025 主会累计 644 篇有作者关键词。AnonyNoise 正文沿用 CVF 论文与 PDF 入口，IEEE DOI 指向补充材料，在详情中单独标注。 [CVF 正文](https://openaccess.thecvf.com/content/WACV2025/html/Bendig_AnonyNoise_Anonymizing_Event_Data_with_Smart_Noise_to_Outsmart_Re-Identification_WACV_2025_paper.html) · [IEEE 补充材料](https://doi.org/10.1109/wacv61041.2025.00312)
 
 按 CVF 论文入口、IEEE DOI 和作者名单复核后，为 CVPR 2025 主会和 CVPR 2026 Findings 各补入 21 条可搜索的出版题名。OmniPSD 按 IEEE 和作者稿修正显示题名，保留 CVF 的 OminPSD 写法作为别名，并提供固定版作者稿入口。更新题名后可用 `--limit 0` 从已保存的 IEEE 页面重新核对关键词。 [IEEE 出版登记](https://doi.org/10.1109/cvprf71909.2026.00405) · [OmniPSD 作者稿](https://arxiv.org/abs/2512.09247v1)
 

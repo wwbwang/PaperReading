@@ -58,6 +58,20 @@ class PaperLinkTests(unittest.TestCase):
             with self.assertRaisesRegex(ValueError, "conflicts"):
                 publication_doi_links("cvpr", 2026, [dict(paper, doi="10.1109/other.2026.12345")], path)
 
+    def test_cvf_full_paper_does_not_inherit_the_doi_of_its_supplement(self):
+        url = "https://openaccess.thecvf.com/paper.html"
+        doi = "10.1109/wacv.2025.00123"
+        title = "AnonyNoise: Anonymizing Event Data with Smart Noise to Outsmart Re-Identification and Preserve Privacy"
+        paper = {"id": "article", "paper_url": url, "title": title, "authors": ["Ann Smith", "Bing Chen"]}
+        record = {"title": ["Supplementary Material " + title], "page": "3159-3161",
+                  "author": [{"name": name} for name in paper["authors"]]}
+        match = match_records([paper], {url: (3159, 3161)}, {doi: record}, {})[doi]
+        self.assertTrue(match["supplemental"])
+        with TemporaryDirectory() as directory:
+            path = Path(directory)
+            (path / "wacv-2025-dois.jsonl").write_text(json.dumps(match) + "\n")
+            self.assertEqual(publication_doi_links("wacv", 2025, [paper], path), {})
+
     def test_schedule_ids_never_generate_openreview_pdfs(self):
         cache = Mock()
         cache.get.return_value = json.dumps([
