@@ -31355,11 +31355,13 @@
     "groupSources": {
       "Oral": "https://cvlai.net/ntire/2025/",
       "Poster": "https://cvlai.net/ntire/2025/#schedule",
-      "Challenge Winner": "https://openaccess.thecvf.com/content/CVPR2025W/NTIRE/papers/Ren_The_Tenth_NTIRE_2025_Efficient_Super-Resolution_Challenge_Report_CVPRW_2025_paper.pdf#page=5",
-      "Runner-Up": "https://openaccess.thecvf.com/content/CVPR2025W/NTIRE/papers/Ren_The_Tenth_NTIRE_2025_Efficient_Super-Resolution_Challenge_Report_CVPRW_2025_paper.pdf#page=5",
-      "Honorable Mention": "https://www.cvlai.net/ntire/2025/NTIRE2025awards_certificates.pdf#page=35"
+      "Challenge Winner": "https://www.cvlai.net/ntire/2025/NTIRE2025awards_certificates.pdf",
+      "Runner-Up": "https://www.cvlai.net/ntire/2025/NTIRE2025awards_certificates.pdf",
+      "Honorable Mention": "https://www.cvlai.net/ntire/2025/NTIRE2025awards_certificates.pdf#page=35",
+      "Challenge Third Place": "https://www.cvlai.net/ntire/2025/NTIRE2025awards_certificates.pdf",
+      "Efficiency Award": "https://www.cvlai.net/ntire/2025/NTIRE2025awards_certificates.pdf"
     },
-    "note": "Oral 收录官方日程的 14 项具名报告，其中 2 项为仅见于日程的竞赛方案报告，未计入录取或发表。官方海报日程列出 66 项，65 篇可对应 CVF 论文，另 1 篇按官方日程和作者预印本收录。",
+    "note": "Oral 收录官方日程的 14 项具名报告，其中 2 项为仅见于日程的竞赛方案报告，未计入录取或发表。官方海报日程列出 66 项，65 篇可对应 CVF 论文，另 1 篇按官方日程和作者预印本收录。 另有 23 篇论文或报告可按官方挑战赛奖项筛选，证书与赛报均保留逐篇入口。",
     "groupIds": {
       "Oral": [
         "ntire-2025-oral-1110",
@@ -31436,9 +31438,27 @@
     },
     "groupEvidence": {
       "Challenge Winner": {
-        "68808805d68c5ed47f80d3de": "https://openaccess.thecvf.com/content/CVPR2025W/NTIRE/papers/Ren_The_Tenth_NTIRE_2025_Efficient_Super-Resolution_Challenge_Report_CVPRW_2025_paper.pdf#page=5"
+        "03fb4e8ee218a68496de4ebf": "https://www.cvlai.net/ntire/2025/NTIRE2025awards_certificates.pdf#page=26",
+        "41a8959a90bf5e6361952b80": "https://www.cvlai.net/ntire/2025/NTIRE2025awards_certificates.pdf#page=47",
+        "66bd197b912af273ce192d99": "https://www.cvlai.net/ntire/2025/NTIRE2025awards_certificates.pdf#page=49",
+        "675a32af15e3d7d34dbb05f8": "https://www.cvlai.net/ntire/2025/NTIRE2025awards_certificates.pdf#page=42",
+        "68808805d68c5ed47f80d3de": "https://openaccess.thecvf.com/content/CVPR2025W/NTIRE/papers/Ren_The_Tenth_NTIRE_2025_Efficient_Super-Resolution_Challenge_Report_CVPRW_2025_paper.pdf#page=5",
+        "6c3b32c58b44ca5338143b60": "https://www.cvlai.net/ntire/2025/NTIRE2025awards_certificates.pdf#page=46",
+        "6e00d67350fcae7fe4ee43cd": "https://www.cvlai.net/ntire/2025/NTIRE2025awards_certificates.pdf#page=7",
+        "aa2c2ccd9056c69f8b83e4ac": "https://www.cvlai.net/ntire/2025/NTIRE2025awards_certificates.pdf#page=82",
+        "e4f11a7ad6b1ba896da738ee": "https://www.cvlai.net/ntire/2025/NTIRE2025awards_certificates.pdf#page=25",
+        "ec302003bb508b64d96c6cb2": "https://www.cvlai.net/ntire/2025/NTIRE2025awards_certificates.pdf#page=61"
       },
       "Runner-Up": {
+        "03fb4e8ee218a68496de4ebf": "https://www.cvlai.net/ntire/2025/NTIRE2025awards_certificates.pdf#page=29",
+        "05c8c044cdb656a8e05dbd44": "https://www.cvlai.net/ntire/2025/NTIRE2025awards_certificates.pdf#page=70",
+        "142cb68e481df8fd6702b493": "https://www.cvlai.net/ntire/2025/NTIRE2025awards_certificates.pdf#page=50",
+        "425e47d41d99b8b62b57064d": "https://www.cvlai.net/ntire/2025/NTIRE2025awards_certificates.pdf#page=23",
+        "78de64f13fc19154530a50b2": "https://www.cvlai.net/ntire/2025/NTIRE2025awards_certificates.pdf#page=8",
+        "9227bffc2adb8ed2f3c5f681": "https://www.cvlai.net/ntire/2025/NTIRE2025awards_certificates.pdf#page=83",
+        "9cfdbc233da4d52cf791afe6": "https://www.cvlai.net/ntire/2025/NTIRE2025awards_certificates.pdf#page=40",
+        "d2210eb0f81604e103ae4c8d": "https://www.cvlai.net/ntire/2025/NTIRE2025awards_certificates.pdf#page=37",
+        "e69affa98719f1940ace218d": "https://www.cvlai.net/ntire/2025/NTIRE2025awards_certificates.pdf#page=48",
         "ntire-2025-oral-1445": "https://openaccess.thecvf.com/content/CVPR2025W/NTIRE/papers/Ren_The_Tenth_NTIRE_2025_Efficient_Super-Resolution_Challenge_Report_CVPRW_2025_paper.pdf#page=5"
       },
       "Honorable Mention": {
@@ -31527,6 +31547,13 @@
         "fdc7adab2f8326809503ca33": "https://cvlai.net/ntire/2025/#schedule:~:text=NTIRE%20ID%2087%20Q%2DCIDNet%3A%20Perceptual%20Quality%20aware%20Color%20and%20Intensity%20Decoupling%20Network%20for%20Video%20Quality%20Enhancement",
         "feda42aaca5ec29b04cc9a01": "https://cvlai.net/ntire/2025/#schedule:~:text=NTIRE%20ID%203%20MAD%3A%20Makeup%20All%2Din%2DOne%20with%20Cross%2DDomain%20Diffusion%20Model",
         "ntire-2025-poster-270": "https://cvlai.net/ntire/2025/#schedule:~:text=NTIRE%20ID%2024%20Exploring%20Real%26Synthetic%20Dataset%20and%20Linear%20Attention%20in%20Image%20Restoration"
+      },
+      "Challenge Third Place": {
+        "b5d60d0afee3d1062008fd93": "https://openaccess.thecvf.com/content/CVPR2025W/NTIRE/papers/Sun_NTIRE_2025_Challenge_on_Event-Based_Image_Deblurring_Methods_and_Results_CVPRW_2025_paper.pdf#page=2",
+        "e16881954c1c2c0a9783dec7": "https://www.cvlai.net/ntire/2025/NTIRE2025awards_certificates.pdf#page=66"
+      },
+      "Efficiency Award": {
+        "60e398cee72f4c0d1ce1230d": "https://www.cvlai.net/ntire/2025/NTIRE2025awards_certificates.pdf#page=9"
       }
     }
   },
