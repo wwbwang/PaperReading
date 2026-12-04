@@ -40,7 +40,7 @@ class ServerTests(unittest.TestCase):
             folder = cls.directory / "data/iclr" / str(year) / cls.revision
             folder.mkdir(parents=True)
             (folder / "00.json").write_text('{}')
-            with sqlite3.connect(folder / "_search.sqlite3") as database:
+            with closing(sqlite3.connect(folder / "_search.sqlite3")) as database, database:
                 database.execute("CREATE TABLE papers (id TEXT, search TEXT, keywords TEXT, keyword_search TEXT, title_search TEXT, abstract_search TEXT)")
                 database.executemany("INSERT INTO papers VALUES (?, ?, ?, ?, ?, ?)", [(f"{year}-a", "title-only multi-agent\nabstract only needle%_ 图像", "Image Restoration; Multi-Agent; 图像", "image restoration multi agent 图像", "title only multi agent", "abstract only needle 图像"), (f"{year}-b", "another\nsecond abstract", "Diffusion; Generative Modeling", "diffusion generative modeling", "another", "second abstract")])
                 database.execute("CREATE TABLE authors (paper_id TEXT, name TEXT, search TEXT)")
@@ -98,8 +98,8 @@ class ServerTests(unittest.TestCase):
     def test_conference_scopes_isolate_search_keywords_cloud_and_reviews(self):
         folder = self.directory / "data/cvpr/2025" / self.revision
         folder.mkdir(parents=True, exist_ok=True)
-        with sqlite3.connect(self.directory / "data/iclr/2026" / self.revision / "_search.sqlite3") as source:
-            with sqlite3.connect(folder / "_search.sqlite3") as target:
+        with closing(sqlite3.connect(self.directory / "data/iclr/2026" / self.revision / "_search.sqlite3")) as source:
+            with closing(sqlite3.connect(folder / "_search.sqlite3")) as target, target:
                 source.backup(target)
                 target.execute("UPDATE papers SET id = replace(id, '2026-', 'cvpr-'), keywords = '', keyword_search = ''")
                 target.execute("UPDATE authors SET paper_id = replace(paper_id, '2026-', 'cvpr-')")

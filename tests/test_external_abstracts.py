@@ -3,6 +3,7 @@ import json
 import sqlite3
 import tempfile
 import unittest
+from contextlib import closing
 from pathlib import Path
 from unittest.mock import patch
 
@@ -74,7 +75,7 @@ class ExternalAbstractTests(unittest.TestCase):
         self.assertEqual(detail["abstract"], "")
         self.assertIn("站内摘要 0 篇", result["iclr"]["coverageMessage"])
         self.assertIn("另有 1 篇仅提供外部摘要入口。", result["iclr"]["coverageMessage"])
-        with sqlite3.connect(assets / "_search.sqlite3") as db:
+        with closing(sqlite3.connect(assets / "_search.sqlite3")) as db:
             self.assertEqual(db.execute("SELECT text FROM abstracts").fetchone(), ("",))
 
     def test_workshop_links_require_the_official_record_and_author_roster(self):

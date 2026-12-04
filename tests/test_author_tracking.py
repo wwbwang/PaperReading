@@ -2,6 +2,7 @@ import json
 import sqlite3
 import tempfile
 import unittest
+from contextlib import closing
 from pathlib import Path
 from unittest.mock import patch
 
@@ -91,7 +92,7 @@ class AuthorTrackingTests(unittest.TestCase):
             folder = dist / "data/cvpr/2025/revision";folder.mkdir(parents=True);directory.mkdir()
             (directory / "watchlist.json").write_text(json.dumps({"authors": [self.profile]}))
             (directory / "dong.json").write_text(json.dumps({"retrieved_at": "2026-11-17", "publications": [self.publication]}))
-            with sqlite3.connect(folder / "_search.sqlite3") as db:
+            with closing(sqlite3.connect(folder / "_search.sqlite3")) as db, db:
                 db.execute("CREATE TABLE authors (paper_id TEXT, name TEXT, search TEXT)")
                 db.executemany("INSERT INTO authors VALUES (?, ?, ?)", [("public", "Chao Dong", "chao dong"), ("namesake", "Chao Dong", "chao dong"), ("partial", "Chaochao Dong", "chaochao dong")])
             details = {"public": {"authors": ["Chao Dong"], "paper_url": "https://publisher.org/p", "pdf_url": "javascript:alert(1)"},

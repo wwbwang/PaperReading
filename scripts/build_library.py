@@ -16,7 +16,7 @@ import subprocess
 import sys
 import tempfile
 import unicodedata
-from contextlib import contextmanager
+from contextlib import closing, contextmanager
 from datetime import datetime, timezone
 from fractions import Fraction
 from pathlib import Path
@@ -239,91 +239,90 @@ def snapshot(venue, year, assets):
         revision_inputs["keyword_sources"] = keyword_sources
     revision = hashlib.sha256(json.dumps(revision_inputs, sort_keys=True).encode()).hexdigest()
     assets.mkdir(parents=True)
-    db = sqlite3.connect(assets / "_search.sqlite3")
-    db.execute("CREATE TABLE papers (id TEXT PRIMARY KEY, search TEXT NOT NULL, keywords TEXT NOT NULL, keyword_search TEXT NOT NULL, title_search TEXT NOT NULL, abstract_search TEXT NOT NULL)")
-    db.execute("CREATE TABLE abstracts (id TEXT PRIMARY KEY, text TEXT NOT NULL) WITHOUT ROWID")
-    db.execute("CREATE TABLE authors (paper_id TEXT NOT NULL, name TEXT NOT NULL, search TEXT NOT NULL)")
-    db.execute("CREATE INDEX authors_paper_id ON authors (paper_id)")
-    db.execute("CREATE TABLE metadata (revision TEXT NOT NULL)")
-    db.execute("INSERT INTO metadata VALUES (?)", (revision,))
-    score_scales = {}
-    if (venue, year) == ("neurips", 2025):
-        score_scales = {"six": {"min": 1, "max": 6, "label": "主赛道及 Datasets and Benchmarks"},
-                        "ten": {"min": 1, "max": 10, "label": "Position Paper Track"}}
-    rows, chunks, values = [], {}, []
-    author_preprints = 0
-    for paper in papers:
-        ratings = [n for n in paper["ratings"] if n is not None]
-        if any(not isinstance(n, (int, float)) for n in ratings):
-            raise ValueError("Non-numeric review rating")
-        values.extend(ratings)
-        mean = sum((Fraction(str(n)) for n in ratings), Fraction()) / len(ratings) if ratings else None
-        chunk = hashlib.sha256(paper["id"].encode()).hexdigest()[:1]
-        rows.append({"id": paper["id"], "title": paper["title"], "status": paper["status"],
-                     "rating_mean": float(mean) if mean is not None else None, "rating_count": len(ratings),
-                     "bin": f"{mean.numerator}/{mean.denominator}" if mean is not None else None,
-                     "ratings_json": json.dumps(paper["ratings"]), "detail_chunk": chunk})
-        if score_scales:
-            track = paper.get("program_type")
-            scale_key = {"Position Paper Track": "ten", "Creative AI Track": None}.get(track, "six")
-            if paper["status"] == "Journal Presentation":
-                scale_key = None
-            rows[-1]["score_scale_key"] = scale_key
-            if ratings and (not scale_key or any(n < 1 or n > score_scales[scale_key]["max"] for n in ratings)):
-                raise ValueError(f"Score outside the scale for {paper['id']}")
-        detail = {key: paper[key] for key in ["id", "abstract", "paper_url", "pdf_url", "authors"]}
-        if source_url := keyword_sources.get(paper["id"]):
-            detail["keywords_url"] = source_url
-        unavailable_url = paper.get("unavailable_paper_url")
-        if unavailable_url and detail["paper_url"] == unavailable_url:
-            detail["paper_url"] = ""
-        if paper["id"] in review_forums:
-            detail["review_forum_id"] = review_forums[paper["id"]]
-        if arxiv_url := paper.get("arxiv_url") or arxiv_sources.get(paper["id"]):
-            detail["arxiv_url"] = arxiv_url
-        if doi_url := publication_dois.get(paper["id"]):
-            detail["doi_url"] = doi_url
-        if related := related_sources.get(paper["id"]):
-            detail["related_source"] = related
-        if media := presentation_media.get(paper["id"]):
-            detail["presentation_media"] = media
-        if paper.get("title_aliases"):
-            detail["title_aliases"] = paper["title_aliases"]
-        reading_abstract = paper["abstract"] or paper.get("preprint_abstract", "")
-        if paper["abstract"] and is_author_preprint(paper.get("abstract_source", "")):
-            rows[-1]["preprint_preview"] = True
-            author_preprints += 1
-        if not paper["abstract"] and reading_abstract:
-            rows[-1]["preprint_preview"] = True
-            detail.update({key: paper[key] for key in ("preprint_abstract", "preprint_source", "preprint_url")})
-        if not reading_abstract and paper.get("external_abstract"):
-            rows[-1]["external_abstract"] = detail["external_abstract"] = paper["external_abstract"]
-        if paper.get("program_type"):
-            rows[-1]["program_type"] = detail["program_type"] = paper["program_type"]
-        if paper.get("program_topics"):
-            detail["program_topics"] = paper["program_topics"]
-        if ((program_url := paper.get("program_url")) and program_url.startswith("https://")
-                and program_url not in (paper["paper_url"], unavailable_url)):
-            detail["program_url"] = program_url
-        if (report_url := paper.get("challenge_report_url", "")).startswith("https://openaccess.thecvf.com/content/"):
-            detail["challenge_report_url"] = report_url
-        abstract_url = paper.get("abstract_url")
-        if not abstract_url and paper["abstract"] and paper.get("abstract_source") == OPENALEX_JOURNAL_ABSTRACT:
-            abstract_url = openalex_doi_url(paper.get("doi"))
-        if abstract_url:
-            detail["abstract_source"] = paper.get("abstract_source", "摘要来源")
-            if abstract_url != unavailable_url:
-                detail["abstract_url"] = abstract_url
-        if paper.get("rating_archive"):
-            detail["rating_archive"] = paper["rating_archive"]
-        detail["reviews_json"] = json.dumps(paper["reviews"], ensure_ascii=False)
-        chunks.setdefault(chunk, {})[paper["id"]] = detail
-        titles = "\n".join([paper["title"], *paper.get("title_aliases", ())])
-        db.execute("INSERT INTO papers VALUES (?, ?, ?, ?, ?, ?)", (paper["id"], (titles + "\n" + reading_abstract).lower(),
-                   paper["keywords"], keyword_search_text(paper["keywords"]), keyword_search_text(titles), keyword_search_text(reading_abstract)))
-        db.execute("INSERT INTO abstracts VALUES (?, ?)", (paper["id"], reading_abstract))
-        db.executemany("INSERT INTO authors VALUES (?, ?, ?)", [(paper["id"], name, keyword_search_text(name)) for name in paper["authors"]])
-    db.commit();db.close()
+    with closing(sqlite3.connect(assets / "_search.sqlite3")) as db, db:
+        db.execute("CREATE TABLE papers (id TEXT PRIMARY KEY, search TEXT NOT NULL, keywords TEXT NOT NULL, keyword_search TEXT NOT NULL, title_search TEXT NOT NULL, abstract_search TEXT NOT NULL)")
+        db.execute("CREATE TABLE abstracts (id TEXT PRIMARY KEY, text TEXT NOT NULL) WITHOUT ROWID")
+        db.execute("CREATE TABLE authors (paper_id TEXT NOT NULL, name TEXT NOT NULL, search TEXT NOT NULL)")
+        db.execute("CREATE INDEX authors_paper_id ON authors (paper_id)")
+        db.execute("CREATE TABLE metadata (revision TEXT NOT NULL)")
+        db.execute("INSERT INTO metadata VALUES (?)", (revision,))
+        score_scales = {}
+        if (venue, year) == ("neurips", 2025):
+            score_scales = {"six": {"min": 1, "max": 6, "label": "主赛道及 Datasets and Benchmarks"},
+                            "ten": {"min": 1, "max": 10, "label": "Position Paper Track"}}
+        rows, chunks, values = [], {}, []
+        author_preprints = 0
+        for paper in papers:
+            ratings = [n for n in paper["ratings"] if n is not None]
+            if any(not isinstance(n, (int, float)) for n in ratings):
+                raise ValueError("Non-numeric review rating")
+            values.extend(ratings)
+            mean = sum((Fraction(str(n)) for n in ratings), Fraction()) / len(ratings) if ratings else None
+            chunk = hashlib.sha256(paper["id"].encode()).hexdigest()[:1]
+            rows.append({"id": paper["id"], "title": paper["title"], "status": paper["status"],
+                         "rating_mean": float(mean) if mean is not None else None, "rating_count": len(ratings),
+                         "bin": f"{mean.numerator}/{mean.denominator}" if mean is not None else None,
+                         "ratings_json": json.dumps(paper["ratings"]), "detail_chunk": chunk})
+            if score_scales:
+                track = paper.get("program_type")
+                scale_key = {"Position Paper Track": "ten", "Creative AI Track": None}.get(track, "six")
+                if paper["status"] == "Journal Presentation":
+                    scale_key = None
+                rows[-1]["score_scale_key"] = scale_key
+                if ratings and (not scale_key or any(n < 1 or n > score_scales[scale_key]["max"] for n in ratings)):
+                    raise ValueError(f"Score outside the scale for {paper['id']}")
+            detail = {key: paper[key] for key in ["id", "abstract", "paper_url", "pdf_url", "authors"]}
+            if source_url := keyword_sources.get(paper["id"]):
+                detail["keywords_url"] = source_url
+            unavailable_url = paper.get("unavailable_paper_url")
+            if unavailable_url and detail["paper_url"] == unavailable_url:
+                detail["paper_url"] = ""
+            if paper["id"] in review_forums:
+                detail["review_forum_id"] = review_forums[paper["id"]]
+            if arxiv_url := paper.get("arxiv_url") or arxiv_sources.get(paper["id"]):
+                detail["arxiv_url"] = arxiv_url
+            if doi_url := publication_dois.get(paper["id"]):
+                detail["doi_url"] = doi_url
+            if related := related_sources.get(paper["id"]):
+                detail["related_source"] = related
+            if media := presentation_media.get(paper["id"]):
+                detail["presentation_media"] = media
+            if paper.get("title_aliases"):
+                detail["title_aliases"] = paper["title_aliases"]
+            reading_abstract = paper["abstract"] or paper.get("preprint_abstract", "")
+            if paper["abstract"] and is_author_preprint(paper.get("abstract_source", "")):
+                rows[-1]["preprint_preview"] = True
+                author_preprints += 1
+            if not paper["abstract"] and reading_abstract:
+                rows[-1]["preprint_preview"] = True
+                detail.update({key: paper[key] for key in ("preprint_abstract", "preprint_source", "preprint_url")})
+            if not reading_abstract and paper.get("external_abstract"):
+                rows[-1]["external_abstract"] = detail["external_abstract"] = paper["external_abstract"]
+            if paper.get("program_type"):
+                rows[-1]["program_type"] = detail["program_type"] = paper["program_type"]
+            if paper.get("program_topics"):
+                detail["program_topics"] = paper["program_topics"]
+            if ((program_url := paper.get("program_url")) and program_url.startswith("https://")
+                    and program_url not in (paper["paper_url"], unavailable_url)):
+                detail["program_url"] = program_url
+            if (report_url := paper.get("challenge_report_url", "")).startswith("https://openaccess.thecvf.com/content/"):
+                detail["challenge_report_url"] = report_url
+            abstract_url = paper.get("abstract_url")
+            if not abstract_url and paper["abstract"] and paper.get("abstract_source") == OPENALEX_JOURNAL_ABSTRACT:
+                abstract_url = openalex_doi_url(paper.get("doi"))
+            if abstract_url:
+                detail["abstract_source"] = paper.get("abstract_source", "摘要来源")
+                if abstract_url != unavailable_url:
+                    detail["abstract_url"] = abstract_url
+            if paper.get("rating_archive"):
+                detail["rating_archive"] = paper["rating_archive"]
+            detail["reviews_json"] = json.dumps(paper["reviews"], ensure_ascii=False)
+            chunks.setdefault(chunk, {})[paper["id"]] = detail
+            titles = "\n".join([paper["title"], *paper.get("title_aliases", ())])
+            db.execute("INSERT INTO papers VALUES (?, ?, ?, ?, ?, ?)", (paper["id"], (titles + "\n" + reading_abstract).lower(),
+                       paper["keywords"], keyword_search_text(paper["keywords"]), keyword_search_text(titles), keyword_search_text(reading_abstract)))
+            db.execute("INSERT INTO abstracts VALUES (?, ?)", (paper["id"], reading_abstract))
+            db.executemany("INSERT INTO authors VALUES (?, ?, ?)", [(paper["id"], name, keyword_search_text(name)) for name in paper["authors"]])
     for chunk, data in chunks.items():
         write_json(assets / f"{chunk}.json", data)
     # Observed values are not asserted to be the complete official scale.

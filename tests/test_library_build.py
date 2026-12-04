@@ -240,6 +240,40 @@ class LibraryBuildTests(unittest.TestCase):
         self.assertEqual(counts["acceptedPaperCount"], 1)
         self.assertEqual(counts["pendingDecisionCount"], 0)
 
+    def test_invalid_rating_rolls_back_and_closes_snapshot_index(self):
+        from scripts.sync_library import base
+
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            folder = root / "library/neurips/2026"
+            folder.mkdir(parents=True)
+            good = base("neurips", 2026, "good", "First paper", "https://example.org/good")
+            bad = base("neurips", 2026, "bad", "Second paper", "https://example.org/bad")
+            bad["ratings"] = ["bad rating"]
+            raw = "".join(json.dumps(paper) + "\n" for paper in (good, bad)).encode()
+            (folder / "papers.jsonl").write_bytes(raw)
+            (folder / "manifest.json").write_text(json.dumps({
+                "status": "available", "sha256": hashlib.sha256(raw).hexdigest(),
+            }))
+            assets = root / "assets"
+            connect = sqlite3.connect
+            connections = []
+
+            def track_connection(path):
+                database = connect(path)
+                connections.append(database)
+                self.addCleanup(database.close)
+                return database
+
+            with patch.object(build, "ROOT", root), patch.object(build.sqlite3, "connect", track_connection):
+                with self.assertRaisesRegex(ValueError, "Non-numeric review rating"):
+                    build.snapshot("neurips", 2026, assets)
+            self.assertEqual(len(connections), 1)
+            with self.assertRaises(sqlite3.ProgrammingError):
+                connections[0].execute("SELECT 1")
+            with closing(connect(assets / "_search.sqlite3")) as database:
+                self.assertEqual(database.execute("SELECT COUNT(*) FROM papers").fetchone(), (0,))
+
     def test_unavailable_paper_url_leaves_cached_abstract_and_alternate_link(self):
         from scripts.sync_library import base
 

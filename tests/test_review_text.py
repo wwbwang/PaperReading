@@ -147,7 +147,7 @@ class ReviewTextTests(unittest.TestCase):
                                                 self.root, retrieved_at=review_text.timestamp())
         with patch.object(review_text, "build_opener", side_effect=AssertionError("must use batch cache")):
             self.assertEqual(review_text.retrieve(2027, "paper-a", self.root), (results[0], 200))
-        with sqlite3.connect(self.root / "iclr2027/review_text.sqlite3") as database:
+        with closing(sqlite3.connect(self.root / "iclr2027/review_text.sqlite3")) as database:
             row = database.execute("SELECT result, raw FROM reviews").fetchone()
         self.assertNotIn("PRIVATE", "".join(row))
         self.assertIn("TEST ONLY: paper overview", row[1])
