@@ -952,6 +952,8 @@ ICCV 2025 主会再核实 184 篇作者关键词，该届累计 630 篇。CoTrac
 
 12 月 4 日从 IEEE Xplore 再核实 TPAMI 2026 的 664 篇和 TCI 2025 的 14 篇作者关键词。两届分别累计 1,224 篇和 18 篇带作者关键词。TPAMI 本批已复核 667 个出版页面，有 3 篇的页面未提供作者关键词，另外 140 个页面待查；TCI 2025 另有 110 个待查。两批均因响应传输中断提前结束，后续采集可从现有缓存续跑。公开元数据下载遇到响应截断时会在原连接方式上重试一次，只写入完整响应。 [IEEE 作者关键词示例](https://ieeexplore.ieee.org/abstract/document/11774959/keywords)
 
+12 月 4 日完成 TPAMI 2026 当前 1,367 条出版记录的作者关键词核对，补入 140 条，累计 1,364 条。其余三条（两则编者说明和一篇研究论文）的 IEEE 记录未提供可用的作者关键词。 [IEEE 作者关键词示例](https://ieeexplore.ieee.org/abstract/document/11342300/keywords)
+
 12 月 4 日补完 TIP 2025 剩余 614 个 IEEE 出版页面的核对，按 DOI、文章编号、题名和来源 SHA-256 新增 613 篇作者关键词。该年 622 条出版记录中，621 条有作者关键词。另 1 条为勘误，IEEE 页面未列作者关键词。新增词已进入搜索和词云。 [Personalized Restoration 作者关键词](https://ieeexplore.ieee.org/abstract/document/11078782/keywords) · [勘误出版页](https://ieeexplore.ieee.org/abstract/document/10949651)
 
 12 月 4 日从 IEEE Xplore 补入 TIP 2026 的 528 篇作者关键词。逐篇核对出版 DOI、文章编号、题名和原始响应的 SHA-256 后，该届 874 条记录中有 544 条带作者关键词。其余 330 条仍待核对。 [IEEE 作者关键词示例](https://ieeexplore.ieee.org/abstract/document/11435248/keywords)
