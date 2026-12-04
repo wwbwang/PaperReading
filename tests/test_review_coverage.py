@@ -8,11 +8,43 @@ from pathlib import Path
 from unittest.mock import patch
 
 from scripts.import_public_review_archive import import_icml_2026
-from scripts.review_coverage import build_report, legacy_review_copies, prepare_review_index, publisher_relations, read_review_copies, review_counts, review_policy
+from scripts.review_coverage import build_report, legacy_review_copies, prepare_review_index, publisher_relations, read_review_copies, review_counts, review_policy, scope_coverage
 from scripts.review_text import cached_review, read_review_file, review_directory, save, write_review_rows
 
 
 class ReviewCoverageTests(unittest.TestCase):
+    def test_incremental_report_checks_changed_editions_and_reuses_the_rest(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            library = root / "library"
+            datasets = []
+            for year in (2025, 2026):
+                folder = library / "neurips" / str(year)
+                folder.mkdir(parents=True)
+                (folder / "papers.jsonl").write_text('{"id":"paper"}\n')
+                datasets.append({"venue": "neurips", "year": year, "status": "available", "homepage": "https://neurips.cc"})
+            (library / "catalog.json").write_text(json.dumps({"datasets": datasets}))
+            policy = review_policy("neurips", 2026)
+            with patch("scripts.review_coverage.review_policy", return_value=policy), \
+                    patch("scripts.review_coverage.scope_coverage", wraps=scope_coverage) as check:
+                initial = build_report(root)
+                self.assertEqual(check.call_count, 2)
+                self.assertEqual(build_report(root), initial)
+                self.assertEqual(check.call_count, 2)
+
+                review = {"status": "available", "reviews": [{"sections": [{"text": "Public review"}]}]}
+                write_review_rows(root, "neurips", 2026, [("paper", 1, json.dumps(review), "{}")])
+                updated = build_report(root)
+                self.assertEqual(check.call_count, 3)
+                self.assertEqual(updated["totals"]["with_text"], 1)
+                self.assertEqual(updated["editions"][0], initial["editions"][0])
+                self.assertEqual(build_report(root, full=True), updated)
+                self.assertEqual(check.call_count, 5)
+
+                (library / "neurips/2025/papers.jsonl").write_text('{"id":"paper"}\n{"id":"new"}\n')
+                self.assertEqual(build_report(root)["totals"]["papers"], 3)
+                self.assertEqual(check.call_count, 6)
+
     def test_index_matches_legacy_counts_and_follows_database_writes(self):
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)

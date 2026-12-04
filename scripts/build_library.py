@@ -612,7 +612,7 @@ def publish_edition(venue, year, project, builder):
         if record and record["papers"]:
             review_coverage = {key: record[key] for key in
                                ("papers", "with_text", "checked_empty", "without_verified_result", "review_notes")}
-            review_coverage.update(checked_at=coverage_report["checked_at"],
+            review_coverage.update(checked_at=record.get("checked_at", coverage_report["checked_at"]),
                                    journal_presentations=record.get("journal_presentations", 0))
             if record.get("latest_text_cache_date"):
                 review_coverage["latest_text_cache_date"] = record["latest_text_cache_date"]

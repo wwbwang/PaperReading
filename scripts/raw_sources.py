@@ -7,14 +7,18 @@ import re
 import tempfile
 
 
+def source_candidates(directory, record):
+    digest = record.get("sha256")
+    if digest and not re.fullmatch(r"[a-f0-9]{64}", digest):
+        return ()
+    current = directory / hashlib.sha256(record["url"].encode()).hexdigest()
+    return (current, directory / "versions" / digest) if digest else (current,)
+
+
 def source_bytes(directory, record):
     """Read the edition's source even when its URL has since been refreshed."""
     digest = record.get("sha256")
-    if digest and not re.fullmatch(r"[a-f0-9]{64}", digest):
-        return None
-    current = directory / hashlib.sha256(record["url"].encode()).hexdigest()
-    candidates = (current, directory / "versions" / digest) if digest else (current,)
-    for path in candidates:
+    for path in source_candidates(directory, record):
         try:
             content = path.read_bytes()
         except FileNotFoundError:

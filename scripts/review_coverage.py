@@ -1,5 +1,6 @@
 """Report local public review coverage separately from the publication policy of each edition."""
 import argparse
+import hashlib
 import json
 import re
 import sqlite3
@@ -16,7 +17,11 @@ from scripts.paper_venues import VENUES
 from scripts.paper_links import verified_links
 from scripts.openreview_tracks import NEURIPS_TRACKS, paper_review_track
 from scripts.review_text import cache_priority, read_review_file, review_directory, save
-from scripts.raw_sources import source_bytes
+from scripts.raw_sources import source_bytes, source_candidates
+from scripts.storage import file_lock
+
+COUNT_FIELDS = ("papers", "with_text", "checked_empty", "without_verified_result", "review_notes",
+                "journal_presentations", "reproduction_presentations", "demo_presentations")
 
 
 @lru_cache(maxsize=8)
@@ -255,46 +260,91 @@ def publisher_relations(directory, sources, dois):
     return {"examined_local_dois": len(examined), "article_review_links": reviews}
 
 
-def build_report(root=ROOT):
+def edition_coverage(root, venue, year, folder, record, sources):
+    snapshot = folder / "papers.jsonl"
+    papers = []
+    if snapshot.is_file():
+        with snapshot.open() as stream:
+            papers = [{"id": paper["id"], "status": paper.get("status"), "program_type": paper.get("program_type"),
+                       "doi": paper.get("doi")} for paper in map(json.loads, stream)]
+    counts = scope_coverage(review_directory(root, venue, year), review_scope(papers, venue, year, root))
+    record.update(counts)
+    if not papers:
+        record["policy"] = {"code": "no_snapshot", "label": policies(root)["policies"]["no_snapshot"],
+                            "url": record["homepage"]}
+    dois = {paper["doi"].lower() for paper in papers if paper["doi"]}
+    if dois:
+        record["publisher_metadata"] = publisher_relations(folder, sources, dois)
+    return record
+
+
+def coverage_fingerprint(root, folder, sources, edition, code):
+    venue, year = edition["venue"], edition["year"]
+    links = root / "library/paper-links" / f"{venue}-{year}.json"
+    inputs = [folder / "papers.jsonl", folder / "manifest.json", links]
+    for source in sources:
+        inputs.extend(source_candidates(folder / "raw", source))
+    values = (code, edition, str(folder), sources, [storage_fingerprint(path) for path in inputs],
+              review_storage_version(review_directory(root, venue, year)))
+    return hashlib.sha256(json.dumps(values, sort_keys=True).encode()).hexdigest()
+
+
+def build_report(root=ROOT, *, full=False):
     catalog = json.loads((root / "library/catalog.json").read_text())
+    code = hashlib.sha256()
+    scripts = Path(__file__).parent
+    for name in ("review_coverage.py", "review_text.py", "raw_sources.py", "paper_links.py", "openreview_tracks.py", "paper_venues.py"):
+        code.update((scripts / name).read_bytes())
+    policy_path = root / "library/review-coverage/policy-sources.json"
+    if policy_path.is_file():
+        code.update(policy_path.read_bytes())
+    code = code.hexdigest()
+    checked_at = datetime.now(timezone.utc).date().isoformat()
     rows, totals, by_policy = [], Counter(), {}
     for edition in catalog["datasets"]:
         venue, year = edition["venue"], edition["year"]
         folder = root / "library" / venue / str(year)
         if edition["status"] == "existing":
             folder = root / edition["local_path"]
-        snapshot = folder / "papers.jsonl"
         policy = review_policy(venue, year, root)
         if not policy["url"]:
             policy["url"] = edition["homepage"]
-        row = {"venue": venue, "year": year, "snapshot": edition["status"], "policy": policy}
-        papers = []
-        if snapshot.is_file():
-            with snapshot.open() as stream:
-                papers = [{"id": paper["id"], "status": paper.get("status"), "program_type": paper.get("program_type"),
-                           "doi": paper.get("doi")} for paper in map(json.loads, stream)]
-        counts = scope_coverage(review_directory(root, venue, year), review_scope(papers, venue, year, root))
-        if "tracks" in counts:
-            row["tracks"] = counts.pop("tracks")
-        if "latest_text_cache_date" in counts:
-            row["latest_text_cache_date"] = counts.pop("latest_text_cache_date")
-        row.update(counts)
-        if not papers:
-            row["policy"] = {"code": "no_snapshot", "label": policies(root)["policies"]["no_snapshot"], "url": edition["homepage"]}
-        dois = {paper["doi"].lower() for paper in papers if paper["doi"]}
-        if dois:
-            manifest = json.loads((folder / "manifest.json").read_text())
-            row["publisher_metadata"] = publisher_relations(folder, manifest.get("sources", []), dois)
+        record = {"venue": venue, "year": year, "snapshot": edition["status"], "policy": policy,
+                  "homepage": edition["homepage"]}
+        manifest = folder / "manifest.json"
+        sources = [source for source in json.loads(manifest.read_text()).get("sources", [])
+                   if source["url"].startswith("https://api.crossref.org/")] if manifest.is_file() else []
+        inputs = (root, folder, sources, record, code)
+        fingerprint = coverage_fingerprint(*inputs)
+        cache = root / ".runtime/review-coverage" / venue / f"{year}.json"
+        saved = None
+        if not full:
+            try:
+                saved = json.loads(cache.read_text())
+            except (OSError, ValueError):
+                pass
+        row = saved.get("row") if isinstance(saved, dict) and saved.get("fingerprint") == fingerprint else None
+        if not isinstance(row, dict) or not {"policy", "checked_at", *COUNT_FIELDS[:5]} <= row.keys():
+            row = edition_coverage(root, venue, year, folder, record.copy(), sources)
+            row.pop("homepage")
+            row["checked_at"] = checked_at
+            if coverage_fingerprint(*inputs) == fingerprint:
+                try:
+                    save(cache, {"fingerprint": fingerprint, "row": row})
+                except OSError:
+                    pass  # The report can still run in a read-only checkout.
         rows.append(row)
+        counts = {key: row[key] for key in COUNT_FIELDS if key in row}
         totals.update(counts)
         by_policy.setdefault(row["policy"]["code"], Counter()).update(counts)
-    return {"checked_at": datetime.now(timezone.utc).date().isoformat(), "measure": "按届次及论文 ID 计数。会议审稿覆盖数使用可追溯的公开评审段落。受邀期刊展示、MLRC 复现展示与仅日程收录的演示另计。",
+    return {"checked_at": checked_at, "measure": "按届次及论文 ID 计数。会议审稿覆盖数使用可追溯的公开评审段落。受邀期刊展示、MLRC 复现展示与仅日程收录的演示另计。",
             "totals": totals, "by_policy": by_policy, "editions": rows}
 
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--write", action="store_true", help="Update the checked-in per-edition coverage report")
+    parser.add_argument("--full", action="store_true", help="Recompute every edition without using cached coverage")
     parser.add_argument("--prepare-index", action="store_true", help="Index coverage counts in existing public review databases")
     args = parser.parse_args()
     if args.prepare_index:
@@ -303,7 +353,8 @@ if __name__ == "__main__":
             venue, year = edition["venue"], edition["year"]
             if prepare_review_index(review_directory(ROOT, venue, year)):
                 print(f"Indexed {venue} {year} public reviews", file=sys.stderr, flush=True)
-    report = build_report()
-    if args.write:
-        save(ROOT / "library/review-coverage/editions.json", report)
+    with file_lock(ROOT / ".runtime/catalog.lock"):
+        report = build_report(full=args.full)
+        if args.write:
+            save(ROOT / "library/review-coverage/editions.json", report)
     print(json.dumps(report if not args.write else report["totals"], ensure_ascii=False, indent=2))
