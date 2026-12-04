@@ -29,6 +29,16 @@
       "evidence_url": "https://api.crossref.org/works/10.2139/ssrn.7311198"
     }
   },
+  "aaai-2026-poster-transpatch": {
+    "related_source": {
+      "title": "TransPatch: Learning a Universal Adversarial Patch for ViT–CNN Cross-Architecture Transfer in Semantic Segmentation (Student Abstract)",
+      "original_url": "https://aaai.org/2026-student-abstracts-and-posters-program-posters/#page=6",
+      "url": "https://dsgiitr.in/members/agampandey/#:~:text=TransPatch",
+      "label": "作者团队论文目录",
+      "verified_at": "2026-12-04",
+      "evidence_url": "https://agampandey.com/#:~:text=TransPatch"
+    }
+  },
   "a14f14cf871a4617032c81f9": {
     "arxiv_url": "https://arxiv.org/abs/2611.39443v1",
     "arxiv_title": "PeriUn: Enhancing Unlearning by Selectively Forgetting Peripheral Samples",

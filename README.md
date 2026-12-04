@@ -757,6 +757,8 @@ AAAI 2025 另补入三条可直接阅读的摘要入口，分别来自官方线�
 
 AAAI 2026 的 *The Crossroads of AI Social Decision* 补入 SSRN 公开作者稿摘要，按 Crossref 登记核对完整题名和两位作者。加州大学数字图书馆也提供可读摘要。*Integrity* 补入同题、同作者的 ISEF 2025 项目摘要入口。*MACE-RL* 的摘要取自以 CC BY 4.0 公开的 Zenodo 作者稿，稿件增列 Shubh Saxena，署名栏沿用 AAAI 日程。[SSRN 稿件登记](https://api.crossref.org/works/10.2139/ssrn.7311198) · [加州大学数字图书馆](https://repositories.cdlib.org/uc/item/76b263jz) · [ISEF 摘要](https://abstracts.societyforscience.org/Home/FullAbstract?ProjectId=26565) · [Zenodo 作者版本](https://zenodo.org/records/20679827)
 
+12 月 4 日为 AAAI 2026 学生海报 TransPatch 补入 IIT Roorkee 作者团队论文目录。按大会海报日程第 6 页核对同题及五位作者，作者个人目录也确认了会议和赛道。独立摘要及出版状态仍待核实。[大会海报日程](https://aaai.org/2026-student-abstracts-and-posters-program-posters/#page=6) · [作者团队论文目录](https://dsgiitr.in/members/agampandey/#:~:text=TransPatch)
+
 AAAI 2025 的演示奖、学生摘要奖、博士生论坛海报奖，以及 AAAI 2026 的最佳演示、演示亚军和学生摘要奖按官方名单标注。两届的 30 个获奖标签均链接到官网对应条目，学生摘要和博士生论坛按获奖报告人的署名核对。论文可同时保留展示与奖项标签。[AAAI 2025 获奖名单](https://aaai.org/about-aaai/aaai-awards/aaai-25-paper-awards/) · [AAAI 2026 获奖名单](https://aaai.org/about-aaai/aaai-awards/aaai-conference-paper-awards-and-recognition/)
 
 AAAI 已将一篇 2025 论文的出版题名标注为撤回，Crossref 同一 DOI 也记录了撤回事件。站内显示「已撤回（出版后）」，历史海报标签和论文入口保留。[Crossref 出版记录](https://api.crossref.org/works/10.1609/aaai.v39i8.32924)
