@@ -29,7 +29,7 @@ def pdf_keyword_terms(value, document):
         return hyphenated
 
     value = re.sub(r"(\w+)-[ \t]*\n[ \t]*(\w+)", join_word, unicodedata.normalize("NFKC", value))
-    terms = [term.strip() for term in re.split(r";|,(?![^()]*\))", " ".join(value.split()).removesuffix("."))]
+    terms = [term.strip() for term in re.split(r";|\s·\s|,(?![^()]*\))", " ".join(value.split()).removesuffix("."))]
     return terms if all(0 < len(term) <= 120 for term in terms) else []
 
 

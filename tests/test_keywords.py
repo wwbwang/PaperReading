@@ -147,6 +147,8 @@ class KeywordTests(unittest.TestCase):
                          ["Reinforcement learning", "policy learning"])
         self.assertEqual(collect([front + "Keywords: Online learning.\n∗Department of Statistics.\n" + body], paper),
                          ["Online learning"])
+        self.assertEqual(collect([front + "Keywords: Source adaptation · Generalization ·\nMulti-view learning\n" + body], paper),
+                         ["Source adaptation", "Generalization", "Multi-view learning"])
         self.assertEqual(collect([front + body + "Keywords: cited examples.\n", note], paper), [])
         self.assertEqual(collect([front + body + note], {"title": "Different paper"}), [])
 
