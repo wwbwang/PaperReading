@@ -306,7 +306,7 @@ ICASSP 2026 的「卫星工作坊」筛选收录官方日程中的 66 条展示�
 
 ICASSP 2026 本地收录 4,733 条。12 月 3 日按正式题名和 DOI，将 5 篇受邀期刊展示的作者稿摘要更新为按出版 DOI 索引的摘要。现有 4,725 条提供站内摘要，4 条提供作者预印本摘要，1 条可在出版方阅读。其余 3 条目前仅能核实日程中的题名和作者。卫星工作坊的 Adaptive Beam Selection 作者预印本采用 CC BY 4.0，正式署名保留官方日程版本。[逐篇摘要来源](library/abstracts/icassp-2026.jsonl) · [出版方摘要](https://www.sciencedirect.com/science/article/abs/pii/S0165168425004517) · [作者预印本](https://arxiv.org/abs/2606.21713v1) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 
-ICASSP 2026 的 EEG-AAD 挑战赛已补入 4 篇报告的名次。跨受试者赛道第一、第二、第三分别对应 Multi-Expert Voting、CSC-AADNet 和 Invincible 报告，跨场次赛道第一和第三分别对应 Dynamic Prototype Learning 和 CSC-AADNet。按组委会榜单、官方场次及逐篇出版摘要或作者资料核对。CSC-AADNet 和 Invincible 另有作者代码入口，Invincible 的正式出版和摘要仍待核实。[组委会榜单](https://fchest.github.io/icassp-aad/) · [官方海报场次](https://www.cmsworkshops.com/ICASSP2026/view_session.php?SessionID=1492) · [CSC-AADNet 项目](https://orangep0p.github.io/CSC-AADNet/) · [Invincible 第一作者说明](https://www.linkedin.com/posts/keyan-vohra_icassp2026-ieee-research-activity-7465028397283491840-seRM)
+ICASSP 2026 的 EEG-AAD 挑战赛两个赛道的前三名已对应 5 篇报告。跨受试者赛道依次为 Multi-Expert Voting、CSC-AADNet、Invincible，跨场次赛道依次为 Dynamic Prototype Learning、Sequential Geodesic Adaptation、CSC-AADNet。新补的跨场次第二名按正式论文、全体署名和榜单成绩 56.10% 核对，并添加作者代码。Invincible 的正式出版与摘要仍待核实。 [组委会榜单](https://fchest.github.io/icassp-aad/) · [官方海报场次](https://www.cmsworkshops.com/ICASSP2026/view_session.php?SessionID=1492) · [跨场次第二名作者代码](https://github.com/perceivelab/icassp2026-eeg-aad-challenge) · [Invincible 第一作者说明](https://www.linkedin.com/posts/keyan-vohra_icassp2026-ieee-research-activity-7465028397283491840-seRM)
 
 ### 公开审稿备份
 

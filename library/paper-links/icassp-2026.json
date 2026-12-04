@@ -7211,6 +7211,17 @@
       "label": "作者代码"
     }
   },
+  "602e498798014492cae69569": {
+    "related_source": {
+      "title": "Sequential Geodesic Adaptation for Auditory Attention Detection",
+      "original_url": "https://doi.org/10.1109/icassp55912.2026.11463017",
+      "url": "https://github.com/perceivelab/icassp2026-eeg-aad-challenge",
+      "label": "作者代码",
+      "evidence_url": "https://ieeexplore.ieee.org/abstract/document/11463017",
+      "verified_at": "2026-12-04",
+      "verification_note": "IEEE 摘要链接该代码仓库。仓库列出与正式论文一致的全体作者及跨场次赛道的 56.10% 成绩，与大会榜单上的 PeRCeiVe Lab 第二名相符。"
+    }
+  },
   "icassp-2026-program-19006": {
     "related_source": {
       "title": "ENHANCED CROSS-SUBJECT EEG AUDITORY ATTENTION DECODING WITH SUBJECT-SPECIFIC NORMALIZATION AND DATA AUGMENTATION",

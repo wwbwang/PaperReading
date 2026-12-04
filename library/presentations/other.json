@@ -13594,7 +13594,7 @@
       "Best Paper": "https://www.linkedin.com/posts/ieeeicassp_ieee-ieeesps-icassp2026-activity-7459581262651969536-IhVb",
       "Best Industry Paper": "https://www.linkedin.com/posts/ieeeicassp_ieee-ieeesps-icassp2026-activity-7459581262651969536-IhVb"
     },
-    "note": "官方日程有 148 个口头场次、385 个海报场次，共 880 条 Oral 和 3,788 个海报展位。两个展位对应同一篇正式出版论文，按论文去重后可筛选 3,787 篇 Poster。其中 870 条 Oral 和 3,647 条 Poster 已关联 IEEE 会议论文集，147 条已核实为期刊论文展示，3 条仅按官方日程收录。期刊展示和仅见于日程的记录不计入会议论文集数。 另按 EEG-AAD 官方榜单及对应论文、作者项目资料核实 4 篇报告的挑战赛名次。 卫星工作坊另有 66 条展示，64 篇已对应 IEEE 正式论文集，2 条仅有官方日程。",
+    "note": "官方日程有 148 个口头场次、385 个海报场次，共 880 条 Oral 和 3,788 个海报展位。两个展位对应同一篇正式出版论文，按论文去重后可筛选 3,787 篇 Poster。其中 870 条 Oral 和 3,647 条 Poster 已关联 IEEE 会议论文集，147 条已核实为期刊论文展示，3 条仅按官方日程收录。期刊展示和仅见于日程的记录不计入会议论文集数。EEG-AAD 两个赛道的前三名均已与对应报告核对，涉及 5 篇。卫星工作坊另有 66 条展示，64 篇已对应 IEEE 正式论文集，2 条仅有官方日程。",
     "groupIds": {
       "Oral": [
         "003452e1ec268449a32b9229",
@@ -18431,7 +18431,8 @@
         "db169b42ca9c11e12d7962c3": "https://fchest.github.io/icassp-aad/#:~:text=Track%202%3A%20Cross-session"
       },
       "Runner-Up": {
-        "14eff3b5e53ce01b3bb59bac": "https://fchest.github.io/icassp-aad/#:~:text=Track%201%3A%20Cross-subject"
+        "14eff3b5e53ce01b3bb59bac": "https://fchest.github.io/icassp-aad/#:~:text=Track%201%3A%20Cross-subject",
+        "602e498798014492cae69569": "https://fchest.github.io/icassp-aad/#:~:text=Track%202%3A%20Cross-session"
       },
       "Challenge Third Place": {
         "14eff3b5e53ce01b3bb59bac": "https://fchest.github.io/icassp-aad/#:~:text=Track%202%3A%20Cross-session",
