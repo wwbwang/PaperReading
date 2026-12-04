@@ -603,6 +603,8 @@ Pattern Recognition 的已核实记录在论文详情和单篇阅读页提供独
 
 12 月 4 日为 Pattern Recognition 的 AGPO 和 MCSP 补入固定版本作者稿所列的项目页。两篇作者稿的题名和完整署名已按期刊 DOI 核对。MCSP 项目页使用早期题名和署名，入口单独标明。[AGPO 作者稿](https://arxiv.org/abs/2612.02955v1) · [MCSP 作者稿](https://arxiv.org/abs/2612.02959v1)
 
+随后从这两篇作者稿的 Keywords 栏补入 10 个原始主题词。站内词云、关键词查询和单篇详情均可使用，详情注明作者稿来源。关键词采集命令现在也能读取只有已核实作者稿摘要入口的论文。[AGPO 作者稿正文](https://arxiv.org/html/2612.02955v1) · [MCSP 作者稿正文](https://arxiv.org/html/2612.02959v1)
+
 TPAMI、IJCV、TIP、TMM、TCSVT 和 TCI 的 2025–2026 年论文已补入 2,247 个 arXiv 阅读入口。运行 `python -m scripts.sync_journal_arxiv_links --venues tpami ijcv tip tmm tcsvt tci --years 2025 2026` 可复查。先按正式出版 DOI 从 OpenAlex 取候选，再以 arXiv 版本元数据核对。arXiv 未登记出版 DOI 时要求同题、完整作者匹配且发表信息无冲突。链接固定至已核实的版本，证据保存在 `library/paper-links/`。同步时给 `python scripts/sync_library.py --apply-local` 和 `python scripts/build_library.py` 传相同的会议或期刊及年份参数。论文正式作者仍采用出版记录。[OpenAlex 字段说明](https://help.openalex.org/data/works/attributes/) · [arXiv API](https://info.arxiv.org/help/api/user-manual.html)
 
 12 月 3 日补入《Pattern Recognition》两篇论文的作者资源。DyGC 仓库由出版页指向，已公开实现。FMaMIL 项目列出正式 DOI 和完整作者名单，目前仅有 README，页面标注代码待发布。 [DyGC 出版页](https://www.sciencedirect.com/science/article/abs/pii/S0031320326011349) · [FMaMIL 作者项目](https://github.com/chenghangbei0702/FMaMIL)

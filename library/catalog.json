@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T01:59:11.174080+00:00",
+  "generated_at": "2026-12-04T02:18:19.711031+00:00",
   "venues": 24,
   "datasets": [
     {
@@ -4897,20 +4897,20 @@
       "publication_supplement": "library/publications/pr-2027.jsonl",
       "abstract_supplement": "library/abstracts/pr-2027.jsonl",
       "keyword_supplement": "library/keywords/pr-2027.jsonl",
-      "sha256": "6362f3bd80d0c7708abc7c7b63fd69f66a1fc5d703a4dd003a246c03018fa48a",
+      "sha256": "e0a0e972731417f652cce5c4cc1205f121afa52c4c7331230084a7be8e264ea1",
       "paper_count": 700,
       "preprint_abstract_count": 9,
       "abstract_count": 175,
       "external_abstract_count": 511,
       "author_count": 700,
-      "keyword_count": 14,
+      "keyword_count": 16,
       "scored_count": 0,
       "attempted_sources": [
         "https://api.crossref.org/journals/0031-3203/works?filter=from-pub-date%3A2027-01-01%2Cuntil-pub-date%3A2027-12-31%2Ctype%3Ajournal-article&rows=1000&cursor=%2A",
         "https://api.openalex.org/works?filter=primary_location.source.issn%3A0031-3203%2Cpublication_year%3A2027&per-page=200&page=1&select=doi%2Cabstract_inverted_index%2Cprimary_location"
       ],
       "manifest_path": "library/pr/2027/manifest.json",
-      "manifest_sha256": "692518c5745cb85d5d16a7c621db7d1415f4e29e40f27771c1894f7a3c3ff920",
+      "manifest_sha256": "db4d4af6baf2fb9190c03718a1d304c27d8f8e37304f3cf2222c89dac7c40333",
       "raw_response_count": 2
     },
     {
