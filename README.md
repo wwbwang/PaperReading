@@ -27,12 +27,17 @@ python scripts/validate_iclr.py iclr2027
 python scripts/sync_library.py --venues cvpr tip --years 2025 2026 --refresh-sources
 python scripts/build_library.py --venues cvpr tip --years 2025 2026
 
-# 应用已在仓库记录的本地核对结果。更新首页或作者索引时使用第二条
-python scripts/sync_library.py --apply-local
-python scripts/build_library.py --portal-only
+# 应用指定届次的本地核对结果并重建该届页面
+python scripts/sync_library.py --apply-local --venues iccv --years 2025
+python scripts/build_library.py --venues iccv --years 2025
+node scripts/verify_presentations.mjs iccv/2025 Oral Highlight
 ```
 
 用 `--help` 查看各脚本支持的更新范围。按批更新并验证受影响的届次，数据来源、口径及例外随数据变更一起提交。
+
+展示标签核验读取指定届次的已存档名单、逐篇证据和生成页面数据。它报告匹配数，并在发布快照过期、标题匹配有歧义或名单与标签不一致时退出失败。只有首页或作者追踪需要单独重建时，使用 `python scripts/build_library.py --portal-only`。
+
+审稿覆盖统计复用本机各届已核验的结果。首次运行会建立基线。后续只重算论文快照、审稿缓存、论坛映射、覆盖规则或发布来源有变化的届次。用 `python scripts/review_coverage.py` 查看报告，需显式复核全库时加 `--full`，确认后可加 `--write` 更新仓库报告。
 
 - [来源覆盖目录](library/catalog.json) 记录各届快照范围。镜像收录量、官方总投稿和录取数按各自来源标注。[统计来源](library/conference-statistics.json)
 - [官方日程与展示分类](library/presentations) 保存从会议官方名单核实的 Oral、Spotlight、Highlight 和奖项。
