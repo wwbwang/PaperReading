@@ -46531,10 +46531,10 @@
     }
   },
   "vRUJgq7mDv": {
-    "arxiv_url": "https://arxiv.org/abs/2602.18434v1",
+    "arxiv_url": "https://arxiv.org/abs/2602.18434v2",
     "arxiv_title": "Going Down Memory Lane: Scaling Tokens for Video Stream Understanding with Dynamic KV-Cache Memory",
     "arxiv_author_roster_hash": "2ff24c1a9487e898fc573d5428815544a682edfa0d3de0d51c26ac8eb0b04e8a",
-    "source_url": "https://api.datacite.org/dois/10.48550/arxiv.2602.18434",
+    "source_url": "https://arxiv.org/abs/2602.18434v2",
     "related_source": {
       "title": "Going Down Memory Lane: Scaling Tokens for Video Stream Understanding with Dynamic KV-Cache Memory",
       "original_url": "https://neurips.cc/virtual/2026/poster/148735",
@@ -51390,7 +51390,11 @@
       "url": "https://github.com/zhu-xlab/Local-Structure-Regularization",
       "label": "官方日程列出的资源",
       "evidence_url": "https://neurips.cc/virtual/2026/poster/154585"
-    }
+    },
+    "arxiv_url": "https://arxiv.org/abs/2612.04084v1",
+    "arxiv_title": "Beyond Pixel-wise Supervision: Local Structure Regularization for Semantic Segmentation",
+    "arxiv_author_roster_hash": "e2fda75425e00ecb539b25f5e9984c1fbe227a8fa806a083d5b55f7a13ab3243",
+    "source_url": "https://arxiv.org/html/2612.04084v1"
   },
   "grxX3mAW7g": {
     "related_source": {

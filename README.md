@@ -553,6 +553,8 @@ arXiv 元数据刷新会重新核对自动按题名和作者匹配的记录。�
 
 同日按线上 47 个单篇阅读索引重新核对。156,249 条记录中，152,935 条有站内正式摘要，70 条有站内作者稿摘要，2,944 条提供外部摘要入口，57 条为无摘要的出版通知。其余 243 条缺少摘要和外部摘要入口。Pattern Recognition 三个年份的 2,973 条无站内正式摘要记录中，2,929 条有外部摘要入口，25 条有站内作者稿摘要，19 条为出版通知。
 
+12 月 4 日复核全部 47 份规范化快照，仍有 243 条研究记录缺可读摘要。除 ACCV 2026 的 211 条外，ICIP 2026 有 16 条、NTIRE 两届共 7 条、ICASSP 2026 有 3 条、AAAI 2026 和 AIM 2025 各 2 条、ICCV 2025 和 ICIP 2025 各 1 条。
+
 12 月 3 日从 PubMed 公开接口按正式 DOI 与题名核对并导入 TIP 2026 的 8 条和 TPAMI 2026 的 7 条出版摘要。其中 8 篇原先没有可读摘要，6 篇原有外部摘要入口，1 篇原来显示作者稿摘要。TPAMI 2026 的 1,361 条研究记录均可站内阅读摘要，另有 2 条出版通知。TIP 2026 的 870 条记录均有可读摘要，其中 1 条仍使用作者稿。[TIP 来源记录](library/abstracts/tip-2026.jsonl) · [TPAMI 来源记录](library/abstracts/tpami-2026.jsonl)
 
 期刊详情中的 OpenAlex 摘要附该论文的索引记录。早期快照已记录 OpenAlex 来源但缺少逐篇链接时，由本地出版 DOI 生成入口。摘要文本仍取自本地快照。[OpenAlex DOI 查询说明](https://help.openalex.org/data/works/dois/)
@@ -712,6 +714,8 @@ NeurIPS 2026 的 137 篇立场论文中，49 篇已关联 arXiv 版本。新增�
 同日按 NeurIPS 2026 本地正式日程、Apple 参会论文目录及逐篇作者页面，为 7 篇论文补入固定版 arXiv 入口。用 DataCite 核对题名、作者机构列出的全体署名、版本和摘要，并保留原会议署名。*Do Multimodal Models Imagine Electric Sheep?* 另附作者代码。逐篇关联依据和原始响应的 SHA-256 保存在论文链接补充记录中。 [Apple 参会论文](https://machinelearning.apple.com/updates/apple-at-neurips-2026) · [作者代码来源](https://machinelearning.apple.com/research/multimodal-models-imagine-sheep) · [DataCite 版本示例](https://api.datacite.org/dois/10.48550/arxiv.2611.16126)
 
 再按 arXiv 当日索引和公开复现项目索引补入 5 个固定版本，涉及 ICML、NeurIPS 和 WACV 2026。逐篇核对已收录的会议论文、作者与 DataCite 版本登记。会名和年份连写时同样核对届次。 [Reflex 正式论文集](https://proceedings.mlr.press/v306/guo26l.html) · [Reflex 固定版作者稿](https://arxiv.org/abs/2607.14695v2) · [复现项目固定索引](https://huggingface.co/datasets/Neurips-2026-MLIntern-Repro/papers/tree/8187c351d8201824c2e606d9fb8e299b4709a98c)
+
+12 月 4 日为 NeurIPS 2026 的 Beyond Pixel-wise Supervision 补入 arXiv v1，并将 MemStream 的入口更新至标注本届会议的 v2。两篇按题名、全体署名和作者项目关联，前者的 Xiao Xiang Zhu 与会场登记的 Xiaoxiang Zhu 经学校档案及作者单位核对。 [分割论文作者稿](https://arxiv.org/html/2612.04084v1) · [慕尼黑工大作者档案](https://www.professoren.tum.de/en/zhu-xiaoxiang) · [MemStream 作者项目](https://vatsalag99.github.io/memstream/) · [MemStream v2](https://arxiv.org/abs/2602.18434v2)
 
 NeurIPS 2026 的 5 篇受邀 Annals of Statistics 论文增设 arXiv 入口。按正式记录的题名和完整署名核对 arXiv 版本，详情页同时保留期刊 DOI 入口。主赛道有 1 篇论文的镜像展示标签由 Spotlight 更正为 Oral。[官方期刊展示名单](https://blog.neurips.cc/2026/10/15/announcing-the-neurips-2026-journal-track/) · [官方口头报告页](https://neurips.cc/virtual/2026/poster/155443) · [逐篇核对记录](library/paper-links/neurips-2026.json)
 
