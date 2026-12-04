@@ -1,4 +1,6 @@
+from contextlib import nullcontext
 import hashlib
+from http.client import IncompleteRead
 from io import BytesIO
 import json
 from pathlib import Path
@@ -148,6 +150,21 @@ class AbstractBackfillTests(unittest.TestCase):
                 acquire(url, self.directory)
             build.assert_called_once()
             proxies.assert_not_called()
+
+    def test_abstract_source_retries_truncated_response_without_caching_it(self):
+        url = 'https://ieeexplore.ieee.org/abstract/document/12345678'
+        interrupted = Mock()
+        interrupted.read.side_effect = IncompleteRead(b'Partial response')
+        opener = Mock()
+        opener.open.side_effect = [nullcontext(interrupted), BytesIO(b'Complete response'),
+                                   nullcontext(interrupted), nullcontext(interrupted)]
+        with patch('scripts.abstract_backfill.time.sleep') as sleep:
+            self.assertEqual(acquire(url, self.directory, max_bytes=64, opener=opener), b'Complete response')
+            with self.assertRaisesRegex(OSError, 'Incomplete response'):
+                acquire(url, self.directory, max_bytes=64, refresh=True, opener=opener)
+            self.assertEqual(acquire(url, self.directory, max_bytes=64, opener=opener), b'Complete response')
+        self.assertEqual(opener.open.call_count, 4)
+        self.assertEqual(sleep.call_count, 2)
 
     def test_fill_only_matching_paper_and_preserve_existing_abstract(self):
         entry = self.sample()

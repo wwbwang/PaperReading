@@ -5,6 +5,7 @@ import argparse
 from collections import defaultdict
 import hashlib
 import html
+from http.client import IncompleteRead
 import json
 from pathlib import Path
 import re
@@ -159,16 +160,26 @@ def acquire(url, cache, max_bytes=None, *, refresh=False, opener=None):
         return path.read_bytes()
     request = Request(url, headers={'User-Agent': 'PaperReading/1.0 (public academic metadata)'})
     try:
+        client = opener or build_opener(ProxyHandler({}))
         try:
-            response = (opener or build_opener(ProxyHandler({}))).open(request, timeout=30)
+            response = client.open(request, timeout=30)
         except URLError as exc:
             if opener is not None or not can_retry_dns_with_proxy(exc, url):
                 raise
-            response = build_opener().open(request, timeout=30)
-        with response as resp:
-            content = resp.read() if max_bytes is None else resp.read(max_bytes + 1)
-            if max_bytes is not None and len(content) > max_bytes:
-                raise ValueError("Repository landing page exceeds size limit")
+            client = build_opener()
+            response = client.open(request, timeout=30)
+        for attempt in range(2):
+            try:
+                with response as resp:
+                    content = resp.read() if max_bytes is None else resp.read(max_bytes + 1)
+                break
+            except IncompleteRead as exc:
+                if attempt:
+                    raise OSError(f'Incomplete response from {url.split("?")[0]}') from exc
+                time.sleep(1)
+                response = client.open(request, timeout=30)
+        if max_bytes is not None and len(content) > max_bytes:
+            raise ValueError("Repository landing page exceeds size limit")
     except HTTPError as exc:
         raise RuntimeError(f'HTTP {exc.code} {url.split("?")[0]}') from exc
     if content:
