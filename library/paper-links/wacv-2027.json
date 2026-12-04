@@ -2352,10 +2352,17 @@
     "related_source": {
       "title": "MINER: Modeling Inter- and Intra-Person Variance for Reidentification",
       "original_url": "https://wacv.thecvf.com/virtual/2027/poster/2103",
-      "url": "https://www.microsoft.com/en-us/research/publication/miner-modeling-inter-and-intra-person-variance-for-reidentification/",
-      "label": "作者机构论文页",
-      "evidence_url": "https://arxiv.org/html/2610.28941v2"
-    }
+      "url": "https://oronnir.github.io/MINER/",
+      "label": "官方录取名单所列项目页",
+      "evidence_url": "https://wacv.thecvf.com/Conferences/2027/AcceptedPapers#:~:text=MINER%3A%20Modeling%20Inter-%20and%20Intra-Person%20Variance%20for%20Reidentification",
+      "verified_at": "2026-12-04"
+    },
+    "verification_urls": [
+      "https://wacv.thecvf.com/Conferences/2027/AcceptedPapers",
+      "https://oronnir.github.io/MINER/",
+      "https://www.microsoft.com/en-us/research/publication/miner-modeling-inter-and-intra-person-variance-for-reidentification/",
+      "https://arxiv.org/abs/2610.28941v2"
+    ]
   },
   "f131566e79dcd7bdde35cf13": {
     "arxiv_url": "https://arxiv.org/abs/2609.07346v1",
@@ -2937,6 +2944,25 @@
       "label": "arXiv 作者稿",
       "verified_at": "2026-12-04",
       "evidence_url": "https://diponghosh.github.io/edmtracker/"
+    }
+  },
+  "d1378e4b86c5ba0d39b0a737": {
+    "arxiv_url": "https://arxiv.org/abs/2604.08766v2",
+    "arxiv_title": "Follow My Eyes: Backdoor Attacks on Goal-Directed Scanpath Prediction",
+    "arxiv_author_roster_hash": "e3090974a26239c57bc880c1849426939d6e046eb7da096c73cec5705e0f6ce5",
+    "verification_urls": [
+      "https://wacv.thecvf.com/Conferences/2027/AcceptedPapers",
+      "https://pervasiveautonomylab.github.io/followmyeyes-landpage/",
+      "https://arxiv.org/abs/2604.08766v2"
+    ],
+    "verification_note": "官方录取名单和作者项目页的题名一致，作者稿同序列出六位作者，其中 Momin Ahmad Khan 对应大会名单的 Momin Khan。",
+    "related_source": {
+      "title": "Follow My Eyes: Backdoor Attacks on Goal-Directed Scanpath Prediction",
+      "original_url": "https://wacv.thecvf.com/virtual/2027/poster/2015",
+      "url": "https://pervasiveautonomylab.github.io/followmyeyes-landpage/",
+      "label": "官方录取名单所列项目页",
+      "evidence_url": "https://wacv.thecvf.com/Conferences/2027/AcceptedPapers#:~:text=Follow%20My%20Eyes%3A%20Backdoor%20Attacks%20on%20Goal-Directed%20Scanpath%20Prediction",
+      "verified_at": "2026-12-04"
     }
   }
 }

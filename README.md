@@ -709,6 +709,8 @@ WACV 2027 本地保留 1,075 篇记录，其中 408 篇可直接打开 arXiv。1
 
 12 月 3 日重新核对 WACV 2027 的 1,069 条官方日程记录。MINER 的日程和作者稿均指向同一个项目页，该页核对时访问超时。详情补入可访问的 Microsoft Research 论文页，按题名、三位作者和 arXiv 编号核对。[官方海报页](https://wacv.thecvf.com/virtual/2027/poster/2103) · [作者机构论文页](https://www.microsoft.com/en-us/research/publication/miner-modeling-inter-and-intra-person-variance-for-reidentification/)
 
+12 月 4 日逐条核对 WACV 2027 官方录取名单列出的 68 个项目入口。补入 Follow My Eyes 的项目页和固定版作者稿，恢复已重新可访问的 MINER 项目页。两篇按官方录取题名和完整署名对应，MINER 的 Microsoft Research 论文页继续保存在核对记录中。 [官方录取名单](https://wacv.thecvf.com/Conferences/2027/AcceptedPapers) · [MINER 项目](https://oronnir.github.io/MINER/)
+
 12 月 1 日再核对 arXiv 元数据。ACCV 2026 的 MFilter 新增固定版本入口，题名和作者名单与官方日程匹配。WACV 2027 补入 9 个单独标注的作者稿入口，包括 SCCV-6D、MADJEPA 和 Rain Beyond Streaks。逐篇核对了题名、摘要内容、主要署名及作者稿所列会议年份，详情沿用官方日程的作者和摘要。[MFilter 作者稿](https://arxiv.org/abs/2611.37076v1) · [SCCV-6D 作者稿](https://arxiv.org/abs/2611.25819v1) · [MADJEPA 作者稿](https://arxiv.org/abs/2611.25194v2) · [WACV 官方日程](https://wacv.thecvf.com/virtual/2027)
 
 12 月 3 日核对 WACV 2027 的 1,069 条官方日程，新增 PRIMED、VoD-3DGS 和 Generative Surrogates 的项目入口。按题名及完整署名关联，当届 CVF 正式论文集仍未上线。 [WACV 官方录取名单](https://wacv.thecvf.com/Conferences/2027/AcceptedPapers)

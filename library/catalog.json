@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T03:38:59.477745+00:00",
+  "generated_at": "2026-12-04T03:45:26.518674+00:00",
   "venues": 24,
   "datasets": [
     {
@@ -5889,13 +5889,13 @@
       "keyword_count": 0,
       "scored_count": 0,
       "source_label": "会议官方录用名单",
-      "sha256": "bf866458221912d09309867f40133f4cb71825a0bf53f3872f31a87c6203efed",
+      "sha256": "4134c4704516912b0aaf3fe35498966064d028f275c23cd7e7cfcdc8d1c73231",
       "program_supplement": "library/presentations/wacv-2027-papers.jsonl",
       "abstract_supplement": "library/abstracts/wacv-2027.jsonl",
       "preprint_abstract_count": 0,
       "external_abstract_count": 0,
       "manifest_path": "library/wacv/2027/manifest.json",
-      "manifest_sha256": "70e111ed34d7ee38e99554813f68bebf7d76ebc440351e72c6a7df8f85de762d",
+      "manifest_sha256": "ee813b92648fc285253a955037bb41a66f74aae8eee062b11d5dc659463d8b72",
       "raw_response_count": 1
     }
   ]
