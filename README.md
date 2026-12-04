@@ -884,6 +884,8 @@ ICCV 2025 主会再核实 184 篇作者关键词，该届累计 630 篇。CoTrac
 
 再从 IEEE Xplore 核实 ICCV 2025 的 243 篇作者关键词，该届累计 873 篇。按论文 DOI、文章编号和完整署名核实 7 个 IEEE 题名变体，均可与原 CVF 题名分别检索到同一论文。 [Beyond the Frame 出版登记](https://doi.org/10.1109/iccv51701.2025.01330) · [Urban Scene Rendering 出版登记](https://doi.org/10.1109/iccv51701.2025.02698)
 
+12 月 4 日再补入 ICCV 2025 的 322 篇原始关键词和 4 个出版题名变体，累计 1,195 篇有原始关键词。四个新题名在原会议题名旁保留为可搜索变体。另核对了两个 IEEE 元数据题名有误的记录，出版页未提供作者关键词。论文备份的 218 个文件已独立恢复检查，其中 101,264 篇有关键词。 [去雾论文的 IEEE 关键词](https://ieeexplore.ieee.org/abstract/document/11444816/keywords) · [BézierGS 的 IEEE 关键词](https://ieeexplore.ieee.org/abstract/document/11445334/keywords)
+
 从 IEEE Xplore 为 WACV 2026 再核实 255 篇作者关键词，该届累计 366 篇。PointSt3R、Conditional Fréchet Distance、VLMs Guided Interpretable Decision Making 和 DuPLUS 的 IEEE 题名经 DOI、文章编号和完整署名核对后加入搜索。 [PointSt3R 出版登记](https://doi.org/10.1109/wacv61042.2026.00717) · [DuPLUS 作者关键词](https://ieeexplore.ieee.org/abstract/document/11492698/keywords)
 
 CVPR 2026 Findings 已核查 941 篇对应的 IEEE 页面，最终有 694 篇收录作者关键词。另有一篇的 CVF 和 IEEE 版本页码一致，IEEE 与 Crossref 均列出 CVF 署名中的前四位作者。站内补入其 IEEE 关键词和可搜索题名，作者列表沿用 CVF 正式论文集。 [CVF Findings 论文集](https://openaccess.thecvf.com/CVPR2026F?day=all) · [IEEE 出版记录](https://doi.org/10.1109/cvprf71909.2026.00200)
