@@ -861,6 +861,8 @@ NTIRE 2025 的 Oral 筛选收录 14 项具名报告，其中 *Efficient Video Qu
 
 NTIRE 2025、NTIRE 2026、AIM 2025 的 80、89、42 个口头报告与海报标签可定位到主办方日程的对应条目。同一篇论文同时有报告和海报时，两个标签分别定位。日程使用简称或挑战题名的条目以论文题名、报告主题和可辨认的编号核对。[NTIRE 2025](https://cvlai.net/ntire/2025/#schedule) · [NTIRE 2026](https://cvlai.net/ntire/2026/#schedule) · [AIM 2025](https://www.cvlai.net/aim/2025/#schedule)
 
+NTIRE 2025 补入三个挑战赛标签。按官方赛报排行榜和团队附录，DSCLoRA、SPAN-F 分别获高效超分挑战综合排名第一和第二；按证书及口头报告日程，*Efficient Video Quality Enhancement via Look-up Tables* 的团队获视频会议质量增强挑战荣誉提名。 [综合排名](https://openaccess.thecvf.com/content/CVPR2025W/NTIRE/papers/Ren_The_Tenth_NTIRE_2025_Efficient_Super-Resolution_Challenge_Report_CVPRW_2025_paper.pdf#page=5) · [团队附录](https://openaccess.thecvf.com/content/CVPR2025W/NTIRE/papers/Ren_The_Tenth_NTIRE_2025_Efficient_Super-Resolution_Challenge_Report_CVPRW_2025_paper.pdf#page=39) · [荣誉提名证书](https://www.cvlai.net/ntire/2025/NTIRE2025awards_certificates.pdf#page=35)
+
 NTIRE 2026 可在「奖项与展示」筛选 13 篇现场口头挑战报告和 76 项海报。海报中 69 篇有 CVF 正式论文，另 7 项已核实海报场次，出版信息待确认。海报 203-2 和 268-2 分别按正式赛报中的 PairRPN-Judge 与 YuFans 方案及队员名单补齐作者。[官方日程](https://cvlai.net/ntire/2026/#schedule) · [CVF 论文集](https://openaccess.thecvf.com/CVPR2026_workshops/NTIRE) · [逐篇证据](library/paper-links/ntire-2026.json)
 海报 201-1、259-2 和 260-1 的署名按 CVF 官方赛报及补充材料的 INTSIG、AIT 和 FengFans 队伍名单核对，共补齐 3 条记录。海报 202-2 的正式署名仍待核实。
 

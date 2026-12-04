@@ -31354,7 +31354,10 @@
     },
     "groupSources": {
       "Oral": "https://cvlai.net/ntire/2025/",
-      "Poster": "https://cvlai.net/ntire/2025/#schedule"
+      "Poster": "https://cvlai.net/ntire/2025/#schedule",
+      "Challenge Winner": "https://openaccess.thecvf.com/content/CVPR2025W/NTIRE/papers/Ren_The_Tenth_NTIRE_2025_Efficient_Super-Resolution_Challenge_Report_CVPRW_2025_paper.pdf#page=5",
+      "Runner-Up": "https://openaccess.thecvf.com/content/CVPR2025W/NTIRE/papers/Ren_The_Tenth_NTIRE_2025_Efficient_Super-Resolution_Challenge_Report_CVPRW_2025_paper.pdf#page=5",
+      "Honorable Mention": "https://www.cvlai.net/ntire/2025/NTIRE2025awards_certificates.pdf#page=35"
     },
     "note": "Oral 收录官方日程的 14 项具名报告，其中 2 项为仅见于日程的竞赛方案报告，未计入录取或发表。官方海报日程列出 66 项，65 篇可对应 CVF 论文，另 1 篇按官方日程和作者预印本收录。",
     "groupIds": {
@@ -31432,6 +31435,15 @@
       ]
     },
     "groupEvidence": {
+      "Challenge Winner": {
+        "68808805d68c5ed47f80d3de": "https://openaccess.thecvf.com/content/CVPR2025W/NTIRE/papers/Ren_The_Tenth_NTIRE_2025_Efficient_Super-Resolution_Challenge_Report_CVPRW_2025_paper.pdf#page=5"
+      },
+      "Runner-Up": {
+        "ntire-2025-oral-1445": "https://openaccess.thecvf.com/content/CVPR2025W/NTIRE/papers/Ren_The_Tenth_NTIRE_2025_Efficient_Super-Resolution_Challenge_Report_CVPRW_2025_paper.pdf#page=5"
+      },
+      "Honorable Mention": {
+        "ntire-2025-oral-1110": "https://www.cvlai.net/ntire/2025/NTIRE2025awards_certificates.pdf#page=35"
+      },
       "Oral": {
         "03fb4e8ee218a68496de4ebf": "https://cvlai.net/ntire/2025/#schedule:~:text=LFTransMamba%3A%20A%20Hybrid%20Mamba%2DTransformer%20Model%20for%20Light%20Field%20Image%20Super%2DResolution",
         "05c8c044cdb656a8e05dbd44": "https://cvlai.net/ntire/2025/#schedule:~:text=Enhanced%20Semantic%20Extraction%20and%20Guidance%20for%20UGC%20Image%20Super%20Resolution",
