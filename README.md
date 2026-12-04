@@ -997,6 +997,8 @@ NeurIPS 2025 正式论文首页确认张宇伦、刘笑宏和左旺孟的 8 条�
 
 继续核对 ICLR 公开投稿的论坛、题名、完整署名和作者账户，排除 5 条使用其他账户的同名记录。剩余 2 条题名与公开署名已核对，作者身份待确认。STEP 的 ICLR 撤回投稿现可打开后续 ICML 2026 正式论文，两个版本分别保留自身的题名、署名与状态。[ICLR 2026 固定快照](https://github.com/papercopilot/paperlists/blob/c1972ecffe42c402c3b840052d65a9d2159df6ae/iclr/iclr2026.json) · [STEP 的 ICML 正式版](https://proceedings.mlr.press/v306/zong26b.html)
 
+12 月 4 日按 CVF 正式论文的署名、DBLP 的同论文作者归档及港理工机构档案，排除 SpiralDiff 的同名候选。27 位关注作者共 1,169 条已核实关联，只剩 ACCV 2026 的一条候选待核对。 [SpiralDiff 正式论文](https://openaccess.thecvf.com/content/CVPR2026/papers/Yue_SpiralDiff_Spiral_Diffusion_with_LoRA_for_RGB-to-RAW_Conversion_Across_Cameras_CVPR_2026_paper.pdf#page=1) · [同名作者档案](https://dblp.org/pid/97/8704-177.html) · [港理工作者档案](https://research.polyu.edu.hk/en/persons/lei-zhang-2/)
+
 ```bash
 # 论文库重建会同步更新作者索引；仅刷新首页及本地作者关联：
 python scripts/build_library.py --portal-only

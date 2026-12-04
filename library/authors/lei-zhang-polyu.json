@@ -2955,6 +2955,20 @@
       ],
       "identity_evidence": "固定版公开投稿归档的论坛 ID、题名和全体署名与本站记录一致。该署名使用 ~Lei_Zhang82。跟踪对象使用 ~Lei_Zhang2，已按 ICLR 2026 的 Many-for-Many 正式署名和单位核对。期刊正式署名显示，这篇投稿中的三位作者也共同参与了安徽医科大学的队列研究。",
       "archived_author_index_sha256": "47a04232b1c229d81109a498da32dfbe0157d35d19941561924398a9106932e2"
+    },
+    {
+      "key": "cvpr/2026/ec5382da82f22ff2d5b630d0",
+      "title": "SpiralDiff: Spiral Diffusion with LoRA for RGB-to-RAW Conversion Across Cameras",
+      "url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Yue_SpiralDiff_Spiral_Diffusion_with_LoRA_for_RGB-to-RAW_Conversion_Across_Cameras_CVPR_2026_paper.pdf#page=1",
+      "verified_at": "2026-12-04",
+      "verification_urls": [
+        "https://dblp.org/rec/conf/cvpr/YueXCWZZY26",
+        "https://dblp.org/pid/97/8704-177.html",
+        "https://orcid.org/0000-0003-2376-2932",
+        "https://research.polyu.edu.hk/en/persons/lei-zhang-2/"
+      ],
+      "identity_evidence": "CVF 正式论文列出全部七位作者，第五位 Lei Zhang 的署名单位为 Individual。DBLP 将同一 CVPR 论文及其作者稿中的第五位作者分别归入同一个作者档案，该档案关联 ORCID 0000-0003-2376-2932。港理工张磊的机构档案使用 ORCID 0000-0002-2078-4215。",
+      "publisher_source_sha256": "fc27a39ce2e06834a7fc3605186087abbb64e3427086086490fce0f07dd401df"
     }
   ]
 }

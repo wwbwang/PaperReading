@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T21:18:17.120566+00:00",
+  "updated_at": "2026-12-04T00:21:33.830600+00:00",
   "years": [
     2025,
     2026,
@@ -15051,7 +15051,7 @@
       "publication_sources": {},
       "evidence_retrieved_at": "2026-12-03T16:27:11.317957+00:00",
       "verifiedCount": 82,
-      "candidateCount": 2,
+      "candidateCount": 1,
       "papers": [
         {
           "key": "aaai/2026/6fbb8e6b0344823abd786fec",
@@ -15308,32 +15308,6 @@
           "evidence_url": "https://www4.comp.polyu.edu.hk/~cslzhang/papers.htm",
           "paper_url": "https://openaccess.thecvf.com/content/CVPR2026/html/Liang_Photo3D_Advancing_Photorealistic_3D_Generation_through_Structure-Aligned_Detail_Enhancement_CVPR_2026_paper.html",
           "pdf_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Liang_Photo3D_Advancing_Photorealistic_3D_Generation_through_Structure-Aligned_Detail_Enhancement_CVPR_2026_paper.pdf",
-          "rating_mean": null,
-          "rating_count": 0,
-          "first_seen": "2026-11-29T05:53:24.825916+00:00"
-        },
-        {
-          "key": "cvpr/2026/ec5382da82f22ff2d5b630d0",
-          "id": "ec5382da82f22ff2d5b630d0",
-          "title": "SpiralDiff: Spiral Diffusion with LoRA for RGB-to-RAW Conversion Across Cameras",
-          "venue": "cvpr",
-          "venueLabel": "CVPR",
-          "year": 2026,
-          "status": "Published",
-          "authors": [
-            "Huanjing Yue",
-            "Shangbin Xie",
-            "Cong Cao",
-            "Qian Wu",
-            "Lei Zhang",
-            "Lei Zhao",
-            "Jingyu Yang"
-          ],
-          "identity": "candidate",
-          "evidence_url": "",
-          "paper_url": "https://openaccess.thecvf.com/content/CVPR2026/html/Yue_SpiralDiff_Spiral_Diffusion_with_LoRA_for_RGB-to-RAW_Conversion_Across_Cameras_CVPR_2026_paper.html",
-          "arxiv_url": "https://arxiv.org/abs/2603.14885v1",
-          "pdf_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Yue_SpiralDiff_Spiral_Diffusion_with_LoRA_for_RGB-to-RAW_Conversion_Across_Cameras_CVPR_2026_paper.pdf",
           "rating_mean": null,
           "rating_count": 0,
           "first_seen": "2026-11-29T05:53:24.825916+00:00"
