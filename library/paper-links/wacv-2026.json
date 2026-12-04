@@ -2665,7 +2665,14 @@
       "url": "https://wacv.thecvf.com/media/PosterPDFs/WACV%202026/674.png",
       "label": "WACV 官方海报",
       "evidence_url": "https://wacv.thecvf.com/virtual/2026/poster/674"
-    }
+    },
+    "arxiv_url": "https://arxiv.org/abs/2512.06840v2",
+    "arxiv_title": "CADE: Continual Weakly-supervised Video Anomaly Detection with Ensembles",
+    "arxiv_author_roster_hash": "701dbdc9aa5b712c8cbdca87ca88a851c8b8f9bcd834c084f2781759996b8333",
+    "verification_urls": [
+      "https://openaccess.thecvf.com/content/WACV2026/html/Hashimoto_CADE_Continual_Weakly-supervised_Video_Anomaly_Detection_with_Ensembles_WACV_2026_paper.html",
+      "https://arxiv.org/abs/2512.06840v2"
+    ]
   },
   "c1e7f8b6a50ceef7153ae269": {
     "related_source": {

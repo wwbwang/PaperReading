@@ -49,5 +49,14 @@
       "source_sha256": "b8dd7e31cb18a830edf165c695999c0f3116376373ded9a79b150e96a307a4ba",
       "version_submitted": "2026-11-29T08:11:01Z"
     }
+  },
+  "8d97e499ae863a78edf21538": {
+    "arxiv_url": "https://arxiv.org/abs/2612.04943v1",
+    "arxiv_title": "GeoProblem Factory: A Visual Interaction System for Solvable and Controllable Geometric Problem Generation by Leveraging Symbolic Deduction Engine",
+    "arxiv_author_roster_hash": "6c8b68ad20cb3f8224c132861292efe47444672bba7c9293a6c27115d6ea0fb3",
+    "verification_urls": [
+      "https://doi.org/10.1609/aaai.v40i48.42357",
+      "https://arxiv.org/abs/2612.04943v1"
+    ]
   }
 }

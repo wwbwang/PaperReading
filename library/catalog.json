@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T05:22:36.419938+00:00",
+  "generated_at": "2026-12-04T05:28:49.172422+00:00",
   "venues": 24,
   "datasets": [
     {
@@ -47,7 +47,7 @@
       "abstract_enriched_count": 0,
       "status": "available",
       "message": "已缓存公开记录；字段覆盖见下方统计。",
-      "sha256": "f5da6862a4e0f2012843ec4ad9f40049b300d0ed143149990af7e9a05661d18e",
+      "sha256": "cdf589d22bbd92e1c9cb2ba18be6e3c6a62f317c69d9f6b61b393353cbbbc623",
       "paper_count": 4926,
       "abstract_count": 4921,
       "author_count": 4926,
@@ -58,7 +58,7 @@
       "external_abstract_count": 2,
       "abstract_supplement": "library/abstracts/aaai-2026.jsonl",
       "manifest_path": "library/aaai/2026/manifest.json",
-      "manifest_sha256": "1b69c5cd538634162a26a8b3b1723480f46eea0fc862c76d913f0036e2de8c88",
+      "manifest_sha256": "dc97249142366b187e3e7f79448f050c25e78c073155aad2703eaa0ac097db4f",
       "raw_response_count": 5
     },
     {
@@ -4676,7 +4676,7 @@
       "source_label": "Paper Copilot 公开镜像",
       "status": "available",
       "message": "已缓存公开记录；字段覆盖见下方统计。",
-      "sha256": "2294997d4a5bb0196009fc84a99b0d86185635482eb0a744cbed8e309e113e7b",
+      "sha256": "8bc1824d2ccc3af8a9f24f231f23c9082a612cf2c68655c9a0964f37cf6c8b1d",
       "paper_count": 9136,
       "abstract_count": 9134,
       "author_count": 9110,
@@ -4688,7 +4688,7 @@
       "external_abstract_count": 0,
       "keyword_supplement": "library/keywords/neurips-2026.jsonl",
       "manifest_path": "library/neurips/2026/manifest.json",
-      "manifest_sha256": "b15084b5643a5cde50a1e1d45eb1352464e70596da2d0522089c221342f69f0b",
+      "manifest_sha256": "92fed71e4b27f91f552644cb3032ed924724ea5518e150c437e9e4d1fac38b13",
       "raw_response_count": 1
     },
     {
@@ -5858,7 +5858,7 @@
       "source_label": "CVF 官方公开论文集",
       "status": "available",
       "message": "已缓存公开记录；字段覆盖见下方统计。",
-      "sha256": "5747cf100c0a1226ba43d4ce0fbc2c4737a3dbb7a95d489d4ae8cd35119276e2",
+      "sha256": "ab08610fc74208bd9aea558aeb84b7c870cd528c83f19d0f84dec8fdc669883f",
       "paper_count": 831,
       "abstract_count": 831,
       "author_count": 831,
@@ -5868,7 +5868,7 @@
       "preprint_abstract_count": 0,
       "external_abstract_count": 0,
       "manifest_path": "library/wacv/2026/manifest.json",
-      "manifest_sha256": "69083ad20aaf9f2b74620b5b8ae6f1e4779be5a6d23bb9b0cc67f34f8d040ffd",
+      "manifest_sha256": "8d535ddbb58464b762ffc867ebed1f136abd25ac01c61394d9cddd22a992d8f7",
       "raw_response_count": 832
     },
     {

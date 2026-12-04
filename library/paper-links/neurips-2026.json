@@ -67776,7 +67776,14 @@
       "evidence_url": "https://neurips.cc/virtual/2026/poster/152259",
       "url": "https://neurips.cc/media/PosterPDFs/NeurIPS%202026/152259.png",
       "label": "NeurIPS 官方海报"
-    }
+    },
+    "arxiv_url": "https://arxiv.org/abs/2612.04799v1",
+    "arxiv_title": "GEAR: Bridging the Planner-Actor Gap via Gradient-Aligned Policy Extraction",
+    "arxiv_author_roster_hash": "f10cac874f9e71219e4bd6dfee0f1eba5a8dcb36d039810a0a4793852619b1ab",
+    "verification_urls": [
+      "https://neurips.cc/virtual/2026/poster/152259",
+      "https://arxiv.org/abs/2612.04799v1"
+    ]
   },
   "Z7Y3gTo3NR": {
     "related_source": {
@@ -73750,7 +73757,14 @@
       "url": "https://neurips.cc/media/PosterPDFs/NeurIPS%202026/152439.png",
       "label": "NeurIPS 官方海报",
       "evidence_url": "https://neurips.cc/virtual/2026/poster/152439"
-    }
+    },
+    "arxiv_url": "https://arxiv.org/abs/2612.04374v1",
+    "arxiv_title": "Compute Allocation Under Model-Provider Competition",
+    "arxiv_author_roster_hash": "256292090ceb9b234868538fc531df8aa3f17b3d7af82944520a77de61e8c9b3",
+    "verification_urls": [
+      "https://neurips.cc/virtual/2026/poster/152439",
+      "https://arxiv.org/abs/2612.04374v1"
+    ]
   },
   "KcRsOQnPQQ": {
     "related_source": {
@@ -77221,7 +77235,14 @@
       "url": "https://neurips.cc/media/PosterPDFs/NeurIPS%202026/151421.png",
       "label": "NeurIPS 官方海报",
       "evidence_url": "https://neurips.cc/virtual/2026/poster/151421"
-    }
+    },
+    "arxiv_url": "https://arxiv.org/abs/2612.06281v1",
+    "arxiv_title": "A dynamical systems theory of reward-modulated learning in linear recurrent networks",
+    "arxiv_author_roster_hash": "119a137b5849376676d50b864fdcdf54ed8d91d5269a928ed2cb96183d8eb401",
+    "verification_urls": [
+      "https://neurips.cc/virtual/2026/poster/151421",
+      "https://arxiv.org/abs/2612.06281v1"
+    ]
   },
   "e80kgYrU8n": {
     "related_source": {
@@ -82975,7 +82996,14 @@
       "url": "https://neurips.cc/media/PosterPDFs/NeurIPS%202026/151750.png",
       "label": "NeurIPS 官方海报",
       "evidence_url": "https://neurips.cc/virtual/2026/poster/151750"
-    }
+    },
+    "arxiv_url": "https://arxiv.org/abs/2612.04785v1",
+    "arxiv_title": "CURE: Coupled User-Grouped Reinforcement Learning for Cross-Domain Recommendation with Non-Overlapping Users",
+    "arxiv_author_roster_hash": "2e5bc02bb75a9a7b2b9f0657b571c2650a5215356cb04cc5e0107f42c9997878",
+    "verification_urls": [
+      "https://neurips.cc/virtual/2026/poster/151750",
+      "https://arxiv.org/abs/2612.04785v1"
+    ]
   },
   "8F9VWmr6fN": {
     "related_source": {
@@ -84465,7 +84493,14 @@
       "url": "https://neurips.cc/media/neurips-2026/Slides/148967.pdf",
       "label": "NeurIPS 官方幻灯片",
       "evidence_url": "https://neurips.cc/virtual/2026/poster/148967"
-    }
+    },
+    "arxiv_url": "https://arxiv.org/abs/2510.19105v3",
+    "arxiv_title": "MetaCluster: Enabling Deep Compression of Kolmogorov-Arnold Networks",
+    "arxiv_author_roster_hash": "7c4943b87346b6f33cd84a920afec755ad7def9240e39ac828bcf7d0b6fe52f8",
+    "verification_urls": [
+      "https://neurips.cc/virtual/2026/poster/148967",
+      "https://arxiv.org/abs/2510.19105v3"
+    ]
   },
   "MR3GKoOm6C": {
     "related_source": {
@@ -85842,7 +85877,14 @@
       "url": "https://neurips.cc/media/PosterPDFs/NeurIPS%202026/152975.png",
       "label": "NeurIPS 官方海报",
       "evidence_url": "https://neurips.cc/virtual/2026/poster/152975"
-    }
+    },
+    "arxiv_url": "https://arxiv.org/abs/2612.04716v1",
+    "arxiv_title": "AEGIS: Almost Surely Safe Offline Reinforcement Learning",
+    "arxiv_author_roster_hash": "20072bb40652f61b3aea91fcfff6d6c572528fa0c33c3a6058ad7108d6d4b109",
+    "verification_urls": [
+      "https://neurips.cc/virtual/2026/poster/152975",
+      "https://arxiv.org/abs/2612.04716v1"
+    ]
   },
   "bzk5V7Yzwg": {
     "related_source": {
@@ -87595,6 +87637,78 @@
     "verification_urls": [
       "https://neurips.cc/virtual/2026/poster/153356",
       "https://arxiv.org/abs/2612.04777v1"
+    ]
+  },
+  "2O4KP67cVE": {
+    "arxiv_url": "https://arxiv.org/abs/2612.04475v1",
+    "arxiv_title": "What the Geometry of Good Models Tells Us",
+    "arxiv_author_roster_hash": "fb9d6299e6e0762bd9d74db6fb89549369d54310f5af9cd63b360dbcf5d0408e",
+    "verification_urls": [
+      "https://neurips.cc/virtual/2026/poster/155858",
+      "https://arxiv.org/abs/2612.04475v1"
+    ]
+  },
+  "Ah6YrDGyzd": {
+    "arxiv_url": "https://arxiv.org/abs/2612.06033v1",
+    "arxiv_title": "A unified pairwise distribution matching framework for graph domain adaptation under structure shift",
+    "arxiv_author_roster_hash": "408e353ddd262088bf228391a2fb1948754dd9409ac04d49d7791276c41e8c73",
+    "verification_urls": [
+      "https://neurips.cc/virtual/2026/poster/154823",
+      "https://arxiv.org/abs/2612.06033v1"
+    ]
+  },
+  "NBWT71jwtz": {
+    "arxiv_url": "https://arxiv.org/abs/2612.05591v1",
+    "arxiv_title": "Tuning the Tuner: The Hyper-Hyperparameter Sensitivity of AutoRL",
+    "arxiv_author_roster_hash": "e6653556e620b619b4a03d5ae40a009d7d75527bd1e11b74910f1c17febe83b6",
+    "verification_urls": [
+      "https://neurips.cc/virtual/2026/poster/153184",
+      "https://arxiv.org/abs/2612.05591v1"
+    ]
+  },
+  "SPQmifceIS": {
+    "arxiv_url": "https://arxiv.org/abs/2510.24907v2",
+    "arxiv_title": "Understanding Multi-View Transformers",
+    "arxiv_author_roster_hash": "c0a71d9172d9690d010103e6e06b046a1e43f4cfe6eb377096d43931677c9f43",
+    "verification_urls": [
+      "https://neurips.cc/virtual/2026/poster/152537",
+      "https://arxiv.org/abs/2510.24907v2"
+    ]
+  },
+  "jvvUbIXK5F": {
+    "arxiv_url": "https://arxiv.org/abs/2612.04598v1",
+    "arxiv_title": "AudioAgentBench: Evaluating Multi-Turn Voice Agents on Real-World Tasks",
+    "arxiv_author_roster_hash": "5e670b7cb89c56890ebc1811d1c4f7789fad660dda2b98cdccc99fcb12311c28",
+    "verification_urls": [
+      "https://neurips.cc/virtual/2026/poster/139120",
+      "https://arxiv.org/abs/2612.04598v1"
+    ]
+  },
+  "pe7A1xPNan": {
+    "arxiv_url": "https://arxiv.org/abs/2612.05470v1",
+    "arxiv_title": "Minimax-Optimal Kernel Two-sample Testing in Sub-quadratic Time",
+    "arxiv_author_roster_hash": "aa1fc29a083fcdc691962bb7edf497aa4939c6918c5394040086fb30d301ee1d",
+    "verification_urls": [
+      "https://neurips.cc/virtual/2026/poster/149505",
+      "https://arxiv.org/abs/2612.05470v1"
+    ]
+  },
+  "uDlqXaFTVK": {
+    "arxiv_url": "https://arxiv.org/abs/2612.04948v1",
+    "arxiv_title": "QUEST: Q-Learning for Uncertainty-Guided Efficient Search Teams",
+    "arxiv_author_roster_hash": "ba1a0cb774abbc6958e13c679122f901d3a197698ef40a5a25a3bf05fe74ce4c",
+    "verification_urls": [
+      "https://neurips.cc/virtual/2026/poster/148917",
+      "https://arxiv.org/abs/2612.04948v1"
+    ]
+  },
+  "yHmvALnDHe": {
+    "arxiv_url": "https://arxiv.org/abs/2612.05168v1",
+    "arxiv_title": "Quantum Best Arm Identification with Limited Round of Adaptivity: Lower Bounds and Algorithms",
+    "arxiv_author_roster_hash": "4a376612f8f303995c96d1cd1fb96576a66b25f4cabcb4c83e248e08cde4d1a9",
+    "verification_urls": [
+      "https://neurips.cc/virtual/2026/poster/148383",
+      "https://arxiv.org/abs/2612.05168v1"
     ]
   }
 }

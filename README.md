@@ -667,6 +667,8 @@ ACCV 2026 再补入 5 个作者资料入口。Robust Local Optimization 和 Chai
 
 Feature-Mesh 的四个作者关键词按固定版 PDF 首页逐项核对。该 PDF 用间隔点分开完整词组，词云和搜索按原词组收录。ACCV 2026 现有 88 篇带作者关键词。 [作者稿 PDF](https://arxiv.org/pdf/2612.04966v1#page=1)
 
+12 月 4 日从 arXiv 最新公告的 1,061 个去重稿件中，为 NeurIPS 2026 的 14 篇、AAAI 2026 和 WACV 2026 的各 1 篇补入固定版本链接。逐篇与正式论文或官方日程核对题名和全部署名。ACCV 2026 的摘要缺口本批未匹配到新稿件。 [NeurIPS 示例](https://arxiv.org/abs/2612.05591v1) · [AAAI 示例](https://arxiv.org/abs/2612.04943v1) · [WACV 示例](https://arxiv.org/abs/2512.06840v2)
+
 ACCV 全量同步时同时读取录取名单和日程。日程变动会更新展示类型，已有论文 ID 继续有效。论文暂时从日程移除时，按录取记录、题名和全体作者核对后保留已有 OpenReview 链接。已核实的旧日程题名可用于重新关联 CVF 摘要及 PDF。遇到名单缺失或与日程无法逐篇对应时，保留上次可用的快照。
 
 12 月 4 日 05:14 UTC 版 WACV 2027 官方日程仍列出 1,069 篇。逐篇核对正式题名和署名后，为 PREEMPT 补入官方日程列出的项目页，保留原有固定版作者稿。 [官方单篇日程](https://wacv.thecvf.com/virtual/2027/poster/1905)
