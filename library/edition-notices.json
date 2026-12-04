@@ -6,7 +6,7 @@
   },
   "accv/2026": {
     "label": "论文集发布安排",
-    "description": "12 月 3 日复核时，CVF 开放论文集入口尚未上线。",
+    "description": "CVF 计划在会议前后发布开放论文集，Springer 将在会后出版。当前可在官方日程核对录取论文，已匹配的公开作者稿会单独标注来源。",
     "url": "https://accv2026.org/submissions/author-guidelines/",
     "show_when_available": true
   },
@@ -49,7 +49,7 @@
   },
   "iclr/2027": {
     "label": "ICLR 官方日程与投稿政策",
-    "description": "首页的 42,790 篇为 11 月 15 日与 OpenReview 公开名单核对的历史收录数，官方总投稿数待核实。ICLR 计划于 2026 年 12 月 16 日通知决定，随后公开投稿署名与评审。",
+    "description": "首页的 42,790 篇是 2026 年 11 月 15 日逐页核对的 OpenReview 历史公开名单。当前镜像收录量见本页论文列表，组委会总投稿统计仍待核实。ICLR 计划于 2026 年 12 月 16 日通知录取决定。",
     "public_submissions": {"count": 42790, "checked_at": "2026-11-15", "label": "镜像收录"},
     "url": "https://iclr.cc/Conferences/2027/AuthorGuidelines",
     "show_when_available": true
