@@ -962,6 +962,8 @@ ICCV 2025 主会再核实 184 篇作者关键词，该届累计 630 篇。CoTrac
 
 12 月 4 日从 IEEE Xplore 补入 TIP 2026 的 528 篇作者关键词。逐篇核对出版 DOI、文章编号、题名和原始响应的 SHA-256 后，该届 874 条记录中有 544 条带作者关键词。其余 330 条仍待核对。 [IEEE 作者关键词示例](https://ieeexplore.ieee.org/abstract/document/11435248/keywords)
 
+同日完成 TIP 2026 余下 330 条的 IEEE Xplore 核对。当前 874 篇均有出版方公布的作者关键词，已同步到论文详情、搜索与词云。 [本批 IEEE 作者关键词示例](https://ieeexplore.ieee.org/abstract/document/11433536/keywords)
+
 从 IEEE Xplore 为 WACV 2026 再核实 255 篇作者关键词，该届累计 366 篇。PointSt3R、Conditional Fréchet Distance、VLMs Guided Interpretable Decision Making 和 DuPLUS 的 IEEE 题名经 DOI、文章编号和完整署名核对后加入搜索。 [PointSt3R 出版登记](https://doi.org/10.1109/wacv61042.2026.00717) · [DuPLUS 作者关键词](https://ieeexplore.ieee.org/abstract/document/11492698/keywords)
 
 12 月 4 日补查 WACV 2026 其余 465 篇的 IEEE 页面，新增 253 篇作者关键词，该届 831 篇中有 619 篇提供作者关键词。212 篇的出版页面未提供该字段，词云从题名和摘要提取这些论文的主题。另核实 3 个可搜索的 IEEE 题名变体。独立恢复备份的 218 个文件后，核对到 156,249 篇论文，其中 101,517 篇有关键词。 [FlowMorph 作者关键词](https://ieeexplore.ieee.org/abstract/document/11492152/keywords)
