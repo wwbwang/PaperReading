@@ -58,7 +58,7 @@ OpenReview 固定版公开投稿归档为 ICML 2025、ICML 2026 和 NeurIPS 2025
 
 同一固定版归档还为 NeurIPS 2025 剩余 12 篇主会论文补入关键词，可用归档名 `neurips2025` 重放。另从 JMLR 正式 PDF 的 Keywords 栏为 ICML 2025、ICML 2026 和 NeurIPS 2025 的受邀期刊展示分别补入 8、7 和 13 篇。逐条核对出版页所链接的文章编号、PDF 题名和第一作者，并记录 PDF SHA-256。另有 1 篇受邀展示的 PDF 未见明确关键词栏。安装 `pypdf` 后可运行 `python -m scripts.collect_jmlr_keywords --editions icml/2025 icml/2026 neurips/2025` 复查。 [NeurIPS 主会公开归档](https://huggingface.co/datasets/latkes/ai-research-index-iclr-openreview/blob/4c9e09931a7814d7500630ffd064b74f1c01bcf3/raw/neurips2025.jsonl) · [JMLR 正式 PDF 示例](https://www.jmlr.org/papers/volume26/24-0565/24-0565.pdf)
 
-12 月 4 日检查 NeurIPS 2026 主赛道固定版镜像的 7,896 条记录。`keywords` 只含 22 个研究方向代码，且与同条记录的 `primary_area` 经常不同。缺少作者来源说明时，词云沿用题名和摘要提取的主题。 [固定版主赛道目录](https://huggingface.co/datasets/ai-conferences/NeurIPS2026/blob/a8c99e29cf57820539485e02b6e2f91127d616ed/data/train-00000-of-00001.parquet)
+12 月 4 日检查 NeurIPS 2026 主赛道固定版镜像的 7,896 条记录。`keywords` 只含 22 个研究方向代码，且与同条记录的 `primary_area` 经常不同。官方日程也未列出作者关键词，缺少逐篇关键词时，词云从题名和摘要提取主题。 [官方日程](https://neurips.cc/Downloads/2026) · [固定版主赛道目录](https://huggingface.co/datasets/ai-conferences/NeurIPS2026/blob/a8c99e29cf57820539485e02b6e2f91127d616ed/data/train-00000-of-00001.parquet)
 
 为 ICML 2026 和 NeurIPS 2025 的《Annals of Statistics》受邀展示分别补入 5 和 15 个固定版 arXiv 入口。逐篇核对出版 DOI、题名及全体作者，详情保留会议公布的记录。另从作者稿的 Keywords 栏和 PubMed 收录的作者关键词为 NeurIPS 2025／2026 分别补入 9／4 篇。安装 `pypdf` 后，可用 `python -m scripts.collect_arxiv_keywords --editions neurips/2025 neurips/2026 --pdf --id journal-122017` 复查指定稿件。 [固定版作者稿示例](https://arxiv.org/abs/2403.07772v3) · [PubMed 关键词示例](https://pubmed.ncbi.nlm.nih.gov/40963535/)
 
@@ -761,8 +761,6 @@ AAAI 2025 的演示奖、学生摘要奖、博士生论坛海报奖，以及 AAA
 
 AAAI 已将一篇 2025 论文的出版题名标注为撤回，Crossref 同一 DOI 也记录了撤回事件。站内显示「已撤回（出版后）」，历史海报标签和论文入口保留。[Crossref 出版记录](https://api.crossref.org/works/10.1609/aaai.v39i8.32924)
 
-NeurIPS 2026 的官方日程未列出作者关键词。已核对 7,896 条记录的公开镜像使用 Computer Vision、Deep Learning 等研究领域标签。该届词云对缺少逐篇关键词的论文使用标题和摘要提取的主题。[官方日程](https://neurips.cc/Downloads/2026) · [公开镜像版本](https://huggingface.co/datasets/ai-conferences/NeurIPS2026/tree/a8c99e29cf57820539485e02b6e2f91127d616ed)
-
 ICIP 2025 的 28 场官方海报日程共 338 条展示记录，均可在「奖项与展示」中筛选 Poster。其中新补入的 18 条为 IEEE 期刊论文的会议展示，已核对日程题名、作者与出版 DOI，并补入逐篇摘要和官方日程链接。期刊展示独立于主会常规论文录取统计。[ICIP 2025 技术日程](https://cmsworkshops.com/ICIP2025/technical_program.php)
 
 ICIP 2025 的 **174 个 Oral、36 个 Spotlight、338 个 Poster 和 28 个期刊展示标签**均可打开主办方的逐篇日程。Spotlight 口头报告可同时按两个标签筛选。本次新增 1 篇正式发表于 IEEE Open Journal of Signal Processing 的会议口头展示，补入经 DOI 核实的开放摘要，主会录取统计沿用原口径。3 个日程题名有截断、拼写或冠词差异，已核对完整作者名单。运行 `python scripts/sync_icip_2025_presentations.py` 可从公开资料重建。 [官方技术日程](https://cmsworkshops.com/ICIP2025/technical_program.php) · [新增展示详情](https://cmsworkshops.com/ICIP2025/view_paper.php?PaperNum=2974) · [期刊 DOI](https://doi.org/10.1109/OJSP.2025.3571679)
@@ -895,6 +893,8 @@ ICASSP 和 ICIP 的受邀期刊展示可用 `python -m scripts.collect_ieee_keyw
 12 月 4 日再从 IEEE Xplore 补入 CVPR 2025 主会 331 篇原始关键词，累计 1,251 篇。逐条核对出版 DOI、文章编号、来源校验值和网站展示。重新恢复了论文备份中的 218 个文件，其中 100,941 篇有原始关键词。 [EventSplat 的 IEEE 关键词](https://ieeexplore.ieee.org/abstract/document/11094323/keywords)
 
 同日再核实 CVPR 2025 主会 326 篇作者关键词，累计 1,577 篇。新增记录逐条与 IEEE 原始响应核对，已用于关键词检索和主题词云。 [IEEE 作者关键词示例](https://ieeexplore.ieee.org/abstract/document/11095014/keywords)
+
+12 月 4 日核对完 CVPR 2025 主会的 2,871 篇 IEEE 出版记录。最后一批新增 424 篇作者关键词，累计 2,001 篇。逐篇核对论文题名、DOI、IEEE 文章编号和关键词原文。其余 870 篇的出版元数据没有作者关键词，词云从题名和摘要提取主题。 [VideoGigaGAN 作者关键词](https://ieeexplore.ieee.org/abstract/document/11092792/keywords) · [DarkIR 作者关键词](https://ieeexplore.ieee.org/abstract/document/11093119/keywords)
 
 CVPR 2026 Findings 再核实 184 篇作者关键词，该赛道 941 篇论文中已有 668 篇附作者关键词。CVPR 2026 主会的词云继续从题名和摘要提取主题。 [IEEE Xplore 关键词示例](https://ieeexplore.ieee.org/abstract/document/11698263/keywords)
 
