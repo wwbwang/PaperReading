@@ -67246,7 +67246,12 @@
       "evidence_url": "https://neurips.cc/virtual/2026/poster/151320",
       "url": "https://neurips.cc/media/neurips-2026/Slides/151320.pdf",
       "label": "NeurIPS 官方幻灯片"
-    }
+    },
+    "arxiv_url": "https://arxiv.org/abs/2606.31711v2",
+    "arxiv_title": "Arena-T2I Hard: Benchmarking and Improving Faithfulness with Dependency-Aware Checklist Rewards",
+    "arxiv_author_roster_hash": "a7ea7995c3c94dece5129fdd19620832aacd15b241fd14733a5cc5742a78226c",
+    "source_url": "https://banyuanhao.github.io/",
+    "verified_at": "2026-12-04"
   },
   "bN9jwBjZqY": {
     "related_source": {
@@ -77555,7 +77560,13 @@
       "url": "https://neurips.cc/media/PosterPDFs/NeurIPS%202026/149292.png",
       "label": "NeurIPS 官方海报",
       "evidence_url": "https://neurips.cc/virtual/2026/poster/149292"
-    }
+    },
+    "arxiv_url": "https://arxiv.org/abs/2602.02222v1",
+    "arxiv_title": "MIRROR: Manifold Ideal Reference ReconstructOR for AI-Generated Image Detection",
+    "arxiv_author_roster_hash": "eb9a3c52f553478a93a17689f13440ec1ed7628568a1bd6f6ef7ab8170c1ff75",
+    "source_url": "https://manic-cui.github.io/",
+    "verified_at": "2026-12-04",
+    "verification_note": "共同第一作者的目录链接同一 NeurIPS 论坛及作者稿。固定版作者稿多列 Jing Dong；站内作者以会议名单为准。"
   },
   "vxrLfNSsBQ": {
     "related_source": {
@@ -87230,6 +87241,16 @@
       "evidence_url": "https://neurips.cc/virtual/2026/poster/148784",
       "url": "https://neurips.cc/media/PosterPDFs/NeurIPS%202026/148784.png",
       "label": "NeurIPS 官方海报"
+    }
+  },
+  "EL9b5Y17no": {
+    "related_source": {
+      "title": "GPT-Image-Edit-1M: An Auditable Million-Scale Dataset for Instruction-Guided Image Editing",
+      "original_url": "https://openreview.net/forum?id=EL9b5Y17no",
+      "url": "https://github.com/wyhlovecpp/GPT-Image-Edit#-license",
+      "label": "作者数据集仓库（1M 子集说明）",
+      "evidence_url": "https://bairblog.github.io/2026/12/04/bair-at-neurips-2026/",
+      "verified_at": "2026-12-04"
     }
   }
 }
