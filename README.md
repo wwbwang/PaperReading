@@ -866,6 +866,8 @@ ICASSP 和 ICIP 的受邀期刊展示可用 `python -m scripts.collect_ieee_keyw
 
 同日从 IEEE Xplore 为 TMM 2026 补入 80 篇论文的作者关键词，连同已有的 PubMed 记录共覆盖 82 篇。ICASSP 2025 首批核实 77 篇作者关键词。
 
+12 月 4 日复核已有的 IEEE 出版页面存档，补入 TIP 2025 的 8 篇、TIP 2026 的 3 篇、TCI 2026 的 1 篇和 TMM 2026 的 3 篇作者关键词。逐篇核对 DOI、文章编号、题名与原始响应，独立恢复备份后确认库内已有 101,532 篇带关键词的记录。 [TIP 作者关键词示例](https://ieeexplore.ieee.org/abstract/document/11008823/keywords)
+
 另外补入 CVPR 2025 主会 54 篇及 ICCV 2025 主会 61 篇的作者关键词。ICIP 2025、ICIP 2026 与 ICASSP 2026 各有 20 条期刊展示补入 IEEE 作者关键词，ICASSP 2026 的另外 4 条来自 Springer 和 Elsevier 的正式论文页。期刊展示的 DOI 批次保留固定次序，继续补录时可复用已核实的 Crossref 响应。 [Springer 词条示例](https://link.springer.com/article/10.1186/s13636-025-00414-5#keywords) · [Elsevier 词条示例](https://www.sciencedirect.com/science/article/pii/S0165168425005365)
 
 12 月 3 日再从 IEEE Xplore 核实 CVPR 2025 主会 141 篇和 CVPR 2026 Findings 148 篇论文的作者关键词，两届分别累计 503 篇和 484 篇。每条关键词均核对出版 DOI、IEEE 文章编号和题名。 [CVPR 2026 Findings 示例](https://ieeexplore.ieee.org/abstract/document/11698261/keywords)
