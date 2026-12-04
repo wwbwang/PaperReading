@@ -601,6 +601,8 @@ Pattern Recognition 2027 的 PIT 按期刊、文章编号、完整题名和署�
 
 Pattern Recognition 的已核实记录在论文详情和单篇阅读页提供独立的 arXiv 入口。候选先由 OpenAlex 的出版 DOI 和题名关联，再用固定的 arXiv 元数据核对版本。arXiv 未登记出版 DOI 时要求题名与完整作者名单均匹配。出版方的开放 PDF 另按 Crossref 登记的文章编号核对。逐篇链接记录在 `library/paper-links/pr-*.json`，原始 OpenAlex 响应位于 `library/raw/pr-openalex/`。[arXiv 元数据版本 313](https://www.kaggle.com/datasets/Cornell-University/arxiv/versions/313)
 
+12 月 4 日为 Pattern Recognition 的 AGPO 和 MCSP 补入固定版本作者稿所列的项目页。两篇作者稿的题名和完整署名已按期刊 DOI 核对。MCSP 项目页使用早期题名和署名，入口单独标明。[AGPO 作者稿](https://arxiv.org/abs/2612.02955v1) · [MCSP 作者稿](https://arxiv.org/abs/2612.02959v1)
+
 TPAMI、IJCV、TIP、TMM、TCSVT 和 TCI 的 2025–2026 年论文已补入 2,247 个 arXiv 阅读入口。运行 `python -m scripts.sync_journal_arxiv_links --venues tpami ijcv tip tmm tcsvt tci --years 2025 2026` 可复查。先按正式出版 DOI 从 OpenAlex 取候选，再以 arXiv 版本元数据核对。arXiv 未登记出版 DOI 时要求同题、完整作者匹配且发表信息无冲突。链接固定至已核实的版本，证据保存在 `library/paper-links/`。同步时给 `python scripts/sync_library.py --apply-local` 和 `python scripts/build_library.py` 传相同的会议或期刊及年份参数。论文正式作者仍采用出版记录。[OpenAlex 字段说明](https://help.openalex.org/data/works/attributes/) · [arXiv API](https://info.arxiv.org/help/api/user-manual.html)
 
 12 月 3 日补入《Pattern Recognition》两篇论文的作者资源。DyGC 仓库由出版页指向，已公开实现。FMaMIL 项目列出正式 DOI 和完整作者名单，目前仅有 README，页面标注代码待发布。 [DyGC 出版页](https://www.sciencedirect.com/science/article/abs/pii/S0031320326011349) · [FMaMIL 作者项目](https://github.com/chenghangbei0702/FMaMIL)
@@ -700,6 +702,8 @@ WACV 2027 本地保留 1,075 篇记录，其中 408 篇可直接打开 arXiv。1
 WACV 2027 论文集上线后，运行 `python scripts/sync_library.py --venues wacv --years 2027 --refresh-sources` 从 CVF 更新。正式论文按当前或已核实的旧日程题名与完整署名唯一对应时，沿用论文 ID，保留书签、阅读状态和已核实的项目及代码入口。列表展示出版题名，日程题名仍可搜索。正式摘要缺失时，继续展示已有的日程摘要及其来源。匹配到正式论文的历史记录会移除已失效的日程链接。[WACV 官方发布安排](https://wacv.thecvf.com/Conferences/2027/AuthorGuides)
 
 WACV 2027 的历史记录 Sparse Groundings 已关联 ICML 2026 Mechanistic Interpretability 工作坊官方海报。按相同题名、共同作者和摘要内容核对两版。工作坊版另列一位作者。论文详情保留 WACV 历史记录的署名和待核实状态。[工作坊官方海报](https://mechinterpworkshop.com/posters/virtual/#:~:text=Sparse%20Groundings) · [作者主页](https://pipeparodi.com/)
+
+12 月 4 日为 WACV 2027 的 EDMTracker 补入 arXiv v1 全文入口。题名、两位作者及会议信息已和录取目录及作者项目页核对。作者稿把第一作者写为 Dipon Kumar Ghosh，站内署名采用官方日程的 Dipon Ghosh。[官方录取名单](https://wacv.thecvf.com/Conferences/2027/AcceptedPapers#:~:text=EDMTracker) · [作者稿](https://arxiv.org/abs/2612.03628v1)
 
 点云 DCS-Net 的历史记录已关联作者主页列出的 arXiv v4。两版的第一作者、方法名称和摘要内容对应，题名和共同作者名单不同。站内详情单独标注作者稿，并保留旧日程署名和待核实状态。[arXiv v4](https://arxiv.org/abs/2402.02088v4) · [第一作者论文目录](https://gentlefress.github.io/publications/)
 

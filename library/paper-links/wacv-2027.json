@@ -2928,5 +2928,15 @@
       "source_sha256": "778e19f3e7eee6c398614369ad5f92af6d8f7ba681b837c9ac3bb11adccc904f",
       "version_submitted": "2026-12-02T12:13:47Z"
     }
+  },
+  "b09ad99389c2890f878eda41": {
+    "related_source": {
+      "title": "EDMTracker: Event-based Dense 3D Tracking of Any Point with Global State-space Mixing",
+      "original_url": "https://wacv.thecvf.com/virtual/2027/poster/2150",
+      "url": "https://arxiv.org/abs/2612.03628v1",
+      "label": "arXiv 作者稿",
+      "verified_at": "2026-12-04",
+      "evidence_url": "https://diponghosh.github.io/edmtracker/"
+    }
   }
 }

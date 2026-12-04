@@ -451,5 +451,25 @@
       "verified_at": "2026-12-02",
       "source_version_url": "https://github.com/sdjvhfb/HAESR/tree/59984d26d7f96a17679007bc1ead39d03497a68c"
     }
+  },
+  "399552070b93eaa76ccae0d2": {
+    "related_source": {
+      "title": "MCSP: Incorporating multi-view coherence and shape priors in diffusion models for tooth generation",
+      "original_url": "https://doi.org/10.1016/j.patcog.2026.115440",
+      "url": "https://songqt3.github.io/CrownDesign/",
+      "label": "作者项目页（早期题名及署名）",
+      "verified_at": "2026-12-04",
+      "evidence_url": "https://arxiv.org/abs/2612.02959v1"
+    }
+  },
+  "6b3e3e183e4256fafb96dfea": {
+    "related_source": {
+      "title": "AGPO: Anchor-guided progressive optimization for enhancing 3D Gaussian representations",
+      "original_url": "https://doi.org/10.1016/j.patcog.2026.115230",
+      "url": "https://cola012.github.io/AGPO/",
+      "label": "作者项目页",
+      "verified_at": "2026-12-04",
+      "evidence_url": "https://arxiv.org/abs/2612.02955v1"
+    }
   }
 }
