@@ -28124,7 +28124,14 @@
     "arxiv_url": "https://arxiv.org/abs/2610.25584v2",
     "arxiv_title": "CVTA: Cross-Variable Temporal Attention for Multivariate Irregular Time Series Prediction",
     "arxiv_author_roster_hash": "4fdb78b429dda11390cd0330ae89f49c7867edc2a34bf4bb34c556f2a522abcf",
-    "source_url": "https://api.datacite.org/dois/10.48550/arxiv.2610.25584"
+    "source_url": "https://api.datacite.org/dois/10.48550/arxiv.2610.25584",
+    "related_source": {
+      "title": "CVTA: Cross-Variable Temporal Attention for Multivariate Irregular Time Series Prediction",
+      "original_url": "https://neurips.cc/virtual/2026/poster/152025",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/152025",
+      "url": "https://neurips.cc/media/PosterPDFs/NeurIPS%202026/152025.png",
+      "label": "NeurIPS 官方海报"
+    }
   },
   "W60Ur3HSOV": {
     "arxiv_url": "https://arxiv.org/abs/2610.32740v2",
@@ -41253,7 +41260,14 @@
     "arxiv_url": "https://arxiv.org/abs/2601.01710v4",
     "arxiv_title": "Publishing Below-Threshold Triangle Counts under Local Weight Differential Privacy",
     "arxiv_author_roster_hash": "579e06102803cdfd943821f9161c97fc822947bfd3b03bfd463d6350a2be04ed",
-    "source_url": "https://api.datacite.org/dois/10.48550/arxiv.2601.01710"
+    "source_url": "https://api.datacite.org/dois/10.48550/arxiv.2601.01710",
+    "related_source": {
+      "title": "Publishing Below-Threshold Triangle Counts under Local Weight Differential Privacy",
+      "original_url": "https://openreview.net/forum?id=ocQWtpw7Ib",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/149634",
+      "url": "https://neurips.cc/media/PosterPDFs/NeurIPS%202026/149634.png",
+      "label": "NeurIPS 官方海报"
+    }
   },
   "odBEybhkHQ": {
     "arxiv_url": "https://arxiv.org/abs/2605.19804v2",
@@ -58329,6 +58343,13 @@
       "url": "https://github.com/willw96/TabFM-Logit",
       "label": "官方日程列出的资源",
       "evidence_url": "https://neurips.cc/virtual/2026/poster/153155"
+    },
+    "presentation_media": {
+      "title": "Embedding Foundation Model Predictions in Discrete-Choice Models with Structural Guarantees",
+      "original_url": "https://neurips.cc/virtual/2026/poster/153155",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/153155",
+      "url": "https://neurips.cc/media/PosterPDFs/NeurIPS%202026/153155.png",
+      "label": "NeurIPS 官方海报"
     }
   },
   "ucUpvTmeQM": {
@@ -87164,6 +87185,51 @@
       "evidence_url": "https://neurips.cc/virtual/2026/poster/151737",
       "url": "https://benchevolver.github.io/",
       "label": "官方日程列出的资源"
+    }
+  },
+  "vlvxAFUKlx": {
+    "related_source": {
+      "title": "RAHF: Reward-Amplified Human Feedback for Closed-Loop Policy Fine-Tuning",
+      "original_url": "https://neurips.cc/virtual/2026/poster/148691",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/148691",
+      "url": "https://neurips.cc/media/PosterPDFs/NeurIPS%202026/148691.png",
+      "label": "NeurIPS 官方海报"
+    }
+  },
+  "398YNNOPQt": {
+    "related_source": {
+      "title": "From the Sphere to the Hill:\\\\ Closed-Form Anchors for Boundary-Integral Surrogates on Real Terrain",
+      "original_url": "https://neurips.cc/virtual/2026/poster/155758",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/155758",
+      "url": "https://neurips.cc/media/PosterPDFs/NeurIPS%202026/155758.png",
+      "label": "NeurIPS 官方海报"
+    }
+  },
+  "hK4oymHJs3": {
+    "related_source": {
+      "title": "Perturb, Repair, Verify: Self-Play Vision-Language Verifiers for Compositional Understanding",
+      "original_url": "https://neurips.cc/virtual/2026/poster/150547",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/150547",
+      "url": "https://neurips.cc/media/PosterPDFs/NeurIPS%202026/150547.png",
+      "label": "NeurIPS 官方海报"
+    }
+  },
+  "1xu08VeESv": {
+    "related_source": {
+      "title": "Time-Frequency Decoupled Cross-Scale Partial Optimal Transport for Time Series Domain Adaptation",
+      "original_url": "https://neurips.cc/virtual/2026/poster/155904",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/155904",
+      "url": "https://neurips.cc/media/PosterPDFs/NeurIPS%202026/155904.png",
+      "label": "NeurIPS 官方海报"
+    }
+  },
+  "v5PEa9m3Q5": {
+    "related_source": {
+      "title": "SAFE-FEC: Semantically Constrained Adversarial Frontier Evolution for Factual Error Correction",
+      "original_url": "https://neurips.cc/virtual/2026/poster/148784",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/148784",
+      "url": "https://neurips.cc/media/PosterPDFs/NeurIPS%202026/148784.png",
+      "label": "NeurIPS 官方海报"
     }
   }
 }
