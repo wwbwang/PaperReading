@@ -882,6 +882,8 @@ ICASSP 和 ICIP 的受邀期刊展示可用 `python -m scripts.collect_ieee_keyw
 
 12 月 4 日再从 IEEE Xplore 补入 CVPR 2025 主会 331 篇原始关键词，累计 1,251 篇。逐条核对出版 DOI、文章编号、来源校验值和网站展示。重新恢复了论文备份中的 218 个文件，其中 100,941 篇有原始关键词。 [EventSplat 的 IEEE 关键词](https://ieeexplore.ieee.org/abstract/document/11094323/keywords)
 
+同日再核实 CVPR 2025 主会 326 篇作者关键词，累计 1,577 篇。新增记录逐条与 IEEE 原始响应核对，已用于关键词检索和主题词云。 [IEEE 作者关键词示例](https://ieeexplore.ieee.org/abstract/document/11095014/keywords)
+
 CVPR 2026 Findings 再核实 184 篇作者关键词，该赛道 941 篇论文中已有 668 篇附作者关键词。CVPR 2026 主会的词云继续从题名和摘要提取主题。 [IEEE Xplore 关键词示例](https://ieeexplore.ieee.org/abstract/document/11698263/keywords)
 
 ICCV 2025 主会再核实 184 篇作者关键词，该届累计 630 篇。CoTracker3 和 FinMMR 的 IEEE 题名与完整署名、出版 DOI、CVF 论文入口逐项核对，两个出版题名也可搜索。 [IEEE Xplore 关键词示例](https://ieeexplore.ieee.org/abstract/document/11444747/keywords) · [CoTracker3 出版记录](https://doi.org/10.1109/iccv51701.2025.00568) · [FinMMR 出版记录](https://doi.org/10.1109/iccv51701.2025.00311)
