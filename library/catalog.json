@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T06:47:59.412159+00:00",
+  "generated_at": "2026-12-04T09:18:55.152869+00:00",
   "venues": 24,
   "datasets": [
     {
@@ -4676,19 +4676,19 @@
       "source_label": "Paper Copilot 公开镜像",
       "status": "available",
       "message": "已缓存公开记录；字段覆盖见下方统计。",
-      "sha256": "8bc1824d2ccc3af8a9f24f231f23c9082a612cf2c68655c9a0964f37cf6c8b1d",
+      "sha256": "dae664f69b63f5c951f7671231a880974c48fa80f411b67f991ea7d82477acb6",
       "paper_count": 9136,
       "abstract_count": 9134,
-      "author_count": 9110,
+      "author_count": 9111,
       "keyword_count": 19,
-      "scored_count": 7896,
+      "scored_count": 8866,
       "program_supplement": "library/presentations/neurips-2026-papers.jsonl",
       "coverage_note": "论文目录包含主赛道、Evaluations and Datasets Track 和 Position Paper Track。另单列 Creative AI 公开索引、受邀期刊展示及 MLRC 复现赛道的 TMLR 论文，首页录取率仅使用主赛道的录取数和投稿数。",
       "preprint_abstract_count": 0,
       "external_abstract_count": 0,
       "keyword_supplement": "library/keywords/neurips-2026.jsonl",
       "manifest_path": "library/neurips/2026/manifest.json",
-      "manifest_sha256": "92fed71e4b27f91f552644cb3032ed924724ea5518e150c437e9e4d1fac38b13",
+      "manifest_sha256": "ae4590cf457d0aa62638e10db4a5683abe634765c1b29d21e6142f5007e285c2",
       "raw_response_count": 1
     },
     {

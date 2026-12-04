@@ -3,10 +3,10 @@
   "measure": "按届次及论文 ID 计数。会议审稿覆盖数使用可追溯的公开评审段落。受邀期刊展示、MLRC 复现展示与仅日程收录的演示另计。",
   "totals": {
     "papers": 156251,
-    "with_text": 96209,
-    "checked_empty": 2477,
-    "without_verified_result": 57138,
-    "review_notes": 338301,
+    "with_text": 97316,
+    "checked_empty": 2567,
+    "without_verified_result": 55941,
+    "review_notes": 341841,
     "journal_presentations": 409,
     "demo_presentations": 2,
     "reproduction_presentations": 16
@@ -51,10 +51,10 @@
     },
     "accepted_and_opt_in": {
       "papers": 25858,
-      "with_text": 24438,
-      "checked_empty": 0,
-      "without_verified_result": 1200,
-      "review_notes": 89294,
+      "with_text": 25545,
+      "checked_empty": 90,
+      "without_verified_result": 3,
+      "review_notes": 92834,
       "journal_presentations": 204,
       "reproduction_presentations": 16
     },
@@ -821,16 +821,16 @@
           "label": "Creative AI Track",
           "papers": 64,
           "with_text": 0,
-          "checked_empty": 0,
-          "without_verified_result": 64,
+          "checked_empty": 64,
+          "without_verified_result": 0,
           "review_notes": 0
         }
       ],
       "latest_text_cache_date": "2026-08-10",
       "papers": 6326,
       "with_text": 6228,
-      "checked_empty": 0,
-      "without_verified_result": 64,
+      "checked_empty": 64,
+      "without_verified_result": 0,
       "review_notes": 24992,
       "journal_presentations": 34,
       "publisher_metadata": {
@@ -876,34 +876,34 @@
         {
           "label": "Evaluations and Datasets Track",
           "papers": 972,
-          "with_text": 0,
+          "with_text": 970,
           "checked_empty": 0,
-          "without_verified_result": 972,
-          "review_notes": 0
+          "without_verified_result": 2,
+          "review_notes": 3022
         },
         {
           "label": "Position Paper Track",
           "papers": 137,
-          "with_text": 0,
+          "with_text": 137,
           "checked_empty": 0,
-          "without_verified_result": 137,
-          "review_notes": 0
+          "without_verified_result": 0,
+          "review_notes": 518
         },
         {
           "label": "Creative AI Track",
           "papers": 26,
           "with_text": 0,
-          "checked_empty": 0,
-          "without_verified_result": 26,
+          "checked_empty": 26,
+          "without_verified_result": 0,
           "review_notes": 0
         }
       ],
-      "latest_text_cache_date": "2026-11-25",
+      "latest_text_cache_date": "2026-12-04",
       "papers": 9136,
-      "with_text": 7896,
-      "checked_empty": 0,
-      "without_verified_result": 1136,
-      "review_notes": 24706,
+      "with_text": 9003,
+      "checked_empty": 26,
+      "without_verified_result": 3,
+      "review_notes": 28246,
       "journal_presentations": 88,
       "reproduction_presentations": 16,
       "publisher_metadata": {

@@ -111,11 +111,10 @@ export function DetailBody({ paper, metadata, detail }) {
       ? <a className="iclr-abstract-source" href={detail.abstract_url} target="_blank" rel="noopener noreferrer">{detail.abstract_source || "摘要来源"} ↗</a>
       : detail.abstract_source && <span className="iclr-muted">摘要来源 · {detail.abstract_source}</span>}
     <h3>审稿评分与意见</h3>
-    {detail.rating_archive && <p className="iclr-muted">评分取自公开审稿中的总体推荐分。 <a href={detail.rating_archive} target="_blank" rel="noopener noreferrer">查看归档 ↗</a></p>}
+    {detail.rating_archive && <p className="iclr-muted">评分取自公开审稿中的总体推荐分。 <a href={detail.rating_archive} target="_blank" rel="noopener noreferrer">查看评分来源 ↗</a></p>}
     {journalPresentation ? <p className="iclr-muted">这篇论文以期刊成果在会议展示。审稿信息以原发表期刊为准。</p> : reviewPolicy?.label && <p className="iclr-muted">{reviewPolicy.label}
       {reviewPolicy.url && <> · <a href={reviewPolicy.url} target="_blank" rel="noopener noreferrer">来源 ↗</a></>}
     </p>}
-    {canShowReviews && !paper.rating_count && <p className="iclr-muted">本地尚未收录评分。</p>}
     {canShowReviews && forumUrl && forumUrl !== detail.paper_url && <p>
       <a href={forumUrl} target="_blank" rel="noopener noreferrer">在 OpenReview 查看审稿 ↗</a>
     </p>}

@@ -60,6 +60,11 @@ export function ReviewTable({ paper, reviews, fields, metadata }) {
     {error && <p role="alert">{error}</p>}
     {result?.stale && <p className="iclr-muted" role="status">{result.message}</p>}
     {result?.status === "empty" && <p className="iclr-muted">{result.message || "上次查询未见公开审稿正文。"}</p>}
+    {result?.status === "available" && notes.length > 0 && !paper.rating_count && <p className="iclr-muted">
+      {notes.some(note => note.rating != null && note.rating !== "")
+        ? "原文评分见下方审稿意见。"
+        : "公开审稿含有评价正文，原文未提供总体推荐分。"}
+    </p>}
     {result?.retrieved_at && <p className="iclr-review-text-source">{result.archive_url
       ? <><a href={result.archive_url} target="_blank" rel="noopener noreferrer">公开审稿归档 ↗</a> · 归档版本 {result.retrieved_at.slice(0, 10)}</>
       : <>OpenReview 公开评价 · {new Date(result.retrieved_at).toLocaleString("zh-CN", { timeZone: "Asia/Shanghai", hour12: false })}（北京时间）</>}</p>}

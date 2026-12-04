@@ -68,6 +68,13 @@
       "url": "https://github.com/einsteinxia/SFM",
       "label": "官方日程列出的资源",
       "evidence_url": "https://neurips.cc/virtual/2026/poster/155616"
+    },
+    "presentation_media": {
+      "title": "Efficient Dataset Distillation for Pre-Trained Self-Supervised Models via Statistical Flow Matching",
+      "original_url": "https://neurips.cc/virtual/2026/poster/155616",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/155616",
+      "url": "https://neurips.cc/media/PosterPDFs/NeurIPS%202026/155616.png",
+      "label": "NeurIPS 官方海报"
     }
   },
   "8isvAhvCFo": {
@@ -1241,8 +1248,8 @@
       "title": "Language-Conditioned World Modeling for Visual Navigation",
       "original_url": "https://neurips.cc/virtual/2026/poster/154464",
       "evidence_url": "https://neurips.cc/virtual/2026/poster/154464",
-      "url": "https://neurips.cc/media/PosterPDFs/NeurIPS%202026/154464.png",
-      "label": "NeurIPS 官方海报"
+      "url": "https://neurips.cc/media/neurips-2026/Slides/154464.pdf",
+      "label": "NeurIPS 官方幻灯片"
     }
   },
   "F3OUp4tpG4": {
@@ -5467,7 +5474,10 @@
       "url": "https://arxiv.org/abs/2606.26299v1",
       "label": "作者预印本（arXiv）",
       "verified_at": "2026-11-29"
-    }
+    },
+    "verification_urls": [
+      "https://research.google/conferences-and-events/google-at-neurips-2026-sydney/#:~:text=COrigami%3A"
+    ]
   },
   "jbSGA8gYAf": {
     "related_source": {
@@ -5504,7 +5514,10 @@
       "url": "https://www.renatoppl.com/#:~:text=Playing%20the%20Plot",
       "label": "作者论文列表",
       "verified_at": "2026-11-29"
-    }
+    },
+    "verification_urls": [
+      "https://research.google/conferences-and-events/google-at-neurips-2026-sydney/#:~:text=Playing%20the%20Plot%3A"
+    ]
   },
   "ry7zWPXlGB": {
     "related_source": {
@@ -5523,7 +5536,10 @@
       "url": "https://arxiv.org/abs/2611.21405v1",
       "label": "作者预印本（arXiv）",
       "verified_at": "2026-11-29"
-    }
+    },
+    "verification_urls": [
+      "https://research.google/conferences-and-events/google-at-neurips-2026-sydney/#:~:text=Shaping%20AI%E2%80%99s%20Beliefs"
+    ]
   },
   "xYIJySuMt6": {
     "related_source": {
@@ -5612,7 +5628,10 @@
       "label": "相关研究 · Fabula",
       "verified_at": "2026-12-01",
       "verification_note": "两篇论文讨论同一 Fabula 写作工具，Fabula 论文描述两种界面及写作社区研究。此入口关联独立论文。"
-    }
+    },
+    "verification_urls": [
+      "https://research.google/conferences-and-events/google-at-neurips-2026-sydney/#:~:text=What%20Can%20AI%20Offer%20as%20a%20Design%20Probe"
+    ]
   },
   "O9ZOnF0ABH": {
     "related_source": {
@@ -12670,7 +12689,14 @@
     "arxiv_url": "https://arxiv.org/abs/2606.21136v2",
     "arxiv_title": "Horizon Adaptive Offline Policy Learning via Value Stitching",
     "arxiv_author_roster_hash": "e840b3df8073a86533bd659a2bda5b3061e90a79c583f596abd1d54090c14b81",
-    "source_url": "https://api.datacite.org/dois/10.48550/arxiv.2606.21136"
+    "source_url": "https://api.datacite.org/dois/10.48550/arxiv.2606.21136",
+    "related_source": {
+      "title": "Horizon Adaptive Offline Policy Learning via Value Stitching",
+      "original_url": "https://neurips.cc/virtual/2026/poster/154836",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/154836",
+      "url": "https://neurips.cc/media/PosterPDFs/NeurIPS%202026/154836.png",
+      "label": "NeurIPS 官方海报"
+    }
   },
   "Aaxi9KSqTI": {
     "arxiv_url": "https://arxiv.org/abs/2611.09570v1",
@@ -25365,6 +25391,13 @@
       "url": "https://vision.ist.i.kyoto-u.ac.jp/research/bal",
       "label": "官方日程列出的资源",
       "evidence_url": "https://neurips.cc/virtual/2026/poster/152565"
+    },
+    "presentation_media": {
+      "title": "BAL: Bidirectional Autoregression in Latent Space for Learning Human Movement Representations",
+      "original_url": "https://neurips.cc/virtual/2026/poster/152565",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/152565",
+      "url": "https://neurips.cc/media/neurips-2026/Slides/152565.pdf",
+      "label": "NeurIPS 官方幻灯片"
     }
   },
   "SCGXHtv16L": {
@@ -27416,7 +27449,14 @@
     "arxiv_url": "https://arxiv.org/abs/2605.10277v2",
     "arxiv_title": "Generalization Error Bounds for Picard-Type Operator Learning in Nonlinear Parabolic PDEs",
     "arxiv_author_roster_hash": "ecb4cd8dee507944968ccff0e2e37b5eb8e64c28924d37a8ca6f92c61e42f30f",
-    "source_url": "https://api.datacite.org/dois/10.48550/arxiv.2605.10277"
+    "source_url": "https://api.datacite.org/dois/10.48550/arxiv.2605.10277",
+    "related_source": {
+      "title": "Generalization Error Bounds for Picard-Type Operator Learning in Nonlinear Parabolic PDEs",
+      "original_url": "https://neurips.cc/virtual/2026/poster/152148",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/152148",
+      "url": "https://neurips.cc/media/PosterPDFs/NeurIPS%202026/152148.png",
+      "label": "NeurIPS 官方海报"
+    }
   },
   "VBFoBmDCQY": {
     "arxiv_url": "https://arxiv.org/abs/2605.12000v3",
@@ -27557,6 +27597,13 @@
       "url": "https://frontierrobo.github.io/SimVLA/",
       "label": "官方日程列出的资源",
       "evidence_url": "https://neurips.cc/virtual/2026/poster/152120"
+    },
+    "presentation_media": {
+      "title": "SimVLA: Attributing Gains in VLA Models Through Controlled Ablation",
+      "original_url": "https://neurips.cc/virtual/2026/poster/152120",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/152120",
+      "url": "https://neurips.cc/media/PosterPDFs/NeurIPS%202026/152120.png",
+      "label": "NeurIPS 官方海报"
     }
   },
   "VPwZ5z3kGM": {
@@ -27800,7 +27847,14 @@
     "arxiv_url": "https://arxiv.org/abs/2610.09587v1",
     "arxiv_title": "Collaborative Reasoning Distillation via Cross-Feedback and Coherent Curation",
     "arxiv_author_roster_hash": "4b9ab97b1b716c01611ba0c33ab8b45e83326de91500e750374e273c6c7d2cf8",
-    "source_url": "https://api.datacite.org/dois/10.48550/arxiv.2610.09587"
+    "source_url": "https://api.datacite.org/dois/10.48550/arxiv.2610.09587",
+    "related_source": {
+      "title": "Collaborative Reasoning Distillation via Cross-Feedback and Coherent Curation",
+      "original_url": "https://neurips.cc/virtual/2026/poster/152076",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/152076",
+      "url": "https://neurips.cc/media/PosterPDFs/NeurIPS%202026/152076.png",
+      "label": "NeurIPS 官方海报"
+    }
   },
   "VeeAaD4cYv": {
     "arxiv_url": "https://arxiv.org/abs/2605.08013v1",
@@ -29606,7 +29660,14 @@
     "arxiv_url": "https://arxiv.org/abs/2602.18428v1",
     "arxiv_title": "The Geometry of Noise: Why Diffusion Models Don't Need Noise Conditioning",
     "arxiv_author_roster_hash": "a625c916bdca748de20a240c198aafd98fb32343681b0259e92ba6c7fcea7cf9",
-    "source_url": "https://api.datacite.org/dois/10.48550/arxiv.2602.18428"
+    "source_url": "https://api.datacite.org/dois/10.48550/arxiv.2602.18428",
+    "related_source": {
+      "title": "The Geometry of Noise: Why Diffusion Models Don't Need Noise Conditioning",
+      "original_url": "https://openreview.net/forum?id=YLJPbabQTH",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/151751",
+      "url": "https://neurips.cc/media/PosterPDFs/NeurIPS%202026/151751.png",
+      "label": "NeurIPS 官方海报"
+    }
   },
   "YQG92O0dwh": {
     "arxiv_url": "https://arxiv.org/abs/2607.09225v1",
@@ -35135,7 +35196,14 @@
     "arxiv_url": "https://arxiv.org/abs/2609.24875v1",
     "arxiv_title": "SPHQuant: Efficient Extreme Low Bit Weight Quantization for Vision-Language Models",
     "arxiv_author_roster_hash": "db42a5bc2e92c886fda243cf1105fa27695552895cf7d5133c0ae1aa529644f1",
-    "source_url": "https://api.datacite.org/dois/10.48550/arxiv.2609.24875"
+    "source_url": "https://api.datacite.org/dois/10.48550/arxiv.2609.24875",
+    "related_source": {
+      "title": "SPHQuant: Efficient Extreme Low Bit Weight Quantization for Vision-Language Models",
+      "original_url": "https://neurips.cc/virtual/2026/poster/150740",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/150740",
+      "url": "https://neurips.cc/media/PosterPDFs/NeurIPS%202026/150740.png",
+      "label": "NeurIPS 官方海报"
+    }
   },
   "fklVyus79k": {
     "arxiv_url": "https://arxiv.org/abs/2611.13163v1",
@@ -36065,7 +36133,14 @@
     "arxiv_url": "https://arxiv.org/abs/2606.22630v1",
     "arxiv_title": "Scalable Maximum Entropy Reinforcement Learning for Diffusion Policies via Adjoint Matching",
     "arxiv_author_roster_hash": "b9630de5e7106917e48f3b0c7338dc59866e1afa13c1f2456ce02194f332c294",
-    "source_url": "https://api.datacite.org/dois/10.48550/arxiv.2606.22630"
+    "source_url": "https://api.datacite.org/dois/10.48550/arxiv.2606.22630",
+    "related_source": {
+      "title": "Scalable Maximum Entropy Reinforcement Learning for Diffusion Policies via Adjoint Matching",
+      "original_url": "https://openreview.net/forum?id=h8DYJlF7Jt",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/150581",
+      "url": "https://neurips.cc/media/PosterPDFs/NeurIPS%202026/150581.png",
+      "label": "NeurIPS 官方海报"
+    }
   },
   "h8EZBjmDcp": {
     "arxiv_url": "https://arxiv.org/abs/2603.19714v2",
@@ -44203,7 +44278,14 @@
     "arxiv_url": "https://arxiv.org/abs/2611.11226v1",
     "arxiv_title": "MCSA: Multi-Cutoff Spectral Aggregation in SO(3) Equivariant GNNs for Interatomic Potentials",
     "arxiv_author_roster_hash": "aa1fd87af06af5010f5d46b2414672efa6f9c3c9622cb18e12c57d79b6024635",
-    "source_url": "https://api.datacite.org/dois/10.48550/arxiv.2611.11226"
+    "source_url": "https://api.datacite.org/dois/10.48550/arxiv.2611.11226",
+    "related_source": {
+      "title": "MCSA: Multi-Cutoff Spectral Aggregation in SO(3) Equivariant GNNs for Interatomic Potentials",
+      "original_url": "https://openreview.net/forum?id=sP37ySEbfu",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/149161",
+      "url": "https://neurips.cc/media/PosterPDFs/NeurIPS%202026/149161.png",
+      "label": "NeurIPS 官方海报"
+    }
   },
   "sQKzVYjuoB": {
     "arxiv_url": "https://arxiv.org/abs/2610.38079v1",
@@ -48098,6 +48180,13 @@
       "url": "https://zheng-chen.cn/QuantDemoire/",
       "label": "官方日程列出的资源",
       "evidence_url": "https://neurips.cc/virtual/2026/poster/148476"
+    },
+    "presentation_media": {
+      "title": "QuantDemoire: Quantization with Outlier Aware for Image Demoiréing",
+      "original_url": "https://neurips.cc/virtual/2026/poster/148476",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/148476",
+      "url": "https://neurips.cc/media/PosterPDFs/NeurIPS%202026/148476.png",
+      "label": "NeurIPS 官方海报"
     }
   },
   "xa8dLRED7N": {
@@ -50455,6 +50544,13 @@
       "url": "https://linearalgebrayhz.github.io/projects/TKCAM/",
       "label": "官方日程列出的资源",
       "evidence_url": "https://neurips.cc/virtual/2026/poster/153921"
+    },
+    "presentation_media": {
+      "title": "TKCAM: Text and Keyframe to Camera Trajectory Generation",
+      "original_url": "https://neurips.cc/virtual/2026/poster/153921",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/153921",
+      "url": "https://neurips.cc/media/PosterPDFs/NeurIPS%202026/153921.png",
+      "label": "NeurIPS 官方海报"
     }
   },
   "GYHjzo1bhV": {
@@ -51335,6 +51431,13 @@
       "url": "https://github.com/CredibleAI/LINE",
       "label": "官方日程列出的资源",
       "evidence_url": "https://neurips.cc/virtual/2026/poster/154523"
+    },
+    "presentation_media": {
+      "title": "LINE: LLM-based Iterative Neuron Explanations for Vision Models",
+      "original_url": "https://openreview.net/forum?id=Cyqy5Yh0Ho",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/154523",
+      "url": "https://neurips.cc/media/PosterPDFs/NeurIPS%202026/154523.png",
+      "label": "NeurIPS 官方海报"
     }
   },
   "xeI7yaisrf": {
@@ -52491,7 +52594,14 @@
     "arxiv_url": "https://arxiv.org/abs/2605.14847v2",
     "arxiv_title": "SR-Prominence: A Crowdsourced Protocol and Dataset Suite for Perceptually-Weighted Super-Resolution Artifact Evaluation",
     "arxiv_author_roster_hash": "bced45a517a59ef132981b87286c534e18cc5d8156b56bf8c50bf8739f2dcb8e",
-    "source_url": "https://api.datacite.org/dois/10.48550/arxiv.2605.14847"
+    "source_url": "https://api.datacite.org/dois/10.48550/arxiv.2605.14847",
+    "presentation_media": {
+      "title": "SR-Prominence: A Crowdsourced Protocol and Dataset Suite for Perceptually-Weighted Super-Resolution Artifact Evaluation",
+      "original_url": "https://openreview.net/forum?id=GJzL4oNx1s",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/139596",
+      "url": "https://neurips.cc/media/PosterPDFs/NeurIPS%202026/139596.png",
+      "label": "NeurIPS 官方海报"
+    }
   },
   "AifzSQYpMJ": {
     "related_source": {
@@ -65848,6 +65958,13 @@
       "url": "https://github.com/insilicomedicine/URSA",
       "label": "官方日程列出的资源",
       "evidence_url": "https://neurips.cc/virtual/2026/poster/139807"
+    },
+    "presentation_media": {
+      "title": "URSA: Chemistry-Aware Benchmark for Utilitarian Retrosynthesis Assessment",
+      "original_url": "https://openreview.net/forum?id=3WEHvL562O",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/139807",
+      "url": "https://neurips.cc/media/PosterPDFs/NeurIPS%202026/139807.png",
+      "label": "NeurIPS 官方海报"
     }
   },
   "imx0XlBXqI": {
@@ -68855,6 +68972,13 @@
       "url": "https://empactlab.github.io/AdapToPASS-NeurIPS-2026/",
       "label": "官方日程列出的资源",
       "evidence_url": "https://neurips.cc/virtual/2026/poster/151962"
+    },
+    "presentation_media": {
+      "title": "AdapToPASS: Ambiguity-aware Adaptive Spherical Transformer for Panoramic Semantic Segmentation",
+      "original_url": "https://neurips.cc/virtual/2026/poster/151962",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/151962",
+      "url": "https://neurips.cc/media/PosterPDFs/NeurIPS%202026/151962.png",
+      "label": "NeurIPS 官方海报"
     }
   },
   "TdITA4NH7Z": {
@@ -86464,7 +86588,14 @@
     "arxiv_url": "https://arxiv.org/abs/2608.28699v2",
     "arxiv_title": "Beyond Visual Boundaries: Rethinking Scene Segmentation for Movie RAG",
     "arxiv_author_roster_hash": "47f821f0ca204a7c835e8936ff055a22be47821a3528be516a669abd75fa0618",
-    "source_url": "https://api.datacite.org/dois/10.48550/arxiv.2608.28699"
+    "source_url": "https://api.datacite.org/dois/10.48550/arxiv.2608.28699",
+    "related_source": {
+      "title": "Beyond Visual Boundaries: Rethinking Scene Segmentation for Movie RAG",
+      "original_url": "https://openreview.net/forum?id=TDlUSc9Koz",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/139396",
+      "url": "https://neurips.cc/media/PosterPDFs/NeurIPS%202026/139396.png",
+      "label": "NeurIPS 官方海报"
+    }
   },
   "Tua6AP83Su": {
     "arxiv_url": "https://arxiv.org/abs/2609.32081v1",
@@ -87485,7 +87616,10 @@
       "label": "互动作品与介绍",
       "evidence_url": "https://research.google/conferences-and-events/google-at-neurips-2026-sydney/#:~:text=nom%20nom%3A%20Metabolic%20Worldbuilding",
       "verified_at": "2026-12-04"
-    }
+    },
+    "verification_urls": [
+      "https://research.google/conferences-and-events/google-at-neurips-2026-sydney/#:~:text=nom%20nom%3A%20Metabolic%20Worldbuilding"
+    ]
   },
   "aSgJgrbgM5": {
     "arxiv_url": "https://arxiv.org/abs/2611.40241v1",
@@ -87517,7 +87651,11 @@
     }
   },
   "neurips-2026-creative-ai-silent-omissions": {
+    "forum_id": "FpWkUAkOGU",
+    "publisher_url": "https://prtimes.jp/main/html/rd/p/000000098.000038825.html",
+    "pdf_url": "https://openreview.net/pdf?id=FpWkUAkOGU",
     "verification_urls": [
+      "https://openreview.net/forum?id=FpWkUAkOGU",
       "https://prtimes.jp/main/html/rd/p/000000098.000038825.html",
       "https://neurips.cc/virtual/2026/loc/sydney/session/160454",
       "https://ars.electronica.art/negotiatinghumanity/en/view/ais-silent-omissions-39938ddb450c805fa16bc26f87c6891d/"
@@ -87565,6 +87703,13 @@
       "evidence_url": "https://neurips.cc/virtual/2026/poster/149958",
       "url": "https://github.com/iLearn-Lab/NeurIPS26-ABE-CL-VLM",
       "label": "官方日程列出的资源"
+    },
+    "presentation_media": {
+      "title": "Mitigating Asymmetric Boundary Encroachment in Continual Learning of Vision-Language Models",
+      "original_url": "https://neurips.cc/virtual/2026/poster/149958",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/149958",
+      "url": "https://neurips.cc/media/PosterPDFs/NeurIPS%202026/149958.png",
+      "label": "NeurIPS 官方海报"
     }
   },
   "s2GEGdj4Dh": {
@@ -87710,5 +87855,93 @@
       "https://neurips.cc/virtual/2026/poster/148383",
       "https://arxiv.org/abs/2612.05168v1"
     ]
+  },
+  "Dz9fIFWFd9": {
+    "related_source": {
+      "title": "Specialists Hold, Generalists Discount: Asymmetric Equilibrium in LLM Routing Auctions",
+      "original_url": "https://neurips.cc/virtual/2026/poster/154382",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/154382",
+      "url": "https://neurips.cc/media/neurips-2026/Slides/154382.pdf",
+      "label": "NeurIPS 官方幻灯片"
+    }
+  },
+  "eBZJLTaCK2": {
+    "related_source": {
+      "title": "HOGWARTS: Mitigating Perspective Distortion for 6DoF Head Pose Estimation via Virtual Camera Space",
+      "original_url": "https://openreview.net/forum?id=eBZJLTaCK2",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/150937",
+      "url": "https://neurips.cc/media/PosterPDFs/NeurIPS%202026/150937.png",
+      "label": "NeurIPS 官方海报"
+    }
+  },
+  "XAST3OxsVy": {
+    "related_source": {
+      "title": "What Do EEG Representations Reveal? Multiview Neural Representations to Demystify the EEG-Visual Alignment",
+      "original_url": "https://neurips.cc/virtual/2026/poster/151889",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/151889",
+      "url": "https://neurips.cc/media/PosterPDFs/NeurIPS%202026/151889.png",
+      "label": "NeurIPS 官方海报"
+    }
+  },
+  "A1CTIB6NLz": {
+    "related_source": {
+      "title": "Point Clustering Encoders",
+      "original_url": "https://neurips.cc/virtual/2026/poster/154909",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/154909",
+      "url": "https://neurips.cc/media/PosterPDFs/NeurIPS%202026/154909.png",
+      "label": "NeurIPS 官方海报"
+    }
+  },
+  "UbC0NrVCfU": {
+    "related_source": {
+      "title": "Prior as Geometry, Not Generator: Weak-Diffusion Test-Time Reconstruction for Dynamic MRI",
+      "original_url": "https://neurips.cc/virtual/2026/poster/152230",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/152230",
+      "url": "https://neurips.cc/media/PosterPDFs/NeurIPS%202026/152230.png",
+      "label": "NeurIPS 官方海报"
+    }
+  },
+  "IH0NcTKzaZ": {
+    "related_source": {
+      "title": "Closing the Loop with Fixed-Point Self-Attention",
+      "original_url": "https://neurips.cc/virtual/2026/poster/153850",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/153850",
+      "url": "https://neurips.cc/media/neurips-2026/Slides/153850.pdf",
+      "label": "NeurIPS 官方幻灯片"
+    }
+  },
+  "DE0tMV3YZo": {
+    "related_source": {
+      "title": "Exponential Reward-Weighted Fine-Tuning for Offline RL in Multi-Turn Conversation",
+      "original_url": "https://openreview.net/forum?id=DE0tMV3YZo",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/154489",
+      "url": "https://neurips.cc/media/PosterPDFs/NeurIPS%202026/154489.png",
+      "label": "NeurIPS 官方海报"
+    }
+  },
+  "548NwQAdhQ": {
+    "related_source": {
+      "title": "Riemannian Lyapunov Framework: Optimization as Closed-Loop Control on Riemannian Manifolds",
+      "original_url": "https://neurips.cc/virtual/2026/poster/155509",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/155509",
+      "url": "https://nomushroomw.github.io/blog/rlf/",
+      "label": "官方日程列出的资源"
+    },
+    "presentation_media": {
+      "title": "Riemannian Lyapunov Framework: Optimization as Closed-Loop Control on Riemannian Manifolds",
+      "original_url": "https://neurips.cc/virtual/2026/poster/155509",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/155509",
+      "url": "https://neurips.cc/media/PosterPDFs/NeurIPS%202026/155509.png",
+      "label": "NeurIPS 官方海报"
+    }
+  },
+  "idhb10oUCK": {
+    "related_source": {
+      "title": "Guiding Diffusion Language Models with Denoising Entropy",
+      "original_url": "https://openreview.net/forum?id=idhb10oUCK",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/150361",
+      "url": "https://neurips.cc/media/PosterPDFs/NeurIPS%202026/150361.png",
+      "label": "NeurIPS 官方海报"
+    }
   }
 }
