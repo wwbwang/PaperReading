@@ -293,6 +293,12 @@ def repair_mirror_links(venue, year, papers):
     return changed
 
 
+def program_display_title(title):
+    # Some proceedings and programs expose a LaTeX line break after a colon.
+    return re.sub(r"(\$\$.*?\$\$|\$[^$]+\$|\\\(.*?\\\)|\\\[.*?\\\])|(?<=:)\\{2}[ \t]+",
+                  lambda match: match[1] or " ", title)
+
+
 def apply_program_titles(directory, papers):
     path = directory / "program-titles.jsonl"
     if not path.is_file():
@@ -305,7 +311,7 @@ def apply_program_titles(directory, papers):
             continue
         cvf_wacv = ((paper.get("venue"), paper.get("year"), paper.get("source"))
                     == ("wacv", 2027, "CVF 官方公开论文集"))
-        title = paper["title"] if cvf_wacv else record["title"]
+        title = paper["title"] if cvf_wacv else program_display_title(record["title"])
         aliases = list(dict.fromkeys(t for t in [*record["aliases"], *paper.get("title_aliases", ()),
                                                paper["title"], record["title"]] if t != title))
         updated = {"title": title, "title_aliases": aliases}

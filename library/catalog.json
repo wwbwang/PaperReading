@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T02:34:09.540858+00:00",
+  "generated_at": "2026-12-04T02:37:29.667088+00:00",
   "venues": 24,
   "datasets": [
     {
@@ -4648,7 +4648,7 @@
       "source_label": "Paper Copilot 公开镜像",
       "status": "available",
       "message": "已缓存公开记录；字段覆盖见下方统计。",
-      "sha256": "642784af0bea9a737a2807a89b824ec86ea948f576400376d9a3ef9f8af032a7",
+      "sha256": "2b8bce52b2d6e8701bfd52a3061c07eb8985eaaeb43d223985f1855dceb162c3",
       "paper_count": 6326,
       "abstract_count": 6326,
       "author_count": 6326,
@@ -4660,7 +4660,7 @@
       "external_abstract_count": 0,
       "keyword_supplement": "library/keywords/neurips-2025.jsonl",
       "manifest_path": "library/neurips/2025/manifest.json",
-      "manifest_sha256": "56f62750021ffe29866e8f465229144b647520feec3db5243cdce8255eb31fe0",
+      "manifest_sha256": "52647f9da61c63636d9c2f2c9c5cbd18b76878cabcb320180932aae0cd83a0a7",
       "raw_response_count": 1
     },
     {

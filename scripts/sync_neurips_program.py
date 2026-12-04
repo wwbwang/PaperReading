@@ -14,7 +14,7 @@ from urllib.parse import urlsplit
 from urllib.request import build_opener
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from scripts.sync_library import Cache, DATA, base, clean, write_json, write_papers
+from scripts.sync_library import Cache, DATA, base, clean, program_display_title, write_json, write_papers
 from scripts.openreview_tracks import NEURIPS_TRACKS
 from scripts.paper_keywords import public_author_names
 from scripts.paper_links import is_non_media_resource, openreview_id, program_presentation_media, program_resource_url, valid_forum, verified_links
@@ -88,8 +88,7 @@ def reconcile_titles(directory, papers, events, tracks):
         raw_title = event["name"].strip()
         if not raw_title or seen.setdefault(forum[1], raw_title) != raw_title:
             raise ValueError(f"Missing or conflicting official title for {forum[1]}")
-        # The program can expose an escaped LaTeX title break after a colon.
-        title = re.sub(r"(?<=:)\\{2}[ \t]+", " ", raw_title)
+        title = program_display_title(raw_title)
         prior = corrections.get(forum[1], {})
         aliases = list(dict.fromkeys(t for t in [*prior.get("aliases", ()), prior.get("title"), paper["title"], raw_title]
                                      if t and t != title))

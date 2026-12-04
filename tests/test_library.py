@@ -177,6 +177,8 @@ class LibraryTests(unittest.TestCase):
         venue, year, forum = "iclr", 2025, "Abcdef1234"
         url = f"https://openreview.net/forum?id={forum}"
         pdf = "https://proceedings.iclr.cc/paper_files/paper/2025/file/example-Paper-Conference.pdf"
+        formula = r"$\begin{aligned}a:\\ b\end{aligned}$"
+        publisher_title = rf"Published title:\\ {formula}"
         paper = base(venue, year, forum, "Submission title", url)
         paper.update(status="Poster", ratings=[6], rating_mean=6)
         raw = (json.dumps(paper) + "\n").encode()
@@ -190,13 +192,16 @@ class LibraryTests(unittest.TestCase):
                 "status": "available", "paper_count": 1, "sha256": hashlib.sha256(raw).hexdigest(),
             }))
             (directory / "program-titles.jsonl").write_text(json.dumps({
-                "id": forum, "title": "Published title", "aliases": ["Submission title"], "program_url": url, "pdf_url": pdf,
+                "id": forum, "title": publisher_title, "aliases": ["Submission title"], "program_url": url, "pdf_url": pdf,
             }) + "\n")
             sync_one(venue, year, {})
             actual = source.read_bytes()
             sync_one(venue, year, {})
             self.assertEqual(source.read_bytes(), actual)
-        self.assertEqual(json.loads(actual), {**paper, "title": "Published title", "title_aliases": ["Submission title"], "pdf_url": pdf})
+        self.assertEqual(json.loads(actual), {
+            **paper, "title": f"Published title: {formula}",
+            "title_aliases": ["Submission title", publisher_title], "pdf_url": pdf,
+        })
 
     def test_proceedings_pdf_keeps_review_forum_from_the_previous_pdf(self):
         from scripts.sync_library import apply_program_titles
