@@ -663,6 +663,8 @@ ACCV 2026 再补入 5 个作者资料入口。Robust Local Optimization 和 Chai
 
 12 月 4 日核对 arXiv 近期发布的 236 条视觉、多媒体、图形学与图像处理记录。Feature-Mesh 的题名、四位作者及 ACCV 2026 录取信息均与官方日程对应，详情增加固定版作者稿摘要。该届 378 篇现有 129 条站内摘要、37 条单独标注的作者稿摘要和 2 条外部摘要入口，余下 210 条待补。另按会议题名和全体署名为 BMVC 2026 的 1 篇、WACV 2027 的 2 篇及 NeurIPS 2026 的 6 篇补入固定 arXiv 版本。当天查询 ACCV 2026 和 WACV 2027 的 CVF 正式论文集入口仍返回 404。 [Feature-Mesh 作者稿](https://arxiv.org/abs/2612.04966v1) · [BMVC 作者稿示例](https://arxiv.org/abs/2612.05275v1) · [WACV 作者稿示例](https://arxiv.org/abs/2612.05238v1) · [NeurIPS 作者稿示例](https://arxiv.org/abs/2612.04905v1)
 
+Feature-Mesh 的四个作者关键词按固定版 PDF 首页逐项核对。该 PDF 用间隔点分开完整词组，词云和搜索按原词组收录。ACCV 2026 现有 88 篇带作者关键词。 [作者稿 PDF](https://arxiv.org/pdf/2612.04966v1#page=1)
+
 ACCV 全量同步时同时读取录取名单和日程。日程变动会更新展示类型，已有论文 ID 继续有效。论文暂时从日程移除时，按录取记录、题名和全体作者核对后保留已有 OpenReview 链接。已核实的旧日程题名可用于重新关联 CVF 摘要及 PDF。遇到名单缺失或与日程无法逐篇对应时，保留上次可用的快照。
 
 12 月 1 日再核对 ACCV 2026 和 WACV 2027 的公开来源，两届 CVF 论文集入口仍未上线，WACV 官方日程仍有 1,069 篇。补入 CrossDD 和 PRISM 的固定 arXiv 入口。PRISM 的预印本把正式日程中的 Nitin Patel 写作 Nitin Singh Patel，题名、内容和其他作者一致。Will It Render? 的 arXiv 版多列一位作者，SoccerNet 2026 报告的预印本有几位作者的姓名写法不同，两篇均单独标注作者稿。DuoMamba 补入作者团队成果目录，摘要仍待公开来源。[CrossDD](https://arxiv.org/abs/2611.39264v1) · [PRISM 官方日程](https://wacv.thecvf.com/virtual/2027/poster/1709) · [PRISM 作者稿](https://arxiv.org/abs/2611.39900v1) · [Will It Render? 作者稿](https://arxiv.org/abs/2611.40949v1) · [SoccerNet 作者目录](https://jyrao.github.io/publication/2026-07-08-soccernet-2026-challenges-results) · [DuoMamba 作者团队目录](https://suanlab.com/publication/#:~:text=DuoMamba)
