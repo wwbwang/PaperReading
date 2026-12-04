@@ -157,9 +157,9 @@ class KeywordTests(unittest.TestCase):
             library = Path(directory) / "library"
             edition = library / "icip/2026"
             edition.mkdir(parents=True)
-            papers = [{"id": name, "title": title, "arxiv_url": f"https://arxiv.org/abs/{version}"}
-                      for name, title, version in (("first", "One", "2611.11111v1"), ("second", "Two", "2610.11111v1"),
-                                                   ("third", "Three", "2609.11111v1"))]
+            papers = [{"id": "first", "title": "One", "preprint_url": "https://arxiv.org/abs/2611.11111v1"},
+                      {"id": "second", "title": "Two", "arxiv_url": "https://arxiv.org/abs/2610.11111v1"},
+                      {"id": "third", "title": "Three", "arxiv_url": "https://arxiv.org/abs/2609.11111v1"}]
             collect_arxiv_keywords.write_papers(edition / "papers.jsonl", papers)
             module = collect_arxiv_keywords
             with patch.object(module, "LIBRARY", library), \
@@ -168,6 +168,7 @@ class KeywordTests(unittest.TestCase):
                     patch.object(module, "collect", side_effect=[("matched", entry), ("http_429", None)]) as scrape:
                 module.main()
             self.assertEqual(scrape.call_count, 2)
+            self.assertEqual(scrape.call_args_list[0].args[0]["arxiv_url"], papers[0]["preprint_url"])
             self.assertEqual(sleep.call_count, 2)
             self.assertEqual(module.read_entries(library / "keywords/icip-2026.jsonl"), [entry])
 

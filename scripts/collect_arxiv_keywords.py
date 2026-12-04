@@ -153,9 +153,13 @@ def main():
             path = LIBRARY / "keywords" / f"{venue}-{year}.jsonl"
             prior = {row["id"]: row for row in read_entries(path)}
             papers = read_entries(LIBRARY / edition / "papers.jsonl")
-            pending = [p for p in papers if p["id"] not in prior and not p.get("keywords")
-                       and (not args.id or p["id"] in args.id)
-                       and ARXIV_VERSION.fullmatch(p.get("arxiv_url") or "")]
+            pending = []
+            for paper in papers:
+                if paper["id"] in prior or paper.get("keywords") or (args.id and paper["id"] not in args.id):
+                    continue
+                url = paper.get("arxiv_url") or paper.get("preprint_url") or ""
+                if ARXIV_VERSION.fullmatch(url):
+                    pending.append({**paper, "arxiv_url": url})
             pending.sort(key=lambda p: p["arxiv_url"], reverse=True)
             pending = pending[:args.limit]
             counts = Counter()
