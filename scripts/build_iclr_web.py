@@ -67,10 +67,10 @@ def snapshot(year=2027, assets=None):
     if program_titles.is_file():
         revision_inputs["program_titles"] = hashlib.sha256(program_titles.read_bytes()).hexdigest()
     paper_links = verified_links("iclr", year, ROOT / "library/paper-links")
-    related_sources = {paper_id: record["related_source"] for paper_id, record in paper_links.items()
-                       if record.get("related_source")}
-    if related_sources:
-        revision_inputs["related_sources"] = related_sources
+    for field, revision_field in (("related_source", "related_sources"), ("presentation_media", "presentation_media")):
+        links = {paper_id: record[field] for paper_id, record in paper_links.items() if record.get(field)}
+        if links:
+            revision_inputs[revision_field] = links
     poster_pages = {paper_id: record["unassigned_poster_url"] for paper_id, record in paper_links.items()
                     if record.get("unassigned_poster_url")}
     if poster_pages:
@@ -135,6 +135,8 @@ def snapshot(year=2027, assets=None):
                 detail["conference_page_url"] = poster_page
             if related := matched_related_source(paper, paper_links.get(paper["id"], {})):
                 detail["related_source"] = related
+            if media := matched_related_source(paper, paper_links.get(paper["id"], {}), field="presentation_media"):
+                detail["presentation_media"] = media
             detail["reviews_json"] = json.dumps([
                 {**{k: r.get(k) for k in ["reviewer", *REVIEW_FIELDS]},
                  **({"note_id": r["review_id"]} if source_kind == "openreview" and r.get("review_id") else {})}

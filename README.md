@@ -464,7 +464,9 @@ ICLR 2025 的 3,703 篇正式论文均关联官方海报页面，其中 3,678 �
 
 同日复核两届余下 198 个入口。196 条按两边唯一题名、正式页面登记的 PDF 和规范化摘要核对，摘要文本相似度至少为 95%。另两条分别按正式 PDF 首页，以及正式题名、署名和作者项目中的 OpenReview 论坛链接核对。两届 3,703 与 5,351 篇录取论文均已关联独立的正式 PDF。可用 `python -m scripts.sync_iclr_proceedings_links --verify-unmatched` 核对剩余唯一题名。 [2025 正式论文首页](https://proceedings.iclr.cc/paper_files/paper/2025/file/4f7b1f51ef415f09e171f632172284ff-Paper-Conference.pdf#page=1) · [2026 作者项目与会议引用](https://github.com/Peter-Blohm/logic_diffusion#citation)
 
-ICLR 2025／2026 和 ICML 2025／2026 分别为 2,702／3,530 和 2,105／3,353 篇论文关联了公开的官方幻灯片或海报。论文详情和单篇阅读页各显示一个资料入口，有幻灯片时优先显示。按正式论坛 ID 和题名或已核实的题名变体关联。口头报告使用临时编号时，按同赛道关联的海报确认正式论坛 ID。ICML 受邀期刊展示按官方日程或出版链接与题名核对。逐篇证据保存在 `library/paper-links/`。运行 `python scripts/sync_ml_resources.py --refresh` 后重新构建相应届次即可更新。 [ICLR 2025 官方资料](https://iclr.cc/Downloads/2025) · [ICLR 2026 官方资料](https://iclr.cc/Downloads/2026) · [ICML 2025 官方资料](https://icml.cc/Downloads/2025) · [ICML 2026 官方资料](https://icml.cc/Downloads/2026)
+ICLR 2025／2026 和 ICML 2025／2026 的论文详情可同时打开外部资料和官方展示材料，有幻灯片时优先显示。按正式论坛 ID、官方海报页及题名关联。口头报告使用临时编号时，按同赛道关联的海报确认正式论坛 ID 和论文入口。ICML 受邀期刊展示按官方日程或出版链接与题名核对。逐篇证据保存在 `library/paper-links/`。运行 `python scripts/sync_ml_resources.py --refresh` 后重新构建相应届次即可更新。 [ICLR 2025 官方资料](https://iclr.cc/Downloads/2025) · [ICLR 2026 官方资料](https://iclr.cc/Downloads/2026) · [ICML 2025 官方资料](https://icml.cc/Downloads/2025) · [ICML 2026 官方资料](https://icml.cc/Downloads/2026)
+
+按四届官方日程补入 6,936 个外部资料入口，ICLR 2025／2026 分别为 1,689／2,231 个，ICML 2025／2026 分别为 759／2,257 个。其中 5,459 篇同时提供外部资料和幻灯片或海报。已采用正式论文入口的旧记录也能按展示场次找到原资料，核对前后未丢失此前可打开的展示材料。 [ICLR 2025 官方日程数据](https://iclr.cc/static/virtual/data/iclr-2025-orals-posters.json) · [ICLR 2026 官方日程数据](https://iclr.cc/static/virtual/data/iclr-2026-orals-posters.json) · [ICML 2025 官方日程数据](https://icml.cc/static/virtual/data/icml-2025-orals-posters.json) · [ICML 2026 官方日程数据](https://icml.cc/static/virtual/data/icml-2026-orals-posters.json)
 
 `scripts/paper_venues.py` 维护 24 个来源：ICLR、CVPR、ICCV、ECCV、NeurIPS、ICML、AAAI、IJCAI、WACV、BMVC、ACCV、ACM MM、ICIP、ICASSP、SIGGRAPH；TPAMI、IJCV、TIP、TCSVT、TMM、TCI、Pattern Recognition；NTIRE、AIM。首页提供每个来源的三个年份入口，区分已采集记录、单双年不举办和公开数据暂未取得。
 

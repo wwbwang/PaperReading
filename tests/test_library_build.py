@@ -75,18 +75,24 @@ class LibraryBuildTests(unittest.TestCase):
                                          "program_url": paper_url}) + "\n")
             links = root / "library/paper-links/iclr-2026.json"
             links.parent.mkdir()
-            source = {"url": "https://iclr.cc/media/iclr-2026/Slides/123.pdf", "label": "ICLR 官方幻灯片"}
+            source = {"url": "https://github.com/author/project", "label": "作者代码"}
+            media = {"url": "https://iclr.cc/media/iclr-2026/Slides/123.pdf", "label": "ICLR 官方幻灯片"}
+            identity = {"title": "Submission title", "original_url": paper_url}
             with patch.object(iclr, "ROOT", root):
                 initial_revision = iclr.snapshot(2026)["iclr"]["revision"]
-                links.write_text(json.dumps({paper["id"]: {"related_source": {
-                    **source, "title": "Submission title", "original_url": paper_url,
-                }}}))
+                fields = {"related_source": {**source, **identity}}
+                links.write_text(json.dumps({paper["id"]: fields}))
+                project_revision = iclr.snapshot(2026)["iclr"]["revision"]
+                fields["presentation_media"] = {**media, **identity}
+                links.write_text(json.dumps({paper["id"]: fields}))
                 data = iclr.snapshot(2026, root / "assets")
-            self.assertNotEqual(data["iclr"]["revision"], initial_revision)
+            self.assertNotEqual(project_revision, initial_revision)
+            self.assertNotEqual(data["iclr"]["revision"], project_revision)
             row, = data["queries"]["papers"]["rows"]
             self.assertEqual(row["title"], "Published title")
             detail = json.loads((root / "assets" / f"{row['detail_chunk']}.json").read_text())[row["id"]]
             self.assertEqual(detail["related_source"], source)
+            self.assertEqual(detail["presentation_media"], media)
             self.assertEqual(detail["paper_url"], paper_url)
 
     def test_dashboard_delivery_repairs_missing_and_empty_shared_scripts(self):
