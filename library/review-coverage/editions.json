@@ -2,10 +2,10 @@
   "checked_at": "2026-12-04",
   "measure": "按届次及论文 ID 计数。会议审稿覆盖数使用可追溯的公开评审段落。受邀期刊展示、MLRC 复现展示与仅日程收录的演示另计。",
   "totals": {
-    "papers": 156249,
+    "papers": 156250,
     "with_text": 96209,
     "checked_empty": 2477,
-    "without_verified_result": 57136,
+    "without_verified_result": 57137,
     "review_notes": 338301,
     "journal_presentations": 409,
     "demo_presentations": 2,
@@ -50,10 +50,10 @@
       "review_notes": 249007
     },
     "accepted_and_opt_in": {
-      "papers": 25856,
+      "papers": 25857,
       "with_text": 24438,
       "checked_empty": 0,
-      "without_verified_result": 1198,
+      "without_verified_result": 1199,
       "review_notes": 89294,
       "journal_presentations": 204,
       "reproduction_presentations": 16
@@ -891,18 +891,18 @@
         },
         {
           "label": "Creative AI Track",
-          "papers": 24,
+          "papers": 25,
           "with_text": 0,
           "checked_empty": 0,
-          "without_verified_result": 24,
+          "without_verified_result": 25,
           "review_notes": 0
         }
       ],
       "latest_text_cache_date": "2026-11-25",
-      "papers": 9134,
+      "papers": 9135,
       "with_text": 7896,
       "checked_empty": 0,
-      "without_verified_result": 1134,
+      "without_verified_result": 1135,
       "review_notes": 24706,
       "journal_presentations": 88,
       "reproduction_presentations": 16,
