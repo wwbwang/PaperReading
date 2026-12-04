@@ -4,7 +4,7 @@ PaperReading 按来源和年份浏览 2025–2027 年的会议、Workshop 与期
 
 ## 本地运行
 
-需要 Python 3.10+、Node.js 24、已安装的 Data 仪表盘构建组件，以及恢复或同步得到的本地论文快照。Git 保存源码、核对记录和来源清单。原始下载、论文导出、审稿缓存和生成网站保存在本地。
+需要 Python 3.12+、Node.js 24、已安装的 Data 仪表盘构建组件，以及恢复或同步得到的本地论文快照。Git 保存源码、核对记录和来源清单。原始下载、论文导出、审稿缓存和生成网站保存在本地。
 
 ```bash
 python scripts/build_library.py
@@ -14,6 +14,20 @@ python scripts/serve_paperreading.py --host 0.0.0.0 --port 8000
 首页在 [localhost:8000](http://localhost:8000/)，单篇链接形如 `/iclr/2027/?paper=86vBQaO1Gs`。修改服务脚本后重启服务，修改前端或数据后重建。常规构建使用本地快照，`web/src/data.json` 是编辑模板。需要在编辑器查看实际 ICLR 数据时运行 `python scripts/build_iclr_web.py --year 2027 --prepare-only`。
 
 ## 更新数据
+
+在仓库根目录为采集脚本安装依赖。以下命令使用已安装的 Python 3.12 或更新版本：
+
+```bash
+python3 -m venv .runtime/venv
+source .runtime/venv/bin/activate
+python -m pip install beautifulsoup4 requests pypdf PyMuPDF pyarrow
+```
+
+- `beautifulsoup4` 用于解析会议日程、论文页和机构仓储。`requests` 用于下载 NeurIPS 公开审稿归档。
+- `pypdf` 和 `PyMuPDF` 用于提取公开 PDF 的关键词或会议日程。使用 `pdftotext` 提取 ECCV 关键词或期刊摘要时，还需安装 Poppler。在 Debian／Ubuntu 上运行 `sudo apt-get install poppler-utils`。
+- `pyarrow` 用于读取 Parquet 格式的 arXiv 元数据。需要持久浏览器采集 OpenReview 时，运行 `python -m pip install -r requirements-browser.txt`，再按[持久浏览器说明](docs/browser-session.md#环境安装)准备系统组件。
+
+对引用仓库内 `scripts` 包的采集工具，从仓库根目录用模块方式启动，例如 `python -m scripts.sync_iclr_proceedings_links --help`。
 
 ```bash
 # 优先尝试官方公开接口
@@ -61,6 +75,8 @@ python scripts/backup_reviews.py restore .runtime/review-backups/public-reviews.
 ```
 
 公开来源需要用户交互验证时，按[持久浏览器说明](docs/browser-session.md)操作。浏览器私有入口与网站共用端口。
+
+批量补采审稿后，重新创建审稿备份，并恢复到一个新目录核对归档校验值和 SQLite 记录数。Git 推送和论文快照备份不包含本地审稿正文。
 
 ## 验证
 
