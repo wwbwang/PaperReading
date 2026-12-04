@@ -914,6 +914,10 @@ ICCV 2025 主会再核实 184 篇作者关键词，该届累计 630 篇。CoTrac
 
 同日再核实 ICCV 2025 的 330 篇作者关键词及 5 个 IEEE 出版题名变体，累计 1,525 篇有作者关键词。新增关键词可用于检索和词云，两种题名均可搜索。独立恢复论文备份的 218 个文件后，核对到 156,249 条论文，其中 102,188 条带关键词。 [AutoOcc 作者关键词](https://ieeexplore.ieee.org/abstract/document/11445202/keywords) · [SceneMI 出版题名](https://ieeexplore.ieee.org/document/11444917)
 
+12 月 4 日核完 ICCV 2025 本地可定位到 IEEE 文章编号的 2,732 条出版记录。最后一批补入 392 篇作者关键词及 5 个可搜索的出版题名变体，累计 1,917 篇有原始关键词。另有 815 篇的 IEEE 记录未列作者关键词，1 篇仅见于历史镜像的记录未关联 IEEE 文章编号。新增关键词逐条核对 DOI、IEEE 文章编号、题名与来源校验值。[SCFlow 作者关键词](https://ieeexplore.ieee.org/abstract/document/11445899/keywords) · [Unified Visual Generation 出版登记](https://doi.org/10.1109/iccv51701.2025.01806)
+
+独立恢复本轮备份的 218 个文件后，核对到 156,249 条论文，其中 103,006 条带原始关键词。
+
 从 IEEE Xplore 为 WACV 2026 再核实 255 篇作者关键词，该届累计 366 篇。PointSt3R、Conditional Fréchet Distance、VLMs Guided Interpretable Decision Making 和 DuPLUS 的 IEEE 题名经 DOI、文章编号和完整署名核对后加入搜索。 [PointSt3R 出版登记](https://doi.org/10.1109/wacv61042.2026.00717) · [DuPLUS 作者关键词](https://ieeexplore.ieee.org/abstract/document/11492698/keywords)
 
 12 月 4 日补查 WACV 2026 其余 465 篇的 IEEE 页面，新增 253 篇作者关键词，该届 831 篇中有 619 篇提供作者关键词。212 篇的出版页面未提供该字段，词云从题名和摘要提取这些论文的主题。另核实 3 个可搜索的 IEEE 题名变体。独立恢复备份的 218 个文件后，核对到 156,249 篇论文，其中 101,517 篇有关键词。 [FlowMorph 作者关键词](https://ieeexplore.ieee.org/abstract/document/11492152/keywords)
