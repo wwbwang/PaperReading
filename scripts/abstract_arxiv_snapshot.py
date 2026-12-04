@@ -162,6 +162,8 @@ def conference_years(event, text):
 
 
 def has_conflict(paper, ref, comments):
+    ref = JOINED_EDITION.sub(r'\g<0> ', ref)
+    comments = JOINED_EDITION.sub(r'\g<0> ', comments)
     venue = paper['venue']
     target = re.compile(r"\b(?:" + VENUES.get(venue, re.escape(venue)) + r")\b", re.I)
     current = target.search(ref or comments)

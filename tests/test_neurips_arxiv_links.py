@@ -38,3 +38,11 @@ class NeuripsArxivLinksTest(unittest.TestCase):
         ):
             with self.subTest(fields=fields):
                 self.assertIsNone(verified_link(self.doi, self.paper, {**self.record, **fields}))
+
+    def test_venue_year_without_a_space_still_checks_the_edition(self):
+        for venue, expected in (("NeurIPS2026", True), ("NeurIPS2025", False), ("ICML2026", False)):
+            with self.subTest(venue=venue):
+                record = {**self.record, "descriptions": [
+                    {"descriptionType": "Other", "description": f"Accepted by {venue}"}
+                ]}
+                self.assertEqual(bool(verified_link(self.doi, self.paper, record)), expected)
