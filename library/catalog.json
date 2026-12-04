@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T09:18:55.152869+00:00",
+  "generated_at": "2026-12-04T13:32:31.072443+00:00",
   "venues": 24,
   "datasets": [
     {
@@ -67,7 +67,7 @@
       "label": "AAAI",
       "kind": "conference",
       "homepage": "https://ojs.aaai.org/index.php/AAAI",
-      "retrieved_at": "2026-11-16T09:28:06.952452+00:00",
+      "retrieved_at": "2026-12-04T13:01:15.023494+00:00",
       "errors": [],
       "official_coverage_verified": false,
       "review_policy": "仅展示来源提供的公开评分和正文；缺失不计为零分。",
@@ -78,12 +78,17 @@
       "status": "unavailable",
       "message": "本次尚未取得可核实的公开论文记录；不代表该年份没有论文。",
       "paper_count": 0,
+      "preprint_abstract_count": 0,
       "abstract_count": 0,
+      "external_abstract_count": 0,
       "author_count": 0,
       "keyword_count": 0,
       "scored_count": 0,
+      "attempted_sources": [
+        "https://api.crossref.org/journals/2374-3468/works?filter=from-pub-date%3A2027-01-01%2Cuntil-pub-date%3A2027-12-31%2Ctype%3Ajournal-article&rows=1000&cursor=%2A"
+      ],
       "manifest_path": "library/aaai/2027/manifest.json",
-      "manifest_sha256": "04956d27db83e8cf7de3b372a9445aa4f80b7366b62934053c1a3e156369b65c",
+      "manifest_sha256": "0ecf91d9aaed7aff2e0d57310029e43714f3a8cd7bcd834d1ab3655ed0473d78",
       "raw_response_count": 1
     },
     {
@@ -225,7 +230,7 @@
       "label": "ACM MM",
       "kind": "conference",
       "homepage": "https://www.acmmm.org/",
-      "retrieved_at": "2026-11-16T09:07:25.151593+00:00",
+      "retrieved_at": "2026-12-04T13:01:15.033307+00:00",
       "errors": [],
       "official_coverage_verified": false,
       "review_policy": "仅展示来源提供的公开评分和正文；缺失不计为零分。",
@@ -233,12 +238,17 @@
       "status": "unavailable",
       "message": "本次尚未取得可核实的公开论文记录；不代表该年份没有论文。",
       "paper_count": 0,
+      "preprint_abstract_count": 0,
       "abstract_count": 0,
+      "external_abstract_count": 0,
       "author_count": 0,
       "keyword_count": 0,
       "scored_count": 0,
+      "attempted_sources": [
+        "https://api.crossref.org/works?query.container-title=2027+ACM+International+Conference+on+Multimedia&filter=from-pub-date%3A2025-01-01%2Cuntil-pub-date%3A2027-12-31%2Ctype%3Aproceedings-article&rows=1000&offset=0"
+      ],
       "manifest_path": "library/acmmm/2027/manifest.json",
-      "manifest_sha256": "6024a3984e7f4a4283c04efd159f48942dfd05f7cf6e1b7979d378eb102d6c75",
+      "manifest_sha256": "c6d083ee8c8166b5288fcf9c499881c1116aab779ee017945e323deeb93fe4a8",
       "raw_response_count": 1
     },
     {
@@ -299,7 +309,7 @@
       "label": "AIM",
       "kind": "workshop",
       "homepage": "https://www.cvlai.net/aim/2025/",
-      "retrieved_at": "2026-11-26T07:23:38.898879+00:00",
+      "retrieved_at": "2026-12-04T13:03:40.137576+00:00",
       "errors": [],
       "official_coverage_verified": false,
       "review_policy": "仅展示来源提供的公开评分和正文；缺失不计为零分。",
@@ -317,7 +327,7 @@
         "https://eccv.ecva.net/Conferences/2026/Workshops"
       ],
       "manifest_path": "library/aim/2026/manifest.json",
-      "manifest_sha256": "91687f8990388c5c2d955ae8dbd34a9daf06f6a00c1f10b07bfc531d3a6ed0f8",
+      "manifest_sha256": "71a030ba374ef8430ec8013efa378fc6a6c5d4090dc9a10109fd0b016c0fb649",
       "raw_response_count": 1
     },
     {
@@ -326,24 +336,24 @@
       "label": "AIM",
       "kind": "workshop",
       "homepage": "https://www.cvlai.net/aim/2025/",
-      "retrieved_at": "2026-11-16T09:39:38.434154+00:00",
+      "retrieved_at": "2026-12-04T13:01:15.035877+00:00",
       "errors": [
-        "HTTPError: HTTP Error 404: Not Found"
+        "ValueError: AIM proceedings host has not been confirmed for this edition"
       ],
       "official_coverage_verified": false,
       "review_policy": "仅展示来源提供的公开评分和正文；缺失不计为零分。",
       "status": "unavailable",
       "message": "本次尚未取得可核实的公开论文记录；不代表该年份没有论文。",
       "paper_count": 0,
+      "preprint_abstract_count": 0,
       "abstract_count": 0,
+      "external_abstract_count": 0,
       "author_count": 0,
       "keyword_count": 0,
       "scored_count": 0,
-      "attempted_sources": [
-        "https://openaccess.thecvf.com/ICCV2027_workshops/AIM"
-      ],
+      "attempted_sources": [],
       "manifest_path": "library/aim/2027/manifest.json",
-      "manifest_sha256": "6556020d68b6fe07b71627b0991b0eccb655a742ab86b1603ba1169229cd0e28",
+      "manifest_sha256": "2554ca2a51452d0335779fd96d5df73f30106d88e4af4913dd27e9296992025c",
       "raw_response_count": 0
     },
     {
@@ -404,21 +414,27 @@
       "label": "BMVC",
       "kind": "conference",
       "homepage": "https://www.bmva.org/bmvc",
-      "retrieved_at": "2026-11-16T09:06:35.834662+00:00",
-      "errors": [],
+      "retrieved_at": "2026-12-04T13:01:15.027069+00:00",
+      "errors": [
+        "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1032)>"
+      ],
       "official_coverage_verified": false,
       "review_policy": "仅展示来源提供的公开评分和正文；缺失不计为零分。",
-      "matched_containers": [],
       "status": "unavailable",
       "message": "本次尚未取得可核实的公开论文记录；不代表该年份没有论文。",
       "paper_count": 0,
+      "preprint_abstract_count": 0,
       "abstract_count": 0,
+      "external_abstract_count": 0,
       "author_count": 0,
       "keyword_count": 0,
       "scored_count": 0,
+      "attempted_sources": [
+        "https://bmvc2027.bmva.org/programme/accepted_papers/"
+      ],
       "manifest_path": "library/bmvc/2027/manifest.json",
-      "manifest_sha256": "d1e1100d15037b43acca75883cefa354f9872a0e38af2919eb66892896947856",
-      "raw_response_count": 1
+      "manifest_sha256": "1daab42dd54440cf0f8ed117fa7343a936b78d3f117dc4684745dc7b758b474a",
+      "raw_response_count": 0
     },
     {
       "venue": "cvpr",
@@ -485,7 +501,7 @@
       "label": "CVPR",
       "kind": "conference",
       "homepage": "https://cvpr.thecvf.com/",
-      "retrieved_at": "2026-11-16T09:05:11.834894+00:00",
+      "retrieved_at": "2026-12-04T13:01:15.045566+00:00",
       "errors": [
         "HTTPError: HTTP Error 404: Not Found"
       ],
@@ -494,12 +510,17 @@
       "status": "unavailable",
       "message": "本次尚未取得可核实的公开论文记录；不代表该年份没有论文。",
       "paper_count": 0,
+      "preprint_abstract_count": 0,
       "abstract_count": 0,
+      "external_abstract_count": 0,
       "author_count": 0,
       "keyword_count": 0,
       "scored_count": 0,
+      "attempted_sources": [
+        "https://openaccess.thecvf.com/CVPR2027?day=all"
+      ],
       "manifest_path": "library/cvpr/2027/manifest.json",
-      "manifest_sha256": "18cea6e6cd37a4eab7eca6958d3084ba51e98400922d31efe8762ef2fcdbe093",
+      "manifest_sha256": "4837e854efee2c2c8bff9771da895af877aa88d959a1806c5c2ce367fe53c1b8",
       "raw_response_count": 0
     },
     {
@@ -3348,7 +3369,7 @@
       "label": "ICASSP",
       "kind": "conference",
       "homepage": "https://www.ieeeicassp.org/",
-      "retrieved_at": "2026-11-16T09:08:32.497121+00:00",
+      "retrieved_at": "2026-12-04T13:01:16.176105+00:00",
       "errors": [],
       "official_coverage_verified": false,
       "review_policy": "仅展示来源提供的公开评分和正文；缺失不计为零分。",
@@ -3356,12 +3377,17 @@
       "status": "unavailable",
       "message": "本次尚未取得可核实的公开论文记录；不代表该年份没有论文。",
       "paper_count": 0,
+      "preprint_abstract_count": 0,
       "abstract_count": 0,
+      "external_abstract_count": 0,
       "author_count": 0,
       "keyword_count": 0,
       "scored_count": 0,
+      "attempted_sources": [
+        "https://api.crossref.org/works?query.container-title=2027+IEEE+International+Conference+on+Acoustics%2C+Speech+and+Signal+Processing&filter=from-pub-date%3A2025-01-01%2Cuntil-pub-date%3A2027-12-31%2Ctype%3Aproceedings-article&rows=1000&offset=0"
+      ],
       "manifest_path": "library/icassp/2027/manifest.json",
-      "manifest_sha256": "78029661f1bfe66ddb51e5df17776df16e70ae1ae9a026ac7a744fd53e25f336",
+      "manifest_sha256": "0fc3fbe83aa3ef6ec2e2161b55f3710e26b6eee474f1a9a437a4dbf83b7aa724",
       "raw_response_count": 1
     },
     {
@@ -3421,7 +3447,7 @@
       "label": "ICCV",
       "kind": "conference",
       "homepage": "https://iccv.thecvf.com/",
-      "retrieved_at": "2026-11-16T09:05:17.876771+00:00",
+      "retrieved_at": "2026-12-04T13:01:18.477250+00:00",
       "errors": [
         "HTTPError: HTTP Error 404: Not Found"
       ],
@@ -3430,12 +3456,17 @@
       "status": "unavailable",
       "message": "本次尚未取得可核实的公开论文记录；不代表该年份没有论文。",
       "paper_count": 0,
+      "preprint_abstract_count": 0,
       "abstract_count": 0,
+      "external_abstract_count": 0,
       "author_count": 0,
       "keyword_count": 0,
       "scored_count": 0,
+      "attempted_sources": [
+        "https://openaccess.thecvf.com/ICCV2027?day=all"
+      ],
       "manifest_path": "library/iccv/2027/manifest.json",
-      "manifest_sha256": "16403e33889dffc556f16e0b43e708466faa74922ce66918ec16b8c759bca956",
+      "manifest_sha256": "79a03c2c3370ab79732ebc7f403efef036af188d26a75a0a21b399b215fa5d18",
       "raw_response_count": 0
     },
     {
@@ -3505,7 +3536,7 @@
       "label": "ICIP",
       "kind": "conference",
       "homepage": "https://www.ieeeicip.org/",
-      "retrieved_at": "2026-11-16T09:08:03.796520+00:00",
+      "retrieved_at": "2026-12-04T13:01:19.461130+00:00",
       "errors": [],
       "official_coverage_verified": false,
       "review_policy": "仅展示来源提供的公开评分和正文；缺失不计为零分。",
@@ -3513,12 +3544,17 @@
       "status": "unavailable",
       "message": "本次尚未取得可核实的公开论文记录；不代表该年份没有论文。",
       "paper_count": 0,
+      "preprint_abstract_count": 0,
       "abstract_count": 0,
+      "external_abstract_count": 0,
       "author_count": 0,
       "keyword_count": 0,
       "scored_count": 0,
+      "attempted_sources": [
+        "https://api.crossref.org/works?query.container-title=2027+IEEE+International+Conference+on+Image+Processing&filter=from-pub-date%3A2025-01-01%2Cuntil-pub-date%3A2027-12-31%2Ctype%3Aproceedings-article&rows=1000&offset=0"
+      ],
       "manifest_path": "library/icip/2027/manifest.json",
-      "manifest_sha256": "86d73813dafc03f6e678f63bf4f65c83a75ab3b908046f502ddb53b540323370",
+      "manifest_sha256": "92ff8eb8a872f8df53ce48625fc46bf5c8f6361516d00a142170a3bf0d890231",
       "raw_response_count": 1
     },
     {
@@ -3654,7 +3690,7 @@
       "label": "ICML",
       "kind": "conference",
       "homepage": "https://icml.cc/",
-      "retrieved_at": "2026-11-16T09:06:04.766646+00:00",
+      "retrieved_at": "2026-12-04T13:01:21.290474+00:00",
       "errors": [],
       "official_coverage_verified": false,
       "review_policy": "仅展示来源提供的公开评分和正文；缺失不计为零分。",
@@ -3662,12 +3698,17 @@
       "status": "unavailable",
       "message": "本次尚未取得可核实的公开论文记录；不代表该年份没有论文。",
       "paper_count": 0,
+      "preprint_abstract_count": 0,
       "abstract_count": 0,
+      "external_abstract_count": 0,
       "author_count": 0,
       "keyword_count": 0,
       "scored_count": 0,
+      "attempted_sources": [
+        "https://api.crossref.org/works?query.container-title=2027+International+Conference+on+Machine+Learning&filter=from-pub-date%3A2025-01-01%2Cuntil-pub-date%3A2027-12-31%2Ctype%3Aproceedings-article&rows=1000&offset=0"
+      ],
       "manifest_path": "library/icml/2027/manifest.json",
-      "manifest_sha256": "ae4b087ef43e2e9476fd190df526b766f2485ccbccef4ed5ff11901ee307343e",
+      "manifest_sha256": "1f4950611c69989012fa5e255f345fc6060df4c36d2434d8eb6780f414c12a78",
       "raw_response_count": 1
     },
     {
@@ -3723,7 +3764,7 @@
       "label": "IJCAI",
       "kind": "conference",
       "homepage": "https://www.ijcai.org/proceedings/",
-      "retrieved_at": "2026-11-16T09:06:23.619664+00:00",
+      "retrieved_at": "2026-12-04T13:01:24.197142+00:00",
       "errors": [
         "HTTPError: HTTP Error 404: Not Found"
       ],
@@ -3732,12 +3773,17 @@
       "status": "unavailable",
       "message": "本次尚未取得可核实的公开论文记录；不代表该年份没有论文。",
       "paper_count": 0,
+      "preprint_abstract_count": 0,
       "abstract_count": 0,
+      "external_abstract_count": 0,
       "author_count": 0,
       "keyword_count": 0,
       "scored_count": 0,
+      "attempted_sources": [
+        "https://www.ijcai.org/proceedings/2027/"
+      ],
       "manifest_path": "library/ijcai/2027/manifest.json",
-      "manifest_sha256": "41e91f4bb8844651da47aa8e7b4da415948d548e4c09a0b345800f543c83076e",
+      "manifest_sha256": "43c29aecbf1a6b8aa988e0425f79feb6d2325374fe18b6ab85dbef1ff2a1a375",
       "raw_response_count": 0
     },
     {
@@ -4611,7 +4657,7 @@
       "label": "IJCV",
       "kind": "journal",
       "homepage": "https://link.springer.com/journal/11263",
-      "retrieved_at": "2026-11-26T07:31:18.726763+00:00",
+      "retrieved_at": "2026-12-04T13:01:24.916003+00:00",
       "errors": [],
       "official_coverage_verified": false,
       "review_policy": "仅展示来源提供的公开评分和正文；缺失不计为零分。",
@@ -4632,7 +4678,7 @@
         "https://api.crossref.org/journals/0920-5691/works?filter=from-pub-date%3A2027-01-01%2Cuntil-pub-date%3A2027-12-31%2Ctype%3Ajournal-article&rows=1000&cursor=%2A"
       ],
       "manifest_path": "library/ijcv/2027/manifest.json",
-      "manifest_sha256": "c1af03ff9ec7e943cb722d09b78a487ea6042e8cb76a447b680b0c03b57fa7f2",
+      "manifest_sha256": "d8587d919a27c8534ec7828c09815080dee6ac213a42bd3373da4afd1902d070",
       "raw_response_count": 1
     },
     {
@@ -4697,7 +4743,7 @@
       "label": "NeurIPS",
       "kind": "conference",
       "homepage": "https://neurips.cc/",
-      "retrieved_at": "2026-11-16T09:05:46.086872+00:00",
+      "retrieved_at": "2026-12-04T13:01:27.145074+00:00",
       "errors": [],
       "official_coverage_verified": false,
       "review_policy": "仅展示来源提供的公开评分和正文；缺失不计为零分。",
@@ -4705,12 +4751,17 @@
       "status": "unavailable",
       "message": "本次尚未取得可核实的公开论文记录；不代表该年份没有论文。",
       "paper_count": 0,
+      "preprint_abstract_count": 0,
       "abstract_count": 0,
+      "external_abstract_count": 0,
       "author_count": 0,
       "keyword_count": 0,
       "scored_count": 0,
+      "attempted_sources": [
+        "https://api.crossref.org/works?query.container-title=2027+Conference+on+Neural+Information+Processing+Systems&filter=from-pub-date%3A2025-01-01%2Cuntil-pub-date%3A2027-12-31%2Ctype%3Aproceedings-article&rows=1000&offset=0"
+      ],
       "manifest_path": "library/neurips/2027/manifest.json",
-      "manifest_sha256": "135b882332e79481515c814e3b55cf5f45648701f27980029021567136b34991",
+      "manifest_sha256": "a036cb7c66bbbe5eb8906bd0dabdc6fbabd69c1f52d6d303c37eff821d7a8cfe",
       "raw_response_count": 1
     },
     {
@@ -4772,7 +4823,7 @@
       "label": "NTIRE",
       "kind": "workshop",
       "homepage": "https://www.cvlai.net/ntire/2026/",
-      "retrieved_at": "2026-11-16T09:10:22.693685+00:00",
+      "retrieved_at": "2026-12-04T13:01:27.970841+00:00",
       "errors": [
         "HTTPError: HTTP Error 404: Not Found"
       ],
@@ -4781,12 +4832,17 @@
       "status": "unavailable",
       "message": "本次尚未取得可核实的公开论文记录；不代表该年份没有论文。",
       "paper_count": 0,
+      "preprint_abstract_count": 0,
       "abstract_count": 0,
+      "external_abstract_count": 0,
       "author_count": 0,
       "keyword_count": 0,
       "scored_count": 0,
+      "attempted_sources": [
+        "https://openaccess.thecvf.com/CVPR2027_workshops/NTIRE"
+      ],
       "manifest_path": "library/ntire/2027/manifest.json",
-      "manifest_sha256": "9d3152c6ecc70205c77b6c5c197d03477e6b74fd3cfe48d030adc78b8f3624c4",
+      "manifest_sha256": "b823c67f2839629f6764ec20f7d63297d7b85a35129667ab7b902496f0206d98",
       "raw_response_count": 0
     },
     {
@@ -4849,11 +4905,11 @@
       "publication_supplement": "library/publications/pr-2026.jsonl",
       "abstract_supplement": "library/abstracts/pr-2026.jsonl",
       "keyword_supplement": "library/keywords/pr-2026.jsonl",
-      "sha256": "1a846ea111ab4a0c8c9d3507077a1167784d42c1a729fae19b9eb99310eec159",
+      "sha256": "52a89fd3cd1396b673f6efd24694e714772f349e3429ba12be066e0f7c4391aa",
       "paper_count": 2589,
       "preprint_abstract_count": 15,
-      "abstract_count": 728,
-      "external_abstract_count": 1833,
+      "abstract_count": 732,
+      "external_abstract_count": 1829,
       "author_count": 2589,
       "keyword_count": 34,
       "scored_count": 0,
@@ -4875,7 +4931,7 @@
         "https://api.openalex.org/works?filter=primary_location.source.issn%3A0031-3203%2Cpublication_year%3A2026&per-page=200&page=9&select=doi%2Cabstract_inverted_index%2Cprimary_location"
       ],
       "manifest_path": "library/pr/2026/manifest.json",
-      "manifest_sha256": "0c1e88214111589f9e0a68c5b843d71ac7dbacf74d7de2963e364074e3b27f44",
+      "manifest_sha256": "1b89347951aa0d7aac0b8be0042dd433e50f01f120eb0a253797b4bfd1a17185",
       "raw_response_count": 15
     },
     {
@@ -4897,11 +4953,11 @@
       "publication_supplement": "library/publications/pr-2027.jsonl",
       "abstract_supplement": "library/abstracts/pr-2027.jsonl",
       "keyword_supplement": "library/keywords/pr-2027.jsonl",
-      "sha256": "714a70a328ffb1139046e10f4b13d5b04e3e4cf349020d3a47ada1bb2f2269c9",
+      "sha256": "8b0bf181bcbca7165ee42963cae89efe383f08a199a512d371939c937a692135",
       "paper_count": 701,
-      "preprint_abstract_count": 9,
-      "abstract_count": 175,
-      "external_abstract_count": 512,
+      "preprint_abstract_count": 8,
+      "abstract_count": 178,
+      "external_abstract_count": 510,
       "author_count": 701,
       "keyword_count": 16,
       "scored_count": 0,
@@ -4910,7 +4966,7 @@
         "https://api.openalex.org/works?filter=primary_location.source.issn%3A0031-3203%2Cpublication_year%3A2027&per-page=200&page=1&select=doi%2Cabstract_inverted_index%2Cprimary_location"
       ],
       "manifest_path": "library/pr/2027/manifest.json",
-      "manifest_sha256": "1946ae310f5a19e502f7784637645d3ea1f6d001f54ddd9eb83cfb343a41a360",
+      "manifest_sha256": "dfca82d44147edf416f167bdadd6b2435029275ab0ba1ba1124d1744300700f2",
       "raw_response_count": 2
     },
     {
@@ -5294,7 +5350,7 @@
       "label": "SIGGRAPH",
       "kind": "conference",
       "homepage": "https://www.siggraph.org/",
-      "retrieved_at": "2026-11-18T02:12:22.551919+00:00",
+      "retrieved_at": "2026-12-04T13:01:28.926738+00:00",
       "errors": [
         "URLError: <urlopen error timed out>"
       ],
@@ -5304,7 +5360,9 @@
       "message": "本次尚未取得可核实的公开论文记录；不代表该年份没有论文。",
       "coverage_note": "仅收录 Technical Papers；不含独立 Posters、受邀 TOG 论文展示或 SIGGRAPH Asia。日程 Description 可能为短简介；未核实 Journal / Conference 两轨的完整覆盖，未取得公开审稿评分。",
       "paper_count": 0,
+      "preprint_abstract_count": 0,
       "abstract_count": 0,
+      "external_abstract_count": 0,
       "author_count": 0,
       "keyword_count": 0,
       "scored_count": 0,
@@ -5312,7 +5370,7 @@
         "https://s2027.conference-schedule.org/"
       ],
       "manifest_path": "library/siggraph/2027/manifest.json",
-      "manifest_sha256": "3225ad80f8d788fb3bf00ae83394232abe242ba30ef37812627b63528a176f68",
+      "manifest_sha256": "2b19b783fcd2f11e5b9809c563ee6c7e883e570fde75fbe1d9e3cc92bf5f3fd7",
       "raw_response_count": 0
     },
     {
@@ -5385,7 +5443,7 @@
       "label": "TCI",
       "kind": "journal",
       "homepage": "https://signalprocessingsociety.org/publications-resources/ieee-transactions-computational-imaging",
-      "retrieved_at": "2026-11-26T07:31:18.736245+00:00",
+      "retrieved_at": "2026-12-04T13:01:29.381169+00:00",
       "errors": [],
       "official_coverage_verified": false,
       "review_policy": "仅展示来源提供的公开评分和正文；缺失不计为零分。",
@@ -5406,7 +5464,7 @@
         "https://api.crossref.org/journals/2333-9403/works?filter=from-pub-date%3A2027-01-01%2Cuntil-pub-date%3A2027-12-31%2Ctype%3Ajournal-article&rows=1000&cursor=%2A"
       ],
       "manifest_path": "library/tci/2027/manifest.json",
-      "manifest_sha256": "68a15fc01b0fd6c03435e83c8d9d1ec4175e2e7a662a051c87b229082cbfe518",
+      "manifest_sha256": "c325f9def056d171b05a80c87f9b1685decad4cdf5bc047dcc8a378651e2d9e3",
       "raw_response_count": 1
     },
     {
@@ -5485,7 +5543,7 @@
       "label": "TCSVT",
       "kind": "journal",
       "homepage": "https://ieee-cas.org/publication/tcsvt",
-      "retrieved_at": "2026-11-26T07:31:18.734235+00:00",
+      "retrieved_at": "2026-12-04T13:01:31.174115+00:00",
       "errors": [],
       "official_coverage_verified": false,
       "review_policy": "仅展示来源提供的公开评分和正文；缺失不计为零分。",
@@ -5506,7 +5564,7 @@
         "https://api.crossref.org/journals/1051-8215/works?filter=from-pub-date%3A2027-01-01%2Cuntil-pub-date%3A2027-12-31%2Ctype%3Ajournal-article&rows=1000&cursor=%2A"
       ],
       "manifest_path": "library/tcsvt/2027/manifest.json",
-      "manifest_sha256": "3c0e7742708a36c6b37078bac0e5db558844944a0ddc535cc9e3c99486a26961",
+      "manifest_sha256": "e587d6c65b4bbedc154efb3ff9ef7bdcad33f261b854de09b5e04f9659d364b6",
       "raw_response_count": 1
     },
     {
@@ -5583,7 +5641,7 @@
       "label": "TIP",
       "kind": "journal",
       "homepage": "https://signalprocessingsociety.org/publications-resources/ieee-transactions-image-processing",
-      "retrieved_at": "2026-11-26T07:31:18.731364+00:00",
+      "retrieved_at": "2026-12-04T13:01:32.712811+00:00",
       "errors": [],
       "official_coverage_verified": false,
       "review_policy": "仅展示来源提供的公开评分和正文；缺失不计为零分。",
@@ -5604,7 +5662,7 @@
         "https://api.crossref.org/journals/1057-7149/works?filter=from-pub-date%3A2027-01-01%2Cuntil-pub-date%3A2027-12-31%2Ctype%3Ajournal-article&rows=1000&cursor=%2A"
       ],
       "manifest_path": "library/tip/2027/manifest.json",
-      "manifest_sha256": "b20aeed5c137d3bcf649f100a326885d533630a46902e53ad6aca61ba81841a3",
+      "manifest_sha256": "975c320d7a7608fcd0d1cde602f5210b042b51ec4ca058b703316a6d4a133fd8",
       "raw_response_count": 1
     },
     {
@@ -5685,7 +5743,7 @@
       "label": "TMM",
       "kind": "journal",
       "homepage": "https://signalprocessingsociety.org/publications-resources/ieee-transactions-multimedia",
-      "retrieved_at": "2026-11-26T07:31:23.715427+00:00",
+      "retrieved_at": "2026-12-04T13:01:33.695328+00:00",
       "errors": [],
       "official_coverage_verified": false,
       "review_policy": "仅展示来源提供的公开评分和正文；缺失不计为零分。",
@@ -5706,7 +5764,7 @@
         "https://api.crossref.org/journals/1520-9210/works?filter=from-pub-date%3A2027-01-01%2Cuntil-pub-date%3A2027-12-31%2Ctype%3Ajournal-article&rows=1000&cursor=%2A"
       ],
       "manifest_path": "library/tmm/2027/manifest.json",
-      "manifest_sha256": "70ae65f36fdacf7e2018944202fcc9ac5130b3de8887e107750d985b368cc09a",
+      "manifest_sha256": "a26e7ed26d14f9cd469e265f52f0fa6e256a9edbec306cf837833f696ec09bd0",
       "raw_response_count": 1
     },
     {
@@ -5792,7 +5850,7 @@
       "label": "TPAMI",
       "kind": "journal",
       "homepage": "https://www.computer.org/csdl/journal/tp",
-      "retrieved_at": "2026-11-26T07:31:25.813495+00:00",
+      "retrieved_at": "2026-12-04T13:01:38.239726+00:00",
       "errors": [],
       "official_coverage_verified": false,
       "review_policy": "仅展示来源提供的公开评分和正文；缺失不计为零分。",
@@ -5813,7 +5871,7 @@
         "https://api.crossref.org/journals/0162-8828/works?filter=from-pub-date%3A2027-01-01%2Cuntil-pub-date%3A2027-12-31%2Ctype%3Ajournal-article&rows=1000&cursor=%2A"
       ],
       "manifest_path": "library/tpami/2027/manifest.json",
-      "manifest_sha256": "576cebd327987b0ad481537a4fb017f4d1fd8152ff9a8fb35caca0d26003f8ff",
+      "manifest_sha256": "39f2f76cc87e7338750be8c539e1e8e7c9a09d3b5d53719443e222783308cf46",
       "raw_response_count": 1
     },
     {

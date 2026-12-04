@@ -1,12 +1,12 @@
 {
   "aaai/2027": {
     "label": "待公开论文名单",
-    "description": "已向作者发放主技术赛道的录取决定。正式论文将由 AAAI Digital Library 发布，会议定于 2027 年 2 月 16 至 23 日举行。",
+    "description": "主技术赛道的录取决定已通知作者。截至 2026 年 12 月 4 日，尚未核实到大会公开的逐篇录取名单或论文集。正式论文将由 AAAI Digital Library 发布。",
     "url": "https://aaai.org/conference/aaai/aaai-27/paper-publication-and-conference-attendance/"
   },
   "accv/2026": {
     "label": "论文集发布安排",
-    "description": "CVF 计划在会议前后发布开放论文集，Springer 将在会后出版。当前可在官方日程核对录取论文，已匹配的公开作者稿会单独标注来源。",
+    "description": "截至 2026 年 12 月 4 日，CVF 尚未开放本届主会论文集。当前可在官方日程核对录取论文，已匹配的公开作者稿单独标注。CVF 计划在会议前后发布开放论文集，Springer 将在会后出版。",
     "url": "https://accv2026.org/submissions/author-guidelines/",
     "show_when_available": true
   },
@@ -17,8 +17,18 @@
   },
   "aim/2026": {
     "label": "论文集待核实",
-    "description": "截至 2026 年 12 月 1 日，ECCV 和 CVPR 的官方 Workshop 名单均未列出 AIM。本届的举办情况和论文集仍待确认。",
+    "description": "截至 2026 年 12 月 4 日，复查 ECCV 和 CVPR 的官方 Workshop 名单，均未找到 AIM。本届是否举办及论文集仍待主办方确认。",
     "url": "https://eccv.ecva.net/Conferences/2026/Workshops"
+  },
+  "aim/2027": {
+    "label": "举办情况待确认",
+    "description": "尚未核实到 AIM 2027 的官方举办公告或论文集。",
+    "url": "https://www.cvlai.net/aim/2025/"
+  },
+  "bmvc/2027": {
+    "label": "等主办方公告",
+    "description": "截至 2026 年 12 月 4 日，英国机器视觉协会官网仍列示 BMVC 2026，尚未核实到 2027 届次的论文名单。",
+    "url": "https://www.bmva.org/index.html"
   },
   "cvpr/2026": {
     "label": "CVF 公开论文集",
@@ -85,6 +95,11 @@
     "label": "论文集待公布",
     "description": "NeurIPS 已将 2027 年会议列入欧洲举办计划。此页尚未收录当届论文。",
     "url": "https://neurips.cc/Conferences/FutureMeetings"
+  },
+  "ntire/2027": {
+    "label": "等 Workshop 名单",
+    "description": "尚未核实到 NTIRE 2027 的官方日程或论文名单。CVPR 2027 的官方 Workshop 页面公布了提案日程。",
+    "url": "https://cvpr.thecvf.com/Conferences/2027/CallForWorkshops"
   },
   "siggraph/2027": {
     "label": "01/28 论文截稿",
