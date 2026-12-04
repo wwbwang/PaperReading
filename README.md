@@ -737,6 +737,8 @@ NeurIPS 2026 的 137 篇立场论文中，49 篇已关联 arXiv 版本。新增�
 
 12 月 4 日为 NeurIPS 2026 的 Beyond Pixel-wise Supervision 补入 arXiv v1，并将 MemStream 的入口更新至标注本届会议的 v2。两篇按题名、全体署名和作者项目关联，前者的 Xiao Xiang Zhu 与会场登记的 Xiaoxiang Zhu 经学校档案及作者单位核对。 [分割论文作者稿](https://arxiv.org/html/2612.04084v1) · [慕尼黑工大作者档案](https://www.professoren.tum.de/en/zhu-xiaoxiang) · [MemStream 作者项目](https://vatsalag99.github.io/memstream/) · [MemStream v2](https://arxiv.org/abs/2602.18434v2)
 
+12 月 4 日另为 NeurIPS 2026 的 6 篇论文补入固定版本的 arXiv 入口，其中 4 篇属主赛道，2 篇属评估与数据集赛道。逐篇核对题名、官方场次、完整署名及稿件中的会议或项目链接。EpiStream、NavOCR、ENACT、STRIDE 和 VESPER 的姓名写法差异保留在核对记录中，站内沿用会议公开的署名。VESPER 亦可打开作者项目和数据集入口。 [NeurIPS 官方日程](https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json) · [ENACT 作者稿 v2](https://arxiv.org/abs/2612.02234v2) · [VESPER 作者项目](https://ryohachiuma.github.io/VESPER/)
+
 NeurIPS 2026 的 5 篇受邀 Annals of Statistics 论文增设 arXiv 入口。按正式记录的题名和完整署名核对 arXiv 版本，详情页同时保留期刊 DOI 入口。主赛道有 1 篇论文的镜像展示标签由 Spotlight 更正为 Oral。[官方期刊展示名单](https://blog.neurips.cc/2026/10/15/announcing-the-neurips-2026-journal-track/) · [官方口头报告页](https://neurips.cc/virtual/2026/poster/155443) · [逐篇核对记录](library/paper-links/neurips-2026.json)
 
 另补入两条期刊展示的阅读入口。Privacy Guarantees 按出版 DOI 的正式名单更正署名顺序，并关联 arXiv v3。Spectral Asymptotics 保留正式 DOI，另提供官方日程链接的作者稿 PDF，已核对 PDF 首页的题名与全体作者。[Privacy Guarantees 作者版](https://arxiv.org/abs/2403.07772v3) · [Spectral Asymptotics 官方展示页](https://neurips.cc/virtual/2026/poster/156640)

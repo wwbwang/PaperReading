@@ -59311,7 +59311,16 @@
       "evidence_url": "https://neurips.cc/virtual/2026/poster/150626",
       "url": "https://neurips.cc/media/PosterPDFs/NeurIPS%202026/150626.png",
       "label": "NeurIPS 官方海报"
-    }
+    },
+    "arxiv_url": "https://arxiv.org/abs/2612.02234v2",
+    "arxiv_title": "ENACT: Single-Image Human-Scene Interaction Motion from Language via Foundation-Model Orchestration",
+    "arxiv_author_roster_hash": "4315d6577d4b67f7a84033d2e7b74672164fb28b0027e01b6af66f2f72a30e6b",
+    "verification_urls": [
+      "https://neurips.cc/virtual/2026/poster/150626",
+      "https://arxiv.org/abs/2612.02234v2",
+      "https://sreeharirajan.github.io/projects/ENACT/"
+    ],
+    "verification_note": "作者稿与大会日程使用同一项目页。Kunal Bhosikar 对应日程中的 Kunal Kamalkishor Bhosikar。"
   },
   "5xaZwIPnK0": {
     "related_source": {
@@ -60513,7 +60522,16 @@
       "evidence_url": "https://neurips.cc/virtual/2026/poster/150050",
       "url": "https://neurips.cc/media/PosterPDFs/NeurIPS%202026/150050.png",
       "label": "NeurIPS 官方海报"
-    }
+    },
+    "arxiv_url": "https://arxiv.org/abs/2612.02742v1",
+    "arxiv_title": "Towards Self-Supervised, Generalizable and Decomposable 4D Driving Scene Reconstruction",
+    "arxiv_author_roster_hash": "4dab860247f75a20243b2e561d8fd0b42d067cb860665d9fabe0f3a3464b1c1c",
+    "verification_urls": [
+      "https://neurips.cc/virtual/2026/poster/150050",
+      "https://arxiv.org/abs/2612.02742v1",
+      "https://waabi.ai/research/stride"
+    ],
+    "verification_note": "作者稿与大会日程使用同一 STRIDE 项目，Waabi 项目页列出日程中的 Sivabalan Manivasagam。"
   },
   "sNTc0XTEDc": {
     "related_source": {
@@ -70423,7 +70441,16 @@
       "evidence_url": "https://neurips.cc/virtual/2026/poster/153023",
       "url": "https://neurips.cc/media/PosterPDFs/NeurIPS%202026/153023.png",
       "label": "NeurIPS 官方海报"
-    }
+    },
+    "arxiv_url": "https://arxiv.org/abs/2611.40515v1",
+    "arxiv_title": "EpiStream: Utility-Aware Temporal Abstraction for Dense-Action Streams",
+    "arxiv_author_roster_hash": "8c9bc8b488db94e7e2b4a85bb72156a402b1ef577e54b7169adc98068fd7bb06",
+    "verification_urls": [
+      "https://neurips.cc/virtual/2026/poster/153023",
+      "https://arxiv.org/abs/2611.40515v1",
+      "https://github.com/BryanTan0619/EpiStream"
+    ],
+    "verification_note": "作者稿与大会日程使用同一项目仓库。作者稿中的 Yichao Feng、Matthew Heng Yu Jie 对应日程的 Feng Yichao、Matthew H Jie。"
   },
   "YfsyoH7YFs": {
     "related_source": {
@@ -70631,7 +70658,16 @@
       "evidence_url": "https://neurips.cc/virtual/2026/poster/139357",
       "url": "https://neurips.cc/media/neurips-2026/Slides/139357_Rik030J.pdf",
       "label": "NeurIPS 官方幻灯片"
-    }
+    },
+    "arxiv_url": "https://arxiv.org/abs/2612.03322v1",
+    "arxiv_title": "NavOCR: A Dataset Generator for Navigation-Relevant Text Detection in Mobile Robots",
+    "arxiv_author_roster_hash": "d424d5dc92977ff492a9738629791f025a1ee757768e43fe43164f016034d551",
+    "verification_urls": [
+      "https://neurips.cc/virtual/2026/poster/139357",
+      "https://arxiv.org/abs/2612.03322v1",
+      "https://github.com/kc-ml2/NavOCR"
+    ],
+    "verification_note": "作者稿链接同一官方海报 139357。Chan Y. Park 对应日程中的 Chan Youn Park。"
   },
   "UDecnw8V7B": {
     "related_source": {
@@ -87308,6 +87344,35 @@
       "url": "https://artsandculture.google.com/experiment/xin-liu-nom-nom/-wGAP_EYEvH37w",
       "label": "互动作品与介绍",
       "evidence_url": "https://research.google/conferences-and-events/google-at-neurips-2026-sydney/#:~:text=nom%20nom%3A%20Metabolic%20Worldbuilding",
+      "verified_at": "2026-12-04"
+    }
+  },
+  "aSgJgrbgM5": {
+    "arxiv_url": "https://arxiv.org/abs/2611.40241v1",
+    "arxiv_title": "Long-Term Composition of Human-Object Interactions",
+    "arxiv_author_roster_hash": "b61bfc91b1e69174bf366911a64bf590fb543ae65a27602d7c405cf466685be8",
+    "verification_urls": [
+      "https://neurips.cc/virtual/2026/poster/151462",
+      "https://arxiv.org/abs/2611.40241v1"
+    ],
+    "verification_note": "题名、三位作者和作者稿标注的会议年份与官方日程一致。"
+  },
+  "fkR4UeSeRN": {
+    "arxiv_url": "https://arxiv.org/abs/2612.00917v1",
+    "arxiv_title": "Can VLMs Reason When to Stop for Human Safety?",
+    "arxiv_author_roster_hash": "e4d6307950a8db9571385126acce25a22538ea9b2549f3628c557779e57519fd",
+    "verification_urls": [
+      "https://neurips.cc/virtual/2026/poster/139187",
+      "https://arxiv.org/abs/2612.00917v1",
+      "https://ryohachiuma.github.io/VESPER/"
+    ],
+    "verification_note": "作者稿和项目页均标注评估与数据集赛道。全体作者经会议日程、作者稿及项目页核对。",
+    "related_source": {
+      "title": "Can VLMs Reason When to Stop for Human Safety?",
+      "original_url": "https://openreview.net/forum?id=fkR4UeSeRN",
+      "url": "https://ryohachiuma.github.io/VESPER/",
+      "label": "作者项目与数据集入口",
+      "evidence_url": "https://arxiv.org/abs/2612.00917v1",
       "verified_at": "2026-12-04"
     }
   }
