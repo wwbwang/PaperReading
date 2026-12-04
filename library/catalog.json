@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T03:10:09.045639+00:00",
+  "generated_at": "2026-12-04T03:22:03.551419+00:00",
   "venues": 24,
   "datasets": [
     {
@@ -5725,13 +5725,13 @@
       "status": "available",
       "message": "已缓存公开记录；字段覆盖见下方统计。",
       "abstract_supplement": "library/abstracts/tpami-2025.jsonl",
-      "sha256": "8fa26c3d9018ab085b3249cdd06c40a2b3e481375401c6787ce6bbec96208ca1",
+      "sha256": "df67d7a0e18515a22aef0b2afb7d5426a0c45c3feaef5d66a978dab98ea23ce0",
       "paper_count": 778,
       "preprint_abstract_count": 0,
       "abstract_count": 774,
       "external_abstract_count": 0,
       "author_count": 778,
-      "keyword_count": 497,
+      "keyword_count": 774,
       "scored_count": 0,
       "attempted_sources": [
         "https://api.crossref.org/journals/0162-8828/works?filter=from-pub-date%3A2025-01-01%2Cuntil-pub-date%3A2025-12-31%2Ctype%3Ajournal-article&rows=1000&cursor=%2A",
@@ -5743,7 +5743,7 @@
       ],
       "keyword_supplement": "library/keywords/tpami-2025.jsonl",
       "manifest_path": "library/tpami/2025/manifest.json",
-      "manifest_sha256": "7ff4d52e867c98a1c996fdf76a54b1aff18e3b99051c60f2ed973033311203fe",
+      "manifest_sha256": "ccb2869a880a3287a1ec67b48ec97d7bdb74df970110ffb102629bf21f4fe3aa",
       "raw_response_count": 6
     },
     {

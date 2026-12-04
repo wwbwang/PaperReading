@@ -55,7 +55,8 @@ def apply_manuscript_keywords(papers, path):
         if paper.get("keywords") and not managed:
             continue
         entry = entries.get(paper["id"])
-        if entry and keyword_search_text(entry["title"]) == keyword_search_text(paper["title"]):
+        titles = (paper["title"], *paper.get("title_aliases", ()))
+        if entry and keyword_search_text(entry["title"]) in map(keyword_search_text, titles):
             terms = ";".join(entry["keywords"])
             if paper.get("keywords") != terms or paper.get("keywords_url") != entry["source_url"]:
                 paper.update(keywords=terms, keywords_url=entry["source_url"])

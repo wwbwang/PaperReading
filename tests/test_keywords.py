@@ -260,6 +260,10 @@ class KeywordTests(unittest.TestCase):
             self.assertEqual(row["keywords"], "Object detection;Low-light vision")
             self.assertEqual(row["keywords_url"], entry["source_url"])
             self.assertEqual(apply_manuscript_keywords([row, native], source), 0)
+            row.update(title="Paper One Revised", title_aliases=["Paper One"])
+            self.assertEqual(apply_manuscript_keywords([row, native], source), 0)
+            self.assertEqual(row["keywords"], "Object detection;Low-light vision")
+            row.pop("title_aliases")
             row["title"] = "Another paper"
             self.assertEqual(apply_manuscript_keywords([row, native], source), 1)
             self.assertEqual(row["keywords"], "")
