@@ -19380,6 +19380,13 @@
       "url": "https://github.com/dreamtheater123/TextPro-SLM",
       "label": "官方日程列出的资源",
       "evidence_url": "https://neurips.cc/virtual/2026/poster/153637"
+    },
+    "presentation_media": {
+      "title": "Minimizing Modality Gap from the Input Side: Your Speech LLM Can Be a Prosody-Aware Text LLM",
+      "original_url": "https://neurips.cc/virtual/2026/poster/153637",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/153637",
+      "url": "https://neurips.cc/media/PosterPDFs/NeurIPS%202026/153637.png",
+      "label": "NeurIPS 官方海报"
     }
   },
   "Jt45l0WVtc": {
@@ -28289,7 +28296,14 @@
     "arxiv_url": "https://arxiv.org/abs/2604.01762v1",
     "arxiv_title": "FourierMoE: Fourier Mixture-of-Experts Adaptation of Large Language Models",
     "arxiv_author_roster_hash": "8f6fbdaa537d6647906123e3af19075e7cd9025de19c5be1471c8e82c621507d",
-    "source_url": "https://api.datacite.org/dois/10.48550/arxiv.2604.01762"
+    "source_url": "https://api.datacite.org/dois/10.48550/arxiv.2604.01762",
+    "related_source": {
+      "title": "FourierMoE: Fourier Mixture-of-Experts Adaptation of Large Language Models",
+      "original_url": "https://openreview.net/forum?id=WJwzyoFMtf",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/151989",
+      "url": "https://neurips.cc/media/PosterPDFs/NeurIPS%202026/151989.png",
+      "label": "NeurIPS 官方海报"
+    }
   },
   "WN0djCTue9": {
     "arxiv_url": "https://arxiv.org/abs/2608.09907v2",
@@ -45742,6 +45756,13 @@
       "url": "https://heewoongnoh.github.io/MSP-LLM/",
       "label": "官方日程列出的资源",
       "evidence_url": "https://neurips.cc/virtual/2026/poster/148871"
+    },
+    "presentation_media": {
+      "title": "MSP-LLM: A Structured Large Language Model Framework for Inorganic Material Synthesis Planning",
+      "original_url": "https://neurips.cc/virtual/2026/poster/148871",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/148871",
+      "url": "https://neurips.cc/media/neurips-2026/Slides/148871.pdf",
+      "label": "NeurIPS 官方幻灯片"
     }
   },
   "uZIL1Rr7jG": {
@@ -71360,6 +71381,13 @@
       "url": "https://wjdghks950.github.io/mol.github.io/",
       "label": "官方日程列出的资源",
       "evidence_url": "https://neurips.cc/virtual/2026/poster/153187"
+    },
+    "presentation_media": {
+      "title": "Mixture of Layers: Dynamic Layer Routing for Visual Reasoning",
+      "original_url": "https://neurips.cc/virtual/2026/poster/153187",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/153187",
+      "url": "https://neurips.cc/media/PosterPDFs/NeurIPS%202026/153187.png",
+      "label": "NeurIPS 官方海报"
     }
   },
   "yLMGoDkvCM": {
@@ -87389,6 +87417,87 @@
       "label": "影像作品与电子艺术节资料",
       "evidence_url": "https://prtimes.jp/main/html/rd/p/000000098.000038825.html",
       "verified_at": "2026-12-04"
+    }
+  },
+  "u1sVK3I1mr": {
+    "related_source": {
+      "title": "Beyond Augmented-Action Surrogates for Multi-Expert Learning-to-Defer",
+      "original_url": "https://openreview.net/forum?id=u1sVK3I1mr",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/148942",
+      "url": "https://neurips.cc/media/PosterPDFs/NeurIPS%202026/148942.png",
+      "label": "NeurIPS 官方海报"
+    }
+  },
+  "UzN4X1bfUH": {
+    "related_source": {
+      "title": "DreamWorld: Unified World Modeling in Video Generation",
+      "original_url": "https://openreview.net/forum?id=UzN4X1bfUH",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/152177",
+      "url": "https://neurips.cc/media/PosterPDFs/NeurIPS%202026/152177.png",
+      "label": "NeurIPS 官方海报"
+    }
+  },
+  "BBvPhHF8Mj": {
+    "related_source": {
+      "title": "Rethinking Entropy Allocation in LLM-based ASR: Understanding the Dynamics between Speech Encoders and Large Language Models",
+      "original_url": "https://neurips.cc/virtual/2026/poster/154756",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/154756",
+      "url": "https://neurips.cc/media/PosterPDFs/NeurIPS%202026/154756.png",
+      "label": "NeurIPS 官方海报"
+    }
+  },
+  "luUDOdK0bX": {
+    "related_source": {
+      "title": "Mitigating Asymmetric Boundary Encroachment in Continual Learning of Vision-Language Models",
+      "original_url": "https://neurips.cc/virtual/2026/poster/149958",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/149958",
+      "url": "https://github.com/iLearn-Lab/NeurIPS26-ABE-CL-VLM",
+      "label": "官方日程列出的资源"
+    }
+  },
+  "s2GEGdj4Dh": {
+    "related_source": {
+      "title": "Decoupling is the Key: Scaling Deep Value Networks in Reinforcement Leanring",
+      "original_url": "https://openreview.net/forum?id=s2GEGdj4Dh",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/149216",
+      "url": "https://neurips.cc/media/PosterPDFs/NeurIPS%202026/149216.png",
+      "label": "NeurIPS 官方海报"
+    }
+  },
+  "QEnCFkoftS": {
+    "related_source": {
+      "title": "Variational Monte Carlo for Quantum Excited States via Nested Low-Rank Approximation",
+      "original_url": "https://openreview.net/forum?id=QEnCFkoftS",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/152810",
+      "url": "https://neurips.cc/media/neurips-2026/Slides/152810.pdf",
+      "label": "NeurIPS 官方幻灯片"
+    }
+  },
+  "vgqdqXYwsC": {
+    "related_source": {
+      "title": "RewardFlow: Can Action-Level Reward Be Estimated from State-Graph Topology in Agentic RL?",
+      "original_url": "https://neurips.cc/virtual/2026/poster/148702",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/148702",
+      "url": "https://neurips.cc/media/PosterPDFs/NeurIPS%202026/148702.png",
+      "label": "NeurIPS 官方海报"
+    }
+  },
+  "gIIcM35wXp": {
+    "related_source": {
+      "title": "The Reasoning Boundary Paradox: How Reinforcement Learning Constrains Language Models",
+      "original_url": "https://neurips.cc/virtual/2026/poster/150680",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/150680",
+      "url": "https://neurips.cc/media/PosterPDFs/NeurIPS%202026/150680.png",
+      "label": "NeurIPS 官方海报"
+    }
+  },
+  "uw0STVeH8D": {
+    "related_source": {
+      "title": "gHAWK: Structural Encoding for Scalable Training of Graph Neural Networks on Knowledge Graphs",
+      "original_url": "https://openreview.net/forum?id=uw0STVeH8D",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/148812",
+      "url": "https://neurips.cc/media/PosterPDFs/NeurIPS%202026/148812.png",
+      "label": "NeurIPS 官方海报"
     }
   }
 }

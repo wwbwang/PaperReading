@@ -210,13 +210,21 @@ class NeurIPSProgramTests(unittest.TestCase):
                 return documents[url]
 
             fetch = Mock(side_effect=fetch_document)
-            sync_presentation_ids([main, spotlight, dataset], tracks, path, papers=papers, fetch_poster=fetch)
+            spotlight_list = "https://neurips.cc/virtual/2026/loc/sydney/events/spotlights-2026"
+            listing = (b'<h1>Sydney Spotlights</h1>'
+                       b'<h3 class="event-title"><a href="/virtual/2026/poster/100">Earlier title</a></h3>'
+                       b'<h3 class="event-title"><a href="/virtual/2026/poster/101">Wrong title</a></h3>'
+                       b'<h3 class="event-title"><a href="/virtual/2026/poster/102">Withdrawn poster</a></h3>')
+            sync_presentation_ids([main, spotlight, dataset], tracks, path, papers=papers, fetch_poster=fetch,
+                                  fetch_spotlight=lambda url: listing if url == spotlight_list else b"")
             audit = json.loads(path.read_text())
             self.assertEqual(audit["iclr/2026"]["note"], "Other edition updated during the network check")
             edition = audit["neurips/2026"]
             self.assertEqual(edition["mainPosterPages"], {"mainlost01": pages["mainlost01"]})
             self.assertEqual(edition["datasetPosterPages"], {"dataset001": pages["dataset001"]})
             self.assertEqual(edition["groupIds"]["Poster"], ["01234abcde", "abcdefghij", "dataset001", "mainlost01"])
+            self.assertEqual(edition["groupIds"]["Spotlight"], ["01234abcde", "mainlost01"])
+            self.assertEqual(edition["groupEvidence"]["Spotlight"]["mainlost01"], spotlight_list + "#:~:text=Earlier%20title")
             self.assertEqual(edition["officialCounts"]["Poster"], 4)
             self.assertEqual(fetch.call_count, len(documents))
 

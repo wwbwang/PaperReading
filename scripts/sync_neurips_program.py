@@ -10,7 +10,7 @@ import sys
 import unicodedata
 from pathlib import Path
 from urllib.error import HTTPError, URLError
-from urllib.parse import urlsplit
+from urllib.parse import quote, urlsplit
 from urllib.request import build_opener
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
@@ -232,7 +232,35 @@ def recover_poster_pages(edition, scheduled, papers, fetch):
     return verified, pending
 
 
-def sync_presentation_ids(events, tracks, path, *, creative_posters=(), creative_pages=None, papers=(), fetch_poster=None):
+def recover_spotlight_pages(previous, posters, papers, fetch):
+    """Match venue Spotlight listings to verified individual poster pages."""
+    known = {forum: url for forum, url in previous.items() if forum in posters}
+    if not fetch or not posters:
+        return known
+    by_forum = {paper["id"]: paper for paper in papers}
+    by_event = {url.rsplit("/", 1)[-1]: by_forum[forum] for forum, url in posters.items() if forum in by_forum}
+    recovered = {}
+    for site in ("sydney", "atlanta", "paris"):
+        url = f"https://neurips.cc/virtual/2026/loc/{site}/events/spotlights-2026"
+        try:
+            document = fetch(url).decode()
+        except (URLError, TimeoutError, ConnectionError, IncompleteRead) as error:
+            print(f"NeurIPS Spotlight listing unavailable: {url}: {error}", file=sys.stderr, flush=True)
+            document = ""
+        rows = re.findall(r'<h3 class="event-title">\s*<a href="/virtual/2026/poster/(\d+)">([^<]+)</a>', document)
+        if f"{site.title()} Spotlights" not in document or not rows:
+            recovered.update({forum: link for forum, link in known.items() if link.startswith(url + "#")})
+            continue
+        for event_id, raw_title in rows:
+            if paper := by_event.get(event_id):
+                title = clean(raw_title)
+                if title_key(title) in map(title_key, (paper["title"], *paper.get("title_aliases", ()))):
+                    recovered[paper["id"]] = f"{url}#:~:text={quote(title, safe='').replace('-', '%2D')}"
+    return recovered
+
+
+def sync_presentation_ids(events, tracks, path, *, creative_posters=(), creative_pages=None, papers=(),
+                          fetch_poster=None, fetch_spotlight=None):
     if not path.is_file():
         return
     edition = json.loads(path.read_text())["neurips/2026"]
@@ -275,8 +303,15 @@ def sync_presentation_ids(events, tracks, path, *, creative_posters=(), creative
         for field, pages in poster_pages.items() if field in edition or pages
     }
     oral_pages = {forum: url for forum, url in edition.get("mainOralPages", {}).items() if forum not in scheduled_forums}
-    detail_only = {"Poster": {forum: url for pages in poster_pages.values() for forum, url in pages.items()},
-                   "Oral": oral_pages}
+    recovered_posters = {forum: url for pages in poster_pages.values() for forum, url in pages.items()}
+    evidence = neurips_research_links(events, tracks, 2026)
+    verified_posters = {**evidence["Poster"], **recovered_posters}
+    assigned = forums["Spotlight"] | forums["Oral"] | oral_pages.keys()
+    spotlights = recover_spotlight_pages(
+        edition.get("spotlightProgramPages", {}),
+        {forum: url for forum, url in verified_posters.items() if forum not in assigned},
+        papers, fetch_spotlight)
+    detail_only = {"Poster": recovered_posters, "Oral": oral_pages, "Spotlight": spotlights}
     for label, pages in detail_only.items():
         forums[label].update(pages)
     forums["Poster"].update(creative_posters)
@@ -289,7 +324,8 @@ def sync_presentation_ids(events, tracks, path, *, creative_posters=(), creative
         updated.update(saved_poster_pages)
     if pending_posters or "pendingPosterPages" in edition:
         updated["pendingPosterPages"] = dict(sorted(pending_posters.items()))
-    evidence = neurips_research_links(events, tracks, 2026)
+    if spotlights or "spotlightProgramPages" in edition:
+        updated["spotlightProgramPages"] = dict(sorted(spotlights.items()))
     for label, pages in detail_only.items():
         evidence[label].update(pages)
     evidence["Poster"].update(creative_pages or {})
@@ -315,6 +351,7 @@ def sync_presentation_ids(events, tracks, path, *, creative_posters=(), creative
                                        ("positionPosterPages", " Position "))
                   if poster_pages[field])
         + (f"另有 {len(oral_pages):,} 篇主赛道口头报告已通过官方单篇页面核对。" if oral_pages else "")
+        + (f"另有 {len(spotlights):,} 篇 Spotlight 已从各会场官方 Spotlight 名单核对。" if spotlights else "")
         + (f"另有 {len(pending_posters):,} 篇曾列于海报日程，当前场次待复查。" if pending_posters else "")
     )
     if any(edition.get(field) != values for field, values in updated.items()):
@@ -462,7 +499,7 @@ def supplement(year, cache):
                             and paper["status"] == "Poster" and paper.get("source") == "NeurIPS Creative AI 官方日程"}
         sync_presentation_ids(events, tracks, DATA / "presentations/ml.json",
                               creative_posters=creative_posters, creative_pages=creative_poster_pages(previous),
-                              papers=[*previous, *local], fetch_poster=cache.get)
+                              papers=[*previous, *local], fetch_poster=cache.get, fetch_spotlight=cache.get)
     forums = None
     for event in events:
         track = tracks.get(event["sourceurl"])
