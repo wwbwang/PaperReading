@@ -924,6 +924,8 @@ ICCV 2025 主会再核实 184 篇作者关键词，该届累计 630 篇。CoTrac
 
 独立恢复本轮备份的 218 个文件后，核对到 156,249 条论文，其中 103,006 条带原始关键词。
 
+12 月 4 日核对首批 500 篇 TPAMI 2025 的 IEEE 出版页面，补入 497 篇作者关键词及 4 个可搜索的出版题名变体。另有 3 篇的页面未列作者关键词，278 篇待查。新增记录逐条核对 DOI、IEEE 文章编号、题名和原始关键词。[NVDS+ 出版页](https://doi.org/10.1109/tpami.2024.3476387) · [Laser 作者关键词](https://ieeexplore.ieee.org/abstract/document/10857592/keywords)
+
 从 IEEE Xplore 为 WACV 2026 再核实 255 篇作者关键词，该届累计 366 篇。PointSt3R、Conditional Fréchet Distance、VLMs Guided Interpretable Decision Making 和 DuPLUS 的 IEEE 题名经 DOI、文章编号和完整署名核对后加入搜索。 [PointSt3R 出版登记](https://doi.org/10.1109/wacv61042.2026.00717) · [DuPLUS 作者关键词](https://ieeexplore.ieee.org/abstract/document/11492698/keywords)
 
 12 月 4 日补查 WACV 2026 其余 465 篇的 IEEE 页面，新增 253 篇作者关键词，该届 831 篇中有 619 篇提供作者关键词。212 篇的出版页面未提供该字段，词云从题名和摘要提取这些论文的主题。另核实 3 个可搜索的 IEEE 题名变体。独立恢复备份的 218 个文件后，核对到 156,249 篇论文，其中 101,517 篇有关键词。 [FlowMorph 作者关键词](https://ieeexplore.ieee.org/abstract/document/11492152/keywords)

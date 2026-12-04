@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T02:37:29.667088+00:00",
+  "generated_at": "2026-12-04T02:43:46.783654+00:00",
   "venues": 24,
   "datasets": [
     {
@@ -5725,13 +5725,13 @@
       "status": "available",
       "message": "已缓存公开记录；字段覆盖见下方统计。",
       "abstract_supplement": "library/abstracts/tpami-2025.jsonl",
-      "sha256": "ac2774c9cdc35a5fbc4958b5049761475f86271266c46e32a420310bd9b65c65",
+      "sha256": "8fa26c3d9018ab085b3249cdd06c40a2b3e481375401c6787ce6bbec96208ca1",
       "paper_count": 778,
       "preprint_abstract_count": 0,
       "abstract_count": 774,
       "external_abstract_count": 0,
       "author_count": 778,
-      "keyword_count": 0,
+      "keyword_count": 497,
       "scored_count": 0,
       "attempted_sources": [
         "https://api.crossref.org/journals/0162-8828/works?filter=from-pub-date%3A2025-01-01%2Cuntil-pub-date%3A2025-12-31%2Ctype%3Ajournal-article&rows=1000&cursor=%2A",
@@ -5741,8 +5741,9 @@
         "https://api.openalex.org/works?filter=primary_location.source.issn%3A0162-8828%2Cpublication_year%3A2025&per-page=200&page=4&select=doi%2Cabstract_inverted_index%2Cprimary_location",
         "https://api.openalex.org/works?filter=primary_location.source.issn%3A0162-8828%2Cpublication_year%3A2025&per-page=200&page=5&select=doi%2Cabstract_inverted_index%2Cprimary_location"
       ],
+      "keyword_supplement": "library/keywords/tpami-2025.jsonl",
       "manifest_path": "library/tpami/2025/manifest.json",
-      "manifest_sha256": "f60976a1973c2ec8b7f0563bbe2e51a9fd37c8a18341d4d9a514b9ffc69a1ea6",
+      "manifest_sha256": "7ff4d52e867c98a1c996fdf76a54b1aff18e3b99051c60f2ed973033311203fe",
       "raw_response_count": 6
     },
     {
