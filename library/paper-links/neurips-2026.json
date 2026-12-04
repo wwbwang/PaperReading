@@ -29123,7 +29123,21 @@
     "arxiv_url": "https://arxiv.org/abs/2611.11460v1",
     "arxiv_title": "Identifiable alignment of unpaired representations",
     "arxiv_author_roster_hash": "3740c99e0f2ecc054ba811eddb5ed77033acabcc7f5e1483b5f15f647d5d7975",
-    "source_url": "https://api.datacite.org/dois/10.48550/arxiv.2611.11460"
+    "source_url": "https://api.datacite.org/dois/10.48550/arxiv.2611.11460",
+    "related_source": {
+      "title": "Identifiable alignment of unpaired representations",
+      "original_url": "https://openreview.net/forum?id=XeeLVJHtXH",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/151829",
+      "url": "https://syrota.me/identifiable-alignment/",
+      "label": "官方日程列出的资源"
+    },
+    "presentation_media": {
+      "title": "Identifiable alignment of unpaired representations",
+      "original_url": "https://openreview.net/forum?id=XeeLVJHtXH",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/151829",
+      "url": "https://neurips.cc/media/PosterPDFs/NeurIPS%202026/151829.png",
+      "label": "NeurIPS 官方海报"
+    }
   },
   "XftlRnCnyu": {
     "arxiv_url": "https://arxiv.org/abs/2604.08209v1",
@@ -32152,6 +32166,13 @@
       "url": "https://zgp110.github.io/misspath-fm/",
       "label": "官方日程列出的资源",
       "evidence_url": "https://neurips.cc/virtual/2026/poster/151234"
+    },
+    "presentation_media": {
+      "title": "MissPath-FM: Flow Matching with Structured Priors for Partially Observed Time Series",
+      "original_url": "https://neurips.cc/virtual/2026/poster/151234",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/151234",
+      "url": "https://neurips.cc/media/PosterPDFs/NeurIPS%202026/151234.png",
+      "label": "NeurIPS 官方海报"
     }
   },
   "bvhaE5w1Z4": {
@@ -37738,7 +37759,14 @@
     "arxiv_url": "https://arxiv.org/abs/2602.06837v2",
     "arxiv_title": "Sharpness-Aware Hybrid Model Learning for Architecture-Agnostic Parameter Estimation",
     "arxiv_author_roster_hash": "76c01bb605d236f8a4977a4b560e09c1daa7f78203d9c948c7bdae32134d8c3a",
-    "source_url": "https://api.datacite.org/dois/10.48550/arxiv.2602.06837"
+    "source_url": "https://api.datacite.org/dois/10.48550/arxiv.2602.06837",
+    "related_source": {
+      "title": "Sharpness-Aware Hybrid Model Learning for Architecture-Agnostic Parameter Estimation",
+      "original_url": "https://neurips.cc/virtual/2026/poster/150246",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/150246",
+      "url": "https://neurips.cc/media/PosterPDFs/NeurIPS%202026/150246.png",
+      "label": "NeurIPS 官方海报"
+    }
   },
   "jej1VhaCQr": {
     "arxiv_url": "https://arxiv.org/abs/2610.16692v1",
@@ -87123,6 +87151,15 @@
       "version_submitted": "2026-12-02T14:58:51Z",
       "public_listing": "https://arxiv.org/list/cs.RO/new",
       "public_listing_sha256": "e4a3892271e2538a60c6c72eb540821c21060c708f5244d2d1dbc37dd2e35269"
+    }
+  },
+  "YT5exYsQq0": {
+    "related_source": {
+      "title": "BenchEvolver: Frontier Task Synthesis Via Solution-Centric Evolution",
+      "original_url": "https://neurips.cc/virtual/2026/poster/151737",
+      "evidence_url": "https://neurips.cc/virtual/2026/poster/151737",
+      "url": "https://benchevolver.github.io/",
+      "label": "官方日程列出的资源"
     }
   }
 }
