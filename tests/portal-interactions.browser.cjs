@@ -1,0 +1,345 @@
+// Requires a running PaperReading server and Playwright with Chromium installed.
+// Run one flow with: node --test --test-name-pattern=directory tests/portal-interactions.browser.cjs
+// On node02, the cached package also works without a project install:
+// npm exec --offline --package=playwright@1.45.0 -c 'NODE_PATH="$(dirname "$(dirname "$(command -v playwright)")")" node --test tests/portal-interactions.browser.cjs'
+const assert = require("node:assert/strict");
+const { after, before, test } = require("node:test");
+const { chromium } = require("playwright");
+
+let browser;
+before(async () => { browser = await chromium.launch(); });
+after(async () => { await browser?.close(); });
+
+async function openPage(t, path) {
+  const page = await browser.newPage({
+    baseURL: process.env.PAPERREADING_URL || "http://127.0.0.1:8000",
+    viewport: { width: 1440, height: 900 },
+  });
+  t.after(() => page.close());
+  await page.goto(path);
+  return page;
+}
+
+test("directory search and evidence follow the selected edition", async t => {
+  const page = await openPage(t, "/");
+  const query = page.locator("#venue-search");
+  const links = page.locator("tbody .edition-link:visible");
+  const notes = page.locator("#statistics-sources li:visible strong");
+  let requests = 0;
+  page.on("request", req => { if (new URL(req.url()).pathname === "/catalog.json") requests++; });
+
+  await query.fill("CVPR 2025");
+  assert.equal(await links.count(), 1);
+  assert.equal(await links.first().getAttribute("href"), "/cvpr/2025/");
+  await page.locator("#open-statistics").click();
+  await notes.first().waitFor();
+  assert.deepEqual(await notes.allTextContents(), ["CVPR 2025"]);
+  await query.fill("ＮＩＰＳ／２０２６年");
+  assert.deepEqual(await notes.allTextContents(), ["NeurIPS 2026"]);
+
+  await page.locator("#library-year").selectOption("2025");
+  assert.equal(await links.count(), 0);
+  assert.equal(await notes.count(), 0);
+  await page.locator("#use-search-year").click();
+  assert.deepEqual(await notes.allTextContents(), ["NeurIPS 2026"]);
+  await page.goBack();
+  await page.locator("#year-conflict").waitFor();
+  await query.fill("CVPR 2025–2027");
+  assert.deepEqual(await notes.allTextContents(), ["CVPR 2025"]);
+  await page.locator("#library-year").selectOption("all");
+  assert.deepEqual(await page.locator("thead [data-year]:visible").allTextContents(), ["2027", "2026", "2025"]);
+  assert.equal(requests, 1);
+});
+
+test("statistics panel follows Back and Forward while preserving the library filter", async t => {
+  const page = await openPage(t, "/");
+  const query = page.locator("#venue-search");
+  const guide = page.locator("#statistics-guide");
+  const evidence = guide.locator("#statistics-sources li:visible strong");
+
+  await query.fill("CVPR 2025");
+  await page.locator("#open-statistics").click();
+  await guide.locator("#statistics-sources li:visible").first().waitFor();
+  assert.deepEqual(await evidence.allTextContents(), ["CVPR 2025"]);
+  await page.goBack();
+  await page.locator("#statistics-guide:not([open])").waitFor();
+  assert.equal(new URL(page.url()).hash, "");
+  assert.equal(await query.inputValue(), "CVPR 2025");
+  await page.goForward();
+  await page.locator("#statistics-guide[open]").waitFor();
+  assert.deepEqual(await evidence.allTextContents(), ["CVPR 2025"]);
+
+  await guide.locator("summary").press("Enter");
+  await page.locator("#statistics-guide:not([open])").waitFor();
+  assert.equal(new URL(page.url()).hash, "");
+  await page.goBack();
+  await page.locator("#statistics-guide[open]").waitFor();
+  await page.goForward();
+  await page.locator("#statistics-guide:not([open])").waitFor();
+
+  await page.goto("/#statistics-guide");
+  await page.locator("#statistics-guide[open]").waitFor();
+});
+
+test("author search and filters survive Back and Forward across author changes", async t => {
+  const page = await openPage(t, "/authors/");
+  const { authors } = await (await page.request.get("/authors.json")).json();
+  const first = authors.find(author => author.verifiedCount > 0);
+  const second = authors.find(author => author.id !== first.id);
+  const paper = first.papers.find(paper => paper.identity === "verified");
+  const query = page.locator("#author-query");
+  const year = page.locator("#author-year");
+  const venue = page.locator("#author-venue");
+  const identity = page.locator("#identity-filter");
+  const unread = page.locator("#unread-only");
+  const paperLink = page.locator("#author-papers h3 a").getByText(paper.title, { exact: true });
+  const selectAuthor = name => page.locator("#author-list").getByText(name, { exact: true }).click();
+
+  assert.equal(await page.locator(".author-main").isVisible(), false);
+  await selectAuthor(first.name);
+  await query.fill(paper.title);
+  await query.press("Enter");
+  await paperLink.first().waitFor();
+  await query.fill("no-matching-paper-987654321");
+  await query.press("Tab");
+  assert.equal(await page.locator("#author-papers article").count(), 0);
+  await page.goBack();
+  await paperLink.first().waitFor();
+  assert.equal(await query.inputValue(), paper.title);
+  await page.goForward();
+  await page.locator("#author-papers .empty-state").waitFor();
+  assert.equal(await query.inputValue(), "no-matching-paper-987654321");
+
+  await page.goBack();
+  await year.selectOption(String(paper.year));
+  await venue.selectOption(paper.venue);
+  await identity.selectOption("all");
+  await unread.check();
+  await selectAuthor(second.name);
+  assert.equal(await query.inputValue(), "");
+  assert.equal(await year.inputValue(), "all");
+  assert.equal(await venue.inputValue(), "all");
+  assert.equal(await identity.inputValue(), "verified");
+  assert.equal(await unread.isChecked(), false);
+
+  await page.goBack();
+  await paperLink.first().waitFor();
+  assert.equal(new URL(page.url()).searchParams.get("author"), first.id);
+  assert.equal(await query.inputValue(), paper.title);
+  assert.equal(await year.inputValue(), String(paper.year));
+  assert.equal(await venue.inputValue(), paper.venue);
+  assert.equal(await identity.inputValue(), "all");
+  assert.equal(await unread.isChecked(), true);
+  await page.goBack();
+  assert.equal(await unread.isChecked(), false);
+  await page.goForward();
+  assert.equal(await unread.isChecked(), true);
+  await page.goForward();
+  assert.equal(new URL(page.url()).searchParams.get("author"), second.id);
+  assert.equal(await query.inputValue(), "");
+});
+
+test("Daily Papers returns to the expanded list and the paper that was opened", async t => {
+  const page = await openPage(t, "/");
+  const papers = Array.from({ length: 37 }, (_, index) => ({
+    key: `cvpr/2025/daily-${index + 1}`, title: `Daily paper ${index + 1}`,
+    venue: "cvpr", label: "CVPR", year: 2025, date_type: "published",
+  }));
+  await page.route("**/daily-papers/feed.json", route => route.fulfill({ json: {
+    through: "2026-11-30", days: [{ date: "2026-11-30", papers }, { date: "2026-11-29", papers: papers.slice(0, 3) }],
+  } }));
+  const paperUrl = "/cvpr/2025/?paper=daily-31";
+  await page.route(url => url.pathname + url.search === paperUrl,
+    route => route.fulfill({ contentType: "text/html", body: "<h1>Daily paper 31</h1>" }));
+  await page.goto("/daily-papers/");
+  const date = page.locator("#daily-date");
+  const rows = page.locator("#daily-list li");
+  const paperLink = rows.nth(30).locator("h2 a");
+
+  await page.locator("#daily-more").click();
+  assert.equal(await rows.count(), 37);
+  await date.selectOption("2026-11-29");
+  assert.equal(await rows.count(), 3);
+  await page.goBack();
+  await paperLink.waitFor();
+  assert.equal(await date.inputValue(), "2026-11-30");
+  await paperLink.scrollIntoViewIfNeeded();
+  const before = await paperLink.boundingBox();
+  await paperLink.click();
+  await page.getByRole("heading", { name: "Daily paper 31" }).waitFor();
+  await page.goBack();
+  await paperLink.waitFor();
+  assert.equal(await rows.count(), 37);
+  assert.equal(await page.locator("a:focus").getAttribute("href"), paperUrl);
+  const after = await paperLink.boundingBox();
+  assert.ok(Math.abs(after.y - before.y) < 10);
+});
+
+test("queue group menu closes when keyboard focus leaves the popup", async t => {
+  const page = await openPage(t, "/reading-list/");
+  await page.evaluate(async () => {
+    const { paperReadingState, browserStorage } = await import("/author-assets/paper-reading-state.mjs");
+    const reading = paperReadingState(browserStorage());
+    reading.createGroup("待复现");
+    reading.addPending("cvpr/2025/menu-test", "Menu paper", "CVPR");
+  });
+  await page.reload();
+  const trigger = page.getByRole("button", { name: "分组", exact: true });
+  const menu = page.getByRole("group", { name: "添加到待阅读分组" });
+
+  await trigger.press("Enter");
+  await menu.waitFor();
+  assert.equal(await menu.locator(":focus").innerText(), "待复现");
+  await page.keyboard.press("Tab");
+  assert.equal(await menu.locator(":focus").innerText(), "＋ 新建分组并加入");
+  await page.keyboard.press("Shift+Tab");
+  await page.keyboard.press("Shift+Tab");
+  await menu.waitFor({ state: "detached" });
+
+  await trigger.press("Enter");
+  await menu.waitFor();
+  await page.keyboard.press("Escape");
+  assert.equal(await trigger.evaluate(button => button === document.activeElement), true);
+});
+
+test("returning from a queued paper restores keyboard focus and the filter", async t => {
+  const page = await openPage(t, "/reading-list/");
+  const { days } = await (await page.request.get("/daily-papers/feed.json")).json();
+  const paper = days.find(day => day.papers.length).papers[0];
+  const group = await page.evaluate(async paper => {
+    const { paperReadingState, browserStorage } = await import("/author-assets/paper-reading-state.mjs");
+    const reading = paperReadingState(browserStorage());
+    const group = reading.createGroup("返回测试分组");
+    reading.addPending("cvpr/2025/queue-neighbor", "Queue neighbor", "CVPR", 1, [group.id]);
+    reading.addPending(paper.key, "Queue return test", paper.label, 2, [group.id]);
+    return group.id;
+  }, paper);
+  await page.reload();
+  const filter = page.locator("#reading-group");
+  const query = page.locator("#reading-query");
+  const paperLink = page.getByRole("link", { name: "Queue return test", exact: true });
+  const neighbor = page.getByRole("link", { name: "Queue neighbor", exact: true });
+  await filter.selectOption(group);
+  await query.fill("Queue");
+  await paperLink.press("Enter");
+  await page.locator(".reader h1").waitFor();
+  await page.goBack();
+  await paperLink.waitFor();
+  assert.equal(await paperLink.evaluate(link => link === document.activeElement), true);
+  assert.equal(await filter.inputValue(), group);
+  assert.equal(await query.inputValue(), "Queue");
+
+  await paperLink.press("Enter");
+  await page.getByRole("button", { name: "标为已读", exact: true }).click();
+  await page.goBack();
+  await neighbor.waitFor();
+  assert.equal(await paperLink.count(), 0);
+  assert.equal(await neighbor.evaluate(link => link === document.activeElement), true);
+  assert.equal(await filter.inputValue(), group);
+});
+
+test("queue undo stays in view and restores the paper's position and groups", async t => {
+  const page = await openPage(t, "/reading-list/");
+  const group = await page.evaluate(async () => {
+    const { paperReadingState, browserStorage } = await import("/author-assets/paper-reading-state.mjs");
+    const state = paperReadingState(browserStorage());
+    const a = state.createGroup("待复现"), b = state.createGroup("视频超分");
+    for (let i = 1; i <= 40; i++) {
+      state.addPending("cvpr/2025/check-" + i, "Queue paper " + i, "CVPR", i, i === 1 ? [a.id, b.id] : []);
+    }
+    return a.id;
+  });
+  await page.reload();
+  const rows = page.locator("#reading-list li");
+  const lastPaper = page.locator('[data-paper-key="cvpr/2025/check-1"]');
+  await lastPaper.locator('[data-reading-action="read"]').click();
+  assert.equal(await rows.count(), 39);
+  const box = await page.locator("#reading-feedback").boundingBox();
+  assert.ok(await page.evaluate(() => scrollY > 0));
+  assert.ok(box && box.y >= 0 && box.y + box.height <= page.viewportSize().height);
+  await page.locator("#undo-reading").click();
+  assert.equal(await rows.last().getAttribute("data-paper-key"), "cvpr/2025/check-1");
+  await page.locator("#reading-group").selectOption(group);
+  await lastPaper.locator('[data-reading-action="ungroup"]').click();
+  assert.equal(await rows.count(), 0);
+  await page.locator("#undo-reading").click();
+  assert.equal(await rows.count(), 1);
+  assert.equal(await lastPaper.locator(".reading-group-names").innerText(), "待复现 · 视频超分");
+});
+
+test("author filters, expanded results and reading position survive a round trip to a paper", async t => {
+  const page = await openPage(t, "/authors/");
+  await page.locator("#author-content").waitFor();
+  assert.ok(!await page.locator(".author-main").isVisible());
+  await page.locator("#author-list button").filter({ hasText: "王鑫涛" }).click();
+  const rows = page.locator("#author-papers article");
+  const query = page.locator("#author-query");
+  await query.fill("video");
+  await page.locator("#author-year").selectOption("2025");
+  await page.goBack();
+  assert.equal(await query.inputValue(), "video");
+  assert.equal(await page.locator("#author-year").inputValue(), "all");
+  await page.reload();
+  await rows.first().waitFor();
+  assert.equal(await query.inputValue(), "video");
+  await query.fill("");
+  await page.locator("#identity-filter").selectOption("all");
+  await page.locator("#load-more").click();
+  const count = await rows.count();
+  const card = rows.nth(30);
+  const key = await card.getAttribute("data-paper-key");
+  const link = card.locator("h3 a");
+  assert.equal(await link.getAttribute("target"), null);
+  await link.scrollIntoViewIfNeeded();
+  const before = await card.boundingBox();
+  await link.click();
+  await page.waitForURL("**/?paper=*");
+  await page.goBack();
+  await card.waitFor();
+  assert.equal(await rows.count(), count);
+  assert.equal(await page.locator("#identity-filter").inputValue(), "all");
+  assert.equal(await card.getAttribute("data-paper-key"), key);
+  assert.ok(Math.abs((await card.boundingBox()).y - before.y) < 16);
+});
+
+test("author bulk read explains the scope and preserves queued papers on cancel", async t => {
+  const page = await openPage(t, "/authors/?author=xintao-wang");
+  const rows = page.locator("#author-papers article");
+  const pending = rows.first().locator('[data-reading-action="pending"]');
+  await pending.click();
+  const bulk = page.locator("#mark-visible-read");
+  const total = Number((await bulk.innerText()).match(/\d+/)[0]);
+  const beyondPage = total - await rows.count();
+  let question;
+  page.once("dialog", dialog => { question = dialog.message(); return dialog.dismiss(); });
+  await bulk.click();
+  assert.ok(question.includes(`当前筛选的 ${total} 条`));
+  assert.ok(question.includes(`${beyondPage} 条尚未展开`));
+  assert.ok(question.includes("1 条也会从待阅读"));
+  assert.equal(await pending.getAttribute("aria-pressed"), "true");
+  const query = page.locator("#author-query");
+  await query.fill("diffusion");
+  await page.locator("#unread-only").check();
+  const matching = await rows.count();
+  assert.ok(matching > 1 && matching < total);
+  page.once("dialog", dialog => dialog.accept());
+  await bulk.click();
+  assert.equal(await rows.count(), 0);
+  await query.fill("");
+  assert.match(await bulk.innerText(), new RegExp(`将 ${total - matching} 条`));
+});
+
+test("author bylines expand to all names and stay open after a reading action", async t => {
+  const page = await openPage(t, "/authors/?author=radu-timofte");
+  const card = page.locator("#author-papers article").filter({ has: page.locator(".author-byline") }).first();
+  const summary = card.locator("summary");
+  const line = card.locator(".paper-authors");
+  const count = Number((await summary.innerText()).match(/\d+/)[0]);
+  assert.ok(count > 20);
+  assert.equal(await line.isVisible(), false);
+  await summary.click();
+  assert.equal((await line.innerText()).split(" · ").length, count);
+  assert.equal(await line.locator("strong").innerText(), "Radu Timofte");
+  await card.locator('[data-reading-action="pending"]').click();
+  assert.ok(await line.isVisible());
+});
