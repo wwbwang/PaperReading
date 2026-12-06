@@ -13,6 +13,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 from scripts.paper_keywords import keyword_search_text, public_author_names
 from scripts.paper_venues import VENUES
+from scripts.storage import file_lock
 from scripts.sync_library import Cache, clean, write_json
 
 
@@ -222,10 +223,11 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--refresh-profiles", action="store_true", help="Refresh public team bibliography evidence")
     args = parser.parse_args()
-    if args.refresh_profiles:
-        refresh_profiles(ROOT / "library/authors")
     from scripts.build_library import portal
-    portal()
+    with file_lock(ROOT / ".runtime/catalog.lock"):
+        if args.refresh_profiles:
+            refresh_profiles(ROOT / "library/authors")
+        portal()
 
 
 if __name__ == "__main__":

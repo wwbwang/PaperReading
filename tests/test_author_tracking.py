@@ -1,17 +1,41 @@
+import fcntl
 import json
 import sqlite3
+import sys
 import tempfile
 import unittest
 from contextlib import closing
 from pathlib import Path
 from unittest.mock import patch
 
+from scripts import author_tracking
 from scripts.author_tracking import build_tracking, classify, parse_profile_publications, parse_publications, refresh_profiles, title_key
 
 
 class AuthorTrackingTests(unittest.TestCase):
     profile = {"id": "dong", "aliases": ["Chao Dong", "董超"]}
     publication = {"title": "A Verified Paper", "url": "https://example.org/paper"}
+
+    def test_cli_holds_catalog_lock_during_refresh_and_publish(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            lock = root / ".runtime/catalog.lock"
+            calls = []
+
+            def assert_locked(step):
+                with lock.open("a+b") as handle, self.assertRaises(BlockingIOError):
+                    fcntl.flock(handle, fcntl.LOCK_EX | fcntl.LOCK_NB)
+                calls.append(step)
+
+            with patch.object(author_tracking, "ROOT", root), \
+                    patch.object(sys, "argv", ["author_tracking.py", "--refresh-profiles"]), \
+                    patch.object(author_tracking, "refresh_profiles", side_effect=lambda _: assert_locked("refresh")), \
+                    patch("scripts.build_library.portal", side_effect=lambda: assert_locked("publish")):
+                author_tracking.main()
+
+            self.assertEqual(calls, ["refresh", "publish"])
+            with lock.open("a+b") as handle:
+                fcntl.flock(handle, fcntl.LOCK_EX | fcntl.LOCK_NB)
 
     def test_public_identity_requires_both_name_and_explicit_publication_evidence(self):
         evidence = {title_key(self.publication["title"]): self.publication}
