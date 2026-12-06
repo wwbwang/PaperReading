@@ -10,6 +10,7 @@ import tempfile
 import unittest
 from contextlib import closing
 from pathlib import Path
+from types import SimpleNamespace
 from unittest.mock import patch
 
 from scripts import build_library as build
@@ -168,6 +169,33 @@ class LibraryBuildTests(unittest.TestCase):
                 self.assertEqual(response.read(), old)
                 self.assertEqual(page.read_text(encoding="utf-8"), new)
             self.assertEqual(list(page.parent.iterdir()), [page])
+
+    def test_portal_pages_only_uses_the_published_counts_and_preserves_unchanged_files(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            web, dist = root / "web", root / "web/dist"
+            dist.mkdir(parents=True)
+            (web / "portal").symlink_to(build.WEB / "portal", target_is_directory=True)
+            (root / "library").mkdir()
+            (root / "library/edition-notices.json").write_text("{}")
+            counts = build.decision_counts([], {"accepted": 8, "submitted": 32, "scope": "主会",
+                                                "sources": [{"url": "https://example.com/stats"}]})
+            entries = [{"venue": "cvpr", "year": 2027, "conference": "CVPR", "kind": "conference",
+                        "paperCount": 0, "status": "unavailable", **counts},
+                       {"venue": "tpami", "year": 2026, "conference": "TPAMI", "kind": "journal", "paperCount": 17}]
+            (dist / "catalog.json").write_text(json.dumps({"datasets": entries}))
+            (dist / "paper-aliases.json").write_text("{}")
+            # No paper snapshots or edition indexes exist in this fixture.
+            with patch.object(build, "ROOT", root), patch.object(build, "WEB", web), patch.object(build, "compress"):
+                build.build(SimpleNamespace(portal_pages_only=True))
+                page = (dist / "index.html").read_text()
+                self.assertIn('data-year="2026" data-readable><a class="edition-link" href="/tpami/2026/"', page)
+                self.assertIn('data-year="2027"><a class="edition-link" href="/cvpr/2027/"', page)
+                self.assertIn("暂无逐篇记录", page)
+                self.assertNotIn('href="/cvpr/2026/"', page)
+                files = {path: path.stat().st_mtime_ns for path in dist.rglob("*") if path.is_file()}
+                build.build(SimpleNamespace(portal_pages_only=True))
+                self.assertEqual(files, {path: path.stat().st_mtime_ns for path in files})
 
     def test_portal_asset_refresh_preserves_open_response_and_invalidates_old_gzip(self):
         with tempfile.TemporaryDirectory() as directory:

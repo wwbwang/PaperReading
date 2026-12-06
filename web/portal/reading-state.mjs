@@ -36,6 +36,32 @@ export function portalPaperAliases() {
   return data ? JSON.parse(data.textContent) : undefined;
 }
 
+// Keep a search edit together in Back/Forward history, alongside discrete filter changes.
+export function bindFilterHistory(key, input, { read, apply }) {
+  let typing = false;
+  function save(textEdit) {
+    const filters = read();
+    const previous = history.state?.[key];
+    if (previous && Object.keys(filters).every(field => filters[field] === previous[field])) return;
+    const state = { ...history.state, [key]: filters };
+    if (typing && textEdit) history.replaceState(state, "");
+    else history.pushState(state, "");
+    typing = textEdit;
+    apply(filters);
+  }
+  function restore() {
+    typing = false;
+    apply(history.state?.[key] ?? {});
+  }
+  input.addEventListener("input", () => save(true));
+  input.addEventListener("blur", () => { typing = false; });
+  input.addEventListener("keydown", event => { if (event.key === "Enter") typing = false; });
+  window.addEventListener("popstate", restore);
+  window.addEventListener("pageshow", event => { if (event.persisted) restore(); });
+  restore();
+  return () => save(false);
+}
+
 export function element(tag, text, className) {
   const node = document.createElement(tag);
   if (text !== undefined) node.textContent = text;

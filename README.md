@@ -51,6 +51,8 @@ node scripts/verify_presentations.mjs iccv/2025 Oral Highlight
 
 展示标签核验读取指定届次的已存档名单、逐篇证据和生成页面数据。它报告匹配数，并在发布快照过期、标题匹配有歧义或名单与标签不一致时退出失败。只有首页或作者追踪需要单独重建时，使用 `python scripts/build_library.py --portal-only`。
 
+已有本地网站时，只改门户页的 HTML、共享样式或原生 JS，可运行 `python scripts/build_library.py --portal-pages-only`。它复用已发布的目录和论文别名，保留各届论文数据及索引。
+
 审稿覆盖统计复用本机各届已核验的结果。首次运行会建立基线。后续只重算论文快照、审稿缓存、论坛映射、覆盖规则或发布来源有变化的届次。用 `python scripts/review_coverage.py` 查看报告，需显式复核全库时加 `--full`，确认后可加 `--write` 更新仓库报告。
 
 - [来源覆盖目录](library/catalog.json) 记录各届快照范围。镜像收录量、官方总投稿和录取数按各自来源标注。[统计来源](library/conference-statistics.json)

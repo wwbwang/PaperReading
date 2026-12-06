@@ -820,17 +820,96 @@ def publish_katex_styles(source, assets):
             temporary.replace(css_path)
 
 
-def portal():
-    entries, sections, datasets = [], [], []
-    aliases = paper_aliases(ROOT / "library")
-    write_json(WEB / "dist/paper-aliases.json", aliases)
+def portal_header(current):
+    links = []
+    for url, label in [("/", "论文库"), ("/daily-papers/", "Daily Papers"),
+                       ("/reading-list/", "待阅读"), ("/authors/", "作者跟踪")]:
+        active = ' aria-current="page"' if url == current else ""
+        links.append(f'<a href="{url}"{active}>{label}</a>')
+    return ('<header class="topbar"><a class="brand" href="/"><span class="brand-icon" aria-hidden="true">'
+            'P<span>r</span></span>PaperReading</a><nav aria-label="主导航">' + "".join(links) + '</nav></header>')
+
+
+def directory_cell(entry, year, notices):
+    missing = '<span class="edition-empty"><span aria-hidden="true">—</span><span class="sr-only">暂无本地论文</span></span>'
+    if entry is None:
+        return f'<td data-year="{year}">{missing}</td>'
+    count, venue = entry["paperCount"], entry["venue"]
+    note = ""
+    if entry["kind"] != "journal" and (count or entry.get("statistics")):
+        public = notices.get(f"{venue}/{year}", {}).get("public_submissions")
+        value, _ = conference_count_display(entry, "", public_submissions=public)
+        if not count:
+            note = '<small class="edition-note">暂无逐篇记录</small>'
+    elif count:
+        value = f'{count:,}<span> 篇</span>'
+    elif entry["status"] == "not_held":
+        value = "本年不举办"
+    else:
+        # Empty editions are small. Preserve the notice on the published year page,
+        # including publisher notices that are not in edition-notices.json.
+        folder = WEB / "dist" / venue / str(year)
+        build = json.loads((folder / "data-app-build.json").read_bytes())
+        meta = json.loads((folder / build["snapshot"]["path"]).read_bytes())["iclr"]
+        value = html.escape(meta.get("availabilityNotice", {}).get("label", "暂未获取"))
+    readable = " data-readable" if count else ""
+    label = html.escape(entry["conference"])
+    return (f'<td data-year="{year}"{readable}><a class="edition-link" href="/{venue}/{year}/">'
+            f'<span class="sr-only">{label} {year} · </span><span class="edition-value">{value}{note}</span>'
+            f'<span class="edition-arrow" aria-hidden="true">→</span></a>{"" if count else missing}</td>')
+
+
+def publish_portal_pages(entries, aliases):
+    years = list(reversed(YEARS))
+    editions = {(entry["venue"], entry["year"]): entry for entry in entries}
+    notices = json.loads((ROOT / "library/edition-notices.json").read_bytes())
+    rows = []
+    for venue, (label, kind, name, homepage) in VENUES.items():
+        kind_label = {"conference": "会议", "journal": "期刊", "workshop": "Workshop"}[kind]
+        cells = "".join(directory_cell(editions.get((venue, year)), year, notices) for year in years)
+        rows.append(f'<tr data-kind="{kind}"><th scope="row"><div class="venue-heading">'
+                    f'<span class="venue-label">{html.escape(label)}</span><span class="venue-kind">{kind_label}</span>'
+                    f'<a class="venue-site" href="{html.escape(homepage)}" target="_blank" rel="noopener noreferrer" '
+                    f'aria-label="{html.escape(label)} 官方网站（新窗口）">官网 <span aria-hidden="true">↗</span></a></div>'
+                    f'<span class="venue-name">{html.escape(name)}</span></th>{cells}</tr>')
+    template = (WEB / "portal/index.html").read_text()
+    template = template.replace("__PORTAL_HEADER__", portal_header("/"))
+    template = template.replace("__VENUE_COUNT__", str(len(VENUES)))
+    for kind in ("conference", "journal", "workshop"):
+        template = template.replace(f"__{kind.upper()}_COUNT__", str(sum(v[1] == kind for v in VENUES.values())))
+    template = template.replace("__YEAR_OPTIONS__", "".join(f"<option>{year}</option>" for year in years))
+    template = template.replace("__YEAR_HEADERS__", "".join(f'<th scope="col" data-year="{year}">{year}</th>' for year in years))
+    dist = WEB / "dist"
+    pages = {"index.html": template.replace("__VENUE_ROWS__", "\n".join(rows))}
+
     # The single-paper template still has placeholders for the server to expand.
     inline_aliases = (json.dumps(aliases, ensure_ascii=False, separators=(",", ":"))
                       .replace("<", r"\u003c").replace("__", r"\u005f\u005f"))
+    for source, destination, current in [("paper-reader.html", "_paper-reader.html", None),
+                                         ("authors.html", "authors/index.html", "/authors/"),
+                                         ("reading-list.html", "reading-list/index.html", "/reading-list/"),
+                                         ("daily-papers.html", "daily-papers/index.html", "/daily-papers/")]:
+        page = (WEB / "portal" / source).read_text().replace("__PORTAL_HEADER__", portal_header(current))
+        pages[destination] = page.replace("__PAPER_ALIASES__", inline_aliases)
+    for destination, content in pages.items():
+        output = dist / destination
+        output.parent.mkdir(exist_ok=True)
+        if not output.is_file() or output.read_bytes() != content.encode("utf-8"):
+            publish_html(output, content)
+        compress(output, brotli=destination == "index.html")
+    for asset in ["library.css", "reading-state.mjs", "portal.js", "authors.js", "reading-list.js", "paper-title.mjs", "daily-papers.js"]:
+        source, output = WEB / "portal" / asset, dist / asset
+        if not output.is_file() or source.read_bytes() != output.read_bytes():
+            publish_asset(source, output)
+        compress(output)
+
+
+def portal():
+    entries, datasets = [], []
+    aliases = paper_aliases(ROOT / "library")
+    write_json(WEB / "dist/paper-aliases.json", aliases)
     statistics = json.loads((ROOT / "library/conference-statistics.json").read_text())
-    notices = json.loads((ROOT / "library/edition-notices.json").read_text())
-    for venue, (label, kind, name, homepage) in VENUES.items():
-        cards = []
+    for venue, (label, kind, _, _) in VENUES.items():
         for year in reversed(YEARS):
             folder = WEB / "dist" / venue / str(year)
             if not folder.exists():
@@ -840,29 +919,12 @@ def portal():
             data = json.loads((folder / build["snapshot"]["path"]).read_text())
             meta, rows = data["iclr"], data["queries"]["papers"]["rows"]
             datasets.append(({**meta, "venue": venue, "year": year}, rows))
-            status = meta.get("datasetStatus", "available")
             entry = {"conference": label, "venue": venue, "kind": kind, "year": year, "paperCount": len(rows),
-                     "status": status, "reviewCount": sum(r["rating_count"] for r in rows), "url": f"/{venue}/{year}/"}
+                     "status": meta.get("datasetStatus", "available"), "reviewCount": sum(r["rating_count"] for r in rows),
+                     "url": f"/{venue}/{year}/"}
             entry.update(decision_counts(rows, statistics.get(f"{venue}/{year}")))
             entries.append(entry)
-            text = f'{len(rows):,}<span> 篇</span>' if rows else {"not_held": "本年不举办", "unavailable": "暂未获取"}.get(status, "暂未获取")
-            if kind != "journal" and (rows or entry.get("statistics")):
-                public_submissions = notices.get(f"{venue}/{year}", {}).get("public_submissions")
-                text, _ = conference_count_display(entry, meta.get("source", ""), public_submissions=public_submissions)
-            if meta.get("availabilityNotice") and not entry.get("statistics"):
-                text = html.escape(meta["availabilityNotice"]["label"])
-            cards.append(f'<a class="year-card" data-year="{year}" data-status="{status}" href="/{venue}/{year}/">'
-                         f'<span class="sr-only">{html.escape(label)} </span><span class="year-heading">{year}</span> '
-                         f'<span class="year-count">{text}</span><span class="year-arrow" aria-hidden="true">↗</span></a>')
-        type_label = {"conference": "会议", "journal": "期刊", "workshop": "Workshop"}[kind]
-        column_label = "收录论文" if kind == "journal" else "论文统计"
-        sections.append(f'<article class="conference" data-kind="{kind}"><div class="conference-header"><div><span class="conference-tag">{type_label}</span><h3>{html.escape(label)}</h3></div><a class="availability" href="{html.escape(homepage)}" target="_blank" rel="noopener noreferrer" aria-label="{html.escape(label)} 官方网站">官网 ↗</a></div><p class="venue-name">{html.escape(name)}</p><div class="year-columns" aria-hidden="true"><span>年份</span><span>{column_label}</span></div><div class="year-grid">{"".join(cards)}</div></article>')
-    template = (WEB / "portal/index.html").read_text()
-    template = template.replace("__VENUE_COUNT__", str(len(VENUES)))
-    for kind in ("conference", "journal", "workshop"):
-        template = template.replace(f"__{kind.upper()}_COUNT__", str(sum(v[1] == kind for v in VENUES.values())))
-    publish_html(WEB / "dist/index.html", template.replace("__VENUE_CARDS__", "\n".join(sections)))
-    publish_asset(WEB / "portal/library.css", WEB / "dist/library.css")
+    publish_portal_pages(entries, aliases)
     tools = ROOT / "tools/reader"
     if not (tools / "node_modules/esbuild/package.json").is_file():
         subprocess.run(["npm", "ci", "--prefix", str(tools), "--no-audit", "--no-fund"], check=True)
@@ -870,16 +932,6 @@ def portal():
         subprocess.run(["node", str(tools / "build.mjs"), staging], check=True)
         for name in ["reader.js", "reader.css"]:
             (Path(staging) / name).replace(WEB / "dist" / name)
-    for template, destination in [("paper-reader.html", "_paper-reader.html"),
-                                  ("authors.html", "authors/index.html"),
-                                  ("reading-list.html", "reading-list/index.html"),
-                                  ("daily-papers.html", "daily-papers/index.html")]:
-        page = (WEB / "portal" / template).read_text()
-        output = WEB / "dist" / destination
-        output.parent.mkdir(exist_ok=True)
-        publish_html(output, page.replace("__PAPER_ALIASES__", inline_aliases))
-    for asset in ["reading-state.mjs", "portal.js", "authors.js", "reading-list.js", "paper-title.mjs", "daily-papers.js"]:
-        publish_asset(WEB / "portal" / asset, WEB / "dist" / asset)
     author_assets = WEB / "dist/author-assets"
     author_assets.mkdir(exist_ok=True)
     katex_source = WEB / "src/content/assets/katex"
@@ -905,13 +957,23 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--venues", nargs="+", choices=list(VENUES), default=list(VENUES))
     parser.add_argument("--years", nargs="+", type=int, choices=YEARS, default=YEARS)
-    parser.add_argument("--portal-only", action="store_true")
+    mode = parser.add_mutually_exclusive_group()
+    mode.add_argument("--portal-only", action="store_true")
+    mode.add_argument("--portal-pages-only", action="store_true",
+                      help="Rebuild portal templates, CSS and plain JS from the published catalog and aliases")
     args = parser.parse_args()
     with file_lock(ROOT / ".runtime/catalog.lock"):
         build(args)
 
 
 def build(args):
+    if args.portal_pages_only:
+        dist = WEB / "dist"
+        catalog, aliases = dist / "catalog.json", dist / "paper-aliases.json"
+        if not catalog.is_file() or not aliases.is_file():
+            raise SystemExit("Portal data has not been published. Build the library first.")
+        publish_portal_pages(json.loads(catalog.read_bytes())["datasets"], json.loads(aliases.read_bytes()))
+        return
     for edition in (ROOT / ".runtime/retired-editions").glob("library-build-*"):
         clear_retired_edition(edition)
     if not args.portal_only:
