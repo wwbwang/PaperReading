@@ -21,11 +21,17 @@ const dateLabels = {
   "published-online": "在线出版", published: "出版", issued: "出版", created: "首次登记",
 };
 const pageSize = 30;
+const viewKey = "paperreadingDaily";
 let allDays = [], days = [];
 let shown = pageSize;
 
 function showStorageStatus() {
   storageStatus.textContent = reading.available ? "" : "浏览器存储不可用，阅读状态仅在当前页面有效。";
+}
+
+function saveView(position = {}) {
+  const view = { date: date.value, venue: venue.value, shown, ...position };
+  history.replaceState({ ...history.state, [viewKey]: view }, "");
 }
 
 function paperCard(paper) {
@@ -38,6 +44,10 @@ function paperCard(paper) {
   link.dataset.readingAction = "open";
   const [, , id] = paper.key.split("/");
   link.href = `/${paper.venue}/${paper.year}/?paper=${encodeURIComponent(id)}`;
+  link.addEventListener("click", event => {
+    if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+    saveView({ paper: paper.key, offset: card.getBoundingClientRect().top });
+  });
   const copy = element("button", "复制题目", "copy-title");
   copy.type = "button";
   copy.dataset.readingAction = "copy";
@@ -126,7 +136,16 @@ function selectDay(value, push = false) {
     else url.searchParams.delete("venue");
     if (url.href !== location.href) history.pushState(null, "", url);
   }
+  const saved = push ? null : history.state?.[viewKey];
+  const view = saved?.date === date.value && saved.venue === venue.value ? saved : null;
+  if (Number.isSafeInteger(view?.shown) && view.shown > pageSize) shown = view.shown;
   render();
+  if (view?.paper && Number.isFinite(view.offset)) {
+    const card = list.querySelector(`[data-paper-key="${CSS.escape(view.paper)}"]`);
+    if (!card) return;
+    window.scrollTo({ top: window.scrollY + card.getBoundingClientRect().top - view.offset, behavior: "instant" });
+    card.querySelector("h2 a").focus({ preventScroll: true });
+  }
 }
 
 function selectVenue(day, push) {
@@ -151,15 +170,25 @@ date.addEventListener("change", () => selectDay(date.value, true));
 older.addEventListener("click", () => selectDay(days[date.selectedIndex + 1].date, true));
 newer.addEventListener("click", () => selectDay(days[date.selectedIndex - 1].date, true));
 venue.addEventListener("change", () => selectVenue(date.value, true));
-hideRead.addEventListener("change", () => { reading.setHideRead(hideRead.checked); shown = pageSize; render(); });
+hideRead.addEventListener("change", () => {
+  reading.setHideRead(hideRead.checked);
+  shown = pageSize;
+  saveView();
+  render();
+});
 more.addEventListener("click", () => {
   const firstNew = list.children.length;
   shown += pageSize;
+  saveView();
   render();
   list.children[firstNew]?.querySelector("a")?.focus();
 });
 window.addEventListener("popstate", () => { if (allDays.length) restoreLocation(); });
-window.addEventListener("pageshow", event => { if (event.persisted) refreshReading(); });
+window.addEventListener("pageshow", event => {
+  if (!event.persisted || !allDays.length) return;
+  hideRead.checked = reading.hideRead;
+  restoreLocation();
+});
 window.addEventListener("storage", event => {
   if (event.key === null || event.key === AUTHOR_PREFERENCES_KEY || event.key === HIDE_READ_PAPERS_KEY
       || event.key.startsWith(PAPER_READING_PREFIX)) refreshReading();

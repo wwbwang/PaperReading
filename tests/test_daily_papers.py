@@ -86,7 +86,13 @@ class DailyPapersTests(unittest.TestCase):
             versions = folder / "raw/versions"
             versions.mkdir()
             (versions / hashlib.sha256(raw).hexdigest()).write_bytes(raw)
-            (folder / "raw" / hashlib.sha256(url.encode()).hexdigest()).write_bytes(b'{"message":{}}')
+            current = b'{"message":{"items":[]}}'
+            (folder / "raw" / hashlib.sha256(url.encode()).hexdigest()).write_bytes(current)
+            self.assertEqual(daily_papers(root, [(meta, rows)], today), result)
+            (folder / "manifest.json").write_text(json.dumps({
+                "sources": [{"url": url, "sha256": hashlib.sha256(current).hexdigest()}],
+                "retained_publication_sources": [{"url": url, "sha256": hashlib.sha256(raw).hexdigest()}],
+            }))
             self.assertEqual(daily_papers(root, [(meta, rows)], today), result)
         self.assertEqual(result["through"], "2026-11-29")
         self.assertEqual([(entry["date"], [(p["key"], p["date_type"]) for p in entry["papers"]])

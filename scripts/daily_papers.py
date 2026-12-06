@@ -8,8 +8,11 @@ import json
 import logging
 import os
 from pathlib import Path
+import sys
 import tempfile
 
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT))
 from scripts.abstract_backfill import read_entries
 from scripts.paper_venues import valid_dataset
 from scripts.raw_sources import source_bytes
@@ -33,10 +36,11 @@ def crossref_dates(folder, dois, today):
     if not dois or not manifest.is_file():
         return {}
     dates = {}
-    for source in json.loads(manifest.read_bytes()).get("sources", []):
-        url = source["url"]
-        if not url.startswith("https://api.crossref.org/"):
-            continue
+    metadata = json.loads(manifest.read_bytes())
+    sources = {(source["url"], source.get("sha256")): source
+               for field in ("sources", "retained_publication_sources") for source in metadata.get(field, [])
+               if source["url"].startswith("https://api.crossref.org/")}
+    for source in sources.values():
         content = source_bytes(folder / "raw", source)
         if content is None:
             continue
@@ -167,5 +171,4 @@ def refresh_daily_feed_periodically(library, dist, stop):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.parse_args()
-    root = Path(__file__).resolve().parents[1]
-    refresh_daily_feed(root / "library", root / "web/dist", datetime.now(timezone.utc).date())
+    refresh_daily_feed(ROOT / "library", ROOT / "web/dist", datetime.now(timezone.utc).date())
