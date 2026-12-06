@@ -22,8 +22,21 @@
         <p id="storage-status" class="state-message" role="status"></p>
       </nav>
       <div class="author-main" hidden>
-      <section class="author-profile" aria-label="作者档案"><div class="profile-top"><div id="author-avatar" class="avatar" aria-hidden="true"></div><div><h2><span id="author-name"></span><span id="author-name-en" class="name-en"></span></h2><p id="author-affiliation"></p></div><div class="profile-actions"><button id="follow-author" type="button" aria-pressed="true">已关注</button></div></div><div id="author-topics" class="topic-tags"></div><div id="author-links" class="profile-links"></div></section>
-      <form id="author-filters" class="author-filters" role="search" aria-label="筛选作者论文"><label>搜索论文<input type="search" id="author-query" placeholder="在当前作者的论文标题中查找…"></label><label>年份<select id="author-year"><option value="all">全部年份</option><option>2027</option><option>2026</option><option>2025</option></select></label><label>会议 / 期刊<select id="author-venue"><option value="all">全部来源</option></select></label><label>身份核实<select id="identity-filter"><option value="verified">已核实</option><option value="candidate">同名待核实</option><option value="all">全部记录</option></select></label><label class="check-label"><input type="checkbox" id="unread-only">仅看未读</label></form>
+      <section class="author-profile" aria-label="作者档案">
+        <div class="profile-top">
+          <div id="author-avatar" class="avatar" aria-hidden="true"></div>
+          <div><h2><span id="author-name"></span><span id="author-name-en" class="name-en"></span></h2><p id="author-affiliation"></p></div>
+          <div class="profile-actions"><button id="follow-author" type="button" aria-pressed="true">已关注</button></div>
+        </div>
+        <div class="profile-resources"><div id="author-topics" class="topic-tags"></div><div id="author-links" class="profile-links"></div></div>
+      </section>
+      <form id="author-filters" class="author-filters" role="search" aria-label="筛选作者论文" autocomplete="off">
+        <label>搜索论文<input type="search" id="author-query" placeholder="查找当前作者的论文标题"></label>
+        <label>年份<select id="author-year"><option value="all">全部年份</option><option>2027</option><option>2026</option><option>2025</option></select></label>
+        <label>会议 / 期刊<select id="author-venue"><option value="all">全部来源</option></select></label>
+        <label>身份核实<select id="identity-filter"><option value="verified">已核实</option><option value="candidate">同名待核实</option><option value="all">全部记录</option></select></label>
+        <label class="check-label"><input type="checkbox" id="unread-only">仅看未读</label>
+      </form>
       <div class="results-heading"><p id="paper-count" role="status"></p><button id="mark-visible-read" type="button">将筛选结果标为已读</button></div>
       <div id="author-papers"></div><button id="load-more" class="load-more" type="button" hidden>显示更多</button>
       <p class="small-note">已读和关注状态保存在当前浏览器，不跨设备同步。论文库重建时重新关联作者记录；不会自动抓取匿名作者信息或发送通知。</p>

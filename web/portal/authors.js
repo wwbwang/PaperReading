@@ -1,4 +1,4 @@
-import { readingState, element, externalLink, portalPaperAliases } from "/reading-state.mjs";
+import { bindFilterHistory, readingState, element, externalLink, portalPaperAliases } from "/reading-state.mjs";
 import { browserStorage, paperReadingState, AUTHOR_PREFERENCES_KEY, PAPER_READING_PREFIX } from "/author-assets/paper-reading-state.mjs";
 import { openReadingGroupMenu } from "/author-assets/reading-group-menu.mjs";
 import { renderPaperTitle } from "/paper-title.mjs";
@@ -6,7 +6,9 @@ import { copyText } from "/author-assets/copy-text.mjs";
 
 const $ = selector => document.querySelector(selector);
 const authorButtons = new Map();
-let data, author, state, reading, filtered = [], limit = 30;
+const viewKey = "paperreadingAuthor";
+const pageSize = 30;
+let data, author, authorNames, state, reading, readKeys, filtered = [], limit = pageSize;
 let drag = null, dragFrame = 0, suppressClick = false;
 const normalize = value => value.normalize("NFKC").toLocaleLowerCase().replace(/[^\p{L}\p{N}]/gu, "");
 function storageStatus() { $("#storage-status").textContent = state.available && reading.available ? "" : "浏览器存储不可用，本次已读与关注更改仅在当前页面有效。"; }
@@ -21,9 +23,10 @@ function updateAuthorButton(item) {
   const { button, status } = authorButtons.get(item.id);
   if (item === author) button.setAttribute("aria-current", "true");
   else button.removeAttribute("aria-current");
-  const unread = item.papers.filter(paper => paper.identity === "verified" && !reading.isRead(paper.key)).length;
+  const unread = item.papers.filter(paper => paper.identity === "verified" && !readKeys.has(paper.key)).length;
   const label = state.follows(item.id) ? `${unread} 未读` : "未关注";
-  status.textContent = `${label} · 共 ${item.verifiedCount}`;
+  const text = `${label} · 共 ${item.verifiedCount}`;
+  if (status.textContent !== text) status.textContent = text;
 }
 function applyAuthorOrder() {
   $("#author-list").append(...state.authorOrder.map(id => authorButtons.get(id).row));
@@ -44,7 +47,7 @@ function buildAuthorList() {
     button.setAttribute("aria-keyshortcuts", "Alt+ArrowUp Alt+ArrowDown");
     button.append(name, status);
     button.addEventListener("click", event => {
-      if ((!suppressClick || event.detail === 0) && item !== author) setAuthor(item);
+      if ((!suppressClick || event.detail === 0) && item !== author) selectAuthor(item);
     });
     button.addEventListener("keydown", event => {
       if (!event.altKey || !["ArrowUp", "ArrowDown"].includes(event.key)) return;
@@ -98,43 +101,118 @@ function endDrag(event) {
   const target = active && event.type === "pointerup" && authorRowAt(event);
   if (target && target !== row) moveAuthor(id, Array.from($("#author-list").children).indexOf(target));
 }
-function setAuthor(selected, push = true) {
-  limit = 30;
+function selectAuthor(item) {
+  if (author) saveView({ scrollY: window.scrollY });
+  const url = new URL(location.href);
+  url.searchParams.set("author", item.id);
+  history.pushState(null, "", url);
+  applyView({});
+  const profile = $(".author-profile");
+  if (profile.getBoundingClientRect().top < 0) profile.scrollIntoView({ block: "start" });
+}
+
+function showProfile(selected) {
   const previous = author;
   author = selected;
   $(".author-main").hidden = !author;
-  $("#author-filters").reset();
   if (previous) updateAuthorButton(previous);
   if (!author) {
     document.title = "作者跟踪 · PaperReading";
     return;
   }
-  if (push) {
-    const url = new URL(location.href);
-    url.searchParams.set("author", author.id);
-    history.pushState(null, "", url);
-  }
+  updateAuthorButton(author);
+  authorNames = new Set([author.name, author.name_en, ...(author.aliases ?? [])].filter(Boolean).map(normalize));
   document.title = `${author.name} · 作者跟踪 · PaperReading`;
   $("#author-name").textContent = author.name;
   $("#author-name-en").textContent = author.name_en === author.name ? "" : author.name_en;
   $("#author-avatar").textContent = author.initials;
   $("#author-affiliation").textContent = [author.affiliation, author.department].filter(Boolean).join(" · ");
   $("#author-topics").replaceChildren(...author.topics.map(topic => element("span", topic)));
-  const links = [["作者主页 ↗", author.profile_url], ["团队主页 ↗", author.team_url], ["论文目录 ↗", author.publications_url]];
-  $("#author-links").replaceChildren(...links.filter(([, url]) => url).map(([label, url]) => externalLink(label, url)));
+  const links = new Map();
+  for (const [label, url] of [["作者主页", author.profile_url], ["团队主页", author.team_url], ["论文目录", author.publications_url]]) {
+    if (url) links.set(url, links.has(url) ? `${links.get(url)} / ${label}` : label);
+  }
+  $("#author-links").replaceChildren(...Array.from(links, ([url, label]) => externalLink(`${label} ↗`, url)));
   const venues = [...new Map(author.papers.map(paper => [paper.venue, paper.venueLabel])).entries()].sort((a, b) => a[1].localeCompare(b[1]));
   $("#author-venue").replaceChildren(new Option("全部来源", "all"), ...venues.map(([value, label]) => new Option(label, value)));
-  followButton();storageStatus();render();
+  followButton();
 }
-function paperCard(paper) {
+
+function readFilters() {
+  return { query: $("#author-query").value, year: $("#author-year").value, venue: $("#author-venue").value,
+    identity: $("#identity-filter").value, unread: $("#unread-only").checked };
+}
+
+function saveView(position) {
+  history.replaceState({ ...history.state, [viewKey]: { ...readFilters(), limit, ...position } }, "");
+}
+
+function rememberPosition(card) {
+  if (!author) return;
+  const position = { scrollY: window.scrollY };
+  if (card) {
+    position.paper = card.dataset.paperKey;
+    position.offset = card.getBoundingClientRect().top;
+  }
+  saveView(position);
+}
+
+function applyView(saved) {
+  const id = new URLSearchParams(location.search).get("author");
+  const selected = data.authors.find(item => item.id === id);
+  if (selected !== author) showProfile(selected);
+  if (!author) return;
+  $("#author-query").value = saved.query ?? "";
+  for (const [selector, value, fallback] of [
+    ["#author-year", saved.year, "all"], ["#author-venue", saved.venue, "all"],
+    ["#identity-filter", saved.identity, "verified"],
+  ]) {
+    const control = $(selector);
+    control.value = value ?? fallback;
+    if (control.selectedIndex < 0) control.value = fallback;
+  }
+  $("#unread-only").checked = saved.unread === true;
+  limit = Number.isSafeInteger(saved.limit) && saved.limit >= pageSize ? saved.limit : pageSize;
+  render();
+  if (Number.isFinite(saved.scrollY)) {
+    const card = saved.paper && $(`#author-papers [data-paper-key="${CSS.escape(saved.paper)}"]`);
+    const top = card && Number.isFinite(saved.offset) ? window.scrollY + card.getBoundingClientRect().top - saved.offset : saved.scrollY;
+    window.scrollTo({ top, behavior: "instant" });
+    if (card) card.querySelector("h3 a").focus({ preventScroll: true });
+  }
+}
+function paperByline(paper, expanded) {
+  const names = paper.authors;
+  const matches = paper.identity === "verified" ? names.filter(name => authorNames.has(normalize(name))) : [];
+  const tracked = matches.length === 1 ? matches[0] : null;
+  const line = element("p", undefined, "paper-authors");
+  if (tracked) {
+    const index = names.indexOf(tracked);
+    if (index > 0) line.append(names.slice(0, index).join(" · ") + " · ");
+    line.append(element("strong", tracked));
+    if (index + 1 < names.length) line.append(" · " + names.slice(index + 1).join(" · "));
+  } else {
+    line.textContent = names.join(" · ");
+  }
+  if (names.length <= 20) return line;
+  const details = element("details", undefined, "author-byline");
+  const summary = element("summary", `${names.length} 位作者`);
+  if (tracked) summary.append(" · 含 ", element("strong", tracked));
+  details.append(summary, line);
+  details.open = expanded;
+  return details;
+}
+
+function paperCard(paper, expanded) {
   const card = element("article", undefined, "paper-item");
   card.dataset.paperKey = paper.key;
-  const body = element("div"), meta = element("div", undefined, "paper-meta");
+  const meta = element("div", undefined, "paper-meta");
   meta.append(element("span", `${paper.venueLabel} ${paper.year}`), element("span", paper.identity === "verified" ? "已核实" : "同名待核实", `identity-tag ${paper.identity}`), element("span", paper.status));
   if (paper.rating_count) meta.append(element("span", `均分 ${Number(paper.rating_mean).toFixed(2)} · ${paper.rating_count} 位评分`));
-  const title = element("h3"), titleText = paper.paper_url ? externalLink("", paper.paper_url) : element("span");
+  const title = element("h3"), titleText = element("a");
+  titleText.href = `/${paper.venue}/${paper.year}/?${new URLSearchParams({ paper: paper.id })}`;
+  titleText.addEventListener("click", () => rememberPosition(card));
   renderPaperTitle(titleText, paper.title);
-  if (paper.paper_url) titleText.append(document.createTextNode(" ↗"));
   title.append(titleText);
   const links = element("div", undefined, "paper-links");
   const copyTitle = element("button", "复制题目", "copy-title");
@@ -154,12 +232,10 @@ function paperCard(paper) {
   if (paper.pdf_url) links.append(externalLink("论文 PDF ↗", paper.pdf_url));
   if (paper.arxiv_url && paper.arxiv_url !== paper.paper_url) links.append(externalLink("arXiv ↗", paper.arxiv_url));
   if (paper.evidence_url) links.append(externalLink("身份核实依据 ↗", paper.evidence_url));
-  const library = element("a", "库内详情 →");library.href = `/${paper.venue}/${paper.year}/?${new URLSearchParams({paper: paper.id})}`;links.append(library);
-  body.append(meta, title, element("p", paper.authors.join(" · "), "paper-authors"), links);
-  const read = reading.isRead(paper.key), button = element("button", read ? "已读 ✓" : "标为已读", "read-button");
+  const read = readKeys.has(paper.key), button = element("button", read ? "已读 ✓" : "标为已读", "read-button");
   button.dataset.readingAction = "read";
   button.type = "button";button.setAttribute("aria-pressed", String(read));button.setAttribute("aria-label", `${read ? "标为未读" : "标为已读"}：${paper.title}`);
-  button.addEventListener("click", () => { reading.mark(paper.key, !reading.isRead(paper.key));storageStatus();render(); });
+  button.addEventListener("click", () => { reading.mark(paper.key, !reading.isRead(paper.key)); refreshReading(); });
   const pending = reading.isPending(paper.key);
   const queue = element("button", pending ? "✓ 待阅读" : "待阅读", "read-button");
   queue.type = "button";
@@ -169,17 +245,20 @@ function paperCard(paper) {
   queue.addEventListener("click", () => {
     if (reading.isPending(paper.key)) reading.removePending(paper.key);
     else reading.addPending(paper.key, paper.title, paper.venueLabel);
-    storageStatus();render();
+    refreshReading();
   });
   const actions = element("div", undefined, "reading-actions");
   const group = element("button", "分组", "read-button");
   group.type = "button";
   group.dataset.readingAction = "group";
-  const groupMenu = event => openReadingGroupMenu(event, reading, { ...paper, label: paper.venueLabel }, render);
+  const groupMenu = event => openReadingGroupMenu(event, reading, { ...paper, label: paper.venueLabel }, refreshReading);
   card.addEventListener("contextmenu", groupMenu);
   group.addEventListener("click", groupMenu);
   actions.append(queue, group, button);
-  card.append(body, actions);return card;
+  const tools = element("div", undefined, "author-paper-tools");
+  tools.append(links, actions);
+  card.append(meta, title, paperByline(paper, expanded), tools);
+  return card;
 }
 function render() {
   const results = $("#author-papers");
@@ -187,20 +266,52 @@ function render() {
   const readingAction = results.contains(focused) && focused.dataset.readingAction;
   const focusedCard = readingAction ? focused.closest("article") : null;
   const focusedIndex = focusedCard ? Array.from(results.children).indexOf(focusedCard) : -1;
-  const query = normalize($("#author-query").value), year = $("#author-year").value, venue = $("#author-venue").value, identity = $("#identity-filter").value;
+  const { query, year, venue, identity, unread: onlyUnread } = readFilters();
+  const titleQuery = normalize(query);
   filtered = author.papers.filter(paper => (year === "all" || String(paper.year) === year) && (venue === "all" || paper.venue === venue)
-    && (identity === "all" || paper.identity === identity) && normalize(paper.title).includes(query) && (!$("#unread-only").checked || !reading.isRead(paper.key)));
-  const unread = filtered.filter(paper => !reading.isRead(paper.key)).length;
-  $("#paper-count").textContent = `${filtered.length} 条收录记录 · ${unread} 条未读`;
-  results.replaceChildren(...(filtered.length ? filtered.slice(0, limit).map(paperCard) : [element("p", "当前筛选下没有记录。可以调整年份、来源或身份核实条件。", "empty-state")]));
+    && (identity === "all" || paper.identity === identity) && normalize(paper.title).includes(titleQuery) && (!onlyUnread || !readKeys.has(paper.key)));
+  const unread = filtered.filter(paper => !readKeys.has(paper.key)).length;
+  const remaining = Math.max(0, filtered.length - limit);
+  $("#paper-count").textContent = `${filtered.length} 条收录记录 · ${unread} 条未读${remaining ? ` · 已显示 ${limit} 条` : ""}`;
+  const expanded = new Set(Array.from(results.querySelectorAll(".author-byline[open]"), node => node.closest("article").dataset.paperKey));
+  const cards = filtered.slice(0, limit).map(paper => paperCard(paper, expanded.has(paper.key)));
+  results.replaceChildren(...(cards.length ? cards : [element("p", "当前筛选下没有记录。可以调整年份、来源或身份核实条件。", "empty-state")]));
   if (focusedIndex >= 0) {
     const current = Array.from(results.children).find(card => card.dataset.paperKey === focusedCard.dataset.paperKey);
     const target = current ?? results.children[Math.min(focusedIndex, results.children.length - 1)];
     (target?.querySelector(`[data-reading-action="${readingAction}"]`) ?? $("#unread-only")).focus({ preventScroll: true });
   }
-  $("#load-more").hidden = filtered.length <= limit;
-  $("#mark-visible-read").disabled = !unread;
+  $("#load-more").hidden = !remaining;
+  if (remaining) $("#load-more").textContent = `再显示 ${Math.min(pageSize, remaining)} 条`;
+  const bulk = $("#mark-visible-read");
+  bulk.hidden = !filtered.length;
+  bulk.disabled = !unread;
+  bulk.textContent = unread ? `将 ${unread} 条未读记录标为已读` : "全部已读";
+}
+
+function syncReading() {
+  readKeys = reading.readKeys({ includeAliases: true });
   data.authors.forEach(updateAuthorButton);
+  storageStatus();
+}
+
+function refreshReading() {
+  syncReading();
+  if (author) render();
+}
+
+function markFilteredRead() {
+  const targets = filtered.filter(paper => !reading.isRead(paper.key));
+  if (!targets.length) { refreshReading(); return; }
+  const shown = new Set(filtered.slice(0, limit));
+  const unseen = targets.filter(paper => !shown.has(paper)).length;
+  const pending = targets.filter(paper => reading.isPending(paper.key)).length;
+  const message = [`将当前筛选的 ${targets.length} 条未读记录标为已读？`];
+  if (unseen) message.push(`其中 ${unseen} 条尚未展开。`);
+  if (pending) message.push(`${pending} 条也会从待阅读及其分组中移出。`);
+  if ((targets.length > 1 || pending) && !window.confirm(message.join("\n"))) return;
+  for (const paper of targets) reading.mark(paper.key, true);
+  refreshReading();
 }
 async function init() {
   const storage = browserStorage();
@@ -209,6 +320,7 @@ async function init() {
   data = await response.json();if (!data.authors.length) throw new Error("Watchlist empty");
   state = readingState(data.authors.map(item => item.id), storage);
   reading = paperReadingState(storage, portalPaperAliases());
+  readKeys = reading.readKeys({ includeAliases: true });
   buildAuthorList();
   const syncPreferences = () => {
     state = readingState(data.authors.map(item => item.id), storage);
@@ -218,13 +330,13 @@ async function init() {
   window.addEventListener("pageshow", event => {
     if (!event.persisted) return;
     syncPreferences();
-    if (author) render(); else data.authors.forEach(updateAuthorButton);
+    syncReading();
   });
+  let refreshFrame = 0;
   window.addEventListener("storage", event => {
     if (event.key === null || event.key === AUTHOR_PREFERENCES_KEY) syncPreferences();
     else if (!event.key.startsWith(PAPER_READING_PREFIX)) return;
-    if (author) render();
-    else data.authors.forEach(updateAuthorButton);
+    if (!refreshFrame) refreshFrame = requestAnimationFrame(() => { refreshFrame = 0; refreshReading(); });
   });
   document.addEventListener("pointermove", event => {
     if (drag?.pointerId !== event.pointerId) return;
@@ -241,19 +353,23 @@ async function init() {
   document.addEventListener("pointerup", endDrag);
   document.addEventListener("pointercancel", endDrag);
   window.addEventListener("blur", endDrag);
-  const restoreAuthor = () => setAuthor(data.authors.find(item => item.id === new URLSearchParams(location.search).get("author")), false);
-  window.addEventListener("popstate", restoreAuthor);
+  $("#load-status").hidden = true;
+  $("#author-content").hidden = false;
+  const updateFilters = bindFilterHistory(viewKey, $("#author-query"), { read: readFilters, apply: applyView });
+  window.addEventListener("pagehide", () => rememberPosition(document.activeElement?.closest("#author-papers article")));
   $("#author-filters").addEventListener("submit", event => event.preventDefault());
-  $("#author-filters").addEventListener("input", () => { limit = 30;render(); });
-  $("#author-filters").addEventListener("change", () => { limit = 30;render(); });
-  $("#follow-author").addEventListener("click", () => { state.follow(author.id);followButton();storageStatus();updateAuthorButton(author); });
-  $("#mark-visible-read").addEventListener("click", () => {
-    for (const paper of filtered) reading.mark(paper.key, true);
-    storageStatus();render();
+  $("#author-filters").addEventListener("change", event => {
+    if (event.target.id !== "author-query") updateFilters();
   });
-  $("#load-more").addEventListener("click", () => { limit += 30;render(); });
-  restoreAuthor();
+  $("#follow-author").addEventListener("click", () => { state.follow(author.id);followButton();storageStatus();updateAuthorButton(author); });
+  $("#mark-visible-read").addEventListener("click", markFilteredRead);
+  $("#load-more").addEventListener("click", event => {
+    const firstNew = filtered[limit];
+    limit += pageSize;
+    saveView();
+    render();
+    if (event.detail === 0 && firstNew) $(`#author-papers [data-paper-key="${CSS.escape(firstNew.key)}"] h3 a`).focus();
+  });
   storageStatus();
-  $("#load-status").hidden = true;$("#author-content").hidden = false;
 }
 init().catch(() => { $("#load-status").replaceChildren(document.createTextNode("作者索引暂不可用。"));const retry = element("button", "重新加载");retry.type = "button";retry.addEventListener("click", () => location.reload());$("#load-status").append(retry); });

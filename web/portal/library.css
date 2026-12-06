@@ -139,7 +139,7 @@ footer p {text-align:right;margin:0;line-height:1.8}
 #author-list > li.dragging {position:relative;z-index:1;border-radius:8px;background:var(--bg)}
 #author-list > li.dragging > button {background:var(--surface);border-color:var(--accent);box-shadow:0 4px 12px #0002;pointer-events:none}
 .author-directory li.drop-target {outline:2px solid var(--accent);outline-offset:-2px}
-.author-profile {background:var(--surface);border:1px solid var(--border);border-radius:14px;padding:24px;margin-bottom:22px}
+.author-profile {background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:18px 20px;margin-bottom:14px}
 .profile-top {display:flex;align-items:center;gap:16px}
 .profile-top>div:nth-child(2) {flex:1;min-width:0}
 .profile-top .avatar {width:56px;height:56px;font-size:26px}
@@ -149,13 +149,15 @@ footer p {text-align:right;margin:0;line-height:1.8}
 .profile-actions {margin-left:auto;display:flex;gap:8px;align-items:center}
 .primary {background:var(--accent);border-color:var(--accent);color:#fff}
 .primary:hover {color:#fff;filter:brightness(1.1)}
-.topic-tags {display:flex;gap:8px;flex-wrap:wrap;margin:20px 0 14px}
+.profile-resources {display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap;gap:8px 16px;margin-top:14px}
+.topic-tags {display:flex;gap:8px;flex-wrap:wrap}
 .topic-tags span {background:var(--soft);color:var(--accent);border-radius:5px;padding:3px 8px;font-size:11px}
 .profile-links {display:flex;gap:16px;flex-wrap:wrap;font-size:12px;color:var(--accent)}
-.author-filters {display:flex;gap:12px;flex-wrap:wrap;align-items:end;padding:18px;background:var(--surface);border:1px solid var(--border);border-radius:12px;margin-bottom:18px}
+.author-filters {display:flex;gap:10px 14px;flex-wrap:wrap;align-items:end;padding:12px 16px;background:var(--surface);border:1px solid var(--border);border-radius:12px}
 .author-filters label {display:flex;flex-direction:column;gap:5px;font-size:12px;color:var(--secondary)}
-.author-filters input[type=search] {width:260px}
-.author-filters .check-label {flex-direction:row;align-items:center;align-self:center;gap:5px;margin:19px 0 0}
+.author-filters label:first-child {flex:1 1 200px}
+.author-filters input[type=search] {width:100%}
+.author-filters .check-label {flex-direction:row;align-items:center;gap:5px;min-height:38px}
 .results-heading {display:flex;justify-content:space-between;gap:15px;align-items:center;font-size:12px;color:var(--secondary);margin:16px 0}
 .results-heading p {margin:0}
 .paper-item {background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:20px;margin-bottom:12px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:15px}
@@ -169,6 +171,22 @@ footer p {text-align:right;margin:0;line-height:1.8}
 .paper-item .copy-title:hover {color:var(--accent)}
 .read-button {align-self:start;font-size:11px;white-space:nowrap}
 .read-button[aria-pressed=true] {background:var(--bg);color:var(--secondary)}
+#author-papers:has(> article) {background:var(--surface);border:1px solid var(--border);border-radius:12px}
+#author-papers .paper-item {display:block;margin:0;border:0;border-radius:0;background:transparent;padding:16px 20px}
+#author-papers .paper-item + .paper-item {border-top:1px solid var(--border)}
+#author-papers h3 {margin:4px 0;font-size:17px;line-height:1.45}
+#author-papers h3 a:is(:hover,:focus-visible) {text-decoration:underline;text-underline-offset:3px}
+#author-papers .paper-authors {line-height:1.65;margin:0 0 10px}
+#author-papers :is(.paper-authors,.author-byline) strong {color:var(--text);font-weight:650}
+.author-byline {margin-bottom:10px;font-size:12px;color:var(--secondary)}
+.author-byline summary {width:fit-content;cursor:pointer}
+.author-byline summary:is(:hover,:focus-visible) {color:var(--accent)}
+#author-papers .author-byline .paper-authors {margin:6px 0 0}
+.author-paper-tools {display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px 16px}
+.author-paper-tools .reading-actions {align-items:center;gap:6px}
+.author-paper-tools .read-button {align-self:auto;font-size:12px;padding:4px 9px}
+.author-paper-tools .read-button[aria-pressed=true] {background:var(--soft);color:var(--accent)}
+.author-paper-tools .paper-links a:is(:hover,:focus-visible) {text-decoration:underline;text-underline-offset:3px}
 .reading-list {list-style:none;margin:0;padding:0}
 .reading-feedback {display:flex;align-items:center;gap:10px;margin-bottom:12px;font-size:13px;color:var(--secondary)}
 .reading-feedback button {padding:4px 10px;color:var(--accent)}
