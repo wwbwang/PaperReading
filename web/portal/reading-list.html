@@ -14,23 +14,29 @@
     <header class="library-intro">
       <div><h1>待阅读</h1><p id="reading-count" role="status"></p></div>
     </header>
-    <div class="reading-group-controls">
-      <label for="reading-group">分组</label>
-      <select id="reading-group"></select>
-      <button id="create-reading-group" type="button">新建分组</button>
-      <button id="rename-reading-group" type="button" hidden>重命名</button>
-      <button id="delete-reading-group" type="button" hidden>删除分组</button>
+    <div class="library-toolbar queue-toolbar">
+      <div class="reading-group-controls">
+        <label for="reading-group">分组</label><select id="reading-group" autocomplete="off"></select>
+        <button id="create-reading-group" type="button">新建分组</button>
+        <button id="rename-reading-group" type="button" hidden>重命名</button>
+        <button id="delete-reading-group" type="button" hidden>删除分组</button>
+      </div>
+      <label id="queue-search" hidden><span class="sr-only">在当前分组查找题目或来源</span>
+        <input id="reading-query" type="search" placeholder="查找题目或来源" autocomplete="off">
+      </label>
     </div>
     <p id="storage-status" class="state-message" role="status"></p>
-    <div id="reading-feedback" class="reading-feedback" hidden>
-      <span id="reading-feedback-text" role="status"></span>
-      <button id="undo-reading" type="button">撤销</button>
-    </div>
     <ul id="reading-list" class="reading-list" aria-label="待阅读论文"></ul>
     <div id="reading-empty" class="empty-state" hidden>
       <strong>还没有待阅读的论文</strong>
-      <p>点击论文上的「待阅读」可加入。右键点击论文可选分组。</p>
+      <p>在论文上点击「待阅读」，就能在这里继续阅读。</p>
       <a href="/">浏览论文库 →</a>
+      <button id="recover-reading" type="button" hidden></button>
+    </div>
+    <div id="reading-feedback" class="reading-feedback" hidden>
+      <span id="reading-feedback-text" role="status"></span>
+      <button id="undo-reading" type="button">撤销</button>
+      <button id="dismiss-reading-feedback" type="button" aria-label="关闭提示">×</button>
     </div>
   </main>
   <script type="application/json" id="paper-aliases">__PAPER_ALIASES__</script>

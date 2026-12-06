@@ -83,6 +83,9 @@ export function openReadingGroupMenu(event, reading, paper, onChange) {
   }
   attachment.observe(document.body, { childList: true, subtree: true });
   dismissMenu = dismiss;
+  menu.addEventListener("focusout", event => {
+    if (!menu.contains(event.relatedTarget)) dismiss();
+  }, { signal: listeners.signal });
   document.addEventListener("pointerdown", event => {
     if (!menu.contains(event.target)) dismiss();
   }, { capture: true, signal: listeners.signal });

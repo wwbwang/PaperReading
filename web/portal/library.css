@@ -188,20 +188,41 @@ footer p {text-align:right;margin:0;line-height:1.8}
 .author-paper-tools .read-button[aria-pressed=true] {background:var(--soft);color:var(--accent)}
 .author-paper-tools .paper-links a:is(:hover,:focus-visible) {text-decoration:underline;text-underline-offset:3px}
 .reading-list {list-style:none;margin:0;padding:0}
-.reading-feedback {display:flex;align-items:center;gap:10px;margin-bottom:12px;font-size:13px;color:var(--secondary)}
-.reading-feedback button {padding:4px 10px;color:var(--accent)}
+.reading-feedback {
+  position:sticky;bottom:16px;z-index:2;display:flex;align-items:center;gap:8px;
+  width:fit-content;max-width:min(620px,100%);margin:14px auto 16px;padding:6px 8px 6px 14px;
+  background:var(--surface);border:1px solid var(--border);border-radius:10px;
+  box-shadow:0 4px 18px rgb(0 0 0 / .14);font-size:13px;
+}
+#reading-feedback-text {min-width:0;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+.reading-feedback button {flex:none;padding:4px 10px;border:0;background:var(--soft);color:var(--accent)}
+#dismiss-reading-feedback {min-width:28px;min-height:28px;padding:0 6px;background:transparent;color:var(--secondary);font-size:18px}
 .reading-list .paper-item {align-items:center}
 .reading-list .copy-title {margin-inline-start:10px;font-size:12px}
 .reading-list h2 {font-size:16px;line-height:1.5;margin:0;font-weight:600;overflow-wrap:anywhere}
 .reading-actions {align-self:start;display:flex;flex-wrap:wrap;gap:8px;font-size:12px}
-.reading-group-controls {display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:0 0 16px}
+.queue-toolbar {margin-bottom:16px}
+.reading-group-controls {display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.reading-group-controls label {font-size:13px;color:var(--secondary)}
+#queue-search input {width:230px}
+#reading-list:not(:empty) {border:1px solid var(--border);border-radius:12px;background:var(--surface)}
+#reading-list .paper-item {background:transparent;border:0;border-radius:0;margin:0}
+#reading-list .paper-item + .paper-item {border-top:1px solid var(--border)}
+#reading-list .paper-meta {font-size:12px;margin-bottom:4px}
+#reading-list .reading-actions {align-self:center}
+#reading-list [data-reading-action=read] {background:var(--soft);border-color:transparent;color:var(--accent)}
+#reading-list [data-reading-action=remove] {border-color:transparent;background:transparent;color:var(--secondary)}
+#reading-list [data-reading-action=remove]:hover {text-decoration:underline}
 .reading-group-controls select {max-width:min(280px,100%)}
 .reading-group-names {margin:6px 0 0;overflow-wrap:anywhere}
 .daily-date,.daily-filters {display:flex;align-items:center;gap:8px;flex-wrap:wrap}
 .daily-date select {font-variant-numeric:tabular-nums}
 .daily-filters .check-label {display:inline-flex;align-items:center;gap:4px;padding:0 6px}
 .daily-context {font-variant-numeric:tabular-nums}
-#reading-empty a {color:var(--accent)}
+#reading-empty {padding-block:38px;border-style:solid}
+.empty-state strong {display:block;font-size:16px;color:var(--text)}
+.empty-state p {margin:6px 0 14px}
+#reading-empty :is(a,button) {display:inline-flex;align-items:center;border:0;border-radius:7px;padding:6px 12px;color:var(--accent);background:var(--soft);font-weight:600}
 .load-more {display:block;margin:20px auto}
 .state-message {font-size:12px;color:var(--warning)}
 .state-message:empty {display:none}
