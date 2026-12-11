@@ -1,11 +1,11 @@
 {
-  "checked_at": "2026-12-04",
+  "checked_at": "2026-12-11",
   "measure": "按届次及论文 ID 计数。会议审稿覆盖数使用可追溯的公开评审段落。受邀期刊展示、MLRC 复现展示与仅日程收录的演示另计。",
   "totals": {
-    "papers": 156251,
+    "papers": 156394,
     "with_text": 97316,
     "checked_empty": 2567,
-    "without_verified_result": 55941,
+    "without_verified_result": 56084,
     "review_notes": 341841,
     "journal_presentations": 409,
     "demo_presentations": 2,
@@ -13,10 +13,10 @@
   },
   "by_policy": {
     "confidential_process": {
-      "papers": 13304,
+      "papers": 13366,
       "with_text": 0,
       "checked_empty": 0,
-      "without_verified_result": 13304,
+      "without_verified_result": 13366,
       "review_notes": 0
     },
     "no_snapshot": {
@@ -27,10 +27,10 @@
       "review_notes": 0
     },
     "release_unconfirmed": {
-      "papers": 25830,
+      "papers": 25911,
       "with_text": 0,
       "checked_empty": 0,
-      "without_verified_result": 25623,
+      "without_verified_result": 25704,
       "review_notes": 0,
       "journal_presentations": 205,
       "demo_presentations": 2
@@ -84,7 +84,8 @@
       "publisher_metadata": {
         "examined_local_dois": 3486,
         "article_review_links": {}
-      }
+      },
+      "checked_at": "2026-12-04"
     },
     {
       "venue": "aaai",
@@ -103,7 +104,8 @@
       "publisher_metadata": {
         "examined_local_dois": 4920,
         "article_review_links": {}
-      }
+      },
+      "checked_at": "2026-12-04"
     },
     {
       "venue": "aaai",
@@ -118,7 +120,8 @@
       "with_text": 0,
       "checked_empty": 0,
       "without_verified_result": 0,
-      "review_notes": 0
+      "review_notes": 0,
+      "checked_at": "2026-12-04"
     },
     {
       "venue": "accv",
@@ -133,7 +136,8 @@
       "with_text": 0,
       "checked_empty": 0,
       "without_verified_result": 0,
-      "review_notes": 0
+      "review_notes": 0,
+      "checked_at": "2026-12-04"
     },
     {
       "venue": "accv",
@@ -148,7 +152,8 @@
       "with_text": 0,
       "checked_empty": 0,
       "without_verified_result": 378,
-      "review_notes": 0
+      "review_notes": 0,
+      "checked_at": "2026-12-11"
     },
     {
       "venue": "accv",
@@ -163,7 +168,8 @@
       "with_text": 0,
       "checked_empty": 0,
       "without_verified_result": 0,
-      "review_notes": 0
+      "review_notes": 0,
+      "checked_at": "2026-12-04"
     },
     {
       "venue": "acmmm",
@@ -182,7 +188,8 @@
       "publisher_metadata": {
         "examined_local_dois": 1519,
         "article_review_links": {}
-      }
+      },
+      "checked_at": "2026-12-04"
     },
     {
       "venue": "acmmm",
@@ -201,7 +208,8 @@
       "publisher_metadata": {
         "examined_local_dois": 1918,
         "article_review_links": {}
-      }
+      },
+      "checked_at": "2026-12-04"
     },
     {
       "venue": "acmmm",
@@ -216,7 +224,8 @@
       "with_text": 0,
       "checked_empty": 0,
       "without_verified_result": 0,
-      "review_notes": 0
+      "review_notes": 0,
+      "checked_at": "2026-12-04"
     },
     {
       "venue": "aim",
@@ -231,7 +240,8 @@
       "with_text": 0,
       "checked_empty": 0,
       "without_verified_result": 27,
-      "review_notes": 0
+      "review_notes": 0,
+      "checked_at": "2026-12-04"
     },
     {
       "venue": "aim",
@@ -246,7 +256,8 @@
       "with_text": 0,
       "checked_empty": 0,
       "without_verified_result": 0,
-      "review_notes": 0
+      "review_notes": 0,
+      "checked_at": "2026-12-04"
     },
     {
       "venue": "aim",
@@ -261,7 +272,8 @@
       "with_text": 0,
       "checked_empty": 0,
       "without_verified_result": 0,
-      "review_notes": 0
+      "review_notes": 0,
+      "checked_at": "2026-12-04"
     },
     {
       "venue": "bmvc",
@@ -276,7 +288,8 @@
       "with_text": 0,
       "checked_empty": 0,
       "without_verified_result": 276,
-      "review_notes": 0
+      "review_notes": 0,
+      "checked_at": "2026-12-04"
     },
     {
       "venue": "bmvc",
@@ -295,7 +308,8 @@
       "publisher_metadata": {
         "examined_local_dois": 0,
         "article_review_links": {}
-      }
+      },
+      "checked_at": "2026-12-04"
     },
     {
       "venue": "bmvc",
@@ -310,7 +324,8 @@
       "with_text": 0,
       "checked_empty": 0,
       "without_verified_result": 0,
-      "review_notes": 0
+      "review_notes": 0,
+      "checked_at": "2026-12-04"
     },
     {
       "venue": "cvpr",
@@ -329,7 +344,8 @@
       "publisher_metadata": {
         "examined_local_dois": 0,
         "article_review_links": {}
-      }
+      },
+      "checked_at": "2026-12-04"
     },
     {
       "venue": "cvpr",
@@ -348,7 +364,8 @@
       "publisher_metadata": {
         "examined_local_dois": 0,
         "article_review_links": {}
-      }
+      },
+      "checked_at": "2026-12-11"
     },
     {
       "venue": "cvpr",
@@ -363,7 +380,8 @@
       "with_text": 0,
       "checked_empty": 0,
       "without_verified_result": 0,
-      "review_notes": 0
+      "review_notes": 0,
+      "checked_at": "2026-12-04"
     },
     {
       "venue": "eccv",
@@ -378,7 +396,8 @@
       "with_text": 0,
       "checked_empty": 0,
       "without_verified_result": 0,
-      "review_notes": 0
+      "review_notes": 0,
+      "checked_at": "2026-12-04"
     },
     {
       "venue": "eccv",
@@ -397,7 +416,8 @@
       "publisher_metadata": {
         "examined_local_dois": 0,
         "article_review_links": {}
-      }
+      },
+      "checked_at": "2026-12-04"
     },
     {
       "venue": "eccv",
@@ -412,7 +432,8 @@
       "with_text": 0,
       "checked_empty": 0,
       "without_verified_result": 0,
-      "review_notes": 0
+      "review_notes": 0,
+      "checked_at": "2026-12-04"
     },
     {
       "venue": "icassp",
@@ -431,7 +452,8 @@
       "publisher_metadata": {
         "examined_local_dois": 2932,
         "article_review_links": {}
-      }
+      },
+      "checked_at": "2026-12-11"
     },
     {
       "venue": "icassp",
@@ -451,7 +473,8 @@
       "publisher_metadata": {
         "examined_local_dois": 3134,
         "article_review_links": {}
-      }
+      },
+      "checked_at": "2026-12-11"
     },
     {
       "venue": "icassp",
@@ -466,7 +489,8 @@
       "with_text": 0,
       "checked_empty": 0,
       "without_verified_result": 0,
-      "review_notes": 0
+      "review_notes": 0,
+      "checked_at": "2026-12-04"
     },
     {
       "venue": "iccv",
@@ -481,7 +505,8 @@
       "with_text": 0,
       "checked_empty": 0,
       "without_verified_result": 2733,
-      "review_notes": 0
+      "review_notes": 0,
+      "checked_at": "2026-12-04"
     },
     {
       "venue": "iccv",
@@ -496,7 +521,8 @@
       "with_text": 0,
       "checked_empty": 0,
       "without_verified_result": 0,
-      "review_notes": 0
+      "review_notes": 0,
+      "checked_at": "2026-12-04"
     },
     {
       "venue": "iccv",
@@ -511,7 +537,8 @@
       "with_text": 0,
       "checked_empty": 0,
       "without_verified_result": 0,
-      "review_notes": 0
+      "review_notes": 0,
+      "checked_at": "2026-12-04"
     },
     {
       "venue": "icip",
@@ -531,7 +558,8 @@
       "publisher_metadata": {
         "examined_local_dois": 614,
         "article_review_links": {}
-      }
+      },
+      "checked_at": "2026-12-11"
     },
     {
       "venue": "icip",
@@ -552,7 +580,8 @@
       "publisher_metadata": {
         "examined_local_dois": 635,
         "article_review_links": {}
-      }
+      },
+      "checked_at": "2026-12-11"
     },
     {
       "venue": "icip",
@@ -567,7 +596,8 @@
       "with_text": 0,
       "checked_empty": 0,
       "without_verified_result": 0,
-      "review_notes": 0
+      "review_notes": 0,
+      "checked_at": "2026-12-04"
     },
     {
       "venue": "iclr",
@@ -578,12 +608,13 @@
         "label": "公开审稿。逐篇是否有正文以官方 note 或可追溯归档为准。",
         "url": "https://iclr.cc/Conferences/2025/CallForPapers"
       },
-      "latest_text_cache_date": "2026-05-08",
       "papers": 11672,
       "with_text": 11520,
       "checked_empty": 152,
       "without_verified_result": 0,
-      "review_notes": 46748
+      "review_notes": 46748,
+      "latest_text_cache_date": "2026-05-08",
+      "checked_at": "2026-12-11"
     },
     {
       "venue": "iclr",
@@ -594,12 +625,13 @@
         "label": "公开审稿。逐篇是否有正文以官方 note 或可追溯归档为准。",
         "url": "https://iclr.cc/Conferences/2026/AuthorGuide"
       },
-      "latest_text_cache_date": "2026-11-16",
       "papers": 19814,
       "with_text": 19474,
       "checked_empty": 340,
       "without_verified_result": 0,
-      "review_notes": 75859
+      "review_notes": 75859,
+      "latest_text_cache_date": "2026-11-16",
+      "checked_at": "2026-12-11"
     },
     {
       "venue": "iclr",
@@ -610,12 +642,13 @@
         "label": "公开审稿。逐篇是否有正文以官方 note 或可追溯归档为准。",
         "url": "https://iclr.cc/Conferences/2027/ReviewerGuidelines"
       },
-      "latest_text_cache_date": "2026-12-02",
       "papers": 42762,
       "with_text": 40777,
       "checked_empty": 1985,
       "without_verified_result": 0,
-      "review_notes": 126400
+      "review_notes": 126400,
+      "latest_text_cache_date": "2026-12-02",
+      "checked_at": "2026-12-04"
     },
     {
       "venue": "icml",
@@ -626,13 +659,14 @@
         "label": "录取论文公开审稿，拒稿作者可选择公开。是否已取得逐篇正文另行统计。",
         "url": "https://icml.cc/Conferences/2025/PeerReviewFAQ"
       },
-      "latest_text_cache_date": "2026-08-10",
       "papers": 3526,
       "with_text": 3518,
       "checked_empty": 0,
       "without_verified_result": 0,
       "review_notes": 13471,
-      "journal_presentations": 8
+      "latest_text_cache_date": "2026-08-10",
+      "journal_presentations": 8,
+      "checked_at": "2026-12-11"
     },
     {
       "venue": "icml",
@@ -643,17 +677,18 @@
         "label": "录取论文公开审稿，拒稿作者可选择公开。是否已取得逐篇正文另行统计。",
         "url": "https://icml.cc/Conferences/2026/PeerReviewFAQ"
       },
-      "latest_text_cache_date": "2026-11-10",
       "papers": 6870,
       "with_text": 6796,
       "checked_empty": 0,
       "without_verified_result": 0,
       "review_notes": 26125,
+      "latest_text_cache_date": "2026-11-10",
       "journal_presentations": 74,
       "publisher_metadata": {
         "examined_local_dois": 0,
         "article_review_links": {}
-      }
+      },
+      "checked_at": "2026-12-11"
     },
     {
       "venue": "icml",
@@ -668,7 +703,8 @@
       "with_text": 0,
       "checked_empty": 0,
       "without_verified_result": 0,
-      "review_notes": 0
+      "review_notes": 0,
+      "checked_at": "2026-12-04"
     },
     {
       "venue": "ijcai",
@@ -687,7 +723,8 @@
       "publisher_metadata": {
         "examined_local_dois": 0,
         "article_review_links": {}
-      }
+      },
+      "checked_at": "2026-12-04"
     },
     {
       "venue": "ijcai",
@@ -706,7 +743,8 @@
       "publisher_metadata": {
         "examined_local_dois": 0,
         "article_review_links": {}
-      }
+      },
+      "checked_at": "2026-12-04"
     },
     {
       "venue": "ijcai",
@@ -721,7 +759,8 @@
       "with_text": 0,
       "checked_empty": 0,
       "without_verified_result": 0,
-      "review_notes": 0
+      "review_notes": 0,
+      "checked_at": "2026-12-04"
     },
     {
       "venue": "ijcv",
@@ -740,7 +779,8 @@
       "publisher_metadata": {
         "examined_local_dois": 446,
         "article_review_links": {}
-      }
+      },
+      "checked_at": "2026-12-04"
     },
     {
       "venue": "ijcv",
@@ -759,7 +799,8 @@
       "publisher_metadata": {
         "examined_local_dois": 514,
         "article_review_links": {}
-      }
+      },
+      "checked_at": "2026-12-04"
     },
     {
       "venue": "ijcv",
@@ -774,7 +815,8 @@
       "with_text": 0,
       "checked_empty": 0,
       "without_verified_result": 0,
-      "review_notes": 0
+      "review_notes": 0,
+      "checked_at": "2026-12-04"
     },
     {
       "venue": "neurips",
@@ -792,6 +834,13 @@
           }
         }
       },
+      "papers": 6326,
+      "with_text": 6228,
+      "checked_empty": 64,
+      "without_verified_result": 0,
+      "review_notes": 24992,
+      "latest_text_cache_date": "2026-08-10",
+      "journal_presentations": 34,
       "tracks": [
         {
           "label": "Main Conference Track",
@@ -826,17 +875,11 @@
           "review_notes": 0
         }
       ],
-      "latest_text_cache_date": "2026-08-10",
-      "papers": 6326,
-      "with_text": 6228,
-      "checked_empty": 64,
-      "without_verified_result": 0,
-      "review_notes": 24992,
-      "journal_presentations": 34,
       "publisher_metadata": {
         "examined_local_dois": 0,
         "article_review_links": {}
-      }
+      },
+      "checked_at": "2026-12-11"
     },
     {
       "venue": "neurips",
@@ -864,6 +907,14 @@
           }
         }
       },
+      "papers": 9136,
+      "with_text": 9003,
+      "checked_empty": 26,
+      "without_verified_result": 3,
+      "review_notes": 28246,
+      "latest_text_cache_date": "2026-12-04",
+      "journal_presentations": 88,
+      "reproduction_presentations": 16,
       "tracks": [
         {
           "label": "Main Conference Track",
@@ -898,18 +949,11 @@
           "review_notes": 0
         }
       ],
-      "latest_text_cache_date": "2026-12-04",
-      "papers": 9136,
-      "with_text": 9003,
-      "checked_empty": 26,
-      "without_verified_result": 3,
-      "review_notes": 28246,
-      "journal_presentations": 88,
-      "reproduction_presentations": 16,
       "publisher_metadata": {
         "examined_local_dois": 0,
         "article_review_links": {}
-      }
+      },
+      "checked_at": "2026-12-11"
     },
     {
       "venue": "neurips",
@@ -924,7 +968,8 @@
       "with_text": 0,
       "checked_empty": 0,
       "without_verified_result": 0,
-      "review_notes": 0
+      "review_notes": 0,
+      "checked_at": "2026-12-04"
     },
     {
       "venue": "ntire",
@@ -939,7 +984,8 @@
       "with_text": 0,
       "checked_empty": 0,
       "without_verified_result": 71,
-      "review_notes": 0
+      "review_notes": 0,
+      "checked_at": "2026-12-04"
     },
     {
       "venue": "ntire",
@@ -954,7 +1000,8 @@
       "with_text": 0,
       "checked_empty": 0,
       "without_verified_result": 113,
-      "review_notes": 0
+      "review_notes": 0,
+      "checked_at": "2026-12-04"
     },
     {
       "venue": "ntire",
@@ -969,7 +1016,8 @@
       "with_text": 0,
       "checked_empty": 0,
       "without_verified_result": 0,
-      "review_notes": 0
+      "review_notes": 0,
+      "checked_at": "2026-12-04"
     },
     {
       "venue": "pr",
@@ -988,7 +1036,8 @@
       "publisher_metadata": {
         "examined_local_dois": 888,
         "article_review_links": {}
-      }
+      },
+      "checked_at": "2026-12-11"
     },
     {
       "venue": "pr",
@@ -999,15 +1048,16 @@
         "label": "官方规定审稿流程保密。尚未核实决定后由会议或出版方统一公开评审。",
         "url": "https://www.elsevier.com/about/policies-and-standards/publishing-ethics"
       },
-      "papers": 2589,
+      "papers": 2635,
       "with_text": 0,
       "checked_empty": 0,
-      "without_verified_result": 2589,
+      "without_verified_result": 2635,
       "review_notes": 0,
       "publisher_metadata": {
-        "examined_local_dois": 2589,
+        "examined_local_dois": 2635,
         "article_review_links": {}
-      }
+      },
+      "checked_at": "2026-12-11"
     },
     {
       "venue": "pr",
@@ -1018,15 +1068,16 @@
         "label": "官方规定审稿流程保密。尚未核实决定后由会议或出版方统一公开评审。",
         "url": "https://www.elsevier.com/about/policies-and-standards/publishing-ethics"
       },
-      "papers": 701,
+      "papers": 717,
       "with_text": 0,
       "checked_empty": 0,
-      "without_verified_result": 701,
+      "without_verified_result": 717,
       "review_notes": 0,
       "publisher_metadata": {
-        "examined_local_dois": 701,
+        "examined_local_dois": 717,
         "article_review_links": {}
-      }
+      },
+      "checked_at": "2026-12-11"
     },
     {
       "venue": "siggraph",
@@ -1045,7 +1096,8 @@
       "publisher_metadata": {
         "examined_local_dois": 0,
         "article_review_links": {}
-      }
+      },
+      "checked_at": "2026-12-04"
     },
     {
       "venue": "siggraph",
@@ -1064,7 +1116,8 @@
       "publisher_metadata": {
         "examined_local_dois": 0,
         "article_review_links": {}
-      }
+      },
+      "checked_at": "2026-12-04"
     },
     {
       "venue": "siggraph",
@@ -1079,7 +1132,8 @@
       "with_text": 0,
       "checked_empty": 0,
       "without_verified_result": 0,
-      "review_notes": 0
+      "review_notes": 0,
+      "checked_at": "2026-12-04"
     },
     {
       "venue": "tci",
@@ -1098,7 +1152,8 @@
       "publisher_metadata": {
         "examined_local_dois": 128,
         "article_review_links": {}
-      }
+      },
+      "checked_at": "2026-12-04"
     },
     {
       "venue": "tci",
@@ -1117,7 +1172,8 @@
       "publisher_metadata": {
         "examined_local_dois": 147,
         "article_review_links": {}
-      }
+      },
+      "checked_at": "2026-12-04"
     },
     {
       "venue": "tci",
@@ -1132,7 +1188,8 @@
       "with_text": 0,
       "checked_empty": 0,
       "without_verified_result": 0,
-      "review_notes": 0
+      "review_notes": 0,
+      "checked_at": "2026-12-04"
     },
     {
       "venue": "tcsvt",
@@ -1151,7 +1208,8 @@
       "publisher_metadata": {
         "examined_local_dois": 936,
         "article_review_links": {}
-      }
+      },
+      "checked_at": "2026-12-11"
     },
     {
       "venue": "tcsvt",
@@ -1162,15 +1220,16 @@
         "label": "公开资料介绍了论文或评审流程，尚未核实面向公众的逐篇审稿正文来源。",
         "url": "https://journals.ieeeauthorcenter.ieee.org/submit-your-article-for-peer-review/about-the-peer-review-process/"
       },
-      "papers": 1685,
+      "papers": 1709,
       "with_text": 0,
       "checked_empty": 0,
-      "without_verified_result": 1685,
+      "without_verified_result": 1709,
       "review_notes": 0,
       "publisher_metadata": {
-        "examined_local_dois": 1685,
+        "examined_local_dois": 1709,
         "article_review_links": {}
-      }
+      },
+      "checked_at": "2026-12-11"
     },
     {
       "venue": "tcsvt",
@@ -1185,7 +1244,8 @@
       "with_text": 0,
       "checked_empty": 0,
       "without_verified_result": 0,
-      "review_notes": 0
+      "review_notes": 0,
+      "checked_at": "2026-12-04"
     },
     {
       "venue": "tip",
@@ -1204,7 +1264,8 @@
       "publisher_metadata": {
         "examined_local_dois": 622,
         "article_review_links": {}
-      }
+      },
+      "checked_at": "2026-12-04"
     },
     {
       "venue": "tip",
@@ -1223,7 +1284,8 @@
       "publisher_metadata": {
         "examined_local_dois": 874,
         "article_review_links": {}
-      }
+      },
+      "checked_at": "2026-12-04"
     },
     {
       "venue": "tip",
@@ -1238,7 +1300,8 @@
       "with_text": 0,
       "checked_empty": 0,
       "without_verified_result": 0,
-      "review_notes": 0
+      "review_notes": 0,
+      "checked_at": "2026-12-04"
     },
     {
       "venue": "tmm",
@@ -1257,7 +1320,8 @@
       "publisher_metadata": {
         "examined_local_dois": 756,
         "article_review_links": {}
-      }
+      },
+      "checked_at": "2026-12-11"
     },
     {
       "venue": "tmm",
@@ -1268,15 +1332,16 @@
         "label": "公开资料介绍了论文或评审流程，尚未核实面向公众的逐篇审稿正文来源。",
         "url": "https://journals.ieeeauthorcenter.ieee.org/submit-your-article-for-peer-review/about-the-peer-review-process/"
       },
-      "papers": 1594,
+      "papers": 1651,
       "with_text": 0,
       "checked_empty": 0,
-      "without_verified_result": 1594,
+      "without_verified_result": 1651,
       "review_notes": 0,
       "publisher_metadata": {
-        "examined_local_dois": 1594,
+        "examined_local_dois": 1651,
         "article_review_links": {}
-      }
+      },
+      "checked_at": "2026-12-11"
     },
     {
       "venue": "tmm",
@@ -1291,7 +1356,8 @@
       "with_text": 0,
       "checked_empty": 0,
       "without_verified_result": 0,
-      "review_notes": 0
+      "review_notes": 0,
+      "checked_at": "2026-12-04"
     },
     {
       "venue": "tpami",
@@ -1310,7 +1376,8 @@
       "publisher_metadata": {
         "examined_local_dois": 778,
         "article_review_links": {}
-      }
+      },
+      "checked_at": "2026-12-04"
     },
     {
       "venue": "tpami",
@@ -1329,7 +1396,8 @@
       "publisher_metadata": {
         "examined_local_dois": 1367,
         "article_review_links": {}
-      }
+      },
+      "checked_at": "2026-12-04"
     },
     {
       "venue": "tpami",
@@ -1344,7 +1412,8 @@
       "with_text": 0,
       "checked_empty": 0,
       "without_verified_result": 0,
-      "review_notes": 0
+      "review_notes": 0,
+      "checked_at": "2026-12-04"
     },
     {
       "venue": "wacv",
@@ -1359,7 +1428,8 @@
       "with_text": 0,
       "checked_empty": 0,
       "without_verified_result": 929,
-      "review_notes": 0
+      "review_notes": 0,
+      "checked_at": "2026-12-04"
     },
     {
       "venue": "wacv",
@@ -1374,7 +1444,8 @@
       "with_text": 0,
       "checked_empty": 0,
       "without_verified_result": 831,
-      "review_notes": 0
+      "review_notes": 0,
+      "checked_at": "2026-12-04"
     },
     {
       "venue": "wacv",
@@ -1389,7 +1460,8 @@
       "with_text": 0,
       "checked_empty": 0,
       "without_verified_result": 1075,
-      "review_notes": 0
+      "review_notes": 0,
+      "checked_at": "2026-12-11"
     }
   ]
 }
