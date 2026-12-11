@@ -13,6 +13,11 @@
   <main>
     <header class="library-intro">
       <div><h1>待阅读</h1><p id="reading-count" role="status"></p></div>
+      <div class="reading-group-controls" aria-label="待阅读备份">
+        <button id="import-reading" type="button">导入清单</button>
+        <button id="export-reading" type="button">导出清单</button>
+        <input id="reading-backup-file" type="file" accept=".json,application/json" hidden>
+      </div>
     </header>
     <div class="library-toolbar queue-toolbar">
       <div class="reading-group-controls">
@@ -25,6 +30,7 @@
         <input id="reading-query" type="search" placeholder="查找题目或来源" autocomplete="off">
       </label>
     </div>
+    <p id="reading-transfer-status" class="state-message" role="status"></p>
     <p id="storage-status" class="state-message" role="status"></p>
     <ul id="reading-list" class="reading-list" aria-label="待阅读论文"></ul>
     <div id="reading-empty" class="empty-state" hidden>

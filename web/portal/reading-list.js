@@ -245,6 +245,33 @@ deleteGroup.addEventListener("click", () => {
   groupSelect.focus();
 });
 
+const backupFile = document.querySelector("#reading-backup-file");
+const transferStatus = document.querySelector("#reading-transfer-status");
+document.querySelector("#export-reading").addEventListener("click", () => {
+  const backup = reading.exportQueue();
+  const url = URL.createObjectURL(new Blob([JSON.stringify(backup, null, 2)], { type: "application/json" }));
+  const link = element("a");
+  link.href = url;
+  link.download = "paperreading-reading-list.json";
+  link.click();
+  setTimeout(() => URL.revokeObjectURL(url), 1000);
+  transferStatus.textContent = `已导出全部待阅读清单，共 ${backup.papers.length} 篇论文和 ${backup.groups.length} 个分组。`;
+});
+document.querySelector("#import-reading").addEventListener("click", () => backupFile.click());
+backupFile.addEventListener("change", async () => {
+  const file = backupFile.files[0];
+  backupFile.value = "";
+  if (!file) return;
+  try {
+    const data = JSON.parse(await file.text());
+    const { added, merged, skipped, groups } = reading.importQueue(data);
+    refresh();
+    transferStatus.textContent = `新增 ${added} 篇待阅读及 ${groups} 个分组，合并 ${merged} 篇已有论文${skipped ? `，保留 ${skipped} 篇的已读状态` : ""}。`;
+  } catch (error) {
+    transferStatus.textContent = error instanceof SyntaxError ? "文件不是有效的 JSON。" : error.message;
+  }
+});
+
 window.addEventListener("storage", event => {
   if (event.key === null || event.key === AUTHOR_PREFERENCES_KEY || event.key === READING_GROUPS_KEY
     || event.key.startsWith(PAPER_READING_PREFIX)) refresh();

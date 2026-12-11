@@ -4,7 +4,31 @@ export const HIDE_READ_PAPERS_KEY = "paperreading.hide-read.v1";
 export const TOPIC_MODE_KEY = "paperreading.topic-mode.v1";
 export const READING_GROUPS_KEY = "paperreading.reading-groups.v1";
 export const PAPER_ALIASES_KEY = "paperreading.paper-aliases.v1";
+const QUEUE_FORMAT = "paperreading.reading-list.v1";
+const PAPER_KEY = /^([a-z0-9-]+)\/(\d{4})\/(.+)$/;
 let aliasRequest;
+
+function newGroupId() {
+  return Array.from(crypto.getRandomValues(new Uint32Array(4)), value => value.toString(36)).join("-");
+}
+
+function validateQueue(data) {
+  if (data?.format !== QUEUE_FORMAT || !Array.isArray(data.groups) || !Array.isArray(data.papers)) {
+    throw new Error("请选择 PaperReading 导出的待阅读 JSON 文件。");
+  }
+  const ids = new Set();
+  for (const group of data.groups) {
+    if (typeof group?.id !== "string" || !group.id || ids.has(group.id)
+      || typeof group.name !== "string" || !group.name.trim()) throw new Error("备份中的分组无效。");
+    ids.add(group.id);
+  }
+  for (const paper of data.papers) {
+    if (typeof paper?.key !== "string" || !PAPER_KEY.test(paper.key)
+      || typeof paper.title !== "string" || typeof paper.label !== "string"
+      || !Number.isFinite(paper.addedAt) || !Array.isArray(paper.groupIds)
+      || !paper.groupIds.every(id => ids.has(id))) throw new Error("备份中的论文或分组引用无效。");
+  }
+}
 
 export function browserStorage() {
   try { return window.localStorage; }
@@ -72,10 +96,9 @@ export function paperReadingState(storage, aliases = cachedPaperAliases(storage)
 
   function setAliases(records) {
     destinations.clear(); sources.clear();
-    const keyPattern = /^([a-z0-9-]+)\/(\d{4})\/(.+)$/;
     const entries = Object.entries(records ?? {}).filter(([oldKey, newKey]) => {
       if (typeof newKey !== "string" || newKey === oldKey) return false;
-      const source = keyPattern.exec(oldKey), target = keyPattern.exec(newKey);
+      const source = PAPER_KEY.exec(oldKey), target = PAPER_KEY.exec(newKey);
       return source && target && source[1] === target[1]
         && (source[2] === target[2] || source[3] === target[3]);
     });
@@ -162,8 +185,84 @@ export function paperReadingState(storage, aliases = cachedPaperAliases(storage)
     return Array.isArray(entry?.groupIds) ? entry.groupIds : [];
   }
 
+  function pendingPapers() {
+    const papers = [];
+    const activeGroups = new Set(groups().map(group => group.id));
+    for (const key of savedKeys(new Set())) {
+      const match = PAPER_KEY.exec(key);
+      const entry = pendingEntry(get(key));
+      if (!match || !entry) continue;
+      const [, venue, year, id] = match;
+      papers.push({ ...entry, groupIds: groupIds(entry).filter(id => activeGroups.has(id)), key, url: `/${venue}/${year}/?${new URLSearchParams({ paper: id })}` });
+    }
+    return papers.sort((a, b) => b.addedAt - a.addedAt || a.key.localeCompare(b.key));
+  }
+
+  function importQueue(data) {
+    validateQueue(data);
+    const localGroups = groups();
+    const mergedGroups = [...localGroups];
+    const membershipIds = new Map();
+    const usedIds = new Set(localGroups.map(group => group.id));
+    for (const { id, name: rawName } of data.groups) {
+      const name = rawName.trim();
+      let group = mergedGroups.find(group => group.name === name);
+      if (!group) {
+        // A deleted group's ID may still be stored on local papers.
+        const newId = newGroupId();
+        group = { id: newId, name };
+        mergedGroups.push(group);
+        usedIds.add(newId);
+      }
+      membershipIds.set(id, group.id);
+    }
+    const pending = new Map();
+    const skipped = new Set();
+    const added = new Set();
+    for (const paper of data.papers) {
+      const key = canonical(paper.key);
+      const current = get(key);
+      if (current === "1") { skipped.add(key); continue; }
+      const existing = pendingEntry(current);
+      if (!existing) added.add(key);
+      const queued = pending.get(key) ?? existing;
+      const { title, label, addedAt } = queued ?? paper;
+      const memberships = new Set(groupIds(queued).filter(id => usedIds.has(id)));
+      for (const id of paper.groupIds) memberships.add(membershipIds.get(id));
+      pending.set(key, { title, label, addedAt, groupIds: [...memberships] });
+    }
+    const writes = new Map([...pending].map(([key, entry]) => [PAPER_READING_PREFIX + key, JSON.stringify(entry)]));
+    if (mergedGroups.length !== localGroups.length || sessionGroups) {
+      writes.set(READING_GROUPS_KEY, JSON.stringify(mergedGroups));
+    }
+    const applied = [];
+    try {
+      for (const [key, value] of writes) {
+        const previous = storage.getItem(key);
+        if (previous === value) continue;
+        storage.setItem(key, value);
+        applied.push([key, previous]);
+      }
+    } catch {
+      for (const [key, previous] of applied.reverse()) {
+        if (previous === null) storage.removeItem(key);
+        else storage.setItem(key, previous);
+      }
+      throw new Error("导入失败，请检查浏览器存储空间。");
+    }
+    for (const key of pending.keys()) sessionChanges.delete(key);
+    sessionGroups = undefined;
+    return { added: added.size, merged: pending.size - added.size, skipped: skipped.size,
+      groups: mergedGroups.length - localGroups.length };
+  }
+
   return {
     setAliases,
+    importQueue,
+    exportQueue() {
+      return { format: QUEUE_FORMAT, groups: groups().map(({ id, name }) => ({ id, name })),
+        papers: pendingPapers().map(({ key, title, label, addedAt, groupIds }) => ({ key, title, label, addedAt, groupIds })) };
+    },
     isRead: key => get(key) === "1",
     readKeys({ includeAliases = false } = {}) {
       const keys = new Set([...savedKeys(new Set(legacyRead()))].filter(key => get(key) === "1"));
@@ -211,7 +310,7 @@ export function paperReadingState(storage, aliases = cachedPaperAliases(storage)
     createGroup(name) {
       name = name.trim();
       if (!name || groups().some(group => group.name === name)) return null;
-      const group = { id: Array.from(crypto.getRandomValues(new Uint32Array(4)), value => value.toString(36)).join("-"), name };
+      const group = { id: newGroupId(), name };
       saveGroups([...groups(), group]);
       return group;
     },
@@ -241,18 +340,7 @@ export function paperReadingState(storage, aliases = cachedPaperAliases(storage)
       const entry = pendingEntry(get(key));
       if (entry) save(key, JSON.stringify({ ...entry, groupIds: groupIds(entry).filter(group => group !== id) }));
     },
-    pendingPapers() {
-      const papers = [];
-      const activeGroups = new Set(groups().map(group => group.id));
-      for (const key of savedKeys(new Set())) {
-        const match = /^([a-z0-9-]+)\/(\d{4})\/(.+)$/.exec(key);
-        const entry = pendingEntry(get(key));
-        if (!match || !entry) continue;
-        const [, venue, year, id] = match;
-        papers.push({ ...entry, groupIds: groupIds(entry).filter(id => activeGroups.has(id)), key, url: `/${venue}/${year}/?${new URLSearchParams({ paper: id })}` });
-      }
-      return papers.sort((a, b) => b.addedAt - a.addedAt || a.key.localeCompare(b.key));
-    },
+    pendingPapers,
     get available() { return available; },
   };
 }

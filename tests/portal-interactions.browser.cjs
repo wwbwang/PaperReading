@@ -3,6 +3,7 @@
 // On node02, the cached package also works without a project install:
 // npm exec --offline --package=playwright@1.45.0 -c 'NODE_PATH="$(dirname "$(dirname "$(command -v playwright)")")" node --test tests/portal-interactions.browser.cjs'
 const assert = require("node:assert/strict");
+const { readFile } = require("node:fs/promises");
 const { after, before, test } = require("node:test");
 const { chromium } = require("playwright");
 
@@ -240,6 +241,34 @@ test("a saved search applies its filters to Daily Papers and survives browser na
   await page.goForward();
   await page.locator("#daily-count").getByText("1 篇").waitFor();
   assert.equal(await filter.inputValue(), id);
+});
+
+test("queue export and import transfer papers, memberships and empty groups between browser contexts", async t => {
+  const source = await openPage(t, "/reading-list/");
+  await source.evaluate(async () => {
+    const { paperReadingState, browserStorage } = await import("/author-assets/paper-reading-state.mjs");
+    const reading = paperReadingState(browserStorage());
+    const group = reading.createGroup("视频复原");
+    reading.createGroup("空分组");
+    reading.addPending("iclr/2027/backup", "Backup paper", "ICLR", 100, [group.id]);
+  });
+  const [download] = await Promise.all([
+    source.waitForEvent("download"), source.locator("#export-reading").click(),
+  ]);
+  assert.equal(download.suggestedFilename(), "paperreading-reading-list.json");
+  const buffer = await readFile(await download.path());
+  const target = await openPage(t, "/reading-list/");
+  const file = target.locator("#reading-backup-file");
+  const upload = () => file.setInputFiles({ name: download.suggestedFilename(), mimeType: "application/json", buffer });
+  await upload();
+  await target.getByText("新增 1 篇待阅读及 2 个分组", { exact: false }).waitFor();
+  const groups = target.locator("#reading-group");
+  assert.deepEqual((await groups.locator("option").allTextContents()).slice(2), ["视频复原（1）", "空分组（0）"]);
+  await groups.selectOption({ label: "视频复原（1）" });
+  await target.getByRole("link", { name: "Backup paper" }).waitFor();
+  await upload();
+  await target.getByText("新增 0 篇待阅读及 0 个分组，合并 1 篇已有论文。").waitFor();
+  assert.equal(await target.locator("#reading-list li").count(), 1);
 });
 
 test("queue group menu closes when keyboard focus leaves the popup", async t => {

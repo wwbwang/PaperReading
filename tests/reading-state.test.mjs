@@ -1,13 +1,53 @@
 import assert from "node:assert/strict";
 import test from "node:test";
 import { readingState } from "../web/portal/reading-state.mjs";
-import { AUTHOR_PREFERENCES_KEY, PAPER_READING_PREFIX, paperReadingState } from "../web/src/content/shared/paper-reading-state.mjs";
+import { AUTHOR_PREFERENCES_KEY, PAPER_READING_PREFIX, READING_GROUPS_KEY, paperReadingState } from "../web/src/content/shared/paper-reading-state.mjs";
 
 function memoryStorage(value = null) {
   const data = new Map([[AUTHOR_PREFERENCES_KEY, value]]);
   return { getItem: key => data.get(key) ?? null, setItem: (key, next) => data.set(key, next),
     removeItem: key => data.delete(key), get length() { return data.size; }, key: index => [...data.keys()][index] ?? null };
 }
+
+test("queue backup merges alias records and group memberships while preserving locally read papers", () => {
+  const source = paperReadingState(memoryStorage());
+  const old = "iclr/2027/old", paper = "iclr/2027/new", read = "iclr/2027/read";
+  const topic = source.createGroup("视频");
+  source.createGroup("空分组");
+  source.addPending(old, "Old title", "ICLR", 120, [topic.id]);
+  source.addPending(read, "Already read", "ICLR", 100);
+  const local = paperReadingState(memoryStorage(), { [old]: paper });
+  const first = local.createGroup("视频");
+  const second = local.createGroup("复原");
+  local.addPending(paper, "Current title", "ICLR", 50, [second.id]);
+  local.mark(read, true);
+  const data = JSON.parse(JSON.stringify(source.exportQueue()));
+  assert.deepEqual(local.importQueue(data), { added: 0, merged: 1, skipped: 1, groups: 1 });
+  assert.deepEqual(local.pendingPapers().map(row => [row.key, row.title, row.addedAt, row.groupIds]),
+    [[paper, "Current title", 50, [second.id, first.id]]]);
+  assert.deepEqual(local.groups().map(group => group.name), ["视频", "复原", "空分组"]);
+  assert.ok(local.isRead(read));
+  assert.deepEqual(local.importQueue(data), { added: 0, merged: 1, skipped: 1, groups: 0 });
+  assert.throws(() => local.importQueue({ ...data, groups: [] }), /分组引用/);
+  assert.equal(local.pendingPapers().length, 1);
+});
+
+test("a storage failure during import restores the previous queue", () => {
+  const storage = memoryStorage();
+  const source = paperReadingState(memoryStorage());
+  const group = source.createGroup("New group");
+  source.addPending("iclr/2026/another", "New paper", "ICLR", 10, [group.id]);
+  const local = paperReadingState(storage);
+  local.addPending("iclr/2026/current", "Current paper", "ICLR", 5);
+  const before = local.exportQueue();
+  const setItem = storage.setItem;
+  storage.setItem = (key, value) => {
+    if (key === READING_GROUPS_KEY) throw new Error("Quota");
+    setItem(key, value);
+  };
+  assert.throws(() => local.importQueue(source.exportQueue()), /存储空间/);
+  assert.deepEqual(local.exportQueue(), before);
+});
 
 test("reading groups share canonical papers and only remove the selected membership", () => {
   const storage = memoryStorage();
