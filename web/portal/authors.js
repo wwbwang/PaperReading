@@ -228,6 +228,9 @@ function paperCard(paper, expanded) {
     }
   });
   title.append(copyTitle);
+  const libraryLink = element("a", "站内详情");
+  libraryLink.href = `/${encodeURIComponent(paper.venue)}/${encodeURIComponent(paper.year)}/?paper=${encodeURIComponent(paper.id)}`;
+  links.append(libraryLink);
   if (paper.paper_url) links.append(externalLink("论文来源 ↗", paper.paper_url));
   if (paper.pdf_url) links.append(externalLink("论文 PDF ↗", paper.pdf_url));
   if (paper.arxiv_url && paper.arxiv_url !== paper.paper_url) links.append(externalLink("arXiv ↗", paper.arxiv_url));
@@ -257,7 +260,21 @@ function paperCard(paper, expanded) {
   actions.append(queue, group, button);
   const tools = element("div", undefined, "author-paper-tools");
   tools.append(links, actions);
-  card.append(meta, title, paperByline(paper, expanded), tools);
+  card.append(meta, title, paperByline(paper, expanded));
+  if (paper.keywords?.length) {
+    const keywords = element("div", undefined, "topic-tags author-paper-keywords");
+    keywords.setAttribute("role", "group");
+    keywords.setAttribute("aria-label", "论文关键词");
+    keywords.append(...paper.keywords.map(term => element("span", term)));
+    card.append(keywords);
+  }
+  if (paper.program_topics?.length) {
+    const topics = element("p", undefined, "author-program-topics");
+    topics.append(element("strong", "官方日程主题"), ` · ${paper.program_topics.join(" · ")}`);
+    if (paper.program_topics_source) topics.append(" · ", externalLink("来源 ↗", paper.program_topics_source));
+    card.append(topics);
+  }
+  card.append(tools);
   return card;
 }
 function render() {

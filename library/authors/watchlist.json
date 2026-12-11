@@ -639,6 +639,135 @@
       "publications_url": "https://cswry.github.io/",
       "identity_verified_at": "2026-11-29",
       "publication_sources": {}
+    },
+    {
+      "id": "zhenxiong-tan",
+      "name": "Zhenxiong Tan",
+      "name_en": "",
+      "initials": "ZT",
+      "affiliation": "新加坡国立大学",
+      "department": "xML Lab",
+      "topics": [
+        "扩散模型",
+        "可控图像生成",
+        "图像编辑"
+      ],
+      "aliases": [
+        "Zhenxiong Tan"
+      ],
+      "profile_url": "https://github.com/Yuanshi9815",
+      "team_url": "https://sites.google.com/view/xml-nus",
+      "publications_url": "https://github.com/Yuanshi9815/OminiControl",
+      "identity_verified_at": "2026-12-07",
+      "publication_sources": {}
+    },
+    {
+      "id": "songhua-liu",
+      "name": "Songhua Liu",
+      "name_en": "",
+      "initials": "SL",
+      "affiliation": "上海交通大学",
+      "department": "人工智能学院",
+      "topics": [
+        "生成式人工智能",
+        "数据集蒸馏",
+        "图像生成与编辑"
+      ],
+      "aliases": [
+        "Songhua Liu",
+        "刘松桦",
+        "劉松樺"
+      ],
+      "profile_url": "https://soai.sjtu.edu.cn/cn/facultydetails/zzjs/liusonghua",
+      "team_url": null,
+      "publications_url": "https://huage001.github.io/#publications",
+      "identity_verified_at": "2026-12-07",
+      "publication_sources": {}
+    },
+    {
+      "id": "xingyi-yang",
+      "name": "Xingyi Yang",
+      "name_en": "",
+      "initials": "XY",
+      "affiliation": "香港理工大学",
+      "department": "数据科学及人工智能学系",
+      "topics": [
+        "生成式人工智能",
+        "空间智能",
+        "高效学习"
+      ],
+      "aliases": [
+        "Xingyi Yang"
+      ],
+      "profile_url": "https://www.polyu.edu.hk/dsai/people/academic-staff/yang-xingyi/?sc_lang=en",
+      "team_url": null,
+      "publications_url": "https://adamdad.github.io/publications/",
+      "identity_verified_at": "2026-12-07",
+      "publication_sources": {}
+    },
+    {
+      "id": "qiaochu-xue",
+      "name": "Qiaochu Xue",
+      "name_en": "",
+      "initials": "QX",
+      "affiliation": "新加坡国立大学（公开论文署名）",
+      "department": "",
+      "topics": [
+        "可控图像生成",
+        "扩散模型"
+      ],
+      "aliases": [
+        "Qiaochu Xue"
+      ],
+      "profile_url": null,
+      "team_url": "https://sites.google.com/view/xml-nus",
+      "publications_url": "https://openaccess.thecvf.com/content/ICCV2025/html/Tan_OminiControl_Minimal_and_Universal_Control_for_Diffusion_Transformer_ICCV_2025_paper.html",
+      "identity_verified_at": "2026-12-07",
+      "publication_sources": {}
+    },
+    {
+      "id": "xinchao-wang-nus",
+      "name": "Xinchao Wang",
+      "name_en": "",
+      "initials": "XW",
+      "affiliation": "新加坡国立大学",
+      "department": "电气与计算机工程系 · xML Lab",
+      "topics": [
+        "高效机器学习",
+        "可信人工智能",
+        "计算机视觉"
+      ],
+      "aliases": [
+        "Xinchao Wang"
+      ],
+      "profile_url": "https://sites.google.com/site/sitexinchaowang/",
+      "team_url": "https://sites.google.com/view/xml-nus",
+      "publications_url": null,
+      "identity_verified_at": "2026-12-07",
+      "publication_sources": {}
+    },
+    {
+      "id": "jian-sun-xjtu",
+      "name": "孙剑",
+      "name_en": "Jian Sun",
+      "initials": "孙",
+      "affiliation": "西安交通大学",
+      "department": "数学与统计学院 · 应用数学",
+      "topics": [
+        "模型驱动的深度学习",
+        "最优传输",
+        "图像与医学影像重建"
+      ],
+      "aliases": [
+        "Jian Sun",
+        "孙剑",
+        "孫劍"
+      ],
+      "profile_url": "https://faculty.xjtu.edu.cn/jiansun/zh_CN/index.htm",
+      "team_url": "https://faculty.xjtu.edu.cn/jiansun/zh_CN/zhym/986764/list/index.htm",
+      "publications_url": "https://faculty.xjtu.edu.cn/jiansun/zh_CN/zdylm/986770/list/index.htm",
+      "identity_verified_at": "2026-12-09",
+      "publication_sources": {}
     }
   ]
 }

@@ -117,11 +117,18 @@ class AuthorTrackingTests(unittest.TestCase):
             (directory / "watchlist.json").write_text(json.dumps({"authors": [self.profile]}))
             (directory / "dong.json").write_text(json.dumps({"retrieved_at": "2026-11-17", "publications": [self.publication]}))
             with closing(sqlite3.connect(folder / "_search.sqlite3")) as db, db:
+                db.execute("CREATE TABLE papers (id TEXT PRIMARY KEY, keywords TEXT NOT NULL)")
+                db.executemany("INSERT INTO papers VALUES (?, ?)", [
+                    ("public", " image restoration; diffusion models ;;image restoration "), ("namesake", ""),
+                    ("partial", "irrelevant"), ("anonymous", "not indexed"),
+                ])
                 db.execute("CREATE TABLE authors (paper_id TEXT, name TEXT, search TEXT)")
                 db.executemany("INSERT INTO authors VALUES (?, ?, ?)", [("public", "Chao Dong", "chao dong"), ("namesake", "Chao Dong", "chao dong"), ("partial", "Chaochao Dong", "chaochao dong")])
             details = {"public": {"authors": ["Chao Dong"], "paper_url": "https://publisher.org/p", "pdf_url": "javascript:alert(1)"},
                        "namesake": {"authors": ["Chao Dong"], "arxiv_url": "javascript:void(0)"}, "anonymous": {"authors": []}, "partial": {"authors": ["Chaochao Dong"]}}
             details["public"]["arxiv_url"] = "https://arxiv.org/abs/2510.12345"
+            details["namesake"]["program_topics"] = ["Representation Learning"]
+            details["namesake"]["program_topics_source"] = "https://neurips.cc/virtual/2026/poster/123"
             (folder / "a.json").write_text(json.dumps(details))
             rows = [{"id": key, "title": "Other Title" if key == "namesake" else "A Verified Paper", "detail_chunk": "a", "status": "Published", "rating_mean": None, "rating_count": 0} for key in details]
             meta = {"venue": "cvpr", "year": 2025, "detailBase": "/data/cvpr/2025/revision/", "authorPaperCount": 3}
@@ -132,6 +139,12 @@ class AuthorTrackingTests(unittest.TestCase):
             self.assertEqual(next(p for p in author["papers"] if p["id"] == "public")["pdf_url"], "")
             self.assertEqual(next(p for p in author["papers"] if p["id"] == "public")["arxiv_url"], details["public"]["arxiv_url"])
             self.assertNotIn("arxiv_url", next(p for p in author["papers"] if p["id"] == "namesake"))
+            self.assertEqual(next(p for p in author["papers"] if p["id"] == "public")["keywords"],
+                             ["image restoration", "diffusion models"])
+            self.assertNotIn("keywords", next(p for p in author["papers"] if p["id"] == "namesake"))
+            topic_paper = next(p for p in author["papers"] if p["id"] == "namesake")
+            self.assertEqual(topic_paper["program_topics"], details["namesake"]["program_topics"])
+            self.assertEqual(topic_paper["program_topics_source"], details["namesake"]["program_topics_source"])
             first_seen = {p["key"]: p["first_seen"] for p in author["papers"]}
             again = build_tracking(dist, [(meta, rows)], directory)
             self.assertEqual({p["key"]: p["first_seen"] for p in again["authors"][0]["papers"]}, first_seen)

@@ -1,0 +1,113 @@
+{
+  "retrieved_at": "2026-12-07T08:07:29.361117+00:00",
+  "sources": [
+    {
+      "url": "https://github.com/Yuanshi9815",
+      "retrieved_at": "2026-12-07"
+    },
+    {
+      "url": "https://github.com/Yuanshi9815/OminiControl",
+      "retrieved_at": "2026-12-07"
+    },
+    {
+      "url": "https://huage001.github.io/#publications",
+      "retrieved_at": "2026-12-07"
+    },
+    {
+      "url": "https://ira.lib.polyu.edu.hk/handle/10397/119322?mode=full",
+      "retrieved_at": "2026-12-07"
+    },
+    {
+      "url": "https://willwu111.github.io/FreeSwim/",
+      "retrieved_at": "2026-12-07"
+    },
+    {
+      "url": "https://yuanshi9815.github.io/ViBT_homepage/",
+      "retrieved_at": "2026-12-07"
+    }
+  ],
+  "publications": [
+    {
+      "title": "Minute-Long Videos with Dual Parallelisms",
+      "venue": "AAAI 2026",
+      "url": "https://doi.org/10.1609/aaai.v40i12.38006",
+      "verification_urls": [
+        "https://doi.org/10.1609/aaai.v40i12.38006",
+        "https://ira.lib.polyu.edu.hk/handle/10397/119322?mode=full"
+      ]
+    },
+    {
+      "title": "Gated Condition Injection without Multimodal Attention: Towards Controllable Linear-Attention Transformers",
+      "venue": "CVPR 2026",
+      "url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Liu_Gated_Condition_Injection_without_Multimodal_Attention_Towards_Controllable_Linear-Attention_Transformers_CVPR_2026_paper.pdf#page=1"
+    },
+    {
+      "title": "SpotEdit: Selective Region Editing in Diffusion Transformers",
+      "venue": "CVPR 2026",
+      "url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Qin_SpotEdit_Selective_Region_Editing_in_Diffusion_Transformers_CVPR_2026_paper.pdf#page=1"
+    },
+    {
+      "title": "OminiControl2: Efficient Conditioning for Diffusion Transformers",
+      "venue": "CVPR Findings 2026",
+      "url": "https://openaccess.thecvf.com/content/CVPR2026F/html/Tan_OminiControl2_Efficient_Conditioning_for_Diffusion_Transformers_CVPRF_2026_paper.html",
+      "verification_urls": [
+        "https://openaccess.thecvf.com/content/CVPR2026F/html/Tan_OminiControl2_Efficient_Conditioning_for_Diffusion_Transformers_CVPRF_2026_paper.html",
+        "https://github.com/Yuanshi9815/OminiControl"
+      ]
+    },
+    {
+      "title": "FreeSwim: Revisiting Sliding-Window Attention Mechanisms for Training-Free Ultra-High-Resolution Video Generation",
+      "venue": "ECCV 2026",
+      "url": "https://link.springer.com/chapter/10.1007/978-3-032-37602-2_5",
+      "verification_urls": [
+        "https://link.springer.com/chapter/10.1007/978-3-032-37602-2_5",
+        "https://willwu111.github.io/FreeSwim/"
+      ]
+    },
+    {
+      "title": "Vision Bridge Transformer at Scale",
+      "venue": "ECCV 2026",
+      "url": "https://link.springer.com/chapter/10.1007/978-3-032-37029-7_30",
+      "verification_urls": [
+        "https://link.springer.com/chapter/10.1007/978-3-032-37029-7_30",
+        "https://yuanshi9815.github.io/ViBT_homepage/"
+      ]
+    },
+    {
+      "title": "OminiControl: Minimal and Universal Control for Diffusion Transformer",
+      "venue": "ICCV 2025",
+      "url": "https://openaccess.thecvf.com/content/ICCV2025/html/Tan_OminiControl_Minimal_and_Universal_Control_for_Diffusion_Transformer_ICCV_2025_paper.html",
+      "verification_urls": [
+        "https://openaccess.thecvf.com/content/ICCV2025/html/Tan_OminiControl_Minimal_and_Universal_Control_for_Diffusion_Transformer_ICCV_2025_paper.html",
+        "https://github.com/Yuanshi9815/OminiControl"
+      ]
+    },
+    {
+      "title": "Ultra-Resolution Adaptation with Ease",
+      "venue": "ICML 2025",
+      "url": "https://proceedings.mlr.press/v267/yu25p.html",
+      "verification_urls": [
+        "https://proceedings.mlr.press/v267/yu25p.html",
+        "https://huage001.github.io/#publications"
+      ]
+    },
+    {
+      "title": "CLEAR: Conv-Like Linearization Revs Pre-Trained Diffusion Transformers Up",
+      "venue": "NeurIPS 2025",
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/e36da7acd188c6655792270b38830124-Paper-Conference.pdf#page=1",
+      "verification_urls": [
+        "https://proceedings.neurips.cc/paper_files/paper/2025/file/e36da7acd188c6655792270b38830124-Paper-Conference.pdf#page=1",
+        "https://huage001.github.io/#publications"
+      ]
+    },
+    {
+      "title": "Image Editing As Programs with Diffusion Models",
+      "venue": "NeurIPS 2025",
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/1aa1fde3661b23ba9b043082069fd144-Paper-Conference.pdf#page=1",
+      "verification_urls": [
+        "https://proceedings.neurips.cc/paper_files/paper/2025/file/1aa1fde3661b23ba9b043082069fd144-Paper-Conference.pdf#page=1",
+        "https://huage001.github.io/#publications"
+      ]
+    }
+  ]
+}

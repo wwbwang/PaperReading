@@ -1,0 +1,155 @@
+{
+  "retrieved_at": "2026-12-07T08:07:29.361117+00:00",
+  "sources": [
+    {
+      "url": "https://github.com/Yuanshi9815/OminiControl",
+      "retrieved_at": "2026-12-07"
+    },
+    {
+      "url": "https://huage001.github.io/#publications",
+      "retrieved_at": "2026-12-07"
+    },
+    {
+      "url": "https://soai.sjtu.edu.cn/cn/facultydetails/zzjs/liusonghua",
+      "retrieved_at": "2026-12-07"
+    },
+    {
+      "url": "https://willwu111.github.io/FreeSwim/",
+      "retrieved_at": "2026-12-07"
+    },
+    {
+      "url": "https://yuanshi9815.github.io/ViBT_homepage/",
+      "retrieved_at": "2026-12-07"
+    }
+  ],
+  "publications": [
+    {
+      "title": "Diffusion Model is Effectively Its Own Teacher",
+      "venue": "CVPR 2025",
+      "url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Ma_Diffusion_Model_is_Effectively_Its_Own_Teacher_CVPR_2025_paper.pdf#page=1"
+    },
+    {
+      "title": "Hash3D: Training-free Acceleration for 3D Generation",
+      "venue": "CVPR 2025",
+      "url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Yang_Hash3D_Training-free_Acceleration_for_3D_Generation_CVPR_2025_paper.pdf#page=1"
+    },
+    {
+      "title": "POSTA: A Go-to Framework for Customized Artistic Poster Generation",
+      "venue": "CVPR 2025",
+      "url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Chen_POSTA_A_Go-to_Framework_for_Customized_Artistic_Poster_Generation_CVPR_2025_paper.pdf#page=1"
+    },
+    {
+      "title": "EditMGT: Unleashing Potentials of Masked Generative Transformers in Image Editing",
+      "venue": "CVPR 2026",
+      "url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Chow_EditMGT_Unleashing_Potentials_of_Masked_Generative_Transformers_in_Image_Editing_CVPR_2026_paper.pdf#page=1"
+    },
+    {
+      "title": "Gated Condition Injection without Multimodal Attention: Towards Controllable Linear-Attention Transformers",
+      "venue": "CVPR 2026",
+      "url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Liu_Gated_Condition_Injection_without_Multimodal_Attention_Towards_Controllable_Linear-Attention_Transformers_CVPR_2026_paper.pdf#page=1"
+    },
+    {
+      "title": "MultiAnimate: Pose-Guided Image Animation Made Extensible",
+      "venue": "CVPR 2026",
+      "url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Hu_MultiAnimate_Pose-Guided_Image_Animation_Made_Extensible_CVPR_2026_paper.pdf#page=1"
+    },
+    {
+      "title": "RunawayEvil: Jailbreaking the Image-to-Video Generative Models",
+      "venue": "CVPR 2026",
+      "url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Wang_RunawayEvil_Jailbreaking_the_Image-to-Video_Generative_Models_CVPR_2026_paper.pdf#page=1"
+    },
+    {
+      "title": "SpotEdit: Selective Region Editing in Diffusion Transformers",
+      "venue": "CVPR 2026",
+      "url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Qin_SpotEdit_Selective_Region_Editing_in_Diffusion_Transformers_CVPR_2026_paper.pdf#page=1"
+    },
+    {
+      "title": "OminiControl2: Efficient Conditioning for Diffusion Transformers",
+      "venue": "CVPR Findings 2026",
+      "url": "https://openaccess.thecvf.com/content/CVPR2026F/html/Tan_OminiControl2_Efficient_Conditioning_for_Diffusion_Transformers_CVPRF_2026_paper.html",
+      "verification_urls": [
+        "https://openaccess.thecvf.com/content/CVPR2026F/html/Tan_OminiControl2_Efficient_Conditioning_for_Diffusion_Transformers_CVPRF_2026_paper.html",
+        "https://github.com/Yuanshi9815/OminiControl"
+      ]
+    },
+    {
+      "title": "Flash-DD: An Ultra Parameter-Efficient Approach to Dataset Distillation",
+      "venue": "ECCV 2026",
+      "url": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/7074.pdf#page=1"
+    },
+    {
+      "title": "FreeSwim: Revisiting Sliding-Window Attention Mechanisms for Training-Free Ultra-High-Resolution Video Generation",
+      "venue": "ECCV 2026",
+      "url": "https://link.springer.com/chapter/10.1007/978-3-032-37602-2_5",
+      "verification_urls": [
+        "https://link.springer.com/chapter/10.1007/978-3-032-37602-2_5",
+        "https://willwu111.github.io/FreeSwim/"
+      ]
+    },
+    {
+      "title": "ViBe: Ultra-High-Resolution Video Synthesis Born from Pure Images",
+      "venue": "ECCV 2026",
+      "url": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/2032.pdf#page=1"
+    },
+    {
+      "title": "Vision Bridge Transformer at Scale",
+      "venue": "ECCV 2026",
+      "url": "https://link.springer.com/chapter/10.1007/978-3-032-37029-7_30",
+      "verification_urls": [
+        "https://link.springer.com/chapter/10.1007/978-3-032-37029-7_30",
+        "https://yuanshi9815.github.io/ViBT_homepage/"
+      ]
+    },
+    {
+      "title": "Heavy Labels Out! Dataset Distillation with Label Space Lightening",
+      "venue": "ICCV 2025",
+      "url": "https://openaccess.thecvf.com/content/ICCV2025/papers/Yu_Heavy_Labels_Out_Dataset_Distillation_with_Label_Space_Lightening_ICCV_2025_paper.pdf#page=1"
+    },
+    {
+      "title": "OminiControl: Minimal and Universal Control for Diffusion Transformer",
+      "venue": "ICCV 2025",
+      "url": "https://openaccess.thecvf.com/content/ICCV2025/html/Tan_OminiControl_Minimal_and_Universal_Control_for_Diffusion_Transformer_ICCV_2025_paper.html",
+      "verification_urls": [
+        "https://openaccess.thecvf.com/content/ICCV2025/html/Tan_OminiControl_Minimal_and_Universal_Control_for_Diffusion_Transformer_ICCV_2025_paper.html",
+        "https://github.com/Yuanshi9815/OminiControl"
+      ]
+    },
+    {
+      "title": "UniversalBooth: Model-Agnostic Personalized Text-to-Image Generation",
+      "venue": "ICCV 2025",
+      "url": "https://openaccess.thecvf.com/content/ICCV2025/papers/Liu_UniversalBooth_Model-Agnostic_Personalized_Text-to-Image_Generation_ICCV_2025_paper.pdf#page=1"
+    },
+    {
+      "title": "Understanding Dataset Distillation via Spectral Filtering",
+      "venue": "ICLR 2026",
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/cbcc98ee981e240b3d0e930a57eb7996-Paper-Conference.pdf#page=1"
+    },
+    {
+      "title": "Ultra-Resolution Adaptation with Ease",
+      "venue": "ICML 2025",
+      "url": "https://proceedings.mlr.press/v267/yu25p.html",
+      "verification_urls": [
+        "https://proceedings.mlr.press/v267/yu25p.html",
+        "https://huage001.github.io/#publications"
+      ]
+    },
+    {
+      "title": "CLEAR: Conv-Like Linearization Revs Pre-Trained Diffusion Transformers Up",
+      "venue": "NeurIPS 2025",
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/e36da7acd188c6655792270b38830124-Paper-Conference.pdf#page=1",
+      "verification_urls": [
+        "https://proceedings.neurips.cc/paper_files/paper/2025/file/e36da7acd188c6655792270b38830124-Paper-Conference.pdf#page=1",
+        "https://huage001.github.io/#publications"
+      ]
+    },
+    {
+      "title": "Image Editing As Programs with Diffusion Models",
+      "venue": "NeurIPS 2025",
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/1aa1fde3661b23ba9b043082069fd144-Paper-Conference.pdf#page=1",
+      "verification_urls": [
+        "https://proceedings.neurips.cc/paper_files/paper/2025/file/1aa1fde3661b23ba9b043082069fd144-Paper-Conference.pdf#page=1",
+        "https://huage001.github.io/#publications"
+      ]
+    }
+  ]
+}

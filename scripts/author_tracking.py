@@ -179,11 +179,16 @@ def build_tracking(dist, datasets, directory=None, *, paper_aliases=None):
         path = folder / "_search.sqlite3"
         if not rows or not path.exists() or not owners:
             continue
-        candidates = {}
+        candidates, keywords = {}, {}
         with closing(sqlite3.connect(f"file:{path}?mode=ro", uri=True)) as database:
             marks = ",".join("?" for _ in owners)
-            for paper_id, name in database.execute(f"SELECT paper_id, search FROM authors WHERE search IN ({marks})", tuple(owners)):
+            query = f"""SELECT authors.paper_id, authors.search, papers.keywords
+                        FROM authors JOIN papers ON papers.id = authors.paper_id
+                        WHERE authors.search IN ({marks})"""
+            for paper_id, name, terms in database.execute(query, tuple(owners)):
                 candidates.setdefault(paper_id, set()).update(owners[name])
+                if terms and paper_id not in keywords:
+                    keywords[paper_id] = list(dict.fromkeys(term for part in terms.split(";") if (term := part.strip())))
         chunks = {}
         for row in rows:
             if row["id"] not in candidates:
@@ -193,6 +198,7 @@ def build_tracking(dist, datasets, directory=None, *, paper_aliases=None):
                 chunks[chunk] = json.loads((folder / f"{chunk}.json").read_text())
             detail = chunks[chunk][row["id"]]
             arxiv_url = safe_url(detail.get("arxiv_url"))
+            terms = keywords.get(row["id"])
             key = f'{venue}/{year}/{row["id"]}'
             for profile_id in candidates[row["id"]]:
                 if key in exclusions[profile_id] and exclusions[profile_id][key] == title_key(row["title"]):
@@ -204,6 +210,10 @@ def build_tracking(dist, datasets, directory=None, *, paper_aliases=None):
                 profile["papers"].append({"key": key, "id": row["id"], "title": row["title"], "venue": venue,
                     "venueLabel": VENUES[venue][0], "year": year, "status": row["status"],
                     "authors": public_author_names(detail.get("authors")), "identity": state,
+                    **({"keywords": terms} if terms else {}),
+                    **({"program_topics": detail["program_topics"],
+                        "program_topics_source": safe_url(detail.get("program_topics_source"))}
+                       if detail.get("program_topics") else {}),
                     "evidence_url": safe_url(evidence_url), "paper_url": safe_url(detail.get("paper_url")),
                     **({"arxiv_url": arxiv_url} if arxiv_url else {}),
                     "pdf_url": safe_url(detail.get("pdf_url")), "rating_mean": row["rating_mean"],

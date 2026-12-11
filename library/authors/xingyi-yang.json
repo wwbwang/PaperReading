@@ -1,0 +1,163 @@
+{
+  "retrieved_at": "2026-12-07T08:07:29.361117+00:00",
+  "sources": [
+    {
+      "url": "https://adamdad.github.io/publications/",
+      "retrieved_at": "2026-12-07"
+    },
+    {
+      "url": "https://github.com/Yuanshi9815/OminiControl",
+      "retrieved_at": "2026-12-07"
+    },
+    {
+      "url": "https://huage001.github.io/#publications",
+      "retrieved_at": "2026-12-07"
+    },
+    {
+      "url": "https://ira.lib.polyu.edu.hk/handle/10397/119322?mode=full",
+      "retrieved_at": "2026-12-07"
+    },
+    {
+      "url": "https://research.polyu.edu.hk/en/persons/xingyi-yang/",
+      "retrieved_at": "2026-12-07"
+    },
+    {
+      "url": "https://www.polyu.edu.hk/dsai/people/academic-staff/yang-xingyi/?sc_lang=en",
+      "retrieved_at": "2026-12-07"
+    },
+    {
+      "url": "https://yuanshi9815.github.io/ViBT_homepage/",
+      "retrieved_at": "2026-12-07"
+    }
+  ],
+  "publications": [
+    {
+      "title": "Deep Model Reuse: Paving the Way for Efficient and Generalizable AI Systems",
+      "venue": "AAAI 2026",
+      "url": "https://doi.org/10.1609/aaai.v40i47.41361",
+      "verification_urls": [
+        "https://doi.org/10.1609/aaai.v40i47.41361",
+        "https://research.polyu.edu.hk/en/persons/xingyi-yang/"
+      ]
+    },
+    {
+      "title": "Minute-Long Videos with Dual Parallelisms",
+      "venue": "AAAI 2026",
+      "url": "https://doi.org/10.1609/aaai.v40i12.38006",
+      "verification_urls": [
+        "https://doi.org/10.1609/aaai.v40i12.38006",
+        "https://ira.lib.polyu.edu.hk/handle/10397/119322?mode=full"
+      ]
+    },
+    {
+      "title": "CoSER: Towards Consistent Dense Multiview Text-to-Image Generator for 3D Creation",
+      "venue": "CVPR 2025",
+      "url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Li_CoSER_Towards_Consistent_Dense_Multiview_Text-to-Image_Generator_for_3D_Creation_CVPR_2025_paper.pdf#page=1"
+    },
+    {
+      "title": "Few-shot Implicit Function Generation via Equivariance",
+      "venue": "CVPR 2025",
+      "url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Huang_Few-shot_Implicit_Function_Generation_via_Equivariance_CVPR_2025_paper.pdf#page=1"
+    },
+    {
+      "title": "Generative Sparse-View Gaussian Splatting",
+      "venue": "CVPR 2025",
+      "url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Kong_Generative_Sparse-View_Gaussian_Splatting_CVPR_2025_paper.pdf#page=1"
+    },
+    {
+      "title": "Hash3D: Training-free Acceleration for 3D Generation",
+      "venue": "CVPR 2025",
+      "url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Yang_Hash3D_Training-free_Acceleration_for_3D_Generation_CVPR_2025_paper.pdf#page=1"
+    },
+    {
+      "title": "Merge3D: Efficient 3D Multimodal LLMs via Joint 2D-3D Token Merging",
+      "venue": "CVPR 2026",
+      "url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Pan_Merge3D_Efficient_3D_Multimodal_LLMs_via_Joint_2D-3D_Token_Merging_CVPR_2026_paper.pdf#page=1"
+    },
+    {
+      "title": "OminiControl2: Efficient Conditioning for Diffusion Transformers",
+      "venue": "CVPR Findings 2026",
+      "url": "https://openaccess.thecvf.com/content/CVPR2026F/html/Tan_OminiControl2_Efficient_Conditioning_for_Diffusion_Transformers_CVPRF_2026_paper.html",
+      "verification_urls": [
+        "https://openaccess.thecvf.com/content/CVPR2026F/html/Tan_OminiControl2_Efficient_Conditioning_for_Diffusion_Transformers_CVPRF_2026_paper.html",
+        "https://github.com/Yuanshi9815/OminiControl"
+      ]
+    },
+    {
+      "title": "Vision Bridge Transformer at Scale",
+      "venue": "ECCV 2026",
+      "url": "https://link.springer.com/chapter/10.1007/978-3-032-37029-7_30",
+      "verification_urls": [
+        "https://link.springer.com/chapter/10.1007/978-3-032-37029-7_30",
+        "https://yuanshi9815.github.io/ViBT_homepage/"
+      ]
+    },
+    {
+      "title": "C4D: 4D Made from 3D through Dual Correspondences",
+      "venue": "ICCV 2025",
+      "url": "https://openaccess.thecvf.com/content/ICCV2025/papers/Wang_C4D_4D_Made_from_3D_through_Dual_Correspondences_ICCV_2025_paper.pdf#page=1"
+    },
+    {
+      "title": "OminiControl: Minimal and Universal Control for Diffusion Transformer",
+      "venue": "ICCV 2025",
+      "url": "https://openaccess.thecvf.com/content/ICCV2025/html/Tan_OminiControl_Minimal_and_Universal_Control_for_Diffusion_Transformer_ICCV_2025_paper.html",
+      "verification_urls": [
+        "https://openaccess.thecvf.com/content/ICCV2025/html/Tan_OminiControl_Minimal_and_Universal_Control_for_Diffusion_Transformer_ICCV_2025_paper.html",
+        "https://github.com/Yuanshi9815/OminiControl"
+      ]
+    },
+    {
+      "title": "RogSplat: Robust Gaussian Splatting via Generative Priors",
+      "venue": "ICCV 2025",
+      "url": "https://openaccess.thecvf.com/content/ICCV2025/papers/Kong_RogSplat_Robust_Gaussian_Splatting_via_Generative_Priors_ICCV_2025_paper.pdf#page=1"
+    },
+    {
+      "title": "GraphBridge: Towards Arbitrary Transfer Learning in GNNs",
+      "venue": "ICLR 2025",
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2025/file/62a04ae910be5679887f81417b765203-Paper-Conference.pdf#page=1"
+    },
+    {
+      "title": "Kolmogorov-Arnold Transformer",
+      "venue": "ICLR 2025",
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2025/file/bd611df389a2e2fd6baa43c381b2b012-Paper-Conference.pdf#page=1"
+    },
+    {
+      "title": "DirMoE: Dirichlet-Routed Mixture of Experts",
+      "venue": "ICLR 2026",
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/fc0e3f908a2116ba529ad0a1530a3675-Paper-Conference.pdf#page=1"
+    },
+    {
+      "title": "SparseD: Sparse Attention for Diffusion Language Models",
+      "venue": "ICLR 2026",
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/a1598ba0aa7bd7bdf18e0ad04d993edc-Paper-Conference.pdf#page=1"
+    },
+    {
+      "title": "Mixture of Experts Made Intrinsically Interpretable",
+      "venue": "ICML 2025",
+      "url": "https://icml.cc/virtual/2025/poster/46377",
+      "verification_urls": [
+        "https://icml.cc/virtual/2025/poster/46377",
+        "https://adamdad.github.io/publications/"
+      ]
+    },
+    {
+      "title": "1000+ FPS 4D Gaussian Splatting for Dynamic Scene Rendering",
+      "venue": "NeurIPS 2025",
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/6c39d1a7eecfd98570d74bf7efec1be7-Paper-Conference.pdf#page=1"
+    },
+    {
+      "title": "Image Editing As Programs with Diffusion Models",
+      "venue": "NeurIPS 2025",
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/1aa1fde3661b23ba9b043082069fd144-Paper-Conference.pdf#page=1",
+      "verification_urls": [
+        "https://proceedings.neurips.cc/paper_files/paper/2025/file/1aa1fde3661b23ba9b043082069fd144-Paper-Conference.pdf#page=1",
+        "https://huage001.github.io/#publications"
+      ]
+    },
+    {
+      "title": "TreeSplat: Mergeable Tree for Deformable Gaussian Splatting",
+      "venue": "NeurIPS 2025",
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/c868aa7437dc9b29e674cd2e25689021-Paper-Conference.pdf#page=1"
+    }
+  ]
+}

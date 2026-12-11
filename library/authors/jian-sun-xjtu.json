@@ -1,0 +1,102 @@
+{
+  "retrieved_at": "2026-12-08T18:54:59.101657+00:00",
+  "sources": [
+    {
+      "url": "https://faculty.xjtu.edu.cn/jiansun/zh_CN/index.htm",
+      "retrieved_at": "2026-12-09"
+    },
+    {
+      "url": "https://faculty.xjtu.edu.cn/jiansun/zh_CN/zdylm/986770/list/index.htm",
+      "retrieved_at": "2026-12-09"
+    },
+    {
+      "url": "https://openaccess.thecvf.com/content/CVPR2026F/papers/Wang_Continual_Alignment_for_SAM__Rethinking_Foundation_Models_for_Medical_CVPRF_2026_paper.pdf#page=1",
+      "retrieved_at": "2026-12-09"
+    }
+  ],
+  "publications": [
+    {
+      "title": "Continual Alignment for SAM:  Rethinking Foundation Models for Medical Image Segmentation in Continual Learning",
+      "venue": "CVPR 2026 Findings",
+      "url": "https://openaccess.thecvf.com/content/CVPR2026F/papers/Wang_Continual_Alignment_for_SAM__Rethinking_Foundation_Models_for_Medical_CVPRF_2026_paper.pdf#page=1",
+      "verification_urls": [
+        "https://openaccess.thecvf.com/content/CVPR2026F/papers/Wang_Continual_Alignment_for_SAM__Rethinking_Foundation_Models_for_Medical_CVPRF_2026_paper.pdf#page=1"
+      ]
+    },
+    {
+      "title": "Wasserstein Style Distribution Analysis and Transform for Stylized Image Generation",
+      "venue": "ICCV 2025",
+      "url": "https://faculty.xjtu.edu.cn/jiansun/zh_CN/zdylm/986770/list/index.htm"
+    },
+    {
+      "title": "Efficient Multi-Person Motion Prediction by Lightweight Spatial and Temporal Interactions",
+      "venue": "ICCV 2025",
+      "url": "https://faculty.xjtu.edu.cn/jiansun/zh_CN/zdylm/986770/list/index.htm"
+    },
+    {
+      "title": "Optimal Transport with Symmetry Groups",
+      "venue": "ICML 2026",
+      "url": "https://faculty.xjtu.edu.cn/jiansun/zh_CN/zdylm/986770/list/index.htm"
+    },
+    {
+      "title": "Flow for Future: Geometric SE(3)-Equivariant Flow Matching for 3D Trajectory Prediction",
+      "venue": "ICML 2026",
+      "url": "https://faculty.xjtu.edu.cn/jiansun/zh_CN/zdylm/986770/list/index.htm"
+    },
+    {
+      "title": "Joint Velocity-Growth Flow Matching for Single-Cell Dynamics Modeling",
+      "venue": "NeurIPS 2025",
+      "url": "https://faculty.xjtu.edu.cn/jiansun/zh_CN/zdylm/986770/list/index.htm"
+    },
+    {
+      "title": "SpiderSolver: A Geometry-Aware Transformer for Solving PDEs on Complex Geometries",
+      "venue": "NeurIPS 2025",
+      "url": "https://faculty.xjtu.edu.cn/jiansun/zh_CN/zdylm/986770/list/index.htm"
+    },
+    {
+      "title": "Towards Prospective Medical Image Reconstruction via Knowledge-Informed Dynamic Optimal Transport",
+      "venue": "NeurIPS 2025",
+      "url": "https://faculty.xjtu.edu.cn/jiansun/zh_CN/zdylm/986770/list/index.htm"
+    },
+    {
+      "title": "Coarse-to-Fine 3D Part Assembly via Semantic Super-Parts and Symmetry-Aware Pose Estimation",
+      "venue": "NeurIPS 2025",
+      "url": "https://faculty.xjtu.edu.cn/jiansun/zh_CN/zdylm/986770/list/index.htm"
+    },
+    {
+      "title": "Binding Multiple Modalities via Multimodal Wasserstein Barycenter",
+      "venue": "NeurIPS 2026",
+      "url": "https://faculty.xjtu.edu.cn/jiansun/zh_CN/zdylm/986770/list/index.htm"
+    },
+    {
+      "title": "Meta-learning of pseudo force field generation and estimation for enhancing 3D molecular property prediction",
+      "venue": "Pattern Recognition 2025",
+      "url": "https://faculty.xjtu.edu.cn/jiansun/zh_CN/zdylm/986770/list/index.htm"
+    },
+    {
+      "title": "Variational masking generative model for anomaly detection on incomplete tabular data",
+      "venue": "Pattern Recognition 2026",
+      "url": "https://faculty.xjtu.edu.cn/jiansun/zh_CN/zdylm/986770/list/index.htm"
+    },
+    {
+      "title": "Training Networks in Null Space of Feature Covariance With Self-Supervision for Incremental Learning",
+      "venue": "TPAMI 2025",
+      "url": "https://faculty.xjtu.edu.cn/jiansun/zh_CN/zdylm/986770/list/index.htm"
+    },
+    {
+      "title": "Degradation-Aware Residual-Conditioned Optimal Transport for Unified Image Restoration",
+      "venue": "TPAMI 2025",
+      "url": "https://faculty.xjtu.edu.cn/jiansun/zh_CN/zdylm/986770/list/index.htm"
+    },
+    {
+      "title": "Multi-Scale Part-Based Feature Representation for 3D Domain Generalization and Adaptation",
+      "venue": "TPAMI 2025",
+      "url": "https://faculty.xjtu.edu.cn/jiansun/zh_CN/zdylm/986770/list/index.htm"
+    },
+    {
+      "title": "Learning Continuous Wasserstein Barycenter Space for Generalized All-in-One Image Restoration",
+      "venue": "TPAMI 2026",
+      "url": "https://faculty.xjtu.edu.cn/jiansun/zh_CN/zdylm/986770/list/index.htm"
+    }
+  ]
+}

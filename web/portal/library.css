@@ -182,6 +182,9 @@ footer p {text-align:right;margin:0;line-height:1.8}
 .author-byline summary {width:fit-content;cursor:pointer}
 .author-byline summary:is(:hover,:focus-visible) {color:var(--accent)}
 #author-papers .author-byline .paper-authors {margin:6px 0 0}
+.author-paper-keywords {margin-bottom:10px}
+.author-paper-keywords span {background:var(--bg);color:var(--secondary);overflow-wrap:anywhere}
+.author-program-topics {margin:0 0 10px;font-size:13px;color:var(--secondary);overflow-wrap:anywhere}
 .author-paper-tools {display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px 16px}
 .author-paper-tools .reading-actions {align-items:center;gap:6px}
 .author-paper-tools .read-button {align-self:auto;font-size:12px;padding:4px 9px}

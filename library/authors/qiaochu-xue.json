@@ -1,0 +1,33 @@
+{
+  "retrieved_at": "2026-12-07T08:07:29.361117+00:00",
+  "sources": [
+    {
+      "url": "https://github.com/Yuanshi9815/OminiControl",
+      "retrieved_at": "2026-12-07"
+    },
+    {
+      "url": "https://openaccess.thecvf.com/content/ICCV2025/html/Tan_OminiControl_Minimal_and_Universal_Control_for_Diffusion_Transformer_ICCV_2025_paper.html",
+      "retrieved_at": "2026-12-07"
+    }
+  ],
+  "publications": [
+    {
+      "title": "OminiControl2: Efficient Conditioning for Diffusion Transformers",
+      "venue": "CVPR Findings 2026",
+      "url": "https://openaccess.thecvf.com/content/CVPR2026F/html/Tan_OminiControl2_Efficient_Conditioning_for_Diffusion_Transformers_CVPRF_2026_paper.html",
+      "verification_urls": [
+        "https://openaccess.thecvf.com/content/CVPR2026F/html/Tan_OminiControl2_Efficient_Conditioning_for_Diffusion_Transformers_CVPRF_2026_paper.html",
+        "https://github.com/Yuanshi9815/OminiControl"
+      ]
+    },
+    {
+      "title": "OminiControl: Minimal and Universal Control for Diffusion Transformer",
+      "venue": "ICCV 2025",
+      "url": "https://openaccess.thecvf.com/content/ICCV2025/html/Tan_OminiControl_Minimal_and_Universal_Control_for_Diffusion_Transformer_ICCV_2025_paper.html",
+      "verification_urls": [
+        "https://openaccess.thecvf.com/content/ICCV2025/html/Tan_OminiControl_Minimal_and_Universal_Control_for_Diffusion_Transformer_ICCV_2025_paper.html",
+        "https://github.com/Yuanshi9815/OminiControl"
+      ]
+    }
+  ]
+}
