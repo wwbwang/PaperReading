@@ -78,7 +78,7 @@ def matches_parent(parent, fields):
                for alias in parent["parents"])
 
 
-def matched_direction(parent, fields):
+def matched_direction(parent, fields, *, include_phrase=False):
     medium, chinese = parent["medium"], parent["chinese"]
     pattern = PATTERNS[medium]
     for field in fields:
@@ -92,5 +92,6 @@ def matched_direction(parent, fields):
         for start in STARTS[medium].finditer(field):
             match = pattern.match(field, start.start())
             if match:
-                return chinese + CHILDREN[int(match.lastgroup[1:])][0]
+                label = chinese + CHILDREN[int(match.lastgroup[1:])][0]
+                return (label, match.group()) if include_phrase else label
     return None

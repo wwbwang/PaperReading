@@ -21,6 +21,7 @@ from urllib.parse import parse_qs, urlsplit
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 from scripts.daily_papers import refresh_daily_feed_periodically
+from scripts.library_search import INDEX as LIBRARY_INDEX, search_library
 from scripts.openreview_tracks import paper_review_track
 from scripts.paper_links import historical_review_link, program_resource_url, publication_exclusions, valid_forum, verified_links
 from scripts.review_text import REVIEW_VENUES, retrieve
@@ -82,6 +83,8 @@ class DashboardHandler(SimpleHTTPRequestHandler):
             proxy_browser(self)
         elif urlsplit(self.path).path == "/api/search":
             self.search()
+        elif urlsplit(self.path).path == "/api/library-search":
+            self.library_search()
         elif urlsplit(self.path).path == "/api/reviews":
             self.reviews()
         elif urlsplit(self.path).path == "/api/review-coverage":
@@ -301,6 +304,35 @@ class DashboardHandler(SimpleHTTPRequestHandler):
             self.send_header("Content-Encoding", "gzip")
         self.end_headers()
         self.wfile.write(body)
+
+    def library_search(self):
+        params = parse_qs(urlsplit(self.path).query, keep_blank_values=True)
+        if set(params) - {"q", "venue", "year", "page", "expand", "daily"} or any(len(values) != 1 for values in params.values()):
+            self.send_error(400, "Invalid search")
+            return
+        value = {key: items[0] for key, items in params.items()}
+        query, venue, year = value.get("q", ""), value.get("venue", ""), value.get("year", "")
+        page, expand = value.get("page", "1"), value.get("expand", "0")
+        daily = value.get("daily")
+        if (len(query) > 240 or len(query.split()) > 16 or venue and venue not in VENUES
+                or year and not valid_dataset(venue or next(iter(VENUES)), year)
+                or not re.fullmatch(r"[1-9]\d{0,3}", page) or expand not in {"0", "1"}
+                or daily is not None and not re.fullmatch(r"\d{4}-\d{2}-\d{2}", daily)):
+            self.send_error(400, "Invalid search")
+            return
+        try:
+            root = Path(self.directory).resolve()
+            daily_keys = None
+            if daily:
+                feed = json.loads((root / "daily-papers/feed.json").read_bytes())
+                papers = next((entry["papers"] for entry in feed["days"] if entry["date"] == daily), [])
+                daily_keys = [paper["key"] for paper in papers]
+            result = search_library(root / LIBRARY_INDEX, query, venue=venue, year=year,
+                                    page=int(page), expand=expand == "1", daily_keys=daily_keys)
+        except (OSError, sqlite3.Error, json.JSONDecodeError):
+            self.send_error(503, "Library index unavailable")
+            return
+        self.json_response(result)
 
     def search(self):
         params = parse_qs(urlsplit(self.path).query, keep_blank_values=True)

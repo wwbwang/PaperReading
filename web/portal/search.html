@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>全库搜索 · PaperReading</title>
+  <link rel="stylesheet" href="/library.css">
+  <script type="module" src="/search.js"></script>
+</head>
+<body class="portal">
+  __PORTAL_HEADER__
+  <main>
+    <section class="library" aria-labelledby="paper-search-title">
+      <header class="library-intro"><div><h1 id="paper-search-title">全库搜索</h1></div></header>
+      <form class="paper-search" id="paper-search-form" role="search">
+        <label class="paper-search-query"><span>关键词或作者</span>
+          <input name="q" type="search" maxlength="240" placeholder="例如 Video Restoration" aria-describedby="paper-search-description">
+        </label>
+        <label>会议或期刊<select name="venue"><option value="">全部来源</option></select></label>
+        <label>年份<select name="year"><option value="">全部年份</option>__YEAR_OPTIONS__</select></label>
+        <button type="submit">搜索</button>
+        <label class="paper-search-expand"><input name="expand" type="checkbox" value="1"> 包含图像／视频修复子方向</label>
+        <small id="paper-search-description">匹配标题、摘要、作者关键词、作者和官方日程主题。</small>
+      </form>
+      <div class="library-toolbar saved-topics-toolbar" aria-label="保存的主题筛选">
+        <div class="reading-group-controls">
+          <label for="saved-topic">关注主题</label>
+          <select id="saved-topic"></select>
+          <button id="apply-topic" type="button" disabled>应用</button>
+          <button id="delete-topic" type="button" disabled>删除主题</button>
+        </div>
+        <div class="reading-group-controls">
+          <label class="sr-only" for="saved-topic-name">主题名称</label>
+          <input id="saved-topic-name" type="text" maxlength="80" placeholder="主题名称（可选）">
+          <button id="save-topic" type="button">保存当前筛选</button>
+        </div>
+      </div>
+      <p id="saved-topic-status" class="state-message" role="status"></p>
+      <p id="paper-search-status" role="status"></p>
+      <ol id="paper-search-results" class="paper-search-results"></ol>
+      <nav class="paper-search-pagination" id="paper-search-pagination" aria-label="搜索结果分页" hidden>
+        <button type="button" id="paper-search-previous">上一页</button>
+        <span id="paper-search-page"></span>
+        <button type="button" id="paper-search-next">下一页</button>
+      </nav>
+    </section>
+  </main>
+</body>
+</html>

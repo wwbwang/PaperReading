@@ -29,6 +29,7 @@ from scripts.abstract_backfill import OPENALEX_JOURNAL_ABSTRACT, is_author_prepr
 from scripts.daily_papers import refresh_daily_feed
 from scripts.external_abstracts import PUBLICATION_NOTICE_STATUSES
 from scripts.paper_keywords import keyword_search_text
+from scripts.library_search import build_index as build_library_index
 from scripts.paper_links import matched_related_source, publication_doi_links, valid_forum, verified_links
 from scripts.paper_topics import prepare_snapshot_ranking
 from scripts.publication_details import doi_library_routes, verified_crossref_details, verified_program_topics, verified_publisher_details
@@ -862,7 +863,7 @@ def publish_katex_styles(source, assets):
 
 def portal_header(current):
     links = []
-    for url, label in [("/", "论文库"), ("/daily-papers/", "Daily Papers"),
+    for url, label in [("/", "论文库"), ("/search/", "全库搜索"), ("/daily-papers/", "Daily Papers"),
                        ("/reading-list/", "待阅读"), ("/authors/", "作者跟踪")]:
         active = ' aria-current="page"' if url == current else ""
         links.append(f'<a href="{url}"{active}>{label}</a>')
@@ -928,8 +929,11 @@ def publish_portal_pages(entries, aliases):
     for source, destination, current in [("paper-reader.html", "_paper-reader.html", None),
                                          ("authors.html", "authors/index.html", "/authors/"),
                                          ("reading-list.html", "reading-list/index.html", "/reading-list/"),
-                                         ("daily-papers.html", "daily-papers/index.html", "/daily-papers/")]:
+                                         ("daily-papers.html", "daily-papers/index.html", "/daily-papers/"),
+                                         ("search.html", "search/index.html", "/search/")]:
         page = (WEB / "portal" / source).read_text().replace("__PORTAL_HEADER__", portal_header(current))
+        if current == "/search/":
+            page = page.replace("__YEAR_OPTIONS__", "".join(f"<option>{year}</option>" for year in years))
         pages[destination] = page.replace("__PAPER_ALIASES__", inline_aliases)
     for destination, content in pages.items():
         output = dist / destination
@@ -937,7 +941,8 @@ def publish_portal_pages(entries, aliases):
         if not output.is_file() or output.read_bytes() != content.encode("utf-8"):
             publish_html(output, content)
         compress(output, brotli=destination == "index.html")
-    for asset in ["library.css", "reading-state.mjs", "portal.js", "authors.js", "reading-list.js", "paper-title.mjs", "daily-papers.js"]:
+    for asset in ["library.css", "reading-state.mjs", "portal.js", "authors.js", "reading-list.js", "paper-title.mjs",
+                  "daily-papers.js", "search.js", "saved-topics.mjs"]:
         source, output = WEB / "portal" / asset, dist / asset
         if not output.is_file() or source.read_bytes() != output.read_bytes():
             publish_asset(source, output)
@@ -964,6 +969,9 @@ def portal():
                      "url": f"/{venue}/{year}/"}
             entry.update(decision_counts(rows, statistics.get(f"{venue}/{year}")))
             entries.append(entry)
+    coverage = build_library_index(WEB / "dist", entries)
+    for entry in entries:
+        entry["coverage"] = coverage[f"{entry['venue']}/{entry['year']}"]
     publish_portal_pages(entries, aliases)
     tools = ROOT / "tools/reader"
     if not (tools / "node_modules/esbuild/package.json").is_file():

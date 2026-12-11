@@ -51,6 +51,24 @@ test("directory search and evidence follow the selected edition", async t => {
   assert.equal(requests, 1);
 });
 
+test("library search combines editions and carries expansion evidence across the filters", async t => {
+  const page = await openPage(t, "/search/?q=Video+Restoration&year=2026&expand=1");
+  const results = page.locator("#paper-search-results li");
+  await results.first().waitFor();
+  const totals = await page.locator("#paper-search-status").innerText();
+  assert.match(totals, /^找到/);
+  assert.equal(await page.locator("#paper-search-form select[name=year]").inputValue(), "2026");
+  assert.ok((await results.allTextContents()).every(text => text.includes("2026")));
+  await page.locator("#paper-search-form select[name=venue]").selectOption("cvpr");
+  await page.getByRole("button", { name: "搜索", exact: true }).click();
+  await page.waitForURL("**/*venue=cvpr*");
+  await results.first().waitFor();
+  assert.ok((await results.locator("a").evaluateAll(links => links.map(link => link.pathname)))
+    .every(route => route === "/cvpr/2026/"));
+  await page.goBack();
+  assert.equal(await page.locator("#paper-search-form select[name=venue]").inputValue(), "");
+});
+
 test("statistics panel follows Back and Forward while preserving the library filter", async t => {
   const page = await openPage(t, "/");
   const query = page.locator("#venue-search");
@@ -173,6 +191,55 @@ test("Daily Papers returns to the expanded list and the paper that was opened", 
   assert.equal(await page.locator("a:focus").getAttribute("href"), paperUrl);
   const after = await paperLink.boundingBox();
   assert.ok(Math.abs(after.y - before.y) < 10);
+});
+
+test("a saved search applies its filters to Daily Papers and survives browser navigation", async t => {
+  const page = await openPage(t, "/search/?q=Video+Restoration&venue=cvpr&year=2026&expand=1");
+  const search = page.locator("#paper-search-form");
+  await page.locator("#paper-search-results li").first().waitFor();
+  await page.locator("#saved-topic-name").fill("视频复原");
+  await page.locator("#save-topic").click();
+  const id = await page.locator("#saved-topic").inputValue();
+  assert.ok(id);
+  await search.locator("[name=q]").fill("another query");
+  await page.locator("#apply-topic").click();
+  assert.equal(await search.locator("[name=q]").inputValue(), "Video Restoration");
+  assert.equal(await search.locator("[name=venue]").inputValue(), "cvpr");
+  assert.equal(await search.locator("[name=year]").inputValue(), "2026");
+  assert.ok(await search.locator("[name=expand]").isChecked());
+  const papers = [
+    { key: "cvpr/2026/one", title: "Video Super-Resolution", venue: "cvpr", label: "CVPR", year: 2026, date_type: "published" },
+    { key: "cvpr/2026/two", title: "Image Generation", venue: "cvpr", label: "CVPR", year: 2026, date_type: "published" },
+  ];
+  await page.route("**/daily-papers/feed.json", route => route.fulfill({ json: {
+    through: "2026-12-10", days: [{ date: "2026-12-10", papers }, { date: "2026-12-09", papers: papers.slice(1) }],
+  } }));
+  await page.route("**/api/library-search?*", route => {
+    const params = new URL(route.request().url()).searchParams;
+    assert.equal(params.get("q"), "Video Restoration");
+    assert.equal(params.get("venue"), "cvpr");
+    assert.equal(params.get("year"), "2026");
+    assert.equal(params.get("expand"), "1");
+    return route.fulfill({ json: { keys: params.get("daily") === "2026-12-10" ? [papers[0].key] : [] } });
+  });
+  await page.goto("/daily-papers/");
+  const filter = page.locator("#daily-topic");
+  const rows = page.locator("#daily-list li");
+  await rows.nth(1).waitFor();
+  await filter.selectOption(id);
+  await page.locator("#daily-count").getByText("1 篇").waitFor();
+  assert.deepEqual(await rows.locator("h2 a").allTextContents(), [papers[0].title]);
+  await page.locator("#daily-older").click();
+  await page.getByText("这一天没有符合筛选条件的论文。").waitFor();
+  await page.goBack();
+  await page.locator("#daily-count").getByText("1 篇").waitFor();
+  assert.equal(await filter.inputValue(), id);
+  await page.goBack();
+  await rows.nth(1).waitFor();
+  assert.equal(await filter.inputValue(), "");
+  await page.goForward();
+  await page.locator("#daily-count").getByText("1 篇").waitFor();
+  assert.equal(await filter.inputValue(), id);
 });
 
 test("queue group menu closes when keyboard focus leaves the popup", async t => {

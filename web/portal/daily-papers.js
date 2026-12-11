@@ -1,5 +1,6 @@
 import { element, portalPaperAliases } from "/reading-state.mjs";
 import { renderPaperTitle } from "/paper-title.mjs";
+import { readTopics, topicParams, SAVED_TOPICS_KEY } from "/saved-topics.mjs";
 import { copyText } from "/author-assets/copy-text.mjs";
 import { openReadingGroupMenu } from "/author-assets/reading-group-menu.mjs";
 import {
@@ -9,6 +10,7 @@ import {
 const reading = paperReadingState(browserStorage(), portalPaperAliases());
 const date = document.querySelector("#daily-date");
 const venue = document.querySelector("#daily-venue");
+const topic = document.querySelector("#daily-topic");
 const older = document.querySelector("#daily-older");
 const newer = document.querySelector("#daily-newer");
 const hideRead = document.querySelector("#daily-hide-read");
@@ -16,6 +18,7 @@ const list = document.querySelector("#daily-list");
 const count = document.querySelector("#daily-count");
 const more = document.querySelector("#daily-more");
 const empty = document.querySelector("#daily-empty");
+const retry = document.querySelector("#daily-retry");
 const storageStatus = document.querySelector("#daily-storage-status");
 const dateLabels = {
   "published-online": "在线出版", published: "出版", issued: "出版", created: "首次登记",
@@ -24,13 +27,16 @@ const pageSize = 30;
 const viewKey = "paperreadingDaily";
 let allDays = [], days = [];
 let shown = pageSize;
+let request;
+let topicMatches = null;
+let topicMessage = "";
 
 function showStorageStatus() {
   storageStatus.textContent = reading.available ? "" : "浏览器存储不可用，阅读状态仅在当前页面有效。";
 }
 
 function saveView(position = {}) {
-  const view = { date: date.value, venue: venue.value, shown, ...position };
+  const view = { date: date.value, venue: venue.value, topic: topic.value, shown, ...position };
   history.replaceState({ ...history.state, [viewKey]: view }, "");
 }
 
@@ -42,7 +48,7 @@ function paperCard(paper) {
   const link = element("a");
   renderPaperTitle(link, paper.title);
   link.dataset.readingAction = "open";
-  const [, , id] = paper.key.split("/");
+  const id = paper.key.split("/").slice(2).join("/");
   link.href = `/${paper.venue}/${paper.year}/?paper=${encodeURIComponent(id)}`;
   link.addEventListener("click", event => {
     if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
@@ -108,15 +114,16 @@ function render(focused = document.activeElement) {
   const selected = days[index];
   if (!selected) return;
   const papers = selected.papers.filter(paper => (!venue.value || paper.venue === venue.value)
+    && (!topic.value || topicMatches?.has(paper.key))
     && (!hideRead.checked || !reading.isRead(paper.key)));
   older.disabled = index === days.length - 1;
   newer.disabled = index === 0;
   const visible = papers.slice(0, shown);
   list.replaceChildren(...visible.map(paperCard));
-  count.textContent = `${papers.length.toLocaleString("zh-CN")} 篇`;
+  count.textContent = topicMessage ? "" : `${papers.length.toLocaleString("zh-CN")} 篇`;
   more.hidden = visible.length >= papers.length;
   empty.hidden = papers.length > 0;
-  empty.textContent = "这一天没有符合筛选条件的论文。";
+  empty.textContent = topicMessage || "这一天没有符合筛选条件的论文。";
   showStorageStatus();
   if (focusedIndex >= 0) {
     const current = Array.from(list.children).find(item => item.dataset.paperKey === card.dataset.paperKey);
@@ -126,7 +133,8 @@ function render(focused = document.activeElement) {
   }
 }
 
-function selectDay(value, push = false) {
+async function selectDay(value, push = false) {
+  request?.abort();
   date.value = days.some(day => day.date === value) ? value : days[0].date;
   shown = pageSize;
   if (push) {
@@ -134,11 +142,38 @@ function selectDay(value, push = false) {
     url.searchParams.set("date", date.value);
     if (venue.value) url.searchParams.set("venue", venue.value);
     else url.searchParams.delete("venue");
+    if (topic.value) url.searchParams.set("topic", topic.value);
+    else url.searchParams.delete("topic");
     if (url.href !== location.href) history.pushState(null, "", url);
   }
   const saved = push ? null : history.state?.[viewKey];
-  const view = saved?.date === date.value && saved.venue === venue.value ? saved : null;
+  const view = saved?.date === date.value && saved.venue === venue.value && (saved.topic ?? "") === topic.value ? saved : null;
   if (Number.isSafeInteger(view?.shown) && view.shown > pageSize) shown = view.shown;
+  const selectedTopic = readTopics().find(entry => entry.id === topic.value);
+  topicMatches = null;
+  topicMessage = "";
+  retry.hidden = true;
+  if (selectedTopic) {
+    const active = new AbortController();
+    request = active;
+    const params = topicParams(selectedTopic);
+    params.set("daily", date.value);
+    topicMessage = "正在筛选当日论文…";
+    render();
+    try {
+      const response = await fetch(`/api/library-search?${params}`,
+        { signal: AbortSignal.any([active.signal, AbortSignal.timeout(15_000)]) });
+      if (!response.ok) throw new Error(`HTTP ${response.status}`);
+      const { keys } = await response.json();
+      if (active.signal.aborted) return;
+      topicMatches = new Set(keys);
+      topicMessage = "";
+    } catch {
+      if (active.signal.aborted) return;
+      topicMessage = "主题筛选暂时不可用，请重试。";
+      retry.hidden = false;
+    }
+  }
   render();
   if (view?.paper && Number.isFinite(view.offset)) {
     const card = list.querySelector(`[data-paper-key="${CSS.escape(view.paper)}"]`);
@@ -158,6 +193,9 @@ function restoreLocation() {
   const params = new URL(location.href).searchParams;
   venue.value = params.get("venue") ?? "";
   if (venue.selectedIndex === -1) venue.selectedIndex = 0;
+  const topics = readTopics();
+  topic.replaceChildren(new Option("全部主题", ""), ...topics.map(entry => new Option(entry.name, entry.id)));
+  topic.value = topics.some(entry => entry.id === params.get("topic")) ? params.get("topic") : "";
   selectVenue(params.get("date"), false);
 }
 
@@ -170,6 +208,8 @@ date.addEventListener("change", () => selectDay(date.value, true));
 older.addEventListener("click", () => selectDay(days[date.selectedIndex + 1].date, true));
 newer.addEventListener("click", () => selectDay(days[date.selectedIndex - 1].date, true));
 venue.addEventListener("change", () => selectVenue(date.value, true));
+topic.addEventListener("change", () => selectDay(date.value, true));
+retry.addEventListener("click", () => selectDay(date.value));
 hideRead.addEventListener("change", () => {
   reading.setHideRead(hideRead.checked);
   shown = pageSize;
@@ -190,6 +230,7 @@ window.addEventListener("pageshow", event => {
   restoreLocation();
 });
 window.addEventListener("storage", event => {
+  if (allDays.length && (event.key === null || event.key === SAVED_TOPICS_KEY)) restoreLocation();
   if (event.key === null || event.key === AUTHOR_PREFERENCES_KEY || event.key === HIDE_READ_PAPERS_KEY
       || event.key.startsWith(PAPER_READING_PREFIX)) refreshReading();
 });
