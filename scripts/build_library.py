@@ -31,7 +31,7 @@ from scripts.external_abstracts import PUBLICATION_NOTICE_STATUSES
 from scripts.paper_keywords import keyword_search_text
 from scripts.paper_links import matched_related_source, publication_doi_links, valid_forum, verified_links
 from scripts.paper_topics import prepare_snapshot_ranking
-from scripts.publication_details import verified_program_topics, verified_publisher_details
+from scripts.publication_details import doi_library_routes, verified_crossref_details, verified_program_topics, verified_publisher_details
 from scripts.search_index import MIN_INDEXED_PAPERS, prepare_search_index
 from scripts.snapshot_chunks import reuse_latest_chunks
 from scripts.snapshot_indexes import compact_edition, edition_publication
@@ -200,6 +200,9 @@ def keyword_source_url(paper):
     return None
 
 
+CROSSREF_DETAIL_SCHEMA = 1
+
+
 def snapshot(venue, year, assets):
     folder = ROOT / "library" / venue / str(year)
     manifest = json.loads((folder / "manifest.json").read_text())
@@ -230,6 +233,15 @@ def snapshot(venue, year, assets):
     publisher_details = verified_publisher_details(venue, year, papers, publication_dois, directory=ROOT / "library")
     if publisher_details:
         revision_inputs["publisher_details"] = publisher_details
+    crossref = verified_crossref_details(venue, year, papers, directory=ROOT / "library")
+    if crossref:
+        revision_inputs["crossref_detail_schema"] = CROSSREF_DETAIL_SCHEMA
+        routes = doi_library_routes(ROOT / "library")
+        for details in crossref.values():
+            for ref in details.get("references", ()):
+                if link := routes.get(ref.get("doi")):
+                    ref["library_url"] = link
+        revision_inputs["crossref_details"] = crossref
     program_topics = verified_program_topics(venue, year, papers, directory=ROOT / "library")
     if program_topics:
         revision_inputs["program_topics"] = program_topics
@@ -257,7 +269,7 @@ def snapshot(venue, year, assets):
         if (venue, year) == ("neurips", 2025):
             score_scales = {"six": {"min": 1, "max": 6, "label": "主赛道及 Datasets and Benchmarks"},
                             "ten": {"min": 1, "max": 10, "label": "Position Paper Track"}}
-        rows, chunks, values = [], {}, []
+        rows, chunks, values, reference_chunks = [], {}, [], {}
         author_preprints = 0
         for paper in papers:
             ratings = [n for n in paper["ratings"] if n is not None]
@@ -292,6 +304,14 @@ def snapshot(venue, year, assets):
                 detail["doi_url"] = doi_url
             if publisher := publisher_details.get(paper["id"]):
                 detail["publisher_details"] = publisher
+            if record := crossref.get(paper["id"]):
+                detail["crossref_details"] = {k: v for k, v in record.items() if k != "references"}
+                if refs := record.get("references"):
+                    ref_chunk = hashlib.sha256(paper["id"].encode()).hexdigest()[:2]
+                    detail["crossref_details"].update(
+                        reference_url=f"/data/{venue}/{year}/{revision}/references-{ref_chunk}.json",
+                        reference_count=len(refs))
+                    reference_chunks.setdefault(ref_chunk, {})[paper["id"]] = refs
             if related := related_sources.get(paper["id"]):
                 detail["related_source"] = related
             if media := presentation_media.get(paper["id"]):
@@ -368,6 +388,8 @@ def snapshot(venue, year, assets):
         coverage += " 年份使用 Crossref 的 published/issued 年；Early Access 与卷期年份可能不同。"
     if values:
         coverage += " 评分范围为当前快照中的观测值，不代表完整官方量表。"
+    for key, values_by_id in reference_chunks.items():
+        write_json(assets / f"references-{key}.json", values_by_id)
     write_json(assets / "manifest.json", manifest)
     return {"id": f"dashboard:paperreading-{venue}-{year}", "title": "PaperReading", "surface": "dashboard",
             "status": "reviewed", "buildStatus": "complete", "generatedAt": manifest["retrieved_at"], "filters": [],
@@ -659,6 +681,11 @@ def publish_edition(venue, year, project, builder):
                                                         "snapshot_abstracts.py"))
     inputs.append(ROOT / f"library/paper-links/{venue}-{year}.json")
     inputs.append(ROOT / f"library/publication-details/{venue}-{year}.jsonl")
+    crossref_path = ROOT / f"library/crossref-details/{venue}-{year}.jsonl"
+    inputs.append(crossref_path)
+    if crossref_path.is_file():
+        digest.update(f"crossref-detail-schema={CROSSREF_DETAIL_SCHEMA}".encode())
+        digest.update(json.dumps(doi_library_routes(ROOT / "library"), sort_keys=True).encode())
     inputs.append(ROOT / f"library/{venue}/{year}/program-topics.jsonl")
     inputs.append(ROOT / f"library/publications/{venue}-{year}-dois.jsonl")
     inputs.append(ROOT / f"iclr{year}/manifest.json" if venue == "iclr" and year in (2026, 2027) else ROOT / "library" / venue / str(year) / "manifest.json")

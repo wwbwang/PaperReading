@@ -68,6 +68,8 @@ node scripts/verify_presentations.mjs iccv/2025 Oral Highlight
 - IEEE 补录构建完成后，用 `python -m scripts.verify_ieee_metadata --editions icassp/2026` 逐条对照站内关键词、出版详情与本地快照。
 - NeurIPS、ECCV、ICLR 和 ICML 的官方日程主题使用 `python -m scripts.collect_program_topics --venues neurips iclr icml --year 2026` 等命令保存。ICASSP 2025 可用 `--venues icassp --year 2025` 从归档日程采集场次主题，并补充日程摘要明确列出的关键词。日程主题单独显示，不计入作者关键词。
 - `python -m scripts.collect_program_arxiv_links` 仅核对 NeurIPS、ICLR、ICML 官方日程已经给出的 arXiv 链接，使用 DataCite 核对版本、标题和作者，不替换正式论文 PDF。
+- `python -m scripts.collect_crossref_details` 从本地期刊归档补入引用快照、ORCID、基金与登记参考文献，不替换 IEEE 的引用数。参考文献只在展开后读取，只有 DOI 能明确对应时才提供站内跳转。
+- `python -m scripts.collect_eccv_publication_details` 回放本地 Springer 正式章节。ICASSP 2026 的官方场次索引使用 `python -m scripts.collect_icassp_2026_topics` 更新。重建指定届次后，用 `python -m scripts.verify_supplemental_metadata --editions pr/2026 eccv/2026 icassp/2026` 核对站内数据。
 - 以往逐日核验详情保存在 [历史 README](https://github.com/wwbwang/PaperReading/blob/b2fc2095914c7623c0c2712b2f6df9cb3909b5ff/README.md)。
 
 ## 审稿与备份

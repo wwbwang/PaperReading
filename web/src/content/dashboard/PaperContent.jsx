@@ -65,6 +65,60 @@ export function Scores({ paper, positiveThreshold }) {
   </div>;
 }
 
+function CrossrefDetails({ record, paperId }) {
+  const [entries, setEntries] = useState(null);
+  const [state, setState] = useState("");
+  async function loadReferences() {
+    if (state === "loading" || entries) return;
+    setState("loading");
+    try {
+      const response = await fetch(record.reference_url);
+      if (!response.ok) throw new Error("References unavailable");
+      const rows = (await response.json())[paperId];
+      if (!Array.isArray(rows) || rows.length !== record.reference_count) throw new Error("References missing");
+      setEntries(rows);
+      setState("");
+    } catch {
+      setState("error");
+    }
+  }
+  const doiLink = doi => `https://doi.org/${encodeURI(doi)}`;
+  return <>
+    {Number.isInteger(record.citation_count) && <p className="iclr-paper-authors">
+      <strong>Crossref 引用</strong> <span>{record.citation_count.toLocaleString()} · {record.observed_at}
+        {record.date_basis === "indexed" ? " 索引记录" : " 快照"}</span>
+      {" · "}<a href={record.source_url} target="_blank" rel="noopener noreferrer">出版 DOI ↗</a>
+    </p>}
+    {record.authors?.length > 0 && <details className="iclr-paper-authors">
+      <summary>Crossref 作者单位与 ORCID</summary>
+      <ul>{record.authors.map(author => <li key={author.name}>{author.name}
+        {author.affiliations?.length > 0 && <> · {author.affiliations.join("；")}</>}
+        {author.orcid && <> · <a href={`https://orcid.org/${author.orcid}`} target="_blank" rel="noopener noreferrer">ORCID {author.orcid} ↗</a></>}
+      </li>)}</ul>
+    </details>}
+    {record.funders?.length > 0 && <details className="iclr-paper-authors">
+      <summary>基金信息 · Crossref</summary>
+      <ul>{record.funders.map((item, i) => <li key={i}>
+        {item.doi ? <a href={doiLink(item.doi)} target="_blank" rel="noopener noreferrer">{item.name} ↗</a> : item.name}
+        {item.awards?.length > 0 && <> · {item.awards.join("、")}</>}
+      </li>)}</ul>
+    </details>}
+    {/^\/data\/[a-z0-9-]+\/20\d{2}\/[a-f0-9]{64}\/references-[a-f0-9]{2}\.json$/.test(record.reference_url || "") &&
+      <details className="iclr-paper-authors"
+      onToggle={event => { if (event.currentTarget.open) loadReferences(); }}>
+      <summary>参考文献 · Crossref 已登记 {record.reference_count} 条</summary>
+      <p className="iclr-muted">仅显示 Crossref 登记的条目，可能不是完整书目。</p>
+      {state === "loading" && <p role="status">正在加载参考文献…</p>}
+      {state === "error" && <button type="button" onClick={loadReferences}>重新获取参考文献</button>}
+      {entries && <ol>{entries.map((item, i) => <li key={i}>
+        {item.text || [item.title, item.author, item.venue, item.year].filter(Boolean).join(" · ")}
+        {item.library_url ? <> · <a href={item.library_url}>站内详情</a></> : item.doi &&
+          <> · <a href={doiLink(item.doi)} target="_blank" rel="noopener noreferrer">出版 DOI ↗</a></>}
+      </li>)}</ol>}
+    </details>}
+  </>;
+}
+
 export function DetailBody({ paper, metadata, detail }) {
   const reviews = readList(detail.reviews_json).filter(value => value && typeof value === "object" && !Array.isArray(value));
   const { reviewFields, reviewPolicy: editionPolicy } = metadata;
@@ -102,6 +156,11 @@ export function DetailBody({ paper, metadata, detail }) {
       {detail.program_topics_source && <> · <a href={detail.program_topics_source} target="_blank" rel="noopener noreferrer">来源 ↗</a></>}
     </p>}
     <p className="iclr-paper-authors"><strong>作者</strong> <span>{detail.authors?.length ? detail.authors.join("；") : "来源未提供作者信息。"}</span></p>
+    {(publisher?.publication_date || publisher?.volume) && <p className="iclr-paper-authors">
+      <strong>正式出版</strong> <span>{[publisher.publisher_label, publisher.publication_date,
+        publisher.volume && `LNCS 第 ${publisher.volume} 卷`].filter(Boolean).join(" · ")}</span>
+      {" · "}<a href={publisher.source_url} target="_blank" rel="noopener noreferrer">来源 ↗</a>
+    </p>}
     {publisher?.authors?.length > 0 && <details className="iclr-paper-authors">
       <summary>作者单位与 ORCID</summary>
       <ul>{publisher.authors.map(author => <li key={author.name}>
@@ -114,6 +173,7 @@ export function DetailBody({ paper, metadata, detail }) {
       <strong>IEEE Xplore 论文引用</strong> <span>{publisher.citation_count.toLocaleString()} · {publisher.observed_at} 快照</span>
       {" · "}<a className="iclr-abstract-source" href={publisher.source_url} target="_blank" rel="noopener noreferrer">来源 ↗</a>
     </p>}
+    {detail.crossref_details && <CrossrefDetails key={paper.id} record={detail.crossref_details} paperId={paper.id} />}
     {detail.keywords_url && <p className="iclr-paper-authors">
       <a className="iclr-abstract-source" href={detail.keywords_url} target="_blank" rel="noopener noreferrer">关键词来源 ↗</a>
     </p>}

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T17:03:46.206813+00:00",
+  "updated_at": "2026-12-11T17:06:50.845564+00:00",
   "years": [
     2025,
     2026,
@@ -19568,6 +19568,10 @@
             "Noise Level Map",
             "Mismatched Training"
           ],
+          "program_topics": [
+            "Machine Learning for Image and Video Processing II"
+          ],
+          "program_topics_source": "https://www.cmsworkshops.com/ICASSP2026/view_session.php?SessionID=1462",
           "evidence_url": "https://doi.org/10.1109/icassp55912.2026.11464710",
           "paper_url": "https://doi.org/10.1109/icassp55912.2026.11464710",
           "pdf_url": "",
@@ -26854,6 +26858,10 @@
             "Quality Assessment",
             "AIGC"
           ],
+          "program_topics": [
+            "Perception and Quality Models for Images and Video"
+          ],
+          "program_topics_source": "https://www.cmsworkshops.com/ICASSP2026/view_session.php?SessionID=1162",
           "evidence_url": "https://jhc.sjtu.edu.cn/~xiaohongliu/papers/2026STHQA.pdf",
           "paper_url": "https://doi.org/10.1109/icassp55912.2026.11461498",
           "pdf_url": "",
@@ -32846,6 +32854,10 @@
             "LLM",
             "VLM"
           ],
+          "program_topics": [
+            "LLM Prompting, Data Curation, and Tuning"
+          ],
+          "program_topics_source": "https://www.cmsworkshops.com/ICASSP2026/view_session.php?SessionID=1356",
           "evidence_url": "https://cmsworkshops.com/ICASSP2026/view_paper.php?PaperNum=10103&bare=1",
           "paper_url": "https://doi.org/10.1109/icassp55912.2026.11463421",
           "pdf_url": "",

@@ -344,6 +344,27 @@ test("author bylines expand to all names and stay open after a reading action", 
   assert.ok(await line.isVisible());
 });
 
+test("author paper cards show published keywords only when available", async t => {
+  const page = await openPage(t, "/authors/");
+  const response = await page.request.get("/authors.json");
+  const { authors } = await response.json();
+  const author = authors.find(item => {
+    const papers = item.papers.filter(p => p.identity === "verified").slice(0, 30);
+    return papers.some(p => p.keywords?.length) && papers.some(p => !p.keywords?.length);
+  });
+  assert.ok(author);
+  const papers = author.papers.filter(p => p.identity === "verified").slice(0, 30);
+  const withKeywords = papers.find(p => p.keywords?.length);
+  const withoutKeywords = papers.find(p => !p.keywords?.length);
+  await page.goto(`/authors/?author=${encodeURIComponent(author.id)}`);
+  const card = paper => page.locator(`#author-papers [data-paper-key="${paper.key}"]`);
+  const tags = card(withKeywords).getByRole("group", { name: "论文关键词" });
+  await tags.waitFor();
+  assert.deepEqual(await tags.locator("span").allTextContents(), withKeywords.keywords);
+  await card(withoutKeywords).waitFor();
+  assert.equal(await card(withoutKeywords).getByRole("group", { name: "论文关键词" }).count(), 0);
+});
+
 test("paper reader shows source-labelled IEEE affiliations, citations and open text", async t => {
   const page = await openPage(t, "/tcsvt/2026/?paper=00014656160787d14cb4ded8");
   await page.getByText("IEEE Xplore 论文引用", { exact: true }).waitFor();
@@ -364,4 +385,47 @@ test("official program topics are visible without inventing author keywords", as
   assert.equal(await topics.getByRole("link", { name: "来源 ↗" }).getAttribute("href"),
     "https://neurips.cc/virtual/2026/poster/149098");
   assert.equal(await page.locator(".iclr-keywords").count(), 0);
+});
+
+test("author cards show official topics separately and link to the library detail", async t => {
+  const page = await openPage(t, "/authors/?author=jian-sun-xjtu");
+  const card = page.locator('#author-papers [data-paper-key="neurips/2026/swVrjlNX4Q"]');
+  const topics = card.locator(".author-program-topics");
+  await topics.waitFor();
+  assert.match(await topics.innerText(), /官方日程主题 · General Machine Learning › Representation Learning/);
+  assert.equal(await topics.getByRole("link", { name: "来源 ↗" }).getAttribute("href"),
+    "https://neurips.cc/virtual/2026/poster/149098");
+  assert.equal(await card.getByRole("group", { name: "论文关键词" }).count(), 0);
+  await card.getByRole("link", { name: "站内详情" }).click();
+  await page.waitForURL("**/neurips/2026/?paper=swVrjlNX4Q");
+  await page.getByText("官方日程主题", { exact: true }).waitFor();
+});
+
+test("Crossref citations keep their source and references load with in-library DOI links", async t => {
+  const page = await openPage(t, "/pr/2025/?paper=01b73df1868d02419a139b85");
+  await page.getByText("Crossref 引用", { exact: true }).waitFor();
+  await page.getByText("Crossref 作者单位与 ORCID", { exact: true }).click();
+  await page.getByRole("link", { name: /^ORCID / }).first().waitFor();
+  await page.getByText("基金信息 · Crossref", { exact: true }).click();
+  const references = page.locator("details").filter({ hasText: "参考文献 · Crossref 已登记" });
+  await references.locator("summary").click();
+  const link = references.getByRole("link", { name: "站内详情" }).first();
+  await link.waitFor();
+  assert.equal(await link.getAttribute("href"), "/pr/2025/?paper=95bcb472d21de934017bdd1b");
+  assert.match(await references.innerText(), /可能不是完整书目/);
+});
+
+test("ECCV publication details and ICASSP session themes retain their official sources", async t => {
+  const page = await openPage(t, "/eccv/2026/?paper=00a5b37f72feef6ab729c387");
+  const publication = page.getByText("正式出版", { exact: true }).locator("..");
+  await publication.waitFor();
+  assert.match(await publication.innerText(), /2026-09-11 · LNCS 第 17060 卷/);
+  await page.getByText("作者单位与 ORCID", { exact: true }).click();
+  await page.getByText(/MPI for Informatics/).first().waitFor();
+  await page.goto("/icassp/2026/?paper=6e9e4baa7163b7a90f10a184");
+  const topics = page.getByText("官方日程主题", { exact: true }).locator("..");
+  await topics.waitFor();
+  assert.match(await topics.innerText(), /Anomaly Signal Identification with Foundation Models/);
+  assert.equal(await topics.getByRole("link", { name: "来源 ↗" }).getAttribute("href"),
+    "https://www.cmsworkshops.com/ICASSP2026/view_session.php?SessionID=1423");
 });
