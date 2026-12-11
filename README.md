@@ -41,6 +41,10 @@ python scripts/validate_iclr.py iclr2027
 python scripts/sync_library.py --venues cvpr tip --years 2025 2026 --refresh-sources
 python scripts/build_library.py --venues cvpr tip --years 2025 2026
 
+# 只读取指定日期以来的 Crossref 期刊登记，按正式出版年份增量去重
+python -m scripts.sync_journal_deposits --venues tmm pr --since YYYY-MM-DD
+python scripts/sync_library.py --apply-local --venues tmm pr --years 2026 2027
+
 # 应用指定届次的本地核对结果并重建该届页面
 python scripts/sync_library.py --apply-local --venues iccv --years 2025
 python scripts/build_library.py --venues iccv --years 2025
@@ -59,6 +63,11 @@ node scripts/verify_presentations.mjs iccv/2025 Oral Highlight
 - [官方日程与展示分类](library/presentations) 保存从会议官方名单核实的 Oral、Spotlight、Highlight 和奖项。
 - [公开审稿覆盖](library/review-coverage/editions.json) 按届次记录已下载正文和仍待核对的范围。查看论文时优先使用本地正文。
 - [作者跟踪数据](library/authors) 使用已公开的作者名单和身份核对记录。双盲投稿的署名以正式公开为准。
+- [关键词补录](library/keywords) 只保存作者或出版社明确列出的关键词。NeurIPS 可在现有 OpenReview 浏览器页运行 `python -m scripts.collect_openreview_keywords --year 2026 --target TARGET_ID`。该命令按届次保存公开字段核验结果。未公开的关键词和官方日程主题不当作作者关键词。
+- ACCV 正式 PDF 的关键词使用 `python -m scripts.collect_accv_keywords`（需要 PyMuPDF）。IEEE 已下载页面的署名单位、ORCID、引用快照及开放全文入口使用 `python -m scripts.collect_ieee_details --editions tcsvt/2025 tcsvt/2026 tmm/2025 tmm/2026` 回放，可同时补缺失的官方摘要。
+- IEEE 补录构建完成后，用 `python -m scripts.verify_ieee_metadata --editions icassp/2026` 逐条对照站内关键词、出版详情与本地快照。
+- NeurIPS、ECCV、ICLR 和 ICML 的官方日程主题使用 `python -m scripts.collect_program_topics --venues neurips iclr icml --year 2026` 等命令保存。ICASSP 2025 可用 `--venues icassp --year 2025` 从归档日程采集场次主题，并补充日程摘要明确列出的关键词。日程主题单独显示，不计入作者关键词。
+- `python -m scripts.collect_program_arxiv_links` 仅核对 NeurIPS、ICLR、ICML 官方日程已经给出的 arXiv 链接，使用 DataCite 核对版本、标题和作者，不替换正式论文 PDF。
 - 以往逐日核验详情保存在 [历史 README](https://github.com/wwbwang/PaperReading/blob/b2fc2095914c7623c0c2712b2f6df9cb3909b5ff/README.md)。
 
 ## 审稿与备份
