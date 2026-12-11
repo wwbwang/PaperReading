@@ -31,6 +31,7 @@ from scripts.external_abstracts import PUBLICATION_NOTICE_STATUSES
 from scripts.paper_keywords import keyword_search_text
 from scripts.paper_links import matched_related_source, publication_doi_links, valid_forum, verified_links
 from scripts.paper_topics import prepare_snapshot_ranking
+from scripts.publication_details import verified_program_topics, verified_publisher_details
 from scripts.search_index import MIN_INDEXED_PAPERS, prepare_search_index
 from scripts.snapshot_chunks import reuse_latest_chunks
 from scripts.snapshot_indexes import compact_edition, edition_publication
@@ -226,6 +227,12 @@ def snapshot(venue, year, assets):
     publication_dois = publication_doi_links(venue, year, papers, ROOT / "library/publications")
     if publication_dois:
         revision_inputs["publication_dois"] = publication_dois
+    publisher_details = verified_publisher_details(venue, year, papers, publication_dois, directory=ROOT / "library")
+    if publisher_details:
+        revision_inputs["publisher_details"] = publisher_details
+    program_topics = verified_program_topics(venue, year, papers, directory=ROOT / "library")
+    if program_topics:
+        revision_inputs["program_topics"] = program_topics
     related_sources = {paper["id"]: source for paper in papers
                        if (source := matched_related_source(paper, links.get(paper["id"], {})))}
     if related_sources:
@@ -283,6 +290,8 @@ def snapshot(venue, year, assets):
                 detail["arxiv_url"] = arxiv_url
             if doi_url := publication_dois.get(paper["id"]):
                 detail["doi_url"] = doi_url
+            if publisher := publisher_details.get(paper["id"]):
+                detail["publisher_details"] = publisher
             if related := related_sources.get(paper["id"]):
                 detail["related_source"] = related
             if media := presentation_media.get(paper["id"]):
@@ -302,6 +311,8 @@ def snapshot(venue, year, assets):
                 rows[-1]["program_type"] = detail["program_type"] = paper["program_type"]
             if paper.get("program_topics"):
                 detail["program_topics"] = paper["program_topics"]
+            elif paper["id"] in program_topics:
+                detail.update(program_topics[paper["id"]])
             if ((program_url := paper.get("program_url")) and program_url.startswith("https://")
                     and program_url not in (paper["paper_url"], unavailable_url)):
                 detail["program_url"] = program_url
@@ -644,9 +655,11 @@ def publish_edition(venue, year, project, builder):
         archive_data = json.loads(raw_archive)
     inputs = [*sorted((WEB / "src/content").rglob("*")), Path(__file__), ROOT / "tools/reader/index.mjs",
               ROOT / "scripts/build_iclr_web.py", ROOT / "scripts/paper_keywords.py", ROOT / "scripts/paper_venues.py"]
-    inputs.extend(ROOT / "scripts" / name for name in ("abstract_backfill.py", "paper_links.py", "paper_topics.py", "search_index.py",
+    inputs.extend(ROOT / "scripts" / name for name in ("abstract_backfill.py", "paper_links.py", "paper_topics.py", "publication_details.py", "search_index.py",
                                                         "snapshot_abstracts.py"))
     inputs.append(ROOT / f"library/paper-links/{venue}-{year}.json")
+    inputs.append(ROOT / f"library/publication-details/{venue}-{year}.jsonl")
+    inputs.append(ROOT / f"library/{venue}/{year}/program-topics.jsonl")
     inputs.append(ROOT / f"library/publications/{venue}-{year}-dois.jsonl")
     inputs.append(ROOT / f"iclr{year}/manifest.json" if venue == "iclr" and year in (2026, 2027) else ROOT / "library" / venue / str(year) / "manifest.json")
     if venue == "iclr" and year in (2026, 2027):

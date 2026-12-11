@@ -6068,7 +6068,12 @@
       "url": "https://icml.cc/media/PosterPDFs/ICML%202025/45889.png",
       "label": "ICML 官方海报",
       "evidence_url": "https://icml.cc/virtual/2025/poster/45889"
-    }
+    },
+    "arxiv_url": "https://arxiv.org/abs/2412.17780v4",
+    "arxiv_title": "PepTune: De Novo Generation of Therapeutic Peptides with Multi-Objective-Guided Discrete Diffusion",
+    "arxiv_author_roster_hash": "098746bf3e74353309e72c0bc3450ea905fe3d039374780c324b8264689336cc",
+    "source_url": "https://api.datacite.org/dois/10.48550/arxiv.2412.17780",
+    "arxiv_program_url": "https://icml.cc/virtual/2025/poster/45889"
   },
   "FRFuvBRueA": {
     "related_source": {
@@ -20680,7 +20685,12 @@
       "url": "https://icml.cc/media/icml-2025/Slides/43883.pdf",
       "label": "ICML 官方幻灯片",
       "evidence_url": "https://icml.cc/virtual/2025/poster/43883"
-    }
+    },
+    "arxiv_url": "https://arxiv.org/abs/2410.02101v4",
+    "arxiv_title": "Symmetry-Robust 3D Orientation Estimation",
+    "arxiv_author_roster_hash": "35b4f3491d10701a4d7369e583ba58c0e0e55e5e102a199adc23122bc795459b",
+    "source_url": "https://api.datacite.org/dois/10.48550/arxiv.2410.02101",
+    "arxiv_program_url": "https://icml.cc/virtual/2025/poster/43883"
   },
   "rcMeab1QVn": {
     "related_source": {
@@ -23798,7 +23808,12 @@
       "url": "https://icml.cc/media/icml-2025/Slides/43451_6U21DYy.pdf",
       "label": "ICML 官方幻灯片",
       "evidence_url": "https://icml.cc/virtual/2025/poster/43451"
-    }
+    },
+    "arxiv_url": "https://arxiv.org/abs/2505.23432v2",
+    "arxiv_title": "A Mathematical Framework for AI-Human Integration in Work",
+    "arxiv_author_roster_hash": "6f59773ccf59c43bca39176895e99432ce80cfe9bcb5dbb451d2137a7e327c1e",
+    "source_url": "https://api.datacite.org/dois/10.48550/arxiv.2505.23432",
+    "arxiv_program_url": "https://icml.cc/virtual/2025/poster/43451"
   },
   "zvZTIXkzDe": {
     "related_source": {

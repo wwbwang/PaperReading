@@ -87943,5 +87943,19 @@
       "url": "https://neurips.cc/media/PosterPDFs/NeurIPS%202026/150361.png",
       "label": "NeurIPS 官方海报"
     }
+  },
+  "journal-156796": {
+    "arxiv_url": "https://arxiv.org/abs/2310.12941v1",
+    "arxiv_title": "The Foundation Model Transparency Index",
+    "arxiv_author_roster_hash": "ee239dc4b2c6c8cef6f566168a377b6838d5a5a272cac31d21ae67c5f0aa2d49",
+    "source_url": "https://api.datacite.org/dois/10.48550/arxiv.2310.12941",
+    "arxiv_program_url": "https://neurips.cc/virtual/2026/poster/156796"
+  },
+  "c9GSAkKpkb": {
+    "arxiv_url": "https://arxiv.org/abs/2610.11152v4",
+    "arxiv_title": "Do LLMs Learn from Rewards in Context? : Rethinking the role of reward in In-Context RL",
+    "arxiv_author_roster_hash": "0e304cff4db92142ade1f7b828002222b7edf87a4dea90f1f529adc10dc80d9e",
+    "source_url": "https://api.datacite.org/dois/10.48550/arxiv.2610.11152",
+    "arxiv_program_url": "https://neurips.cc/virtual/2026/poster/151209"
   }
 }

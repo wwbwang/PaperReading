@@ -343,3 +343,25 @@ test("author bylines expand to all names and stay open after a reading action", 
   await card.locator('[data-reading-action="pending"]').click();
   assert.ok(await line.isVisible());
 });
+
+test("paper reader shows source-labelled IEEE affiliations, citations and open text", async t => {
+  const page = await openPage(t, "/tcsvt/2026/?paper=00014656160787d14cb4ded8");
+  await page.getByText("IEEE Xplore 论文引用", { exact: true }).waitFor();
+  assert.match(await page.getByText("IEEE Xplore 论文引用", { exact: true }).locator("..").innerText(), /\d{4}-\d{2}-\d{2} 快照/);
+  await page.getByText("作者单位与 ORCID", { exact: true }).click();
+  await page.getByText(/Nagoya University/).first().waitFor();
+  assert.equal(await page.getByRole("link", { name: "ORCID 0009-0005-0654-4281 ↗" }).getAttribute("href"),
+    "https://orcid.org/0009-0005-0654-4281");
+  assert.equal(await page.getByRole("link", { name: "IEEE 开放全文入口 ↗" }).getAttribute("href"),
+    "https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=11187310");
+});
+
+test("official program topics are visible without inventing author keywords", async t => {
+  const page = await openPage(t, "/neurips/2026/?paper=swVrjlNX4Q");
+  const topics = page.getByText("官方日程主题", { exact: true }).locator("..");
+  await topics.waitFor();
+  assert.match(await topics.innerText(), /General Machine Learning › Representation Learning/);
+  assert.equal(await topics.getByRole("link", { name: "来源 ↗" }).getAttribute("href"),
+    "https://neurips.cc/virtual/2026/poster/149098");
+  assert.equal(await page.locator(".iclr-keywords").count(), 0);
+});

@@ -8991,7 +8991,12 @@
       "evidence_url": "https://neurips.cc/virtual/2025/poster/119361",
       "url": "https://neurips.cc/media/neurips-2025/Slides/119361.pdf",
       "label": "NeurIPS 官方幻灯片"
-    }
+    },
+    "arxiv_url": "https://arxiv.org/abs/2504.07954v1",
+    "arxiv_title": "Perception-R1: Pioneering Perception Policy with Reinforcement Learning",
+    "arxiv_author_roster_hash": "276859cb34d1c94ae10c686517f5b0dbe53e46d67564da3806ba0c096924f339",
+    "source_url": "https://api.datacite.org/dois/10.48550/arxiv.2504.07954",
+    "arxiv_program_url": "https://neurips.cc/virtual/2025/poster/119361"
   },
   "Bkyl98YQRa": {
     "related_source": {
@@ -15084,7 +15089,12 @@
       "evidence_url": "https://neurips.cc/virtual/2025/poster/117601",
       "url": "https://neurips.cc/media/PosterPDFs/NeurIPS%202025/117601.png",
       "label": "NeurIPS 官方海报"
-    }
+    },
+    "arxiv_url": "https://arxiv.org/abs/2507.15397v3",
+    "arxiv_title": "MAP Estimation with Denoisers: Convergence Rates and Guarantees",
+    "arxiv_author_roster_hash": "18a1c2541dc1ebddb7d9fa29b19361c71275c9eaa4d7d66d6b5ff9446fcac6f1",
+    "source_url": "https://api.datacite.org/dois/10.48550/arxiv.2507.15397",
+    "arxiv_program_url": "https://neurips.cc/virtual/2025/poster/117601"
   },
   "Wbc3PutCyQ": {
     "related_source": {
@@ -35174,7 +35184,12 @@
       "evidence_url": "https://neurips.cc/virtual/2025/poster/118482",
       "url": "https://neurips.cc/media/neurips-2025/Slides/118482.pdf",
       "label": "NeurIPS 官方幻灯片"
-    }
+    },
+    "arxiv_url": "https://arxiv.org/abs/2504.18458v2",
+    "arxiv_title": "Fast-Slow Thinking GRPO for Large Vision-Language Model Reasoning",
+    "arxiv_author_roster_hash": "24735600f360ae79b57462a384c745d741b2646298aa6f465337e4be83febe87",
+    "source_url": "https://api.datacite.org/dois/10.48550/arxiv.2504.18458",
+    "arxiv_program_url": "https://neurips.cc/virtual/2025/poster/118482"
   },
   "IUhOGH0WiL": {
     "related_source": {
@@ -55244,5 +55259,12 @@
       "source_sha256": "b8dd7e31cb18a830edf165c695999c0f3116376373ded9a79b150e96a307a4ba",
       "version_submitted": "2026-12-02T08:08:09Z"
     }
+  },
+  "7UbXEQNny7": {
+    "arxiv_url": "https://arxiv.org/abs/2511.20273v1",
+    "arxiv_title": "Beyond Components: Singular Vector-Based Interpretability of Transformer Circuits",
+    "arxiv_author_roster_hash": "e2e0678a399a821e2ed5937167237748c7a60d977628040db1a73c14189fed6e",
+    "source_url": "https://api.datacite.org/dois/10.48550/arxiv.2511.20273",
+    "arxiv_program_url": "https://neurips.cc/virtual/2025/poster/119702"
   }
 }

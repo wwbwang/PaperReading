@@ -19,8 +19,10 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 from scripts.storage import file_lock
+from scripts.abstract_preprints import roster_signature
 from scripts.paper_keywords import keyword_search_text, public_author_names
 from scripts.paper_links import matched_related_source, verified_links
+from scripts.publication_details import verified_program_topics
 from scripts.sync_library import apply_program_titles
 WEB = ROOT / "web"
 
@@ -67,6 +69,9 @@ def snapshot(year=2027, assets=None):
     program_titles = ROOT / f"library/iclr/{year}/program-titles.jsonl"
     if program_titles.is_file():
         revision_inputs["program_titles"] = hashlib.sha256(program_titles.read_bytes()).hexdigest()
+    topic_file = program_titles.with_name("program-topics.jsonl")
+    if topic_file.is_file():
+        revision_inputs["program_topics"] = hashlib.sha256(topic_file.read_bytes()).hexdigest()
     paper_links = verified_links("iclr", year, ROOT / "library/paper-links")
     for field, revision_field in (("related_source", "related_sources"), ("presentation_media", "presentation_media")):
         links = {paper_id: record[field] for paper_id, record in paper_links.items() if record.get(field)}
@@ -76,6 +81,13 @@ def snapshot(year=2027, assets=None):
                     if record.get("unassigned_poster_url")}
     if poster_pages:
         revision_inputs["poster_pages"] = poster_pages
+    arxiv_links = {paper_id: {k: r[k] for k in (
+                       "arxiv_url", "arxiv_title", "arxiv_author_roster_hash", "arxiv_mirror_roster_hash") if k in r}
+                   for paper_id, r in paper_links.items()
+                   if all(r.get(k) for k in ("arxiv_url", "arxiv_title", "arxiv_author_roster_hash"))
+                   and re.fullmatch(r"https://arxiv\.org/abs/\d{4}\.\d{4,5}v[1-9]\d*", r["arxiv_url"])}
+    if arxiv_links:
+        revision_inputs["arxiv_links"] = arxiv_links
     revision = hashlib.sha256(json.dumps(revision_inputs, sort_keys=True).encode()).hexdigest()
     keywords, authors = {}, {}
     if mirror:
@@ -105,9 +117,11 @@ def snapshot(year=2027, assets=None):
             database.execute("INSERT INTO metadata VALUES (?)", (revision,))
         paper_file = resources.enter_context((directory / "papers.jsonl").open(encoding="utf-8"))
         papers = map(json.loads, paper_file)
-        if "program_titles" in revision_inputs:
+        if "program_titles" in revision_inputs or topic_file.is_file():
             papers = list(papers)
+        if "program_titles" in revision_inputs:
             apply_program_titles(program_titles.parent, papers)
+        topics = verified_program_topics("iclr", year, papers, directory=ROOT / "library") if topic_file.is_file() else {}
         for paper in papers:
             if paper.get("conference", manifest["conference"]) != manifest["conference"]:
                 raise ValueError("Paper belongs to a different conference")
@@ -130,6 +144,14 @@ def snapshot(year=2027, assets=None):
             row["detail_chunk"] = chunk
             detail = {key: paper[key] for key in ["id", "abstract", "paper_url", "pdf_url"]}
             detail["authors"] = paper_authors
+            if arxiv := arxiv_links.get(paper["id"]):
+                titles = (paper["title"], *paper.get("title_aliases", ()))
+                if (roster_signature(paper_authors) in {
+                        arxiv["arxiv_author_roster_hash"], arxiv.get("arxiv_mirror_roster_hash")}
+                        and keyword_search_text(arxiv["arxiv_title"]) in map(keyword_search_text, titles)):
+                    detail["arxiv_url"] = arxiv["arxiv_url"]
+            if paper["id"] in topics:
+                detail.update(topics[paper["id"]])
             if paper.get("title_aliases"):
                 detail["title_aliases"] = paper["title_aliases"]
             if poster_page := poster_pages.get(paper["id"]):

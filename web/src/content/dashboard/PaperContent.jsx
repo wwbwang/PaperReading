@@ -72,6 +72,7 @@ export function DetailBody({ paper, metadata, detail }) {
   const abstractNoticeUrl = !detail.abstract && !detail.preprint_abstract && !detail.external_abstract
     && metadata.publisherAbstractNotices?.[paper.id];
   const relatedSource = detail.related_source ?? detail.related_workshop;
+  const publisher = detail.publisher_details;
   const journalPresentation = paper.status === "Journal Presentation";
   const forumUrl = journalPresentation ? "" : reviewForumUrl(metadata, detail, paper.id);
   const canShowReviews = reviews.length > 0 || (reviewPolicy?.code !== "not_released" && forumUrl);
@@ -82,6 +83,8 @@ export function DetailBody({ paper, metadata, detail }) {
     <div className="iclr-detail-links">
       {detail.paper_url && <a href={detail.paper_url} target="_blank" rel="noopener noreferrer">{sourceLabel} ↗</a>}
       {detail.pdf_url && <a href={detail.pdf_url} target="_blank" rel="noopener noreferrer">论文 PDF ↗</a>}
+      {!detail.pdf_url && publisher?.open_fulltext_url &&
+        <a href={publisher.open_fulltext_url} target="_blank" rel="noopener noreferrer">IEEE 开放全文入口 ↗</a>}
       {detail.doi_url && <a href={detail.doi_url} target="_blank" rel="noopener noreferrer">出版 DOI ↗</a>}
       {detail.program_url && <a href={detail.program_url} target="_blank" rel="noopener noreferrer">官方日程 ↗</a>}
       {detail.conference_page_url && <a href={detail.conference_page_url} target="_blank" rel="noopener noreferrer">会议论文页 ↗</a>}
@@ -96,8 +99,21 @@ export function DetailBody({ paper, metadata, detail }) {
     {detail.program_type && <p className="iclr-paper-authors"><strong>收录类别</strong> <span>{detail.program_type}</span></p>}
     {detail.program_topics?.length > 0 && <p className="iclr-paper-authors">
       <strong>官方日程主题</strong> <span>{detail.program_topics.join(" · ")}</span>
+      {detail.program_topics_source && <> · <a href={detail.program_topics_source} target="_blank" rel="noopener noreferrer">来源 ↗</a></>}
     </p>}
     <p className="iclr-paper-authors"><strong>作者</strong> <span>{detail.authors?.length ? detail.authors.join("；") : "来源未提供作者信息。"}</span></p>
+    {publisher?.authors?.length > 0 && <details className="iclr-paper-authors">
+      <summary>作者单位与 ORCID</summary>
+      <ul>{publisher.authors.map(author => <li key={author.name}>
+        <strong>{author.name}</strong>
+        {author.affiliations?.length > 0 && <> · {author.affiliations.join("；")}</>}
+        {author.orcid && <> · <a href={`https://orcid.org/${author.orcid}`} target="_blank" rel="noopener noreferrer">ORCID {author.orcid} ↗</a></>}
+      </li>)}</ul>
+    </details>}
+    {Number.isInteger(publisher?.citation_count) && <p className="iclr-paper-authors">
+      <strong>IEEE Xplore 论文引用</strong> <span>{publisher.citation_count.toLocaleString()} · {publisher.observed_at} 快照</span>
+      {" · "}<a className="iclr-abstract-source" href={publisher.source_url} target="_blank" rel="noopener noreferrer">来源 ↗</a>
+    </p>}
     {detail.keywords_url && <p className="iclr-paper-authors">
       <a className="iclr-abstract-source" href={detail.keywords_url} target="_blank" rel="noopener noreferrer">关键词来源 ↗</a>
     </p>}

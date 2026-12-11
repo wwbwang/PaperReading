@@ -3083,7 +3083,12 @@
       "url": "https://icml.cc/media/icml-2026/Slides/66570.pdf",
       "label": "ICML 官方幻灯片",
       "evidence_url": "https://icml.cc/virtual/2026/poster/66570"
-    }
+    },
+    "arxiv_url": "https://arxiv.org/abs/2606.17649v1",
+    "arxiv_title": "A Risk Decomposition Framework for Pre-hoc Fine-tuning Prediction",
+    "arxiv_author_roster_hash": "c2b17605d88d0ef7e207e26d9d5b404f7d3bc4cb65db0c6780d488fe5f25fe62",
+    "source_url": "https://api.datacite.org/dois/10.48550/arxiv.2606.17649",
+    "arxiv_program_url": "https://icml.cc/virtual/2026/poster/66570"
   },
   "2W4ecSEJJx": {
     "forum_id": "2W4ecSEJJx",
@@ -11554,7 +11559,12 @@
     "forum_id": "9Mms28wD82",
     "pdf_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/wagner26a/wagner26a.pdf",
     "publisher_url": "https://proceedings.mlr.press/v306/wagner26a.html",
-    "schedule_url": "https://icml.cc/virtual/2026/poster/65860"
+    "schedule_url": "https://icml.cc/virtual/2026/poster/65860",
+    "arxiv_url": "https://arxiv.org/abs/2605.01263v1",
+    "arxiv_title": "New Bounds for Kernel Sums via Fast Spherical Embeddings",
+    "arxiv_author_roster_hash": "719cfa45e099c6ee613f6c667312a29f43503f6b79477d7e2f9e66392e7650a7",
+    "source_url": "https://api.datacite.org/dois/10.48550/arxiv.2605.01263",
+    "arxiv_program_url": "https://icml.cc/virtual/2026/poster/65860"
   },
   "9NPxvxmZ7e": {
     "forum_id": "9NPxvxmZ7e",
@@ -20451,7 +20461,12 @@
       "url": "https://icml.cc/media/PosterPDFs/ICML%202026/65107.png",
       "label": "ICML 官方海报",
       "evidence_url": "https://icml.cc/virtual/2026/poster/65107"
-    }
+    },
+    "arxiv_url": "https://arxiv.org/abs/2603.19551v2",
+    "arxiv_title": "Learning to Bet for Horizon-Aware Anytime-Valid Testing",
+    "arxiv_author_roster_hash": "d1741a0269d13257ce7340c4fa014ab74d4ff2b7c4c56371ebad5da85c1ea7cc",
+    "source_url": "https://api.datacite.org/dois/10.48550/arxiv.2603.19551",
+    "arxiv_program_url": "https://icml.cc/virtual/2026/poster/65107"
   },
   "GiYWL2NVKs": {
     "forum_id": "GiYWL2NVKs",
@@ -21301,7 +21316,12 @@
       "url": "https://icml.cc/media/icml-2026/Slides/65040.pdf",
       "label": "ICML 官方幻灯片",
       "evidence_url": "https://icml.cc/virtual/2026/poster/65040"
-    }
+    },
+    "arxiv_url": "https://arxiv.org/abs/2602.10346v2",
+    "arxiv_title": "Geometry-Aware Decoding with Wasserstein-Regularized Truncation and Mass Penalties for Large Language Models",
+    "arxiv_author_roster_hash": "40a0949b0c2ae338fba5492f5290d9655b6bd83dc1241dbcff85eb5ac4562b7d",
+    "source_url": "https://api.datacite.org/dois/10.48550/arxiv.2602.10346",
+    "arxiv_program_url": "https://icml.cc/virtual/2026/poster/65040"
   },
   "HTlNhKxcrc": {
     "forum_id": "HTlNhKxcrc",
@@ -23705,7 +23725,12 @@
       "evidence_url": "https://icml.cc/virtual/2026/poster/64847",
       "url": "https://icml.cc/media/PosterPDFs/ICML%202026/64847.png",
       "label": "ICML 官方海报"
-    }
+    },
+    "arxiv_url": "https://arxiv.org/abs/2606.17660v1",
+    "arxiv_title": "TuneAhead: Predicting Fine-tuning Performance Before Full Training Begins",
+    "arxiv_author_roster_hash": "5b6640e7cece1b81f11b362a484a8cbdeeda6b16fa961ee66094f77ee46d7b0d",
+    "source_url": "https://api.datacite.org/dois/10.48550/arxiv.2606.17660",
+    "arxiv_program_url": "https://icml.cc/virtual/2026/poster/64847"
   },
   "JF4045xnhl": {
     "forum_id": "JF4045xnhl",
@@ -25500,7 +25525,12 @@
       "url": "https://icml.cc/media/icml-2026/Slides/64696.pdf",
       "label": "ICML 官方幻灯片",
       "evidence_url": "https://icml.cc/virtual/2026/poster/64696"
-    }
+    },
+    "arxiv_url": "https://arxiv.org/abs/2603.02607v2",
+    "arxiv_title": "Combinatorial Sparse PCA Beyond the Spiked Identity Model",
+    "arxiv_author_roster_hash": "bd8decde4362fb9f3363bf267a8c21e2a94faab45f84eddba7db317b24bf357f",
+    "source_url": "https://api.datacite.org/dois/10.48550/arxiv.2603.02607",
+    "arxiv_program_url": "https://icml.cc/virtual/2026/poster/64696"
   },
   "KlGj06E8Wa": {
     "forum_id": "KlGj06E8Wa",
@@ -26258,7 +26288,12 @@
       "url": "https://icml.cc/media/icml-2026/Slides/64628_S2ewp1o.pdf",
       "label": "ICML 官方幻灯片",
       "evidence_url": "https://icml.cc/virtual/2026/poster/64628"
-    }
+    },
+    "arxiv_url": "https://arxiv.org/abs/2602.07940v3",
+    "arxiv_title": "MePo: Meta Post-Refinement for Rehearsal-Free General Continual Learning",
+    "arxiv_author_roster_hash": "13b55881eccca810787c204e0c392af2f8b8556532e653f5de7eda889b7852a2",
+    "source_url": "https://api.datacite.org/dois/10.48550/arxiv.2602.07940",
+    "arxiv_program_url": "https://icml.cc/virtual/2026/poster/64628"
   },
   "LYBcBH3Y76": {
     "forum_id": "LYBcBH3Y76",
@@ -34297,7 +34332,12 @@
     "forum_id": "S8XPQrBX5y",
     "pdf_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/hu26d/hu26d.pdf",
     "publisher_url": "https://proceedings.mlr.press/v306/hu26d.html",
-    "schedule_url": "https://icml.cc/virtual/2026/poster/63970"
+    "schedule_url": "https://icml.cc/virtual/2026/poster/63970",
+    "arxiv_url": "https://arxiv.org/abs/2602.14159v1",
+    "arxiv_title": "Synergistic Intra- and Cross-Layer Regularization Losses for MoE Expert Specialization",
+    "arxiv_author_roster_hash": "7dd5ea2fd844465b050cafc4b2fe78a8ad9d15fe9eeda04419d7fdbb274e31c3",
+    "source_url": "https://api.datacite.org/dois/10.48550/arxiv.2602.14159",
+    "arxiv_program_url": "https://icml.cc/virtual/2026/poster/63970"
   },
   "S9G3yu6vHl": {
     "forum_id": "S9G3yu6vHl",
@@ -37685,7 +37725,12 @@
       "url": "https://icml.cc/media/PosterPDFs/ICML%202026/63704.png",
       "label": "ICML 官方海报",
       "evidence_url": "https://icml.cc/virtual/2026/poster/63704"
-    }
+    },
+    "arxiv_url": "https://arxiv.org/abs/2605.03373v1",
+    "arxiv_title": "Learning Dynamics of Zeroth-Order Optimization: A Kernel Perspective",
+    "arxiv_author_roster_hash": "2a144628c1f244acebd3ebc2cf0861865e93097fdef67ed5c6adef51bfd100fd",
+    "source_url": "https://api.datacite.org/dois/10.48550/arxiv.2605.03373",
+    "arxiv_program_url": "https://icml.cc/virtual/2026/poster/63704"
   },
   "UTiEfkfNQ2": {
     "forum_id": "UTiEfkfNQ2",
@@ -72391,7 +72436,12 @@
       "url": "https://icml.cc/media/icml-2026/Slides/60838.pdf",
       "label": "ICML 官方幻灯片",
       "evidence_url": "https://icml.cc/virtual/2026/poster/60838"
-    }
+    },
+    "arxiv_url": "https://arxiv.org/abs/2606.00243v1",
+    "arxiv_title": "Dynamics and Representation Structure of Local Approximations to Gradient-Based Learning in Linear Recurrent Neural Networks",
+    "arxiv_author_roster_hash": "41a15c4bab219ecce0600e6c4c12d2c4e27e39442a66e4be56e74fc9dfb16b91",
+    "source_url": "https://api.datacite.org/dois/10.48550/arxiv.2606.00243",
+    "arxiv_program_url": "https://icml.cc/virtual/2026/poster/60838"
   },
   "wBfJTBlM5d": {
     "forum_id": "wBfJTBlM5d",
@@ -73862,7 +73912,12 @@
       "url": "https://icml.cc/media/PosterPDFs/ICML%202026/60720.png",
       "label": "ICML 官方海报",
       "evidence_url": "https://icml.cc/virtual/2026/poster/60720"
-    }
+    },
+    "arxiv_url": "https://arxiv.org/abs/2606.03810v2",
+    "arxiv_title": "Consistency Training Can Entrench Misalignment",
+    "arxiv_author_roster_hash": "3a9634f4692ad6582df2eb421b3851ffc6d6b2a15cfd87417c86747ca53ab31e",
+    "source_url": "https://api.datacite.org/dois/10.48550/arxiv.2606.03810",
+    "arxiv_program_url": "https://icml.cc/virtual/2026/poster/60720"
   },
   "xEgoeNrp8B": {
     "forum_id": "xEgoeNrp8B",
@@ -76030,7 +76085,12 @@
       "url": "https://icml.cc/media/PosterPDFs/ICML%202026/60536.png",
       "label": "ICML 官方海报",
       "evidence_url": "https://icml.cc/virtual/2026/poster/60536"
-    }
+    },
+    "arxiv_url": "https://arxiv.org/abs/2606.01379v2",
+    "arxiv_title": "Turning Back Without Forgetting: Selective Backward Refinement for Parameter-Efficient Continual Learning",
+    "arxiv_author_roster_hash": "474da7956935b6990deca980f1ab6b230c0aa37f6973c9007ba798134a91e76b",
+    "source_url": "https://api.datacite.org/dois/10.48550/arxiv.2606.01379",
+    "arxiv_program_url": "https://icml.cc/virtual/2026/poster/60536"
   },
   "zDcoHkyxmE": {
     "forum_id": "zDcoHkyxmE",

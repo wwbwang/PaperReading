@@ -7862,7 +7862,12 @@
       "url": "https://iclr.cc/media/iclr-2025/Slides/30446.pdf",
       "label": "ICLR 官方幻灯片",
       "evidence_url": "https://iclr.cc/virtual/2025/poster/30446"
-    }
+    },
+    "arxiv_url": "https://arxiv.org/abs/2405.16674v3",
+    "arxiv_title": "Limits of Deep Learning: Sequence Modeling through the Lens of Complexity Theory",
+    "arxiv_author_roster_hash": "797ddc85611bb3a7b0094fa788ae2baa5afdbed896b131c853df2357e59fbd27",
+    "source_url": "https://api.datacite.org/dois/10.48550/arxiv.2405.16674",
+    "arxiv_program_url": "https://iclr.cc/virtual/2025/poster/30446"
   },
   "Dj9a4zQsSl": {
     "related_source": {
@@ -9898,7 +9903,12 @@
       "url": "https://iclr.cc/media/iclr-2025/Slides/30223.pdf",
       "label": "ICLR 官方幻灯片",
       "evidence_url": "https://iclr.cc/virtual/2025/poster/30223"
-    }
+    },
+    "arxiv_url": "https://arxiv.org/abs/2412.09119v4",
+    "arxiv_title": "The Utility and Complexity of In- and Out-of-Distribution Machine Unlearning",
+    "arxiv_author_roster_hash": "787e5fc9fe45d9a47ae261f6bc4e3d803634480db902767cddaf6300679d8fa4",
+    "source_url": "https://api.datacite.org/dois/10.48550/arxiv.2412.09119",
+    "arxiv_program_url": "https://iclr.cc/virtual/2025/poster/30223"
   },
   "HZVIQE1MsJ": {
     "related_source": {
@@ -30980,7 +30990,12 @@
       "url": "https://iclr.cc/media/iclr-2025/Slides/27990.pdf",
       "label": "ICLR 官方幻灯片",
       "evidence_url": "https://iclr.cc/virtual/2025/poster/27990"
-    }
+    },
+    "arxiv_url": "https://arxiv.org/abs/2411.07127v2",
+    "arxiv_title": "Benchmarking LLMs' Judgments with No Gold Standard",
+    "arxiv_author_roster_hash": "83c98bccf4d21cba7bd17f9a3e19d87d4e94988ec22df57890bee3d6bdcd2165",
+    "source_url": "https://api.datacite.org/dois/10.48550/arxiv.2411.07127",
+    "arxiv_program_url": "https://iclr.cc/virtual/2025/poster/27990"
   },
   "uIGnuyDSB9": {
     "related_source": {
@@ -36750,5 +36765,12 @@
       "url": "https://github.com/som-shahlab/long_context_clues/tree/main",
       "label": "官方日程列出的资源"
     }
+  },
+  "MMHqnUOnl0": {
+    "arxiv_url": "https://arxiv.org/abs/2410.12459v2",
+    "arxiv_title": "HELM: Hierarchical Encoding for mRNA Language Modeling",
+    "arxiv_author_roster_hash": "93d0b32c901d8040086f312a4083fd85d66b090a62443e607f66f2f8cbb6026e",
+    "source_url": "https://api.datacite.org/dois/10.48550/arxiv.2410.12459",
+    "arxiv_program_url": "https://iclr.cc/virtual/2025/poster/29936"
   }
 }

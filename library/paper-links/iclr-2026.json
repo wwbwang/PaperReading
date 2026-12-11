@@ -14657,7 +14657,12 @@
       "url": "https://iclr.cc/media/PosterPDFs/ICLR%202026/10010122.png",
       "label": "ICLR 官方海报",
       "evidence_url": "https://iclr.cc/virtual/2026/poster/10010122"
-    }
+    },
+    "arxiv_url": "https://arxiv.org/abs/2602.00657v2",
+    "arxiv_title": "Non-Clashing Teaching in Graphs: Algorithms, Complexity, and Bounds",
+    "arxiv_author_roster_hash": "e7523f85e2d3f23781dedb8362bdc7c703ce0d6896efe0726d5cefababb707df",
+    "source_url": "https://api.datacite.org/dois/10.48550/arxiv.2602.00657",
+    "arxiv_program_url": "https://iclr.cc/virtual/2026/poster/10010122"
   },
   "KW6ZNSCrNG": {
     "related_source": {
@@ -19839,7 +19844,13 @@
       "url": "https://iclr.cc/media/iclr-2026/Slides/10009481_UFiFLJR.pdf",
       "label": "ICLR 官方幻灯片",
       "evidence_url": "https://iclr.cc/virtual/2026/poster/10009481"
-    }
+    },
+    "arxiv_url": "https://arxiv.org/abs/2509.25369v2",
+    "arxiv_title": "Generative Value Conflicts Reveal LLM Priorities",
+    "arxiv_author_roster_hash": "8f454c9be36f7dbe1858815afd96ced893bb8fd27a570cf48a9af6d6387a2191",
+    "source_url": "https://api.datacite.org/dois/10.48550/arxiv.2509.25369",
+    "arxiv_program_url": "https://iclr.cc/virtual/2026/poster/10009481",
+    "arxiv_mirror_roster_hash": "bda8919357b8f9676bfec4cfaaeecf4ee5d7578a57217d4d45cdf553b11de74d"
   },
   "RY47Tq0VsV": {
     "related_source": {
@@ -26545,7 +26556,12 @@
       "url": "https://iclr.cc/media/iclr-2026/Slides/10008683.pdf",
       "label": "ICLR 官方幻灯片",
       "evidence_url": "https://iclr.cc/virtual/2026/poster/10008683"
-    }
+    },
+    "arxiv_url": "https://arxiv.org/abs/2510.14751v2",
+    "arxiv_title": "Beyond Multi-Token Prediction: Pretraining LLMs with Future Summaries",
+    "arxiv_author_roster_hash": "6b0c4501e2c38d268be6f62fa94c168b3c5c3541f87844feec9744219f01da67",
+    "source_url": "https://api.datacite.org/dois/10.48550/arxiv.2510.14751",
+    "arxiv_program_url": "https://iclr.cc/virtual/2026/poster/10008683"
   },
   "aemqAxScl9": {
     "related_source": {
@@ -29939,7 +29955,12 @@
       "url": "https://iclr.cc/media/PosterPDFs/ICLR%202026/10008294.png",
       "label": "ICLR 官方海报",
       "evidence_url": "https://iclr.cc/virtual/2026/poster/10008294"
-    }
+    },
+    "arxiv_url": "https://arxiv.org/abs/2506.15872v4",
+    "arxiv_title": "Hidden Breakthroughs in Language Model Training",
+    "arxiv_author_roster_hash": "706f5ebf7514de2abec83ff134e999b5d6befcb313ed0561878083843814010a",
+    "source_url": "https://api.datacite.org/dois/10.48550/arxiv.2506.15872",
+    "arxiv_program_url": "https://iclr.cc/virtual/2026/poster/10008294"
   },
   "eiTy6AYeQi": {
     "related_source": {
@@ -41089,7 +41110,12 @@
       "url": "https://iclr.cc/media/PosterPDFs/ICLR%202026/10006822.png",
       "label": "ICLR 官方海报",
       "evidence_url": "https://iclr.cc/virtual/2026/poster/10006822"
-    }
+    },
+    "arxiv_url": "https://arxiv.org/abs/2509.22500v2",
+    "arxiv_title": "Dual Optimistic Ascent (PI Control) is the Augmented Lagrangian Method in Disguise",
+    "arxiv_author_roster_hash": "c2dd8c22be7f97609494e33e912c9a4e4a002c9440bb30b16947e8d929906fec",
+    "source_url": "https://api.datacite.org/dois/10.48550/arxiv.2509.22500",
+    "arxiv_program_url": "https://iclr.cc/virtual/2026/poster/10006822"
   },
   "vIecIscDJf": {
     "related_source": {
@@ -48385,5 +48411,27 @@
       "url": "https://sky-light.eecs.berkeley.edu/#/home",
       "label": "官方日程列出的资源"
     }
+  },
+  "z85kARAoyD": {
+    "arxiv_url": "https://arxiv.org/abs/2506.00723v1",
+    "arxiv_title": "Pitfalls in Evaluating Language Model Forecasters",
+    "arxiv_author_roster_hash": "da600a3d936ca868c4013684a51bcdf75357ce2546ae24dc6a5229becd4af54c",
+    "source_url": "https://api.datacite.org/dois/10.48550/arxiv.2506.00723",
+    "arxiv_program_url": "https://iclr.cc/virtual/2026/poster/10006489",
+    "arxiv_mirror_roster_hash": "10803c0356bcde1a907ea0b1fa3af090e2448fa452b0420e7c2ce3b661af5f60"
+  },
+  "qEmKKvYr07": {
+    "arxiv_url": "https://arxiv.org/abs/2510.09790v2",
+    "arxiv_title": "Mapping Semantic & Syntactic Relationships with Geometric Rotation",
+    "arxiv_author_roster_hash": "a707ffb85426a38fa4fb1eec0dc437700934c5df6ffd4701aee65f2d9ba80a01",
+    "source_url": "https://api.datacite.org/dois/10.48550/arxiv.2510.09790",
+    "arxiv_program_url": "https://iclr.cc/virtual/2026/poster/10007262"
+  },
+  "XV8hoBrPJ6": {
+    "arxiv_url": "https://arxiv.org/abs/2602.23341v1",
+    "arxiv_title": "Mean Estimation from Coarse Data: Characterizations and Efficient Algorithms",
+    "arxiv_author_roster_hash": "af67dafcd7b21ec995c3e03854677669dec88a53f98353315538ba7a2926972b",
+    "source_url": "https://api.datacite.org/dois/10.48550/arxiv.2602.23341",
+    "arxiv_program_url": "https://iclr.cc/virtual/2026/poster/10008966"
   }
 }
