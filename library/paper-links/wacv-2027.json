@@ -220,7 +220,14 @@
   "12648ea9551d12e1aa4659f9": {
     "arxiv_url": "https://arxiv.org/abs/2610.25595v1",
     "arxiv_title": "ViMoLa: Discrete Motion Tokens for Language-Guided Video Generation",
-    "arxiv_author_roster_hash": "f40fa8e6de4de5e505d67f64c5c435ef81df14438c485df836afe293f8005b19"
+    "arxiv_author_roster_hash": "f40fa8e6de4de5e505d67f64c5c435ef81df14438c485df836afe293f8005b19",
+    "related_source": {
+      "title": "ViMoLa: Discrete Motion Tokens for Language-Guided Video Generation",
+      "original_url": "https://wacv.thecvf.com/virtual/2027/poster/2692",
+      "url": "https://huggingface.co/bishoygaloaa/ViMoLa",
+      "label": "官方日程列出的资源",
+      "evidence_url": "https://wacv.thecvf.com/virtual/2027/poster/2692"
+    }
   },
   "126b90fb108e65cccfc8d434": {
     "arxiv_url": "https://arxiv.org/abs/2509.10759v3",
@@ -442,7 +449,14 @@
   "28af6fa9277318f0f2a4149d": {
     "arxiv_url": "https://arxiv.org/abs/2610.32517v1",
     "arxiv_title": "VERA-Hand: A Verified Multidimensional Benchmark for 2D Hand Pose Estimation in Third-Person Dynamic Gesture Videos",
-    "arxiv_author_roster_hash": "cc3eb8b2bc8cb11a6dabde58e11e2cec10be4644144df6b09846c5e43ceeaa03"
+    "arxiv_author_roster_hash": "cc3eb8b2bc8cb11a6dabde58e11e2cec10be4644144df6b09846c5e43ceeaa03",
+    "related_source": {
+      "title": "VERA-Hand: A Verified Multidimensional Benchmark for 2D Hand Pose Estimation in Third-Person Dynamic Gesture Videos",
+      "original_url": "https://wacv.thecvf.com/virtual/2027/poster/2131",
+      "url": "https://gibranbenitez.github.io/VERA_Hand/",
+      "label": "官方日程列出的资源",
+      "evidence_url": "https://wacv.thecvf.com/virtual/2027/poster/2131"
+    }
   },
   "291f68183c5e21605c441064": {
     "arxiv_url": "https://arxiv.org/abs/2607.03589v2",
@@ -705,7 +719,14 @@
   "3f505c3039b1e4f4a9befec0": {
     "arxiv_url": "https://arxiv.org/abs/2607.15058v2",
     "arxiv_title": "SUFLECA: Scaling Up Feature Learning for CAD-to-image Alignment",
-    "arxiv_author_roster_hash": "7b8ae4a6d743a0eac753a37e8b2645af0c3f9597f330f5559ffc97400270de8a"
+    "arxiv_author_roster_hash": "7b8ae4a6d743a0eac753a37e8b2645af0c3f9597f330f5559ffc97400270de8a",
+    "related_source": {
+      "title": "SUFLECA: Scaling Up Feature Learning for CAD-to-image Alignment",
+      "original_url": "https://wacv.thecvf.com/virtual/2027/poster/2425",
+      "url": "https://github.com/snt-arg/SUFLECA",
+      "label": "官方日程列出的资源",
+      "evidence_url": "https://wacv.thecvf.com/virtual/2027/poster/2425"
+    }
   },
   "40379b508e00e7fa2db7bc27": {
     "arxiv_url": "https://arxiv.org/abs/2609.00342v1",
@@ -917,7 +938,14 @@
   "58804bafbeedfc7280d2600d": {
     "arxiv_url": "https://arxiv.org/abs/2610.03942v1",
     "arxiv_title": "Dynamic Time Step Prediction in Inverse Heat Dissipation for Blur-Like Image Restoration Tasks",
-    "arxiv_author_roster_hash": "9e51bd3b2218b7caa28de203395247c1fa3d4caf7b6a2a5053bb8794d2a78be4"
+    "arxiv_author_roster_hash": "9e51bd3b2218b7caa28de203395247c1fa3d4caf7b6a2a5053bb8794d2a78be4",
+    "related_source": {
+      "title": "Dynamic Time Step Prediction in Inverse Heat Dissipation for Blur-Like Image Restoration Tasks",
+      "original_url": "https://wacv.thecvf.com/virtual/2027/poster/2622",
+      "url": "https://wacv.thecvf.com/media/PosterPDFs/WACV%202027/2622.png",
+      "label": "WACV 官方海报",
+      "evidence_url": "https://wacv.thecvf.com/virtual/2027/poster/2622"
+    }
   },
   "58a71f20a2239fa16352fc45": {
     "arxiv_url": "https://arxiv.org/abs/2606.25732v2",
@@ -1130,7 +1158,14 @@
   "6cea0af087f3c17b83e45bf1": {
     "arxiv_url": "https://arxiv.org/abs/2512.10607v3",
     "arxiv_title": "Track and Caption Any Motion: Open-Vocabulary Spatiotemporal Captioning via Trajectory-Conditioned Generation",
-    "arxiv_author_roster_hash": "f40fa8e6de4de5e505d67f64c5c435ef81df14438c485df836afe293f8005b19"
+    "arxiv_author_roster_hash": "f40fa8e6de4de5e505d67f64c5c435ef81df14438c485df836afe293f8005b19",
+    "related_source": {
+      "title": "Track and Caption Any Motion: Open-Vocabulary Spatiotemporal Captioning via Trajectory-Conditioned Generation",
+      "original_url": "https://wacv.thecvf.com/virtual/2027/poster/2694",
+      "url": "https://ostadabbas.github.io/TCAM.io/",
+      "label": "官方日程列出的资源",
+      "evidence_url": "https://wacv.thecvf.com/virtual/2027/poster/2694"
+    }
   },
   "6da725939af1c2eed3e9ca5e": {
     "arxiv_url": "https://arxiv.org/abs/2512.13690v1",
@@ -1227,7 +1262,14 @@
   "770804b491fa302a3f574ae4": {
     "arxiv_url": "https://arxiv.org/abs/2611.05192v1",
     "arxiv_title": "From Natural Images to Medical Scans: Transferability of Diffusion Models for Medical Image Generation",
-    "arxiv_author_roster_hash": "4df48feb6c34624c67a50d849edd7aca95a5aa2780c35567e4c0e86e09f586c6"
+    "arxiv_author_roster_hash": "4df48feb6c34624c67a50d849edd7aca95a5aa2780c35567e4c0e86e09f586c6",
+    "related_source": {
+      "title": "From Natural Images to Medical Scans: Transferability of Diffusion Models for Medical Image Generation",
+      "original_url": "https://wacv.thecvf.com/virtual/2027/poster/2473",
+      "url": "https://rad-dit.github.io/",
+      "label": "官方日程列出的资源",
+      "evidence_url": "https://wacv.thecvf.com/virtual/2027/poster/2473"
+    }
   },
   "77d76874c7cc383b9288ddaa": {
     "arxiv_url": "https://arxiv.org/abs/2610.39423v1",
@@ -1252,7 +1294,21 @@
   "7acc00dbdcc2cbee65eb517e": {
     "arxiv_url": "https://arxiv.org/abs/2611.09521v1",
     "arxiv_title": "Embedding Predictive Adaptation and Refinement for Multi-Modal Industrial Anomaly Detection",
-    "arxiv_author_roster_hash": "89e166e209dc39169966fc5d4b7f322aa95509db276a90d04571870efe3435ea"
+    "arxiv_author_roster_hash": "89e166e209dc39169966fc5d4b7f322aa95509db276a90d04571870efe3435ea",
+    "related_source": {
+      "title": "Embedding Predictive Adaptation and Refinement for Multi-Modal Industrial Anomaly Detection",
+      "original_url": "https://wacv.thecvf.com/virtual/2027/poster/2054",
+      "url": "https://github.com/ohcoheaj/EPAR",
+      "label": "官方日程列出的资源",
+      "evidence_url": "https://wacv.thecvf.com/virtual/2027/poster/2054"
+    },
+    "presentation_media": {
+      "title": "Embedding Predictive Adaptation and Refinement for Multi-Modal Industrial Anomaly Detection",
+      "original_url": "https://wacv.thecvf.com/virtual/2027/poster/2054",
+      "url": "https://wacv.thecvf.com/media/PosterPDFs/WACV%202027/2054.png",
+      "label": "WACV 官方海报",
+      "evidence_url": "https://wacv.thecvf.com/virtual/2027/poster/2054"
+    }
   },
   "7c01d9e2921c5f5702238d1e": {
     "arxiv_url": "https://arxiv.org/abs/2611.09302v1",
@@ -1339,7 +1395,14 @@
   "83a78473da32a42c48e17ecd": {
     "arxiv_url": "https://arxiv.org/abs/2608.11838v1",
     "arxiv_title": "GeoBridge: Decoupled Semantic Conditioning for Generative Image Geolocalization",
-    "arxiv_author_roster_hash": "dfaf6c2101ef407e8066850241978b34eabee82e928fbc324478b313bf9823c0"
+    "arxiv_author_roster_hash": "dfaf6c2101ef407e8066850241978b34eabee82e928fbc324478b313bf9823c0",
+    "related_source": {
+      "title": "GeoBridge: Decoupled Semantic Conditioning for Generative Image Geolocalization",
+      "original_url": "https://wacv.thecvf.com/virtual/2027/poster/1757",
+      "url": "https://wacv.thecvf.com/media/wacv-2027/Slides/1757.pdf",
+      "label": "WACV 官方幻灯片",
+      "evidence_url": "https://wacv.thecvf.com/virtual/2027/poster/1757"
+    }
   },
   "83ebe1656566f29a4f3ae7ad": {
     "arxiv_url": "https://arxiv.org/abs/2611.03033v1",
@@ -1422,7 +1485,21 @@
   "8bd59ec791a984c280419853": {
     "arxiv_url": "https://arxiv.org/abs/2611.35977v1",
     "arxiv_title": "Where to Cut? Adaptive Thresholds for Density-Ratio Few-Shot Segmentation",
-    "arxiv_author_roster_hash": "bb81f7ff11627ea6829417a117b7be318101d0aab74319d672621248710cfec0"
+    "arxiv_author_roster_hash": "bb81f7ff11627ea6829417a117b7be318101d0aab74319d672621248710cfec0",
+    "related_source": {
+      "title": "Where to Cut? Adaptive Thresholds for Density-Ratio Few-Shot Segmentation",
+      "original_url": "https://wacv.thecvf.com/virtual/2027/poster/2009",
+      "url": "https://github.com/RafaelSterzinger/adaptive-cut",
+      "label": "官方日程列出的资源",
+      "evidence_url": "https://wacv.thecvf.com/virtual/2027/poster/2009"
+    },
+    "presentation_media": {
+      "title": "Where to Cut? Adaptive Thresholds for Density-Ratio Few-Shot Segmentation",
+      "original_url": "https://wacv.thecvf.com/virtual/2027/poster/2009",
+      "url": "https://wacv.thecvf.com/media/PosterPDFs/WACV%202027/2009.png",
+      "label": "WACV 官方海报",
+      "evidence_url": "https://wacv.thecvf.com/virtual/2027/poster/2009"
+    }
   },
   "8bd8217dde0a7ce988dcda0d": {
     "arxiv_url": "https://arxiv.org/abs/2610.39584v1",
@@ -1635,6 +1712,13 @@
       "title": "How Far from Clinical Deployment? Evaluating the Complete Unsupervised Domain Adaptation Pipeline in Medical Imaging",
       "url": "https://xiongyiheng.github.io/complete-uda-pipeline-site/",
       "verified_at": "2026-12-01"
+    },
+    "presentation_media": {
+      "title": "How Far from Clinical Deployment? Evaluating the Complete Unsupervised Domain Adaptation Pipeline in Medical Imaging",
+      "original_url": "https://wacv.thecvf.com/virtual/2027/poster/1660",
+      "url": "https://wacv.thecvf.com/media/PosterPDFs/WACV%202027/1660.png",
+      "label": "WACV 官方海报",
+      "evidence_url": "https://wacv.thecvf.com/virtual/2027/poster/1660"
     }
   },
   "a8f52b5ebf75c52ff47db031": {
@@ -1774,7 +1858,14 @@
   "b7bb8bfadbebee29e33e5976": {
     "arxiv_url": "https://arxiv.org/abs/2611.08288v1",
     "arxiv_title": "Hierarchical Incremental Beta Splatting for Online Reconstruction",
-    "arxiv_author_roster_hash": "f2b2761723c1d7c60b8694dfa12fbe8dfe5f93434b70af633d200bea4f25481b"
+    "arxiv_author_roster_hash": "f2b2761723c1d7c60b8694dfa12fbe8dfe5f93434b70af633d200bea4f25481b",
+    "related_source": {
+      "title": "Hierarchical Incremental Beta Splatting for Online Reconstruction",
+      "original_url": "https://wacv.thecvf.com/virtual/2027/poster/2471",
+      "url": "https://linus-franke.com/hibs/",
+      "label": "官方日程列出的资源",
+      "evidence_url": "https://wacv.thecvf.com/virtual/2027/poster/2471"
+    }
   },
   "b868e133297f48af9bd02748": {
     "arxiv_url": "https://arxiv.org/abs/2611.33792v1",
@@ -1814,7 +1905,14 @@
   "bf36a0b6d4df803feb9bd74a": {
     "arxiv_url": "https://arxiv.org/abs/2611.29712v1",
     "arxiv_title": "UniDR: Learning To Generate Anatomical Deformations From Images via Unified Diffusion Modeling and Registration",
-    "arxiv_author_roster_hash": "37c744d63532f4f990dca4a87f82da2ac808c06fafc08a0ed54d2bd1b4d08d03"
+    "arxiv_author_roster_hash": "37c744d63532f4f990dca4a87f82da2ac808c06fafc08a0ed54d2bd1b4d08d03",
+    "related_source": {
+      "title": "UniDR: Learning To Generate Anatomical Deformations From Images via Unified Diffusion Modeling and Registration",
+      "original_url": "https://wacv.thecvf.com/virtual/2027/poster/2539",
+      "url": "https://wacv.thecvf.com/media/wacv-2027/Slides/2539.pdf",
+      "label": "WACV 官方幻灯片",
+      "evidence_url": "https://wacv.thecvf.com/virtual/2027/poster/2539"
+    }
   },
   "bf481e5a4f63ab0580b828d7": {
     "arxiv_url": "https://arxiv.org/abs/2611.09956v1",
@@ -1997,7 +2095,14 @@
   "d10801e18db53a6ae9de7ec0": {
     "arxiv_url": "https://arxiv.org/abs/2611.38100v1",
     "arxiv_title": "Semantic-Skeleton: Canonizing Quadruped Skeletons for Cross-Skeletal Pose Forecasting",
-    "arxiv_author_roster_hash": "de241d842e2bf6c73edf99d5edb6a14539df6a57dae7761b61c2670b47ed116a"
+    "arxiv_author_roster_hash": "de241d842e2bf6c73edf99d5edb6a14539df6a57dae7761b61c2670b47ed116a",
+    "related_source": {
+      "title": "Semantic-Skeleton: Canonizing Quadruped Skeletons for Cross-Skeletal Pose Forecasting",
+      "original_url": "https://wacv.thecvf.com/virtual/2027/poster/1860",
+      "url": "https://github.com/AneeqCML/Semantic-Skeleton",
+      "label": "官方日程列出的资源",
+      "evidence_url": "https://wacv.thecvf.com/virtual/2027/poster/1860"
+    }
   },
   "d17ad18a6e7bfb8403a9ade5": {
     "arxiv_url": "https://arxiv.org/abs/2606.30968v2",
@@ -2128,7 +2233,14 @@
   "d9e2618ce65c561871afdafb": {
     "arxiv_url": "https://arxiv.org/abs/2607.19743v1",
     "arxiv_title": "Efficient Tracking and Understanding Object Transformations",
-    "arxiv_author_roster_hash": "a1dba3dee74a6b721d8231df1f8e8e7e845b1482b69a09687376caee18c3aba3"
+    "arxiv_author_roster_hash": "a1dba3dee74a6b721d8231df1f8e8e7e845b1482b69a09687376caee18c3aba3",
+    "related_source": {
+      "title": "Efficient Tracking and Understanding Object Transformations",
+      "original_url": "https://wacv.thecvf.com/virtual/2027/poster/2531",
+      "url": "https://github.com/YihongSun/FluxGraph",
+      "label": "官方日程列出的资源",
+      "evidence_url": "https://wacv.thecvf.com/virtual/2027/poster/2531"
+    }
   },
   "db049c34f8b47e3b7af20b42": {
     "arxiv_url": "https://arxiv.org/abs/2610.41629v1",
@@ -2381,7 +2493,14 @@
   "f131566e79dcd7bdde35cf13": {
     "arxiv_url": "https://arxiv.org/abs/2609.07346v1",
     "arxiv_title": "From Explicit References to Scene Manifolds: Distributional Fidelity and Realism for Radiance Field Quality Assessment",
-    "arxiv_author_roster_hash": "cb2788a3f4d7c6d1ac1421e39d9d450f8c026f46fdf9063d8855ea99bde39709"
+    "arxiv_author_roster_hash": "cb2788a3f4d7c6d1ac1421e39d9d450f8c026f46fdf9063d8855ea99bde39709",
+    "related_source": {
+      "title": "From Explicit References to Scene Manifolds: Distributional Fidelity and Realism for Radiance Field Quality Assessment",
+      "original_url": "https://wacv.thecvf.com/virtual/2027/poster/1814",
+      "url": "https://gitlab.com/saeedmp/scoda",
+      "label": "官方日程列出的资源",
+      "evidence_url": "https://wacv.thecvf.com/virtual/2027/poster/1814"
+    }
   },
   "f193a4c241838c90400ed723": {
     "arxiv_url": "https://arxiv.org/abs/2607.00978v3",
@@ -2570,7 +2689,14 @@
   "fdc59e84e37912deb2144d70": {
     "arxiv_url": "https://arxiv.org/abs/2610.26255v2",
     "arxiv_title": "XGLASS: X-Ray, Gaze and Language Assisted Slice Sequencing for CT Volumes",
-    "arxiv_author_roster_hash": "47c0b365d8da0afaab615054fd820b36d2cb774568f49f511dd886bb9378bd12"
+    "arxiv_author_roster_hash": "47c0b365d8da0afaab615054fd820b36d2cb774568f49f511dd886bb9378bd12",
+    "related_source": {
+      "title": "XGLASS: X-Ray, Gaze and Language Assisted Slice Sequencing for CT Volumes",
+      "original_url": "https://wacv.thecvf.com/virtual/2027/poster/1994",
+      "url": "https://michaelgloeckler.github.io/xglass",
+      "label": "官方日程列出的资源",
+      "evidence_url": "https://wacv.thecvf.com/virtual/2027/poster/1994"
+    }
   },
   "fdcc831755cd7b28e57afe3c": {
     "arxiv_url": "https://arxiv.org/abs/2609.07369v2",
@@ -2793,7 +2919,14 @@
     "verification_urls": [
       "https://wacv.thecvf.com/virtual/2027/poster/2162",
       "https://arxiv.org/abs/2612.01640v1"
-    ]
+    ],
+    "related_source": {
+      "title": "AgroMap3D: Reliability-Aware Dense Mapping from Agricultural UAV Video",
+      "original_url": "https://wacv.thecvf.com/virtual/2027/poster/2162",
+      "url": "https://deepplants.github.io/agromap3d/",
+      "label": "官方日程列出的资源",
+      "evidence_url": "https://wacv.thecvf.com/virtual/2027/poster/2162"
+    }
   },
   "aa7d97f9df74d6f5de2b01b7": {
     "arxiv_title": "Adapting Foundation Models for Lesion-Aware Retrieval in 3D Neuroimaging",
@@ -2828,6 +2961,13 @@
       "original_url": "https://wacv.thecvf.com/virtual/2027/poster/2424",
       "url": "https://github.com/IMJeongseon/RefRoute",
       "label": "官方日程列出的资源",
+      "evidence_url": "https://wacv.thecvf.com/virtual/2027/poster/2424"
+    },
+    "presentation_media": {
+      "title": "RefRoute: Connectivity-Preserving Routing for Part-Level Multi-Reference Composition",
+      "original_url": "https://wacv.thecvf.com/virtual/2027/poster/2424",
+      "url": "https://wacv.thecvf.com/media/PosterPDFs/WACV%202027/2424.png",
+      "label": "WACV 官方海报",
       "evidence_url": "https://wacv.thecvf.com/virtual/2027/poster/2424"
     }
   },
@@ -2988,5 +3128,213 @@
       "https://wacv.thecvf.com/virtual/2027/poster/2181",
       "https://arxiv.org/abs/2612.05238v1"
     ]
+  },
+  "37bab4c2957a27a96dd7afaf": {
+    "related_source": {
+      "title": "DASH: Dual-Branch Score Distillation for Guidance-Calibrated Compact Diffusion Models",
+      "original_url": "https://wacv.thecvf.com/virtual/2027/poster/2627",
+      "url": "https://c-loud-nine.github.io/DASH_Website/",
+      "label": "官方日程列出的资源",
+      "evidence_url": "https://wacv.thecvf.com/virtual/2027/poster/2627"
+    }
+  },
+  "e898d78cb30a52432a9a4414": {
+    "related_source": {
+      "title": "ReDiPrune: Relevance-Diversity Pre-Projection Token Pruning for Efficient Multimodal LLMs",
+      "original_url": "https://wacv.thecvf.com/virtual/2027/poster/2444",
+      "url": "https://github.com/UA-CVML/ReDiPrune",
+      "label": "官方日程列出的资源",
+      "evidence_url": "https://wacv.thecvf.com/virtual/2027/poster/2444"
+    },
+    "presentation_media": {
+      "title": "ReDiPrune: Relevance-Diversity Pre-Projection Token Pruning for Efficient Multimodal LLMs",
+      "original_url": "https://wacv.thecvf.com/virtual/2027/poster/2444",
+      "url": "https://wacv.thecvf.com/media/PosterPDFs/WACV%202027/2444.png",
+      "label": "WACV 官方海报",
+      "evidence_url": "https://wacv.thecvf.com/virtual/2027/poster/2444"
+    }
+  },
+  "6cc29a2d86e6ff14163fbdb4": {
+    "related_source": {
+      "title": "rPPG-EfficientMFD: Masked Feature Distillation for Deployment-Efficient Remote Physiological Measurement",
+      "original_url": "https://wacv.thecvf.com/virtual/2027/poster/1657",
+      "url": "https://github.com/coldchanP/rPPG-EfficientMFD",
+      "label": "官方日程列出的资源",
+      "evidence_url": "https://wacv.thecvf.com/virtual/2027/poster/1657"
+    },
+    "presentation_media": {
+      "title": "rPPG-EfficientMFD: Masked Feature Distillation for Deployment-Efficient Remote Physiological Measurement",
+      "original_url": "https://wacv.thecvf.com/virtual/2027/poster/1657",
+      "url": "https://wacv.thecvf.com/media/PosterPDFs/WACV%202027/1657.png",
+      "label": "WACV 官方海报",
+      "evidence_url": "https://wacv.thecvf.com/virtual/2027/poster/1657"
+    }
+  },
+  "14f0b9f29fe5deb2374c91c3": {
+    "related_source": {
+      "title": "Reliable Continual Test-Time Adaptation under Long-Tailed Distributions",
+      "original_url": "https://wacv.thecvf.com/virtual/2027/poster/2566",
+      "url": "https://wacv.thecvf.com/media/PosterPDFs/WACV%202027/2566.png",
+      "label": "WACV 官方海报",
+      "evidence_url": "https://wacv.thecvf.com/virtual/2027/poster/2566"
+    }
+  },
+  "9227b0f8aad4a1904febf8c5": {
+    "related_source": {
+      "title": "SafeGrad: A Severity-Graded Benchmark for Safety Evaluation, Defense, and Attack of Text-to-Image Models",
+      "original_url": "https://wacv.thecvf.com/virtual/2027/poster/2458",
+      "url": "https://vmdlab.github.io/safegrad/",
+      "label": "官方日程列出的资源",
+      "evidence_url": "https://wacv.thecvf.com/virtual/2027/poster/2458"
+    }
+  },
+  "a7d2219974a6fb1189184b66": {
+    "related_source": {
+      "title": "RailPrompt: Railway-Aware Prompt-Guided Queries for Forward-View Railway Scene Segmentation",
+      "original_url": "https://wacv.thecvf.com/virtual/2027/poster/2634",
+      "url": "https://wacv.thecvf.com/media/PosterPDFs/WACV%202027/2634.png",
+      "label": "WACV 官方海报",
+      "evidence_url": "https://wacv.thecvf.com/virtual/2027/poster/2634"
+    }
+  },
+  "8502aa8c806b08bfdc8ccc8f": {
+    "related_source": {
+      "title": "WMPF: Wavelet-Decoupled Discrepancy Mitigation and Detail-Preserving Fusion for RGB--IR Object Detection",
+      "original_url": "https://wacv.thecvf.com/virtual/2027/poster/2354",
+      "url": "https://wacv.thecvf.com/media/PosterPDFs/WACV%202027/2354.png",
+      "label": "WACV 官方海报",
+      "evidence_url": "https://wacv.thecvf.com/virtual/2027/poster/2354"
+    }
+  },
+  "f2acdd303a5806353055fefa": {
+    "related_source": {
+      "title": "Automated Temporal Localization of Behavior in Cichlid Fish with Few-Shot Trajectory Tokens",
+      "original_url": "https://wacv.thecvf.com/virtual/2027/poster/1829",
+      "url": "https://fsh-tal-wacv27.github.io/",
+      "label": "官方日程列出的资源",
+      "evidence_url": "https://wacv.thecvf.com/virtual/2027/poster/1829"
+    }
+  },
+  "0ddec37cb50b0c268d313ec2": {
+    "related_source": {
+      "title": "CRISP: A Camera-Radar Dataset for Indoor 3D Perception",
+      "original_url": "https://wacv.thecvf.com/virtual/2027/poster/2187",
+      "url": "https://www.sci.brooklyn.cuny.edu/%7Epsanthal/crisp/",
+      "label": "官方日程列出的资源",
+      "evidence_url": "https://wacv.thecvf.com/virtual/2027/poster/2187"
+    }
+  },
+  "9035a6b07fafb87bd3342e25": {
+    "related_source": {
+      "title": "Benchmarking Medical Vision Foundation Models with RadHarmony: A Unified Dataset and Evaluation Pipeline",
+      "original_url": "https://wacv.thecvf.com/virtual/2027/poster/1659",
+      "url": "https://f10409.github.io/RadHarmony/index.html",
+      "label": "官方日程列出的资源",
+      "evidence_url": "https://wacv.thecvf.com/virtual/2027/poster/1659"
+    }
+  },
+  "72af825bbb95e03155b8cd7a": {
+    "related_source": {
+      "title": "FRA: Frozen Residual Adaptation for Image Quality Models",
+      "original_url": "https://wacv.thecvf.com/virtual/2027/poster/1766",
+      "url": "https://wacv.thecvf.com/media/PosterPDFs/WACV%202027/1766.png",
+      "label": "WACV 官方海报",
+      "evidence_url": "https://wacv.thecvf.com/virtual/2027/poster/1766"
+    }
+  },
+  "c575a58018f55bbc8fc6fde5": {
+    "related_source": {
+      "title": "Learning to Remove Lens Flare in Event Cameras",
+      "original_url": "https://wacv.thecvf.com/virtual/2027/poster/1692",
+      "url": "https://e-flare.github.io/",
+      "label": "官方日程列出的资源",
+      "evidence_url": "https://wacv.thecvf.com/virtual/2027/poster/1692"
+    },
+    "presentation_media": {
+      "title": "Learning to Remove Lens Flare in Event Cameras",
+      "original_url": "https://wacv.thecvf.com/virtual/2027/poster/1692",
+      "url": "https://wacv.thecvf.com/media/PosterPDFs/WACV%202027/1692.png",
+      "label": "WACV 官方海报",
+      "evidence_url": "https://wacv.thecvf.com/virtual/2027/poster/1692"
+    }
+  },
+  "af1ec53611f11b31ba0484e4": {
+    "related_source": {
+      "title": "STRATA: Certified Per-Subpopulation Privacy Bounds for Long-Tail Vision under Differential Privacy",
+      "original_url": "https://wacv.thecvf.com/virtual/2027/poster/1666",
+      "url": "https://wacv.thecvf.com/media/wacv-2027/Slides/1666.pdf",
+      "label": "WACV 官方幻灯片",
+      "evidence_url": "https://wacv.thecvf.com/virtual/2027/poster/1666"
+    }
+  },
+  "20c8903623d4ec086110bd47": {
+    "related_source": {
+      "title": "Benchmarking Learnable Representations for Gigapixel Image Compression and Super-Resolution",
+      "original_url": "https://wacv.thecvf.com/virtual/2027/poster/1820",
+      "url": "https://matteofusconi.github.io/GigaBench",
+      "label": "官方日程列出的资源",
+      "evidence_url": "https://wacv.thecvf.com/virtual/2027/poster/1820"
+    }
+  },
+  "af4c18666db75020917841cc": {
+    "related_source": {
+      "title": "ROI-Lift: Learning to Lift the 2D Mammogram ROI to 3D Tomosynthesis ROI without 3D Annotations",
+      "original_url": "https://wacv.thecvf.com/virtual/2027/poster/2037",
+      "url": "https://github.com/Youngseok0001/ROI-Lift",
+      "label": "官方日程列出的资源",
+      "evidence_url": "https://wacv.thecvf.com/virtual/2027/poster/2037"
+    }
+  },
+  "a07528770b6df2c08b102173": {
+    "related_source": {
+      "title": "When Does Resolution Help a Frozen Backbone? Global Attention at Resolution Predicts Scalable Low-Rank Adaptation for Camouflaged, Marine, and Salient Object Segmentation",
+      "original_url": "https://wacv.thecvf.com/virtual/2027/poster/1782",
+      "url": "https://github.com/TylerRust-1/SALT-DINOv3",
+      "label": "官方日程列出的资源",
+      "evidence_url": "https://wacv.thecvf.com/virtual/2027/poster/1782"
+    },
+    "presentation_media": {
+      "title": "When Does Resolution Help a Frozen Backbone? Global Attention at Resolution Predicts Scalable Low-Rank Adaptation for Camouflaged, Marine, and Salient Object Segmentation",
+      "original_url": "https://wacv.thecvf.com/virtual/2027/poster/1782",
+      "url": "https://wacv.thecvf.com/media/PosterPDFs/WACV%202027/1782.png",
+      "label": "WACV 官方海报",
+      "evidence_url": "https://wacv.thecvf.com/virtual/2027/poster/1782"
+    }
+  },
+  "4dcb861c03541820c09c4002": {
+    "related_source": {
+      "title": "M-PFT: Angular Margin for Calibrated Prompt-Tuning of Fine-Tuned Vision-Language Models",
+      "original_url": "https://wacv.thecvf.com/virtual/2027/poster/1913",
+      "url": "https://mb-shihab-aaqil-ahamed.github.io/M-PFT/",
+      "label": "官方日程列出的资源",
+      "evidence_url": "https://wacv.thecvf.com/virtual/2027/poster/1913"
+    }
+  },
+  "fb87b6fc26035843ce6e86e8": {
+    "related_source": {
+      "title": "Entropy-Guided Transformer for Non-Uniform Image Deblurring",
+      "original_url": "https://wacv.thecvf.com/virtual/2027/poster/2625",
+      "url": "https://wacv.thecvf.com/media/PosterPDFs/WACV%202027/2625.png",
+      "label": "WACV 官方海报",
+      "evidence_url": "https://wacv.thecvf.com/virtual/2027/poster/2625"
+    }
+  },
+  "51afbd15eaf53e3a969fde9c": {
+    "related_source": {
+      "title": "EmbedTalk: Talking Head Synthesis using Gaussian Embeddings",
+      "original_url": "https://wacv.thecvf.com/virtual/2027/poster/2180",
+      "url": "https://arpita2512.github.io/EmbedTalk/",
+      "label": "官方日程列出的资源",
+      "evidence_url": "https://wacv.thecvf.com/virtual/2027/poster/2180"
+    }
+  },
+  "46a7285489a02cc2f040c4c5": {
+    "related_source": {
+      "title": "WireDiT: A Vertex-Slot Diffusion Transformer for 3D Wireframe Reconstruction",
+      "original_url": "https://wacv.thecvf.com/virtual/2027/poster/2102",
+      "url": "https://jskvrna.github.io/WireDiT/",
+      "label": "官方日程列出的资源",
+      "evidence_url": "https://wacv.thecvf.com/virtual/2027/poster/2102"
+    }
   }
 }

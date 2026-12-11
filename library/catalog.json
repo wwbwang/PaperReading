@@ -5951,13 +5951,13 @@
       "keyword_count": 0,
       "scored_count": 0,
       "source_label": "会议官方录用名单",
-      "sha256": "a3fa976fe51c2c4735024b122357246a46bfd5dc81b90e1ceabe0926e0a23516",
+      "sha256": "df91ffdd342f629db6b54ad8afb46cab26567802d9d3cbdbf2957c42c06b4661",
       "program_supplement": "library/presentations/wacv-2027-papers.jsonl",
       "abstract_supplement": "library/abstracts/wacv-2027.jsonl",
       "preprint_abstract_count": 0,
       "external_abstract_count": 0,
       "manifest_path": "library/wacv/2027/manifest.json",
-      "manifest_sha256": "2ae1542cddbd20d83e1cbc0b711b593285d1510e23985cc2f6242ea630cf334a",
+      "manifest_sha256": "90df5109a075debe73d30be24b6cfab10d81d27a34663b8fc3624aa69114199c",
       "raw_response_count": 1
     }
   ]

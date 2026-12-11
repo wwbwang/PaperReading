@@ -36049,12 +36049,12 @@
   },
   "wacv/2027": {
     "source": "https://wacv.thecvf.com/static/virtual/data/wacv-2027-orals-posters.json",
-    "note": "截至 11 月 29 日，官方录取名单和虚拟会场均列出 1,069 篇。此前名单另有 6 篇，展示场次待核实。",
+    "note": "截至 12 月 11 日，官方录取名单和虚拟会场均列出 1,068 篇。本地保留此前曾列于名单的 7 篇，录取与展示场次待核实。",
     "groupSources": {
       "Poster": "https://wacv.thecvf.com/static/virtual/data/wacv-2027-orals-posters.json"
     },
     "officialCounts": {
-      "Poster": 1069
+      "Poster": 1068
     },
     "groupIds": {
       "Poster": [
@@ -36623,7 +36623,6 @@
         "88abaee2af6ce07799c7d32e",
         "88fb36e719329bc03b7431f8",
         "89482b91ee2f7deef7094aa5",
-        "895cc4dde89b8b9bff5ff3d7",
         "8a2877e15832d5e016e51d8b",
         "8a763c1ee1c09b94876edee5",
         "8a76f4f93289b94e68d7bb99",
@@ -37696,7 +37695,6 @@
         "88abaee2af6ce07799c7d32e": "https://wacv.thecvf.com/virtual/2027/poster/2403",
         "88fb36e719329bc03b7431f8": "https://wacv.thecvf.com/virtual/2027/poster/2185",
         "89482b91ee2f7deef7094aa5": "https://wacv.thecvf.com/virtual/2027/poster/1833",
-        "895cc4dde89b8b9bff5ff3d7": "https://wacv.thecvf.com/virtual/2027/poster/2392",
         "8a2877e15832d5e016e51d8b": "https://wacv.thecvf.com/virtual/2027/poster/2059",
         "8a763c1ee1c09b94876edee5": "https://wacv.thecvf.com/virtual/2027/poster/2337",
         "8a76f4f93289b94e68d7bb99": "https://wacv.thecvf.com/virtual/2027/poster/2114",
