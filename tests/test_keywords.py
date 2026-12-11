@@ -11,6 +11,7 @@ from unittest.mock import Mock, patch
 from urllib.error import HTTPError, URLError
 
 from scripts import collect_arxiv_keywords, collect_ieee_keywords, collect_jmlr_keywords
+from scripts.collect_accv_keywords import classify as accv_keywords, restore_keyword_block
 from scripts.abstract_programs import ieee_document_metadata
 from scripts.collect_eccv_keywords import PDFSizeLimit, fetch_manuscript, fetch_prefix, manuscript_keywords
 from scripts.paper_keywords import apply_manuscript_keywords, keyword_search_text, public_author_names
@@ -21,6 +22,19 @@ ROOT = Path(__file__).resolve().parents[1]
 
 
 class KeywordTests(unittest.TestCase):
+    def test_accv_uses_original_keyword_separators_and_requires_matching_paper(self):
+        paper = {"title": "Lightweight Sparse Matching", "authors": ["Ana Lee"], "abstract": "Sparse matching."}
+        header = "Lightweight Sparse Matching\nAna Lee\n\n  Abstract. We study sparse matching.\n"
+        layout = header + "  Keywords: Local feature matching Match reliability Sparse match-\n  ing\n\n  1 Introduction\n"
+        blocks = ["Keywords: Local feature matching · Match reliability · Sparse match-\ning", "Main text"]
+        text = restore_keyword_block(layout, blocks)
+        self.assertEqual(accv_keywords(paper, text),
+                         ("matched", ["Local feature matching", "Match reliability", "Sparse matching"]))
+        self.assertEqual(accv_keywords({**paper, "authors": ["Other Author"]}, text), ("unconfirmed", []))
+        self.assertEqual(accv_keywords({**paper, "authors": ["Other Author"]}, text, canonical_pdf=True),
+                         ("matched", ["Local feature matching", "Match reliability", "Sparse matching"]))
+        self.assertEqual(accv_keywords({**paper, "title": "Different Paper"}, text, canonical_pdf=True),
+                         ("unconfirmed", []))
     def test_ieee_keywords_require_the_publication_and_author_group(self):
         module = collect_ieee_keywords
         data = {"articleNumber": 12345, "doi": "10.1109/Test.2026.100", "title": "Image &amp; Video Restoration",
@@ -37,9 +51,22 @@ class KeywordTests(unittest.TestCase):
         self.assertEqual(module.author_keywords({"keywords": data["keywords"][:2]}), [])
 
     def test_ieee_keyword_group_splits_semicolons_after_decoding_html(self):
-        groups = [{"type": "Author Keywords", "kwd": ["Event cameras; human pose estimation;", "Noise &amp; blur;"]}]
+        groups = [{"type": "Author Keywords", "kwd": ["Event cameras; human pose estimation;", "Noise &amp; blur;", "n/a"]}]
         self.assertEqual(collect_ieee_keywords.author_keywords({"keywords": groups}),
                          ["Event cameras", "human pose estimation", "Noise & blur"])
+
+    def test_keyword_replay_clears_a_placeholder_but_keeps_valid_terms(self):
+        with tempfile.TemporaryDirectory() as temp:
+            path = Path(temp) / "keywords.jsonl"
+            rows = [{"id": "a", "title": "First", "keywords": "n/a", "keywords_url": "https://example.org/a"},
+                    {"id": "b", "title": "Second", "keywords": ""}]
+            entries = [{**rows[0], "keywords": ["n/a"], "source_url": "https://example.org/a"},
+                       {**rows[1], "keywords": ["n/a", "image restoration"], "source_url": "https://example.org/b"}]
+            path.write_text("\n".join(map(json.dumps, entries)))
+            self.assertEqual(apply_manuscript_keywords(rows, path), 2)
+            self.assertEqual([row["keywords"] for row in rows], ["", "image restoration"])
+            self.assertNotIn("keywords_url", rows[0])
+            self.assertEqual(apply_manuscript_keywords(rows, path), 0)
 
     def test_ieee_journal_presentation_resolves_direct_links_and_verified_deposits(self):
         module = collect_ieee_keywords

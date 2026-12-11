@@ -13,7 +13,7 @@ from urllib.request import build_opener
 
 from scripts.abstract_backfill import LIBRARY, ROOT, acquire, ieee_journal_article_numbers, read_entries, title_key
 from scripts.abstract_programs import ieee_publication_metadata, plain
-from scripts.paper_keywords import author_search_text
+from scripts.paper_keywords import author_search_text, public_keyword_terms
 from scripts.paper_links import publication_doi_links
 from scripts.paper_venues import VENUES, YEARS
 from scripts.storage import file_lock
@@ -38,7 +38,7 @@ def author_keywords(data):
     terms = [" ".join(term.split()) for value in groups[0] for term in plain(value).split(";") if term.strip()]
     if any(len(term) > 120 for term in terms):
         return []
-    return list(dict.fromkeys(terms))
+    return public_keyword_terms(terms)
 
 
 def article_numbers(edition, papers):

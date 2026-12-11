@@ -5,9 +5,9 @@
     "url": "https://aaai.org/conference/aaai/aaai-27/paper-publication-and-conference-attendance/"
   },
   "accv/2026": {
-    "label": "论文集发布安排",
-    "description": "截至 2026 年 12 月 4 日，CVF 尚未开放本届主会论文集。当前可在官方日程核对录取论文，已匹配的公开作者稿单独标注。CVF 计划在会议前后发布开放论文集，Springer 将在会后出版。",
-    "url": "https://accv2026.org/submissions/author-guidelines/",
+    "label": "CVF 主会论文集",
+    "description": "已逐篇核对 CVF 主会论文集的 373 篇论文，并补入正式摘要及 PDF。另保留 5 条只见于官方录取名单的记录。改题的论文沿用原有记录。",
+    "url": "https://openaccess.thecvf.com/ACCV2026?day=all",
     "show_when_available": true
   },
   "acmmm/2027": {

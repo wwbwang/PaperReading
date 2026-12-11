@@ -42,26 +42,31 @@ class PDFSizeLimit(ValueError):
     """The complete manuscript exceeds the configured download limit."""
 
 
-def manuscript_keywords(text, paper):
+def manuscript_keywords(text, paper, *, canonical_pdf=False):
     """Return terms after checking front-matter identity, or None if inconclusive."""
     front_matter = "\f".join(text.split("\f", 2)[:2])
     abstract = re.search(r"^[ \t]*Abstract[ \t]*(?:[.:]|$)", front_matter, re.I | re.M)
-    if not abstract or not paper.get("authors"):
+    if not abstract or not (canonical_pdf or paper.get("authors")):
         return None
     header = front_matter[:abstract.start()].splitlines()
-    first_author = keyword_search_text(paper["authors"][0]).split()
-    names = {" ".join(first_author), " ".join(reversed(first_author))} - {""}
     expected_title = keyword_search_text(unescape(paper["title"]))
-    for position, line in enumerate(header):
-        name_line = " " + keyword_search_text(re.sub(r"(?<=\w)\d+(?=\b)", "", line)) + " "
-        if not any(f" {name} " in name_line for name in names):
-            continue
-        title_lines = [line for line in header[:position] if line.strip()]
-        if any(SequenceMatcher(None, expected_title, keyword_search_text(" ".join(title_lines[start:]))).ratio() >= .84
-               for start in range(len(title_lines))):
-            break
+    if canonical_pdf:
+        # The caller checked the article-specific official PDF URL as an independent identity key.
+        if not expected_title or f" {expected_title} " not in f" {keyword_search_text(' '.join(header))} ":
+            return None
     else:
-        return None
+        first_author = keyword_search_text(paper["authors"][0]).split()
+        names = {" ".join(first_author), " ".join(reversed(first_author))} - {""}
+        for position, line in enumerate(header):
+            name_line = " " + keyword_search_text(re.sub(r"(?<=\w)\d+(?=\b)", "", line)) + " "
+            if not any(f" {name} " in name_line for name in names):
+                continue
+            title_lines = [line for line in header[:position] if line.strip()]
+            if any(SequenceMatcher(None, expected_title, keyword_search_text(" ".join(title_lines[start:]))).ratio() >= .84
+                   for start in range(len(title_lines))):
+                break
+        else:
+            return None
 
     front = front_matter[abstract.end():]
     introduction = INTRODUCTION.search(front)

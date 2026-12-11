@@ -16,6 +16,14 @@ def keyword_search_text(value):
     return re.sub(r"[\W_]+", " ", text).strip()
 
 
+def public_keyword_terms(values):
+    """Keep real terms and drop explicit publisher placeholders."""
+    placeholders = {"", "n a", "not applicable", "not available", "no keyword", "no keywords"}
+    return list(dict.fromkeys(
+        term for value in values if isinstance(value, str)
+        and keyword_search_text(term := value.strip()) not in placeholders))
+
+
 def pdf_keyword_terms(value, document):
     """Join wrapped keyword text using complete words elsewhere in the manuscript."""
     evidence = unicodedata.normalize("NFKC", document).casefold()
@@ -56,8 +64,8 @@ def apply_manuscript_keywords(papers, path):
             continue
         entry = entries.get(paper["id"])
         titles = (paper["title"], *paper.get("title_aliases", ()))
-        if entry and keyword_search_text(entry["title"]) in map(keyword_search_text, titles):
-            terms = ";".join(entry["keywords"])
+        if (entry and keyword_search_text(entry["title"]) in map(keyword_search_text, titles)
+                and (terms := ";".join(public_keyword_terms(entry["keywords"])))):
             if paper.get("keywords") != terms or paper.get("keywords_url") != entry["source_url"]:
                 paper.update(keywords=terms, keywords_url=entry["source_url"])
                 changed += 1
