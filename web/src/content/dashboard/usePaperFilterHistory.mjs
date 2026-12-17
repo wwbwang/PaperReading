@@ -4,12 +4,20 @@ const HISTORY_KEY = "paperreadingFilters";
 
 export const DEFAULT_PAPER_FILTERS = {
   input: "", keywordInput: "", excludeInput: "", keywordScope: "all", authorInput: "", subtopics: false,
-  topics: [], listInput: "", status: "all", recognitionLabel: null,
+  topics: [], programInput: "", listInput: "", status: "all", recognitionLabel: null,
   scoreScale: "all", selectionScale: null, selection: "all", order: "desc", page: 0,
 };
 
 function readFilters(state) {
-  return { ...DEFAULT_PAPER_FILTERS, ...state?.[HISTORY_KEY] };
+  const programInput = new URLSearchParams(window.location.search).get("programTopic")?.slice(0, 200) ?? "";
+  const filters = { ...DEFAULT_PAPER_FILTERS, programInput, ...state?.[HISTORY_KEY] };
+  // Migrate legacy presentation selections once, so clearing the badge also
+  // clears the selection when the user returns with Back or Forward.
+  if (["Oral", "Highlight", "Poster", "Spotlight", "Award Candidate"].includes(filters.status)) {
+    filters.recognitionLabel ??= filters.status;
+    filters.status = "all";
+  }
+  return filters;
 }
 
 export function usePaperFilterHistory(defaultTopicMode) {

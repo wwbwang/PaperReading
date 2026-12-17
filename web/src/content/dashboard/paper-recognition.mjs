@@ -1,5 +1,5 @@
 const AWARDS = [
-  "Best Paper", "Best Paper Honorable Mention", "Best Paper (Algorithms)", "Best Paper (Applications)",
+  "Best Paper", "Best Paper Runner-Up", "Best Paper Honorable Mention", "Best Paper (Algorithms)", "Best Paper (Applications)",
   "Outstanding Paper", "Outstanding Position Paper", "Outstanding Position Paper Honorable Mention",
   "Best Student Paper", "Best Student Paper Honorable Mention", "Best Industry Paper", "Best Industry Paper Finalist", "Best Poster", "Best Presentation",
   "Best Work in Progress Paper", "Sustainability Research Award",
@@ -17,6 +17,14 @@ const GROUPS = [...AWARDS, ...PRESENTATIONS, ...TRACKS];
 const auditedOnly = new Set(["Poster", "Journal Presentation", ...TRACKS]);
 const labels = new Map(GROUPS.filter(label => !auditedOnly.has(label)).map(label => [label.toLowerCase(), label]));
 const titleKey = title => title.normalize("NFKC").toLowerCase().replace(/[^\p{L}\p{N}]+/gu, "");
+
+// Only the audited presentation controls filter by Oral, Highlight, etc.
+// Keep raw statuses intact for paper metadata and program-only entries.
+const accepted = new Set(["Published", "Accepted", "Poster", "Spotlight", "Highlight", "Oral", "Award Candidate"]);
+
+export function decisionStatus(status, kind) {
+  return kind !== "journal" && accepted.has(status) ? "Accepted" : status;
+}
 
 export function paperRecognition(rows, announcement, audit) {
   const groups = { ...announcement?.groups, ...audit?.groups };

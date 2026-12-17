@@ -1,0 +1,31 @@
+.edition {
+  --chart-1:var(--accent);--chart-2:#4c81c6;--chart-3:#9567c0;--chart-4:#c77a36;--chart-5:#b45273;
+  padding-top:26px;
+}
+.edition .iclr-edition-header {align-items:center;margin-bottom:20px}
+.edition .iclr-library-nav {margin:0}
+.edition .iclr-filters {gap:12px;margin:0 0 16px}
+.edition .iclr-filters > .iclr-keyword-filter:first-child {flex:2 1 310px}
+.edition .iclr-filters > .iclr-author-filter {flex:1 1 180px}
+.edition .iclr-filters > button {height:40px}
+.edition .iclr-topic-filters {gap:6px;margin-bottom:14px}
+.edition .iclr-topic-filters button {padding:5px 10px}
+.edition-tabs {display:flex;gap:26px;border-bottom:1px solid var(--border);margin:8px 0 16px}
+.edition-tabs button {display:flex;align-items:center;gap:8px;padding:12px 0;color:var(--secondary);border:0;border-radius:0;background:transparent}
+.edition-tabs button[aria-pressed=true] {box-shadow:inset 0 -2px var(--accent);color:var(--accent);font-weight:650}
+.edition-tabs span {border-radius:5px;padding:0 6px;font-size:12px;background:var(--soft);font-variant-numeric:tabular-nums}
+.edition-active:not(:empty) {display:flex;align-items:center;flex-wrap:wrap;gap:12px;font-size:13px;margin:0 0 12px;color:var(--secondary);overflow-wrap:anywhere}
+.edition-active button {padding:4px 10px}
+.edition-panel,.edition .iclr-metrics > div,.edition .iclr-provenance {background:var(--surface);border:1px solid var(--border);padding:20px 24px;border-radius:12px}
+.edition .iclr-table-toolbar {margin-bottom:14px}
+.edition .iclr-paper-heading h3 {font-size:20px}
+.edition .iclr-paper-item:last-child {padding-bottom:0;border-bottom:0}
+.edition .iclr-metrics {margin-bottom:16px}
+.edition .iclr-metrics strong {display:block;font-size:28px}
+.edition .iclr-provenance {font-size:13px}
+.edition .iclr-provenance summary {font-weight:600;color:var(--text)}
+.edition .iclr-topic-count {display:block;margin:10px 0}
+.edition .iclr-source-note {margin:8px 0 12px}
+.edition .iclr-bin {border-radius:0}
+.edition .iclr-dashboard > .iclr-library-nav {justify-content:flex-end;margin-bottom:16px}
+.edition #coverage-heading a {color:var(--accent)}

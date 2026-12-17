@@ -1,4 +1,5 @@
 import test from "node:test";
+import { decisionStatus } from "../web/src/content/dashboard/paper-recognition.mjs";
 import assert from "node:assert/strict";
 import { existsSync, readFileSync } from "node:fs";
 import { createPaperIndex, countAxis, exactMeanKey, meanLabel, exactHistogram, scoreBin, binLabel, histogram, filterPapers, scoreDistributions, selectPapers, restoreScoreSelection, pageOf } from "../web/src/content/dashboard/paper-data.mjs";
@@ -246,4 +247,14 @@ test("2027 renders every exact mean in the current snapshot and selects equal fr
     assert.equal(selected.length, bin.count);
     assert.ok(selected.every(row => exactMeanKey(JSON.parse(row.ratings_json)) === bin.bin));
   }
+});
+
+test("presentation badges do not split the conference decision filter", () => {
+  for (const status of ["Poster", "Spotlight", "Highlight", "Oral", "Published", "Award Candidate"]) {
+    assert.equal(decisionStatus(status, "conference"), "Accepted");
+  }
+  for (const status of ["Withdraw", "Findings", "Reject", "Poster (program only)", "Mirror only"]) {
+    assert.equal(decisionStatus(status, "conference"), status);
+  }
+  assert.equal(decisionStatus("Published", "journal"), "Published");
 });

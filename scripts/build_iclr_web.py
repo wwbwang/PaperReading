@@ -152,6 +152,7 @@ def snapshot(year=2027, assets=None):
                     detail["arxiv_url"] = arxiv["arxiv_url"]
             if paper["id"] in topics:
                 detail.update(topics[paper["id"]])
+                row["official_topics"] = detail["program_topics"]
             if paper.get("title_aliases"):
                 detail["title_aliases"] = paper["title_aliases"]
             if poster_page := poster_pages.get(paper["id"]):

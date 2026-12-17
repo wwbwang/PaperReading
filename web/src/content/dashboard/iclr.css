@@ -210,3 +210,4 @@
 .iclr-expand-search { display: inline-flex; gap: .5rem; align-items: center; margin-block: .5rem; font-size: 14px; }
 .iclr-expand-search span, .iclr-direction, .iclr-abstract-source { color: var(--secondary); font-size: 12px; }
 .iclr-title-text { min-width: 0; }
+.iclr-button.iclr-program-topic { max-width: 100%; white-space: normal; overflow-wrap: anywhere; }

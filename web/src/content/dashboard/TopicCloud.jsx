@@ -1,5 +1,4 @@
 import React, { useEffect, useMemo, useRef, useState } from "react";
-import { DataComponent } from "../../data-app-public.jsx";
 import { loadWordCloud } from "./paper-loader.mjs";
 import { layoutWordCloud } from "./wordcloud-layout.mjs";
 
@@ -57,7 +56,49 @@ function TopicRanking({ metadata, scope, exclude, result, selected, onSelect }) 
   </section>;
 }
 
-export function TopicCloud({ metadata, rows, domain, selected, onSelect, scopeFilters, busy, error, retryScope }) {
+function TopicLookup({ metadata, scope, exclude, selected, onSelect }) {
+  const [query, setQuery] = useState("");
+  const [options, setOptions] = useState(null);
+  const [failed, setFailed] = useState(false);
+  useEffect(() => {
+    setOptions(null);
+    setFailed(false);
+    if (!query.trim()) return;
+    const controller = new AbortController();
+    const timer = setTimeout(async () => {
+      try {
+        const response = await fetch("/api/wordcloud", {
+          method: "POST", headers: { "Content-Type": "application/json" },
+          signal: AbortSignal.any([controller.signal, AbortSignal.timeout(15000)]),
+          body: JSON.stringify({ conference: metadata.venue || "iclr", year: metadata.year, revision: metadata.revision,
+            ids: scope === null ? null : scope ? scope.split(",") : [], exclude, suggest: query.trim() }),
+        });
+        if (!response.ok) throw new Error();
+        const result = await response.json();
+        if (!controller.signal.aborted) setOptions(result.suggestions);
+      } catch { if (!controller.signal.aborted) setFailed(true); }
+    }, 180);
+    return () => { clearTimeout(timer); controller.abort(); };
+  }, [metadata, scope, exclude, query]);
+  function choose(word, event) {
+    if (!word || selected.some(topic => topic.key === word.key)) return;
+    onSelect({ key: word.key, label: word.label }, event);
+    setQuery("");
+  }
+  return <div className="iclr-topic-filters">
+    <form className="iclr-topic-add" onSubmit={event => { event.preventDefault(); choose(options?.[0], event); }}>
+      <input type="search" aria-label="搜索候选主题" placeholder="搜索候选主题，如视频超分" value={query} maxLength={200}
+        onChange={event => { setOptions(null); setQuery(event.target.value); }} disabled={selected.length >= 12} />
+    </form>
+    {options?.map(word => <button key={word.key} className="iclr-button" type="button"
+      disabled={selected.some(topic => topic.key === word.key) || selected.length >= 12}
+      onClick={event => choose(word, event)}>{word.label} · {word.count}</button>)}
+    {query.trim() && (failed || !options?.length) && <span role="status">
+      {failed ? "候选主题加载失败，请重新输入" : options ? "当前范围无匹配主题" : "查找中…"}</span>}
+  </div>;
+}
+
+export function TopicCloud({ DataComponent, metadata, rows, domain, selected, onSelect, scopeFilters, busy, error, retryScope }) {
   const paperCount = rows.length;
   const exclude = paperCount > domain.length / 2 && paperCount < domain.length;
   const scope = useMemo(() => {
@@ -114,6 +155,7 @@ export function TopicCloud({ metadata, rows, domain, selected, onSelect, scopeFi
     headerControls={count}
     loading={loading} loadingError={message || undefined} onRetry={() => error ? retryScope() : setAttempt(value => value + 1)}
     displayRows={result?.words || []} sourceRows={rows} scopeFilters={scopeFilters}>
+    <TopicLookup metadata={metadata} scope={scope} exclude={exclude} selected={selected} onSelect={onSelect} />
     <div className="iclr-topic-cloud" data-reviewed-rows="papers">
       {result?.words.length > 0 ?
         <div className="iclr-topic-grid">

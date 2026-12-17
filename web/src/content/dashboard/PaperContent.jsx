@@ -1,4 +1,5 @@
 import React, { useState } from "react";
+import { PaperLink } from "../shared/PaperLink.jsx";
 import { copyText } from "../shared/copy-text.mjs";
 import { PaperAbstract } from "./AbstractText.jsx";
 import { STATUS_LABELS } from "./paper-data.mjs";
@@ -119,7 +120,12 @@ function CrossrefDetails({ record, paperId }) {
   </>;
 }
 
-export function DetailBody({ paper, metadata, detail }) {
+export function KeywordStatus({ value }) {
+  if (!value) return null;
+  return <small className="iclr-muted">作者关键词 · {value === "verified_absent" ? "已核验，来源未公开" : "尚未核验"}</small>;
+}
+
+export function DetailBody({ paper, metadata, detail, onProgramTopic }) {
   const reviews = readList(detail.reviews_json).filter(value => value && typeof value === "object" && !Array.isArray(value));
   const { reviewFields, reviewPolicy: editionPolicy } = metadata;
   const reviewPolicy = editionPolicy?.tracks?.[detail.program_type] ?? editionPolicy;
@@ -152,7 +158,13 @@ export function DetailBody({ paper, metadata, detail }) {
     </div>
     {detail.program_type && <p className="iclr-paper-authors"><strong>收录类别</strong> <span>{detail.program_type}</span></p>}
     {detail.program_topics?.length > 0 && <p className="iclr-paper-authors">
-      <strong>官方日程主题</strong> <span>{detail.program_topics.join(" · ")}</span>
+      <strong>官方日程主题</strong> {detail.program_topics.map((topic, i) => <React.Fragment key={topic}>
+        {i > 0 && " · "}
+        {onProgramTopic ? <button type="button" className="iclr-button iclr-program-topic" onClick={() => onProgramTopic(topic)}>{topic}</button>
+          : metadata.venue && metadata.year
+            ? <PaperLink href={`/${metadata.venue}/${metadata.year}/?programTopic=${encodeURIComponent(topic)}`}>{topic}</PaperLink>
+            : <span>{topic}</span>}
+      </React.Fragment>)}
       {detail.program_topics_source && <> · <a href={detail.program_topics_source} target="_blank" rel="noopener noreferrer">来源 ↗</a></>}
     </p>}
     <p className="iclr-paper-authors"><strong>作者</strong> <span>{detail.authors?.length ? detail.authors.join("；") : "来源未提供作者信息。"}</span></p>

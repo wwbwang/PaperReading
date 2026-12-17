@@ -335,6 +335,8 @@ def snapshot(venue, year, assets):
                 detail["program_topics"] = paper["program_topics"]
             elif paper["id"] in program_topics:
                 detail.update(program_topics[paper["id"]])
+            if detail.get("program_topics"):
+                rows[-1]["official_topics"] = detail["program_topics"]
             if ((program_url := paper.get("program_url")) and program_url.startswith("https://")
                     and program_url not in (paper["paper_url"], unavailable_url)):
                 detail["program_url"] = program_url
@@ -939,6 +941,7 @@ def publish_portal_pages(entries, aliases):
     inline_aliases = (json.dumps(aliases, ensure_ascii=False, separators=(",", ":"))
                       .replace("<", r"\u003c").replace("__", r"\u005f\u005f"))
     for source, destination, current in [("paper-reader.html", "_paper-reader.html", None),
+                                         ("edition.html", "_edition.html", "/"),
                                          ("authors.html", "authors/index.html", "/authors/"),
                                          ("history.html", "history/index.html", "/history/"),
                                          ("reading-list.html", "reading-list/index.html", "/reading-list/"),
@@ -999,7 +1002,7 @@ def portal():
         subprocess.run(["npm", "ci", "--prefix", str(tools), "--no-audit", "--no-fund"], check=True)
     with tempfile.TemporaryDirectory(dir=WEB / "dist") as staging:
         subprocess.run(["node", str(tools / "build.mjs"), staging], check=True)
-        for name in ["reader.js", "reader.css"]:
+        for name in ["reader.js", "reader.css", "edition.js", "edition.css"]:
             (Path(staging) / name).replace(WEB / "dist" / name)
     author_assets = WEB / "dist/author-assets"
     author_assets.mkdir(exist_ok=True)
