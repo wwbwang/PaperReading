@@ -525,3 +525,140 @@ test("ECCV publication details and ICASSP session themes retain their official s
   assert.equal(await topics.getByRole("link", { name: "来源 ↗" }).getAttribute("href"),
     "https://www.cmsworkshops.com/ICASSP2026/view_session.php?SessionID=1423");
 });
+
+test("edition list, topic union and score selection use the same history", async t => {
+  const page = await openPage(t, "/iclr/2027/");
+  const tabs = page.getByRole("navigation", { name: "论文视图" });
+  await page.locator(".iclr-paper-item").first().waitFor();
+  assert.equal(await page.locator(".iclr-topic-card").count(), 0);
+  assert.equal(await page.getByText("Ask ChatGPT", { exact: true }).count(), 0);
+  await tabs.getByText("主题分析").click();
+  await page.selectOption("[name=topic-mode]", "any");
+  const lookup = page.getByRole("searchbox", { name: "搜索候选主题" });
+  const count = tabs.locator("span");
+  const add = async query => {
+    await lookup.fill(query);
+    const top = page.locator(".iclr-topic-card .iclr-topic-filters button").first();
+    await top.waitFor();
+    await top.click();
+    await page.waitForFunction(() => /\d/.test(document.querySelector(".edition-tabs span").textContent));
+    return Number((await count.textContent()).replaceAll(",", ""));
+  };
+  const initial = await add("Video Restoration");
+  assert.ok(initial > 0);
+  const union = await add("视频超分");
+  assert.ok(union > initial);
+  await page.selectOption("[name=topic-mode]", "all");
+  await page.waitForFunction(n => Number(document.querySelector(".edition-tabs span").textContent) < n, initial);
+  await page.goBack();
+  await page.waitForFunction(n => Number(document.querySelector(".edition-tabs span").textContent) === n, union);
+  await tabs.getByText("评分分布").click();
+  await page.locator(".iclr-bin:not([title*='· 0 篇'])").first().click();
+  await page.locator(".iclr-paper-item").first().waitFor();
+  await page.goBack();
+  await page.locator(".iclr-histogram").waitFor();
+  await tabs.getByText("收录统计").click();
+  await page.locator(".iclr-metrics").waitFor();
+});
+
+test("global result cards combine facets, preserve groups and hide read across all pages", async t => {
+  const page = await openPage(t, "/search/?area=video-restoration&method=diffusion&presentation=Oral,Highlight");
+  const first = page.locator("#paper-search-results li").first();
+  await first.locator(".search-abstract").waitFor();
+  const total = async () => Number((await page.locator("#paper-search-status").innerText()).replace(/\D/g, ""));
+  const before = await total();
+  const key = await first.getAttribute("data-paper-key");
+  assert.match(await first.locator(".paper-meta").innerText(), /Highlight|Oral/);
+  assert.match(await first.locator(".search-details").innerText(), /规则匹配/);
+  await page.locator("#save-topic").click();
+  await page.locator("#clear-search").click();
+  await page.locator("#apply-topic").click();
+  assert.equal(await page.locator("[name=method]").inputValue(), "diffusion");
+  await first.getByText("分组", { exact: true }).click();
+  page.once("dialog", dialog => dialog.accept("待复现"));
+  await page.getByText("＋ 新建分组并加入").click();
+  await first.getByText("✓ 待阅读").waitFor();
+  await first.getByText("标为已读").click();
+  await page.locator("#hide-read").check();
+  await first.waitFor();
+  assert.equal(await total(), before - 1);
+  assert.equal(await page.locator(`[data-paper-key="${key}"]`).count(), 0);
+  await page.locator("#hide-read").uncheck();
+  await first.getByText("✓ 已阅读").click();
+  await first.getByText("分组", { exact: true }).click();
+  await page.getByText("✓ 待复现").waitFor();
+});
+
+test("author discovery and aggregate feed filter verified papers without duplicate coauthors", async t => {
+  const page = await openPage(t, "/authors/");
+  await page.fill("#author-find", "Chao Dong");
+  assert.equal(await page.locator("#author-list button").count(), 1);
+  await page.fill("#author-find", "");
+  await page.selectOption("#author-group", "affiliation");
+  assert.ok(await page.locator("#author-list .directory-group").count() > 1);
+  await page.click("#author-feed");
+  const authors = (await (await page.request.get("/authors.json")).json()).authors;
+  const keys = new Set(authors.flatMap(a => a.papers.filter(p => p.identity === "verified").map(p => p.key)));
+  assert.equal(parseInt(await page.innerText("#paper-count")), keys.size);
+  await page.selectOption("#author-recognition", "Oral");
+  const cards = page.locator("#author-papers article");
+  assert.ok(await cards.count() > 0);
+  assert.ok((await cards.locator(".paper-meta").allTextContents()).every(text => text.includes("Oral")));
+  await page.goBack();
+  assert.equal(await page.inputValue("#author-recognition"), "all");
+});
+
+test("global search primary evidence, history, favorites and backup restore", async t => {
+  const page = await openPage(t, "/search/?area=video-restoration");
+  const status = page.locator("#paper-search-status");
+  await status.filter({ hasText: "找到" }).waitFor();
+  const count = await status.innerText();
+  await page.selectOption("[name=evidence]", "primary");
+  await page.selectOption("[name=sort]", "venue");
+  await status.filter({ hasText: "找到" }).waitFor();
+  assert.notEqual(await status.innerText(), count);
+  const row = page.locator("#paper-search-results li").first();
+  const key = await row.getAttribute("data-paper-key");
+  await row.locator("[data-reading-action=favorite]").click();
+  await row.locator("[data-reading-action=read]").click();
+  await page.goto("/history/");
+  assert.equal(await page.locator("#history-papers li").first().getAttribute("data-paper-key"), key);
+  await page.locator(".personal-backup summary").click();
+  const [download] = await Promise.all([page.waitForEvent("download"), page.click("#backup-save")]);
+  const buffer = await readFile(await download.path());
+  await page.getByText("撤销已读").click();
+  assert.equal(await page.locator("#history-papers li").count(), 0);
+  await page.click("#history-favorites");
+  await page.locator("#history-papers li").first().waitFor();
+  assert.equal(await page.locator("#history-papers li").count(), 1);
+  page.once("dialog", dialog => dialog.accept());
+  await page.setInputFiles("#backup-file", { name: "restore.json", mimeType: "application/json", buffer });
+  await page.locator("#backup-status").filter({ hasText: "已恢复" }).waitFor();
+  await page.click("#history-read");
+  await page.locator("#history-papers li").first().waitFor();
+  assert.equal(await page.locator("#history-papers li").count(), 1);
+});
+
+test("Daily Papers date range and followed author filter keep their URL state", async t => {
+  const page = await openPage(t, "/");
+  const make = key => ({ key, venue: "cvpr", year: 2026, label: "CVPR", title: key, date_type: "issued" });
+  const a = make("cvpr/2026/a"), b = make("cvpr/2026/b");
+  await page.route("**/authors.json", r => r.fulfill({ json: { authors: [{ id: "x", papers: [{ ...a, identity: "verified" }] }] } }));
+  await page.route("**/daily-papers/feed.json", r => r.fulfill({ json: {
+    through: "2026-12-10", days: [{ date: "2026-12-10", papers: [b] }, { date: "2026-12-05", papers: [a] }],
+    added: [{ date: "2026-12-10", papers: [{ ...a, date_type: "added" }] }],
+  } }));
+  await page.goto("/daily-papers/");
+  await page.selectOption("#daily-range", "7");
+  assert.equal(await page.locator("#daily-list li").count(), 2);
+  await page.check("#daily-followed");
+  assert.equal(await page.locator("#daily-list li").count(), 1);
+  await page.selectOption("#daily-basis", "added");
+  await page.locator("#daily-list").getByText(/首次入库/).waitFor();
+  await page.goBack();
+  assert.equal(await page.inputValue("#daily-basis"), "");
+  assert.equal(await page.isChecked("#daily-followed"), true);
+  await page.selectOption("#daily-range", "custom");
+  await page.fill("#daily-from", "2026-12-06");
+  assert.equal(await page.locator("#daily-list li").count(), 0);
+});

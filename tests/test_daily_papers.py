@@ -101,3 +101,16 @@ class DailyPapersTests(unittest.TestCase):
             ("2026-11-23", [("pr/2027/online", "published-online")]),
             ("2026-11-21", [("pr/2027/published", "published")]),
         ])
+
+    def test_new_additions_ignore_baseline_and_reassigned_keys(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root, seen = Path(temp), {}
+            meta = {"venue": "cvpr", "year": 2026}
+            rows = [{"id": "old", "title": "Original", "status": "Active"}]
+            day = date(2026, 12, 1)
+            self.assertEqual(daily_papers(root, [(meta, rows)], day, seen, baseline=True)["added"], [])
+            rows[0]["id"] = "new"
+            rows.append({"id": "second", "title": "Next", "status": "Active"})
+            feed = daily_papers(root, [(meta, rows)], day, seen, aliases={"cvpr/2026/old": "cvpr/2026/new"})
+            self.assertEqual([p["key"] for p in feed["added"][0]["papers"]], ["cvpr/2026/second"])
+            self.assertEqual(daily_papers(root, [(meta, rows)], date(2026, 12, 2), seen)["added"], feed["added"])

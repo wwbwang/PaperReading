@@ -13,6 +13,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 from scripts.paper_keywords import keyword_search_text, public_author_names
 from scripts.paper_venues import VENUES
+from scripts.research_topics import is_award
 from scripts.storage import file_lock
 from scripts.sync_library import Cache, clean, write_json
 
@@ -142,6 +143,31 @@ def safe_url(value):
     return value if isinstance(value, str) and urlsplit(value).scheme in {"http", "https"} else ""
 
 
+def attach_reader_labels(dist, authors):
+    """Reuse the reader's verified presentation and award lists for tracked papers."""
+    editions = {}
+    for author in authors:
+        for paper in author["papers"]:
+            edition = (paper["venue"], paper["year"])
+            editions.setdefault(edition, {}).setdefault(paper["id"], []).append(paper)
+    for (venue, year), papers in editions.items():
+        path = dist / venue / str(year) / "_reader.sqlite3"
+        if not path.is_file():
+            continue
+        with closing(sqlite3.connect(path.resolve().as_uri() + "?mode=ro", uri=True)) as db:
+            rows = db.execute("SELECT id, json_extract(payload, '$.labels') FROM papers "
+                              "WHERE id IN (SELECT value FROM json_each(?))", (json.dumps(list(papers)),))
+            for paper_id, labels_json in rows:
+                labels = json.loads(labels_json or "[]")
+                for paper in papers[paper_id]:
+                    if labels:
+                        paper["labels"] = labels
+                        if any(map(is_award, labels)):
+                            paper["hasAward"] = True
+                    else:
+                        paper.pop("labels", None)
+
+
 def build_tracking(dist, datasets, directory=None, *, paper_aliases=None):
     directory = directory or ROOT / "library/authors"
     profiles = json.loads((directory / "watchlist.json").read_text())["authors"]
@@ -211,6 +237,7 @@ def build_tracking(dist, datasets, directory=None, *, paper_aliases=None):
                     "venueLabel": VENUES[venue][0], "year": year, "status": row["status"],
                     "authors": public_author_names(detail.get("authors")), "identity": state,
                     **({"keywords": terms} if terms else {}),
+                    **({"keyword_status": detail.get("keyword_status", "unverified")} if not terms else {}),
                     **({"program_topics": detail["program_topics"],
                         "program_topics_source": safe_url(detail.get("program_topics_source"))}
                        if detail.get("program_topics") else {}),
@@ -224,6 +251,7 @@ def build_tracking(dist, datasets, directory=None, *, paper_aliases=None):
         profile["verifiedCount"] = sum(p["identity"] == "verified" for p in papers)
         profile["candidateCount"] = len(papers) - profile["verifiedCount"]
     payload = {"updated_at": updated, "years": [2025, 2026, 2027], "authors": list(result.values())}
+    attach_reader_labels(dist, payload["authors"])
     write_json(output, payload)
     write_json(dist / "authors.json", payload)
     return payload

@@ -18,6 +18,12 @@
     <div id="author-content" class="author-workspace" hidden>
       <nav class="author-directory" aria-labelledby="author-directory-title">
         <div class="directory-heading"><h2 id="author-directory-title">作者名单</h2><span>拖动调整顺序</span></div>
+        <div class="author-discovery">
+          <button type="button" id="author-feed">关注动态</button>
+          <input type="search" id="author-find" aria-label="搜索作者" placeholder="中文名或英文名">
+          <select id="author-group" aria-label="作者分组"><option value="">自定义顺序</option><option value="affiliation">按机构分组</option><option value="topics">按研究方向分组</option></select>
+        </div>
+        <p id="no-authors" class="small-note" hidden>未找到匹配的作者</p>
         <ul id="author-list"></ul>
         <p id="storage-status" class="state-message" role="status"></p>
       </nav>
@@ -31,10 +37,17 @@
         <div class="profile-resources"><div id="author-topics" class="topic-tags"></div><div id="author-links" class="profile-links"></div></div>
       </section>
       <form id="author-filters" class="author-filters" role="search" aria-label="筛选作者论文" autocomplete="off">
-        <label>搜索论文<input type="search" id="author-query" placeholder="查找当前作者的论文标题"></label>
+        <label>搜索论文<input type="search" id="author-query" placeholder="查找当前作者的论文"></label>
+        <label>搜索范围<select id="author-query-scope">
+          <option value="all">标题、关键词和日程主题</option>
+          <option value="title">仅标题</option>
+          <option value="keywords">仅作者关键词</option>
+          <option value="program">仅官方日程主题</option>
+        </select></label>
         <label>年份<select id="author-year"><option value="all">全部年份</option><option>2027</option><option>2026</option><option>2025</option></select></label>
         <label>会议 / 期刊<select id="author-venue"><option value="all">全部来源</option></select></label>
         <label>身份核实<select id="identity-filter"><option value="verified">已核实</option><option value="candidate">同名待核实</option><option value="all">全部记录</option></select></label>
+        <label>展示 / 奖项<select id="author-recognition"><option value="all">全部</option><option>Oral</option><option>Highlight</option><option>Spotlight</option><option value="award">正式获奖</option></select></label>
         <label class="check-label"><input type="checkbox" id="unread-only">仅看未读</label>
       </form>
       <div class="results-heading"><p id="paper-count" role="status"></p><button id="mark-visible-read" type="button">将筛选结果标为已读</button></div>

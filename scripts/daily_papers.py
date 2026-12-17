@@ -62,12 +62,24 @@ def crossref_dates(folder, dois, today):
     return dates
 
 
-def daily_papers(library, datasets, today):
+def daily_papers(library, datasets, today, seen=None, *, baseline=False, aliases=None):
     cutoff = today - timedelta(days=89)
-    days = defaultdict(list)
+    days, added = defaultdict(list), defaultdict(list)
+    # A renamed or reassigned paper retains its original observation date.
+    if seen is not None:
+        for old, new in (aliases or {}).items():
+            if old in seen:
+                seen[new] = min(seen[old], seen.get(new, today.isoformat()))
     for meta, rows in datasets:
         venue, year = meta["venue"], meta["year"]
         folder = library / venue / str(year)
+        if seen is not None:
+            for row in rows:
+                key = f"{venue}/{year}/{row['id']}"
+                first = seen.setdefault(key, "" if baseline else today.isoformat())
+                if cutoff.isoformat() <= first <= today.isoformat():
+                    added[first].append({"key": key, "title": row["title"], "venue": venue, "year": year,
+                                         "label": meta.get("label", venue.upper()), "date_type": "added"})
         eligible = {row["id"]: row for row in rows if (row.get("status") or "").lower() in PAPER_STATUSES}
         if not eligible:
             continue
@@ -89,11 +101,11 @@ def daily_papers(library, datasets, today):
                 "key": f"{venue}/{year}/{paper['id']}", "title": row["title"], "venue": venue,
                 "label": meta.get("label", venue.upper()), "year": year, "date_type": DATE_TYPES[rank],
             })
-    return {
-        "through": today.isoformat(),
-        "days": [{"date": day, "papers": sorted(days[day], key=lambda row: (row["label"], row["title"].casefold(), row["key"]))}
-                 for day in sorted(days, reverse=True)],
-    }
+    def entries(grouped):
+        return [{"date": day, "papers": sorted(grouped[day], key=lambda row: (row["label"], row["title"].casefold(), row["key"]))}
+                for day in sorted(grouped, reverse=True)]
+
+    return {"through": today.isoformat(), "days": entries(days), "added": entries(added)}
 
 
 def file_version(path):
@@ -133,16 +145,28 @@ def refresh_daily_feed(library, dist, today, previous=None):
     with (folder / "_refresh.lock").open("ab") as lock:
         fcntl.flock(lock, fcntl.LOCK_EX)
         sources = deployed_sources(library, dist)
-        signature = today, sources
+        ledger = library.parent / ".runtime/daily-first-seen.json"
+        aliases = dist / "paper-aliases.json"
+        signature = today, sources, file_version(aliases)
         raw_version, compressed_version = file_version(path), file_version(compressed)
         current_pair = raw_version and compressed_version and compressed_version[2] >= raw_version[2]
         if signature == previous and current_pair:
             return signature
         if not sources:
             raise ValueError("No deployed paper snapshots found for Daily Papers")
-        feed = daily_papers(library, deployed_datasets(sources), today)
+        previous_seen = ledger.read_bytes() if ledger.exists() else None
+        seen = json.loads(previous_seen) if previous_seen else {}
+        feed = daily_papers(library, deployed_datasets(sources), today, seen, baseline=previous_seen is None,
+                            aliases=json.loads(aliases.read_bytes()) if aliases.exists() else {})
+        encoded = json.dumps(seen, separators=(",", ":")).encode()
         if sources != deployed_sources(library, dist):
             raise ValueError("Daily Papers snapshots changed during refresh")
+        if previous_seen != encoded:
+            ledger.parent.mkdir(parents=True, exist_ok=True)
+            with tempfile.TemporaryDirectory(dir=ledger.parent) as temp:
+                staged = Path(temp) / ledger.name
+                staged.write_bytes(encoded)
+                staged.replace(ledger)
         body = (json.dumps(feed, ensure_ascii=False, separators=(",", ":")) + "\n").encode()
         if current_pair and path.read_bytes() == body:
             return signature

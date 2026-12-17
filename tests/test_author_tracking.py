@@ -132,10 +132,16 @@ class AuthorTrackingTests(unittest.TestCase):
             (folder / "a.json").write_text(json.dumps(details))
             rows = [{"id": key, "title": "Other Title" if key == "namesake" else "A Verified Paper", "detail_chunk": "a", "status": "Published", "rating_mean": None, "rating_count": 0} for key in details]
             meta = {"venue": "cvpr", "year": 2025, "detailBase": "/data/cvpr/2025/revision/", "authorPaperCount": 3}
+            reader = dist / "cvpr/2025/_reader.sqlite3"
+            reader.parent.mkdir(parents=True)
+            with closing(sqlite3.connect(reader)) as db, db:
+                db.execute("CREATE TABLE papers (id TEXT PRIMARY KEY, payload TEXT)")
+                db.execute("INSERT INTO papers VALUES (?, ?)", ("public", json.dumps({"labels": ["Oral", "Poster"]})))
             payload = build_tracking(dist, [(meta, rows)], directory)
             author = payload["authors"][0]
             self.assertEqual((author["verifiedCount"], author["candidateCount"]), (1, 1))
             self.assertEqual({p["id"] for p in author["papers"]}, {"public", "namesake"})
+            self.assertEqual(next(p for p in author["papers"] if p["id"] == "public")["labels"], ["Oral", "Poster"])
             self.assertEqual(next(p for p in author["papers"] if p["id"] == "public")["pdf_url"], "")
             self.assertEqual(next(p for p in author["papers"] if p["id"] == "public")["arxiv_url"], details["public"]["arxiv_url"])
             self.assertNotIn("arxiv_url", next(p for p in author["papers"] if p["id"] == "namesake"))
