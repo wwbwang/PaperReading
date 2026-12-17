@@ -1,5 +1,5 @@
-import { bindFilterHistory, element, portalPaperAliases } from "/reading-state.mjs";
-import { AUTHOR_PREFERENCES_KEY, browserStorage, paperReadingState, PAPER_READING_PREFIX, READING_GROUPS_KEY } from "/author-assets/paper-reading-state.mjs";
+import { favoriteButton, bindFilterHistory, element, portalPaperAliases } from "/reading-state.mjs";
+import { AUTHOR_PREFERENCES_KEY, browserStorage, paperReadingState, PAPER_READING_PREFIX, PERSONAL_PREFIX, READING_GROUPS_KEY } from "/author-assets/paper-reading-state.mjs";
 import { openReadingGroupMenu } from "/author-assets/reading-group-menu.mjs";
 
 import { renderPaperTitle } from "/paper-title.mjs";
@@ -76,7 +76,7 @@ function paperCard(paper, groups) {
   const groupMenu = event => openReadingGroupMenu(event, reading, paper, () => refresh(group));
   card.addEventListener("contextmenu", groupMenu);
   group.addEventListener("click", groupMenu);
-  actions.append(group);
+  actions.append(favoriteButton(reading, paper), group);
   if (selectedGroup && selectedGroup !== "ungrouped") {
     const remove = element("button", "移出本组");
     remove.type = "button";
@@ -91,7 +91,7 @@ function paperCard(paper, groups) {
     actions.append(remove);
   }
   for (const [action, label, update] of [
-    ["read", "标为已读", () => reading.mark(paper.key, true)],
+    ["read", "标为已读", () => reading.mark(paper.key, true, paper.title)],
     ["remove", "移出待阅读", () => reading.removePending(paper.key)],
   ]) {
     const button = element("button", label);
@@ -274,7 +274,7 @@ backupFile.addEventListener("change", async () => {
 
 window.addEventListener("storage", event => {
   if (event.key === null || event.key === AUTHOR_PREFERENCES_KEY || event.key === READING_GROUPS_KEY
-    || event.key.startsWith(PAPER_READING_PREFIX)) refresh();
+    || event.key.startsWith(PAPER_READING_PREFIX) || event.key?.startsWith(PERSONAL_PREFIX)) refresh();
 });
 window.addEventListener("pageshow", event => {
   if (!event.persisted) return;

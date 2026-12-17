@@ -20,6 +20,10 @@ export function topicParams(topic) {
   const params = new URLSearchParams({ q: topic.q });
   if (topic.venue) params.set("venue", topic.venue);
   if (topic.year) params.set("year", topic.year);
-  if (topic.expand) params.set("expand", "1");
+  for (const key of ["area", "method", "presentation", "award", "decision", "evidence", "sort"]) {
+    if (typeof topic[key] === "string" && topic[key]) params.set(key, topic[key]);
+  }
+  if (topic.author === true) params.set("author", "1");
+  else if (topic.expand) params.set("expand", "1");
   return params;
 }

@@ -15,13 +15,29 @@
       <header class="library-intro"><div><h1 id="paper-search-title">全库搜索</h1></div></header>
       <form class="paper-search" id="paper-search-form" role="search">
         <label class="paper-search-query"><span>关键词或作者</span>
-          <input name="q" type="search" maxlength="240" placeholder="例如 Video Restoration" aria-describedby="paper-search-description">
+          <input name="q" type="search" maxlength="240" placeholder="例如视频修复，或直接选下方分类" aria-describedby="paper-search-description">
         </label>
+        <label>检索范围<select name="author"><option value="">全部字段</option><option value="1">仅搜作者</option></select></label>
         <label>会议或期刊<select name="venue"><option value="">全部来源</option></select></label>
         <label>年份<select name="year"><option value="">全部年份</option>__YEAR_OPTIONS__</select></label>
-        <button type="submit">搜索</button>
+        <button type="submit" class="primary">搜索</button>
+        <div class="research-filters">
+          <label>研究方向<select name="area"><option value="">全部方向</option>__AREA_OPTIONS__</select></label>
+          <label>技术路线<select name="method"><option value="">全部方法</option>__METHOD_OPTIONS__</select></label>
+          <label>展示形式<select name="presentation">
+            <option value="">全部展示</option><option>Oral</option><option>Highlight</option>
+            <option>Spotlight</option><option>Poster</option>
+            <option value="Oral,Highlight">Oral 或 Highlight</option>
+            <option value="Oral,Highlight,Spotlight">Oral、Highlight 或 Spotlight</option>
+          </select></label>
+          <label>方向和技术匹配范围<select name="evidence"><option value="">包括摘要和日程主题</option><option value="primary">仅标题和关键词</option></select></label>
+          <label>录取状态<select name="decision"><option value="">全部状态</option><option value="accepted">录取或已发表</option><option value="active">审稿中</option><option value="rejected">拒稿</option><option value="withdrawn">撤稿</option><option value="findings">Findings</option></select></label>
+          <label>奖项<select name="award"><option value="">全部论文</option><option value="award">正式获奖（含荣誉提名）</option><option value="finalist">候选或入围</option></select></label>
+          <label>排序<select name="sort"><option value="">相关度优先</option><option value="year">年份从新到旧</option><option value="venue">按论文库来源顺序</option></select></label>
+          <button type="button" id="clear-search">重置筛选</button>
+        </div>
         <label class="paper-search-expand"><input name="expand" type="checkbox" value="1"> 包含图像／视频修复子方向</label>
-        <small id="paper-search-description">匹配标题、摘要、作者关键词、作者和官方日程主题。</small>
+        <small id="paper-search-description">支持中英文主题。方向和技术路线按标题、摘要、关键词和日程主题自动匹配，可能包含背景提及。</small>
       </form>
       <div class="library-toolbar saved-topics-toolbar" aria-label="保存的主题筛选">
         <div class="reading-group-controls">
@@ -37,7 +53,11 @@
         </div>
       </div>
       <p id="saved-topic-status" class="state-message" role="status"></p>
-      <p id="paper-search-status" role="status"></p>
+      <div class="search-summary">
+        <p id="paper-search-status" role="status"></p>
+        <label class="readable-filter"><input type="checkbox" id="hide-read">隐藏已读</label>
+      </div>
+      <script type="application/json" id="paper-aliases">__PAPER_ALIASES__</script>
       <ol id="paper-search-results" class="paper-search-results"></ol>
       <nav class="paper-search-pagination" id="paper-search-pagination" aria-label="搜索结果分页" hidden>
         <button type="button" id="paper-search-previous">上一页</button>

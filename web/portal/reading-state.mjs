@@ -33,7 +33,12 @@ export function readingState(authorIds, storage) {
 
 export function portalPaperAliases() {
   const data = document.getElementById("paper-aliases");
-  return data ? JSON.parse(data.textContent) : undefined;
+  try {
+    const aliases = data && JSON.parse(data.textContent);
+    if (aliases && typeof aliases === "object" && !Array.isArray(aliases)) return aliases;
+  } catch {
+    // Keep reading controls available if the optional alias data is invalid.
+  }
 }
 
 // Keep a search edit together in Back/Forward history, alongside discrete filter changes.
@@ -75,4 +80,19 @@ export function externalLink(label, url) {
   link.target = "_blank";
   link.rel = "noopener noreferrer";
   return link;
+}
+
+export function favoriteButton(reading, paper) {
+  const button = element("button", undefined, "read-button");
+  button.type = "button";
+  button.dataset.readingAction = "favorite";
+  function update() {
+    const saved = reading.isFavorite(paper.key);
+    button.textContent = saved ? "★ 已收藏" : "☆ 收藏";
+    button.setAttribute("aria-pressed", saved);
+    button.setAttribute("aria-label", `收藏 · ${paper.title}`);
+  }
+  button.addEventListener("click", () => { reading.toggleFavorite(paper.key, paper.title); update(); });
+  update();
+  return button;
 }

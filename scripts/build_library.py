@@ -29,6 +29,7 @@ from scripts.abstract_backfill import OPENALEX_JOURNAL_ABSTRACT, is_author_prepr
 from scripts.daily_papers import refresh_daily_feed
 from scripts.external_abstracts import PUBLICATION_NOTICE_STATUSES
 from scripts.paper_keywords import keyword_search_text
+from scripts.research_topics import AREA_GROUPS, OPTIONS
 from scripts.library_search import build_index as build_library_index
 from scripts.paper_links import matched_related_source, publication_doi_links, valid_forum, verified_links
 from scripts.paper_topics import prepare_snapshot_ranking
@@ -864,7 +865,7 @@ def publish_katex_styles(source, assets):
 def portal_header(current):
     links = []
     for url, label in [("/", "论文库"), ("/search/", "全库搜索"), ("/daily-papers/", "Daily Papers"),
-                       ("/reading-list/", "待阅读"), ("/authors/", "作者跟踪")]:
+                       ("/reading-list/", "待阅读"), ("/history/", "阅读记录"), ("/authors/", "作者跟踪")]:
         active = ' aria-current="page"' if url == current else ""
         links.append(f'<a href="{url}"{active}>{label}</a>')
     return ('<header class="topbar"><a class="brand" href="/"><span class="brand-icon" aria-hidden="true">'
@@ -876,14 +877,24 @@ def directory_cell(entry, year, notices):
     if entry is None:
         return f'<td data-year="{year}">{missing}</td>'
     count, venue = entry["paperCount"], entry["venue"]
-    note = ""
+    note = scope = ""
     if entry["kind"] != "journal" and (count or entry.get("statistics")):
         public = notices.get(f"{venue}/{year}", {}).get("public_submissions")
-        value, _ = conference_count_display(entry, "", public_submissions=public)
+        value, scope = conference_count_display(entry, "镜像" if public and "镜像" in public.get("label", "") else "", public_submissions=public)
+        if count and "<span>收录</span>" not in value:
+            note = f'<small class="edition-note">库内收录 {count:,}</small>'
+        elif count:
+            value = value.replace("<span>收录</span>", "<span>库内收录</span>")
+        stats = entry.get("statistics") or {}
+        if (stats and entry["totalPaperCount"] and entry["acceptedPaperCount"] is not None
+                and not stats.get("participant_reported_submissions") and not stats.get("author_reported_statistics")):
+            rate = entry["acceptedPaperCount"] / entry["totalPaperCount"]
+            label = "送审录取率" if stats.get("submitted_label") == "送审" else "录取率"
+            note = f'<small class="edition-note">{label} {rate:.2%} · 库内收录 {count:,}</small>'
         if not count:
             note = '<small class="edition-note">暂无逐篇记录</small>'
     elif count:
-        value = f'{count:,}<span> 篇</span>'
+        value = f'<span>库内收录</span> {count:,}'
     elif entry["status"] == "not_held":
         value = "本年不举办"
     else:
@@ -895,7 +906,8 @@ def directory_cell(entry, year, notices):
         value = html.escape(meta.get("availabilityNotice", {}).get("label", "暂未获取"))
     readable = " data-readable" if count else ""
     label = html.escape(entry["conference"])
-    return (f'<td data-year="{year}"{readable}><a class="edition-link" href="/{venue}/{year}/">'
+    tip = f' title="{html.escape(scope)}"' if scope else ""
+    return (f'<td data-year="{year}"{readable}><a class="edition-link"{tip} href="/{venue}/{year}/">'
             f'<span class="sr-only">{label} {year} · </span><span class="edition-value">{value}{note}</span>'
             f'<span class="edition-arrow" aria-hidden="true">→</span></a>{"" if count else missing}</td>')
 
@@ -928,11 +940,20 @@ def publish_portal_pages(entries, aliases):
                       .replace("<", r"\u003c").replace("__", r"\u005f\u005f"))
     for source, destination, current in [("paper-reader.html", "_paper-reader.html", None),
                                          ("authors.html", "authors/index.html", "/authors/"),
+                                         ("history.html", "history/index.html", "/history/"),
                                          ("reading-list.html", "reading-list/index.html", "/reading-list/"),
                                          ("daily-papers.html", "daily-papers/index.html", "/daily-papers/"),
                                          ("search.html", "search/index.html", "/search/")]:
         page = (WEB / "portal" / source).read_text().replace("__PORTAL_HEADER__", portal_header(current))
         if current == "/search/":
+            for key, choices in OPTIONS.items():
+                def option(value):
+                    return f'<option value="{value}">{html.escape(choices[value])}</option>'
+                options = "".join(map(option, choices))
+                if key == "area":
+                    options = "".join(f'<optgroup label="{label}">{"".join(map(option, group))}</optgroup>'
+                                      for label, group in AREA_GROUPS.items())
+                page = page.replace(f"__{key.upper()}_OPTIONS__", options)
             page = page.replace("__YEAR_OPTIONS__", "".join(f"<option>{year}</option>" for year in years))
         pages[destination] = page.replace("__PAPER_ALIASES__", inline_aliases)
     for destination, content in pages.items():
@@ -942,7 +963,7 @@ def publish_portal_pages(entries, aliases):
             publish_html(output, content)
         compress(output, brotli=destination == "index.html")
     for asset in ["library.css", "reading-state.mjs", "portal.js", "authors.js", "reading-list.js", "paper-title.mjs",
-                  "daily-papers.js", "search.js", "saved-topics.mjs"]:
+                  "daily-papers.js", "history.js", "search.js", "saved-topics.mjs"]:
         source, output = WEB / "portal" / asset, dist / asset
         if not output.is_file() or source.read_bytes() != output.read_bytes():
             publish_asset(source, output)
@@ -990,14 +1011,15 @@ def portal():
         publish_asset(WEB / "portal" / name, author_assets / name)
     publish_asset(WEB / "src/content/dashboard/abstract-math.mjs", author_assets / "abstract-math.mjs")
     publish_asset(WEB / "src/content/shared/copy-text.mjs", author_assets / "copy-text.mjs")
-    publish_asset(WEB / "src/content/shared/paper-reading-state.mjs", author_assets / "paper-reading-state.mjs")
+    for asset in ("paper-reading-state.mjs", "personal-backup.mjs"):
+        publish_asset(WEB / "src/content/shared" / asset, author_assets / asset)
     publish_asset(WEB / "src/content/shared/reading-group-menu.mjs", author_assets / "reading-group-menu.mjs")
     write_json(WEB / "dist/catalog.json", {"title": "PaperReading", "datasets": entries})
     refresh_daily_feed(ROOT / "library", WEB / "dist", datetime.now(timezone.utc).date())
     build_tracking(WEB / "dist", datasets, paper_aliases=aliases)
     # Each edition compresses its own build and data. The portal owns only these entries.
     for path in (WEB / "dist").iterdir():
-        if path.is_file() or path.name in {"authors", "reading-list", "daily-papers", "author-assets"}:
+        if path.is_file() or path.name in {"authors", "reading-list", "history", "daily-papers", "author-assets"}:
             compress(path, brotli=path.name == "index.html")
 
 

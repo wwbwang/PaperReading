@@ -120,19 +120,41 @@ async function loadStatistics() {
     const { datasets } = await response.json();
     const editionLinks = new Map(Array.from(table.querySelectorAll(".edition-link"), link => [link.pathname, link]));
     const notes = new Map();
-    for (const { conference, year, url, statistics } of datasets) {
+    const coverageLabels = { abstract: "站内摘要", externalAbstract: "外部摘要入口", keywords: "作者关键词", topics: "官方日程主题",
+      authors: "公开作者", paperLink: "论文来源", pdf: "PDF／开放全文", doi: "DOI", arxiv: "arXiv" };
+    const number = new Intl.NumberFormat("zh-CN");
+    const percent = new Intl.NumberFormat("zh-CN", { style: "percent", maximumFractionDigits: 1 });
+    for (const { conference, year, url, statistics, paperCount, coverage } of datasets) {
       const edition = editionLinks.get(url);
-      if (!statistics || !edition) continue;
+      if ((!statistics && !paperCount) || !edition) continue;
       const note = element("li");
       const heading = element("div", undefined, "source-heading");
-      const date = element("time", `核实于 ${statistics.verified_at}`);
-      date.dateTime = statistics.verified_at;
-      heading.append(element("strong", `${conference} ${year}`), date);
+      heading.append(element("strong", `${conference} ${year}`));
+      if (statistics?.verified_at) {
+        const date = element("time", `统计核实于 ${statistics.verified_at}`);
+        date.dateTime = statistics.verified_at;
+        heading.append(date);
+      }
       const links = element("div", undefined, "source-links");
-      for (const source of statistics.sources) {
+      for (const source of statistics?.sources || []) {
         if (/^https?:\/\//i.test(source.url)) links.append(externalLink(`${source.label} ↗`, source.url));
       }
-      note.append(heading, element("p", statistics.scope), links);
+      note.append(heading);
+      if (statistics?.scope) note.append(element("p", statistics.scope));
+      if (coverage && paperCount) {
+        const counts = element("dl", undefined, "edition-coverage");
+        for (const [key, label] of Object.entries(coverageLabels)) {
+          const count = coverage[key];
+          if (!Number.isInteger(count)) continue;
+          const cell = element("div");
+          const amount = element("dd", `${number.format(count)} / ${number.format(paperCount)}`);
+          amount.append(element("small", percent.format(count / paperCount)));
+          cell.append(element("dt", label), amount);
+          counts.append(cell);
+        }
+        note.append(counts);
+      }
+      note.append(links);
       notes.set(edition, note);
     }
     statisticsSources.replaceChildren(...notes.values());

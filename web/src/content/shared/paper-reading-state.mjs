@@ -4,6 +4,7 @@ export const HIDE_READ_PAPERS_KEY = "paperreading.hide-read.v1";
 export const TOPIC_MODE_KEY = "paperreading.topic-mode.v1";
 export const READING_GROUPS_KEY = "paperreading.reading-groups.v1";
 export const PAPER_ALIASES_KEY = "paperreading.paper-aliases.v1";
+export const PERSONAL_PREFIX = "paperreading.personal.v1:";
 const QUEUE_FORMAT = "paperreading.reading-list.v1";
 const PAPER_KEY = /^([a-z0-9-]+)\/(\d{4})\/(.+)$/;
 let aliasRequest;
@@ -44,6 +45,10 @@ function pendingEntry(value) {
   } catch { return null; }
 }
 
+function readValue(value) {
+  return value === "1" || pendingEntry(value)?.read === true;
+}
+
 export function cachedPaperAliases(storage) {
   try { return JSON.parse(storage?.getItem(PAPER_ALIASES_KEY) || "{}"); }
   catch { return {}; }
@@ -69,7 +74,7 @@ export async function loadPaperAliases(storage) {
 
 export function paperReadingState(storage, aliases = cachedPaperAliases(storage)) {
   const previousRead = new Set();
-  const sessionChanges = new Map();
+  const sessionChanges = new Map(), personalChanges = new Map();
   const destinations = new Map(), sources = new Map();
   let sessionHideRead;
   let sessionTopicMode;
@@ -135,7 +140,7 @@ export function paperReadingState(storage, aliases = cachedPaperAliases(storage)
     let newest = null, newestTime = -Infinity;
     for (const oldKey of sources.get(key) ?? []) {
       const value = stored(oldKey);
-      if (value === "1") return "1";
+      if (readValue(value)) return value;
       const queued = pendingEntry(value);
       if (queued && queued.addedAt > newestTime) { newest = value; newestTime = queued.addedAt; }
     }
@@ -154,12 +159,33 @@ export function paperReadingState(storage, aliases = cachedPaperAliases(storage)
     }
   }
 
-  function savedKeys(keys) {
-    for (const key of sessionChanges.keys()) keys.add(key);
+  function personal(key) {
+    key = canonical(key);
+    for (const id of [key, ...(sources.get(key) ?? [])]) {
+      if (personalChanges.has(id)) return personalChanges.get(id);
+      try {
+        const value = storage.getItem(PERSONAL_PREFIX + id);
+        if (value) return JSON.parse(value) ?? {};
+      } catch { available = false; }
+    }
+    return {};
+  }
+
+  function record(key, change) {
+    key = canonical(key);
+    const value = { ...personal(key), ...change };
+    try {
+      storage.setItem(PERSONAL_PREFIX + key, JSON.stringify(value));
+      personalChanges.delete(key);
+    } catch { personalChanges.set(key, value); available = false; }
+  }
+
+  function savedKeys(keys, prefix = PAPER_READING_PREFIX) {
+    for (const key of (prefix === PAPER_READING_PREFIX ? sessionChanges : personalChanges).keys()) keys.add(key);
     try {
       for (let index = 0; index < storage.length; index++) {
         const key = storage.key(index);
-        if (key?.startsWith(PAPER_READING_PREFIX)) keys.add(key.slice(PAPER_READING_PREFIX.length));
+        if (key?.startsWith(prefix)) keys.add(key.slice(prefix.length));
       }
     } catch { available = false; }
     return new Set([...keys].map(canonical));
@@ -191,7 +217,7 @@ export function paperReadingState(storage, aliases = cachedPaperAliases(storage)
     for (const key of savedKeys(new Set())) {
       const match = PAPER_KEY.exec(key);
       const entry = pendingEntry(get(key));
-      if (!match || !entry) continue;
+      if (!match || !entry || entry.read) continue;
       const [, venue, year, id] = match;
       papers.push({ ...entry, groupIds: groupIds(entry).filter(id => activeGroups.has(id)), key, url: `/${venue}/${year}/?${new URLSearchParams({ paper: id })}` });
     }
@@ -222,7 +248,7 @@ export function paperReadingState(storage, aliases = cachedPaperAliases(storage)
     for (const paper of data.papers) {
       const key = canonical(paper.key);
       const current = get(key);
-      if (current === "1") { skipped.add(key); continue; }
+      if (readValue(current)) { skipped.add(key); continue; }
       const existing = pendingEntry(current);
       if (!existing) added.add(key);
       const queued = pending.get(key) ?? existing;
@@ -263,9 +289,21 @@ export function paperReadingState(storage, aliases = cachedPaperAliases(storage)
       return { format: QUEUE_FORMAT, groups: groups().map(({ id, name }) => ({ id, name })),
         papers: pendingPapers().map(({ key, title, label, addedAt, groupIds }) => ({ key, title, label, addedAt, groupIds })) };
     },
-    isRead: key => get(key) === "1",
+    isFavorite: key => Boolean(personal(key).favoriteAt),
+    toggleFavorite(key, title) {
+      record(key, { title, favoriteAt: personal(key).favoriteAt ? 0 : Date.now() });
+    },
+    history(favorites = false) {
+      const keys = favorites ? savedKeys(new Set(), PERSONAL_PREFIX) : this.readKeys();
+      return [...keys].filter(key => PAPER_KEY.test(key)).map(key => {
+        const info = personal(key);
+        return { key, title: info.title || pendingEntry(get(key))?.title,
+          time: (favorites ? info.favoriteAt : info.readAt) || 0 };
+      }).filter(entry => !favorites || entry.time).sort((a, b) => b.time - a.time || a.key.localeCompare(b.key));
+    },
+    isRead: key => readValue(get(key)),
     readKeys({ includeAliases = false } = {}) {
-      const keys = new Set([...savedKeys(new Set(legacyRead()))].filter(key => get(key) === "1"));
+      const keys = new Set([...savedKeys(new Set(legacyRead()))].filter(key => readValue(get(key))));
       if (includeAliases) {
         // An edition can still be open with obsolete IDs after the index is rebuilt.
         for (const [alias, key] of destinations) {
@@ -296,15 +334,28 @@ export function paperReadingState(storage, aliases = cachedPaperAliases(storage)
         sessionTopicMode = undefined;
       } catch { sessionTopicMode = value; available = false; }
     },
-    isPending: key => pendingEntry(get(key)) !== null,
-    mark(key, read) {
-      save(key, read ? "1" : "0");
+    isPending(key) {
+      const entry = pendingEntry(get(key));
+      return Boolean(entry && !entry.read);
+    },
+    mark(key, read, title) {
+      record(key, { readAt: read ? Date.now() : 0, ...(title ? { title } : {}) });
+      const entry = pendingEntry(get(key));
+      if (!entry || (!read && !entry.read)) {
+        save(key, read ? "1" : "0");
+        return;
+      }
+      // Hide completed papers from the queue but retain memberships and ordering for undo.
+      if (read) entry.read = true;
+      else delete entry.read;
+      save(key, JSON.stringify(entry));
     },
     addPending(key, title, label, addedAt = Date.now(), memberships = groupIds(pendingEntry(get(key)))) {
       save(key, JSON.stringify({ title, label, addedAt, groupIds: memberships }));
     },
     removePending(key) {
-      if (pendingEntry(get(key))) save(key, "0");
+      const entry = pendingEntry(get(key));
+      if (entry && !entry.read) save(key, "0");
     },
     groups,
     createGroup(name) {
@@ -331,7 +382,9 @@ export function paperReadingState(storage, aliases = cachedPaperAliases(storage)
     addToGroup({ key, title, label }, id) {
       const active = new Set(groups().map(group => group.id));
       if (!active.has(id)) return;
-      const entry = pendingEntry(get(key)) ?? { title, label, addedAt: Date.now() };
+      const current = get(key);
+      const entry = pendingEntry(current) ?? { title, label, addedAt: Date.now() };
+      if (readValue(current)) entry.read = true;
       const memberships = new Set(groupIds(entry).filter(group => active.has(group)));
       memberships.add(id);
       save(key, JSON.stringify({ ...entry, groupIds: [...memberships] }));

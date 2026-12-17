@@ -37,7 +37,9 @@ function PaperReader({ metadata, paper, detail, keywords, labels, labelSources, 
         update();
       }}>{pending ? "✓ 待阅读" : "待阅读"}</button>
       <button className="iclr-button" type="button" onClick={groupMenu}>分组</button>
-      <button className="iclr-button" type="button" aria-pressed={read} onClick={() => { reading.mark(key, !read); update(); }}>{read ? "✓ 已阅读" : "标为已读"}</button>
+      <button className="iclr-button" type="button" aria-pressed={reading.isFavorite(key)}
+        onClick={() => { reading.toggleFavorite(key, paper.title); update(); }}>{reading.isFavorite(key) ? "★ 已收藏" : "☆ 收藏"}</button>
+      <button className="iclr-button" type="button" aria-pressed={read} onClick={() => { reading.mark(key, !read, paper.title); update(); }}>{read ? "✓ 已阅读" : "标为已读"}</button>
     </div>
     {!reading.available && <p role="status">浏览器存储不可用，阅读状态仅在当前页面有效。</p>}
     <Keywords text={keywords} />

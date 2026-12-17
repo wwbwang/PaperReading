@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>阅读记录 · PaperReading</title>
+  <link rel="stylesheet" href="/library.css">
+  <script type="module" src="/history.js"></script>
+</head>
+<body>
+  __PORTAL_HEADER__
+  <main>
+    <header class="library-intro">
+      <div><h1>阅读记录</h1><p>按标记时间从新到旧排列。收藏独立于已读和待阅读。</p></div>
+      <details class="personal-backup">
+        <summary>个人数据备份</summary>
+        <p>包含阅读记录、收藏、待阅读和分组、作者关注和顺序、保存的主题、隐藏已读和主题匹配偏好。仅在当前浏览器操作。</p>
+        <button id="backup-save" type="button">导出全部</button>
+        <button id="backup-open" type="button">从备份恢复</button>
+        <input id="backup-file" type="file" accept=".json,application/json" hidden>
+      </details>
+    </header>
+    <p id="backup-status" role="status" class="state-message"></p>
+    <div class="library-toolbar">
+      <div class="reading-group-controls">
+        <a href="/history/" id="history-read">已阅读</a>
+        <a href="/history/?favorites=1" id="history-favorites">我的收藏</a>
+        <input id="history-search" type="search" aria-label="搜索记录" placeholder="查找标题、来源或年份">
+      </div>
+      <span id="history-count" role="status"></span>
+    </div>
+    <ul class="reading-list" id="history-papers"></ul>
+    <button id="history-more" class="load-more" type="button" hidden>显示更多</button>
+    <p class="empty-state" id="history-empty" hidden></p>
+  </main>
+  <script type="application/json" id="paper-aliases">__PAPER_ALIASES__</script>
+</body>
+</html>

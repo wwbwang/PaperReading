@@ -296,3 +296,63 @@ test("journal papers assigned to a new year retain their reading and queue state
   after.mark(current, false);
   assert.equal(after.isRead(old), false);
 });
+
+test("marking read retains groups across reload, edits and undo", () => {
+  const storage = memoryStorage(), reading = paperReadingState(storage);
+  const a = reading.createGroup("视频"), b = reading.createGroup("复原");
+  const paper = { key: "iclr/2027/example", title: "Video Restoration", label: "ICLR" };
+  reading.addPending(paper.key, paper.title, paper.label, 123, [a.id]);
+  reading.mark(paper.key, true);
+  const reopened = paperReadingState(storage);
+  assert.deepEqual(reopened.exportQueue().papers, []);
+  assert.ok(reopened.readKeys().has(paper.key));
+  reopened.addToGroup(paper, b.id);
+  assert.ok(reading.isRead(paper.key));
+  assert.equal(reading.isPending(paper.key), false);
+  assert.deepEqual(reading.paperGroups(paper.key), [a.id, b.id]);
+  reopened.mark(paper.key, false);
+  assert.deepEqual(reading.exportQueue().papers, [{ ...paper, addedAt: 123, groupIds: [a.id, b.id] }]);
+  reading.removePending(paper.key);
+  reading.mark(paper.key, true);
+  reading.addToGroup(paper, a.id);
+  assert.ok(reading.isRead(paper.key));
+});
+
+test("personal backup restores independent favorites, history, topics and order without copying unrelated keys", async () => {
+  const { personalBackup, restorePersonalBackup } = await import("../web/src/content/shared/personal-backup.mjs");
+  const source = memoryStorage(), target = memoryStorage();
+  const reading = paperReadingState(source), key = "cvpr/2026/test";
+  const authors = readingState(["a", "b"], source);
+  authors.moveAuthor("b", 0);
+  authors.follow("b");
+  source.setItem("other", "private");
+  source.setItem("paperreading.saved-topics.v1", JSON.stringify([{ name: "Video", q: "video", venue: "", year: "", expand: true, id: "v" }]));
+  reading.setHideRead(true);
+  reading.setTopicMode("any");
+  reading.toggleFavorite(key, "Title");
+  reading.addPending(key, "Title", "CVPR", 10, [reading.createGroup("Group").id]);
+  reading.mark(key, true);
+  assert.ok(reading.history()[0].time > 0);
+  assert.equal(reading.history(true)[0].title, "Title");
+  const backup = personalBackup(source);
+  assert.equal(backup.values.other, undefined);
+  target.setItem("other", "keep");
+  assert.equal(restorePersonalBackup(target, backup, () => false), false);
+  assert.equal(restorePersonalBackup(target, backup, () => true), true);
+  assert.equal(target.getItem("other"), "keep");
+  assert.deepEqual(personalBackup(target), backup);
+  const reopened = paperReadingState(target);
+  reopened.mark(key, false);
+  assert.deepEqual(reopened.history(), []);
+  assert.ok(reopened.isPending(key) && reopened.isFavorite(key));
+  const before = personalBackup(target);
+  assert.throws(() => restorePersonalBackup(target, { ...backup, values: { ...backup.values, unrelated: "1" } }, () => true));
+  assert.deepEqual(personalBackup(target), before);
+  const failing = { ...target, setItem(k, v) {
+    if (k === "paperreading.topic-mode.v1" && v === "all") throw Error("quota");
+    target.setItem(k, v);
+  } };
+  backup.values["paperreading.topic-mode.v1"] = "all";
+  assert.throws(() => restorePersonalBackup(failing, backup, () => true), /回滚/);
+  assert.deepEqual(personalBackup(target), before);
+});
