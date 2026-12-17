@@ -111,7 +111,7 @@ class PaperReadingTests(unittest.TestCase):
                                               **dict.fromkeys(compression, "视频去压缩伪影")})
         for query in ("视频修复", "视频复原"):
             with self.subTest(query=query):
-                self.assertEqual(self.search(query)["ids"], [])
+                self.assertEqual(self.search(query)["ids"], ["literal"])
                 self.assertEqual(self.search(query, subtopics="1"), expanded)
         self.assertEqual(self.search("diffusion restoration video", subtopics="1")["ids"], ["literal", "vsr"])
         self.assertEqual(self.search(subtopics="1", keyword_scope="keywords")["ids"], ["literal"])

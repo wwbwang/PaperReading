@@ -21,7 +21,7 @@ from urllib.parse import parse_qs, urlsplit
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 from scripts.daily_papers import refresh_daily_feed_periodically
-from scripts.library_search import INDEX as LIBRARY_INDEX, search_library
+from scripts.library_search import INDEX as LIBRARY_INDEX, search_database, search_library, paper_titles
 from scripts.openreview_tracks import paper_review_track
 from scripts.paper_links import historical_review_link, program_resource_url, publication_exclusions, valid_forum, verified_links
 from scripts.review_text import REVIEW_VENUES, retrieve
@@ -31,6 +31,7 @@ from scripts.paper_topics import summarize_topics, topic_index, topic_key
 from scripts.snapshot_abstracts import archived_abstracts
 from scripts.snapshot_indexes import index_available, open_search_index
 from scripts.search_index import exclude_rows, search_paper_ids, search_rows
+from scripts.research_topics import DECISIONS, OPTIONS, PRESENTATIONS, normalized_query
 from scripts.search_subtopics import expand_parent, expansion_candidates, matched_direction, matches_parent
 from scripts.browser_viewer import proxy_browser
 from scripts.storage import file_lock
@@ -99,6 +100,27 @@ class DashboardHandler(SimpleHTTPRequestHandler):
             super().do_GET()
 
     def do_POST(self):
+        if urlsplit(self.path).path in {"/api/library-search", "/api/paper-titles"}:
+            try:
+                length = int(self.headers.get("Content-Length", "0"))
+                if not 0 < length <= 6_000_000 or self.headers.get_content_type() != "application/json":
+                    raise ValueError
+                hidden = json.loads(self.rfile.read(length))
+                if not isinstance(hidden, list) or any(not isinstance(key, str) or not re.fullmatch(
+                        r"[a-z0-9-]+/20[0-9]{2}/[A-Za-z0-9_-]{1,100}", key) for key in hidden):
+                    raise ValueError
+            except (TypeError, ValueError):
+                self.send_error(400, "Invalid exclusion list")
+                return
+            if urlsplit(self.path).path == "/api/paper-titles":
+                if len(hidden) > 500:
+                    return self.send_error(400, "Too many titles")
+                try:
+                    return self.json_response(paper_titles(Path(self.directory).resolve() / LIBRARY_INDEX, hidden))
+                except (OSError, sqlite3.Error):
+                    return self.send_error(503, "Library index unavailable")
+            return self.library_search(hidden)
+
         if urlsplit(self.path).path != "/api/wordcloud" or urlsplit(self.path).query:
             self.send_error(404, "Not found")
             return
@@ -107,7 +129,7 @@ class DashboardHandler(SimpleHTTPRequestHandler):
             if not 0 < length <= 2_000_000 or self.headers.get_content_type() != "application/json":
                 raise ValueError("Invalid body")
             params = json.loads(self.rfile.read(length))
-            if not isinstance(params, dict) or not {"year", "revision", "ids"} <= set(params) <= {"year", "revision", "ids", "conference", "offset", "limit", "exclude"}:
+            if not isinstance(params, dict) or not {"year", "revision", "ids"} <= set(params) <= {"year", "revision", "ids", "conference", "offset", "limit", "exclude", "suggest"}:
                 raise ValueError("Invalid fields")
             year, revision, ids = params["year"], params["revision"], params["ids"]
             exclude = params.get("exclude", False)
@@ -120,6 +142,9 @@ class DashboardHandler(SimpleHTTPRequestHandler):
             if ids is not None and (not isinstance(ids, list) or len(ids) > 50_000 or any(
                     not isinstance(value, str) or not re.fullmatch(r"[A-Za-z0-9_-]{1,100}", value) for value in ids)):
                 raise ValueError("Invalid paper IDs")
+            suggest = params.get("suggest", "")
+            if not isinstance(suggest, str) or len(suggest) > 200:
+                raise ValueError("Invalid topic suggestion")
             offset, limit = params.get("offset", 0), params.get("limit", 60)
             if type(offset) is not int or offset < 0 or type(limit) is not int or not 1 <= limit <= 60:
                 raise ValueError("Invalid topic page")
@@ -131,7 +156,24 @@ class DashboardHandler(SimpleHTTPRequestHandler):
             self.send_error(409, "Snapshot unavailable; reload the page")
             return
         try:
-            result = summarize_topics(path, ids, limit=limit, offset=offset, exclude=exclude)
+            if suggest:
+                index = topic_index(path)
+                scope = index.papers.keys() if ids is None else set(ids)
+                if not scope <= index.papers.keys():
+                    raise ValueError("Unknown scope")
+                if exclude:
+                    scope = index.papers.keys() - scope
+                needle = topic_key(suggest)
+                variants = {needle, topic_key(normalized_query(suggest))} - {""}
+                counts = {}
+                for paper_id in scope:
+                    for key in index.papers[paper_id]:
+                        if any(term in key for term in variants):
+                            counts[key] = counts.get(key, 0) + 1
+                keys = sorted(counts, key=lambda k: (k not in variants, -counts[k], k))
+                result = {"suggestions": [{"key": k, "label": index.labels[k], "count": counts[k]} for k in keys[:10]]}
+            else:
+                result = summarize_topics(path, ids, limit=limit, offset=offset, exclude=exclude)
         except (sqlite3.Error, OSError, json.JSONDecodeError):
             self.send_error(503, "Word cloud unavailable")
             return
@@ -305,18 +347,31 @@ class DashboardHandler(SimpleHTTPRequestHandler):
         self.end_headers()
         self.wfile.write(body)
 
-    def library_search(self):
+    def library_search(self, hidden=None):
         params = parse_qs(urlsplit(self.path).query, keep_blank_values=True)
-        if set(params) - {"q", "venue", "year", "page", "expand", "daily"} or any(len(values) != 1 for values in params.values()):
+        if set(params) - {"q", "venue", "year", "page", "expand", "daily", "author", "area", "method", "presentation",
+                          "sort", "decision", "award", "evidence", "since", "basis"} or any(len(values) != 1 for values in params.values()):
             self.send_error(400, "Invalid search")
             return
         value = {key: items[0] for key, items in params.items()}
         query, venue, year = value.get("q", ""), value.get("venue", ""), value.get("year", "")
         page, expand = value.get("page", "1"), value.get("expand", "0")
         daily = value.get("daily")
-        if (len(query) > 240 or len(query.split()) > 16 or venue and venue not in VENUES
+        author = value.get("author", "0")
+        area, method, presentation = (value.get(key, "") for key in ("area", "method", "presentation"))
+        options = {k: value.get(k, "") for k in ("sort", "decision", "award", "evidence")}
+        since = value.get("since", daily)
+        if (options["sort"] not in {"", "year", "venue", "relevance"}
+                or options["decision"] and options["decision"] not in DECISIONS
+                or options["award"] not in {"", "award", "finalist"}
+                or options["evidence"] not in {"", "primary"}
+                or value.get("basis", "") not in {"", "added"}
+                or since is not None and (not daily or not re.fullmatch(r"[0-9]{4}-[0-9]{2}-[0-9]{2}", since) or since > daily)
+                or area and area not in OPTIONS["area"] or method and method not in OPTIONS["method"]
+                or presentation and (len(presentation) > 64 or not set(presentation.split(",")) <= set(PRESENTATIONS))
+                or len(query) > 240 or len(query.split()) > 16 or venue and venue not in VENUES
                 or year and not valid_dataset(venue or next(iter(VENUES)), year)
-                or not re.fullmatch(r"[1-9]\d{0,3}", page) or expand not in {"0", "1"}
+                or not re.fullmatch(r"[1-9]\d{0,3}", page) or expand not in {"0", "1"} or author not in {"0", "1"}
                 or daily is not None and not re.fullmatch(r"\d{4}-\d{2}-\d{2}", daily)):
             self.send_error(400, "Invalid search")
             return
@@ -325,10 +380,12 @@ class DashboardHandler(SimpleHTTPRequestHandler):
             daily_keys = None
             if daily:
                 feed = json.loads((root / "daily-papers/feed.json").read_bytes())
-                papers = next((entry["papers"] for entry in feed["days"] if entry["date"] == daily), [])
-                daily_keys = [paper["key"] for paper in papers]
+                days = feed.get("added", []) if value.get("basis") else feed["days"]
+                daily_keys = [paper["key"] for entry in days if since <= entry["date"] <= daily
+                              for paper in entry["papers"]]
             result = search_library(root / LIBRARY_INDEX, query, venue=venue, year=year,
-                                    page=int(page), expand=expand == "1", daily_keys=daily_keys)
+                                    page=int(page), expand=expand == "1", daily_keys=daily_keys, author_only=author == "1",
+                                    area=area, method=method, presentation=presentation, hidden=hidden, **options)
         except (OSError, sqlite3.Error, json.JSONDecodeError):
             self.send_error(503, "Library index unavailable")
             return
@@ -357,9 +414,9 @@ class DashboardHandler(SimpleHTTPRequestHandler):
             self.send_error(409, "Snapshot unavailable; reload the page")
             return
         keyword_query = values.get("keywords", "").strip()
-        terms = list(dict.fromkeys(keyword_search_text(keyword_query).split()))
-        parent, extra_terms = expand_parent(keyword_query) if values.get("subtopics") == "1" else (None, [])
-        excluded_terms = list(dict.fromkeys(keyword_search_text(values.get("exclude", "")).split()))
+        terms = list(dict.fromkeys(normalized_query(keyword_query).split()))
+        parent, extra_terms = expand_parent(normalized_query(keyword_query)) if values.get("subtopics") == "1" else (None, [])
+        excluded_terms = list(dict.fromkeys(normalized_query(values.get("exclude", "")).split()))
         author_query = values.get("authors", "").strip()
         author_terms = list(dict.fromkeys(author_search_text(author_query).split()))
         query = values["q"].strip().lower()
@@ -496,6 +553,21 @@ class DashboardHandler(SimpleHTTPRequestHandler):
         if not S_ISREG(source_stat.st_mode):
             self.send_error(404, "Not found")
             return None
+        if dashboard and "dashboard" not in query and "paper" not in query:
+            root = Path(self.directory)
+            template = root / "_edition.html"
+            if template.is_file() and (root / "edition.js").is_file() and (root / "edition.css").is_file():
+                version = (source_stat.st_ino, source_stat.st_mtime_ns, source_stat.st_size)
+                snapshot = dashboard_snapshot_name(path, version)
+                if snapshot:
+                    body = template.read_bytes().replace(b"__SNAPSHOT__", snapshot.encode("ascii"))
+                    self.send_response(200)
+                    self.send_header("Content-Type", "text/html; charset=utf-8")
+                    self.send_header("Cache-Control", "no-cache")
+                    self.send_header("Link", f"<{snapshot}>; rel=preload; as=fetch; crossorigin=anonymous")
+                    self.send_header("Content-Length", str(len(body)))
+                    self.end_headers()
+                    return io.BytesIO(body)
         for encoding in self.accepted_encodings():
             variant = path.with_name(path.name + (".gz" if encoding == "gzip" else ".br"))
             try:
@@ -672,6 +744,15 @@ class DashboardHandler(SimpleHTTPRequestHandler):
         return io.BytesIO(body)
 
 
+def warm_search_index(path):
+    try:
+        with search_database(path):
+            pass
+    except (OSError, sqlite3.Error):
+        # A concurrent publication may replace the index. The next search will retry.
+        return
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--host", default="0.0.0.0")
@@ -681,6 +762,8 @@ def main():
     if not (directory / "index.html").is_file():
         parser.error("Build the website first: python scripts/build_iclr_web.py")
     server = ThreadingHTTPServer((args.host, args.port), partial(DashboardHandler, directory=str(directory)))
+    Thread(target=warm_search_index, args=(directory / LIBRARY_INDEX,),
+           name="library-search-warmup", daemon=True).start()
     stop_refresh = Event()
     Thread(target=refresh_daily_feed_periodically, args=(ROOT / "library", directory, stop_refresh),
            name="daily-papers-refresh", daemon=True).start()
